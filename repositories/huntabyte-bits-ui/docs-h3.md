@@ -1,0 +1,196 @@
+---
+component: huntabyte/bits-ui#docs/src/lib/components/markdown/h3.svelte:H3
+name: H3
+repository: huntabyte/bits-ui
+origin: written
+owner: null
+ownerSource: null
+version: 0.0.0
+score: 52.47
+dimensions:
+  accessibility: null
+  api-design: 0.2
+  code-quality: 0.9375
+  composition: 1
+  dependencies: 1
+  documentation: 0
+  i18n: null
+  performance: 0.496
+  resilience: 0
+  security: 1
+  testing: 0
+  token-compliance: 1
+  versioning: null
+findings: 15
+failing:
+  - changelog
+  - component-description
+  - edge-case-coverage
+  - element-access
+  - import-hygiene
+  - input-defaults
+  - input-documentation
+  - light-dependencies
+  - null-tolerance
+  - small-bundle
+  - state-coverage
+  - test-existence
+  - typed-inputs
+  - usage-examples
+  - usage-guidance
+similar:
+  - huntabyte/bits-ui#docs/src/lib/components/ui/alert/alert-title.svelte:AlertTitle
+  - huntabyte/bits-ui#docs/src/lib/components/markdown/h1.svelte:H1
+  - huntabyte/bits-ui#docs/src/lib/components/markdown/h2.svelte:H2
+  - huntabyte/bits-ui#docs/src/lib/components/markdown/h4.svelte:H4
+  - huntabyte/bits-ui#docs/src/lib/components/markdown/h5.svelte:H5
+contract: 0.1.0
+ir: 0.25.0
+rhodist: source-815389b57d6c
+fingerprint: 2faadc547b64
+---
+
+# H3
+
+[← all components](../../README.md) · 52.5 · svelte · huntabyte/bits-ui
+
+**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+
+## How it scores
+
+```mermaid
+radar-beta
+  title H3
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["H3"]{1.000, 0.200, 0.000, 0.000, 0.496, 0.938, 1.000, 0.000, 1.000, 1.000}
+  max 1
+  min 0
+  showLegend false
+```
+
+| Dimension | Weight | Threshold | Checks passed | Score |
+| :--- | ---: | ---: | ---: | ---: |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
+| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
+| API Design | 0.10 | 70% | 1 of 4 | 20%, below threshold |
+| Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
+| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
+| Performance | 0.05 | 60% | 2 of 4 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Internationalization | 0.04 | 50% | — | _did not apply_ |
+| Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
+| Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Security | 0.04 | 90% | 7 of 7 | 100% |
+
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+
+## What to do
+
+| Finding | Dimension | Score | Expected | How to fix it |
+| :--- | :--- | ---: | :--- | :--- |
+| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
+| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
+| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
+| Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
+| Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
+| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: class, children. |
+| Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
+| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 101141 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
+| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
+| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: class, children. |
+| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
+| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
+| Dependency weight | Performance | 48% | The component delivers little code from outside its own repository. | The component delivers 106.5 KB of code from outside its repository, most of it from tailwind-merge, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
+
+## What it renders
+
+2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
+
+```text
+h3
+└─ slot  slot: default
+```
+
+## What it is built on
+
+This component renders no other component.
+
+## Measures the same as
+
+Rhodist measured this component as identical to at least 6 other components, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
+
+| Component | Distance |
+| :--- | ---: |
+| [AlertTitle](docs-alerttitle.md) | identical |
+| [H1](docs-h1.md) | identical |
+| [H2](docs-h2.md) | identical |
+| [H4](docs-h4.md) | identical |
+| [H5](docs-h5.md) | identical |
+| [H6](docs-h6.md) | identical |
+
+## How it compares
+
+```mermaid
+quadrantChart
+    title H3
+    x-axis Less similar --> More similar
+    y-axis Low quality --> High quality
+    H3 +7 identical: [0.93, 0.50] radius: 8, color: #1a7f37
+    NzListItemMetaTitle: [0.82, 0.86]
+    RenderBlock: [0.32, 0.63]
+    ScrollArea: [0.22, 0.55]
+    AccordionHeader: [0.14, 0.85]
+    NzCardTab: [0.11, 0.90]
+    PopoverContent: [0.09, 0.51]
+    PropsBindableBadge +1 tied: [0.08, 0.47]
+    TableCaption: [0.08, 0.50]
+```
+
+**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+
+The chart shows only the closest components, so the labels stay readable. The table below lists more.
+
+### Closest matches
+
+| Distance | Components | Which |
+| ---: | ---: | :--- |
+| 0.00 | 7 | [AlertTitle](docs-alerttitle.md), [H1](docs-h1.md), [H2](docs-h2.md), [H4](docs-h4.md), [H5](docs-h5.md), [H6](docs-h6.md) and 1 more |
+| 0.10 | 1 | [NzListItemMetaTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetatitle.md) |
+| 0.17 | 1 | [RenderBlock](../react-component-table/rc-component-table-renderblock.md) |
+| 0.19 | 1 | [ScrollArea](docs-scrollarea.md) |
+| 0.20 | 1 | [AccordionHeader](../radix-ui-primitives/radix-ui-react-accordion-accordionheader.md) |
+| 0.20 | 1 | [NzCardTab](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcardtab.md) |
+| 0.21 | 1 | [PopoverContent](docs-popovercontent.md) |
+| 0.21 | 2 | [PropsBindableBadge](docs-propsbindablebadge.md), [PropsRequiredBadge](docs-propsrequiredbadge.md) |
+| 0.21 | 1 | [TableCaption](docs-tablecaption.md) |
+| 0.21 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
+| 0.21 | 1 | [MenubarMenu](bits-ui-menubarmenu.md) |
+| 0.22 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
+| 0.22 | 3 | [ScrollAreaScrollbarAuto](bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](bits-ui-scrollareascrollbarscroll.md) |
+| 0.22 | 2 | [ScrollAreaScrollbarX](bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](bits-ui-scrollareascrollbary.md) |
+| 0.22 | 6 | [CheckboxInput](bits-ui-checkboxinput.md), [DateFieldHiddenInput](bits-ui-datefieldhiddeninput.md), [RadioGroupInput](bits-ui-radiogroupinput.md), [RatingGroupInput](bits-ui-ratinggroupinput.md), [SwitchInput](bits-ui-switchinput.md), [TimeFieldHiddenInput](bits-ui-timefieldhiddeninput.md) |
+| 0.22 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
+| 0.22 | 1 | [NzImageGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimagegroup.md) |
+| 0.22 | 1 | [Portal](bits-ui-portal.md) |
+| 0.22 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
+| 0.23 | 1 | [AccordionTestIsolated](../sveltejs-kit/tests-accordiontestisolated.md) |
+| 0.23 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
+| 0.23 | 1 | [Img](docs-img.md) |
+| 0.23 | 1 | [Callout](docs-callout.md) |
+| 0.23 | 1 | [AlertDescription](docs-alertdescription.md) |
+
+> [!NOTE]
+>
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 7. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+
+## Where these numbers came from
+
+- Source: `docs/src/lib/components/markdown/h3.svelte`
+- Read on 2026-12-02
+- Fingerprint `2faadc547b64`
+- Scored against contract `0.1.0`
+- **Rhodist never ran this component.** Every number comes from reading its source code.

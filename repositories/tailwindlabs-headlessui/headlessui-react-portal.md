@@ -1,0 +1,189 @@
+---
+component: tailwindlabs/headlessui#packages/@headlessui-react/src/components/portal/portal.tsx:Portal
+name: Portal
+repository: tailwindlabs/headlessui
+origin: written
+owner: null
+ownerSource: null
+version: 2.2.10
+score: 73.96
+dimensions:
+  accessibility: null
+  api-design: 0.6
+  code-quality: 0.9547
+  composition: 0.75
+  dependencies: 1
+  documentation: 0.0714
+  i18n: null
+  performance: 0.9134
+  resilience: 1
+  security: 1
+  testing: 0.5
+  token-compliance: 1
+  versioning: null
+findings: 9
+failing:
+  - accessibility-tests
+  - component-description
+  - composed-content
+  - edge-case-coverage
+  - input-documentation
+  - state-coverage
+  - typed-inputs
+  - usage-examples
+  - usage-guidance
+similar:
+  - tailwindlabs/headlessui#packages/@headlessui-react/src/components/portal/portal.tsx:PortalGroup
+  - radix-ui/primitives#packages/react/radio-group/src/radio-group.tsx:RadioGroupItem
+  - tailwindlabs/headlessui#packages/@headlessui-react/src/components/menu/menu.tsx:Menu
+  - radix-ui/primitives#packages/react/accordion/src/accordion.tsx:Accordion
+  - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialog
+contract: 0.1.0
+ir: 0.25.0
+rhodist: source-815389b57d6c
+fingerprint: da11a99aaf11
+---
+
+# Portal
+
+[← all components](../../README.md) · 74.0 · react · tailwindlabs/headlessui
+
+**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+
+## How it scores
+
+```mermaid
+radar-beta
+  title Portal
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["Portal"]{1.000, 0.600, 0.071, 0.500, 0.913, 0.955, 1.000, 1.000, 0.750, 1.000}
+  max 1
+  min 0
+  showLegend false
+```
+
+| Dimension | Weight | Threshold | Checks passed | Score |
+| :--- | ---: | ---: | ---: | ---: |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
+| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
+| API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
+| Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
+| Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
+| Performance | 0.05 | 60% | 5 of 5 | 91% |
+| Code Quality | 0.08 | 70% | 8 of 8 | 95% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Internationalization | 0.04 | 50% | — | _did not apply_ |
+| Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
+| Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Security | 0.04 | 90% | 7 of 7 | 100% |
+
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+
+## What to do
+
+| Finding | Dimension | Score | Expected | How to fix it |
+| :--- | :--- | ---: | :--- | :--- |
+| Accessibility tests | Testing | 0% | The component's tests assert that it is accessible. | Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. |
+| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
+| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
+| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
+| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: enabled, ownerDocument. |
+| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
+| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: enabled, ownerDocument. |
+| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
+| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
+
+## What the linter found
+
+1 error from the organization's lint rules, in this component's own code. The messages are the linter's own.
+
+| Where | Rule | Level | Message |
+| :--- | :--- | :--- | :--- |
+| `packages/@headlessui-react/src/components/portal/portal.tsx:60` | `react/set-state-in-effect` | error | Calling setState synchronously within an effect can trigger cascading renders |
+
+## Could not be checked
+
+The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+
+- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
+- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+
+## What it renders
+
+1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+
+```text
+InternalPortalFn
+```
+
+## What it is built on
+
+| Component | From | Score |
+| :--- | :--- | ---: |
+| InternalPortalFn | — | _not audited_ |
+
+A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
+
+## What is built on it
+
+Fixing this component improves these too. They do not affect this component's own score.
+
+| Component | Score |
+| :--- | ---: |
+| [Index](playground-react-index.md) | 51.4 |
+| [Home](playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 54.0 |
+| [PopoverPanel](headlessui-react-popoverpanel.md) | 65.6 |
+| [ComboboxOptions](headlessui-react-comboboxoptions.md) | 70.3 |
+| [ListboxOptions](headlessui-react-listboxoptions.md) | 72.8 |
+| [MenuItems](headlessui-react-menuitems.md) | 72.8 |
+
+## How it compares
+
+```mermaid
+quadrantChart
+    title Portal
+    x-axis Less similar --> More similar
+    y-axis Low quality --> High quality
+    Portal: [0.93, 0.50] radius: 8, color: #1a7f37
+    PortalGroup: [0.82, 0.50]
+    RadioGroupItem: [0.52, 0.55]
+    Menu: [0.37, 0.45]
+    Accordion: [0.36, 0.37]
+    AlertDialog: [0.23, 0.39]
+    Toast: [0.20, 0.10]
+    Collapsible: [0.13, 0.48]
+    Tooltip: [0.08, 0.17]
+```
+
+**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+
+The chart shows only the closest components, so the labels stay readable. The table below lists more.
+
+### Closest matches
+
+| Distance | Components | Which |
+| ---: | ---: | :--- |
+| 0.13 | 1 | [PortalGroup](headlessui-react-portalgroup.md) |
+| 0.15 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
+| 0.16 | 1 | [Menu](headlessui-react-menu.md) |
+| 0.16 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
+| 0.17 | 1 | [AlertDialog](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialog.md) |
+| 0.17 | 1 | [Toast](../radix-ui-primitives/radix-ui-react-toast-toast.md) |
+| 0.17 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
+| 0.18 | 1 | [Tooltip](headlessui-react-tooltip.md) |
+| 0.18 | 1 | [MenuItem](headlessui-react-menuitem.md) |
+| 0.18 | 1 | [Fieldset](headlessui-react-fieldset.md) |
+| 0.18 | 30 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 24 more |
+
+> [!NOTE]
+>
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 30. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+
+## Where these numbers came from
+
+- Source: `packages/@headlessui-react/src/components/portal/portal.tsx`
+- Read on 2026-12-02
+- Fingerprint `da11a99aaf11`
+- Scored against contract `0.1.0`
+- **Rhodist never ran this component.** Every number comes from reading its source code.
