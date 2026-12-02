@@ -6,16 +6,16 @@ origin: written
 owner: Hunter Johnston
 ownerSource: manifest
 version: 2.22.0
-score: 74.17
+score: 73.05
 dimensions:
   accessibility: null
   api-design: 0.7857
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.9338
+  performance: 0.7857
   resilience: 1
   security: 1
   testing: 0.5385
@@ -45,13 +45,13 @@ similar:
   - react-component/util#es/PortalWrapper.js:PortalWrapper
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 4b48d5ea013d
 ---
 
 # Mounted
 
-[← all components](../../README.md) · 74.2 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 73.0 · svelte · huntabyte/bits-ui
 
 **Author:** `Hunter Johnston` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -61,7 +61,7 @@ fingerprint: 4b48d5ea013d
 radar-beta
   title Mounted
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Mounted"]{1.000, 0.786, 0.071, 0.538, 0.934, 0.938, 1.000, 1.000, 0.375, 1.000, 1.000}
+  curve c["Mounted"]{1.000, 0.786, 0.071, 0.538, 0.786, 0.917, 1.000, 1.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 6 | 79% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 93% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 79% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -108,7 +108,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -125,11 +124,11 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [NavigationMenuList](bits-ui-navigationmenulist.md) | 60.0 |
-| [SelectScrollDownButton](bits-ui-selectscrolldownbutton.md) | 61.2 |
-| [SelectScrollUpButton](bits-ui-selectscrollupbutton.md) | 61.2 |
-| [SelectItem](bits-ui-selectitem.md) | 62.4 |
-| [NavigationMenuTrigger](bits-ui-navigationmenutrigger.md) | 67.1 |
+| [NavigationMenuList](bits-ui-navigationmenulist.md) | 60.2 |
+| [SelectScrollDownButton](bits-ui-selectscrolldownbutton.md) | 61.4 |
+| [SelectScrollUpButton](bits-ui-selectscrollupbutton.md) | 61.4 |
+| [SelectItem](bits-ui-selectitem.md) | 62.7 |
+| [NavigationMenuTrigger](bits-ui-navigationmenutrigger.md) | 67.3 |
 
 ## How it compares
 
@@ -139,14 +138,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Mounted: [0.93, 0.50] radius: 8, color: #1a7f37
-    AppCss +8 tied: [0.82, 0.23]
-    ColorSample +2 tied: [0.80, 0.21]
+    AppCss +8 tied: [0.82, 0.21]
+    ColorSample +2 tied: [0.80, 0.25]
     ScrollLock: [0.77, 0.32]
     DraggableCore: [0.69, 0.10]
-    DefaultRenderEmpty: [0.68, 0.47]
-    SwitchCardPreviewContent: [0.56, 0.59]
-    BadgeIntentPreview: [0.41, 0.60]
-    MockList +3 tied: [0.08, 0.42]
+    DefaultRenderEmpty: [0.68, 0.49]
+    SwitchCardPreviewContent: [0.56, 0.61]
+    BadgeIntentPreview: [0.41, 0.62]
+    MockList +3 tied: [0.08, 0.44]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

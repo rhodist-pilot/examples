@@ -36,7 +36,7 @@ similar:
   - tusen-ai/naive-ui#src/input/src/InputGroup.tsx:InputGroup
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 741ecc7ef4a7
 ---
 
@@ -65,9 +65,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 3 of 6 | 43%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -116,14 +116,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Tabs: [0.93, 0.50] radius: 8, color: #1a7f37
-    Row: [0.82, 0.22]
-    NzModalTitle: [0.68, 0.37]
-    DropdownDivider: [0.34, 0.20]
-    A +3 tied: [0.25, 0.22]
+    Row: [0.82, 0.21]
+    NzModalTitle: [0.68, 0.35]
+    DropdownDivider: [0.34, 0.19]
+    A +3 tied: [0.25, 0.21]
     InputGroupLabel: [0.22, 0.10]
-    NIconWrapper: [0.12, 0.24]
-    Wave: [0.09, 0.21]
-    NzListItemMetaDescription: [0.08, 0.29]
+    NIconWrapper: [0.12, 0.23]
+    Wave: [0.09, 0.20]
+    NzListItemMetaDescription: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

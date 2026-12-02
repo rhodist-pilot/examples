@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 59.38
+score: 56.95
 dimensions:
   accessibility: 1
   api-design: 0.5
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 0.2972
   documentation: 0.3
   i18n: 0
-  performance: 0.8123
+  performance: 0.4286
   resilience: null
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 13
+findings: 12
 failing:
   - component-description
   - composed-content
@@ -30,7 +30,6 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - license-compatibility
-  - light-dependencies
   - style-overrides
   - test-existence
   - translatable-text
@@ -44,13 +43,13 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Pagination.tsx:A11yPagination
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 13e58779ac3d
 ---
 
 # A11ySwitch
 
-[← all components](../../README.md) · 59.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 57.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +59,7 @@ fingerprint: 13e58779ac3d
 radar-beta
   title A11ySwitch
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11ySwitch"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.812, 0.947, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11ySwitch"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 5 | 30%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 4 | 81% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 30%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,13 +99,19 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Dependency weight | Performance | 54% | The component delivers little code from outside its own repository. | The component delivers 85.6 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 54% | The component delivers 85.6 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -142,13 +147,13 @@ quadrantChart
     y-axis Low quality --> High quality
     A11ySwitch: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yKbd: [0.82, 0.19]
-    A11yTag: [0.63, 0.18]
-    A11yStepper: [0.34, 0.68]
-    A11yBadge: [0.32, 0.25]
+    A11yTag: [0.63, 0.19]
+    A11yStepper: [0.34, 0.65]
+    A11yBadge: [0.32, 0.27]
     A11yPagination: [0.32, 0.50]
-    A11yCheckbox: [0.19, 0.16]
+    A11yCheckbox: [0.19, 0.19]
     A11yChip: [0.09, 0.10]
-    A11yDivider: [0.08, 0.17]
+    A11yDivider: [0.08, 0.19]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.4.1
-score: 68.11
+score: 66.07
 dimensions:
   accessibility: null
   api-design: 0.6
-  code-quality: 0.8805
+  code-quality: 0.8608
   composition: 0
   dependencies: 1
   documentation: 0.0714
   i18n: 1
-  performance: 0.8103
+  performance: 0.5
   resilience: 0
   security: 1
   testing: 0.7
@@ -46,13 +46,13 @@ similar:
   - radix-ui/primitives#packages/react/hover-card/src/hover-card.tsx:HoverCard
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: ffabc3355b2b
 ---
 
 # Tooltip
 
-[← all components](../../README.md) · 68.1 · react · radix-ui/primitives
+[← all components](../../README.md) · 66.1 · react · radix-ui/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +62,7 @@ fingerprint: ffabc3355b2b
 radar-beta
   title Tooltip
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Tooltip"]{1.000, 0.600, 0.071, 0.700, 0.810, 0.880, 1.000, 1.000, 0.000, 0.000, 1.000}
+  curve c["Tooltip"]{1.000, 0.600, 0.071, 0.700, 0.500, 0.861, 1.000, 1.000, 0.000, 0.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 4 of 5 | 81% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 88% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 86% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -118,7 +118,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -148,12 +147,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Tooltip · radix-ui/react-tooltip: [0.93, 0.50] radius: 8, color: #1a7f37
     Popover · radix-ui/react-popover: [0.82, 0.56]
-    Dialog: [0.76, 0.57]
-    ContextMenu +2 tied: [0.72, 0.50]
+    Dialog: [0.76, 0.55]
+    ContextMenu +2 tied: [0.72, 0.53]
     Menu · radix-ui/react-menu: [0.67, 0.10]
     MenuSub: [0.63, 0.10]
-    ContextMenuSub +2 tied: [0.63, 0.55]
-    Popper: [0.25, 0.43]
+    ContextMenuSub +2 tied: [0.63, 0.57]
+    Popper: [0.25, 0.42]
     TooltipPortal +1 tied: [0.08, 0.50]
 ```
 

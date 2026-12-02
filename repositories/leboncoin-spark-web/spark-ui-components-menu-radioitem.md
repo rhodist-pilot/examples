@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 85.13
+score: 81.8
 dimensions:
   accessibility: null
   api-design: 0.9167
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 0.6354
   documentation: 0.875
   i18n: 1
-  performance: 0.697
+  performance: 0.1667
   resilience: 0.5
   security: 1
   testing: 0.74
@@ -41,13 +41,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogCancel.tsx:AlertDialog.Cancel
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 4b2872aae951
 ---
 
 # Menu.RadioItem
 
-[← all components](../../README.md) · 85.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 81.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 4b2872aae951
 radar-beta
   title Menu.RadioItem
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Menu.RadioItem"]{1.000, 0.917, 0.875, 0.740, 0.697, 0.947, 0.635, 1.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["Menu.RadioItem"]{1.000, 0.917, 0.875, 0.740, 0.167, 0.917, 0.635, 1.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 92% |
 | Documentation | 0.10 | 70% | 6 of 7 | 88% |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -100,8 +100,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -122,7 +120,7 @@ BaseMenu.RadioItem              text from prop
 | BaseMenu.RadioItem | `@base-ui/react/menu` | _not audited_ |
 | BaseMenu.RadioItemIndicator | `@base-ui/react/menu` | _not audited_ |
 | Check | `@spark-ui/icons/Check` | _not audited_ |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 79.0 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -132,7 +130,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yMenu](spark-a11ymenu.md) | 50.8 |
+| [A11yMenu](spark-a11ymenu.md) | 48.8 |
 
 ## Measures the same as
 
@@ -154,10 +152,10 @@ quadrantChart
     Accordion.ItemTrigger: [0.60, 0.34]
     RadioIndicator: [0.36, 0.22]
     Menu.SubmenuTrigger: [0.33, 0.40]
-    Popover.CloseButton: [0.21, 0.18]
+    Popover.CloseButton: [0.21, 0.21]
     InputAddon: [0.13, 0.20]
     AlertDialog.Overlay +14 tied: [0.12, 0.10]
-    Breadcrumb.Link: [0.08, 0.19]
+    Breadcrumb.Link: [0.08, 0.18]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

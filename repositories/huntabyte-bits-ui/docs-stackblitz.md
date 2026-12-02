@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 66.76
+score: 66.57
 dimensions:
   accessibility: 1
   api-design: 0.5
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0
@@ -41,13 +41,13 @@ similar:
   - wobsoriano/svelte-sonner#dist/icons/WarningIcon.svelte:WarningIcon
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 63958d689a84
 ---
 
 # Stackblitz
 
-[← all components](../../README.md) · 66.8 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 66.6 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 63958d689a84
 radar-beta
   title Stackblitz
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
-  curve c["Stackblitz"]{1.000, 1.000, 0.500, 0.000, 0.000, 1.000, 0.938, 1.000, 0.750, 1.000}
+  curve c["Stackblitz"]{1.000, 1.000, 0.500, 0.000, 0.000, 1.000, 0.917, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 4 | 100% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -119,7 +119,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [OpenInStackblitz](docs-openinstackblitz.md) | 63.4 |
+| [OpenInStackblitz](docs-openinstackblitz.md) | 63.6 |
 
 ## How it compares
 
@@ -129,12 +129,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Stackblitz: [0.93, 0.50] radius: 8, color: #1a7f37
-    ErrorIcon +2 tied: [0.82, 0.61]
-    CloseIcon +1 tied: [0.80, 0.58]
+    ErrorIcon +2 tied: [0.82, 0.63]
+    CloseIcon +1 tied: [0.80, 0.59]
     XCom: [0.46, 0.50]
     PanelArrow: [0.34, 0.90]
-    Claude +1 tied: [0.24, 0.38]
-    AcademicCapIcon +30 tied: [0.08, 0.64]
+    Claude +1 tied: [0.24, 0.36]
+    AcademicCapIcon +30 tied: [0.08, 0.66]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

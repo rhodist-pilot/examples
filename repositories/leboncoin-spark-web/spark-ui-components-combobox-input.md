@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.9
+score: 78.04
 dimensions:
   accessibility: 1
   api-design: 0.8571
-  code-quality: 0.8626
+  code-quality: 0.8917
   composition: 0.6
   dependencies: 0.6354
   documentation: 0.5625
   i18n: 1
-  performance: 0.5839
+  performance: 0.1667
   resilience: 0.1667
   security: 1
   testing: 0.8
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 13
 failing:
   - component-description
   - composed-content
@@ -33,7 +33,6 @@ failing:
   - input-documentation
   - null-tolerance
   - peer-dependency-correctness
-  - small-bundle
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -45,13 +44,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/form-field/FormFieldCharactersCount.tsx:FormField.CharactersCount
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: a1c679b83cd3
 ---
 
 # Combobox.Input
 
-[← all components](../../README.md) · 79.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 78.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +60,7 @@ fingerprint: a1c679b83cd3
 radar-beta
   title Combobox.Input
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Combobox.Input"]{1.000, 1.000, 0.857, 0.563, 0.800, 0.584, 0.863, 0.635, 1.000, 0.167, 0.600, 1.000, 1.000}
+  curve c["Combobox.Input"]{1.000, 1.000, 0.857, 0.563, 0.800, 0.167, 0.892, 0.635, 1.000, 0.167, 0.600, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 86% |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 1 of 4 · 1 could not be checked | 58%, below threshold |
-| Code Quality | 0.08 | 70% | 7 of 8 | 86% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 89% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 17%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -100,7 +99,14 @@ radar-beta
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Bundle size | Performance | 59% | The component's built code stays within the organization's budget for its category. | Raw bundle is 56182 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 59% | Raw bundle is 56182 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## What the linter found
 
@@ -115,8 +121,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -135,8 +139,8 @@ Fragment
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Fragment](../sveltejs-svelte/svelte-fragment.md) | `react` | 55.4 |
-| [VisuallyHidden](spark-ui-components-visuallyhidden.md) | `../visually-hidden` | 64.7 |
+| [Fragment](../sveltejs-svelte/svelte-fragment.md) | `react` | 53.2 |
+| [VisuallyHidden](spark-ui-components-visuallyhidden.md) | `../visually-hidden` | 61.2 |
 
 ## What is built on it
 
@@ -144,18 +148,18 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Home](../tailwindlabs-headlessui/playground-react-combobox-combobox-virtual-with-empty-states-460d9d65-home.md) | 49.0 |
-| [Home](../tailwindlabs-headlessui/playground-react-page-examples-combobox-combobox-with-pure-tailwind-7d0de562-home.md) | 49.4 |
-| [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-combobox-countries-home.md) | 49.4 |
-| [Home](../tailwindlabs-headlessui/playground-react-react-page-examples-combobox-combobox-open-on-focus-1c87aa2d-home.md) | 49.4 |
-| [Combobox](../huntabyte-bits-ui/docs-combobox.md) | 52.9 |
-| [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md) | 53.9 |
-| [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) | 53.9 |
-| [ComboboxDemoTransition](../huntabyte-bits-ui/docs-comboboxdemotransition.md) | 53.9 |
-| [A11yCombobox](spark-a11ycombobox.md) | 56.6 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.1 |
-| [SsrIdsTest](../huntabyte-bits-ui/bits-ui-ssridstest.md) | 65.5 |
+| [Home](../tailwindlabs-headlessui/playground-react-combobox-combobox-virtual-with-empty-states-460d9d65-home.md) | 44.5 |
+| [Home](../tailwindlabs-headlessui/playground-react-page-examples-combobox-combobox-with-pure-tailwind-7d0de562-home.md) | 45.7 |
+| [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-combobox-countries-home.md) | 45.7 |
+| [Home](../tailwindlabs-headlessui/playground-react-react-page-examples-combobox-combobox-open-on-focus-1c87aa2d-home.md) | 45.7 |
+| [Combobox](../huntabyte-bits-ui/docs-combobox.md) | 52.8 |
+| [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md) | 54.1 |
+| [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) | 54.1 |
+| [ComboboxDemoTransition](../huntabyte-bits-ui/docs-comboboxdemotransition.md) | 54.1 |
+| [A11yCombobox](spark-a11ycombobox.md) | 57.0 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
 | [ComboboxPageScrollTest](../sveltejs-kit/tests-comboboxpagescrolltest.md) | 66.0 |
+| [SsrIdsTest](../huntabyte-bits-ui/bits-ui-ssridstest.md) | 66.2 |
 | [ComboboxForceMountTest](../sveltejs-kit/tests-comboboxforcemounttest.md) | 67.7 |
 | [ComboboxMultiTest](../sveltejs-kit/tests-comboboxmultitest.md) | 68.0 |
 | [ComboboxTest](../sveltejs-kit/tests-comboboxtest.md) | 68.7 |
@@ -170,13 +174,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Combobox.Input: [0.93, 0.50] radius: 8, color: #1a7f37
     InputField: [0.82, 0.10]
-    Dropdown.Trigger: [0.73, 0.52]
-    CustomStepper: [0.71, 0.40]
-    Select.Trigger: [0.37, 0.47]
-    FormField.CharactersCount: [0.24, 0.53]
-    SegmentedControl: [0.23, 0.54]
-    Slider: [0.13, 0.57]
-    NzSelectSearch: [0.08, 0.36]
+    Dropdown.Trigger: [0.73, 0.51]
+    CustomStepper: [0.71, 0.42]
+    Select.Trigger: [0.37, 0.46]
+    FormField.CharactersCount: [0.24, 0.51]
+    SegmentedControl: [0.23, 0.52]
+    Slider: [0.13, 0.54]
+    NzSelectSearch: [0.08, 0.37]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,9 +6,9 @@ origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
 version: null
-score: 52.31
+score: 50.22
 dimensions:
-  accessibility: 0.6923
+  accessibility: 0.5625
   api-design: 0.5
   code-quality: 0.9539
   composition: 0.3
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 0.4
   versioning: null
-findings: 14
+findings: 15
 failing:
   - component-description
   - composed-content
@@ -32,6 +32,7 @@ failing:
   - few-runtime-dependencies
   - form-field-name
   - form-integration
+  - labels-from-page
   - loading-state-handling
   - spacing-tokens
   - style-overrides
@@ -44,14 +45,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/textfields/TextFieldsExampleSourceUrl.kt:TextFieldWithIcon
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/scenarios/components/PlaceholderScenarios.kt:PlaceholderScenario
 contract: 0.1.0
-ir: 0.25.0
-rhodist: source-815389b57d6c
-fingerprint: 7e657e86f5c6
+ir: 0.27.0
+rhodist: source-10e23495b988
+fingerprint: 882e50a5a24e
 ---
 
 # ChipInput
 
-[← all components](../../README.md) · 52.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 50.2 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -61,7 +62,7 @@ fingerprint: 7e657e86f5c6
 radar-beta
   title ChipInput
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ChipInput"]{0.692, 0.400, 0.500, 0.667, 0.000, 0.333, 0.954, 1.000, 0.000, 0.300, 1.000}
+  curve c["ChipInput"]{0.563, 0.400, 0.500, 0.667, 0.000, 0.333, 0.954, 1.000, 0.000, 0.300, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,13 +70,13 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 3 of 4 · 1 could not be checked | 69%, below threshold |
+| Accessibility | 0.15 | 80% | 3 of 5 | 56%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 2 | 40%, below threshold |
 | API Design | 0.10 | 70% | 1 of 3 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 6 | 67%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 33%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 6 · 2 could not be checked | 95% |
+| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 95% |
 | Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
@@ -97,6 +98,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 19 runtime dependencies against a threshold of 3. |
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
@@ -108,12 +110,8 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Lint against the contract's rules.** Rhodist checks every component against the lint rules in the contract, never a repository's own lint setup. That did not happen here: the contract lists no lint rules, the linter could not run, or the component is in Swift or Kotlin, which Rhodist does not lint yet. Left out: Lint violations (Code Quality), Framework practices (Code Quality).
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -144,12 +142,12 @@ quadrantChart
     ChipInput: [0.93, 0.50] radius: 8, color: #1a7f37
     TextFieldMandatoryWithHelper +2 tied: [0.82, 0.62]
     TextFieldWithIcon: [0.78, 0.62]
-    PlaceholderScenario: [0.78, 0.27]
+    PlaceholderScenario: [0.78, 0.33]
     TextFieldWithPrefixSuffixButton: [0.73, 0.62]
-    SingleChoiceComboBoxFilteringSample: [0.29, 0.87]
-    TextFieldWithIconToggleButton: [0.26, 0.65]
+    SingleChoiceComboBoxFilteringSample: [0.29, 0.90]
+    TextFieldWithIconToggleButton: [0.26, 0.64]
     TextFieldWithIconButton: [0.18, 0.62]
-    Input · dumi: [0.08, 0.90]
+    Input · dumi: [0.08, 0.89]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -199,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/chips/ChipsExamples.kt`
 - Read on 2026-12-02
-- Fingerprint `7e657e86f5c6`
+- Fingerprint `882e50a5a24e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

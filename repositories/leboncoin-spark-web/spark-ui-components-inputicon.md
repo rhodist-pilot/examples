@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.98
+score: 72.93
 dimensions:
   accessibility: null
   api-design: 0.4
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 0.6354
   documentation: 0.5625
   i18n: 1
-  performance: 0.697
+  performance: 0.1667
   resilience: 0.3333
   security: 1
   testing: 0.74
@@ -42,13 +42,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/popover/PopoverPortal.tsx:Popover.Portal
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: b3d55decae59
 ---
 
 # InputIcon
 
-[← all components](../../README.md) · 76.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 72.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: b3d55decae59
 radar-beta
   title InputIcon
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["InputIcon"]{1.000, 0.400, 0.563, 0.740, 0.697, 1.000, 0.635, 1.000, 0.333, 1.000, 1.000, 1.000}
+  curve c["InputIcon"]{1.000, 0.400, 0.563, 0.740, 0.167, 1.000, 0.635, 1.000, 0.333, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 40%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -102,8 +102,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -119,7 +117,7 @@ Icon         text from prop
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 79.0 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
 
 ## What is built on it
 
@@ -127,8 +125,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [InputGroup.LeadingIcon](spark-ui-components-inputgroup-leadingicon.md) | 70.1 |
-| [InputGroup.TrailingIcon](spark-ui-components-inputgroup-trailingicon.md) | 70.1 |
+| [InputGroup.LeadingIcon](spark-ui-components-inputgroup-leadingicon.md) | 66.9 |
+| [InputGroup.TrailingIcon](spark-ui-components-inputgroup-trailingicon.md) | 66.9 |
 
 ## How it compares
 
@@ -138,14 +136,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     InputIcon: [0.93, 0.50] radius: 8, color: #1a7f37
-    CircularMeter.Value +1 tied: [0.82, 0.41]
-    Combobox.Portal +2 tied: [0.47, 0.41]
-    DrawerViewport: [0.25, 0.10]
+    CircularMeter.Value +1 tied: [0.82, 0.39]
+    Combobox.Portal +2 tied: [0.47, 0.42]
+    DrawerViewport: [0.25, 0.16]
     Meter.Value: [0.23, 0.55]
-    Menu.Submenu: [0.16, 0.78]
+    Menu.Submenu: [0.16, 0.82]
     IdProvider +2 tied: [0.10, 0.14]
-    MainTreeProvider: [0.09, 0.44]
-    SilentUploader: [0.08, 0.13]
+    MainTreeProvider: [0.09, 0.51]
+    SilentUploader: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

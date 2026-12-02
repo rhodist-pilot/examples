@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 75.79
+score: 75.66
 dimensions:
   accessibility: null
   api-design: 0.8286
-  code-quality: 0.9763
+  code-quality: 0.9625
   composition: 0.375
   dependencies: 1
   documentation: 0.1429
@@ -41,13 +41,13 @@ similar:
   - mui/base-ui#drawer/popup/DrawerPopup.mjs:DrawerPopup
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 386a834b3d43
 ---
 
 # Input.TextArea
 
-[← all components](../../README.md) · 75.8 · react · ant-design/ant-design
+[← all components](../../README.md) · 75.7 · react · ant-design/ant-design
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 386a834b3d43
 radar-beta
   title Input.TextArea
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Input.TextArea"]{1.000, 0.829, 0.143, 0.920, 0.500, 0.976, 1.000, 0.143, 0.375, 1.000, 1.000}
+  curve c["Input.TextArea"]{1.000, 0.829, 0.143, 0.920, 0.500, 0.963, 1.000, 0.143, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 83% |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 8 of 8 | 98% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 96% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 14%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,10 +100,7 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -130,11 +127,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Input.TextArea: [0.93, 0.50] radius: 8, color: #1a7f37
-    Slider: [0.82, 0.45]
-    PurePanel · antd: [0.52, 0.43]
-    Listy: [0.24, 0.37]
+    Slider: [0.82, 0.44]
+    PurePanel · antd: [0.52, 0.42]
+    Listy: [0.24, 0.35]
     DialogPopup +1 tied: [0.21, 0.10]
-    PopoverPopup: [0.17, 0.12]
+    PopoverPopup: [0.17, 0.13]
     MenuPopupPlain: [0.12, 0.10]
     Menu.Divider: [0.08, 0.45]
     Segmented: [0.08, 0.48]

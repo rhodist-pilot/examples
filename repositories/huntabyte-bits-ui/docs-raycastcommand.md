@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 61.76
+score: 62.91
 dimensions:
   accessibility: 1
   api-design: 0.5
@@ -15,20 +15,19 @@ dimensions:
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.7886
+  performance: 1
   resilience: null
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 12
+findings: 11
 failing:
   - changelog
   - component-description
   - composed-content
   - edge-case-coverage
   - element-access
-  - light-dependencies
   - state-coverage
   - style-overrides
   - test-existence
@@ -43,13 +42,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-with-shadow-children.tsx:App
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 60c8f539e687
 ---
 
 # RaycastCommand
 
-[← all components](../../README.md) · 61.8 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 62.9 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: 60c8f539e687
 radar-beta
   title RaycastCommand
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["RaycastCommand"]{1.000, 1.000, 0.500, 0.000, 0.000, 0.789, 1.000, 1.000, 0.000, 0.375, 1.000}
+  curve c["RaycastCommand"]{1.000, 1.000, 0.500, 0.000, 0.000, 1.000, 1.000, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 2 could not be checked | 79% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -98,13 +97,14 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 13 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Dependency weight | Performance | 58% | The component delivers little code from outside its own repository. | The component delivers 73.2 KB of code from outside its repository, most of it from runed, mode-watcher, svelte-toolbelt. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 58% | The component delivers 73.2 KB of code from outside its repository, most of it from runed, mode-watcher, svelte-toolbelt. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## What it renders
 
@@ -189,7 +189,7 @@ div
 | Command.Root | `bits-ui` | _not audited_ |
 | Command.Viewport | `bits-ui` | _not audited_ |
 | FigmaIcon | `../icons/index.js` | _not audited_ |
-| [HammerIcon](../haruaki07-phosphor-svelte/h/phosphor-svelte-hammericon.md) | `./icons/index.js` | 58.8 |
+| [HammerIcon](../haruaki07-phosphor-svelte/h/phosphor-svelte-hammericon.md) | `./icons/index.js` | 57.5 |
 | Item | `./item.svelte` | _not audited_ |
 | LinearIcon | `../icons/index.js` | _not audited_ |
 | Logo | `../logo.svelte` | _not audited_ |
@@ -210,14 +210,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RaycastCommand: [0.93, 0.50] radius: 8, color: #1a7f37
-    Example: [0.82, 0.42]
-    Home · playground-react +1 tied: [0.78, 0.42]
+    Example: [0.82, 0.31]
+    Home · playground-react +1 tied: [0.78, 0.31]
     App · playground-react: [0.73, 0.10]
-    App · playground-react: [0.72, 0.36]
-    ComboboxWithinDialog: [0.47, 0.55]
-    LinearCommand: [0.33, 0.35]
-    Home · playground-react: [0.32, 0.38]
-    DropdownWithinDialog: [0.08, 0.55]
+    App · playground-react: [0.72, 0.28]
+    ComboboxWithinDialog: [0.47, 0.46]
+    LinearCommand: [0.33, 0.37]
+    Home · playground-react: [0.32, 0.27]
+    DropdownWithinDialog: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

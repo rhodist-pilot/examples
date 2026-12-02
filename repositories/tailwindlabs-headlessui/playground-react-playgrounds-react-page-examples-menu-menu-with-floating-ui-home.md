@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 50.9
+score: 48.34
 dimensions:
   accessibility: null
   api-design: 0.5
-  code-quality: 0.9626
+  code-quality: 1
   composition: 0
   dependencies: 0.7417
   documentation: 0
   i18n: 0
-  performance: 0.464
+  performance: 0
   resilience: null
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 15
+findings: 14
 failing:
   - changelog
   - component-description
@@ -29,7 +29,6 @@ failing:
   - edge-case-coverage
   - element-access
   - few-runtime-dependencies
-  - small-bundle
   - small-dependency-tree
   - ssr-compatibility
   - state-coverage
@@ -46,13 +45,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/menu/menu-with-transition.vue:MenuWithTransition
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: a9aaea48f2e4
 ---
 
 # Home
 
-[← all components](../../README.md) · 50.9 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 48.3 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +61,7 @@ fingerprint: a9aaea48f2e4
 radar-beta
   title Home
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["Home"]{1.000, 0.500, 0.000, 0.000, 0.464, 0.963, 0.742, 0.000, 0.000, 1.000}
+  curve c["Home"]{1.000, 0.500, 0.000, 0.000, 0.000, 1.000, 0.742, 0.000, 0.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 3 · 1 could not be checked | 46%, below threshold |
-| Code Quality | 0.08 | 70% | 8 of 8 | 96% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 74% |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -103,8 +102,15 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 7 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Bundle size | Performance | 22% | The component's built code stays within the organization's budget for its category. | Raw bundle is 39171 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Dependency tree size | Dependencies | 23% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 123 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 22% | Raw bundle is 39171 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## What the linter found
 
@@ -118,8 +124,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -164,7 +168,7 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Menu](headlessui-react-menu.md) | `@headlessui/react` | 72.8 |
+| [Menu](headlessui-react-menu.md) | `@headlessui/react` | 75.2 |
 | Menu.Button | `@headlessui/react` | _not audited_ |
 | Menu.Item | `@headlessui/react` | _not audited_ |
 | Menu.Items | `@headlessui/react` | _not audited_ |
@@ -188,14 +192,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Home · playground-react +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Home · playground-react: [0.82, 0.57]
-    Home · playground-react: [0.82, 0.59]
-    ExampleMenu: [0.82, 0.57]
-    MenuWithTransition: [0.43, 0.80]
-    Menu: [0.43, 0.79]
+    Home · playground-react: [0.82, 0.49]
+    Home · playground-react: [0.82, 0.54]
+    ExampleMenu: [0.82, 0.49]
+    MenuWithTransition: [0.43, 0.76]
+    Menu: [0.43, 0.76]
     MenuWithFloatingUi +1 tied: [0.28, 0.90]
-    MultipleElements: [0.11, 0.82]
-    MenuWithTransitionAndPopper: [0.08, 0.89]
+    MultipleElements: [0.11, 0.80]
+    MenuWithTransitionAndPopper: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

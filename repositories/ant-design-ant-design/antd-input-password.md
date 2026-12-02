@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 74.04
+score: 73.36
 dimensions:
   accessibility: 0.5
   api-design: 0.75
-  code-quality: 0.8605
+  code-quality: 0.7792
   composition: 1
   dependencies: 1
   documentation: 0.1429
@@ -42,13 +42,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListSkipButton.tsx:ScrollingList.SkipButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 916c38f2ecf3
 ---
 
 # Input.Password
 
-[← all components](../../README.md) · 74.0 · react · ant-design/ant-design
+[← all components](../../README.md) · 73.4 · react · ant-design/ant-design
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 916c38f2ecf3
 radar-beta
   title Input.Password
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Input.Password"]{0.500, 1.000, 0.750, 0.143, 0.939, 0.500, 0.861, 1.000, 0.600, 1.000, 1.000, 1.000}
+  curve c["Input.Password"]{0.500, 1.000, 0.750, 0.143, 0.939, 0.500, 0.779, 1.000, 0.600, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 75% |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 5 of 5 | 94% |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 8 | 86% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 78% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 60% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -102,10 +102,7 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -120,7 +117,7 @@ Input
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Input](antd-input.md) | `./Input` | 80.0 |
+| [Input](antd-input.md) | `./Input` | 79.8 |
 
 ## How it compares
 
@@ -131,13 +128,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Input.Password: [0.93, 0.50] radius: 8, color: #1a7f37
     NormalCancelBtn +1 tied: [0.82, 0.10]
-    Table.BulkBarClearButton +1 tied: [0.53, 0.57]
-    ScrollingList.SkipButton: [0.49, 0.53]
-    Steps: [0.43, 0.30]
-    InternalMenu: [0.42, 0.40]
-    OneTimePasswordFieldHiddenInput: [0.12, 0.35]
-    WaRelativeTime: [0.09, 0.64]
-    NzSelectClear: [0.08, 0.36]
+    Table.BulkBarClearButton +1 tied: [0.53, 0.52]
+    ScrollingList.SkipButton: [0.49, 0.48]
+    Steps: [0.43, 0.28]
+    InternalMenu: [0.42, 0.39]
+    OneTimePasswordFieldHiddenInput: [0.12, 0.29]
+    WaRelativeTime: [0.09, 0.58]
+    NzSelectClear: [0.08, 0.33]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

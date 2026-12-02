@@ -6,7 +6,7 @@ origin: written
 owner: Hunter Johnston
 ownerSource: manifest
 version: 2.22.0
-score: 55.72
+score: 55.29
 dimensions:
   accessibility: null
   api-design: 0.0286
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.8571
+  performance: 0.7857
   resilience: 0.1429
   security: 1
   testing: 0
@@ -45,13 +45,13 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/dialog/components/dialog-content.svelte:DialogContent
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 59fbe3305b0f
 ---
 
 # PopperLayerForceMount
 
-[← all components](../../README.md) · 55.7 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 55.3 · svelte · huntabyte/bits-ui
 
 **Author:** `Hunter Johnston` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -61,7 +61,7 @@ fingerprint: 59fbe3305b0f
 radar-beta
   title PopperLayerForceMount
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["PopperLayerForceMount"]{1.000, 0.029, 0.071, 0.000, 0.857, 1.000, 1.000, 0.143, 0.750, 1.000, 1.000}
+  curve c["PopperLayerForceMount"]{1.000, 0.029, 0.071, 0.000, 0.786, 1.000, 1.000, 0.143, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 0 of 4 | 3%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 · 2 could not be checked | 86% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 79% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 14%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -108,8 +108,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -124,7 +122,7 @@ PopperLayerInner
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [PopperLayerInner](bits-ui-popperlayerinner.md) | `./popper-layer-inner.svelte` | 56.3 |
+| [PopperLayerInner](bits-ui-popperlayerinner.md) | `./popper-layer-inner.svelte` | 56.7 |
 
 ## What is built on it
 
@@ -132,22 +130,22 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TooltipContent](bits-ui-tooltipcontent.md) | 60.8 |
-| [LinkPreviewContentStatic](bits-ui-linkpreviewcontentstatic.md) | 61.0 |
-| [TooltipContentStatic](bits-ui-tooltipcontentstatic.md) | 61.0 |
-| [MenuSubContent](bits-ui-menusubcontent.md) | 61.2 |
-| [SelectContentStatic](bits-ui-selectcontentstatic.md) | 61.5 |
-| [ContextMenuContent](bits-ui-contextmenucontent.md) | 61.7 |
-| [DropdownMenuContentStatic](bits-ui-dropdownmenucontentstatic.md) | 61.7 |
-| [MenuContent](bits-ui-menucontent.md) | 61.7 |
-| [MenuContentStatic](bits-ui-menucontentstatic.md) | 61.7 |
-| [MenuSubContentStatic](bits-ui-menusubcontentstatic.md) | 61.8 |
-| [ContextMenuContentStatic](bits-ui-contextmenucontentstatic.md) | 61.8 |
-| [DropdownMenuContent](bits-ui-dropdownmenucontent.md) | 61.8 |
-| [PopoverContentStatic](bits-ui-popovercontentstatic.md) | 61.8 |
-| [LinkPreviewContent](bits-ui-linkpreviewcontent.md) | 61.8 |
-| [PopoverContent](bits-ui-popovercontent.md) | 61.8 |
-| [SelectContent](bits-ui-selectcontent.md) | 61.8 |
+| [TooltipContent](bits-ui-tooltipcontent.md) | 61.0 |
+| [LinkPreviewContentStatic](bits-ui-linkpreviewcontentstatic.md) | 61.3 |
+| [TooltipContentStatic](bits-ui-tooltipcontentstatic.md) | 61.3 |
+| [MenuSubContent](bits-ui-menusubcontent.md) | 61.6 |
+| [SelectContentStatic](bits-ui-selectcontentstatic.md) | 61.8 |
+| [ContextMenuContent](bits-ui-contextmenucontent.md) | 62.1 |
+| [DropdownMenuContentStatic](bits-ui-dropdownmenucontentstatic.md) | 62.1 |
+| [LinkPreviewContent](bits-ui-linkpreviewcontent.md) | 62.1 |
+| [MenuContent](bits-ui-menucontent.md) | 62.1 |
+| [MenuContentStatic](bits-ui-menucontentstatic.md) | 62.1 |
+| [SelectContent](bits-ui-selectcontent.md) | 62.1 |
+| [MenuSubContentStatic](bits-ui-menusubcontentstatic.md) | 62.2 |
+| [ContextMenuContentStatic](bits-ui-contextmenucontentstatic.md) | 62.2 |
+| [DropdownMenuContent](bits-ui-dropdownmenucontent.md) | 62.2 |
+| [PopoverContentStatic](bits-ui-popovercontentstatic.md) | 62.2 |
+| [PopoverContent](bits-ui-popovercontent.md) | 62.3 |
 
 ## How it compares
 
@@ -157,13 +155,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PopperLayerForceMount: [0.93, 0.50] radius: 8, color: #1a7f37
-    FloatingLayerContent: [0.82, 0.80]
-    PopperLayer: [0.74, 0.61]
-    PopperLayerInner: [0.70, 0.54]
+    FloatingLayerContent: [0.82, 0.78]
+    PopperLayer: [0.74, 0.60]
+    PopperLayerInner: [0.70, 0.58]
     AlertDialogContent: [0.38, 0.90]
     DialogContent: [0.36, 0.90]
     NavigationMenuContentImpl: [0.34, 0.83]
-    TooltipContent: [0.08, 0.80]
+    TooltipContent: [0.08, 0.81]
     ContextMenuContent +2 tied: [0.08, 0.85]
 ```
 

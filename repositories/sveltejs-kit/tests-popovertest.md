@@ -45,7 +45,7 @@ similar:
   - sveltejs/kit#tests/src/tests/link-preview/link-preview-force-mount-test.svelte:LinkPreviewForceMountTest
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 71a01d6349af
 ---
 
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 4 | 28%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 3 of 3 · 1 could not be checked | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -108,8 +108,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -141,13 +139,13 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Popover.Arrow](../leboncoin-spark-web/spark-ui-components-popover-arrow.md) | `bits-ui` | 76.2 |
+| [Popover.Arrow](../leboncoin-spark-web/spark-ui-components-popover-arrow.md) | `bits-ui` | 73.4 |
 | Popover.Close | `bits-ui` | _not audited_ |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.6 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 77.2 |
 | Popover.Overlay | `bits-ui` | _not audited_ |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 73.2 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 70.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 77.3 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 74.6 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 

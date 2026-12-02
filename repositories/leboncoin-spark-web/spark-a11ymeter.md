@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 59.56
+score: 56.95
 dimensions:
   accessibility: 1
   api-design: 0.5
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 0.2972
   documentation: 0.3
   i18n: 0
-  performance: 0.8449
+  performance: 0.4286
   resilience: null
   security: 1
   testing: 0
@@ -43,13 +43,13 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Pagination.tsx:A11yPagination
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 39f6dccd27f5
 ---
 
 # A11yMeter
 
-[← all components](../../README.md) · 59.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 57.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 39f6dccd27f5
 radar-beta
   title A11yMeter
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11yMeter"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.845, 0.947, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yMeter"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 5 | 30%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 4 | 84% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 30%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,7 +104,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -147,9 +146,9 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Meter | `@spark-ui/components/meter` | _not audited_ |
-| [Meter.Label](spark-ui-components-meter-label.md) | `@spark-ui/components/meter` | 75.3 |
-| [Meter.Track](spark-ui-components-meter-track.md) | `@spark-ui/components/meter` | 69.0 |
-| [Meter.Value](spark-ui-components-meter-value.md) | `@spark-ui/components/meter` | 77.7 |
+| [Meter.Label](spark-ui-components-meter-label.md) | `@spark-ui/components/meter` | 72.0 |
+| [Meter.Track](spark-ui-components-meter-track.md) | `@spark-ui/components/meter` | 65.5 |
+| [Meter.Value](spark-ui-components-meter-value.md) | `@spark-ui/components/meter` | 74.3 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -162,12 +161,12 @@ quadrantChart
     y-axis Low quality --> High quality
     A11yMeter: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yCircularMeter: [0.82, 0.50]
-    A11yProgressTracker: [0.79, 0.43]
-    A11yDropdown: [0.55, 0.26]
-    A11yCombobox: [0.26, 0.26]
-    A11yPagination: [0.22, 0.48]
-    A11yFormField: [0.17, 0.12]
-    A11yCollapsible: [0.13, 0.33]
+    A11yProgressTracker: [0.79, 0.50]
+    A11yDropdown: [0.55, 0.50]
+    A11yCombobox: [0.26, 0.50]
+    A11yPagination: [0.22, 0.50]
+    A11yFormField: [0.17, 0.10]
+    A11yCollapsible: [0.13, 0.50]
     A11yCheckbox: [0.08, 0.10]
 ```
 

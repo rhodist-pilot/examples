@@ -6,16 +6,16 @@ origin: written
 owner: Hunter Johnston
 ownerSource: manifest
 version: 2.22.0
-score: 57.99
+score: 58.07
 dimensions:
   accessibility: null
   api-design: 0.2527
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.625
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.7391
+  performance: 0.7857
   resilience: 0.3636
   security: 1
   testing: 0
@@ -45,13 +45,13 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-sub.svelte:MenuSub
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: fda75bfd21d6
 ---
 
 # Tooltip
 
-[← all components](../../README.md) · 58.0 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 58.1 · svelte · huntabyte/bits-ui
 
 **Author:** `Hunter Johnston` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -61,7 +61,7 @@ fingerprint: fda75bfd21d6
 radar-beta
   title Tooltip
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Tooltip"]{1.000, 0.253, 0.071, 0.000, 0.739, 0.938, 1.000, 0.364, 0.625, 1.000, 1.000}
+  curve c["Tooltip"]{1.000, 0.253, 0.071, 0.000, 0.786, 0.917, 1.000, 0.364, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 4 | 25%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 · 2 could not be checked | 74% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 79% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 36%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -108,8 +108,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -125,7 +123,7 @@ FloatingLayer
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [FloatingLayer](bits-ui-floatinglayer.md) | `#lib/bits/utilities/floating-layer/components/floating-layer.svelte` | 70.3 |
+| [FloatingLayer](bits-ui-floatinglayer.md) | `#lib/bits/utilities/floating-layer/components/floating-layer.svelte` | 69.7 |
 
 ## How it compares
 
@@ -135,14 +133,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Tooltip: [0.93, 0.50] radius: 8, color: #1a7f37
-    Menu: [0.82, 0.72]
-    LinkPreview: [0.78, 0.77]
-    TimeField: [0.69, 0.59]
-    ContextMenu: [0.55, 0.65]
-    MenuSub +1 tied: [0.39, 0.74]
-    AlertDialog +1 tied: [0.35, 0.80]
+    Menu: [0.82, 0.75]
+    LinkPreview: [0.78, 0.84]
+    TimeField: [0.69, 0.66]
+    ContextMenu: [0.55, 0.67]
+    MenuSub +1 tied: [0.39, 0.77]
+    AlertDialog +1 tied: [0.35, 0.77]
     TooltipProvider: [0.09, 0.90]
-    DatePicker: [0.08, 0.70]
+    DatePicker: [0.08, 0.76]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

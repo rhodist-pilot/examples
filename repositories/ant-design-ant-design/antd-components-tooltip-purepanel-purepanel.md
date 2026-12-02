@@ -41,7 +41,7 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/listbox/multi-select.tsx:Home
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: f0314657b1ad
 ---
 
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 5 | 20%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,10 +100,7 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -120,7 +117,7 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Popup](../react-component-trigger/rc-component-trigger-popup.md) | `@rc-component/tooltip` | 60.2 |
+| [Popup](../react-component-trigger/rc-component-trigger-popup.md) | `@rc-component/tooltip` | 58.3 |
 
 ## How it compares
 
@@ -130,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PurePanel: [0.93, 0.50] radius: 8, color: #1a7f37
-    Page: [0.82, 0.21]
-    Home · playground-react: [0.74, 0.13]
+    Page: [0.82, 0.26]
+    Home · playground-react: [0.74, 0.14]
     Home · playground-react: [0.73, 0.10]
-    Home · playground-react +2 tied: [0.68, 0.17]
-    Shell: [0.46, 0.13]
-    RawPurePanel: [0.37, 0.46]
-    CheckboxDemo +1 tied: [0.11, 0.20]
-    ToggleDemo: [0.08, 0.20]
+    Home · playground-react +2 tied: [0.68, 0.15]
+    Shell: [0.46, 0.14]
+    RawPurePanel: [0.37, 0.47]
+    CheckboxDemo +1 tied: [0.11, 0.27]
+    ToggleDemo: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

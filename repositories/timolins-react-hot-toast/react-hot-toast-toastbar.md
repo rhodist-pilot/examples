@@ -6,7 +6,7 @@ origin: installed
 owner: Timo Lins
 ownerSource: manifest
 version: 2.3.0
-score: 60.2
+score: 58.84
 dimensions:
   accessibility: null
   api-design: 0.6667
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.1429
   i18n: 0
-  performance: 0.894
+  performance: 0.6667
   resilience: 0
   security: 1
   testing: 0
@@ -43,13 +43,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxPortal.tsx:Combobox.Portal
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: e08666f81a0e
 ---
 
 # ToastBar
 
-[← all components](../../README.md) · 60.2 · react · timolins/react-hot-toast
+[← all components](../../README.md) · 58.8 · react · timolins/react-hot-toast
 
 **Author:** `Timo Lins` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -59,7 +59,7 @@ fingerprint: e08666f81a0e
 radar-beta
   title ToastBar
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ToastBar"]{1.000, 0.667, 0.143, 0.000, 0.894, 1.000, 1.000, 0.000, 0.000, 1.000, 1.000}
+  curve c["ToastBar"]{1.000, 0.667, 0.143, 0.000, 0.667, 1.000, 1.000, 0.000, 0.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 89% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 67% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -134,12 +133,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ToastBar: [0.93, 0.50] radius: 8, color: #1a7f37
-    Meter.Value: [0.82, 0.86]
-    CircularMeter.Value +1 tied: [0.64, 0.76]
-    InputIcon: [0.54, 0.83]
-    Combobox.Portal +2 tied: [0.13, 0.76]
-    DirectionProvider +1 tied: [0.12, 0.69]
-    MainTreeProvider: [0.10, 0.79]
+    Meter.Value: [0.82, 0.83]
+    CircularMeter.Value +1 tied: [0.64, 0.73]
+    InputIcon: [0.54, 0.80]
+    Combobox.Portal +2 tied: [0.13, 0.75]
+    DirectionProvider +1 tied: [0.12, 0.72]
+    MainTreeProvider: [0.10, 0.81]
     SizeContextProvider: [0.09, 0.90]
     IdProvider +2 tied: [0.08, 0.57]
 ```

@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.3.1
-score: 73.08
+score: 71.53
 dimensions:
   accessibility: null
   api-design: 0.8
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.9121
+  performance: 0.7143
   resilience: 0
   security: 0.8696
   testing: 0.74
@@ -44,13 +44,13 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/tooltip/tooltip.tsx:Tooltip
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 7fd52f73ea52
 ---
 
 # Avatar
 
-[← all components](../../README.md) · 73.1 · react · radix-ui/primitives
+[← all components](../../README.md) · 71.5 · react · radix-ui/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 7fd52f73ea52
 radar-beta
   title Avatar
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Avatar"]{1.000, 0.800, 0.071, 0.740, 0.912, 0.947, 1.000, 0.000, 0.750, 0.870}
+  curve c["Avatar"]{1.000, 0.800, 0.071, 0.740, 0.714, 0.917, 1.000, 0.000, 0.750, 0.870}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 4 of 5 | 91% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 71% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -106,7 +106,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -134,14 +133,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Avatar: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioGroupItem: [0.82, 0.55]
-    Accordion: [0.74, 0.44]
+    RadioGroupItem: [0.82, 0.54]
+    Accordion: [0.74, 0.43]
     MenuItemIndicator: [0.66, 0.10]
-    Menu: [0.57, 0.49]
-    Tooltip: [0.53, 0.31]
+    Menu: [0.57, 0.59]
+    Tooltip: [0.53, 0.41]
     Collapsible: [0.38, 0.51]
-    AlertDialog: [0.33, 0.45]
-    NzTreeView: [0.08, 0.60]
+    AlertDialog: [0.33, 0.48]
+    NzTreeView: [0.08, 0.59]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

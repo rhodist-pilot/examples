@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 68.96
+score: 67.1
 dimensions:
   accessibility: 0.8
   api-design: 0.7722
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.1429
   i18n: null
-  performance: 0.8462
+  performance: 0.5
   resilience: 0.75
   security: 1
   testing: 0
@@ -42,13 +42,13 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/tab-panel/tab-panel.ts:WaTabPanel
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: bc88d0b983ca
 ---
 
 # MultipleCircle
 
-[← all components](../../README.md) · 69.0 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 67.1 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -58,7 +58,7 @@ fingerprint: bc88d0b983ca
 radar-beta
   title MultipleCircle
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["MultipleCircle"]{0.800, 1.000, 0.772, 0.143, 0.000, 0.846, 1.000, 1.000, 0.750, 1.000, 0.333, 1.000}
+  curve c["MultipleCircle"]{0.800, 1.000, 0.772, 0.143, 0.000, 0.500, 1.000, 1.000, 0.750, 1.000, 0.333, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 77% |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 85% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -105,7 +105,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -136,7 +135,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Progress](naive-ui-progress.md) | 62.6 |
+| [Progress](naive-ui-progress.md) | 63.1 |
 
 ## How it compares
 
@@ -149,11 +148,11 @@ quadrantChart
     Circle: [0.82, 0.45]
     Line: [0.64, 0.42]
     NzAlertMarquee: [0.25, 0.90]
-    WaProgressRing: [0.22, 0.79]
-    WaTabPanel: [0.22, 0.85]
-    Label.RequiredIndicator: [0.20, 0.74]
-    DrawerContent: [0.19, 0.39]
-    CollapseItem: [0.08, 0.33]
+    WaProgressRing: [0.22, 0.76]
+    WaTabPanel: [0.22, 0.80]
+    Label.RequiredIndicator: [0.20, 0.71]
+    DrawerContent: [0.19, 0.45]
+    CollapseItem: [0.08, 0.38]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

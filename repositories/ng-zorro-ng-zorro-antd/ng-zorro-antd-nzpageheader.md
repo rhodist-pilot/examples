@@ -6,16 +6,16 @@ origin: written
 owner: "@CK110"
 ownerSource: codeowners
 version: 22.2.1
-score: 69.44
+score: 68.28
 dimensions:
   accessibility: 0.4737
   api-design: 0.9167
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.7864
+  performance: 0.5952
   resilience: 0.3
   security: 1
   testing: 0.5385
@@ -48,13 +48,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/collapse/collapse-panel.component.ts:NzCollapsePanel
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: e41f17a0dd50
 ---
 
 # NzPageHeader
 
-[← all components](../../README.md) · 69.4 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 68.3 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@CK110](https://github.com/CK110) · from CODEOWNERS
 
@@ -64,7 +64,7 @@ fingerprint: e41f17a0dd50
 radar-beta
   title NzPageHeader
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["NzPageHeader"]{0.474, 1.000, 0.917, 0.000, 0.538, 0.786, 0.938, 1.000, 0.300, 1.000, 1.000, 1.000}
+  curve c["NzPageHeader"]{0.474, 1.000, 0.917, 0.000, 0.538, 0.595, 0.917, 1.000, 0.300, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 92% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 79% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 30%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -114,7 +114,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -162,14 +161,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzPageHeader: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzListItemMeta: [0.82, 0.38]
-    NzSpin: [0.61, 0.76]
+    NzListItemMeta: [0.82, 0.49]
+    NzSpin: [0.61, 0.69]
     NzInputWrapper: [0.60, 0.90]
-    NzSpace: [0.39, 0.50]
-    NzCollapsePanel: [0.27, 0.56]
-    NzComment: [0.17, 0.29]
-    NzResult: [0.16, 0.50]
-    NzEmpty: [0.08, 0.60]
+    NzSpace: [0.39, 0.49]
+    NzCollapsePanel: [0.27, 0.55]
+    NzComment: [0.17, 0.30]
+    NzResult: [0.16, 0.63]
+    NzEmpty: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

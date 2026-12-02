@@ -6,16 +6,16 @@ origin: written
 owner: "@hsuanxyz"
 ownerSource: codeowners
 version: 22.2.1
-score: 73.87
+score: 72.73
 dimensions:
   accessibility: 1
   api-design: 0.8197
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0
   i18n: 1
-  performance: 0.7902
+  performance: 0.5952
   resilience: 0.1364
   security: 0.8696
   testing: 0.3385
@@ -48,13 +48,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/space/space.component.ts:NzSpace
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: a59fc7fa12dd
 ---
 
 # NzAvatar
 
-[← all components](../../README.md) · 73.9 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 72.7 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@hsuanxyz](https://github.com/hsuanxyz) · from CODEOWNERS
 
@@ -64,7 +64,7 @@ fingerprint: a59fc7fa12dd
 radar-beta
   title NzAvatar
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["NzAvatar"]{1.000, 1.000, 0.820, 0.000, 0.339, 0.790, 0.938, 1.000, 1.000, 0.136, 1.000, 1.000, 0.870}
+  curve c["NzAvatar"]{1.000, 1.000, 0.820, 0.000, 0.339, 0.595, 0.917, 1.000, 1.000, 0.136, 1.000, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -77,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 82% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 5 | 34%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 79% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 14%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -112,7 +112,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -144,13 +143,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzAvatar: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzSpin: [0.82, 0.48]
-    NzFormLabel: [0.41, 0.12]
-    NzResizeHandle: [0.41, 0.48]
-    NzBadge: [0.33, 0.40]
-    NzSpace: [0.29, 0.32]
-    NzEmpty: [0.09, 0.39]
-    ConfigProvider: [0.08, 0.45]
+    NzSpin: [0.82, 0.46]
+    NzFormLabel: [0.41, 0.13]
+    NzResizeHandle: [0.41, 0.43]
+    NzBadge: [0.33, 0.44]
+    NzSpace: [0.29, 0.26]
+    NzEmpty: [0.09, 0.45]
+    ConfigProvider: [0.08, 0.46]
     ScrollingList: [0.08, 0.90]
 ```
 

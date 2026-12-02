@@ -6,11 +6,11 @@ origin: installed
 owner: ankeet.maini@gmail.com
 ownerSource: manifest
 version: 7.2.1
-score: 56.2
+score: 55.73
 dimensions:
   accessibility: 0
   api-design: 0.4796
-  code-quality: 0.8012
+  code-quality: 0.7444
   composition: 1
   dependencies: 1
   documentation: 0.675
@@ -45,13 +45,13 @@ similar:
   - ant-design/ant-design#components/drawer/DrawerPanel.tsx:DrawerPanel
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 76f3e8b09be4
 ---
 
 # InfiniteScroll
 
-[← all components](../../README.md) · 56.2 · react · ankeetmaini/react-infinite-scroll-component
+[← all components](../../README.md) · 55.7 · react · ankeetmaini/react-infinite-scroll-component
 
 **Author:** <ankeet.maini@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -61,7 +61,7 @@ fingerprint: 76f3e8b09be4
 radar-beta
   title InfiniteScroll
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["InfiniteScroll"]{0.000, 1.000, 0.480, 0.675, 0.000, 1.000, 0.801, 1.000, 0.333, 0.444, 1.000, 1.000}
+  curve c["InfiniteScroll"]{0.000, 1.000, 0.480, 0.675, 0.000, 1.000, 0.744, 1.000, 0.333, 0.444, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 6 | 48%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 7 | 68%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 80% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 74% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 33%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 44%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -148,14 +148,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     InfiniteScroll: [0.93, 0.50] radius: 8, color: #1a7f37
-    Spin: [0.82, 0.86]
-    Carousel: [0.44, 0.81]
-    Watermark · antd: [0.33, 0.71]
-    TopAppBarLayout: [0.18, 0.81]
-    DrawerPanel: [0.15, 0.68]
-    Circle: [0.13, 0.79]
+    Spin: [0.82, 0.90]
+    Carousel: [0.44, 0.86]
+    Watermark · antd: [0.33, 0.74]
+    TopAppBarLayout: [0.18, 0.85]
+    DrawerPanel: [0.15, 0.70]
+    Circle: [0.13, 0.82]
     Carousel.Slide: [0.09, 0.90]
-    Empty: [0.08, 0.73]
+    Empty: [0.08, 0.76]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

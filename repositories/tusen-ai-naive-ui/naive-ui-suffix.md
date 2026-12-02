@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 67.66
+score: 65.7
 dimensions:
   accessibility: null
   api-design: 0.8714
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.8182
+  performance: 0.5
   resilience: 1
   security: 1
   testing: 0
@@ -42,13 +42,13 @@ similar:
   - tusen-ai/naive-ui#src/dropdown/src/DropdownOption.tsx:DropdownOption
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 508333362fd0
 ---
 
 # Suffix
 
-[← all components](../../README.md) · 67.7 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 65.7 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -58,7 +58,7 @@ fingerprint: 508333362fd0
 radar-beta
   title Suffix
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Suffix"]{1.000, 0.871, 0.000, 0.000, 0.818, 1.000, 1.000, 1.000, 1.000, 0.333, 1.000}
+  curve c["Suffix"]{1.000, 0.871, 0.000, 0.000, 0.500, 1.000, 1.000, 1.000, 1.000, 0.333, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 87% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 4 · 1 could not be checked | 82% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -105,10 +105,8 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -136,12 +134,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Suffix: [0.93, 0.50] radius: 8, color: #1a7f37
     CollapseItemContent: [0.82, 0.51]
-    Rect: [0.71, 0.46]
-    NotificationProvider: [0.64, 0.38]
-    LoadingBarProvider: [0.45, 0.36]
-    DropdownOption: [0.36, 0.23]
-    Time: [0.21, 0.54]
-    AnchorAdapter: [0.10, 0.51]
+    Rect: [0.71, 0.57]
+    NotificationProvider: [0.64, 0.50]
+    LoadingBarProvider: [0.45, 0.39]
+    DropdownOption: [0.36, 0.33]
+    Time: [0.21, 0.53]
+    AnchorAdapter: [0.10, 0.60]
     NzTabBody: [0.08, 0.90]
 ```
 

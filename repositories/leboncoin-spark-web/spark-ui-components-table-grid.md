@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 59.27
+score: 59.88
 dimensions:
   accessibility: null
   api-design: 0.6667
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 0.6354
   documentation: 0.2143
   i18n: 1
-  performance: 0.0606
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 13
 failing:
   - component-description
   - edge-case-coverage
@@ -31,8 +31,6 @@ failing:
   - input-documentation
   - null-tolerance
   - peer-dependency-correctness
-  - small-bundle
-  - small-compressed-bundle
   - small-dependency-tree
   - state-coverage
   - test-existence
@@ -46,13 +44,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/icon/Icon.tsx:Icon
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 146967c43761
 ---
 
 # Table.Grid
 
-[← all components](../../README.md) · 59.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 59.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +60,7 @@ fingerprint: 146967c43761
 radar-beta
   title Table.Grid
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Table.Grid"]{1.000, 0.667, 0.214, 0.000, 0.061, 1.000, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Table.Grid"]{1.000, 0.667, 0.214, 0.000, 0.167, 1.000, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 0 of 4 · 1 could not be checked | 6%, below threshold |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -96,8 +94,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 4 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 391725 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 51549 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -106,12 +102,19 @@ radar-beta
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 391725 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 0% | Gzipped bundle is 51549 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -136,14 +139,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Table.Grid: [0.93, 0.50] radius: 8, color: #1a7f37
-    PurePanel · antd: [0.82, 0.63]
-    Carousel.PagePicker: [0.36, 0.73]
-    AccessibleIcon: [0.25, 0.81]
-    Overlay: [0.25, 0.74]
-    Icon: [0.20, 0.86]
+    PurePanel · antd: [0.82, 0.64]
+    Carousel.PagePicker: [0.36, 0.70]
+    AccessibleIcon: [0.25, 0.86]
+    Overlay: [0.25, 0.77]
+    Icon: [0.20, 0.84]
     Carousel.Slides: [0.17, 0.90]
-    Skeleton.Node: [0.08, 0.83]
-    NzListItemMetaAvatar: [0.08, 0.65]
+    Skeleton.Node: [0.08, 0.88]
+    NzListItemMetaAvatar: [0.08, 0.68]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

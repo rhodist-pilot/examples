@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 52.75
+score: 54.96
 dimensions:
   accessibility: null
   api-design: 0.8
-  code-quality: 0.8284
+  code-quality: 0.8875
   composition: 0.375
   dependencies: 0.2972
   documentation: 0.0714
   i18n: 0
-  performance: 0.1535
+  performance: 0.4286
   resilience: 1
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 18
+findings: 14
 failing:
   - component-description
   - composed-content
@@ -30,11 +30,7 @@ failing:
   - few-runtime-dependencies
   - input-documentation
   - license-compatibility
-  - light-dependencies
-  - lint-compliance
   - simple-functions
-  - small-bundle
-  - small-compressed-bundle
   - state-coverage
   - style-overrides
   - test-existence
@@ -49,13 +45,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/open-in-stackblitz.svelte:OpenInStackblitz
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 060cdf655f38
 ---
 
 # EaseCurvePreview
 
-[← all components](../../README.md) · 52.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 55.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -65,7 +61,7 @@ fingerprint: 060cdf655f38
 radar-beta
   title EaseCurvePreview
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["EaseCurvePreview"]{1.000, 0.800, 0.071, 0.000, 0.153, 0.828, 0.297, 0.000, 1.000, 0.375, 1.000}
+  curve c["EaseCurvePreview"]{1.000, 0.800, 0.071, 0.000, 0.429, 0.887, 0.297, 0.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 0 of 4 | 15%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 8 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 30%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 89% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,18 +95,25 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: bezier, color, width, height, animationDuration, pauseDuration. |
 | License compatibility | Dependencies | 0% | Every dependency carries a license the organization allows. | Replace the dependencies carrying disallowed licenses: @gsap/react (SEE LICENSE AT https://gsap.com/standard-license), gsap (Standard 'no charge' license: https://gsap.com/standard-license.). |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 115484 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 20634 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Dependency weight | Performance | 42% | The component delivers little code from outside its own repository. | The component delivers 140.5 KB of code from outside its repository, most of it from d3-selection, d3-transition, d3-brush. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
-| Lint violations | Code Quality | 55% | The component's code meets the organization's lint rules. | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 | Complexity | Code Quality | 55% | No function in the component is too complex to follow. | The most complex function scores 19 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 115484 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 0% | Gzipped bundle is 20634 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+| Dependency weight | Performance | 42% | The component delivers 140.5 KB of code from outside its repository, most of it from d3-selection, d3-transition, d3-brush. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -126,7 +129,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -164,14 +166,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     EaseCurvePreview: [0.93, 0.50] radius: 8, color: #1a7f37
-    TabBackgroundLineDeprecated: [0.82, 0.76]
-    Clipboard +1 tied: [0.60, 0.62]
-    RawPurePanel: [0.41, 0.74]
-    OpenInStackblitz: [0.14, 0.65]
-    ProgressTrackerIndicatorView: [0.11, 0.59]
+    TabBackgroundLineDeprecated: [0.82, 0.75]
+    Clipboard +1 tied: [0.60, 0.60]
+    RawPurePanel: [0.41, 0.73]
+    OpenInStackblitz: [0.14, 0.63]
+    ProgressTrackerIndicatorView: [0.11, 0.56]
     TabApportionsSizeViewDeprecated +1 tied: [0.09, 0.90]
-    Page · repo/ssr-testing: [0.09, 0.40]
-    RatingDisplayStar: [0.08, 0.86]
+    Page · repo/ssr-testing: [0.09, 0.35]
+    RatingDisplayStar: [0.08, 0.80]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

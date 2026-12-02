@@ -6,16 +6,16 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 81.98
+score: 78.31
 dimensions:
   accessibility: null
   api-design: 1
-  code-quality: 0.8988
+  code-quality: 0.865
   composition: 1
   dependencies: 1
   documentation: 0.1905
   i18n: null
-  performance: 0.7218
+  performance: 0.1667
   resilience: 0.5
   security: 1
   testing: 0.82
@@ -43,13 +43,13 @@ similar:
   - vitejs/vite-plugin-vue#dist/index.mjs:Dist
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 6dfcc2111295
 ---
 
 # WebAwesomeFormAssociatedElement
 
-[← all components](../../README.md) · 82.0 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 78.3 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -59,7 +59,7 @@ fingerprint: 6dfcc2111295
 radar-beta
   title WebAwesomeFormAssociatedElement
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["WebAwesomeFormAssociatedElement"]{1.000, 1.000, 0.191, 0.820, 0.722, 0.899, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["WebAwesomeFormAssociatedElement"]{1.000, 1.000, 0.191, 0.820, 0.167, 0.865, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 0 of 6 | 19%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 82% |
-| Performance | 0.05 | 60% | 3 of 5 | 72% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 90% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 87% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 2 · 1 could not be checked | 100% |
@@ -107,7 +107,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -129,13 +128,13 @@ quadrantChart
     y-axis Low quality --> High quality
     WebAwesomeFormAssociatedElement: [0.93, 0.50] radius: 8, color: #1a7f37
     LoadingBar: [0.82, 0.18]
-    ComponentAnatomy: [0.53, 0.23]
-    WebAwesomeElement: [0.41, 0.48]
+    ComponentAnatomy: [0.53, 0.20]
+    WebAwesomeElement: [0.41, 0.49]
     Dist · vitejs/plugin-vue +1 tied: [0.27, 0.10]
-    Highlight: [0.13, 0.29]
-    AcmeFormElement: [0.10, 0.43]
+    Highlight: [0.13, 0.30]
+    AcmeFormElement: [0.10, 0.48]
     MenuMask: [0.09, 0.23]
-    SelectGroupHeader +1 tied: [0.08, 0.14]
+    SelectGroupHeader +1 tied: [0.08, 0.13]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

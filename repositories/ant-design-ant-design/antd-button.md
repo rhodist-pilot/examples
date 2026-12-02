@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 82.32
+score: 82.44
 dimensions:
   accessibility: 1
   api-design: 0.8889
-  code-quality: 0.6685
+  code-quality: 0.6845
   composition: 0.75
   dependencies: 1
   documentation: 0.3125
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.9077
   token-compliance: 1
   versioning: 1
-findings: 13
+findings: 12
 failing:
   - changelog
   - component-description
@@ -31,7 +31,6 @@ failing:
   - few-todos
   - input-defaults
   - input-documentation
-  - lint-compliance
   - simple-functions
   - usage-examples
   - usage-guidance
@@ -44,13 +43,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: fb9b8d0de60a
 ---
 
 # Button
 
-[← all components](../../README.md) · 82.3 · react · ant-design/ant-design
+[← all components](../../README.md) · 82.4 · react · ant-design/ant-design
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +59,7 @@ fingerprint: fb9b8d0de60a
 radar-beta
   title Button
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Button"]{1.000, 1.000, 0.889, 0.313, 0.908, 0.500, 0.668, 1.000, 1.000, 0.667, 0.750, 1.000, 0.870}
+  curve c["Button"]{1.000, 1.000, 0.889, 0.313, 0.908, 0.500, 0.684, 1.000, 1.000, 0.667, 0.750, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -73,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 89% |
 | Documentation | 0.10 | 70% | 2 of 7 | 31%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 91% |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 8 | 67%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 68%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -97,8 +96,15 @@ radar-beta
 | Input defaults | API Design | 33% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Usage examples | Documentation | 33% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 1 of 3 found. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
-| Lint violations | Code Quality | 40% | The component's code meets the organization's lint rules. | Fix the 4 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 | Deferred work | Code Quality | 60% | The component's source records little deferred work in comments. | Resolve or file issues for the 2 TODO/FIXME/HACK comment(s). Deferred work belongs in the issue tracker, not the source. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Lint violations | Code Quality | 40% | Fix the 4 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -115,10 +121,7 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -144,15 +147,15 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
+| [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) | 57.2 |
 | [NormalCancelBtn](antd-normalcancelbtn.md) | 58.5 |
 | [NormalOkBtn](antd-normalokbtn.md) | 58.5 |
-| [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) | 59.3 |
-| [ThemeEditor](../ant-design-antd-token-previewer/antd-token-previewer-themeeditor.md) | 60.8 |
-| [SenderSwitch](../ant-design-x/ant-design-x-senderswitch.md) | 61.9 |
-| [Overlay](antd-components-popconfirm-purepanel-overlay.md) | 68.0 |
-| [FloatButton](antd-floatbutton.md) | 69.5 |
+| [SenderSwitch](../ant-design-x/ant-design-x-senderswitch.md) | 60.5 |
+| [ThemeEditor](../ant-design-antd-token-previewer/antd-token-previewer-themeeditor.md) | 61.7 |
+| [Overlay](antd-components-popconfirm-purepanel-overlay.md) | 67.8 |
+| [FloatButton](antd-floatbutton.md) | 69.3 |
 | [PickerButton](antd-pickerbutton.md) | 69.7 |
-| [ActionButton](antd-actionbutton.md) | 71.8 |
+| [ActionButton](antd-actionbutton.md) | 71.7 |
 
 ## How it compares
 
@@ -162,14 +165,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Button · antd: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputGroup.ClearButton: [0.82, 0.52]
-    Combobox.ClearButton: [0.77, 0.45]
+    InputGroup.ClearButton: [0.82, 0.47]
+    Combobox.ClearButton: [0.77, 0.41]
     Button · playground-react: [0.38, 0.10]
-    NzModalClose: [0.22, 0.52]
-    CopyCodeButton: [0.21, 0.10]
-    AddButton: [0.14, 0.15]
-    IconButton: [0.12, 0.31]
-    Button · playground-vue: [0.08, 0.32]
+    NzModalClose: [0.22, 0.49]
+    CopyCodeButton: [0.21, 0.19]
+    AddButton: [0.14, 0.18]
+    IconButton: [0.12, 0.29]
+    Button · playground-vue: [0.08, 0.28]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

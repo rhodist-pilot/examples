@@ -6,16 +6,16 @@ origin: written
 owner: Hunter Johnston
 ownerSource: manifest
 version: 2.22.0
-score: 69.07
+score: 68.3
 dimensions:
   accessibility: 1
   api-design: 0.4464
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.9007
+  performance: 0.7857
   resilience: 0.625
   security: 1
   testing: 0
@@ -44,13 +44,13 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/toolbar/components/toolbar-group-item.svelte:ToolbarGroupItem
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: eee36c496590
 ---
 
 # Toggle
 
-[← all components](../../README.md) · 69.1 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 68.3 · svelte · huntabyte/bits-ui
 
 **Author:** `Hunter Johnston` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -60,7 +60,7 @@ fingerprint: eee36c496590
 radar-beta
   title Toggle
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Toggle"]{1.000, 1.000, 0.446, 0.071, 0.000, 0.901, 0.938, 1.000, 0.625, 1.000, 1.000, 1.000}
+  curve c["Toggle"]{1.000, 1.000, 0.446, 0.071, 0.000, 0.786, 0.917, 1.000, 0.625, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 6 | 45%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 90% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 79% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 63% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -106,7 +106,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -131,13 +130,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Toggle: [0.93, 0.50] radius: 8, color: #1a7f37
-    Switch: [0.82, 0.44]
-    Checkbox: [0.48, 0.23]
-    TabsTrigger +2 tied: [0.32, 0.27]
-    PaginationPage: [0.31, 0.27]
-    AccordionTrigger +3 tied: [0.29, 0.34]
-    RadioGroupItem: [0.25, 0.18]
-    AlertDialogCancel +6 tied: [0.20, 0.24]
+    Switch: [0.82, 0.58]
+    Checkbox: [0.48, 0.37]
+    TabsTrigger +2 tied: [0.32, 0.28]
+    PaginationPage: [0.31, 0.28]
+    AccordionTrigger +3 tied: [0.29, 0.36]
+    RadioGroupItem: [0.25, 0.19]
+    AlertDialogCancel +6 tied: [0.20, 0.25]
     AlertDialogAction +1 tied: [0.08, 0.10]
 ```
 

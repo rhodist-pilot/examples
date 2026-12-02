@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 83
+score: 79.95
 dimensions:
   accessibility: null
   api-design: 0.8
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 0.6354
   documentation: 0.5625
   i18n: 1
-  performance: 0.697
+  performance: 0.1667
   resilience: 1
   security: 1
   testing: 0.7
@@ -41,13 +41,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/menu/Menu.tsx:Menu
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 4c5e67f2b666
 ---
 
 # Popover
 
-[← all components](../../README.md) · 83.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 4c5e67f2b666
 radar-beta
   title Popover
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Popover"]{1.000, 0.800, 0.563, 0.700, 0.697, 1.000, 0.635, 1.000, 1.000, 0.750, 1.000, 1.000}
+  curve c["Popover"]{1.000, 0.800, 0.563, 0.700, 0.167, 1.000, 0.635, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -100,8 +100,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -118,7 +116,7 @@ PopoverProvider
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [PopoverProvider](spark-ui-components-popoverprovider.md) | `./PopoverContext` | 72.5 |
+| [PopoverProvider](spark-ui-components-popoverprovider.md) | `./PopoverContext` | 69.2 |
 | RadixPopover.Root | `radix-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -131,11 +129,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Popover · spark-ui/components: [0.93, 0.50] radius: 8, color: #1a7f37
-    Pagination: [0.82, 0.34]
-    Combobox +1 tied: [0.62, 0.24]
-    Card: [0.45, 0.55]
-    Menu · spark-ui/components: [0.40, 0.54]
-    Carousel: [0.25, 0.32]
+    Pagination: [0.82, 0.35]
+    Combobox +1 tied: [0.62, 0.27]
+    Card: [0.45, 0.54]
+    Menu · spark-ui/components: [0.40, 0.51]
+    Carousel: [0.25, 0.31]
     TableRootWrapper: [0.16, 0.18]
     Select: [0.14, 0.29]
     Toast: [0.08, 0.10]

@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.13
+score: 76
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 0.6354
   documentation: 0.5625
   i18n: 1
-  performance: 0.3626
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - edge-case-coverage
@@ -30,7 +30,6 @@ failing:
   - input-documentation
   - null-tolerance
   - peer-dependency-correctness
-  - small-bundle
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -42,13 +41,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogBody.tsx:AlertDialog.Body
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 6045a4106a7a
 ---
 
 # Combobox.Label
 
-[← all components](../../README.md) · 77.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 6045a4106a7a
 radar-beta
   title Combobox.Label
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Combobox.Label"]{1.000, 0.833, 0.563, 0.740, 0.363, 1.000, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Combobox.Label"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 1 of 4 · 1 could not be checked | 36%, below threshold |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -91,19 +90,24 @@ radar-beta
 | Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children, className, ref. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 53315 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
 | Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 53315 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -125,10 +129,10 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Home](../tailwindlabs-headlessui/playground-react-combobox-combobox-virtual-with-empty-states-460d9d65-home.md) | 49.0 |
-| [Home](../tailwindlabs-headlessui/playground-react-page-examples-combobox-combobox-with-pure-tailwind-7d0de562-home.md) | 49.4 |
-| [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-combobox-countries-home.md) | 49.4 |
-| [Home](../tailwindlabs-headlessui/playground-react-react-page-examples-combobox-combobox-open-on-focus-1c87aa2d-home.md) | 49.4 |
+| [Home](../tailwindlabs-headlessui/playground-react-combobox-combobox-virtual-with-empty-states-460d9d65-home.md) | 44.5 |
+| [Home](../tailwindlabs-headlessui/playground-react-page-examples-combobox-combobox-with-pure-tailwind-7d0de562-home.md) | 45.7 |
+| [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-combobox-countries-home.md) | 45.7 |
+| [Home](../tailwindlabs-headlessui/playground-react-react-page-examples-combobox-combobox-open-on-focus-1c87aa2d-home.md) | 45.7 |
 
 ## Measures the same as
 
@@ -147,12 +151,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Combobox.Label +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     Combobox.Empty: [0.82, 0.50]
-    Drawer.Body: [0.63, 0.55]
-    Dropdown.Divider: [0.43, 0.48]
-    AlertDialog.Body +1 tied: [0.42, 0.67]
-    FileUpload.PreviewImage: [0.21, 0.75]
-    SegmentedGauge.Track: [0.15, 0.58]
-    Select.Trigger: [0.13, 0.52]
+    Drawer.Body: [0.63, 0.43]
+    Dropdown.Divider: [0.43, 0.36]
+    AlertDialog.Body +1 tied: [0.42, 0.53]
+    FileUpload.PreviewImage: [0.21, 0.64]
+    SegmentedGauge.Track: [0.15, 0.45]
+    Select.Trigger: [0.13, 0.43]
     Combobox.Trigger: [0.08, 0.10]
 ```
 

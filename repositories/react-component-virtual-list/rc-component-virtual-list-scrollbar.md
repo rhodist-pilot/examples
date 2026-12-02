@@ -6,16 +6,16 @@ origin: installed
 owner: smith3816@gmail.com
 ownerSource: manifest
 version: 1.6.0
-score: 58.11
+score: 56.48
 dimensions:
   accessibility: null
   api-design: 0.54
-  code-quality: 0.8047
+  code-quality: 0.8
   composition: 0.75
   dependencies: 1
   documentation: 0.2143
   i18n: null
-  performance: 0.8421
+  performance: 0.5952
   resilience: 0.0769
   security: 1
   testing: 0
@@ -42,13 +42,13 @@ similar:
   - react-component/listy#es/GroupHeader.js:GroupHeaderWithRef
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: d3f210883ab7
 ---
 
 # ScrollBar
 
-[← all components](../../README.md) · 58.1 · react · react-component/virtual-list
+[← all components](../../README.md) · 56.5 · react · react-component/virtual-list
 
 **Author:** <smith3816@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -58,7 +58,7 @@ fingerprint: d3f210883ab7
 radar-beta
   title ScrollBar
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ScrollBar"]{1.000, 0.540, 0.214, 0.000, 0.842, 0.805, 1.000, 0.077, 0.750, 1.000}
+  curve c["ScrollBar"]{1.000, 0.540, 0.214, 0.000, 0.595, 0.800, 1.000, 0.077, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 54%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 84% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 80% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 80% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 8%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -116,7 +116,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -148,13 +147,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ScrollBar: [0.93, 0.50] radius: 8, color: #1a7f37
-    RawListWithRef: [0.82, 0.84]
-    FixedHolder: [0.37, 0.59]
-    StickyScrollBar: [0.35, 0.16]
-    VirtualListWithRef: [0.29, 0.42]
-    GroupHeaderWithRef: [0.22, 0.80]
-    ForwardBubbleList: [0.13, 0.74]
-    PtgCircle: [0.13, 0.84]
+    RawListWithRef: [0.82, 0.79]
+    FixedHolder: [0.37, 0.69]
+    StickyScrollBar: [0.35, 0.22]
+    VirtualListWithRef: [0.29, 0.40]
+    GroupHeaderWithRef: [0.22, 0.72]
+    ForwardBubbleList: [0.13, 0.75]
+    PtgCircle: [0.13, 0.81]
     Handles: [0.08, 0.90]
 ```
 

@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.1.0
-score: 84.82
+score: 84.54
 dimensions:
   accessibility: 0.9464
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.7292
   i18n: 0.7143
-  performance: 0.8333
+  performance: 0.7778
   resilience: 1
   security: 1
   testing: 0.5692
@@ -40,13 +40,13 @@ similar:
   - acme/storefront#src/components/PromoBanner.vue:PromoBanner
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: e829d7a465ff
 ---
 
 # Toast
 
-[← all components](../../README.md) · 84.8 · vue · acme/design-system
+[← all components](../../README.md) · 84.5 · vue · acme/design-system
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: e829d7a465ff
 radar-beta
   title Toast
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Toast"]{0.946, 0.661, 1.000, 0.729, 0.569, 0.833, 1.000, 1.000, 0.714, 1.000, 1.000, 1.000}
+  curve c["Toast"]{0.946, 0.661, 1.000, 0.729, 0.569, 0.778, 1.000, 1.000, 0.714, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 5 | 100% |
 | Documentation | 0.10 | 70% | 5 of 7 | 73% |
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
-| Performance | 0.05 | 60% | 3 of 4 · 2 could not be checked | 83% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 3 | 78% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 2 | 71% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -98,7 +98,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 

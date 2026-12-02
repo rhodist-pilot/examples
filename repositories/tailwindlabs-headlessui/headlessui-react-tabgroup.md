@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.2.10
-score: 72.81
+score: 72.39
 dimensions:
   accessibility: null
   api-design: 0.6667
-  code-quality: 0.8319
+  code-quality: 0.7931
   composition: 0.75
   dependencies: 1
   documentation: 0.0714
   i18n: 0
-  performance: 0.8633
+  performance: 0.8572
   resilience: 1
   security: 1
   testing: 0.8
@@ -43,13 +43,13 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/listbox/listbox.tsx:ListboxOptions
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 5145993fa3a5
 ---
 
 # TabGroup
 
-[← all components](../../README.md) · 72.8 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 72.4 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 5145993fa3a5
 radar-beta
   title TabGroup
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["TabGroup"]{1.000, 0.667, 0.071, 0.800, 0.863, 0.832, 1.000, 0.000, 1.000, 0.750, 1.000}
+  curve c["TabGroup"]{1.000, 0.667, 0.071, 0.800, 0.857, 0.793, 1.000, 0.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 5 of 5 | 86% |
-| Code Quality | 0.08 | 70% | 6 of 8 | 83% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 4 of 6 | 79% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -115,7 +115,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -133,8 +132,8 @@ StableCollection
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [FocusSentinel](headlessui-react-focussentinel.md) | `../../internal/focus-sentinel` | 63.5 |
-| [StableCollection](headlessui-react-stablecollection.md) | `../../utils/stable-collection` | 70.9 |
+| [FocusSentinel](headlessui-react-focussentinel.md) | `../../internal/focus-sentinel` | 62.8 |
+| [StableCollection](headlessui-react-stablecollection.md) | `../../utils/stable-collection` | 70.6 |
 | TabsActionsContext.Provider | — | _not audited_ |
 | TabsDataContext.Provider | — | _not audited_ |
 
@@ -148,14 +147,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TabGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    PopoverPanel: [0.82, 0.24]
-    ListboxSelectedOption: [0.51, 0.24]
+    PopoverPanel: [0.82, 0.37]
+    ListboxSelectedOption: [0.51, 0.36]
     MenuSubContent: [0.47, 0.10]
-    RadioGroupItemTrigger: [0.40, 0.59]
-    ListboxOptions: [0.33, 0.50]
-    Field: [0.16, 0.68]
-    MenuItem: [0.16, 0.50]
-    MenuItems: [0.08, 0.50]
+    RadioGroupItemTrigger: [0.40, 0.53]
+    ListboxOptions: [0.33, 0.59]
+    Field: [0.16, 0.66]
+    MenuItem: [0.16, 0.59]
+    MenuItems: [0.08, 0.59]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

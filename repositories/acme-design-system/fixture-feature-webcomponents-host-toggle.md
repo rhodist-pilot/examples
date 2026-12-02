@@ -36,7 +36,7 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/toggles/SwitchConfigurator.kt:ConfiguredSwitch
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: bbe37f950d86
 ---
 
@@ -65,9 +65,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 5 | 100% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 6 of 6 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -119,9 +119,9 @@ quadrantChart
     y-axis Low quality --> High quality
     Toggle · fixture/feature-webcomponents-host: [0.93, 0.50] radius: 8, color: #1a7f37
     Toggle · fixture/feature-angular-host: [0.82, 0.51]
-    SwitchTrigger: [0.56, 0.25]
-    CheckboxTrigger: [0.13, 0.26]
-    RadioTrigger: [0.12, 0.27]
+    SwitchTrigger: [0.56, 0.24]
+    CheckboxTrigger: [0.13, 0.25]
+    RadioTrigger: [0.12, 0.26]
     ConfiguredSwitch: [0.09, 0.28]
     Switch: [0.09, 0.10]
     CloseIconButton: [0.08, 0.35]

@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 57.19
+score: 57.54
 dimensions:
   accessibility: null
   api-design: 0.5
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.9111
+  performance: 1
   resilience: null
   security: 1
   testing: 0
@@ -43,13 +43,13 @@ similar:
   - sveltejs/kit#tests/src/tests/accordion/accordion-nested-test.svelte:AccordionNestedTest
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: aa93f5888ae2
 ---
 
 # CommandDemo
 
-[← all components](../../README.md) · 57.2 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 57.5 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: aa93f5888ae2
 radar-beta
   title CommandDemo
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["CommandDemo"]{1.000, 0.500, 0.000, 0.000, 0.911, 0.938, 1.000, 0.000, 0.375, 1.000}
+  curve c["CommandDemo"]{1.000, 0.500, 0.000, 0.000, 1.000, 0.917, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 · 2 could not be checked | 91% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,12 +99,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 6 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
 
 ## What it renders
 
@@ -153,8 +147,8 @@ Command.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [CalendarBlank](../haruaki07-phosphor-svelte/c/phosphor-svelte-calendarblank.md) | `phosphor-svelte/lib/CalendarBlank` | 58.8 |
-| [CodeBlock](../haruaki07-phosphor-svelte/c/phosphor-svelte-codeblock.md) | `phosphor-svelte/lib/CodeBlock` | 58.8 |
+| [CalendarBlank](../haruaki07-phosphor-svelte/c/phosphor-svelte-calendarblank.md) | `phosphor-svelte/lib/CalendarBlank` | 57.5 |
+| [CodeBlock](../haruaki07-phosphor-svelte/c/phosphor-svelte-codeblock.md) | `phosphor-svelte/lib/CodeBlock` | 57.5 |
 | Command.Empty | `bits-ui` | _not audited_ |
 | Command.Group | `bits-ui` | _not audited_ |
 | Command.GroupHeading | `bits-ui` | _not audited_ |
@@ -165,10 +159,10 @@ Command.Root
 | Command.Root | `bits-ui` | _not audited_ |
 | Command.Separator | `bits-ui` | _not audited_ |
 | Command.Viewport | `bits-ui` | _not audited_ |
-| [Palette](../haruaki07-phosphor-svelte/p/phosphor-svelte-palette.md) | `phosphor-svelte/lib/Palette` | 58.8 |
+| [Palette](../haruaki07-phosphor-svelte/p/phosphor-svelte-palette.md) | `phosphor-svelte/lib/Palette` | 57.5 |
 | RadioButton | `phosphor-svelte/lib/RadioButton` | _not audited_ |
-| [Sticker](../haruaki07-phosphor-svelte/s/phosphor-svelte-sticker.md) | `phosphor-svelte/lib/Sticker` | 58.8 |
-| [Textbox](../haruaki07-phosphor-svelte/t/phosphor-svelte-textbox.md) | `phosphor-svelte/lib/Textbox` | 58.8 |
+| [Sticker](../haruaki07-phosphor-svelte/s/phosphor-svelte-sticker.md) | `phosphor-svelte/lib/Sticker` | 57.5 |
+| [Textbox](../haruaki07-phosphor-svelte/t/phosphor-svelte-textbox.md) | `phosphor-svelte/lib/Textbox` | 57.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 

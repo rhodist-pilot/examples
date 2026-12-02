@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.5.1
-score: 68.39
+score: 66.75
 dimensions:
   accessibility: 1
   api-design: 0.8
-  code-quality: 0.9902
+  code-quality: 0.9845
   composition: 0.6
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.8681
+  performance: 0.5715
   resilience: 0
   security: 1
   testing: 0.8615
@@ -44,13 +44,13 @@ similar:
   - radix-ui/primitives#packages/react/checkbox/src/checkbox.tsx:CheckboxTrigger
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 257a1d79d650
 ---
 
 # RadioTrigger
 
-[← all components](../../README.md) · 68.4 · react · radix-ui/primitives
+[← all components](../../README.md) · 66.8 · react · radix-ui/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 257a1d79d650
 radar-beta
   title RadioTrigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["RadioTrigger"]{1.000, 0.274, 0.800, 0.071, 0.862, 0.868, 0.990, 1.000, 0.000, 0.600, 1.000}
+  curve c["RadioTrigger"]{1.000, 0.274, 0.800, 0.071, 0.862, 0.572, 0.985, 1.000, 0.000, 0.600, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 86% |
-| Performance | 0.05 | 60% | 4 of 5 | 87% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 99% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 57%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 98% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -106,7 +106,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -135,7 +134,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [RadioGroupItemTrigger](radix-ui-react-radio-group-radiogroupitemtrigger.md) | 75.2 |
+| [RadioGroupItemTrigger](radix-ui-react-radio-group-radiogroupitemtrigger.md) | 73.3 |
 
 ## How it compares
 
@@ -145,13 +144,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RadioTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    SwitchTrigger: [0.82, 0.42]
+    SwitchTrigger: [0.82, 0.44]
     CheckboxBubbleInput +2 tied: [0.63, 0.35]
-    CheckboxTrigger: [0.60, 0.46]
-    MenuItem: [0.26, 0.34]
-    OneTimePasswordFieldHiddenInput: [0.21, 0.50]
-    CollapsibleTrigger: [0.13, 0.69]
-    FormControl: [0.09, 0.56]
+    CheckboxTrigger: [0.60, 0.47]
+    MenuItem: [0.26, 0.28]
+    OneTimePasswordFieldHiddenInput: [0.21, 0.46]
+    CollapsibleTrigger: [0.13, 0.72]
+    FormControl: [0.09, 0.59]
     LinkButton · repo/ssr-testing +1 tied: [0.08, 0.10]
 ```
 

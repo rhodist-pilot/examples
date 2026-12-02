@@ -6,22 +6,22 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 73.69
+score: 71.55
 dimensions:
   accessibility: 0.6667
   api-design: 0.8188
-  code-quality: 0.7256
+  code-quality: 0.6342
   composition: 1
   dependencies: 1
   documentation: 0.5
   i18n: null
-  performance: 0.419
+  performance: 0.1667
   resilience: 0.5
   security: 1
   testing: 0.44
   token-compliance: 1
   versioning: 1
-findings: 17
+findings: 15
 failing:
   - accessibility-tests
   - changelog
@@ -30,11 +30,9 @@ failing:
   - few-inputs
   - few-runtime-dependencies
   - import-hygiene
-  - light-dependencies
   - loading-state-handling
   - semantic-elements
   - simple-functions
-  - small-bundle
   - state-coverage
   - tree-shakability
   - usage-examples
@@ -48,13 +46,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/layout/sider.component.ts:NzSider
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 1f12e28b5e8e
 ---
 
 # WaPopup
 
-[← all components](../../README.md) · 73.7 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 71.5 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -64,7 +62,7 @@ fingerprint: 1f12e28b5e8e
 radar-beta
   title WaPopup
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["WaPopup"]{0.667, 1.000, 0.819, 0.500, 0.440, 0.419, 0.726, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["WaPopup"]{0.667, 1.000, 0.819, 0.500, 0.440, 0.167, 0.634, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 82% |
 | Documentation | 0.10 | 70% | 2 of 6 | 50%, below threshold |
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
-| Performance | 0.05 | 60% | 1 of 5 | 42%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 7 | 73% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -105,16 +103,22 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Bundle size | Performance | 29% | The component's built code stays within the organization's budget for its category. | Raw bundle is 37217 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Dependency weight | Performance | 56% | The component delivers little code from outside its own repository. | The component delivers 77.6 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 29% | Raw bundle is 37217 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Dependency weight | Performance | 56% | The component delivers 77.6 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -146,14 +150,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaPopup: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzRibbon: [0.82, 0.61]
-    NzFormLabel: [0.76, 0.21]
-    NzFormControl: [0.60, 0.31]
-    WaStep: [0.49, 0.77]
-    NzSider: [0.31, 0.28]
-    WaAccordionItem: [0.25, 0.48]
-    WaTimelineItem: [0.21, 0.79]
-    NzStep: [0.08, 0.10]
+    NzRibbon: [0.82, 0.65]
+    NzFormLabel: [0.76, 0.28]
+    NzFormControl: [0.60, 0.39]
+    WaStep: [0.49, 0.90]
+    NzSider: [0.31, 0.32]
+    WaAccordionItem: [0.25, 0.55]
+    WaTimelineItem: [0.21, 0.80]
+    NzStep: [0.08, 0.11]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

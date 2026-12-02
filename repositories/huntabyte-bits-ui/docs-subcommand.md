@@ -43,7 +43,7 @@ similar:
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-tooltip-test.svelte:ContextMenuTooltipTest
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 7d0ead784221
 ---
 
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 · 2 could not be checked | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,12 +99,6 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 4 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
 
 ## What it renders
 
@@ -147,10 +141,10 @@ Popover.Root
 | Command.List | `bits-ui` | _not audited_ |
 | Command.Root | `bits-ui` | _not audited_ |
 | FinderIcon | `./icons/index.js` | _not audited_ |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.6 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 73.2 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 77.2 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 70.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 77.3 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 74.6 |
 | StarIcon | `./icons/index.js` | _not audited_ |
 | [SubItem](docs-subitem.md) | `./sub-item.svelte` | 59.4 |
 | WindowIcon | `./icons/index.js` | _not audited_ |
@@ -163,7 +157,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [RaycastCommand](docs-raycastcommand.md) | 61.8 |
+| [RaycastCommand](docs-raycastcommand.md) | 62.9 |
 
 ## How it compares
 

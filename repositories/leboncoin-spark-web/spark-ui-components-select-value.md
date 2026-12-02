@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 74.97
+score: 72.35
 dimensions:
   accessibility: 0.6667
   api-design: 0.8333
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 0.6354
   documentation: 0.625
   i18n: 0
-  performance: 0.6747
+  performance: 0.1667
   resilience: 0.25
   security: 1
   testing: 0.7
@@ -43,13 +43,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/select/SelectTrigger.tsx:Select.Trigger
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 7cdc6681c040
 ---
 
 # Select.Value
 
-[← all components](../../README.md) · 75.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 72.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 7cdc6681c040
 radar-beta
   title Select.Value
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Select.Value"]{0.667, 1.000, 0.833, 0.625, 0.700, 0.675, 1.000, 0.635, 0.000, 0.250, 1.000, 1.000, 1.000}
+  curve c["Select.Value"]{0.667, 1.000, 0.833, 0.625, 0.700, 0.167, 1.000, 0.635, 0.000, 0.250, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 5 of 7 | 63%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 67% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -102,8 +102,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -125,14 +123,14 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SelectDemoCustomValue](../huntabyte-bits-ui/docs-selectdemocustomvalue.md) | 53.9 |
-| [SelectDemo](../huntabyte-bits-ui/docs-selectdemo.md) | 53.9 |
-| [SelectDemoAutoScrollDelay](../huntabyte-bits-ui/docs-selectdemoautoscrolldelay.md) | 53.9 |
-| [SelectDemoMultiple](../huntabyte-bits-ui/docs-selectdemomultiple.md) | 53.9 |
-| [SelectDemoTransition](../huntabyte-bits-ui/docs-selectdemotransition.md) | 53.9 |
-| [SelectDemoCustom](../huntabyte-bits-ui/docs-selectdemocustom.md) | 54.4 |
-| [A11ySelect](spark-a11yselect.md) | 54.5 |
-| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-select-page-page.md) | 57.6 |
+| [A11ySelect](spark-a11yselect.md) | 52.9 |
+| [SelectDemo](../huntabyte-bits-ui/docs-selectdemo.md) | 54.1 |
+| [SelectDemoAutoScrollDelay](../huntabyte-bits-ui/docs-selectdemoautoscrolldelay.md) | 54.1 |
+| [SelectDemoCustomValue](../huntabyte-bits-ui/docs-selectdemocustomvalue.md) | 54.1 |
+| [SelectDemoMultiple](../huntabyte-bits-ui/docs-selectdemomultiple.md) | 54.1 |
+| [SelectDemoTransition](../huntabyte-bits-ui/docs-selectdemotransition.md) | 54.1 |
+| [SelectDemoCustom](../huntabyte-bits-ui/docs-selectdemocustom.md) | 54.6 |
+| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-select-page-page.md) | 57.5 |
 | [SelectValueChildrenMultiTest](../sveltejs-kit/tests-selectvaluechildrenmultitest.md) | 70.7 |
 | [SelectValueChildTest](../sveltejs-kit/tests-selectvaluechildtest.md) | 70.7 |
 | [SelectValueLabelPersistSingleTest](../sveltejs-kit/tests-selectvaluelabelpersistsingletest.md) | 71.7 |
@@ -146,14 +144,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Select.Value: [0.93, 0.50] radius: 8, color: #1a7f37
-    Dropdown.Value: [0.82, 0.57]
-    Combobox.ItemIndicator +1 tied: [0.61, 0.24]
-    Combobox.ItemText: [0.27, 0.82]
-    Select.Trigger: [0.25, 0.87]
-    Breadcrumb.Separator: [0.22, 0.90]
-    Combobox.Empty: [0.13, 0.82]
-    Dropdown.ItemText: [0.09, 0.55]
-    Combobox.Label +1 tied: [0.08, 0.78]
+    Dropdown.Value: [0.82, 0.71]
+    Combobox.ItemIndicator +1 tied: [0.61, 0.44]
+    Combobox.ItemText: [0.27, 0.90]
+    Select.Trigger: [0.25, 0.76]
+    Breadcrumb.Separator: [0.22, 0.76]
+    Combobox.Empty: [0.13, 0.90]
+    Dropdown.ItemText: [0.09, 0.70]
+    Combobox.Label +1 tied: [0.08, 0.87]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

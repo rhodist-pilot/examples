@@ -42,7 +42,7 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/label-demo.svelte:LabelDemo
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: fcebbc964e9d
 ---
 
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 4 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -137,9 +137,9 @@ quadrantChart
     TooltipDemoCustomAnchor: [0.76, 0.47]
     BitsConfigDirInheritTest: [0.71, 0.90]
     CheckboxDemo +1 tied: [0.63, 0.47]
-    DateTimePicker: [0.61, 0.72]
+    DateTimePicker: [0.61, 0.74]
     SwitchDemo: [0.52, 0.50]
-    Page · repo/ssr-testing: [0.18, 0.49]
+    Page · repo/ssr-testing: [0.18, 0.47]
     RadioGroupDemo +2 tied: [0.08, 0.50]
 ```
 

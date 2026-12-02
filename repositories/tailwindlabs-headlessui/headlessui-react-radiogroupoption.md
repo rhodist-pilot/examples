@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.2.10
-score: 75.94
+score: 77.08
 dimensions:
   accessibility: null
   api-design: 0.6
-  code-quality: 0.8157
+  code-quality: 0.7675
   composition: 0.75
   dependencies: 1
   documentation: 0.0714
   i18n: 1
-  performance: 0.5884
+  performance: 0.8572
   resilience: 1
   security: 1
   testing: 0.78
   token-compliance: 1
   versioning: null
-findings: 13
+findings: 12
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - few-todos
   - input-documentation
   - simple-functions
-  - small-bundle
   - small-files
   - state-coverage
   - typed-inputs
@@ -44,13 +43,13 @@ similar:
   - radix-ui/primitives#packages/react/one-time-password-field/src/one-time-password-field.tsx:OneTimePasswordFieldInput
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 2cb2f8e9aa1b
 ---
 
 # RadioGroupOption
 
-[← all components](../../README.md) · 75.9 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 77.1 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +59,7 @@ fingerprint: 2cb2f8e9aa1b
 radar-beta
   title RadioGroupOption
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["RadioGroupOption"]{1.000, 0.600, 0.071, 0.780, 0.588, 0.816, 1.000, 1.000, 1.000, 0.750, 1.000}
+  curve c["RadioGroupOption"]{1.000, 0.600, 0.071, 0.780, 0.857, 0.767, 1.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
-| Performance | 0.05 | 60% | 4 of 5 | 59%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 8 | 82% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 3 of 6 | 77% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -93,7 +92,6 @@ radar-beta
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id, value, disabled, autoFocus. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 49708 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: id, value, disabled, autoFocus. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -103,6 +101,14 @@ radar-beta
 | Complexity | Code Quality | 45% | No function in the component is too complex to follow. | The most complex function scores 21 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Deferred work | Code Quality | 60% | The component's source records little deferred work in comments. | Resolve or file issues for the 2 TODO/FIXME/HACK comment(s). Deferred work belongs in the issue tracker, not the source. |
 | File size | Code Quality | 63% | The component is small enough to read in one sitting. | The component is 522 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 49708 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## What the linter found
 
@@ -117,7 +123,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -141,14 +146,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RadioGroupOption: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuItem: [0.82, 0.41]
-    ListboxOptions: [0.80, 0.41]
-    MenuItems: [0.64, 0.41]
-    Fieldset: [0.63, 0.56]
-    OneTimePasswordFieldInput: [0.22, 0.23]
-    ToolbarToggleItem: [0.16, 0.43]
+    MenuItem: [0.82, 0.46]
+    ListboxOptions: [0.80, 0.46]
+    MenuItems: [0.64, 0.46]
+    Fieldset: [0.63, 0.51]
+    OneTimePasswordFieldInput: [0.22, 0.18]
+    ToolbarToggleItem: [0.16, 0.39]
     HoverCardContent +1 tied: [0.13, 0.10]
-    DialogPanel: [0.08, 0.46]
+    DialogPanel: [0.08, 0.48]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

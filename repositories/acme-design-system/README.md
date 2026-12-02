@@ -1,6 +1,6 @@
 # acme/design-system
 
-[← all repositories](../../README.md) · 54 components · average score 79.6 · 54 with at least one finding
+[← all repositories](../../README.md) · 54 components · average score 79.5 · 54 with at least one finding
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
@@ -22,10 +22,10 @@
 | [Menu](fixture-feature-barrel-compound-menu.md) | `@fixture/feature-barrel-compound` | 71.5 | 9 |
 | [Field](fixture-feature-react-composition-field.md) | `@fixture/feature-react-composition` | 72.5 | 7 |
 | [Dialog](fixture-feature-react-composition-dialog.md) | `@fixture/feature-react-composition` | 73.5 | 9 |
-| [AcmeElement](fixture-feature-lit-base-class-acmeelement.md) | `@fixture/feature-lit-base-class` | 74.9 | 6 |
+| [AcmeElement](fixture-feature-lit-base-class-acmeelement.md) | `@fixture/feature-lit-base-class` | 74.7 | 6 |
 | [Tag](fixture-feature-unshipped-demo-tag.md) | `@fixture/feature-unshipped-demo` | 76.5 | 6 |
 | [BadgeGroup](fixture-feature-react-wrapper-badgegroup.md) | `@fixture/feature-react-wrapper` | 76.9 | 10 |
-| [AcmeFormElement](fixture-feature-lit-base-class-acmeformelement.md) | `@fixture/feature-lit-base-class` | 77.4 | 6 |
+| [AcmeFormElement](fixture-feature-lit-base-class-acmeformelement.md) | `@fixture/feature-lit-base-class` | 77.2 | 6 |
 | [Toast](fixture-feature-markdown-outliers-toast.md) | `@fixture/feature-markdown-outliers` | 77.5 | 10 |
 | [Dialog](acme-react-dialog.md) | `@acme/react` | 78.0 | 13 |
 | [Chip](fixture-feature-npm-peers-chip.md) | `@fixture/feature-npm-peers` | 78.9 | 6 |
@@ -34,12 +34,12 @@
 | [ChipGroup](fixture-feature-vue-indirection-chipgroup.md) | `@fixture/feature-vue-indirection` | 83.5 | 7 |
 | [Banner](fixture-feature-markdown-outliers-banner.md) | `@fixture/feature-markdown-outliers` | 83.6 | 8 |
 | [TextField](acme-react-textfield.md) | `@acme/react` | 83.9 | 13 |
-| [Toast](fixture-feature-vue-imported-props-toast.md) | `@fixture/feature-vue-imported-props` | 84.8 | 9 |
+| [Toast](fixture-feature-vue-imported-props-toast.md) | `@fixture/feature-vue-imported-props` | 84.5 | 9 |
 | [Button](acmebuttonuikit-button.md) | `AcmeButtonUIKit` | 85.3 | 8 |
 | [Badge](fixture-feature-react-wrapper-badge.md) | `@fixture/feature-react-wrapper` | 85.8 | 5 |
-| [AlertList](fixture-feature-vue-jsx-alertlist.md) | `@fixture/feature-vue-jsx` | 86.0 | 6 |
+| [AlertList](fixture-feature-vue-jsx-alertlist.md) | `@fixture/feature-vue-jsx` | 86.3 | 6 |
 | [Alert](fixture-feature-vue-jsx-alert.md) | `@fixture/feature-vue-jsx` | 87.1 | 6 |
-| [Field](fixture-feature-lit-base-class-field.md) | `@fixture/feature-lit-base-class` | 88.1 | 8 |
+| [Field](fixture-feature-lit-base-class-field.md) | `@fixture/feature-lit-base-class` | 87.9 | 8 |
 | [Callout](fixture-feature-vue-scss-callout.md) | `@fixture/feature-vue-scss` | 88.2 | 5 |
 | [Chip](fixture-feature-vue-indirection-chip.md) | `@fixture/feature-vue-indirection` | 88.2 | 5 |
 | [Tabs](fixture-feature-vue-compound-tabs.md) | `@fixture/feature-vue-compound` | 89.0 | 5 |
@@ -51,7 +51,7 @@
 | [Button](acme-button-button.md) | `acme-button` | 93.6 | 4 |
 | [Toggle](fixture-feature-webcomponents-host-toggle.md) | `@fixture/feature-webcomponents-host` | 93.6 | 5 |
 | [Toggle](fixture-feature-angular-host-toggle.md) | `@fixture/feature-angular-host` | 94.6 | 5 |
-| [Button](fixture-calibration-lit-button.md) | `@fixture/calibration-lit` | 95.3 | 4 |
+| [Button](fixture-calibration-lit-button.md) | `@fixture/calibration-lit` | 95.1 | 4 |
 | [Button](fixture-calibration-react-button.md) | `@fixture/calibration-react` | 95.6 | 3 |
 | [Button](fixture-calibration-angular-button.md) | `@fixture/calibration-angular` | 95.8 | 3 |
 | [Button](fixture-calibration-webcomponents-button.md) | `@fixture/calibration-webcomponents` | 95.8 | 3 |

@@ -6,16 +6,16 @@ origin: written
 owner: "@vthinkxie"
 ownerSource: codeowners
 version: 22.2.1
-score: 65.75
+score: 64.12
 dimensions:
   accessibility: 0.3333
   api-design: 0.6333
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.8754
+  performance: 0.5952
   resilience: 0.4167
   security: 1
   testing: 0.5692
@@ -47,13 +47,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/form/form-label.component.ts:NzFormLabel
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 27ad7865615d
 ---
 
 # NzMenuItem
 
-[← all components](../../README.md) · 65.8 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 64.1 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@vthinkxie](https://github.com/vthinkxie) · from CODEOWNERS
 
@@ -63,7 +63,7 @@ fingerprint: 27ad7865615d
 radar-beta
   title NzMenuItem
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["NzMenuItem"]{0.333, 1.000, 0.633, 0.000, 0.569, 0.875, 0.938, 1.000, 0.417, 1.000, 1.000, 1.000}
+  curve c["NzMenuItem"]{0.333, 1.000, 0.633, 0.000, 0.569, 0.595, 0.917, 1.000, 0.417, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,9 +76,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 63%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 88% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 42%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -112,7 +112,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -142,13 +141,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzMenuItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzUploadBtn: [0.82, 0.45]
-    NzRadioGroup: [0.42, 0.65]
+    NzUploadBtn: [0.82, 0.46]
+    NzRadioGroup: [0.42, 0.67]
     NzListItemExtra: [0.39, 0.64]
     NzAlertMarquee: [0.23, 0.90]
-    NzFormLabel: [0.19, 0.47]
-    NzCheckboxGroup: [0.12, 0.74]
-    InfiniteScroll: [0.10, 0.46]
+    NzFormLabel: [0.19, 0.53]
+    NzCheckboxGroup: [0.12, 0.78]
+    InfiniteScroll: [0.10, 0.47]
     NzSpin: [0.08, 0.66]
 ```
 

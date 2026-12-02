@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 77.28
+score: 75.49
 dimensions:
   accessibility: null
   api-design: 0.6667
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.1429
   i18n: 1
-  performance: 0.8123
+  performance: 0.5
   resilience: 0
   security: 1
   testing: 0.84
@@ -41,13 +41,13 @@ similar:
   - ant-design/ant-design#components/notification/PurePanel.tsx:PurePanel
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: a532b8d71ef4
 ---
 
 # Card.Meta
 
-[← all components](../../README.md) · 77.3 · react · ant-design/ant-design
+[← all components](../../README.md) · 75.5 · react · ant-design/ant-design
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: a532b8d71ef4
 radar-beta
   title Card.Meta
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Card.Meta"]{1.000, 0.667, 0.143, 0.840, 0.812, 1.000, 1.000, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Card.Meta"]{1.000, 0.667, 0.143, 0.840, 0.500, 1.000, 1.000, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 84% |
-| Performance | 0.05 | 60% | 4 of 5 | 81% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -124,14 +123,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Card.Meta: [0.93, 0.50] radius: 8, color: #1a7f37
-    Empty: [0.82, 0.27]
-    Overlay: [0.77, 0.31]
-    Result: [0.47, 0.36]
+    Empty: [0.82, 0.31]
+    Overlay: [0.77, 0.36]
+    Result: [0.47, 0.40]
     PurePanel · antd: [0.41, 0.10]
-    PurePanel · antd: [0.36, 0.30]
-    Badge.Ribbon: [0.22, 0.36]
-    Carousel.Slides: [0.08, 0.66]
-    Avatar.Placeholder: [0.08, 0.53]
+    PurePanel · antd: [0.36, 0.33]
+    Badge.Ribbon: [0.22, 0.42]
+    Carousel.Slides: [0.08, 0.62]
+    Avatar.Placeholder: [0.08, 0.49]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

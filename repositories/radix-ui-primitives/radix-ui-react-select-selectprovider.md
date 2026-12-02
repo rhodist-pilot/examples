@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.4.1
-score: 60
+score: 59.65
 dimensions:
   accessibility: null
   api-design: 0.6
-  code-quality: 0.5684
+  code-quality: 0.5667
   composition: 0
   dependencies: 1
   documentation: 0.0714
   i18n: 0
-  performance: 0.5558
+  performance: 0.5
   resilience: 0
   security: 1
   testing: 0.78
   token-compliance: 1
   versioning: null
-findings: 19
+findings: 17
 failing:
   - component-description
   - composed-content
@@ -30,10 +30,8 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - input-documentation
-  - lint-compliance
   - null-tolerance
   - simple-functions
-  - small-bundle
   - small-files
   - ssr-compatibility
   - state-coverage
@@ -50,13 +48,13 @@ similar:
   - radix-ui/primitives#packages/react/select/src/select.tsx:SelectContent
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: aff5d1a3b701
 ---
 
 # SelectProvider
 
-[← all components](../../README.md) · 60.0 · react · radix-ui/primitives
+[← all components](../../README.md) · 59.6 · react · radix-ui/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -66,7 +64,7 @@ fingerprint: aff5d1a3b701
 radar-beta
   title SelectProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SelectProvider"]{1.000, 0.600, 0.071, 0.780, 0.556, 0.568, 1.000, 0.000, 0.000, 0.000, 1.000}
+  curve c["SelectProvider"]{1.000, 0.600, 0.071, 0.780, 0.500, 0.567, 1.000, 0.000, 0.000, 0.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
-| Performance | 0.05 | 60% | 3 of 5 | 56%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 8 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -102,7 +100,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: __scopeSelect. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 43 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 54563 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 1625 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -111,8 +108,16 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Lint violations | Code Quality | 25% | The component's code meets the organization's lint rules. | Fix the 5 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 54563 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Lint violations | Code Quality | 25% | Fix the 5 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -130,7 +135,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -160,14 +164,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SelectProvider: [0.93, 0.50] radius: 8, color: #1a7f37
-    SelectScrollDownButton +1 tied: [0.82, 0.77]
-    SelectPortal: [0.73, 0.71]
-    ToastProvider: [0.35, 0.60]
-    SelectContent: [0.33, 0.66]
-    SelectArrow: [0.32, 0.84]
-    NavigationMenuContent +2 tied: [0.23, 0.90]
-    ScrollAreaCorner: [0.17, 0.63]
-    ToastAction: [0.08, 0.70]
+    SelectScrollDownButton +1 tied: [0.82, 0.82]
+    SelectPortal: [0.73, 0.75]
+    ToastProvider: [0.35, 0.49]
+    SelectContent: [0.33, 0.72]
+    SelectArrow: [0.32, 0.90]
+    NavigationMenuContent +2 tied: [0.23, 0.87]
+    ScrollAreaCorner: [0.17, 0.58]
+    ToastAction: [0.08, 0.60]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

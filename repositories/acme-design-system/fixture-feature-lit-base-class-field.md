@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.2.0
-score: 88.11
+score: 87.94
 dimensions:
   accessibility: 0.8636
   api-design: 0.6
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.8
   dependencies: 1
   documentation: 1
@@ -39,13 +39,13 @@ similar:
   - acme/storefront#src/components/PromoBanner.vue:PromoBanner
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 00f2339b60b6
 ---
 
 # Field
 
-[← all components](../../README.md) · 88.1 · lit · acme/design-system
+[← all components](../../README.md) · 87.9 · lit · acme/design-system
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -55,7 +55,7 @@ fingerprint: 00f2339b60b6
 radar-beta
   title Field
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Field"]{0.864, 1.000, 0.600, 1.000, 0.800, 1.000, 0.938, 1.000, 0.778, 1.000, 0.800, 0.826}
+  curve c["Field"]{0.864, 1.000, 0.600, 1.000, 0.800, 1.000, 0.917, 1.000, 0.778, 1.000, 0.800, 0.826}
   max 1
   min 0
   showLegend false
@@ -68,9 +68,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 6 of 6 | 100% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 3 | 78% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -84,7 +84,7 @@ radar-beta
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the attributes the page passes on the element that carries the component's role, or accept aria-label, aria-labelledby and aria-describedby as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: label, placeholder, validationMessage, value. |

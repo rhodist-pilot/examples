@@ -6,16 +6,16 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 82.77
+score: 79.99
 dimensions:
   accessibility: 0.8929
   api-design: 0.9286
-  code-quality: 0.925
+  code-quality: 0.9
   composition: 1
   dependencies: 1
   documentation: 0.25
   i18n: 1
-  performance: 0.6842
+  performance: 0.1667
   resilience: 0.5
   security: 0.8261
   testing: 0.8308
@@ -45,13 +45,13 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/known-date/known-date.ts:WaKnownDate
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: a6c7d077e93a
 ---
 
 # WaSwitch
 
-[← all components](../../README.md) · 82.8 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 80.0 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -61,7 +61,7 @@ fingerprint: a6c7d077e93a
 radar-beta
   title WaSwitch
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaSwitch"]{0.893, 1.000, 0.929, 0.250, 0.831, 0.684, 0.925, 1.000, 1.000, 0.500, 1.000, 1.000, 0.826}
+  curve c["WaSwitch"]{0.893, 1.000, 0.929, 0.250, 0.831, 0.167, 0.900, 1.000, 1.000, 0.500, 1.000, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 6 of 6 | 93% |
 | Documentation | 0.10 | 70% | 1 of 6 | 25%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 3 of 5 | 68% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 93% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 90% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 4 of 4 | 100% |
@@ -91,7 +91,7 @@ radar-beta
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the attributes the page passes on the element that carries the component's role, or accept aria-label, aria-labelledby and aria-describedby as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -106,7 +106,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -134,13 +133,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaSwitch: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaCheckbox: [0.82, 0.24]
-    WaTextarea: [0.49, 0.27]
-    WaOtpInput: [0.36, 0.33]
-    WaRadioGroup: [0.25, 0.25]
-    WaKnownDate: [0.20, 0.49]
-    WaNumberInput: [0.11, 0.35]
-    WaInput: [0.09, 0.34]
+    WaCheckbox: [0.82, 0.31]
+    WaTextarea: [0.49, 0.23]
+    WaOtpInput: [0.36, 0.29]
+    WaRadioGroup: [0.25, 0.33]
+    WaKnownDate: [0.20, 0.51]
+    WaNumberInput: [0.11, 0.46]
+    WaInput: [0.09, 0.43]
     WaSlider: [0.08, 0.10]
 ```
 

@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 58.32
+score: 56.95
 dimensions:
   accessibility: 1
   api-design: 0.5
-  code-quality: 0.9158
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 0.2972
   documentation: 0.3
   i18n: 0
-  performance: 0.675
+  performance: 0.4286
   resilience: null
   security: 1
   testing: 0
@@ -43,13 +43,13 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Tabs.tsx:A11yTabs
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: f1e144e090f2
 ---
 
 # A11yLinkBox
 
-[← all components](../../README.md) · 58.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 57.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: f1e144e090f2
 radar-beta
   title A11yLinkBox
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11yLinkBox"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.675, 0.916, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yLinkBox"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 5 | 30%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 2 could not be checked | 68% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 30%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -112,8 +112,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -160,9 +158,9 @@ section
 | [FavoriteOutline](spark-ui-icons-favoriteoutline.md) | `@spark-ui/icons/FavoriteOutline` | 61.9 |
 | Icon | `@spark-ui/components/icon` | _not audited_ |
 | IconButton | `@spark-ui/components/icon-button` | _not audited_ |
-| [LinkBox](spark-ui-components-linkbox.md) | `@spark-ui/components/link-box` | 78.2 |
-| [LinkBox.Link](spark-ui-components-linkbox-link.md) | `@spark-ui/components/link-box` | 79.2 |
-| [LinkBox.Raised](spark-ui-components-linkbox-raised.md) | `@spark-ui/components/link-box` | 77.9 |
+| [LinkBox](spark-ui-components-linkbox.md) | `@spark-ui/components/link-box` | 75.0 |
+| [LinkBox.Link](spark-ui-components-linkbox-link.md) | `@spark-ui/components/link-box` | 75.8 |
+| [LinkBox.Raised](spark-ui-components-linkbox-raised.md) | `@spark-ui/components/link-box` | 74.5 |
 | TextLink | `@spark-ui/components/text-link` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -175,14 +173,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     A11yLinkBox: [0.93, 0.50] radius: 8, color: #1a7f37
-    A11yAccordion: [0.82, 0.55]
-    A11yCollapsible: [0.61, 0.45]
-    A11yFileUpload: [0.42, 0.28]
-    A11yProgress: [0.34, 0.57]
+    A11yAccordion: [0.82, 0.50]
+    A11yCollapsible: [0.61, 0.50]
+    A11yFileUpload: [0.42, 0.10]
+    A11yProgress: [0.34, 0.50]
     A11yTabs: [0.29, 0.10]
-    A11yDropdown: [0.18, 0.40]
-    A11yTextLink: [0.11, 0.22]
-    A11yFormField: [0.08, 0.30]
+    A11yDropdown: [0.18, 0.50]
+    A11yTextLink: [0.11, 0.10]
+    A11yFormField: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

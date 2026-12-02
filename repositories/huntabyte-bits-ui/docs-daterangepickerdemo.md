@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 58.99
+score: 59
 dimensions:
   accessibility: 1
   api-design: 0.5
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.9651
+  performance: 1
   resilience: 0
   security: 1
   testing: 0
@@ -46,7 +46,7 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/date-field-demo.svelte:DateFieldDemo
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: d49acf838964
 ---
 
@@ -62,7 +62,7 @@ fingerprint: d49acf838964
 radar-beta
   title DateRangePickerDemo
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["DateRangePickerDemo"]{1.000, 1.000, 0.500, 0.000, 0.000, 0.965, 0.938, 1.000, 0.000, 0.000, 0.375, 1.000}
+  curve c["DateRangePickerDemo"]{1.000, 1.000, 0.500, 0.000, 0.000, 1.000, 0.917, 1.000, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 · 2 could not be checked | 97% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -106,12 +106,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-
 ## What it renders
 
 9 elements, nested 4 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -137,7 +131,7 @@ DateRangePicker.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [CalendarBlank](../haruaki07-phosphor-svelte/c/phosphor-svelte-calendarblank.md) | `phosphor-svelte/lib/CalendarBlank` | 58.8 |
+| [CalendarBlank](../haruaki07-phosphor-svelte/c/phosphor-svelte-calendarblank.md) | `phosphor-svelte/lib/CalendarBlank` | 57.5 |
 | DateRangePicker.Calendar | `bits-ui` | _not audited_ |
 | DateRangePicker.Content | `bits-ui` | _not audited_ |
 | DateRangePicker.Input | `bits-ui` | _not audited_ |
@@ -159,10 +153,10 @@ quadrantChart
     DatePickerDemo: [0.46, 0.20]
     SliderInAccordionTest: [0.44, 0.90]
     DateFieldDemo +1 tied: [0.41, 0.25]
-    ComboboxDemoTransition: [0.40, 0.19]
+    ComboboxDemoTransition: [0.40, 0.20]
     AccordionDemoHorizontalCards: [0.18, 0.51]
     CommandFlatScrollTest: [0.13, 0.90]
-    SelectDemo +3 tied: [0.08, 0.19]
+    SelectDemo +3 tied: [0.08, 0.20]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

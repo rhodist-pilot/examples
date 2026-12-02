@@ -6,11 +6,11 @@ origin: installed
 owner: sorianorobertc@gmail.com
 ownerSource: manifest
 version: 1.2.3
-score: 71.44
+score: 71.4
 dimensions:
   accessibility: null
   api-design: 0.8
-  code-quality: 0.9875
+  code-quality: 0.9833
   composition: 0.375
   dependencies: 1
   documentation: 0.3125
@@ -41,7 +41,7 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/linear/icons/change-status.svelte:ChangeStatus
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 05d6f2beb721
 ---
 
@@ -57,7 +57,7 @@ fingerprint: 05d6f2beb721
 radar-beta
   title Icon
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Icon"]{1.000, 0.800, 0.313, 0.000, 1.000, 0.988, 1.000, 1.000, 0.375, 1.000}
+  curve c["Icon"]{1.000, 0.800, 0.313, 0.000, 1.000, 0.983, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 2 of 7 | 31%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 99% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 98% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |

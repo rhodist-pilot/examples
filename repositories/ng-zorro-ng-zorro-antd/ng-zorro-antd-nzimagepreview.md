@@ -6,22 +6,22 @@ origin: written
 owner: "@stygian-desolator"
 ownerSource: codeowners
 version: 22.2.1
-score: 66.46
+score: 65.64
 dimensions:
   accessibility: 0.7506
   api-design: 1
-  code-quality: 0.9123
+  code-quality: 0.8831
   composition: 0.375
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.7141
+  performance: 0.5952
   resilience: 0
   security: 1
   testing: 0.5385
   token-compliance: 1
   versioning: 1
-findings: 21
+findings: 20
 failing:
   - accessibility-tests
   - changelog
@@ -33,7 +33,6 @@ failing:
   - focus-management
   - import-hygiene
   - keyboard-operability
-  - light-dependencies
   - loading-state-handling
   - pluralization
   - semantic-elements
@@ -52,13 +51,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/dialog/slide-over.vue:SlideOver
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 7cb74cea3ada
 ---
 
 # NzImagePreview
 
-[← all components](../../README.md) · 66.5 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 65.6 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@stygian-desolator](https://github.com/stygian-desolator) · from CODEOWNERS
 
@@ -68,7 +67,7 @@ fingerprint: 7cb74cea3ada
 radar-beta
   title NzImagePreview
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["NzImagePreview"]{0.751, 1.000, 1.000, 0.000, 0.538, 0.714, 0.912, 1.000, 0.000, 0.000, 0.375, 1.000, 1.000}
+  curve c["NzImagePreview"]{0.751, 1.000, 1.000, 0.000, 0.538, 0.595, 0.883, 1.000, 0.000, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -81,9 +80,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
-| Performance | 0.05 | 60% | 3 of 5 | 71% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 91% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 88% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -113,14 +112,20 @@ radar-beta
 | Semantic elements | Accessibility | 20% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Focus management | Accessibility | 33% | A component that shows and hides content moves focus into it when it opens, keeps focus inside while it is open, and returns focus when it closes. | Move focus into the overlay when it opens, contain focus while it is open, and return focus to the triggering element when it closes. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Dependency weight | Performance | 35% | The component delivers little code from outside its own repository. | The component delivers 187.8 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 8 deep import(s) with imports from package entry points, which survive internal restructuring. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 35% | The component delivers 187.8 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -181,13 +186,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzImagePreview: [0.93, 0.50] radius: 8, color: #1a7f37
     SandpackConsole · codesandbox/sandpack-react +1 tied: [0.82, 0.10]
-    App: [0.71, 0.26]
-    GithubButton: [0.62, 0.55]
-    SlideOver: [0.46, 0.52]
-    SandpackPreview · codesandbox/sandpack-react +1 tied: [0.39, 0.24]
-    FixedWidgets: [0.23, 0.64]
-    NzTimeline: [0.19, 0.51]
-    ContributorsList: [0.08, 0.45]
+    App: [0.71, 0.27]
+    GithubButton: [0.62, 0.57]
+    SlideOver: [0.46, 0.44]
+    SandpackPreview · codesandbox/sandpack-react +1 tied: [0.39, 0.25]
+    FixedWidgets: [0.23, 0.68]
+    NzTimeline: [0.19, 0.53]
+    ContributorsList: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -41,7 +41,7 @@ similar:
   - radix-ui/primitives#packages/react/separator/src/separator.tsx:Separator
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: e1a04cce0412
 ---
 
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -100,7 +100,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -134,13 +133,13 @@ quadrantChart
     y-axis Low quality --> High quality
     AspectRatio: [0.93, 0.50] radius: 8, color: #1a7f37
     RatingDisplay: [0.82, 0.55]
-    MenuDivider: [0.70, 0.53]
-    DropdownRenderOption: [0.69, 0.27]
-    KeyCaster: [0.62, 0.48]
+    MenuDivider: [0.70, 0.48]
+    DropdownRenderOption: [0.69, 0.22]
+    KeyCaster: [0.62, 0.35]
     Separator: [0.26, 0.90]
-    CascaderSubmenu: [0.25, 0.26]
-    DropdownDivider: [0.19, 0.52]
-    PopperAnchor: [0.08, 0.49]
+    CascaderSubmenu: [0.25, 0.30]
+    DropdownDivider: [0.19, 0.46]
+    PopperAnchor: [0.08, 0.43]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

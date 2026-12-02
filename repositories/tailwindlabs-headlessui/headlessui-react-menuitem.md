@@ -6,31 +6,28 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.2.10
-score: 72.83
+score: 75.2
 dimensions:
   accessibility: null
   api-design: 0.6
-  code-quality: 0.7285
+  code-quality: 0.6294
   composition: 0.75
   dependencies: 1
   documentation: 0.0714
   i18n: 1
-  performance: 0.3018
+  performance: 0.8572
   resilience: 1
   security: 1
   testing: 0.74
   token-compliance: 1
   versioning: null
-findings: 14
+findings: 11
 failing:
   - component-description
   - composed-content
   - edge-case-coverage
   - input-documentation
-  - light-dependencies
   - simple-functions
-  - small-bundle
-  - small-compressed-bundle
   - small-files
   - state-coverage
   - typed-inputs
@@ -45,13 +42,13 @@ similar:
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuRadioGroup
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 35238878891d
 ---
 
 # MenuItem
 
-[← all components](../../README.md) · 72.8 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 75.2 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +58,7 @@ fingerprint: 35238878891d
 radar-beta
   title MenuItem
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["MenuItem"]{1.000, 0.600, 0.071, 0.740, 0.302, 0.729, 1.000, 1.000, 1.000, 0.750, 1.000}
+  curve c["MenuItem"]{1.000, 0.600, 0.071, 0.740, 0.857, 0.629, 1.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 2 of 5 | 30%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 8 | 73% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -95,16 +92,23 @@ radar-beta
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id, disabled. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 34 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 121042 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 17394 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: id, disabled. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Dependency weight | Performance | 25% | The component delivers little code from outside its own repository. | The component delivers 304.2 KB of code from outside its repository, most of it from @floating-ui/react, @react-aria/interactions, @floating-ui/core. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | File size | Code Quality | 28% | The component is small enough to read in one sitting. | The component is 734 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 121042 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 0% | Gzipped bundle is 17394 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+| Dependency weight | Performance | 25% | The component delivers 304.2 KB of code from outside its repository, most of it from @floating-ui/react, @react-aria/interactions, @floating-ui/core. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## What the linter found
 
@@ -119,7 +123,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -141,7 +144,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [App](playground-react-playgrounds-react-page-examples-dialog-sibling-dialogs-app.md) | 51.6 |
+| [App](playground-react-playgrounds-react-page-examples-dialog-sibling-dialogs-app.md) | 47.4 |
 
 ## How it compares
 
@@ -151,13 +154,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MenuItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    Fieldset: [0.82, 0.69]
-    OneTimePasswordFieldInput: [0.34, 0.26]
-    ToolbarToggleItem: [0.26, 0.53]
+    Fieldset: [0.82, 0.56]
+    OneTimePasswordFieldInput: [0.34, 0.19]
+    ToolbarToggleItem: [0.26, 0.43]
     HoverCardContent +1 tied: [0.22, 0.10]
     ListboxOptions: [0.15, 0.50]
-    CollapsibleContent: [0.15, 0.40]
-    AlertDialogAction +32 tied: [0.08, 0.44]
+    CollapsibleContent: [0.15, 0.33]
+    AlertDialogAction +32 tied: [0.08, 0.37]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

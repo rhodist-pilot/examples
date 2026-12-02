@@ -41,7 +41,7 @@ similar:
   - react-component/collapse#es/Panel.js:CollapsePanel
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 7f43d4b9018f
 ---
 
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 55%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 7 | 50%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 67% |
-| Code Quality | 0.08 | 70% | 5 of 6 · 2 could not be checked | 75% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 67% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 75% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 75% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -100,9 +100,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the code its authors wrote.** The only code available is what a build produced, not the code its authors wrote, which is usual for an installed package. The checks on how code is written are left out, because nobody chose the code a build generates and nobody can fix it there. Left out: Lint violations (Code Quality), Framework practices (Code Quality).
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
@@ -130,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Marquee: [0.93, 0.50] radius: 8, color: #1a7f37
-    FixedHolder: [0.82, 0.23]
-    Mermaid: [0.53, 0.19]
-    Collapse: [0.45, 0.22]
+    FixedHolder: [0.82, 0.24]
+    Mermaid: [0.53, 0.18]
+    Collapse: [0.45, 0.20]
     ImgCrop: [0.30, 0.10]
-    CollapsePanel: [0.19, 0.41]
+    CollapsePanel: [0.19, 0.35]
     List: [0.16, 0.40]
-    Think: [0.10, 0.21]
-    RawListWithRef: [0.08, 0.38]
+    Think: [0.10, 0.16]
+    RawListWithRef: [0.08, 0.31]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

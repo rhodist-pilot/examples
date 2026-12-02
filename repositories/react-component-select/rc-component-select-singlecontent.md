@@ -6,16 +6,16 @@ origin: installed
 owner: null
 ownerSource: null
 version: 1.12.1
-score: 56.03
+score: 54.16
 dimensions:
   accessibility: 0.5
   api-design: 0.5
-  code-quality: 0.8421
+  code-quality: 0.8
   composition: 0.375
   dependencies: 1
   documentation: 0.2143
   i18n: 1
-  performance: 0.8196
+  performance: 0.5238
   resilience: 0
   security: 1
   testing: 0
@@ -44,13 +44,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/switch/switch-with-pure-tailwind.tsx:Home
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 8b8415a9f9d9
 ---
 
 # SingleContent
 
-[← all components](../../README.md) · 56.0 · react · react-component/select
+[← all components](../../README.md) · 54.2 · react · react-component/select
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 8b8415a9f9d9
 radar-beta
   title SingleContent
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["SingleContent"]{0.500, 1.000, 0.500, 0.214, 0.000, 0.820, 0.842, 1.000, 1.000, 0.000, 0.375, 1.000}
+  curve c["SingleContent"]{0.500, 1.000, 0.500, 0.214, 0.000, 0.524, 0.800, 1.000, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 82% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 84% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 52%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 80% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -116,7 +116,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -132,7 +131,7 @@ div       text from prop
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Input](rc-component-select-input.md) | `../Input` | 62.7 |
+| [Input](rc-component-select-input.md) | `../Input` | 60.0 |
 
 ## What is built on it
 
@@ -140,7 +139,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SelectContent](rc-component-select-selectcontent.md) | 70.7 |
+| [SelectContent](rc-component-select-selectcontent.md) | 69.0 |
 
 ## How it compares
 
@@ -150,14 +149,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SingleContent: [0.93, 0.50] radius: 8, color: #1a7f37
-    PanelPicker: [0.82, 0.52]
-    Home · playground-react +1 tied: [0.77, 0.40]
-    App: [0.24, 0.57]
-    Home · playground-react: [0.18, 0.41]
-    RefOptionList: [0.12, 0.69]
+    PanelPicker: [0.82, 0.56]
+    Home · playground-react +1 tied: [0.77, 0.37]
+    App: [0.24, 0.52]
+    Home · playground-react: [0.18, 0.38]
+    RefOptionList: [0.12, 0.70]
     RemoveScroll: [0.10, 0.90]
-    PurePanel: [0.10, 0.81]
-    Page: [0.08, 0.54]
+    PurePanel: [0.10, 0.83]
+    Page: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

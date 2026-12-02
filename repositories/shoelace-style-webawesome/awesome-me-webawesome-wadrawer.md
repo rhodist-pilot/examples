@@ -6,22 +6,22 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 76.99
+score: 76.65
 dimensions:
   accessibility: 1
   api-design: 0.9107
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.625
   dependencies: 1
   documentation: 0.5
   i18n: 0
-  performance: 0.1987
+  performance: 0.1667
   resilience: 0.5
   security: 0.8261
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 16
+findings: 14
 failing:
   - changelog
   - edge-case-coverage
@@ -30,8 +30,6 @@ failing:
   - import-hygiene
   - loading-state-handling
   - no-raw-markup
-  - small-bundle
-  - small-compressed-bundle
   - ssr-compatibility
   - state-coverage
   - translatable-text
@@ -47,13 +45,13 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/tooltip/tooltip.ts:WaTooltip
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: be1b84153857
 ---
 
 # WaDrawer
 
-[← all components](../../README.md) · 77.0 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 76.7 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -63,7 +61,7 @@ fingerprint: be1b84153857
 radar-beta
   title WaDrawer
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaDrawer"]{1.000, 1.000, 0.911, 0.500, 0.700, 0.199, 0.938, 1.000, 0.000, 0.500, 0.625, 1.000, 0.826}
+  curve c["WaDrawer"]{1.000, 1.000, 0.911, 0.500, 0.700, 0.167, 0.917, 1.000, 0.000, 0.500, 0.625, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -76,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 5 | 91% |
 | Documentation | 0.10 | 70% | 2 of 6 | 50%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 1 of 5 | 20%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -95,8 +93,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 190942 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 37204 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
@@ -106,11 +102,19 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 190942 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 0% | Gzipped bundle is 37204 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -150,13 +154,13 @@ quadrantChart
     y-axis Low quality --> High quality
     WaDrawer: [0.93, 0.50] radius: 8, color: #1a7f37
     WaDialog: [0.82, 0.49]
-    WaPopover: [0.40, 0.24]
-    WaToastItem: [0.36, 0.46]
-    WaDropdown: [0.26, 0.36]
-    WaTooltip: [0.15, 0.38]
-    WaTabGroup: [0.11, 0.43]
-    WaDetails: [0.11, 0.90]
-    WaAccordionItem: [0.08, 0.14]
+    WaPopover: [0.40, 0.10]
+    WaToastItem: [0.36, 0.47]
+    WaDropdown: [0.26, 0.34]
+    WaTooltip: [0.15, 0.20]
+    WaTabGroup: [0.11, 0.41]
+    WaDetails: [0.11, 0.86]
+    WaAccordionItem: [0.08, 0.18]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

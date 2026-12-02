@@ -6,22 +6,22 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 75.69
+score: 73.1
 dimensions:
   accessibility: 0.6667
   api-design: 0.9
-  code-quality: 0.8373
+  code-quality: 0.783
   composition: 0.625
   dependencies: 1
   documentation: 0.2857
   i18n: null
-  performance: 0.576
+  performance: 0.1667
   resilience: 0.5
   security: 1
   testing: 0.8
   token-compliance: 1
   versioning: 1
-findings: 17
+findings: 16
 failing:
   - changelog
   - component-description
@@ -30,7 +30,6 @@ failing:
   - error-containment
   - few-runtime-dependencies
   - import-hygiene
-  - light-dependencies
   - loading-state-handling
   - semantic-elements
   - simple-functions
@@ -48,13 +47,13 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/accordion/accordion.ts:WaAccordion
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 7f08f2155674
 ---
 
 # WaTooltip
 
-[← all components](../../README.md) · 75.7 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 73.1 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -64,7 +63,7 @@ fingerprint: 7f08f2155674
 radar-beta
   title WaTooltip
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["WaTooltip"]{0.667, 1.000, 0.900, 0.286, 0.800, 0.576, 0.837, 1.000, 0.500, 0.625, 1.000, 1.000}
+  curve c["WaTooltip"]{0.667, 1.000, 0.900, 0.286, 0.800, 0.167, 0.783, 1.000, 0.500, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +76,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 90% |
 | Documentation | 0.10 | 70% | 1 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 2 of 5 | 58%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 7 | 84% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 78% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -108,13 +107,19 @@ radar-beta
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Complexity | Code Quality | 55% | No function in the component is too complex to follow. | The most complex function scores 19 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Dependency weight | Performance | 56% | The component delivers little code from outside its own repository. | The component delivers 78.7 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 56% | The component delivers 78.7 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -143,13 +148,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaTooltip: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaPopover: [0.82, 0.44]
-    WaDropdown: [0.63, 0.49]
-    WaToastItem: [0.49, 0.54]
-    WaDrawer: [0.17, 0.56]
-    WaAccordion: [0.17, 0.60]
-    WaColorPicker: [0.11, 0.28]
-    WaCopyButton: [0.09, 0.39]
+    WaPopover: [0.82, 0.43]
+    WaDropdown: [0.63, 0.60]
+    WaToastItem: [0.49, 0.70]
+    WaDrawer: [0.17, 0.72]
+    WaAccordion: [0.17, 0.78]
+    WaColorPicker: [0.11, 0.31]
+    WaCopyButton: [0.09, 0.51]
     NzSider: [0.08, 0.10]
 ```
 

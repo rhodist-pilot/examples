@@ -41,7 +41,7 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/menu/menu.tsx:Home
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 6ac7786363a7
 ---
 
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 4 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -130,13 +130,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Clipboard +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Home · playground-react: [0.82, 0.32]
-    Home · playground-react +2 tied: [0.81, 0.37]
-    Shell: [0.75, 0.32]
-    PurePanel: [0.71, 0.78]
-    Home · playground-react: [0.70, 0.28]
-    Page · repo/ssr-testing: [0.61, 0.41]
-    RawPurePanel: [0.44, 0.73]
+    Home · playground-react: [0.82, 0.18]
+    Home · playground-react +2 tied: [0.81, 0.20]
+    Shell: [0.75, 0.18]
+    PurePanel: [0.71, 0.79]
+    Home · playground-react: [0.70, 0.11]
+    Page · repo/ssr-testing: [0.61, 0.39]
+    RawPurePanel: [0.44, 0.74]
     RemoveScroll: [0.08, 0.90]
 ```
 

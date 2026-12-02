@@ -6,16 +6,16 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 76.64
+score: 73.53
 dimensions:
   accessibility: 0.8
   api-design: 1
-  code-quality: 0.8625
+  code-quality: 0.8167
   composition: 1
   dependencies: 1
   documentation: 0.2857
   i18n: 1
-  performance: 0.6953
+  performance: 0.1667
   resilience: 0.4
   security: 0.8261
   testing: 0.4
@@ -48,13 +48,13 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/tag/tag.ts:WaTag
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 5121e25b7686
 ---
 
 # WaRandomContent
 
-[← all components](../../README.md) · 76.6 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 73.5 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -64,7 +64,7 @@ fingerprint: 5121e25b7686
 radar-beta
   title WaRandomContent
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaRandomContent"]{0.800, 1.000, 1.000, 0.286, 0.400, 0.695, 0.863, 1.000, 1.000, 0.400, 1.000, 1.000, 0.826}
+  curve c["WaRandomContent"]{0.800, 1.000, 1.000, 0.286, 0.400, 0.167, 0.817, 1.000, 1.000, 0.400, 1.000, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -77,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 1 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
-| Performance | 0.05 | 60% | 3 of 5 | 70% |
-| Code Quality | 0.08 | 70% | 5 of 7 | 86% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 82% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 2 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -112,7 +112,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -136,13 +135,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaRandomContent: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaAccordion: [0.82, 0.64]
-    WaAccordionItem: [0.63, 0.14]
-    WaInclude: [0.59, 0.45]
-    WaCallout: [0.55, 0.90]
-    WaTag: [0.41, 0.57]
-    WaToast: [0.11, 0.50]
-    WaResizeObserver: [0.09, 0.65]
+    WaAccordion: [0.82, 0.87]
+    WaAccordionItem: [0.63, 0.44]
+    WaInclude: [0.59, 0.40]
+    WaCallout: [0.55, 0.80]
+    WaTag: [0.41, 0.80]
+    WaToast: [0.11, 0.74]
+    WaResizeObserver: [0.09, 0.58]
     WaSplitPanel: [0.08, 0.90]
 ```
 

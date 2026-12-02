@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.64
+score: 78.36
 dimensions:
   accessibility: null
   api-design: 0.75
-  code-quality: 0.9316
+  code-quality: 0.8917
   composition: 1
   dependencies: 0.6354
   documentation: 0.6875
   i18n: 1
-  performance: 0.6735
+  performance: 0.1667
   resilience: 0.5
   security: 1
   testing: 0.74
@@ -42,13 +42,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/file-upload/FileUploadTrigger.tsx:FileUpload.Trigger
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 4908bb4c1c22
 ---
 
 # Slider.Label
 
-[← all components](../../README.md) · 81.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 78.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 4908bb4c1c22
 radar-beta
   title Slider.Label
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Slider.Label"]{1.000, 0.750, 0.688, 0.740, 0.673, 0.932, 0.635, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["Slider.Label"]{1.000, 0.750, 0.688, 0.740, 0.167, 0.892, 0.635, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 75% |
 | Documentation | 0.10 | 70% | 5 of 7 | 69%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 67% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 93% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 89% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -102,8 +102,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -121,7 +119,7 @@ Label
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Label](spark-ui-components-label.md) | `../label` | 76.8 |
+| [Label](spark-ui-components-label.md) | `../label` | 73.4 |
 | Slottable | `../slot` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -142,13 +140,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Slider.Label +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Combobox.Group +2 tied: [0.82, 0.36]
-    FileUpload.Trigger: [0.63, 0.50]
-    Popover.Anchor +1 tied: [0.25, 0.36]
-    Popover.Content: [0.21, 0.43]
-    Meter.Label +1 tied: [0.19, 0.29]
-    Combobox.Popover: [0.14, 0.31]
-    Slider.Thumb: [0.13, 0.39]
+    Combobox.Group +2 tied: [0.82, 0.39]
+    FileUpload.Trigger: [0.63, 0.59]
+    Popover.Anchor +1 tied: [0.25, 0.35]
+    Popover.Content: [0.21, 0.46]
+    Meter.Label +1 tied: [0.19, 0.25]
+    Combobox.Popover: [0.14, 0.38]
+    Slider.Thumb: [0.13, 0.38]
     FocusableProvider: [0.08, 0.10]
 ```
 

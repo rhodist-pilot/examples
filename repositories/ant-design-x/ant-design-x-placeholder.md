@@ -6,16 +6,16 @@ origin: installed
 owner: null
 ownerSource: null
 version: 2.10.0
-score: 70.02
+score: 67.92
 dimensions:
   accessibility: 1
   api-design: 0.6
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0.1429
   i18n: 1
-  performance: 0.845
+  performance: 0.5
   resilience: 0.6667
   security: 1
   testing: 0
@@ -43,13 +43,13 @@ similar:
   - mui/base-ui#select/popup/SelectPopup.mjs:SelectPopup
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: a83ce492a5ac
 ---
 
 # Placeholder
 
-[← all components](../../README.md) · 70.0 · react · ant-design/x
+[← all components](../../README.md) · 67.9 · react · ant-design/x
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: a83ce492a5ac
 radar-beta
   title Placeholder
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Placeholder"]{1.000, 1.000, 0.600, 0.143, 0.000, 0.845, 0.947, 1.000, 1.000, 0.667, 0.750, 1.000}
+  curve c["Placeholder"]{1.000, 1.000, 0.600, 0.143, 0.000, 0.500, 0.917, 1.000, 1.000, 0.667, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 85% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -132,13 +131,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Placeholder: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxInput: [0.82, 0.25]
-    GroupHeaderWithRef: [0.54, 0.26]
-    Content: [0.50, 0.38]
-    PtgCircle: [0.48, 0.28]
+    ComboboxInput: [0.82, 0.27]
+    GroupHeaderWithRef: [0.54, 0.14]
+    Content: [0.50, 0.37]
+    PtgCircle: [0.48, 0.22]
     SelectPopup: [0.38, 0.10]
-    InternalPanel: [0.23, 0.65]
-    NotificationContainer: [0.20, 0.17]
+    InternalPanel: [0.23, 0.73]
+    NotificationContainer: [0.20, 0.12]
     CascaderSubmenu: [0.08, 0.12]
 ```
 

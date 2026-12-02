@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.1.0
-score: 86.02
+score: 86.31
 dimensions:
   accessibility: 1
   api-design: 0.8
-  code-quality: 0.9684
+  code-quality: 1
   composition: 1
   dependencies: 1
   documentation: 0.6875
@@ -37,13 +37,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/code.svelte:Code
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: b44b65a510b9
 ---
 
 # AlertList
 
-[← all components](../../README.md) · 86.0 · vue · acme/design-system
+[← all components](../../README.md) · 86.3 · vue · acme/design-system
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -53,7 +53,7 @@ fingerprint: b44b65a510b9
 radar-beta
   title AlertList
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["AlertList"]{1.000, 1.000, 0.800, 0.688, 0.400, 1.000, 0.968, 1.000, 1.000, 1.000, 1.000}
+  curve c["AlertList"]{1.000, 1.000, 0.800, 0.688, 0.400, 1.000, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -66,9 +66,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 5 of 7 | 69%, below threshold |
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 97% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -125,14 +125,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     AlertList: [0.93, 0.50] radius: 8, color: #1a7f37
-    Blockquote · naive-ui: [0.82, 0.33]
-    P · naive-ui: [0.66, 0.17]
+    Blockquote · naive-ui: [0.82, 0.29]
+    P · naive-ui: [0.66, 0.11]
     Badge +5 tied: [0.53, 0.10]
-    NzBreadCrumbItem: [0.43, 0.31]
-    GradientText: [0.34, 0.19]
-    LogLine: [0.26, 0.31]
-    NzHighlight: [0.17, 0.23]
-    WordCount: [0.08, 0.32]
+    NzBreadCrumbItem: [0.43, 0.30]
+    GradientText: [0.34, 0.13]
+    LogLine: [0.26, 0.27]
+    NzHighlight: [0.17, 0.20]
+    WordCount: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -41,7 +41,7 @@ similar:
   - react-grid-layout/react-draggable#build/cjs/chunk-ACOTSM7X.mjs:DraggableCore
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 6f002b3d73e0
 ---
 
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 40%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 82% |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -103,10 +103,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility).
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -125,9 +122,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Modal](antd-modal.md) | 70.3 |
-| [OverrideProvider](antd-overrideprovider.md) | 72.2 |
-| [Drawer](antd-drawer.md) | 76.1 |
+| [Modal](antd-modal.md) | 69.6 |
+| [OverrideProvider](antd-overrideprovider.md) | 72.6 |
+| [Drawer](antd-drawer.md) | 75.7 |
 
 ## How it compares
 
@@ -137,13 +134,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ContextIsolator: [0.93, 0.50] radius: 8, color: #1a7f37
-    MemoChildren +1 tied: [0.82, 0.25]
+    MemoChildren +1 tied: [0.82, 0.22]
     IconToggleButtonSample +1 tied: [0.39, 0.27]
     DraggableCore: [0.20, 0.10]
     ButtonUISpinner +2 tied: [0.16, 0.63]
-    AppCss +8 tied: [0.09, 0.24]
-    ColorSample +2 tied: [0.09, 0.21]
-    ScrollLock: [0.08, 0.32]
+    AppCss +8 tied: [0.09, 0.21]
+    ColorSample +2 tied: [0.09, 0.25]
+    ScrollLock: [0.08, 0.31]
     SwitchCardPreviewContent: [0.08, 0.60]
 ```
 

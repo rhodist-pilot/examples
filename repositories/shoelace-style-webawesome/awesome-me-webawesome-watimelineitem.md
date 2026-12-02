@@ -6,16 +6,16 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 83.22
+score: 79.79
 dimensions:
   accessibility: null
   api-design: 0.75
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0.4286
   i18n: null
-  performance: 0.6824
+  performance: 0.1667
   resilience: 1
   security: 1
   testing: 0.74
@@ -41,13 +41,13 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/badge/badge.ts:WaBadge
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 536a03e333ac
 ---
 
 # WaTimelineItem
 
-[← all components](../../README.md) · 83.2 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 79.8 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -57,7 +57,7 @@ fingerprint: 536a03e333ac
 radar-beta
   title WaTimelineItem
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["WaTimelineItem"]{1.000, 0.750, 0.429, 0.740, 0.682, 0.938, 1.000, 1.000, 1.000, 1.000}
+  curve c["WaTimelineItem"]{1.000, 0.750, 0.429, 0.740, 0.167, 0.917, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 75% |
 | Documentation | 0.10 | 70% | 2 of 6 | 43%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 3 of 5 | 68% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -100,7 +100,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -132,13 +131,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaTimelineItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaCard: [0.82, 0.41]
-    WaCallout: [0.75, 0.45]
-    WaAccordionItem: [0.36, 0.30]
-    WaButtonGroup: [0.26, 0.50]
-    WaBadge: [0.25, 0.49]
-    WaCheckboxGroup: [0.17, 0.43]
-    NzDropdownMenu: [0.09, 0.31]
+    WaCard: [0.82, 0.40]
+    WaCallout: [0.75, 0.44]
+    WaAccordionItem: [0.36, 0.35]
+    WaButtonGroup: [0.26, 0.49]
+    WaBadge: [0.25, 0.50]
+    WaCheckboxGroup: [0.17, 0.49]
+    NzDropdownMenu: [0.09, 0.40]
     ColorIndicator: [0.08, 0.10]
 ```
 

@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 56.48
+score: 50.64
 dimensions:
   accessibility: null
   api-design: 0.5
-  code-quality: 0.8947
+  code-quality: 0.8333
   composition: 0.375
   dependencies: 0.7417
   documentation: 0
   i18n: null
-  performance: 0.7778
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -44,13 +44,13 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/visually-hidden/page.tsx:Page
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 6dd8892276b3
 ---
 
 # Home
 
-[← all components](../../README.md) · 56.5 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 50.6 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 6dd8892276b3
 radar-beta
   title Home
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["Home"]{1.000, 0.500, 0.000, 0.000, 0.778, 0.895, 0.742, 0.375, 1.000}
+  curve c["Home"]{1.000, 0.500, 0.000, 0.000, 0.000, 0.833, 0.742, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 · 1 could not be checked | 78% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 89% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 74% |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 83% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -106,8 +106,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -123,7 +121,7 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ExampleMenu](playground-react-examplemenu.md) | — | 53.6 |
+| [ExampleMenu](playground-react-examplemenu.md) | — | 48.1 |
 
 ## Measures the same as
 
@@ -142,13 +140,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Home · playground-react +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    PurePanel: [0.82, 0.72]
-    Home · playground-react: [0.79, 0.47]
-    Page: [0.64, 0.52]
-    Home · playground-react: [0.59, 0.45]
-    Shell: [0.49, 0.47]
-    RawPurePanel: [0.26, 0.69]
-    CheckboxDemo +1 tied: [0.09, 0.52]
+    PurePanel: [0.82, 0.75]
+    Home · playground-react: [0.79, 0.49]
+    Page: [0.64, 0.58]
+    Home · playground-react: [0.59, 0.46]
+    Shell: [0.49, 0.49]
+    RawPurePanel: [0.26, 0.73]
+    CheckboxDemo +1 tied: [0.09, 0.58]
     BorderIllustrationView +2 tied: [0.08, 0.90]
 ```
 

@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 50.89
+score: 48.84
 dimensions:
   accessibility: 0.5
   api-design: 0.5
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 0.2972
   documentation: 0.3
   i18n: 0
-  performance: 0.757
+  performance: 0.4286
   resilience: null
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 14
+findings: 13
 failing:
   - component-description
   - composed-content
@@ -31,7 +31,6 @@ failing:
   - import-hygiene
   - keyboard-operability
   - license-compatibility
-  - light-dependencies
   - style-overrides
   - test-existence
   - translatable-text
@@ -45,13 +44,13 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Input.tsx:A11yInput
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 3797ab2702b6
 ---
 
 # A11yAlertDialog
 
-[← all components](../../README.md) · 50.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 48.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +60,7 @@ fingerprint: 3797ab2702b6
 radar-beta
   title A11yAlertDialog
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11yAlertDialog"]{0.500, 1.000, 0.500, 0.300, 0.000, 0.757, 0.947, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yAlertDialog"]{0.500, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 5 | 30%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 4 | 76% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 30%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,15 +99,21 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 5 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Dependency weight | Performance | 24% | The component delivers little code from outside its own repository. | The component delivers 325.4 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, use-sync-external-store. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 24% | The component delivers 325.4 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, use-sync-external-store. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -147,17 +152,17 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | AlertDialog | `@spark-ui/components/alert-dialog` | _not audited_ |
-| [AlertDialog.Action](spark-ui-components-alertdialog-action.md) | `@spark-ui/components/alert-dialog` | 82.4 |
-| [AlertDialog.Body](spark-ui-components-alertdialog-body.md) | `@spark-ui/components/alert-dialog` | 79.9 |
-| [AlertDialog.Cancel](spark-ui-components-alertdialog-cancel.md) | `@spark-ui/components/alert-dialog` | 82.4 |
-| [AlertDialog.Content](spark-ui-components-alertdialog-content.md) | `@spark-ui/components/alert-dialog` | 78.2 |
-| [AlertDialog.Description](spark-ui-components-alertdialog-description.md) | `@spark-ui/components/alert-dialog` | 74.3 |
-| [AlertDialog.Footer](spark-ui-components-alertdialog-footer.md) | `@spark-ui/components/alert-dialog` | 78.7 |
-| [AlertDialog.Header](spark-ui-components-alertdialog-header.md) | `@spark-ui/components/alert-dialog` | 78.7 |
-| [AlertDialog.Overlay](spark-ui-components-alertdialog-overlay.md) | `@spark-ui/components/alert-dialog` | 75.6 |
-| [AlertDialog.Portal](spark-ui-components-alertdialog-portal.md) | `@spark-ui/components/alert-dialog` | 68.6 |
-| [AlertDialog.Title](spark-ui-components-alertdialog-title.md) | `@spark-ui/components/alert-dialog` | 75.6 |
-| [AlertDialog.Trigger](spark-ui-components-alertdialog-trigger.md) | `@spark-ui/components/alert-dialog` | 82.4 |
+| [AlertDialog.Action](spark-ui-components-alertdialog-action.md) | `@spark-ui/components/alert-dialog` | 79.1 |
+| [AlertDialog.Body](spark-ui-components-alertdialog-body.md) | `@spark-ui/components/alert-dialog` | 76.6 |
+| [AlertDialog.Cancel](spark-ui-components-alertdialog-cancel.md) | `@spark-ui/components/alert-dialog` | 79.1 |
+| [AlertDialog.Content](spark-ui-components-alertdialog-content.md) | `@spark-ui/components/alert-dialog` | 75.5 |
+| [AlertDialog.Description](spark-ui-components-alertdialog-description.md) | `@spark-ui/components/alert-dialog` | 71.2 |
+| [AlertDialog.Footer](spark-ui-components-alertdialog-footer.md) | `@spark-ui/components/alert-dialog` | 75.5 |
+| [AlertDialog.Header](spark-ui-components-alertdialog-header.md) | `@spark-ui/components/alert-dialog` | 75.5 |
+| [AlertDialog.Overlay](spark-ui-components-alertdialog-overlay.md) | `@spark-ui/components/alert-dialog` | 72.6 |
+| [AlertDialog.Portal](spark-ui-components-alertdialog-portal.md) | `@spark-ui/components/alert-dialog` | 65.5 |
+| [AlertDialog.Title](spark-ui-components-alertdialog-title.md) | `@spark-ui/components/alert-dialog` | 72.6 |
+| [AlertDialog.Trigger](spark-ui-components-alertdialog-trigger.md) | `@spark-ui/components/alert-dialog` | 79.1 |
 | Button | `@spark-ui/components/button` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -170,14 +175,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     A11yAlertDialog: [0.93, 0.50] radius: 8, color: #1a7f37
-    A11yDialog: [0.82, 0.68]
-    A11yButton: [0.54, 0.48]
-    A11yDrawer: [0.28, 0.68]
-    A11ySelect: [0.22, 0.66]
-    A11yInput: [0.20, 0.66]
-    A11yPopover: [0.12, 0.69]
+    A11yDialog: [0.82, 0.70]
+    A11yButton: [0.54, 0.50]
+    A11yDrawer: [0.28, 0.70]
+    A11ySelect: [0.22, 0.70]
+    A11yInput: [0.20, 0.70]
+    A11yPopover: [0.12, 0.70]
     A11yBreadcrumb: [0.10, 0.90]
-    A11yMenu: [0.08, 0.49]
+    A11yMenu: [0.08, 0.50]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

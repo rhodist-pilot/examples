@@ -38,7 +38,7 @@ similar:
   - tusen-ai/naive-ui#src/avatar-group/src/AvatarGroup.tsx:AvatarGroup
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 6bcd6ba267a3
 ---
 
@@ -67,9 +67,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 5 of 7 | 69%, below threshold |
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -118,13 +118,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ChipGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    ButtonGroup: [0.82, 0.24]
-    FloatButtonGroup: [0.69, 0.18]
-    WaCarouselItem: [0.45, 0.44]
-    MenuGroup: [0.29, 0.19]
-    AvatarGroup: [0.11, 0.21]
+    ButtonGroup: [0.82, 0.19]
+    FloatButtonGroup: [0.69, 0.13]
+    WaCarouselItem: [0.45, 0.39]
+    MenuGroup: [0.29, 0.13]
+    AvatarGroup: [0.11, 0.20]
     NMenuOptionGroup: [0.10, 0.10]
-    NzCardTab: [0.09, 0.41]
+    NzCardTab: [0.09, 0.37]
     BadgeGroup: [0.08, 0.40]
 ```
 

@@ -6,7 +6,7 @@ origin: written
 owner: Hunter Johnston
 ownerSource: manifest
 version: 2.22.0
-score: 70.27
+score: 69.7
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.8798
+  performance: 0.7857
   resilience: 1
   security: 1
   testing: 0
@@ -41,13 +41,13 @@ similar:
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/ContentColor.kt:EmphasizeDim3
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: ec3e090e2201
 ---
 
 # FloatingLayer
 
-[← all components](../../README.md) · 70.3 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 69.7 · svelte · huntabyte/bits-ui
 
 **Author:** `Hunter Johnston` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -57,7 +57,7 @@ fingerprint: ec3e090e2201
 radar-beta
   title FloatingLayer
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["FloatingLayer"]{1.000, 0.833, 0.071, 0.000, 0.880, 1.000, 1.000, 1.000, 0.625, 1.000, 1.000}
+  curve c["FloatingLayer"]{1.000, 0.833, 0.071, 0.000, 0.786, 1.000, 1.000, 1.000, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 88% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 79% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -100,7 +100,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -121,14 +120,14 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Select](bits-ui-select.md) | 55.2 |
-| [Combobox](bits-ui-combobox.md) | 55.6 |
-| [Tooltip](bits-ui-tooltip.md) | 58.0 |
-| [ContextMenu](bits-ui-contextmenu.md) | 60.2 |
-| [Menu](bits-ui-menu.md) | 61.2 |
-| [MenuSub](bits-ui-menusub.md) | 61.5 |
-| [Popover](bits-ui-popover.md) | 61.5 |
-| [DateRangePicker](bits-ui-daterangepicker.md) | 63.9 |
+| [Select](bits-ui-select.md) | 55.4 |
+| [Combobox](bits-ui-combobox.md) | 55.7 |
+| [Tooltip](bits-ui-tooltip.md) | 58.1 |
+| [ContextMenu](bits-ui-contextmenu.md) | 60.3 |
+| [Menu](bits-ui-menu.md) | 61.3 |
+| [MenuSub](bits-ui-menusub.md) | 61.6 |
+| [Popover](bits-ui-popover.md) | 61.6 |
+| [DateRangePicker](bits-ui-daterangepicker.md) | 64.1 |
 
 ## How it compares
 
@@ -138,14 +137,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FloatingLayer: [0.93, 0.50] radius: 8, color: #1a7f37
-    PortalConsumer: [0.82, 0.50]
-    SparkTenantTheme · spark-catalog: [0.72, 0.26]
-    EmphasizeDim1 +7 tied: [0.58, 0.37]
-    IconContext: [0.21, 0.20]
+    PortalConsumer: [0.82, 0.49]
+    SparkTenantTheme · spark-catalog: [0.72, 0.27]
+    EmphasizeDim1 +7 tied: [0.58, 0.38]
+    IconContext: [0.21, 0.16]
     IconToggleButtonSample +1 tied: [0.21, 0.24]
     Portal: [0.18, 0.10]
-    SparkTenantTheme · spark-core: [0.18, 0.26]
-    SectionHeadline: [0.08, 0.69]
+    SparkTenantTheme · spark-core: [0.18, 0.27]
+    SectionHeadline: [0.08, 0.71]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

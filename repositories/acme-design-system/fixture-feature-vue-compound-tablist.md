@@ -36,7 +36,7 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/image/image-group.component.ts:NzImageGroup
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: bbb2de9105e5
 ---
 
@@ -65,9 +65,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 5 of 7 | 75% |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -115,12 +115,12 @@ quadrantChart
     y-axis Low quality --> High quality
     TabList · fixture/feature-vue-compound: [0.93, 0.50] radius: 8, color: #1a7f37
     TabList · headlessui/vue: [0.82, 0.36]
-    CarouselDots: [0.58, 0.15]
-    NzCardTab: [0.37, 0.30]
+    CarouselDots: [0.58, 0.13]
+    NzCardTab: [0.37, 0.28]
     SparkUIProgressBarIndeterminate: [0.25, 0.49]
-    NzImageGroup: [0.19, 0.32]
+    NzImageGroup: [0.19, 0.31]
     SparkUIProgressBar: [0.12, 0.47]
-    Loading: [0.10, 0.22]
+    Loading: [0.10, 0.21]
     LoadingBarProvider: [0.08, 0.10]
 ```
 

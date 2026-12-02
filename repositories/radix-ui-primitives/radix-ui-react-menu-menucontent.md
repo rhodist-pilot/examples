@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.2.1
-score: 54.35
+score: 52.23
 dimensions:
   accessibility: null
   api-design: 0.8
-  code-quality: 0.7263
+  code-quality: 0.5667
   composition: 0.375
   dependencies: 1
   documentation: 0.0714
   i18n: 0
-  performance: 0.6014
+  performance: 0.5
   resilience: 0
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 17
+findings: 15
 failing:
   - component-description
   - composed-content
@@ -29,10 +29,8 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - input-documentation
-  - light-dependencies
   - null-tolerance
   - simple-functions
-  - small-bundle
   - small-files
   - ssr-compatibility
   - state-coverage
@@ -48,13 +46,13 @@ similar:
   - radix-ui/primitives#packages/react/hover-card/src/hover-card.tsx:HoverCardContent
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: cede7fd06da5
 ---
 
 # MenuContent
 
-[← all components](../../README.md) · 54.4 · react · radix-ui/primitives
+[← all components](../../README.md) · 52.2 · react · radix-ui/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +62,7 @@ fingerprint: cede7fd06da5
 radar-beta
   title MenuContent
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["MenuContent"]{1.000, 0.800, 0.071, 0.000, 0.601, 0.726, 1.000, 0.000, 0.000, 0.375, 1.000}
+  curve c["MenuContent"]{1.000, 0.800, 0.071, 0.000, 0.500, 0.567, 1.000, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 5 | 60% |
-| Code Quality | 0.08 | 70% | 6 of 8 | 73% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -107,14 +105,20 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Bundle size | Performance | 32% | The component's built code stays within the organization's budget for its category. | Raw bundle is 36253 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Dependency weight | Performance | 43% | The component delivers little code from outside its own repository. | The component delivers 133.1 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, tslib. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 32% | Raw bundle is 36253 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Dependency weight | Performance | 43% | The component delivers 133.1 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, tslib. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -148,13 +152,13 @@ quadrantChart
     y-axis Low quality --> High quality
     MenuContent: [0.93, 0.50] radius: 8, color: #1a7f37
     Field: [0.82, 0.90]
-    OneTimePasswordFieldInput: [0.47, 0.71]
-    ToolbarToggleItem: [0.43, 0.83]
+    OneTimePasswordFieldInput: [0.47, 0.68]
+    ToolbarToggleItem: [0.43, 0.82]
     Fieldset: [0.35, 0.90]
-    HoverCardContent +1 tied: [0.32, 0.63]
-    MenuItem: [0.30, 0.81]
-    TooltipContent: [0.28, 0.71]
-    CollapsibleContent: [0.08, 0.77]
+    HoverCardContent +1 tied: [0.32, 0.62]
+    MenuItem: [0.30, 0.86]
+    TooltipContent: [0.28, 0.70]
+    CollapsibleContent: [0.08, 0.76]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

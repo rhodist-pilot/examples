@@ -6,7 +6,7 @@ origin: installed
 owner: wangning4567@163.com
 ownerSource: manifest
 version: 2.4.1
-score: 61.88
+score: 60.46
 dimensions:
   accessibility: null
   api-design: 0.6
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.2143
   i18n: null
-  performance: 0.8219
+  performance: 0.5952
   resilience: 0
   security: 1
   testing: 0
@@ -41,13 +41,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/slider/SliderIndicator.tsx:Slider.Indicator
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 25bec349eda3
 ---
 
 # Placeholder
 
-[← all components](../../README.md) · 61.9 · react · react-component/tour
+[← all components](../../README.md) · 60.5 · react · react-component/tour
 
 **Author:** <wangning4567@163.com> · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -57,7 +57,7 @@ fingerprint: 25bec349eda3
 radar-beta
   title Placeholder
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Placeholder"]{1.000, 0.600, 0.214, 0.000, 0.822, 1.000, 1.000, 0.000, 0.750, 1.000}
+  curve c["Placeholder"]{1.000, 0.600, 0.214, 0.000, 0.595, 1.000, 1.000, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 82% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -105,7 +105,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -133,14 +132,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Placeholder: [0.93, 0.50] radius: 8, color: #1a7f37
-    NavigationMenuItem: [0.82, 0.50]
-    SelectItem: [0.80, 0.58]
-    ComboboxPopup: [0.77, 0.36]
-    Slider.Control +2 tied: [0.29, 0.85]
+    NavigationMenuItem: [0.82, 0.55]
+    SelectItem: [0.80, 0.65]
+    ComboboxPopup: [0.77, 0.46]
+    Slider.Control +2 tied: [0.29, 0.84]
     CircularMeter.Label: [0.22, 0.90]
-    ToolbarRoot: [0.15, 0.60]
-    ToolbarButton: [0.10, 0.63]
-    ForwardDividerBubble: [0.08, 0.51]
+    ToolbarRoot: [0.15, 0.67]
+    ToolbarButton: [0.10, 0.68]
+    ForwardDividerBubble: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,29 +6,28 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 83.17
+score: 80.18
 dimensions:
   accessibility: null
   api-design: 0.5
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 0.6354
   documentation: 1
   i18n: 1
-  performance: 0.608
+  performance: 0.1667
   resilience: null
   security: 1
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 10
+findings: 9
 failing:
   - composed-content
   - edge-case-coverage
   - element-access
   - few-runtime-dependencies
   - import-hygiene
-  - light-dependencies
   - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
@@ -41,13 +40,13 @@ similar:
   - ant-design/ant-design#components/typography/Link.tsx:Typography.Link
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 180e5b1881bb
 ---
 
 # Menu.Portal
 
-[← all components](../../README.md) · 83.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +56,7 @@ fingerprint: 180e5b1881bb
 radar-beta
   title Menu.Portal
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Menu.Portal"]{1.000, 0.500, 1.000, 0.740, 0.608, 0.947, 0.635, 1.000, 0.750, 1.000, 1.000}
+  curve c["Menu.Portal"]{1.000, 0.500, 1.000, 0.740, 0.167, 0.917, 0.635, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 6 of 6 | 100% |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 2 of 5 | 61% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -89,18 +88,24 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Dependency weight | Performance | 12% | The component delivers little code from outside its own repository. | The component delivers 742.9 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, @floating-ui/core. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 12% | The component delivers 742.9 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, @floating-ui/core. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -126,7 +131,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yMenu](spark-a11ymenu.md) | 50.8 |
+| [A11yMenu](spark-a11ymenu.md) | 48.8 |
 
 ## Measures the same as
 
@@ -146,14 +151,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Menu.Portal +3 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Typography.Paragraph: [0.82, 0.48]
-    Typography.Link: [0.69, 0.21]
+    Typography.Paragraph: [0.82, 0.58]
+    Typography.Link: [0.69, 0.30]
     AntdProvider +1 tied: [0.38, 0.10]
     Combobox.Portal +2 tied: [0.23, 0.15]
-    PurePanel: [0.16, 0.30]
-    Menu.Separator: [0.13, 0.36]
+    PurePanel: [0.16, 0.40]
+    Menu.Separator: [0.13, 0.35]
     Avatar.User: [0.11, 0.51]
-    Typography.Text: [0.08, 0.21]
+    Typography.Text: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,16 +6,16 @@ origin: installed
 owner: null
 ownerSource: null
 version: 6.3.4
-score: 61.25
+score: 61.62
 dimensions:
   accessibility: 0.76
   api-design: 0.6
-  code-quality: 0.9211
+  code-quality: 0.975
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.9461
+  performance: 0.9286
   resilience: 0.1429
   security: 1
   testing: 0
@@ -44,13 +44,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListPrevButton.tsx:ScrollingList.PrevButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 8090c3312a1c
 ---
 
 # Icon
 
-[← all components](../../README.md) · 61.3 · react · ant-design/ant-design-icons
+[← all components](../../README.md) · 61.6 · react · ant-design/ant-design-icons
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 8090c3312a1c
 radar-beta
   title Icon
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Icon"]{0.760, 1.000, 0.600, 0.000, 0.000, 0.946, 0.921, 1.000, 0.143, 0.750, 1.000}
+  curve c["Icon"]{0.760, 1.000, 0.600, 0.000, 0.000, 0.929, 0.975, 1.000, 0.143, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 95% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 93% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 98% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 14%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -117,7 +117,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -157,14 +156,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Icon · ant-design/icons +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Icon · ant-design/icons: [0.82, 0.66]
-    ActionButton: [0.64, 0.42]
+    Icon · ant-design/icons: [0.82, 0.71]
+    ActionButton: [0.64, 0.22]
     ScrollingList.NextButton +1 tied: [0.50, 0.90]
-    ThoughtChain.Item: [0.22, 0.36]
-    NMenuOption: [0.16, 0.69]
-    Steps: [0.16, 0.70]
-    AddButton: [0.09, 0.62]
-    NzSelectClear: [0.08, 0.81]
+    ThoughtChain.Item: [0.22, 0.17]
+    NMenuOption: [0.16, 0.78]
+    Steps: [0.16, 0.72]
+    AddButton: [0.09, 0.54]
+    NzSelectClear: [0.08, 0.85]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

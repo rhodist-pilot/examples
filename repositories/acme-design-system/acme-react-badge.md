@@ -47,7 +47,7 @@ similar:
   - acme/design-system#feature-swiftui-module/Sources/AcmeTag/Tag.swift:Tag
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 36d30928f8ab
 ---
 
@@ -76,9 +76,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 6 of 6 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -112,7 +112,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -141,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Badge · acme/react: [0.93, 0.50] radius: 8, color: #1a7f37
-    Avatar: [0.82, 0.52]
+    Avatar: [0.82, 0.53]
     ProgressTracker.StepLabel: [0.60, 0.90]
-    Tooltip: [0.42, 0.75]
-    CartBadge: [0.34, 0.67]
-    Tag: [0.32, 0.69]
-    TextComposable · spark: [0.13, 0.83]
-    TypographyItemView: [0.10, 0.67]
-    TextComposable · spark-catalog: [0.08, 0.71]
+    Tooltip: [0.42, 0.78]
+    CartBadge: [0.34, 0.70]
+    Tag: [0.32, 0.71]
+    TextComposable · spark: [0.13, 0.87]
+    TypographyItemView: [0.10, 0.70]
+    TextComposable · spark-catalog: [0.08, 0.74]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

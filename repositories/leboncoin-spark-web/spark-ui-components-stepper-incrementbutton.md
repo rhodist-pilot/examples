@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.12
+score: 77.39
 dimensions:
   accessibility: null
   api-design: 0.6667
-  code-quality: 0.9316
+  code-quality: 0.8917
   composition: 1
   dependencies: 0.6354
   documentation: 0.5625
   i18n: null
-  performance: 0.3907
+  performance: 0.1667
   resilience: 0.8333
   security: 1
   testing: 0.78
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - edge-case-coverage
@@ -29,7 +29,6 @@ failing:
   - import-hygiene
   - input-documentation
   - peer-dependency-correctness
-  - small-bundle
   - small-dependency-tree
   - tree-shakability
   - typed-inputs
@@ -42,13 +41,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/slider/SliderTrack.tsx:Slider.Track
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 061d0b213a30
 ---
 
 # Stepper.IncrementButton
 
-[← all components](../../README.md) · 79.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 061d0b213a30
 radar-beta
   title Stepper.IncrementButton
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Stepper.IncrementButton"]{1.000, 0.667, 0.563, 0.780, 0.391, 0.932, 0.635, 0.833, 1.000, 1.000, 1.000}
+  curve c["Stepper.IncrementButton"]{1.000, 0.667, 0.563, 0.780, 0.167, 0.892, 0.635, 0.833, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
-| Performance | 0.05 | 60% | 1 of 4 · 1 could not be checked | 39%, below threshold |
-| Code Quality | 0.08 | 70% | 7 of 8 | 93% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 89% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 83% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -91,7 +90,6 @@ radar-beta
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children, design, intent, className, ref, disabled. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 50193 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: children, design, intent, className, ref, disabled. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
@@ -100,13 +98,19 @@ radar-beta
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: disabled, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 50193 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -131,7 +135,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yStepper](spark-a11ystepper.md) | 62.0 |
+| [A11yStepper](spark-a11ystepper.md) | 59.6 |
 
 ## Measures the same as
 
@@ -149,13 +153,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Stepper.IncrementButton +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    CircularMeter.Label: [0.82, 0.41]
-    Slider.Control +2 tied: [0.72, 0.36]
-    NavigationMenuViewport: [0.67, 0.11]
+    CircularMeter.Label: [0.82, 0.35]
+    Slider.Control +2 tied: [0.72, 0.30]
+    NavigationMenuViewport: [0.67, 0.12]
     ComboboxList: [0.62, 0.10]
-    Dropdown.Popover: [0.56, 0.48]
-    Meter.Label +1 tied: [0.40, 0.41]
-    Slider.Thumb: [0.27, 0.48]
+    Dropdown.Popover: [0.56, 0.50]
+    Meter.Label +1 tied: [0.40, 0.35]
+    Slider.Thumb: [0.27, 0.44]
     Dialog.CloseButton +1 tied: [0.08, 0.56]
 ```
 

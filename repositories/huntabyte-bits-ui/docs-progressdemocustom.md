@@ -45,7 +45,7 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/toolbar-demo.svelte:ToolbarDemo
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: a96dc8825598
 ---
 
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 4 | 32%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 · 2 could not be checked | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 60% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,12 +104,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Input defaults | API Design | 60% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-
 ## What it renders
 
 7 elements, nested 4 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -128,7 +122,7 @@ DemoContainer
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [DemoContainer](docs-democontainer.md) | `../demo-container.svelte` | 64.0 |
+| [DemoContainer](docs-democontainer.md) | `../demo-container.svelte` | 65.4 |
 | Progress.Root | `bits-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -152,11 +146,11 @@ quadrantChart
     DialogTooltipTest: [0.82, 0.90]
     DataAttrsValueContentMobile: [0.77, 0.60]
     Toc: [0.74, 0.63]
-    ToolbarDemo: [0.63, 0.52]
+    ToolbarDemo: [0.63, 0.53]
     CssVarsDetailsMobile: [0.58, 0.73]
-    AccordionDemoCustomItem: [0.44, 0.38]
-    DialogDemoNested: [0.12, 0.54]
-    TooltipDemoDelayDuration: [0.08, 0.45]
+    AccordionDemoCustomItem: [0.44, 0.37]
+    DialogDemoNested: [0.12, 0.53]
+    TooltipDemoDelayDuration: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

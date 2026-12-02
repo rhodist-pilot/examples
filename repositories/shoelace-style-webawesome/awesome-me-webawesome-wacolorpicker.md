@@ -6,22 +6,22 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 70.62
+score: 70.03
 dimensions:
   accessibility: 0.76
   api-design: 0.8582
-  code-quality: 0.6969
+  code-quality: 0.5958
   composition: 0.625
   dependencies: 1
   documentation: 0.2857
   i18n: 0
-  performance: 0.1229
+  performance: 0.1667
   resilience: 0.5
   security: 1
   testing: 0.8308
   token-compliance: 1
   versioning: 1
-findings: 22
+findings: 19
 failing:
   - changelog
   - component-description
@@ -31,13 +31,10 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - labels-from-page
-  - light-dependencies
   - loading-state-handling
   - locale-aware-formatting
   - semantic-elements
   - simple-functions
-  - small-bundle
-  - small-compressed-bundle
   - small-files
   - ssr-compatibility
   - state-coverage
@@ -53,13 +50,13 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/popover/popover.ts:WaPopover
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: eef009868000
 ---
 
 # WaColorPicker
 
-[← all components](../../README.md) · 70.6 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 70.0 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -69,7 +66,7 @@ fingerprint: eef009868000
 radar-beta
   title WaColorPicker
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaColorPicker"]{0.760, 1.000, 0.858, 0.286, 0.831, 0.123, 0.697, 1.000, 0.000, 0.500, 0.625, 1.000, 1.000}
+  curve c["WaColorPicker"]{0.760, 1.000, 0.858, 0.286, 0.831, 0.167, 0.596, 1.000, 0.000, 0.500, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -82,9 +79,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 86% |
 | Documentation | 0.10 | 70% | 1 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 0 of 5 | 12%, below threshold |
-| Code Quality | 0.08 | 70% | 4 of 7 | 70%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 3 of 6 | 60%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -99,12 +96,10 @@ radar-beta
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the attributes the page passes on the element that carries the component's role, or accept aria-label, aria-labelledby and aria-describedby as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Locale-aware formatting | Internationalization | 0% | Dates, numbers and currency are formatted for the reader's locale. | Use locale-aware formatting APIs for dates, numbers and currency. A hardcoded format is correct in one locale and wrong in hundreds. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 269401 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 49657 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 1126 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -115,14 +110,22 @@ radar-beta
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Input count | API Design | 40% | The component takes few enough inputs to be understood at a glance. | The component takes 16 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Complexity | Code Quality | 45% | No function in the component is too complex to follow. | The most complex function scores 21 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Dependency weight | Performance | 47% | The component delivers little code from outside its own repository. | The component delivers 114.9 KB of code from outside its repository, most of it from @ctrl/tinycolor, @floating-ui/core, @floating-ui/dom. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 269401 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 0% | Gzipped bundle is 49657 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+| Dependency weight | Performance | 47% | The component delivers 114.9 KB of code from outside its repository, most of it from @ctrl/tinycolor, @floating-ui/core, @floating-ui/dom. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -146,14 +149,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaColorPicker: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaTooltip: [0.82, 0.67]
+    WaTooltip: [0.82, 0.62]
     WaSlider: [0.74, 0.64]
-    WaRadioGroup: [0.59, 0.74]
+    WaRadioGroup: [0.59, 0.79]
     WaSwitch: [0.36, 0.90]
-    WaPopover: [0.31, 0.62]
-    WaKnownDate: [0.20, 0.89]
-    WaRating: [0.12, 0.64]
-    WaToastItem: [0.08, 0.70]
+    WaPopover: [0.31, 0.57]
+    WaKnownDate: [0.20, 0.90]
+    WaRating: [0.12, 0.67]
+    WaToastItem: [0.08, 0.75]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

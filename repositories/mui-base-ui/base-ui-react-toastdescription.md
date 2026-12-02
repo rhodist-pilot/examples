@@ -6,26 +6,25 @@ origin: installed
 owner: MUI Team
 ownerSource: manifest
 version: 1.9.0
-score: 65.39
+score: 65.72
 dimensions:
   accessibility: null
   api-design: 0.6
-  code-quality: 0.9053
+  code-quality: 1
   composition: 1
   dependencies: 1
   documentation: 0.4286
   i18n: null
-  performance: 0.956
+  performance: 0.8572
   resilience: 0
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 8
+findings: 7
 failing:
   - edge-case-coverage
   - input-documentation
-  - lint-compliance
   - required-input-defaults
   - test-existence
   - typed-inputs
@@ -39,13 +38,13 @@ similar:
   - mui/base-ui#dialog/viewport/DialogViewport.mjs:DialogViewport
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: b8f985e5dabe
 ---
 
 # ToastDescription
 
-[← all components](../../README.md) · 65.4 · react · mui/base-ui
+[← all components](../../README.md) · 65.7 · react · mui/base-ui
 
 **Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -55,7 +54,7 @@ fingerprint: b8f985e5dabe
 radar-beta
   title ToastDescription
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ToastDescription"]{1.000, 0.600, 0.429, 0.000, 0.956, 0.905, 1.000, 0.000, 1.000, 1.000}
+  curve c["ToastDescription"]{1.000, 0.600, 0.429, 0.000, 0.857, 1.000, 1.000, 0.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,9 +67,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 6 | 43%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 96% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 91% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -92,7 +91,14 @@ radar-beta
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: render, className, style, id, children. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Lint violations | Code Quality | 55% | The component's code meets the organization's lint rules. | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -111,7 +117,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -138,14 +143,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ToastDescription +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    SliderValue: [0.82, 0.61]
-    ComboboxEmpty +8 tied: [0.81, 0.44]
-    SelectValue: [0.12, 0.34]
-    FieldError +3 tied: [0.10, 0.14]
-    ComboboxGroupLabel +10 tied: [0.09, 0.20]
-    DrawerSwipeArea +3 tied: [0.09, 0.48]
+    SliderValue: [0.82, 0.59]
+    ComboboxEmpty +8 tied: [0.81, 0.46]
+    SelectValue: [0.12, 0.33]
+    FieldError +3 tied: [0.10, 0.12]
+    ComboboxGroupLabel +10 tied: [0.09, 0.19]
+    DrawerSwipeArea +3 tied: [0.09, 0.51]
     AccordionPanel +1 tied: [0.08, 0.10]
-    AccordionTrigger: [0.08, 0.47]
+    AccordionTrigger: [0.08, 0.48]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

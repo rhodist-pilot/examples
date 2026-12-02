@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.7.22
-score: 79.76
+score: 79.06
 dimensions:
   accessibility: 0.8636
   api-design: 0.7917
-  code-quality: 0.8593
+  code-quality: 0.7772
   composition: 0.8
   dependencies: 1
   documentation: 0.0714
@@ -42,13 +42,13 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/combobox/combobox.ts:ComboboxOptions
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: e45964086f30
 ---
 
 # RadioGroupOption
 
-[← all components](../../README.md) · 79.8 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 79.1 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: e45964086f30
 radar-beta
   title RadioGroupOption
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["RadioGroupOption"]{0.864, 1.000, 0.792, 0.071, 0.831, 1.000, 0.859, 1.000, 0.750, 0.800, 1.000}
+  curve c["RadioGroupOption"]{0.864, 1.000, 0.792, 0.071, 0.831, 1.000, 0.777, 1.000, 0.750, 0.800, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 79% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 86% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 78% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -124,8 +123,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Form](playground-vue-form.md) | 64.0 |
-| [RadioGroup](playground-vue-radiogroup.md) | 65.9 |
+| [Form](playground-vue-form.md) | 60.0 |
+| [RadioGroup](playground-vue-radiogroup.md) | 61.9 |
 
 ## How it compares
 
@@ -135,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RadioGroupOption: [0.93, 0.50] radius: 8, color: #1a7f37
-    ListboxOption: [0.82, 0.38]
+    ListboxOption: [0.82, 0.36]
     ComboboxOption: [0.66, 0.10]
-    ListboxOptions: [0.54, 0.62]
-    MenuItem · headlessui/vue: [0.32, 0.65]
-    ComboboxOptions: [0.20, 0.33]
-    ListboxButton: [0.17, 0.79]
-    ComboboxButton: [0.17, 0.58]
-    ComboboxInput: [0.08, 0.20]
+    ListboxOptions: [0.54, 0.61]
+    MenuItem · headlessui/vue: [0.32, 0.67]
+    ComboboxOptions: [0.20, 0.34]
+    ListboxButton: [0.17, 0.90]
+    ComboboxButton: [0.17, 0.71]
+    ComboboxInput: [0.08, 0.23]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

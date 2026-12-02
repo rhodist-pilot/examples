@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.3.1
-score: 35.24
+score: 33.44
 dimensions:
   accessibility: 0.5263
   api-design: 0.25
-  code-quality: 0.8737
+  code-quality: 0.8
   composition: 0
   dependencies: 1
   documentation: 0
   i18n: 0.6667
-  performance: 0.8974
+  performance: 0.6667
   resilience: 0
   security: 0.4348
   testing: 0
@@ -62,13 +62,13 @@ similar:
   - ant-design/ant-design#components/color-picker/components/PanelPresets.tsx:PanelPresets
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: d35df36f060a
 ---
 
 # Widget
 
-[← all components](../../README.md) · 35.2 · react · rhodist-pilot/known-components
+[← all components](../../README.md) · 33.4 · react · rhodist-pilot/known-components
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -78,7 +78,7 @@ fingerprint: d35df36f060a
 radar-beta
   title Widget
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Widget"]{0.526, 0.076, 0.250, 0.000, 0.000, 0.897, 0.874, 1.000, 0.667, 0.000, 0.000, 0.435}
+  curve c["Widget"]{0.526, 0.076, 0.250, 0.000, 0.000, 0.667, 0.800, 1.000, 0.667, 0.000, 0.000, 0.435}
   max 1
   min 0
   showLegend false
@@ -91,9 +91,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 3 | 25%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 90% |
-| Code Quality | 0.08 | 70% | 6 of 8 | 87% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 67% |
+| Code Quality | 0.08 | 70% | 4 of 6 | 80% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 0 of 3 | 0%, below threshold |
@@ -114,7 +114,7 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: data, isOpen, isClosed, clickHandler, oldProp, rawHtml. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the attributes the page passes on the element that carries the component's role, or accept aria-label, aria-labelledby and aria-describedby as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
 | Debug leftovers | Code Quality | 0% | The component ships no debugging output. | Remove the 1 debug artifact(s). They pollute the console, risk leaking information, and signal unfinished work. |
 | Protected storage | Security | 0% | The component keeps no sensitive data where other scripts can read it. | Keep sensitive values out of storage other code can read: browser storage on the web, unprotected preferences on a device. Use the platform's protected store, or keep them in memory. |
 | Hardcoded secrets | Security | 0% | The component's source holds no secrets, keys or tokens. | Remove hardcoded secrets, API keys and tokens from source. Read them from environment configuration or a secrets manager instead. |
@@ -143,7 +143,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -178,13 +177,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Widget: [0.93, 0.50] radius: 8, color: #1a7f37
-    DropShadowItemView: [0.82, 0.78]
-    LinkButton · repo/ssr-testing +1 tied: [0.59, 0.69]
-    PickerButton: [0.56, 0.84]
-    PanelPresets: [0.51, 0.72]
-    Page · repo/ssr-testing: [0.30, 0.74]
-    DocsPager: [0.29, 0.74]
-    ProgressTrackerIndicatorUIControl: [0.14, 0.80]
+    DropShadowItemView: [0.82, 0.79]
+    LinkButton · repo/ssr-testing +1 tied: [0.59, 0.70]
+    PickerButton: [0.56, 0.85]
+    PanelPresets: [0.51, 0.74]
+    Page · repo/ssr-testing: [0.30, 0.75]
+    DocsPager: [0.29, 0.77]
+    ProgressTrackerIndicatorUIControl: [0.14, 0.81]
     NzAnchorLink: [0.08, 0.90]
 ```
 

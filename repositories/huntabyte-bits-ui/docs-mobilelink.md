@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 61.18
+score: 62.97
 dimensions:
   accessibility: 1
   api-design: 0.25
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.6335
+  performance: 1
   resilience: 0.25
   security: 0.8696
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 16
+findings: 14
 failing:
   - changelog
   - component-description
@@ -30,9 +30,7 @@ failing:
   - import-hygiene
   - input-defaults
   - input-documentation
-  - light-dependencies
   - null-tolerance
-  - small-bundle
   - state-coverage
   - test-existence
   - typed-inputs
@@ -47,13 +45,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/ui/scroll-area.svelte:ScrollArea
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: e16a152f1d19
 ---
 
 # MobileLink
 
-[← all components](../../README.md) · 61.2 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 63.0 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +61,7 @@ fingerprint: e16a152f1d19
 radar-beta
   title MobileLink
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["MobileLink"]{1.000, 1.000, 0.250, 0.000, 0.000, 0.633, 0.938, 1.000, 0.250, 1.000, 0.870}
+  curve c["MobileLink"]{1.000, 1.000, 0.250, 0.000, 0.000, 1.000, 0.917, 1.000, 0.250, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -76,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 4 | 25%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 4 | 63% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -96,7 +94,6 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: onClose, href, children, class. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 101249 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: onClose, href, children, class. |
@@ -105,8 +102,16 @@ radar-beta
 | Unsafe URLs | Security | 0% | Every dynamic value placed in a URL is validated first. | Validate or sanitize dynamic values interpolated into URL-position attributes (href, src, action). Unsanitized URLs enable open redirects and injection. |
 | Input defaults | API Design | 25% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 25% | Every optional input can be left out without breaking the component. | Add defensive access for the 3 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Dependency weight | Performance | 48% | The component delivers little code from outside its own repository. | The component delivers 106.5 KB of code from outside its repository, most of it from tailwind-merge, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 101249 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Dependency weight | Performance | 48% | The component delivers 106.5 KB of code from outside its repository, most of it from tailwind-merge, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## What it renders
 
@@ -127,7 +132,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [MobileNav](docs-mobilenav.md) | 51.9 |
+| [MobileNav](docs-mobilenav.md) | 53.5 |
 
 ## How it compares
 
@@ -137,13 +142,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MobileLink: [0.93, 0.50] radius: 8, color: #1a7f37
-    A: [0.82, 0.52]
-    Button · docs: [0.18, 0.57]
-    Steps: [0.14, 0.64]
-    ToolbarLink: [0.12, 0.62]
-    ScrollArea: [0.10, 0.35]
-    RouterLink · vue-router: [0.09, 0.61]
-    CopyCodeButton: [0.09, 0.51]
+    A: [0.82, 0.53]
+    Button · docs: [0.18, 0.60]
+    Steps: [0.14, 0.59]
+    ToolbarLink: [0.12, 0.57]
+    ScrollArea: [0.10, 0.26]
+    RouterLink · vue-router: [0.09, 0.60]
+    CopyCodeButton: [0.09, 0.49]
     ScrollingList.SkipButton: [0.08, 0.90]
 ```
 

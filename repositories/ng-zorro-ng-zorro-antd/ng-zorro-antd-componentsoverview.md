@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0-NOT-USED
-score: 52.49
+score: 52.32
 dimensions:
   accessibility: 0.85
   api-design: 1
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.6
   dependencies: 1
   documentation: 0.1
@@ -55,13 +55,13 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Drawer.tsx:A11yDrawer
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: fb48ce133dc3
 ---
 
 # ComponentsOverview
 
-[← all components](../../README.md) · 52.5 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 52.3 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -71,7 +71,7 @@ fingerprint: fb48ce133dc3
 radar-beta
   title ComponentsOverview
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ComponentsOverview"]{0.850, 0.044, 1.000, 0.100, 0.000, 1.000, 0.938, 1.000, 0.163, 0.000, 0.600, 0.870}
+  curve c["ComponentsOverview"]{0.850, 0.044, 1.000, 0.100, 0.000, 1.000, 0.917, 1.000, 0.163, 0.000, 0.600, 0.870}
   max 1
   min 0
   showLegend false
@@ -84,9 +84,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 3 · 2 could not be checked | 100% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 3 | 16%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -107,7 +107,7 @@ radar-beta
 | Empty state | Resilience & Error Handling | 0% | The component shows something meaningful when it has no data. | Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the attributes the page passes on the element that carries the component's role, or accept aria-label, aria-labelledby and aria-describedby as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Shadow tokens | Design Token Compliance | 0% | Every shadow value that a design token could carry comes from one. | Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. |
@@ -128,8 +128,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -192,14 +190,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComponentsOverview: [0.93, 0.50] radius: 8, color: #1a7f37
-    A11yLinkBox: [0.82, 0.84]
-    A11yAccordion: [0.71, 0.90]
-    Header: [0.71, 0.86]
-    A11yPopover: [0.34, 0.65]
-    A11yDrawer: [0.33, 0.65]
-    A11yCollapsible: [0.31, 0.79]
-    A11yFileUpload: [0.15, 0.61]
-    A11yTabs: [0.08, 0.42]
+    A11yLinkBox: [0.82, 0.80]
+    A11yAccordion: [0.71, 0.80]
+    Header: [0.71, 0.90]
+    A11yPopover: [0.34, 0.54]
+    A11yDrawer: [0.33, 0.54]
+    A11yCollapsible: [0.31, 0.80]
+    A11yFileUpload: [0.15, 0.45]
+    A11yTabs: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

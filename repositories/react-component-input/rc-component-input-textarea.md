@@ -6,16 +6,16 @@ origin: installed
 owner: null
 ownerSource: null
 version: 1.4.2
-score: 71.74
+score: 70.76
 dimensions:
   accessibility: 1
   api-design: 0.5714
-  code-quality: 0.9132
+  code-quality: 0.9125
   composition: 0.75
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.8475
+  performance: 0.6667
   resilience: 0.7917
   security: 1
   testing: 0
@@ -43,13 +43,13 @@ similar:
   - react-component/slider#es/Slider.js:Slider
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 5f10fcf96c4a
 ---
 
 # TextArea
 
-[← all components](../../README.md) · 71.7 · react · react-component/input
+[← all components](../../README.md) · 70.8 · react · react-component/input
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 5f10fcf96c4a
 radar-beta
   title TextArea
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["TextArea"]{1.000, 1.000, 0.571, 0.375, 0.000, 0.848, 0.913, 1.000, 0.792, 0.750, 1.000}
+  curve c["TextArea"]{1.000, 1.000, 0.571, 0.375, 0.000, 0.667, 0.912, 1.000, 0.792, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 6 | 57%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 85% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 91% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 67% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 91% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 79% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -114,7 +114,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -130,8 +129,8 @@ BaseInput
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [BaseInput](rc-component-input-baseinput.md) | `./BaseInput` | 59.7 |
-| [ResizableTextArea](rc-component-input-resizabletextarea.md) | `./ResizableTextArea` | 67.7 |
+| [BaseInput](rc-component-input-baseinput.md) | `./BaseInput` | 58.0 |
+| [ResizableTextArea](rc-component-input-resizabletextarea.md) | `./ResizableTextArea` | 67.4 |
 
 ## How it compares
 
@@ -141,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TextArea: [0.93, 0.50] radius: 8, color: #1a7f37
-    Input · rc-component/input: [0.82, 0.40]
-    Mentions: [0.74, 0.18]
-    ResizableTextArea: [0.59, 0.37]
-    Input · rc-component/select: [0.46, 0.21]
+    Input · rc-component/input: [0.82, 0.39]
+    Mentions: [0.74, 0.19]
+    ResizableTextArea: [0.59, 0.40]
+    Input · rc-component/select: [0.46, 0.17]
     Slider: [0.32, 0.10]
-    Rate: [0.20, 0.36]
-    ColorPicker · antd: [0.14, 0.52]
-    SwitchRoot: [0.08, 0.39]
+    Rate: [0.20, 0.35]
+    ColorPicker · antd: [0.14, 0.53]
+    SwitchRoot: [0.08, 0.42]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

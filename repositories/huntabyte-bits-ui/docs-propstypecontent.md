@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 65.22
+score: 65.12
 dimensions:
   accessibility: 1
   api-design: 0.75
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.9838
+  performance: 1
   resilience: null
   security: 1
   testing: 0
@@ -44,13 +44,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-vertical.svelte:SliderDemoVertical
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 43475c8cb4f8
 ---
 
 # PropsTypeContent
 
-[← all components](../../README.md) · 65.2 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 65.1 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 43475c8cb4f8
 radar-beta
   title PropsTypeContent
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["PropsTypeContent"]{1.000, 1.000, 0.750, 0.000, 0.000, 0.984, 0.938, 1.000, 0.000, 0.375, 1.000}
+  curve c["PropsTypeContent"]{1.000, 1.000, 0.750, 0.000, 0.000, 1.000, 0.917, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 · 2 could not be checked | 98% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -101,12 +101,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
 
 ## What it renders
 
@@ -136,10 +130,10 @@ div
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Code | `#lib/components/markdown/code.svelte` | _not audited_ |
-| [Info](../haruaki07-phosphor-svelte/i/phosphor-svelte-info.md) | `phosphor-svelte/lib/Info` | 58.8 |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.6 |
+| [Info](../haruaki07-phosphor-svelte/i/phosphor-svelte-info.md) | `phosphor-svelte/lib/Info` | 57.5 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 77.2 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 77.3 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 74.6 |
 | ScrollArea | `#lib/components/ui/scroll-area.svelte` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -150,7 +144,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [PropsTable](docs-propstable.md) | 61.0 |
+| [PropsTable](docs-propstable.md) | 60.9 |
 
 ## Measures the same as
 
@@ -168,13 +162,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PropsTypeContent +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    MeterDemo: [0.82, 0.28]
+    MeterDemo: [0.82, 0.26]
     CssVarsDetailsMobile: [0.74, 0.47]
-    SliderDemo +1 tied: [0.66, 0.34]
-    ProgressDemo: [0.47, 0.26]
-    DataAttrsValueContentMobile: [0.22, 0.33]
-    DialogTooltipTest: [0.12, 0.66]
-    TooltipDemoCustomAnchor: [0.10, 0.25]
+    SliderDemo +1 tied: [0.66, 0.35]
+    ProgressDemo: [0.47, 0.22]
+    DataAttrsValueContentMobile: [0.22, 0.31]
+    DialogTooltipTest: [0.12, 0.69]
+    TooltipDemoCustomAnchor: [0.10, 0.22]
     CalendarDemoPresets: [0.08, 0.10]
 ```
 

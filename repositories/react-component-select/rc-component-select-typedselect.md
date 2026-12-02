@@ -6,22 +6,22 @@ origin: installed
 owner: null
 ownerSource: null
 version: 1.12.1
-score: 59
+score: 59.51
 dimensions:
   accessibility: null
   api-design: 0.5714
-  code-quality: 0.6896
+  code-quality: 0.7178
   composition: 1
   dependencies: 1
   documentation: 0.2143
   i18n: null
-  performance: 0.4897
+  performance: 0.5238
   resilience: 0.44
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 16
+findings: 13
 failing:
   - changelog
   - component-description
@@ -29,12 +29,9 @@ failing:
   - error-containment
   - few-inputs
   - input-documentation
-  - light-dependencies
-  - lint-compliance
   - loading-state-handling
   - required-input-defaults
   - simple-functions
-  - small-bundle
   - test-existence
   - tree-shakability
   - typed-inputs
@@ -47,13 +44,13 @@ similar:
   - ant-design/x#es/attachments/index.js:Attachments
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 603bf716e7e3
 ---
 
 # TypedSelect
 
-[← all components](../../README.md) · 59.0 · react · react-component/select
+[← all components](../../README.md) · 59.5 · react · react-component/select
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +60,7 @@ fingerprint: 603bf716e7e3
 radar-beta
   title TypedSelect
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["TypedSelect"]{1.000, 0.571, 0.214, 0.000, 0.490, 0.690, 1.000, 0.440, 1.000, 1.000}
+  curve c["TypedSelect"]{1.000, 0.571, 0.214, 0.000, 0.524, 0.718, 1.000, 0.440, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 6 | 57%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 5 | 49%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 8 | 69%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 52%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 72% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 44%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -102,11 +99,18 @@ radar-beta
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: id, mode, prefixCls, backfill, fieldNames, showSearch, searchValue, onSearch, autoClearSearchValue, filterOption, optionFilterProp, filterSort, onSelect, onDeselect, onActive, popupMatchSelectWidth, optionLabelProp, options, optionRender, children, defaultActiveFirstOption, menuItemSelectedIcon, virtual, direction, listHeight, listItemHeight, labelRender, value, defaultValue, labelInValue, onChange, maxCount, classNames, styles. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Bundle size | Performance | 7% | The component's built code stays within the organization's budget for its category. | Raw bundle is 88152 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Missing required inputs | Resilience & Error Handling | 20% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'id', 'mode', 'backfill', 'fieldNames', 'showSearch', 'searchValue', 'autoClearSearchValue', 'filterOption', 'onSelect', 'onDeselect', 'options', 'optionRender', 'children', 'defaultActiveFirstOption', 'menuItemSelectedIcon', 'virtual', 'direction', 'labelRender', 'value', 'defaultValue', 'onChange', 'maxCount', 'classNames', 'styles', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Dependency weight | Performance | 29% | The component delivers little code from outside its own repository. | The component delivers 239.1 KB of code from outside its repository, most of it from @rc-component/trigger, @rc-component/virtual-list, @rc-component/util. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Lint violations | Code Quality | 40% | The component's code meets the organization's lint rules. | Fix the 4 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 7% | Raw bundle is 88152 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Dependency weight | Performance | 29% | The component delivers 239.1 KB of code from outside its repository, most of it from @rc-component/trigger, @rc-component/virtual-list, @rc-component/util. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Lint violations | Code Quality | 40% | Fix the 4 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -125,7 +129,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -154,13 +157,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TypedSelect: [0.93, 0.50] radius: 8, color: #1a7f37
-    GenericTreeSelect: [0.82, 0.65]
-    Cascader: [0.81, 0.83]
-    Mentions: [0.22, 0.62]
-    SliderRoot: [0.18, 0.72]
-    Attachments: [0.17, 0.67]
-    AccordionRoot: [0.16, 0.80]
-    ToggleGroup: [0.11, 0.66]
+    GenericTreeSelect: [0.82, 0.61]
+    Cascader: [0.81, 0.80]
+    Mentions: [0.22, 0.55]
+    SliderRoot: [0.18, 0.70]
+    Attachments: [0.17, 0.64]
+    AccordionRoot: [0.16, 0.82]
+    ToggleGroup: [0.11, 0.62]
     Dropdown: [0.08, 0.90]
 ```
 

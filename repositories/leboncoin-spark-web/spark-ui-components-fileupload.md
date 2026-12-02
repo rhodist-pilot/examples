@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.09
+score: 75.52
 dimensions:
   accessibility: 0.8125
   api-design: 0.7606
-  code-quality: 0.8026
+  code-quality: 0.6875
   composition: 0.8
   dependencies: 0.6354
   documentation: 0.7708
   i18n: 0.5334
-  performance: 0.697
+  performance: 0.1667
   resilience: 0.4265
   security: 1
   testing: 0.8308
@@ -48,13 +48,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/segmented-gauge/SegmentedGauge.tsx:SegmentedGauge
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 43280110f322
 ---
 
 # FileUpload
 
-[← all components](../../README.md) · 79.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +64,7 @@ fingerprint: 43280110f322
 radar-beta
   title FileUpload
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["FileUpload"]{0.813, 1.000, 0.761, 0.771, 0.831, 0.697, 0.803, 0.635, 0.533, 0.426, 0.800, 1.000, 1.000}
+  curve c["FileUpload"]{0.813, 1.000, 0.761, 0.771, 0.831, 0.167, 0.688, 0.635, 0.533, 0.426, 0.800, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 7 | 76% |
 | Documentation | 0.10 | 70% | 6 of 7 | 77% |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 6 of 8 | 80% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 69%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 53% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 43%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -94,7 +94,7 @@ radar-beta
 | Empty state | Resilience & Error Handling | 0% | The component shows something meaningful when it has no data. | Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the attributes the page passes on the element that carries the component's role, or accept aria-label, aria-labelledby and aria-describedby as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 1039 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
@@ -112,8 +112,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -141,7 +139,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yFileUpload](spark-a11yfileupload.md) | 54.4 |
+| [A11yFileUpload](spark-a11yfileupload.md) | 51.5 |
 
 ## How it compares
 
@@ -151,14 +149,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FileUpload: [0.93, 0.50] radius: 8, color: #1a7f37
-    Slider: [0.82, 0.90]
-    RadioGroup: [0.52, 0.84]
-    InputOTP: [0.50, 0.56]
-    SegmentedControl: [0.32, 0.75]
-    SegmentedGauge: [0.30, 0.73]
+    Slider: [0.82, 0.89]
+    RadioGroup: [0.52, 0.90]
+    InputOTP: [0.50, 0.60]
+    SegmentedControl: [0.32, 0.80]
+    SegmentedGauge: [0.30, 0.75]
     Accordion: [0.29, 0.66]
-    CheckboxGroup: [0.13, 0.44]
-    Progress: [0.08, 0.56]
+    CheckboxGroup: [0.13, 0.47]
+    Progress: [0.08, 0.63]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

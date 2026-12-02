@@ -36,7 +36,7 @@ similar:
   - tusen-ai/naive-ui#src/gradient-text/src/GradientText.tsx:GradientText
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 2da31b2c293f
 ---
 
@@ -65,9 +65,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 5 | 92% |
 | Documentation | 0.10 | 70% | 6 of 7 | 81% |
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -116,13 +116,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Chip · fixture/feature-vue-indirection: [0.93, 0.50] radius: 8, color: #1a7f37
     Banner: [0.82, 0.44]
-    Blockquote · naive-ui: [0.43, 0.28]
+    Blockquote · naive-ui: [0.43, 0.27]
     Chip · fixture/feature-npm-peers: [0.38, 0.38]
     P · naive-ui: [0.33, 0.10]
     GradientText: [0.31, 0.12]
-    NzHighlight: [0.15, 0.16]
-    LogLine: [0.14, 0.26]
-    WordCount: [0.08, 0.27]
+    NzHighlight: [0.15, 0.18]
+    LogLine: [0.14, 0.25]
+    WordCount: [0.08, 0.25]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

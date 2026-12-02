@@ -6,16 +6,16 @@ origin: written
 owner: "@hsuanxyz"
 ownerSource: codeowners
 version: 22.2.1
-score: 80.16
+score: 78.15
 dimensions:
   accessibility: null
   api-design: 1
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.8754
+  performance: 0.5952
   resilience: null
   security: 1
   testing: 0.7
@@ -41,13 +41,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/KeyCaster.vue:KeyCaster
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 934c4622510f
 ---
 
 # NzModalTitle
 
-[← all components](../../README.md) · 80.2 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 78.2 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@hsuanxyz](https://github.com/hsuanxyz) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: 934c4622510f
 radar-beta
   title NzModalTitle
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["NzModalTitle"]{1.000, 1.000, 0.000, 0.700, 0.875, 0.938, 1.000, 0.750, 1.000, 1.000}
+  curve c["NzModalTitle"]{1.000, 1.000, 0.000, 0.700, 0.595, 0.917, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 4 of 5 | 88% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -100,7 +100,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -125,14 +124,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzModalTitle: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTooltip: [0.82, 0.38]
+    NzTooltip: [0.82, 0.44]
     MenuDivider: [0.27, 0.30]
     DropdownRenderOption: [0.25, 0.10]
-    Tabs: [0.24, 0.67]
-    KeyCaster: [0.22, 0.26]
-    InputOTP.Separator: [0.10, 0.51]
+    Tabs: [0.24, 0.70]
+    KeyCaster: [0.22, 0.20]
+    InputOTP.Separator: [0.10, 0.47]
     DropdownDivider: [0.10, 0.29]
-    Separator: [0.08, 0.60]
+    Separator: [0.08, 0.63]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

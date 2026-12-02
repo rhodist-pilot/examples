@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 85.11
+score: 82.01
 dimensions:
   accessibility: 1
   api-design: 0.9167
-  code-quality: 0.9684
+  code-quality: 0.95
   composition: 0.75
   dependencies: 0.6354
   documentation: 0.6875
   i18n: 1
-  performance: 0.7385
+  performance: 0.1667
   resilience: 0.5
   security: 1
   testing: 0.74
@@ -41,13 +41,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogBody.tsx:AlertDialog.Body
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 09b28b9c2e02
 ---
 
 # SegmentedGauge.Segment
 
-[← all components](../../README.md) · 85.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 82.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 09b28b9c2e02
 radar-beta
   title SegmentedGauge.Segment
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SegmentedGauge.Segment"]{1.000, 1.000, 0.917, 0.688, 0.740, 0.739, 0.968, 0.635, 1.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["SegmentedGauge.Segment"]{1.000, 1.000, 0.917, 0.688, 0.740, 0.167, 0.950, 0.635, 1.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 92% |
 | Documentation | 0.10 | 70% | 5 of 7 | 69%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 3 of 5 | 74% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 97% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 95% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -98,7 +98,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -123,13 +122,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SegmentedGauge.Segment: [0.93, 0.50] radius: 8, color: #1a7f37
-    SegmentedGauge.Track: [0.82, 0.33]
-    InputGroup.LeadingAddon +1 tied: [0.44, 0.30]
-    Dropdown.Divider: [0.33, 0.29]
-    AlertDialog.Body +1 tied: [0.23, 0.37]
+    SegmentedGauge.Track: [0.82, 0.31]
+    InputGroup.LeadingAddon +1 tied: [0.44, 0.27]
+    Dropdown.Divider: [0.33, 0.26]
+    AlertDialog.Body +1 tied: [0.23, 0.35]
     Stepper.Input: [0.15, 0.19]
-    Drawer.Body: [0.14, 0.32]
-    Popover.Content: [0.11, 0.36]
+    Drawer.Body: [0.14, 0.29]
+    Popover.Content: [0.11, 0.37]
     Wave: [0.08, 0.10]
 ```
 

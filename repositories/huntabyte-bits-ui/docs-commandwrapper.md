@@ -41,7 +41,7 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/icons/IconsExamples.kt:NavigationBarItemLayout
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: e3768e7ec26d
 ---
 
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 4 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -118,13 +118,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CommandWrapper: [0.93, 0.50] radius: 8, color: #1a7f37
-    AnimatedButtons +1 tied: [0.82, 0.58]
-    Skeleton.Node: [0.62, 0.75]
-    Providers: [0.48, 0.24]
-    NavigationBarItemLayout: [0.39, 0.44]
+    AnimatedButtons +1 tied: [0.82, 0.51]
+    Skeleton.Node: [0.62, 0.83]
+    Providers: [0.48, 0.14]
+    NavigationBarItemLayout: [0.39, 0.42]
     Carousel.Controls: [0.20, 0.90]
-    AccessibleIcon: [0.13, 0.73]
-    SlotArea: [0.13, 0.30]
+    AccessibleIcon: [0.13, 0.79]
+    SlotArea: [0.13, 0.23]
     FileUpload.Context +1 tied: [0.08, 0.89]
 ```
 

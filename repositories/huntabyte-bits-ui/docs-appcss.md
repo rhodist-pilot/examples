@@ -6,29 +6,28 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 59.66
+score: 61.48
 dimensions:
   accessibility: null
   api-design: 0.5
-  code-quality: 0.9983
+  code-quality: 0.9978
   composition: 0.375
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.7273
+  performance: 1
   resilience: null
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 11
+findings: 10
 failing:
   - changelog
   - component-description
   - composed-content
   - edge-case-coverage
   - element-access
-  - small-bundle
   - state-coverage
   - style-overrides
   - test-existence
@@ -42,13 +41,13 @@ similar:
   - sveltejs/svelte#src/internal/client/render.js:Render
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: f5ff7d64f93a
 ---
 
 # AppCss
 
-[← all components](../../README.md) · 59.7 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 61.5 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: f5ff7d64f93a
 radar-beta
   title AppCss
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["AppCss"]{1.000, 0.500, 0.000, 0.000, 0.727, 0.998, 1.000, 0.375, 1.000}
+  curve c["AppCss"]{1.000, 0.500, 0.000, 0.000, 1.000, 0.998, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 4 | 73% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -91,12 +90,19 @@ radar-beta
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 103007 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 103007 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## What it renders
 
@@ -129,13 +135,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     AppCss +8 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorSample: [0.82, 0.58]
-    DirectiveTestHost +1 tied: [0.82, 0.39]
-    DefaultRenderEmpty: [0.55, 0.75]
-    DraggableCore: [0.50, 0.33]
+    ColorSample: [0.82, 0.55]
+    DirectiveTestHost +1 tied: [0.82, 0.40]
+    DefaultRenderEmpty: [0.55, 0.73]
+    DraggableCore: [0.50, 0.26]
     SwitchCardPreviewContent: [0.44, 0.89]
-    ScrollLock: [0.25, 0.58]
-    MockList +3 tied: [0.15, 0.70]
+    ScrollLock: [0.25, 0.53]
+    MockList +3 tied: [0.15, 0.68]
     BadgeIntentPreview: [0.08, 0.90]
 ```
 

@@ -36,7 +36,7 @@ similar:
   - sveltejs/kit#tests/src/tests/calendar/calendar-spread-props-test.svelte:CalendarSpreadPropsTest
 contract: 0.1.0
 ir: 0.26.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: da840f5911b1
 ---
 
@@ -65,9 +65,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
-| Performance | 0.05 | 60% | 2 of 2 · 3 could not be checked | 100% |
-| Code Quality | 0.08 | 70% | 6 of 6 · 2 could not be checked | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -93,10 +93,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Lint against the contract's rules.** Rhodist checks every component against the lint rules in the contract, never a repository's own lint setup. That did not happen here: the contract lists no lint rules, the linter could not run, or the component is in Swift or Kotlin, which Rhodist does not lint yet. Left out: Lint violations (Code Quality), Framework practices (Code Quality).
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -120,12 +116,12 @@ quadrantChart
     y-axis Low quality --> High quality
     SparkProgressBarIndeterminate: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkProgressBar: [0.82, 0.50]
-    RatingDisplayView: [0.23, 0.55]
-    RatingSimpleLarge: [0.22, 0.44]
-    DividerView: [0.17, 0.19]
-    CalendarSpreadPropsTest: [0.17, 0.21]
-    RatingSimple: [0.12, 0.44]
-    ConfigurationItemView +1 tied: [0.11, 0.40]
+    RatingDisplayView: [0.23, 0.54]
+    RatingSimpleLarge: [0.22, 0.45]
+    DividerView: [0.17, 0.26]
+    CalendarSpreadPropsTest: [0.17, 0.27]
+    RatingSimple: [0.12, 0.46]
+    ConfigurationItemView +1 tied: [0.11, 0.42]
     WaFormatBytes: [0.08, 0.10]
 ```
 

@@ -6,29 +6,28 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.7.22
-score: 81.22
+score: 80.84
 dimensions:
   accessibility: 0.75
   api-design: 1
-  code-quality: 0.8154
+  code-quality: 0.7078
   composition: 1
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.8966
+  performance: 1
   resilience: 1
   security: 1
   testing: 0.74
   token-compliance: 1
   versioning: null
-findings: 10
+findings: 9
 failing:
   - component-description
   - edge-case-coverage
   - input-documentation
   - semantic-elements
   - simple-functions
-  - small-bundle
   - state-coverage
   - usage-examples
   - usage-guidance
@@ -41,13 +40,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/select/option-group.component.ts:NzOptionGroup
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 5953565ada57
 ---
 
 # TabList
 
-[← all components](../../README.md) · 81.2 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 80.8 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +56,7 @@ fingerprint: 5953565ada57
 radar-beta
   title TabList
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["TabList"]{0.750, 1.000, 1.000, 0.071, 0.740, 0.897, 0.815, 1.000, 1.000, 1.000, 1.000}
+  curve c["TabList"]{0.750, 1.000, 1.000, 0.071, 0.740, 1.000, 0.708, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 4 of 5 | 90% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 82% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 71% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -94,14 +93,20 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Bundle size | Performance | 55% | The component's built code stays within the organization's budget for its category. | Raw bundle is 29122 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 55% | Raw bundle is 29122 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -122,9 +127,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TabsInDialog](playground-vue-tabsindialog.md) | 62.7 |
-| [Tabs](playground-vue-tabs.md) | 65.4 |
-| [SimpleTabs](playground-vue-simpletabs.md) | 66.3 |
+| [TabsInDialog](playground-vue-tabsindialog.md) | 58.5 |
+| [Tabs](playground-vue-tabs.md) | 61.6 |
+| [SimpleTabs](playground-vue-simpletabs.md) | 62.2 |
 
 ## How it compares
 
@@ -134,14 +139,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TabList · headlessui/vue: [0.93, 0.50] radius: 8, color: #1a7f37
-    TabList · fixture/feature-vue-compound: [0.82, 0.86]
+    TabList · fixture/feature-vue-compound: [0.82, 0.88]
     Hidden: [0.26, 0.10]
     Portal +1 tied: [0.17, 0.41]
-    NzOptionGroup: [0.16, 0.42]
+    NzOptionGroup: [0.16, 0.36]
     PortalGroup: [0.16, 0.30]
-    NzDescriptionsItem: [0.14, 0.31]
-    ForcePortalRoot: [0.12, 0.10]
-    PopoverOverlay: [0.08, 0.49]
+    NzDescriptionsItem: [0.14, 0.26]
+    ForcePortalRoot: [0.12, 0.12]
+    PopoverOverlay: [0.08, 0.52]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

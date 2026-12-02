@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.2.10
-score: 77.19
+score: 76.62
 dimensions:
   accessibility: null
   api-design: 0.7
-  code-quality: 0.9368
+  code-quality: 0.9
   composition: 0.75
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.8878
+  performance: 0.8572
   resilience: 0.9167
   security: 1
   testing: 0.7692
@@ -41,13 +41,13 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/listbox/listbox.tsx:Listbox
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 0c3df212015c
 ---
 
 # Checkbox
 
-[← all components](../../README.md) · 77.2 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 76.6 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 0c3df212015c
 radar-beta
   title Checkbox
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Checkbox"]{1.000, 0.700, 0.071, 0.769, 0.888, 0.937, 1.000, 0.917, 0.750, 1.000}
+  curve c["Checkbox"]{1.000, 0.700, 0.071, 0.769, 0.857, 0.900, 1.000, 0.917, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 70% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
-| Performance | 0.05 | 60% | 5 of 5 | 89% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 90% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 92% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -119,7 +118,7 @@ Fragment
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [FormFields](headlessui-react-formfields.md) | `../../internal/form-fields` | 55.6 |
+| [FormFields](headlessui-react-formfields.md) | `../../internal/form-fields` | 55.8 |
 
 ## How it compares
 
@@ -129,13 +128,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Checkbox: [0.93, 0.50] radius: 8, color: #1a7f37
-    Switch: [0.82, 0.51]
+    Switch: [0.82, 0.52]
     RadioGroup · headlessui/react: [0.32, 0.39]
-    ColorPicker: [0.27, 0.23]
-    TypedSegmented: [0.18, 0.32]
-    Listbox: [0.16, 0.29]
-    QRCodeCanvas: [0.11, 0.23]
-    RawOptionList: [0.10, 0.19]
+    ColorPicker: [0.27, 0.20]
+    TypedSegmented: [0.18, 0.29]
+    Listbox: [0.16, 0.32]
+    QRCodeCanvas: [0.11, 0.21]
+    RawOptionList: [0.10, 0.16]
     FilterMenu: [0.08, 0.10]
 ```
 

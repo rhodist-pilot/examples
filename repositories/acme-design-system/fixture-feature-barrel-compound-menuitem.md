@@ -41,7 +41,7 @@ similar:
   - acme/design-system#feature-barrel-compound/src/Menu/MenuTrigger.tsx:MenuTrigger
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 0e9333296ad1
 ---
 
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 7 | 50%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -89,7 +89,7 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: disabled, onSelect, children. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the attributes the page passes on the element that carries the component's role, or accept aria-label, aria-labelledby and aria-describedby as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'onSelect', 'children', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -128,12 +128,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MenuItem · fixture/feature-barrel-compound: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuItem · headlessui/vue: [0.82, 0.82]
-    ScrollingList.SkipButton: [0.64, 0.63]
+    MenuItem · headlessui/vue: [0.82, 0.80]
+    ScrollingList.SkipButton: [0.64, 0.54]
     NormalCancelBtn +1 tied: [0.38, 0.11]
     MenuTrigger: [0.35, 0.48]
-    ScrollingList.NextButton +1 tied: [0.21, 0.49]
-    FileUpload.ItemDeleteTrigger +1 tied: [0.10, 0.70]
+    ScrollingList.NextButton +1 tied: [0.21, 0.40]
+    FileUpload.ItemDeleteTrigger +1 tied: [0.10, 0.62]
     PickerButton: [0.09, 0.46]
     PanelPresets: [0.08, 0.10]
 ```

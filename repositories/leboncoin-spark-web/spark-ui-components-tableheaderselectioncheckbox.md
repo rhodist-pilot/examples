@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 52.43
+score: 52.38
 dimensions:
   accessibility: null
   api-design: 0.25
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 0.6354
   documentation: 0.3571
   i18n: null
-  performance: 0.1739
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 16
+findings: 14
 failing:
   - composed-content
   - edge-case-coverage
@@ -30,8 +30,6 @@ failing:
   - input-documentation
   - peer-dependency-correctness
   - required-input-defaults
-  - small-bundle
-  - small-compressed-bundle
   - small-dependency-tree
   - state-coverage
   - style-overrides
@@ -47,7 +45,7 @@ similar:
   - leboncoin/spark-web#e2e/components/scrolling-list/index.tsx:ScrollingListImplementation
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: b5eda62f657c
 ---
 
@@ -63,7 +61,7 @@ fingerprint: b5eda62f657c
 radar-beta
   title TableHeaderSelectionCheckbox
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["TableHeaderSelectionCheckbox"]{1.000, 0.250, 0.357, 0.000, 0.174, 1.000, 0.635, 0.000, 0.375, 1.000, 1.000}
+  curve c["TableHeaderSelectionCheckbox"]{1.000, 0.250, 0.357, 0.000, 0.167, 1.000, 0.635, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 3 | 25%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 6 | 36%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 0 of 4 · 1 could not be checked | 17%, below threshold |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -97,7 +95,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: state. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'state', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 72798 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -105,15 +102,21 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
-| Compressed bundle size | Performance | 31% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 12170 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 72798 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 31% | Gzipped bundle is 12170 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -128,7 +131,7 @@ TableSelectionCheckbox
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TableSelectionCheckbox](spark-ui-components-tableselectioncheckbox.md) | `./TableSelectionCheckbox` | 67.6 |
+| [TableSelectionCheckbox](spark-ui-components-tableselectioncheckbox.md) | `./TableSelectionCheckbox` | 65.1 |
 
 ## Measures the same as
 
@@ -148,12 +151,12 @@ quadrantChart
     TableHeaderSelectionCheckbox +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     CarouselImplementation +3 tied: [0.82, 0.65]
     TextareaGroup.LeadingIcon +2 tied: [0.72, 0.90]
-    Page · repo/ssr-testing +1 tied: [0.55, 0.61]
-    DumiDemo: [0.50, 0.55]
-    GradientColorBar: [0.46, 0.73]
-    ModeWatcherLite: [0.39, 0.77]
-    Page · repo/ssr-testing +1 tied: [0.15, 0.61]
-    Page · repo/ssr-testing: [0.08, 0.61]
+    Page · repo/ssr-testing +1 tied: [0.55, 0.60]
+    DumiDemo: [0.50, 0.52]
+    GradientColorBar: [0.46, 0.75]
+    ModeWatcherLite: [0.39, 0.76]
+    Page · repo/ssr-testing +1 tied: [0.15, 0.60]
+    Page · repo/ssr-testing: [0.08, 0.60]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

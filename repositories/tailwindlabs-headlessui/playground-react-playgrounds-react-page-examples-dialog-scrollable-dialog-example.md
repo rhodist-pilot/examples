@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 56.69
+score: 52.43
 dimensions:
   accessibility: 1
   api-design: 0.5
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 0.7417
   documentation: 0
   i18n: 0.1143
-  performance: 0.7778
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -48,13 +48,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-countries.tsx:Home
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: df7ac60e8fda
 ---
 
 # Example
 
-[← all components](../../README.md) · 56.7 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 52.4 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +64,7 @@ fingerprint: df7ac60e8fda
 radar-beta
   title Example
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Example"]{1.000, 1.000, 0.500, 0.000, 0.000, 0.778, 0.947, 0.742, 0.114, 0.000, 0.375, 1.000}
+  curve c["Example"]{1.000, 1.000, 0.500, 0.000, 0.000, 0.000, 0.917, 0.742, 0.114, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 · 1 could not be checked | 78% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 74% |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 11%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -114,8 +114,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -160,9 +158,9 @@ Fragment
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Dialog](headlessui-react-dialog.md) | `@headlessui/react` | 73.4 |
+| [Dialog](headlessui-react-dialog.md) | `@headlessui/react` | 75.2 |
 | Dialog.Panel | `@headlessui/react` | _not audited_ |
-| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `@headlessui/react` | 75.6 |
+| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `@headlessui/react` | 72.6 |
 | ExclamationIcon | `@heroicons/react/outline` | _not audited_ |
 | Transition.Child | `@headlessui/react` | _not audited_ |
 | Transition.Root | `@headlessui/react` | _not audited_ |
@@ -177,14 +175,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Example: [0.93, 0.50] radius: 8, color: #1a7f37
-    Home · playground-react: [0.82, 0.45]
-    Home · playground-react: [0.43, 0.28]
+    Home · playground-react: [0.82, 0.46]
+    Home · playground-react: [0.43, 0.25]
     Home · playground-react +1 tied: [0.22, 0.10]
     Home · playground-react: [0.21, 0.10]
-    App · playground-react: [0.19, 0.36]
-    ComponentGuide: [0.17, 0.38]
+    App · playground-react: [0.19, 0.35]
+    ComponentGuide: [0.17, 0.46]
     Home · playground-react +1 tied: [0.14, 0.20]
-    ComponentDecisionGuide: [0.08, 0.31]
+    ComponentDecisionGuide: [0.08, 0.51]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

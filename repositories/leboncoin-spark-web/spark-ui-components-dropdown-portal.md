@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 72.35
+score: 70.47
 dimensions:
   accessibility: null
   api-design: 0.4
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 0.6354
   documentation: 0.5625
   i18n: 1
-  performance: 0.4951
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - edge-case-coverage
@@ -30,7 +30,6 @@ failing:
   - input-documentation
   - peer-dependency-correctness
   - required-input-defaults
-  - small-bundle
   - small-dependency-tree
   - tree-shakability
   - typed-inputs
@@ -43,13 +42,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/meter/MeterValue.tsx:Meter.Value
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: dba77c97fbb7
 ---
 
 # Dropdown.Portal
 
-[← all components](../../README.md) · 72.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 70.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: dba77c97fbb7
 radar-beta
   title Dropdown.Portal
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Dropdown.Portal"]{1.000, 0.400, 0.563, 0.700, 0.495, 1.000, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Dropdown.Portal"]{1.000, 0.400, 0.563, 0.700, 0.167, 1.000, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 40%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 1 of 4 · 1 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -96,16 +95,21 @@ radar-beta
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: children. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
-| Bundle size | Performance | 26% | The component's built code stays within the organization's budget for its category. | Raw bundle is 38100 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 26% | Raw bundle is 38100 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -142,14 +146,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Dropdown.Portal +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    CircularMeter.Value +1 tied: [0.82, 0.52]
-    Meter.Value: [0.72, 0.66]
-    InputIcon: [0.69, 0.61]
+    CircularMeter.Value +1 tied: [0.82, 0.47]
+    Meter.Value: [0.72, 0.63]
+    InputIcon: [0.69, 0.58]
     Menu.Submenu: [0.42, 0.90]
-    Combobox.LeadingIcon +7 tied: [0.14, 0.44]
-    IdProvider +2 tied: [0.11, 0.24]
-    MainTreeProvider: [0.08, 0.55]
-    PressResponder: [0.08, 0.49]
+    Combobox.LeadingIcon +7 tied: [0.14, 0.43]
+    IdProvider +2 tied: [0.11, 0.22]
+    MainTreeProvider: [0.08, 0.59]
+    PressResponder: [0.08, 0.53]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

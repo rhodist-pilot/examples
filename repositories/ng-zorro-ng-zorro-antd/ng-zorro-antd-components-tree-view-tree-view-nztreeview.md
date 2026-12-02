@@ -6,29 +6,28 @@ origin: written
 owner: "@hsuanxyz"
 ownerSource: codeowners
 version: 22.2.1
-score: 76.76
+score: 75.38
 dimensions:
   accessibility: null
   api-design: 1
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.7771
+  performance: 0.5952
   resilience: null
   security: 1
   testing: 0.52
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - accessibility-tests
   - changelog
   - component-description
   - composed-content
   - import-hygiene
-  - light-dependencies
   - state-coverage
   - tree-shakability
   - usage-examples
@@ -42,13 +41,13 @@ similar:
   - radix-ui/primitives#packages/react/tabs/src/tabs.tsx:Tabs
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 075d167d6997
 ---
 
 # NzTreeView
 
-[← all components](../../README.md) · 76.8 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 75.4 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@hsuanxyz](https://github.com/hsuanxyz) · from CODEOWNERS
 
@@ -58,7 +57,7 @@ fingerprint: 075d167d6997
 radar-beta
   title NzTreeView
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["NzTreeView"]{1.000, 1.000, 0.000, 0.520, 0.777, 0.938, 1.000, 0.750, 1.000, 1.000}
+  curve c["NzTreeView"]{1.000, 1.000, 0.000, 0.520, 0.595, 0.917, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 52%, below threshold |
-| Performance | 0.05 | 60% | 3 of 5 | 78% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -96,13 +95,19 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Dependency weight | Performance | 59% | The component delivers little code from outside its own repository. | The component delivers 70.8 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 59% | The component delivers 70.8 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -131,14 +136,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzTreeView: [0.93, 0.50] radius: 8, color: #1a7f37
-    Collapsible: [0.82, 0.38]
-    Menu · headlessui/react: [0.40, 0.36]
-    RadioGroupItem: [0.33, 0.44]
-    Accordion: [0.32, 0.28]
-    Tabs: [0.29, 0.38]
-    AlertDialog: [0.17, 0.30]
-    Tooltip · headlessui/react: [0.09, 0.10]
-    ContextMenu +2 tied: [0.08, 0.19]
+    Collapsible: [0.82, 0.34]
+    Menu · headlessui/react: [0.40, 0.49]
+    RadioGroupItem: [0.33, 0.40]
+    Accordion: [0.32, 0.17]
+    Tabs: [0.29, 0.33]
+    AlertDialog: [0.17, 0.28]
+    Tooltip · headlessui/react: [0.09, 0.14]
+    ContextMenu +2 tied: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

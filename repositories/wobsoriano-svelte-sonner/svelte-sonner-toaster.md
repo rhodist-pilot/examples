@@ -6,16 +6,16 @@ origin: installed
 owner: sorianorobertc@gmail.com
 ownerSource: manifest
 version: 1.2.3
-score: 52.92
+score: 52.39
 dimensions:
   accessibility: 1
   api-design: 0.1026
-  code-quality: 0.9085
+  code-quality: 0.8781
   composition: 0.375
   dependencies: 1
   documentation: 0.4375
   i18n: 0
-  performance: 0.8384
+  performance: 0.7845
   resilience: 0.353
   security: 1
   testing: 0
@@ -56,13 +56,13 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/popper-layer/popper-layer.svelte:PopperLayer
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 9bde27b95fe5
 ---
 
 # Toaster
 
-[← all components](../../README.md) · 52.9 · svelte · wobsoriano/svelte-sonner
+[← all components](../../README.md) · 52.4 · svelte · wobsoriano/svelte-sonner
 
 **Author:** <sorianorobertc@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -72,7 +72,7 @@ fingerprint: 9bde27b95fe5
 radar-beta
   title Toaster
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Toaster"]{1.000, 0.403, 0.103, 0.438, 0.000, 0.838, 0.908, 1.000, 0.000, 0.353, 0.375, 1.000}
+  curve c["Toaster"]{1.000, 0.403, 0.103, 0.438, 0.000, 0.784, 0.878, 1.000, 0.000, 0.353, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -85,9 +85,9 @@ radar-beta
 | API Design | 0.10 | 70% | 0 of 5 | 10%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 7 | 44%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 4 · 2 could not be checked | 84% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 91% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 3 | 78% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 88% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 3 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 35%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -130,7 +130,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
@@ -148,7 +147,7 @@ section      aria-label="(dynamic)"  ·  aria-live="polite"  ·  aria-relevant="
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Toast](svelte-sonner-toast.md) | `./Toast.svelte` | 59.8 |
+| [Toast](svelte-sonner-toast.md) | `./Toast.svelte` | 59.7 |
 
 ## How it compares
 
@@ -159,13 +158,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Toaster: [0.93, 0.50] radius: 8, color: #1a7f37
     PopperLayerForceMount: [0.82, 0.58]
-    FloatingLayerContent: [0.43, 0.72]
-    PopperLayerInner: [0.28, 0.60]
+    FloatingLayerContent: [0.43, 0.73]
+    PopperLayerInner: [0.28, 0.62]
     SliderTestWithLabels: [0.24, 0.90]
     PopperLayer: [0.23, 0.63]
-    AlertDialogContent: [0.16, 0.77]
-    DialogContent: [0.14, 0.77]
-    PreviewCardPositioner: [0.08, 0.81]
+    AlertDialogContent: [0.16, 0.79]
+    DialogContent: [0.14, 0.79]
+    PreviewCardPositioner: [0.08, 0.87]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 75.67
+score: 76.2
 dimensions:
   accessibility: null
   api-design: 0.7009
-  code-quality: 0.9073
+  code-quality: 0.9625
   composition: 0.75
   dependencies: 1
   documentation: 0.1429
@@ -41,13 +41,13 @@ similar:
   - ant-design/ant-design#components/collapse/Collapse.tsx:Collapse
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: e35ead702fdf
 ---
 
 # Form
 
-[← all components](../../README.md) · 75.7 · react · ant-design/ant-design
+[← all components](../../README.md) · 76.2 · react · ant-design/ant-design
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: e35ead702fdf
 radar-beta
   title Form
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Form"]{1.000, 0.701, 0.143, 0.920, 0.500, 0.907, 1.000, 0.263, 0.750, 1.000, 1.000}
+  curve c["Form"]{1.000, 0.701, 0.143, 0.920, 0.500, 0.963, 1.000, 0.263, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 70% |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 8 of 8 | 91% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 96% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 26%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -109,10 +109,7 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -133,11 +130,11 @@ VariantContext.Provider
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [DisabledContextProvider](antd-disabledcontextprovider.md) | `../config-provider/DisabledContext` | 79.6 |
+| [DisabledContextProvider](antd-disabledcontextprovider.md) | `../config-provider/DisabledContext` | 77.6 |
 | FieldForm | `@rc-component/form` | _not audited_ |
 | FormContext.Provider | `./context` | _not audited_ |
 | FormProvider | `./context` | _not audited_ |
-| [NoFormStyle](antd-noformstyle.md) | `./context` | 78.7 |
+| [NoFormStyle](antd-noformstyle.md) | `./context` | 77.3 |
 | SizeContext.Provider | `../config-provider/SizeContext` | _not audited_ |
 | VariantContext.Provider | `./context` | _not audited_ |
 
@@ -151,14 +148,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Form: [0.93, 0.50] radius: 8, color: #1a7f37
-    Segmented: [0.82, 0.48]
+    Segmented: [0.82, 0.47]
     Listy: [0.57, 0.38]
     Base: [0.32, 0.10]
-    Form.Item: [0.19, 0.13]
-    Collapse: [0.15, 0.52]
+    Form.Item: [0.19, 0.12]
+    Collapse: [0.15, 0.49]
     NzBadge: [0.11, 0.41]
-    NzGraphEdge: [0.08, 0.38]
-    Skeleton: [0.08, 0.57]
+    NzGraphEdge: [0.08, 0.34]
+    Skeleton: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

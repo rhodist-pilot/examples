@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.45
+score: 71.57
 dimensions:
   accessibility: null
   api-design: 0.8333
-  code-quality: 0.7553
+  code-quality: 0.6125
   composition: 0.75
   dependencies: 0.6354
   documentation: 0.5625
   i18n: 1
-  performance: 0.6129
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0.74
@@ -45,13 +45,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/chip/ChipContent.tsx:Chip.Content
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 1b80738646aa
 ---
 
 # Checkbox
 
-[← all components](../../README.md) · 75.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 71.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: 1b80738646aa
 radar-beta
   title Checkbox
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Checkbox"]{1.000, 0.833, 0.563, 0.740, 0.613, 0.755, 0.635, 1.000, 0.000, 0.750, 1.000, 1.000}
+  curve c["Checkbox"]{1.000, 0.833, 0.563, 0.740, 0.167, 0.613, 0.635, 1.000, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 61% |
-| Code Quality | 0.08 | 70% | 5 of 8 | 76% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 3 of 6 | 61%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -109,8 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -131,7 +129,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TableSelectionCheckbox](spark-ui-components-tableselectioncheckbox.md) | 67.6 |
+| [TableSelectionCheckbox](spark-ui-components-tableselectioncheckbox.md) | 65.1 |
 
 ## How it compares
 
@@ -141,13 +139,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Checkbox: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioGroup.Radio: [0.82, 0.58]
-    FormFieldMessage: [0.64, 0.54]
-    SegmentedControl.Indicator: [0.49, 0.64]
-    SegmentedGauge.Label: [0.33, 0.69]
-    Chip.Content +1 tied: [0.17, 0.54]
-    NzSkeletonElementInput: [0.12, 0.57]
-    LogLine: [0.09, 0.33]
+    RadioGroup.Radio: [0.82, 0.66]
+    FormFieldMessage: [0.64, 0.58]
+    SegmentedControl.Indicator: [0.49, 0.74]
+    SegmentedGauge.Label: [0.33, 0.80]
+    Chip.Content +1 tied: [0.17, 0.58]
+    NzSkeletonElementInput: [0.12, 0.70]
+    LogLine: [0.09, 0.35]
     NzHighlight: [0.08, 0.10]
 ```
 

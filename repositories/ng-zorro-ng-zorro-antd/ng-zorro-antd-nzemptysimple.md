@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 22.2.1
-score: 70.03
+score: 68.24
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.8754
+  performance: 0.5952
   resilience: null
   security: 1
   testing: 0
@@ -40,13 +40,13 @@ similar:
   - ant-design/ant-design#components/radio/radioButton.tsx:RadioButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 66502d070c45
 ---
 
 # NzEmptySimple
 
-[← all components](../../README.md) · 70.0 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 68.2 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: 66502d070c45
 radar-beta
   title NzEmptySimple
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["NzEmptySimple"]{1.000, 1.000, 0.000, 0.000, 0.875, 1.000, 1.000, 0.750, 1.000, 1.000}
+  curve c["NzEmptySimple"]{1.000, 1.000, 0.000, 0.000, 0.595, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 88% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -98,7 +98,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -136,13 +135,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzEmptySimple: [0.93, 0.50] radius: 8, color: #1a7f37
     NzEmptyDefault: [0.82, 0.50]
-    NzGraphMinimap: [0.75, 0.60]
-    DialogPortal: [0.55, 0.14]
-    NzGraphDefs: [0.48, 0.90]
-    RadioButton: [0.41, 0.63]
-    ComboboxPortal +5 tied: [0.41, 0.41]
-    NzFormItemFeedbackIcon: [0.29, 0.89]
-    FormItemCol +3 tied: [0.08, 0.29]
+    NzGraphMinimap: [0.75, 0.81]
+    DialogPortal: [0.55, 0.27]
+    NzGraphDefs: [0.48, 0.86]
+    RadioButton: [0.41, 0.72]
+    ComboboxPortal +5 tied: [0.41, 0.51]
+    NzFormItemFeedbackIcon: [0.29, 0.90]
+    FormItemCol +3 tied: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.2.10
-score: 68.82
+score: 68.2
 dimensions:
   accessibility: null
   api-design: 0.8
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: 1
-  performance: 0.956
+  performance: 0.8572
   resilience: null
   security: 1
   testing: 0
@@ -40,13 +40,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownItemContext.tsx:DropdownItemProvider
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 6ff00104081e
 ---
 
 # OpenClosedProvider
 
-[← all components](../../README.md) · 68.8 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 68.2 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: 6ff00104081e
 radar-beta
   title OpenClosedProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["OpenClosedProvider"]{1.000, 0.800, 0.071, 0.000, 0.956, 1.000, 1.000, 1.000, 0.625, 1.000}
+  curve c["OpenClosedProvider"]{1.000, 0.800, 0.071, 0.000, 0.857, 1.000, 1.000, 1.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 96% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -98,7 +98,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -124,11 +123,11 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Combobox](headlessui-react-combobox.md) | 64.0 |
-| [Listbox](headlessui-react-listbox.md) | 67.9 |
-| [Popover](headlessui-react-popover.md) | 70.4 |
-| [Menu](headlessui-react-menu.md) | 72.8 |
-| [Disclosure](headlessui-react-disclosure.md) | 77.1 |
+| [Combobox](headlessui-react-combobox.md) | 66.3 |
+| [Listbox](headlessui-react-listbox.md) | 69.4 |
+| [Popover](headlessui-react-popover.md) | 72.9 |
+| [Menu](headlessui-react-menu.md) | 75.2 |
+| [Disclosure](headlessui-react-disclosure.md) | 77.3 |
 
 ## Measures the same as
 
@@ -146,14 +145,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     OpenClosedProvider +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    CloseProvider +1 tied: [0.82, 0.17]
-    ComboboxItemProvider +1 tied: [0.73, 0.75]
-    DirectionProvider +1 tied: [0.33, 0.52]
+    CloseProvider +1 tied: [0.82, 0.13]
+    ComboboxItemProvider +1 tied: [0.73, 0.76]
+    DirectionProvider +1 tied: [0.33, 0.53]
     SizeContextProvider: [0.29, 0.90]
-    ClearPressResponder +2 tied: [0.23, 0.82]
-    MotionWrapper: [0.12, 0.78]
+    ClearPressResponder +2 tied: [0.23, 0.78]
+    MotionWrapper: [0.12, 0.84]
     DisabledContextProvider: [0.09, 0.90]
-    LocaleProvider: [0.08, 0.59]
+    LocaleProvider: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

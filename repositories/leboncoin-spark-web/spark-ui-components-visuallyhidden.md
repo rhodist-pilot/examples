@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 64.73
+score: 61.24
 dimensions:
   accessibility: null
   api-design: 0.9167
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 0.6354
   documentation: 0.5625
   i18n: null
-  performance: 0.697
+  performance: 0.1667
   resilience: 0.5
   security: 1
   testing: 0.7
@@ -46,13 +46,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogTrigger.tsx:AlertDialog.Trigger
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 6d7c59817fd4
 ---
 
 # VisuallyHidden
 
-[← all components](../../README.md) · 64.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 61.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +62,7 @@ fingerprint: 6d7c59817fd4
 radar-beta
   title VisuallyHidden
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["VisuallyHidden"]{0.204, 0.917, 0.563, 0.700, 0.697, 0.947, 0.635, 0.500, 0.750, 1.000, 1.000}
+  curve c["VisuallyHidden"]{0.204, 0.917, 0.563, 0.700, 0.167, 0.917, 0.635, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 92% |
 | Documentation | 0.10 | 70% | 4 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -110,8 +110,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -136,11 +134,11 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Spinner](spark-ui-components-spinner.md) | 71.3 |
-| [Icon](spark-ui-components-icon.md) | 79.0 |
-| [Combobox.Input](spark-ui-components-combobox-input.md) | 79.9 |
-| [Skeleton](spark-ui-components-skeleton.md) | 80.0 |
-| [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) | 81.2 |
+| [Spinner](spark-ui-components-spinner.md) | 68.3 |
+| [Icon](spark-ui-components-icon.md) | 75.6 |
+| [Skeleton](spark-ui-components-skeleton.md) | 76.9 |
+| [Combobox.Input](spark-ui-components-combobox-input.md) | 78.0 |
+| [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) | 78.8 |
 
 ## How it compares
 
@@ -155,7 +153,7 @@ quadrantChart
     RadioIndicator: [0.42, 0.78]
     Accordion.ItemTrigger: [0.14, 0.83]
     AlertDialog.Overlay +14 tied: [0.13, 0.73]
-    ButtonNestedSlottable · repo/ssr-testing +1 tied: [0.12, 0.18]
+    ButtonNestedSlottable · repo/ssr-testing +1 tied: [0.12, 0.24]
     InputAddon: [0.10, 0.77]
     Breadcrumb.Link: [0.08, 0.76]
 ```

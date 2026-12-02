@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.7.22
-score: 76.41
+score: 76.09
 dimensions:
   accessibility: 0.8148
   api-design: 0.8809
-  code-quality: 0.6737
+  code-quality: 0.5333
   composition: 0.5
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.8344
+  performance: 1
   resilience: 0.8571
   security: 1
   testing: 0.8308
   token-compliance: 1
   versioning: null
-findings: 16
+findings: 15
 failing:
   - component-description
   - controlled-uncontrolled-support
@@ -32,7 +32,6 @@ failing:
   - input-documentation
   - semantic-elements
   - simple-functions
-  - small-bundle
   - small-files
   - ssr-compatibility
   - state-coverage
@@ -47,13 +46,13 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/listbox/listbox.ts:ListboxButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 5c21525fb1bc
 ---
 
 # ComboboxInput
 
-[← all components](../../README.md) · 76.4 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 76.1 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +62,7 @@ fingerprint: 5c21525fb1bc
 radar-beta
   title ComboboxInput
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ComboboxInput"]{0.815, 1.000, 0.881, 0.071, 0.831, 0.834, 0.674, 1.000, 0.857, 0.500, 1.000}
+  curve c["ComboboxInput"]{0.815, 1.000, 0.881, 0.071, 0.831, 1.000, 0.533, 1.000, 0.857, 0.500, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 6 of 7 | 88% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 4 of 5 | 83% |
-| Code Quality | 0.08 | 70% | 5 of 8 | 67%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 3 of 6 | 53%, below threshold |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 86% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
@@ -105,8 +104,15 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, overflow, boundary. |
 | Deferred work | Code Quality | 40% | The component's source records little deferred work in comments. | Resolve or file issues for the 3 TODO/FIXME/HACK comment(s). Deferred work belongs in the issue tracker, not the source. |
-| Bundle size | Performance | 44% | The component's built code stays within the organization's budget for its category. | Raw bundle is 65237 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 44% | Raw bundle is 65237 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## What the linter found
 
@@ -121,7 +127,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -142,15 +147,15 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [VirtualExample](playground-vue-virtualexample.md) | 53.1 |
-| [CommandPalette](playground-vue-commandpalette.md) | 57.5 |
-| [CommandPaletteWithGroups](playground-vue-commandpalettewithgroups.md) | 57.8 |
-| [ComboboxCountries](playground-vue-comboboxcountries.md) | 58.0 |
-| [ComboboxOpenOnFocus](playground-vue-comboboxopenonfocus.md) | 58.0 |
-| [ComboboxWithPureTailwind](playground-vue-comboboxwithpuretailwind.md) | 58.0 |
-| [ComboboxVirtualWithEmptyStates](playground-vue-comboboxvirtualwithemptystates.md) | 61.1 |
-| [Form](playground-vue-form.md) | 64.0 |
-| [MultiSelect](playground-vue-playgrounds-vue-src-components-combobox-multi-select-multiselect.md) | 64.7 |
+| [VirtualExample](playground-vue-virtualexample.md) | 49.0 |
+| [CommandPalette](playground-vue-commandpalette.md) | 53.5 |
+| [CommandPaletteWithGroups](playground-vue-commandpalettewithgroups.md) | 53.8 |
+| [ComboboxCountries](playground-vue-comboboxcountries.md) | 54.0 |
+| [ComboboxOpenOnFocus](playground-vue-comboboxopenonfocus.md) | 54.0 |
+| [ComboboxWithPureTailwind](playground-vue-comboboxwithpuretailwind.md) | 54.0 |
+| [ComboboxVirtualWithEmptyStates](playground-vue-comboboxvirtualwithemptystates.md) | 56.8 |
+| [Form](playground-vue-form.md) | 60.0 |
+| [MultiSelect](playground-vue-playgrounds-vue-src-components-combobox-multi-select-multiselect.md) | 60.2 |
 
 ## How it compares
 
@@ -160,12 +165,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComboboxInput: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioGroupOption: [0.82, 0.65]
-    ListboxOption: [0.81, 0.59]
-    ListboxOptions: [0.51, 0.71]
-    ComboboxOption: [0.42, 0.45]
-    ListboxButton: [0.35, 0.79]
-    ComboboxButton: [0.35, 0.69]
+    RadioGroupOption: [0.82, 0.63]
+    ListboxOption: [0.81, 0.56]
+    ListboxOptions: [0.51, 0.68]
+    ComboboxOption: [0.42, 0.44]
+    ListboxButton: [0.35, 0.83]
+    ComboboxButton: [0.35, 0.73]
     DisclosureButton: [0.10, 0.90]
     MenuItem: [0.08, 0.72]
 ```

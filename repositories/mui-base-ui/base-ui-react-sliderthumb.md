@@ -6,28 +6,27 @@ origin: installed
 owner: MUI Team
 ownerSource: manifest
 version: 1.9.0
-score: 62.24
+score: 61.47
 dimensions:
   accessibility: null
   api-design: 0.5333
-  code-quality: 0.6816
+  code-quality: 0.6458
   composition: 1
   dependencies: 1
   documentation: 0.4286
   i18n: 0
-  performance: 0.9258
+  performance: 0.8572
   resilience: 0.6667
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 12
+findings: 11
 failing:
   - edge-case-coverage
   - few-inputs
   - import-hygiene
   - input-documentation
-  - lint-compliance
   - locale-aware-formatting
   - required-input-defaults
   - simple-functions
@@ -43,13 +42,13 @@ similar:
   - mui/base-ui#toast/description/ToastDescription.mjs:ToastDescription
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 4e988e3ea8be
 ---
 
 # SliderThumb
 
-[← all components](../../README.md) · 62.2 · react · mui/base-ui
+[← all components](../../README.md) · 61.5 · react · mui/base-ui
 
 **Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -59,7 +58,7 @@ fingerprint: 4e988e3ea8be
 radar-beta
   title SliderThumb
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SliderThumb"]{1.000, 0.533, 0.429, 0.000, 0.926, 0.682, 1.000, 0.000, 0.667, 1.000, 1.000}
+  curve c["SliderThumb"]{1.000, 0.533, 0.429, 0.000, 0.857, 0.646, 1.000, 0.000, 0.667, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 53%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 6 | 43%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 93% |
-| Code Quality | 0.08 | 70% | 5 of 8 | 68%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 4 of 6 | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -100,7 +99,14 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Input count | API Design | 20% | The component takes few enough inputs to be understood at a glance. | The component takes 18 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 9 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Lint violations | Code Quality | 55% | The component's code meets the organization's lint rules. | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -119,7 +125,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Keyboard operability (Accessibility), Focus management (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -140,14 +145,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SliderThumb: [0.93, 0.50] radius: 8, color: #1a7f37
-    BaseInput: [0.82, 0.38]
-    AvatarImage: [0.69, 0.59]
-    Link2: [0.38, 0.10]
-    Tooltip: [0.29, 0.84]
-    ToastDescription +1 tied: [0.17, 0.58]
-    Form: [0.17, 0.71]
-    SliderValue: [0.13, 0.73]
-    FilterDropdownInput: [0.08, 0.37]
+    BaseInput: [0.82, 0.32]
+    AvatarImage: [0.69, 0.61]
+    Link2: [0.38, 0.19]
+    Tooltip: [0.29, 0.90]
+    ToastDescription +1 tied: [0.17, 0.65]
+    Form: [0.17, 0.77]
+    SliderValue: [0.13, 0.80]
+    FilterDropdownInput: [0.08, 0.39]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

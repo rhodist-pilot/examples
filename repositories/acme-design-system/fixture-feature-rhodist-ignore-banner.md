@@ -35,7 +35,7 @@ similar:
   - leboncoin/spark-web#packages/components/src/avatar/AvatarOnlineBadge.tsx:Avatar.OnlineBadge
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: ed9a955a3dbf
 ---
 
@@ -64,9 +64,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 5 | 100% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -119,11 +119,11 @@ quadrantChart
     Banner · fixture/feature-rhodist-ignore: [0.93, 0.50] radius: 8, color: #1a7f37
     Chip · fixture/feature-vue-indirection: [0.82, 0.59]
     Banner · vendor/ui-kit: [0.34, 0.10]
-    Spinner: [0.28, 0.26]
+    Spinner: [0.28, 0.20]
     Alert: [0.23, 0.57]
-    Avatar.OnlineBadge: [0.22, 0.48]
-    NzModalClose: [0.14, 0.50]
-    Toast: [0.10, 0.53]
+    Avatar.OnlineBadge: [0.22, 0.42]
+    NzModalClose: [0.14, 0.46]
+    Toast: [0.10, 0.52]
     CollapsibleForceMountTest: [0.08, 0.28]
 ```
 

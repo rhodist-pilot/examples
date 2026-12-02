@@ -6,28 +6,27 @@ origin: installed
 owner: MUI Team
 ownerSource: manifest
 version: 1.9.0
-score: 67.15
+score: 66.46
 dimensions:
   accessibility: null
   api-design: 0.7143
-  code-quality: 0.7342
+  code-quality: 0.7292
   composition: 0.75
   dependencies: 1
   documentation: 0.4286
   i18n: null
-  performance: 0.956
+  performance: 0.8572
   resilience: 0.7083
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 11
+findings: 10
 failing:
   - composed-content
   - edge-case-coverage
   - import-hygiene
   - input-documentation
-  - lint-compliance
   - required-input-defaults
   - simple-functions
   - test-existence
@@ -42,13 +41,13 @@ similar:
   - mui/base-ui#tabs/root/TabsRoot.mjs:TabsRoot
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: ee7ed0ff53e8
 ---
 
 # FieldControl
 
-[← all components](../../README.md) · 67.2 · react · mui/base-ui
+[← all components](../../README.md) · 66.5 · react · mui/base-ui
 
 **Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -58,7 +57,7 @@ fingerprint: ee7ed0ff53e8
 radar-beta
   title FieldControl
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["FieldControl"]{1.000, 0.714, 0.429, 0.000, 0.956, 0.734, 1.000, 0.708, 0.750, 1.000}
+  curve c["FieldControl"]{1.000, 0.714, 0.429, 0.000, 0.857, 0.729, 1.000, 0.708, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 71% |
 | Documentation | 0.10 | 70% | 3 of 6 | 43%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 96% |
-| Code Quality | 0.08 | 70% | 5 of 8 | 73% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 4 of 6 | 73% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 71% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -98,7 +97,14 @@ radar-beta
 | Missing required inputs | Resilience & Error Handling | 13% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'render', 'className', 'id', 'name', 'value', 'defaultValue', 'style', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Complexity | Code Quality | 25% | No function in the component is too complex to follow. | The most complex function scores 25 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Lint violations | Code Quality | 55% | The component's code meets the organization's lint rules. | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -117,7 +123,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -136,14 +141,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FieldControl: [0.93, 0.50] radius: 8, color: #1a7f37
-    CheckboxGroup: [0.82, 0.50]
-    ToggleGroup: [0.70, 0.26]
-    AccordionRoot: [0.70, 0.46]
-    MenuRadioGroupPlain: [0.69, 0.49]
-    TabsRoot: [0.62, 0.41]
+    CheckboxGroup: [0.82, 0.53]
+    ToggleGroup: [0.70, 0.28]
+    AccordionRoot: [0.70, 0.52]
+    MenuRadioGroupPlain: [0.69, 0.53]
+    TabsRoot: [0.62, 0.40]
     RadioGroup: [0.33, 0.10]
-    TabsTab: [0.19, 0.31]
-    TabsPanel: [0.08, 0.38]
+    TabsTab: [0.19, 0.38]
+    TabsPanel: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

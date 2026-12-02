@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 72.58
+score: 72.02
 dimensions:
   accessibility: null
   api-design: 0.6
-  code-quality: 0.6101
+  code-quality: 0.5511
   composition: 0.375
   dependencies: 1
   documentation: 0.1429
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.88
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 14
 failing:
   - changelog
   - component-description
@@ -32,7 +32,6 @@ failing:
   - import-hygiene
   - input-defaults
   - input-documentation
-  - lint-compliance
   - simple-functions
   - small-files
   - style-overrides
@@ -46,13 +45,13 @@ similar:
   - svecosystem/mode-watcher#dist/components/mode-watcher-lite.svelte:ModeWatcherLite
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: fd18df8456c3
 ---
 
 # ConfigProvider
 
-[← all components](../../README.md) · 72.6 · react · ant-design/ant-design
+[← all components](../../README.md) · 72.0 · react · ant-design/ant-design
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +61,7 @@ fingerprint: fd18df8456c3
 radar-beta
   title ConfigProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["ConfigProvider"]{1.000, 0.600, 0.143, 0.880, 0.500, 0.610, 1.000, 0.750, 0.375, 1.000, 1.000}
+  curve c["ConfigProvider"]{1.000, 0.600, 0.143, 0.880, 0.500, 0.551, 1.000, 0.750, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 4 of 8 | 61%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 3 of 6 | 55%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,7 +103,14 @@ radar-beta
 | File size | Code Quality | 31% | The component is small enough to read in one sitting. | The component is 716 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: disabled, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Lint violations | Code Quality | 55% | The component's code meets the organization's lint rules. | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -120,10 +126,7 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -148,8 +151,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md) | 63.4 |
-| [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) | 77.9 |
+| [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md) | 62.5 |
+| [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) | 77.2 |
 
 ## How it compares
 
@@ -159,13 +162,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ConfigProvider: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextareaGroup: [0.82, 0.58]
-    Form: [0.60, 0.30]
-    Form.Provider: [0.48, 0.52]
-    GradientColorBar: [0.26, 0.37]
-    ModeWatcherLite: [0.25, 0.41]
+    TextareaGroup: [0.82, 0.54]
+    Form: [0.60, 0.36]
+    Form.Provider: [0.48, 0.51]
+    GradientColorBar: [0.26, 0.38]
+    ModeWatcherLite: [0.25, 0.39]
     PageLoader +1 tied: [0.11, 0.10]
-    TextareaGroup.LeadingIcon +2 tied: [0.09, 0.53]
+    TextareaGroup.LeadingIcon +2 tied: [0.09, 0.50]
     CarouselImplementation +3 tied: [0.08, 0.29]
 ```
 

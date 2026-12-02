@@ -6,7 +6,7 @@ origin: installed
 owner: null
 ownerSource: null
 version: 1.1.0
-score: 67.61
+score: 66.17
 dimensions:
   accessibility: null
   api-design: 0.8
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.2143
   i18n: null
-  performance: 0.8974
+  performance: 0.6667
   resilience: 0.6667
   security: 1
   testing: 0
@@ -42,13 +42,13 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/themes/ThemePicker.kt:FontScaleItem
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 1e0d3adc3e5f
 ---
 
 # ModeWatcherFull
 
-[← all components](../../README.md) · 67.6 · svelte · svecosystem/mode-watcher
+[← all components](../../README.md) · 66.2 · svelte · svecosystem/mode-watcher
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 1e0d3adc3e5f
 radar-beta
   title ModeWatcherFull
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ModeWatcherFull"]{1.000, 0.800, 0.214, 0.000, 0.897, 1.000, 1.000, 0.667, 0.375, 1.000}
+  curve c["ModeWatcherFull"]{1.000, 0.800, 0.214, 0.000, 0.667, 1.000, 1.000, 0.667, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 90% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 67% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -121,7 +120,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ModeWatcher](mode-watcher-modewatcher.md) | 63.3 |
+| [ModeWatcher](mode-watcher-modewatcher.md) | 64.9 |
 
 ## How it compares
 
@@ -131,13 +130,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ModeWatcherFull: [0.93, 0.50] radius: 8, color: #1a7f37
-    ExampleItem: [0.82, 0.42]
-    ThemePicker: [0.81, 0.50]
-    ComponentConfiguratorItem: [0.71, 0.55]
-    StepLabel: [0.68, 0.69]
-    FontScaleItem: [0.32, 0.54]
-    DefaultRenderEmpty: [0.10, 0.61]
-    SwitchCardPreviewContent: [0.10, 0.78]
+    ExampleItem: [0.82, 0.45]
+    ThemePicker: [0.81, 0.54]
+    ComponentConfiguratorItem: [0.71, 0.59]
+    StepLabel: [0.68, 0.74]
+    FontScaleItem: [0.32, 0.57]
+    DefaultRenderEmpty: [0.10, 0.66]
+    SwitchCardPreviewContent: [0.10, 0.84]
     DraggableCore: [0.08, 0.10]
 ```
 

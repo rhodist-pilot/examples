@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.7.22
-score: 75.66
+score: 75.52
 dimensions:
   accessibility: null
   api-design: 0.6
-  code-quality: 0.9763
+  code-quality: 0.9625
   composition: 1
   dependencies: 1
   documentation: 0.0714
@@ -40,13 +40,13 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/label/label.ts:Label
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: dd7ce32656f3
 ---
 
 # PortalGroup
 
-[← all components](../../README.md) · 75.7 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 75.5 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: dd7ce32656f3
 radar-beta
   title PortalGroup
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["PortalGroup"]{1.000, 0.600, 0.071, 0.500, 1.000, 0.976, 1.000, 1.000, 1.000, 1.000}
+  curve c["PortalGroup"]{1.000, 0.600, 0.071, 0.500, 1.000, 0.963, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 98% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 96% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -118,7 +117,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Portal](playground-vue-portal.md) | 63.5 |
+| [Portal](playground-vue-portal.md) | 58.6 |
 
 ## How it compares
 
@@ -128,13 +127,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PortalGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    Portal +1 tied: [0.82, 0.55]
+    Portal +1 tied: [0.82, 0.56]
     ForcePortalRoot: [0.73, 0.41]
-    Description: [0.64, 0.62]
-    Label: [0.56, 0.62]
-    DialogTitle: [0.48, 0.54]
+    Description: [0.64, 0.64]
+    Label: [0.56, 0.64]
+    DialogTitle: [0.48, 0.57]
     DisclosurePanel: [0.40, 0.60]
-    SwitchGroup: [0.31, 0.61]
+    SwitchGroup: [0.31, 0.62]
     NModalProvider: [0.08, 0.10]
 ```
 

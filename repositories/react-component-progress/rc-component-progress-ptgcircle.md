@@ -6,7 +6,7 @@ origin: installed
 owner: null
 ownerSource: null
 version: 1.1.0
-score: 63.19
+score: 61.82
 dimensions:
   accessibility: null
   api-design: 0.475
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.2143
   i18n: 1
-  performance: 0.8968
+  performance: 0.6667
   resilience: 0.0909
   security: 1
   testing: 0
@@ -41,13 +41,13 @@ similar:
   - ant-design/x#es/attachments/PlaceholderUploader.js:Placeholder
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 448e5b500eea
 ---
 
 # PtgCircle
 
-[← all components](../../README.md) · 63.2 · react · react-component/progress
+[← all components](../../README.md) · 61.8 · react · react-component/progress
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 448e5b500eea
 radar-beta
   title PtgCircle
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["PtgCircle"]{1.000, 0.475, 0.214, 0.000, 0.897, 1.000, 1.000, 1.000, 0.091, 0.750, 1.000}
+  curve c["PtgCircle"]{1.000, 0.475, 0.214, 0.000, 0.667, 1.000, 1.000, 1.000, 0.091, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 48%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 90% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 67% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 9%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -105,7 +105,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -139,14 +138,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PtgCircle: [0.93, 0.50] radius: 8, color: #1a7f37
-    GroupHeaderWithRef: [0.82, 0.48]
-    ComboboxInput: [0.63, 0.46]
-    PanelContent: [0.38, 0.38]
-    Content: [0.25, 0.60]
-    Placeholder: [0.18, 0.74]
-    RawListWithRef: [0.17, 0.50]
+    GroupHeaderWithRef: [0.82, 0.44]
+    ComboboxInput: [0.63, 0.54]
+    PanelContent: [0.38, 0.36]
+    Content: [0.25, 0.62]
+    Placeholder: [0.18, 0.72]
+    RawListWithRef: [0.17, 0.48]
     InternalPanel: [0.16, 0.90]
-    SelectPopup: [0.08, 0.30]
+    SelectPopup: [0.08, 0.41]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

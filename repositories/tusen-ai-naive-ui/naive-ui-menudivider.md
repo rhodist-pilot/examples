@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 69.67
+score: 67.63
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.2
   i18n: null
-  performance: 0.8182
+  performance: 0.5
   resilience: null
   security: 1
   testing: 0
@@ -40,13 +40,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/input-otp/InputOTPSeparator.tsx:InputOTP.Separator
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 1c6bb48fb1c0
 ---
 
 # MenuDivider
 
-[← all components](../../README.md) · 69.7 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 67.6 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -56,7 +56,7 @@ fingerprint: 1c6bb48fb1c0
 radar-beta
   title MenuDivider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["MenuDivider"]{1.000, 1.000, 0.200, 0.000, 0.818, 1.000, 1.000, 0.750, 0.333, 1.000}
+  curve c["MenuDivider"]{1.000, 1.000, 0.200, 0.000, 0.500, 1.000, 1.000, 0.750, 0.333, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 1 of 5 | 20%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 4 · 1 could not be checked | 82% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -101,10 +101,8 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -127,13 +125,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MenuDivider: [0.93, 0.50] radius: 8, color: #1a7f37
-    DropdownRenderOption: [0.82, 0.22]
-    KeyCaster: [0.76, 0.44]
-    DropdownDivider: [0.46, 0.49]
+    DropdownRenderOption: [0.82, 0.26]
+    KeyCaster: [0.76, 0.38]
+    DropdownDivider: [0.46, 0.48]
     Separator: [0.43, 0.90]
-    InputOTP.Separator: [0.22, 0.78]
+    InputOTP.Separator: [0.22, 0.71]
     A +3 tied: [0.15, 0.52]
-    Col: [0.11, 0.41]
+    Col: [0.11, 0.42]
     Wave: [0.08, 0.50]
 ```
 

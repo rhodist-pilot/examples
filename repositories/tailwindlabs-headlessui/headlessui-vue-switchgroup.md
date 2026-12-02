@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.7.22
-score: 81.86
+score: 81.99
 dimensions:
   accessibility: null
   api-design: 0.8
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.9791
+  performance: 1
   resilience: 1
   security: 1
   testing: 0.74
@@ -39,13 +39,13 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/internal/portal-force-root.ts:ForcePortalRoot
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 306533b4876a
 ---
 
 # SwitchGroup
 
-[← all components](../../README.md) · 81.9 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 82.0 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -55,7 +55,7 @@ fingerprint: 306533b4876a
 radar-beta
   title SwitchGroup
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["SwitchGroup"]{1.000, 0.800, 0.071, 0.740, 0.979, 1.000, 1.000, 1.000, 1.000, 1.000}
+  curve c["SwitchGroup"]{1.000, 0.800, 0.071, 0.740, 1.000, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,9 +68,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 5 of 5 | 98% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -99,7 +99,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -116,9 +115,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Switch](playground-vue-switch.md) | 63.2 |
-| [Form](playground-vue-form.md) | 64.0 |
-| [Tabs](playground-vue-tabs.md) | 65.4 |
+| [Switch](playground-vue-switch.md) | 58.6 |
+| [Form](playground-vue-form.md) | 60.0 |
+| [Tabs](playground-vue-tabs.md) | 61.6 |
 
 ## How it compares
 
@@ -128,13 +127,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SwitchGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    DialogTitle: [0.82, 0.41]
+    DialogTitle: [0.82, 0.44]
     Portal +1 tied: [0.55, 0.43]
-    PortalGroup: [0.53, 0.36]
-    ForcePortalRoot: [0.50, 0.24]
+    PortalGroup: [0.53, 0.37]
+    ForcePortalRoot: [0.50, 0.28]
     Description: [0.45, 0.52]
     Label: [0.38, 0.52]
-    DisclosurePanel: [0.24, 0.49]
+    DisclosurePanel: [0.24, 0.48]
     GlobalStyle: [0.08, 0.10]
 ```
 

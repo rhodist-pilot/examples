@@ -42,7 +42,7 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combinations/tabs-in-dialog.tsx:App
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 3ca3c7432c36
 ---
 
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 3 of 3 · 1 could not be checked | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -102,8 +102,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -171,13 +169,13 @@ quadrantChart
     y-axis Low quality --> High quality
     DropdownMenuMultipleTest: [0.93, 0.50] radius: 8, color: #1a7f37
     App · playground-react: [0.82, 0.19]
-    Popover: [0.65, 0.27]
-    DropdownWithinDialog: [0.46, 0.26]
-    FocusTrap: [0.40, 0.34]
+    Popover: [0.65, 0.26]
+    DropdownWithinDialog: [0.46, 0.27]
+    FocusTrap: [0.40, 0.30]
     App · playground-react: [0.37, 0.10]
-    TooltipDemoControlledTriggerId: [0.26, 0.25]
-    DialogShadowFieldTest: [0.13, 0.42]
-    PropCopy: [0.08, 0.29]
+    TooltipDemoControlledTriggerId: [0.26, 0.28]
+    DialogShadowFieldTest: [0.13, 0.43]
+    PropCopy: [0.08, 0.32]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

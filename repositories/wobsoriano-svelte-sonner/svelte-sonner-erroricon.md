@@ -40,7 +40,7 @@ similar:
   - ant-design/ant-design#components/steps/PanelArrow.tsx:PanelArrow
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 500eadf419d7
 ---
 
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 6 | 42%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -124,7 +124,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ToastIcon](../timolins-react-hot-toast/react-hot-toast-toasticon.md) | 53.0 |
+| [ToastIcon](../timolins-react-hot-toast/react-hot-toast-toasticon.md) | 51.6 |
 
 ## Measures the same as
 
@@ -143,7 +143,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ErrorIcon +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    CloseIcon +1 tied: [0.82, 0.45]
+    CloseIcon +1 tied: [0.82, 0.44]
     PanelArrow: [0.28, 0.90]
     AcademicCapIcon +34 tied: [0.08, 0.54]
 ```

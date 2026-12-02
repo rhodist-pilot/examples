@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 61.42
+score: 61.5
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.9878
+  performance: 1
   resilience: null
   security: 1
   testing: 0
@@ -41,13 +41,13 @@ similar:
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/Viewer/FileUploadPreviewVideoViewer.swift:FileUploadPreviewVideoViewer
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 84823dabf68b
 ---
 
 # AccordionDemoSingle
 
-[← all components](../../README.md) · 61.4 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 61.5 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 84823dabf68b
 radar-beta
   title AccordionDemoSingle
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["AccordionDemoSingle"]{1.000, 0.500, 0.000, 0.000, 0.988, 1.000, 1.000, 0.375, 1.000}
+  curve c["AccordionDemoSingle"]{1.000, 0.500, 0.000, 0.000, 1.000, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 · 2 could not be checked | 99% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -95,12 +95,6 @@ radar-beta
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
 
 ## What it renders
 
@@ -137,11 +131,11 @@ quadrantChart
     AccordionDemoSingle +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     ButtonDemo: [0.82, 0.39]
     FileUploadPreviewPDFViewer +2 tied: [0.63, 0.90]
-    DropdownMenuDemoTransition: [0.41, 0.45]
+    DropdownMenuDemoTransition: [0.41, 0.47]
     DialogOpenOnMountTest +1 tied: [0.39, 0.59]
     ToggleGroupDemo: [0.35, 0.47]
     TooltipDemoTransition: [0.14, 0.47]
-    AspectRatioDemo: [0.10, 0.67]
+    AspectRatioDemo: [0.10, 0.66]
     HomeToolbar: [0.08, 0.47]
 ```
 

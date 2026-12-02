@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 22.2.1
-score: 63.67
+score: 63.96
 dimensions:
   accessibility: null
   api-design: 0.8
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.5145
+  performance: 0.5952
   resilience: 0.5
   security: 1
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 13
 failing:
   - changelog
   - component-description
@@ -30,8 +30,6 @@ failing:
   - import-hygiene
   - input-documentation
   - loading-state-handling
-  - small-bundle
-  - small-compressed-bundle
   - state-coverage
   - test-existence
   - tree-shakability
@@ -46,13 +44,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/blockquote.svelte:Blockquote
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: ebbee3970b89
 ---
 
 # NzFilterTrigger
 
-[← all components](../../README.md) · 63.7 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 64.0 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +60,7 @@ fingerprint: ebbee3970b89
 radar-beta
   title NzFilterTrigger
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["NzFilterTrigger"]{1.000, 0.800, 0.000, 0.000, 0.514, 0.938, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["NzFilterTrigger"]{1.000, 0.800, 0.000, 0.000, 0.595, 0.917, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 80% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 5 | 51%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -96,7 +94,6 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzActive, nzDropdownMenu, nzVisible, nzBackdrop, onNzVisibleChange. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 127247 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -104,13 +101,20 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Typed inputs | API Design | 40% | Every input declares its type. | Add types to every public input. Untyped: nzActive, nzVisible, nzBackdrop. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Compressed bundle size | Performance | 58% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 18903 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 127247 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 58% | Gzipped bundle is 18903 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -134,14 +138,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzFilterTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    GradientText: [0.82, 0.39]
-    P · naive-ui: [0.65, 0.35]
-    Blockquote · naive-ui: [0.61, 0.73]
-    Badge +5 tied: [0.40, 0.18]
+    GradientText: [0.82, 0.30]
+    P · naive-ui: [0.65, 0.25]
+    Blockquote · naive-ui: [0.61, 0.69]
+    Badge +5 tied: [0.40, 0.21]
     NzSkeletonElementAvatar +1 tied: [0.33, 0.90]
     NzSkeletonElementInput: [0.32, 0.90]
-    WordCount: [0.12, 0.70]
-    LogLine: [0.08, 0.69]
+    WordCount: [0.12, 0.65]
+    LogLine: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,16 +6,16 @@ origin: written
 owner: "@hsuanxyz"
 ownerSource: codeowners
 version: 22.2.1
-score: 70.04
+score: 68.52
 dimensions:
   accessibility: 0.3333
   api-design: 0.8472
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.8543
+  performance: 0.5952
   resilience: 0.8333
   security: 1
   testing: 0.5692
@@ -45,13 +45,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handle.component.ts:NzResizeHandle
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: f7849d9e93f0
 ---
 
 # NzTag
 
-[← all components](../../README.md) · 70.0 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 68.5 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@hsuanxyz](https://github.com/hsuanxyz) · from CODEOWNERS
 
@@ -61,7 +61,7 @@ fingerprint: f7849d9e93f0
 radar-beta
   title NzTag
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["NzTag"]{0.333, 1.000, 0.847, 0.000, 0.569, 0.854, 0.938, 1.000, 0.833, 1.000, 1.000, 1.000}
+  curve c["NzTag"]{0.333, 1.000, 0.847, 0.000, 0.569, 0.595, 0.917, 1.000, 0.833, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 85% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 85% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 83% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -108,7 +108,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -141,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzTag: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzSelectClear: [0.82, 0.44]
-    NzSpaceCompact: [0.43, 0.83]
-    Input.Password: [0.41, 0.70]
-    ButtonView: [0.23, 0.34]
-    NzResizeHandle: [0.13, 0.66]
+    NzSelectClear: [0.82, 0.43]
+    NzSpaceCompact: [0.43, 0.87]
+    Input.Password: [0.41, 0.74]
+    ButtonView: [0.23, 0.41]
+    NzResizeHandle: [0.13, 0.64]
     NzCollapse: [0.13, 0.90]
-    NgAntdColorBlock: [0.12, 0.38]
-    IconButtonView: [0.08, 0.34]
+    NgAntdColorBlock: [0.12, 0.40]
+    IconButtonView: [0.08, 0.41]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

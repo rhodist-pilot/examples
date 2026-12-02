@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 65.25
+score: 63.54
 dimensions:
   accessibility: 0.6667
   api-design: 0.7
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.1429
   i18n: null
-  performance: 0.8182
+  performance: 0.5
   resilience: 0.5
   security: 1
   testing: 0
@@ -43,13 +43,13 @@ similar:
   - tusen-ai/naive-ui#src/avatar-group/src/AvatarGroup.tsx:AvatarGroup
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 5bfe305d334a
 ---
 
 # ButtonGroup
 
-[← all components](../../README.md) · 65.3 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 63.5 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -59,7 +59,7 @@ fingerprint: 5bfe305d334a
 radar-beta
   title ButtonGroup
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["ButtonGroup"]{0.667, 1.000, 0.700, 0.143, 0.000, 0.818, 1.000, 1.000, 0.500, 1.000, 0.333, 1.000}
+  curve c["ButtonGroup"]{0.667, 1.000, 0.700, 0.143, 0.000, 0.500, 1.000, 1.000, 0.500, 1.000, 0.333, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 70% |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 4 · 1 could not be checked | 82% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -105,10 +105,8 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -132,13 +130,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ButtonGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     ChipGroup: [0.82, 0.90]
-    FloatButtonGroup: [0.81, 0.42]
-    WaCarouselItem: [0.51, 0.82]
-    MenuGroup: [0.32, 0.44]
-    AvatarGroup: [0.24, 0.47]
-    NzCardTab: [0.16, 0.76]
-    NMenuOptionGroup: [0.11, 0.30]
-    NzImageGroup: [0.08, 0.79]
+    FloatButtonGroup: [0.81, 0.43]
+    WaCarouselItem: [0.51, 0.75]
+    MenuGroup: [0.32, 0.43]
+    AvatarGroup: [0.24, 0.52]
+    NzCardTab: [0.16, 0.74]
+    NMenuOptionGroup: [0.11, 0.39]
+    NzImageGroup: [0.08, 0.77]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

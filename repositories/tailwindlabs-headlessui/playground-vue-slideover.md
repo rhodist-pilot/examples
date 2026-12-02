@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 67.36
+score: 63.19
 dimensions:
   accessibility: 1
   api-design: 1
-  code-quality: 0.9107
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 0.8639
   documentation: 0
   i18n: 0
-  performance: 0.7778
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -43,13 +43,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/component-examples/peek-a-boo.tsx:Home
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 9eebe76165d2
 ---
 
 # SlideOver
 
-[← all components](../../README.md) · 67.4 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 63.2 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 9eebe76165d2
 radar-beta
   title SlideOver
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["SlideOver"]{1.000, 1.000, 1.000, 0.000, 0.000, 0.778, 0.911, 0.864, 0.000, 0.750, 1.000}
+  curve c["SlideOver"]{1.000, 1.000, 1.000, 0.000, 0.000, 0.000, 0.917, 0.864, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 · 1 could not be checked | 78% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 91% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 86% |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 86% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -112,8 +112,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -149,11 +147,11 @@ TransitionRoot
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Dialog](headlessui-vue-dialog.md) | `@headlessui/vue` | 73.1 |
-| [DialogPanel](headlessui-vue-dialogpanel.md) | `@headlessui/vue` | 80.4 |
-| [DialogTitle](headlessui-vue-dialogtitle.md) | `@headlessui/vue` | 77.9 |
-| [TransitionChild](headlessui-vue-transitionchild.md) | `@headlessui/vue` | 75.7 |
-| [TransitionRoot](headlessui-vue-transitionroot.md) | `@headlessui/vue` | 77.3 |
+| [Dialog](headlessui-vue-dialog.md) | `@headlessui/vue` | 72.9 |
+| [DialogPanel](headlessui-vue-dialogpanel.md) | `@headlessui/vue` | 81.7 |
+| [DialogTitle](headlessui-vue-dialogtitle.md) | `@headlessui/vue` | 79.2 |
+| [TransitionChild](headlessui-vue-transitionchild.md) | `@headlessui/vue` | 76.9 |
+| [TransitionRoot](headlessui-vue-transitionroot.md) | `@headlessui/vue` | 76.4 |
 | XIcon | `@heroicons/vue/outline` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -166,14 +164,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SlideOver: [0.93, 0.50] radius: 8, color: #1a7f37
-    Home · playground-react +1 tied: [0.82, 0.14]
-    TooltipDemoControlledTriggerId: [0.80, 0.26]
-    ThemeEditor: [0.68, 0.19]
+    Home · playground-react +1 tied: [0.82, 0.17]
+    TooltipDemoControlledTriggerId: [0.80, 0.46]
+    ThemeEditor: [0.68, 0.44]
     Home · playground-react: [0.67, 0.10]
-    ConditionalPortal: [0.20, 0.29]
-    SimpleTabs: [0.17, 0.45]
-    CssVarsDetailsMobile: [0.17, 0.36]
-    CollapsibleHiddenUntilFoundTest: [0.08, 0.74]
+    ConditionalPortal: [0.20, 0.45]
+    SimpleTabs: [0.17, 0.46]
+    CssVarsDetailsMobile: [0.17, 0.55]
+    CollapsibleHiddenUntilFoundTest: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

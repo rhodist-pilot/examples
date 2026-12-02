@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo.svelte:SliderDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-vertical.svelte:SliderDemoVertical
 contract: 0.1.0
-ir: 0.25.0
-rhodist: source-815389b57d6c
-fingerprint: 47aebea61222
+ir: 0.27.0
+rhodist: source-10e23495b988
+fingerprint: cc8f1523edc4
 ---
 
 # PlaceHolder
@@ -67,13 +67,13 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 33%, below threshold |
-| Code Quality | 0.08 | 70% | 4 of 6 · 2 could not be checked | 68%, below threshold |
+| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 68%, below threshold |
 | Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
@@ -81,9 +81,7 @@ radar-beta
 | Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -106,12 +104,8 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Lint against the contract's rules.** Rhodist checks every component against the lint rules in the contract, never a repository's own lint setup. That did not happen here: the contract lists no lint rules, the linter could not run, or the component is in Swift or Kotlin, which Rhodist does not lint yet. Left out: Lint violations (Code Quality), Framework practices (Code Quality).
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -133,7 +127,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SparkTextField](spark-sparktextfield.md) | 75.4 |
+| [SparkTextField](spark-sparktextfield.md) | 76.0 |
 
 ## How it compares
 
@@ -145,12 +139,12 @@ quadrantChart
     PlaceHolder: [0.93, 0.50] radius: 8, color: #1a7f37
     InputOTPSlot: [0.82, 0.43]
     SwitchOff +1 tied: [0.80, 0.18]
-    SliderDemo +1 tied: [0.56, 0.15]
+    SliderDemo +1 tied: [0.56, 0.17]
     Colors: [0.55, 0.18]
     DotsIndicatorDot: [0.48, 0.51]
-    MeterDemo: [0.48, 0.11]
+    MeterDemo: [0.48, 0.12]
     ProgressDemo: [0.21, 0.10]
-    CustomPortalContainer: [0.08, 0.11]
+    CustomPortalContainer: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -203,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/textfields/SparkTextField.kt`
 - Read on 2026-12-02
-- Fingerprint `47aebea61222`
+- Fingerprint `cc8f1523edc4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

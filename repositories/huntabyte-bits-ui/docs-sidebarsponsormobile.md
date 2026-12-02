@@ -43,7 +43,7 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/docs-pager.svelte:DocsPager
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 35236600ef17
 ---
 
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 4 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -92,7 +92,7 @@ radar-beta
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the attributes the page passes on the element that carries the component's role, or accept aria-label, aria-labelledby and aria-describedby as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -138,7 +138,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [DocPageHeader](docs-docpageheader.md) | 60.7 |
+| [DocPageHeader](docs-docpageheader.md) | 61.6 |
 
 ## How it compares
 
@@ -150,12 +150,12 @@ quadrantChart
     SidebarSponsorMobile: [0.93, 0.50] radius: 8, color: #1a7f37
     SidebarSponsor: [0.82, 0.50]
     Home · playground-react: [0.16, 0.10]
-    AvatarDemoLinkPreview +1 tied: [0.13, 0.42]
-    DocsPager: [0.12, 0.51]
-    Home · playground-react: [0.11, 0.20]
-    ScrollAreaDemo: [0.10, 0.45]
-    SeparatorDemo: [0.09, 0.45]
-    CollapsibleDemo: [0.08, 0.42]
+    AvatarDemoLinkPreview +1 tied: [0.13, 0.44]
+    DocsPager: [0.12, 0.55]
+    Home · playground-react: [0.11, 0.18]
+    ScrollAreaDemo: [0.10, 0.46]
+    SeparatorDemo: [0.09, 0.46]
+    CollapsibleDemo: [0.08, 0.44]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,7 +6,7 @@ origin: written
 owner: Hunter Johnston
 ownerSource: manifest
 version: 2.22.0
-score: 65.51
+score: 66.19
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -15,20 +15,19 @@ dimensions:
   dependencies: 1
   documentation: 0.1
   i18n: 0
-  performance: 0.6779
+  performance: 0.7857
   resilience: null
   security: 1
   testing: 0.52
   token-compliance: 1
   versioning: null
-findings: 12
+findings: 11
 failing:
   - accessibility-tests
   - component-description
   - composed-content
   - element-access
   - few-runtime-dependencies
-  - light-dependencies
   - state-coverage
   - style-overrides
   - translatable-text
@@ -43,13 +42,13 @@ similar:
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-nested-submenu-test.svelte:ContextMenuNestedSubmenuTest
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 4f90813e349c
 ---
 
 # SsrIdsTest
 
-[← all components](../../README.md) · 65.5 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 66.2 · svelte · huntabyte/bits-ui
 
 **Author:** `Hunter Johnston` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -59,7 +58,7 @@ fingerprint: 4f90813e349c
 radar-beta
   title SsrIdsTest
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["SsrIdsTest"]{1.000, 0.500, 0.100, 0.520, 0.678, 1.000, 1.000, 0.000, 0.375, 1.000}
+  curve c["SsrIdsTest"]{1.000, 0.500, 0.100, 0.520, 0.786, 1.000, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 52%, below threshold |
-| Performance | 0.05 | 60% | 1 of 3 · 2 could not be checked | 68% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 79% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -97,15 +96,20 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Dependency weight | Performance | 46% | The component delivers little code from outside its own repository. | The component delivers 116.3 KB of code from outside its repository, most of it from runed, tabbable, svelte-toolbelt. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 46% | The component delivers 116.3 KB of code from outside its repository, most of it from runed, tabbable, svelte-toolbelt. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -143,9 +147,9 @@ DateRangePicker.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Calendar.Root | `../index.js` | _not audited_ |
-| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `../index.js` | 79.9 |
+| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `../index.js` | 78.0 |
 | Combobox.Root | `../index.js` | _not audited_ |
-| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `../index.js` | 70.6 |
+| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `../index.js` | 68.7 |
 | ContextMenu.Root | `../index.js` | _not audited_ |
 | ContextMenu.Trigger | `../index.js` | _not audited_ |
 | DateRangePicker.Root | `../index.js` | _not audited_ |
@@ -168,13 +172,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SsrIdsTest: [0.93, 0.50] radius: 8, color: #1a7f37
     PopoverSiblingsTest: [0.82, 0.90]
-    TabsNestedTest: [0.23, 0.80]
-    MenubarNestedTest: [0.23, 0.80]
-    AccordionNestedTest: [0.18, 0.85]
-    ContextMenuNestedSubmenuTest: [0.16, 0.85]
+    TabsNestedTest: [0.23, 0.78]
+    MenubarNestedTest: [0.23, 0.78]
+    AccordionNestedTest: [0.18, 0.84]
+    ContextMenuNestedSubmenuTest: [0.16, 0.84]
     PopoverMultipleTriggersTest +3 tied: [0.16, 0.87]
-    ContextMenuTooltipTest: [0.16, 0.85]
-    DropdownMenuInitiallyOpenTest: [0.08, 0.85]
+    ContextMenuTooltipTest: [0.16, 0.84]
+    DropdownMenuInitiallyOpenTest: [0.08, 0.84]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

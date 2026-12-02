@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 52.89
+score: 53
 dimensions:
   accessibility: null
   api-design: 0.5
-  code-quality: 0.7304
+  code-quality: 0.7417
   composition: 0.375
   dependencies: 1
   documentation: 0.1429
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 19
+findings: 18
 failing:
   - changelog
   - component-description
@@ -32,7 +32,6 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - input-documentation
-  - lint-compliance
   - loading-state-handling
   - required-input-defaults
   - simple-functions
@@ -50,13 +49,13 @@ similar:
   - ant-design/x#es/mermaid/Mermaid.js:Mermaid
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: aed98c08b2a0
 ---
 
 # UploadList
 
-[← all components](../../README.md) · 52.9 · react · ant-design/ant-design
+[← all components](../../README.md) · 53.0 · react · ant-design/ant-design
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -66,7 +65,7 @@ fingerprint: aed98c08b2a0
 radar-beta
   title UploadList
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["UploadList"]{1.000, 0.500, 0.143, 0.000, 0.500, 0.730, 1.000, 0.000, 0.463, 0.375, 1.000, 1.000}
+  curve c["UploadList"]{1.000, 0.500, 0.143, 0.000, 0.500, 0.742, 1.000, 0.000, 0.463, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,9 +78,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 8 | 73% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 74% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 46%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -112,7 +111,14 @@ radar-beta
 | Complexity | Code Quality | 30% | No function in the component is too complex to follow. | The most complex function scores 24 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Missing required inputs | Resilience & Error Handling | 31% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'onDownload', 'locale', 'prefixCls', 'removeIcon', 'previewIcon', 'downloadIcon', 'extra', 'appendAction', 'itemRender', 'disabled', 'classNames', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Lint violations | Code Quality | 55% | The component's code meets the organization's lint rules. | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -128,10 +134,7 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -162,13 +165,13 @@ quadrantChart
     y-axis Low quality --> High quality
     UploadList: [0.93, 0.50] radius: 8, color: #1a7f37
     QRCode: [0.82, 0.90]
-    RawListWithRef: [0.46, 0.73]
+    RawListWithRef: [0.46, 0.69]
     FixedHolder: [0.40, 0.65]
-    ThoughtChain: [0.31, 0.66]
-    Mermaid: [0.28, 0.63]
-    PtgCircle: [0.16, 0.73]
-    ImgCrop: [0.16, 0.58]
-    Attachments: [0.08, 0.73]
+    ThoughtChain: [0.31, 0.63]
+    Mermaid: [0.28, 0.62]
+    PtgCircle: [0.16, 0.70]
+    ImgCrop: [0.16, 0.57]
+    Attachments: [0.08, 0.72]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

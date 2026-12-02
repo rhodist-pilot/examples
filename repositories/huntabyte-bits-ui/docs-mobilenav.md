@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 51.88
+score: 53.5
 dimensions:
   accessibility: null
   api-design: 0.5
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.6955
+  performance: 1
   resilience: 0
   security: 0.8696
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 17
+findings: 16
 failing:
   - changelog
   - component-description
@@ -31,7 +31,6 @@ failing:
   - empty-state-handling
   - error-containment
   - import-hygiene
-  - light-dependencies
   - pluralization
   - state-coverage
   - style-overrides
@@ -48,13 +47,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/date-picker-demo.svelte:DatePickerDemo
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 30f537b45000
 ---
 
 # MobileNav
 
-[← all components](../../README.md) · 51.9 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 53.5 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +63,7 @@ fingerprint: 30f537b45000
 radar-beta
   title MobileNav
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["MobileNav"]{1.000, 0.500, 0.000, 0.000, 0.696, 0.938, 1.000, 0.000, 0.000, 0.375, 0.870}
+  curve c["MobileNav"]{1.000, 0.500, 0.000, 0.000, 1.000, 0.917, 1.000, 0.000, 0.000, 0.375, 0.870}
   max 1
   min 0
   showLegend false
@@ -77,9 +76,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 2 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -107,14 +106,15 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Unsafe URLs | Security | 0% | Every dynamic value placed in a URL is validated first. | Validate or sanitize dynamic values interpolated into URL-position attributes (href, src, action). Unsanitized URLs enable open redirects and injection. |
-| Dependency weight | Performance | 39% | The component delivers little code from outside its own repository. | The component delivers 155.8 KB of code from outside its repository, most of it from tailwind-variants, phosphor-svelte. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 39% | The component delivers 155.8 KB of code from outside its repository, most of it from tailwind-variants, phosphor-svelte. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## What it renders
 
@@ -142,11 +142,11 @@ Popover.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [MobileLink](docs-mobilelink.md) | `./mobile-link.svelte` | 61.2 |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.6 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 73.2 |
+| [MobileLink](docs-mobilelink.md) | `./mobile-link.svelte` | 63.0 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 77.2 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 70.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 77.3 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 74.6 |
 | ScrollArea | `#lib/components/ui/scroll-area.svelte` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -157,7 +157,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SiteHeader](docs-siteheader.md) | 57.3 |
+| [SiteHeader](docs-siteheader.md) | 59.2 |
 
 ## How it compares
 
@@ -167,14 +167,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MobileNav: [0.93, 0.50] radius: 8, color: #1a7f37
-    CollapsibleDemo: [0.82, 0.67]
-    AccordionDemoHorizontalCards: [0.80, 0.71]
+    CollapsibleDemo: [0.82, 0.63]
+    AccordionDemoHorizontalCards: [0.80, 0.69]
     SliderInAccordionTest: [0.63, 0.90]
-    CollapsibleDemoTransitions: [0.54, 0.67]
-    DatePickerDemo: [0.40, 0.57]
-    DateRangePickerDemo: [0.35, 0.71]
-    ComboboxDemoTransition: [0.10, 0.56]
-    MenubarDemo: [0.08, 0.56]
+    CollapsibleDemoTransitions: [0.54, 0.63]
+    DatePickerDemo: [0.40, 0.52]
+    DateRangePickerDemo: [0.35, 0.68]
+    ComboboxDemoTransition: [0.10, 0.52]
+    MenubarDemo: [0.08, 0.52]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

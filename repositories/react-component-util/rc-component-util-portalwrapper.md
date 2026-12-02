@@ -6,16 +6,16 @@ origin: installed
 owner: null
 ownerSource: null
 version: 1.14.1
-score: 63.13
+score: 61.64
 dimensions:
   accessibility: null
   api-design: 0.5
-  code-quality: 0.9921
+  code-quality: 0.9875
   composition: 0
   dependencies: 1
   documentation: 0.3
   i18n: null
-  performance: 0.8819
+  performance: 0.6667
   resilience: null
   security: 1
   testing: 0
@@ -40,13 +40,13 @@ similar:
   - sveltejs/svelte#src/internal/client/render.js:Render
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: d144fbd486f0
 ---
 
 # PortalWrapper
 
-[← all components](../../README.md) · 63.1 · react · react-component/util
+[← all components](../../README.md) · 61.6 · react · react-component/util
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: d144fbd486f0
 radar-beta
   title PortalWrapper
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["PortalWrapper"]{1.000, 0.500, 0.300, 0.000, 0.882, 0.992, 1.000, 0.000, 1.000}
+  curve c["PortalWrapper"]{1.000, 0.500, 0.300, 0.000, 0.667, 0.988, 1.000, 0.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 5 | 30%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 88% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 99% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 67% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 99% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 0 of 2 · 1 could not be checked | 0%, below threshold |
@@ -103,7 +103,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -139,13 +138,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PortalWrapper +8 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorSample: [0.82, 0.51]
-    DirectiveTestHost +1 tied: [0.82, 0.28]
-    DefaultRenderEmpty: [0.55, 0.72]
-    DraggableCore: [0.50, 0.21]
-    SwitchCardPreviewContent: [0.44, 0.88]
-    ScrollLock: [0.25, 0.51]
-    MockList +3 tied: [0.15, 0.65]
+    ColorSample: [0.82, 0.55]
+    DirectiveTestHost +1 tied: [0.82, 0.39]
+    DefaultRenderEmpty: [0.55, 0.73]
+    DraggableCore: [0.50, 0.26]
+    SwitchCardPreviewContent: [0.44, 0.89]
+    ScrollLock: [0.25, 0.52]
+    MockList +3 tied: [0.15, 0.68]
     BadgeIntentPreview: [0.08, 0.90]
 ```
 

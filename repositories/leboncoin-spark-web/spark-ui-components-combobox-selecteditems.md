@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 68.12
+score: 66.8
 dimensions:
   accessibility: null
   api-design: 0.5
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 0.6354
   documentation: 0.75
   i18n: 0
-  performance: 0.3465
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 14
 failing:
   - component-description
   - composed-content
@@ -33,7 +33,6 @@ failing:
   - import-hygiene
   - peer-dependency-correctness
   - pluralization
-  - small-bundle
   - small-dependency-tree
   - style-overrides
   - tree-shakability
@@ -46,13 +45,13 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/AdaptativeStack/Illustration/AdaptativeStackIllustrationView.swift:AdaptativeStackIllustrationView
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: cb6d8949cffe
 ---
 
 # Combobox.SelectedItems
 
-[← all components](../../README.md) · 68.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 66.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +61,7 @@ fingerprint: cb6d8949cffe
 radar-beta
   title Combobox.SelectedItems
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Combobox.SelectedItems"]{1.000, 0.500, 0.750, 0.740, 0.346, 0.947, 0.635, 0.000, 0.000, 0.375, 1.000, 1.000}
+  curve c["Combobox.SelectedItems"]{1.000, 0.500, 0.750, 0.740, 0.167, 0.917, 0.635, 0.000, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 6 | 75% |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 1 of 4 · 1 could not be checked | 35%, below threshold |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -97,7 +96,6 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 55369 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
@@ -106,12 +104,18 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 55369 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -137,7 +141,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yCombobox](spark-a11ycombobox.md) | 56.6 |
+| [A11yCombobox](spark-a11ycombobox.md) | 57.0 |
 
 ## How it compares
 
@@ -147,14 +151,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Combobox.SelectedItems: [0.93, 0.50] radius: 8, color: #1a7f37
-    SliderDemoMultiple +3 tied: [0.82, 0.10]
-    AdaptativeStackIllustrationView: [0.75, 0.73]
-    Home · playground-react +2 tied: [0.34, 0.16]
-    Page · repo/ssr-testing: [0.33, 0.22]
+    SliderDemoMultiple +3 tied: [0.82, 0.22]
+    AdaptativeStackIllustrationView: [0.75, 0.71]
+    Home · playground-react +2 tied: [0.34, 0.12]
+    Page · repo/ssr-testing: [0.33, 0.29]
     PurePanel: [0.22, 0.62]
-    Home · playground-react: [0.20, 0.11]
-    Page · repo/ssr-testing: [0.12, 0.21]
-    NzMessageContainer: [0.08, 0.44]
+    Home · playground-react: [0.20, 0.10]
+    Page · repo/ssr-testing: [0.12, 0.28]
+    NzMessageContainer: [0.08, 0.49]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

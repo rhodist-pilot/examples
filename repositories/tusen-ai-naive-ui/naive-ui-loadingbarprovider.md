@@ -6,16 +6,16 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 63.14
+score: 61.96
 dimensions:
   accessibility: null
   api-design: 0.6
-  code-quality: 0.9684
+  code-quality: 1
   composition: 1
   dependencies: 1
   documentation: 0.1429
   i18n: null
-  performance: 0.7454
+  performance: 0.5
   resilience: 0.5
   security: 1
   testing: 0
@@ -42,13 +42,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/avatar/avatar-group.component.ts:NzAvatarGroup
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 3c913c63b470
 ---
 
 # LoadingBarProvider
 
-[← all components](../../README.md) · 63.1 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 62.0 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -58,7 +58,7 @@ fingerprint: 3c913c63b470
 radar-beta
   title LoadingBarProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["LoadingBarProvider"]{1.000, 0.600, 0.143, 0.000, 0.745, 0.968, 1.000, 0.500, 1.000, 0.333, 1.000}
+  curve c["LoadingBarProvider"]{1.000, 0.600, 0.143, 0.000, 0.500, 1.000, 1.000, 0.500, 1.000, 0.333, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 4 · 1 could not be checked | 75% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 97% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -113,10 +113,8 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -143,14 +141,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     LoadingBarProvider: [0.93, 0.50] radius: 8, color: #1a7f37
-    CollapseItemContent: [0.82, 0.65]
-    DropdownGroup: [0.28, 0.46]
-    DropdownOption: [0.16, 0.38]
-    SelectionMenu: [0.14, 0.55]
+    CollapseItemContent: [0.82, 0.63]
+    DropdownGroup: [0.28, 0.55]
+    DropdownOption: [0.16, 0.44]
+    SelectionMenu: [0.14, 0.65]
     NzAvatarGroup +10 tied: [0.13, 0.90]
-    ListyWithForwardRef: [0.13, 0.64]
-    NzFormItem: [0.12, 0.73]
-    FilterButton: [0.08, 0.41]
+    ListyWithForwardRef: [0.13, 0.61]
+    NzFormItem: [0.12, 0.71]
+    FilterButton: [0.08, 0.50]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

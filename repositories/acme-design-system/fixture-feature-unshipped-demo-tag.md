@@ -37,7 +37,7 @@ similar:
   - acme/design-system#feature-vue-indirection/src/Chip/Chip.ts:Chip
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 6368355af215
 ---
 
@@ -66,9 +66,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 6 of 7 | 94% |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -121,12 +121,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Tag: [0.93, 0.50] radius: 8, color: #1a7f37
-    Chip · fixture/feature-npm-peers: [0.82, 0.55]
-    ProgressTracker.StepLabel: [0.75, 0.62]
-    ProgressTracker.StepIndicator: [0.31, 0.48]
-    Table.BulkBarSelectedCount: [0.28, 0.58]
-    Chip · fixture/feature-vue-indirection: [0.24, 0.73]
-    ConditionalPortal: [0.09, 0.23]
+    Chip · fixture/feature-npm-peers: [0.82, 0.54]
+    ProgressTracker.StepLabel: [0.75, 0.54]
+    ProgressTracker.StepIndicator: [0.31, 0.43]
+    Table.BulkBarSelectedCount: [0.28, 0.53]
+    Chip · fixture/feature-vue-indirection: [0.24, 0.71]
+    ConditionalPortal: [0.09, 0.24]
     AnimatedHero: [0.09, 0.10]
     TooltipScrollContainerTest: [0.08, 0.44]
 ```

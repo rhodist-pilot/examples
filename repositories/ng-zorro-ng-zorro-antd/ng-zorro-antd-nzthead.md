@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 22.2.1
-score: 69.26
+score: 70.54
 dimensions:
   accessibility: null
   api-design: 1
-  code-quality: 0.9031
+  code-quality: 0.8708
   composition: 1
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.337
+  performance: 0.5952
   resilience: 0.5
   security: 1
   testing: 0.3077
   token-compliance: 1
   versioning: 1
-findings: 17
+findings: 15
 failing:
   - accessibility-tests
   - changelog
@@ -33,8 +33,6 @@ failing:
   - input-documentation
   - interaction-tests
   - loading-state-handling
-  - small-bundle
-  - small-compressed-bundle
   - state-coverage
   - tree-shakability
   - usage-examples
@@ -48,13 +46,13 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/tooltip/tooltip.tsx:TooltipPanel
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: fb6057b544d0
 ---
 
 # NzThead
 
-[← all components](../../README.md) · 69.3 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 70.5 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +62,7 @@ fingerprint: fb6057b544d0
 radar-beta
   title NzThead
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["NzThead"]{1.000, 1.000, 0.000, 0.308, 0.337, 0.903, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["NzThead"]{1.000, 1.000, 0.000, 0.308, 0.595, 0.871, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
-| Performance | 0.05 | 60% | 2 of 5 | 34%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 7 | 90% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 87% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -100,8 +98,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: onNzSortOrderChange. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 294468 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 42710 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -110,11 +106,19 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Deferred work | Code Quality | 60% | The component's source records little deferred work in comments. | Resolve or file issues for the 2 TODO/FIXME/HACK comment(s). Deferred work belongs in the issue tracker, not the source. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 294468 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 0% | Gzipped bundle is 42710 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -137,14 +141,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzThead: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzListItemAction: [0.82, 0.61]
-    NzCardTab: [0.32, 0.77]
-    FormMessage: [0.29, 0.46]
-    FormLabel: [0.29, 0.57]
+    NzListItemAction: [0.82, 0.50]
+    NzCardTab: [0.32, 0.67]
+    FormMessage: [0.29, 0.37]
+    FormLabel: [0.29, 0.49]
     TooltipPanel: [0.21, 0.10]
-    NzListItemExtra: [0.20, 0.61]
-    NzImageGroup: [0.10, 0.81]
-    ComponentAnatomy: [0.08, 0.37]
+    NzListItemExtra: [0.20, 0.50]
+    NzImageGroup: [0.10, 0.73]
+    ComponentAnatomy: [0.08, 0.17]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

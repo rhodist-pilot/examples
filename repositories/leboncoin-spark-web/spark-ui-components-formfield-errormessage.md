@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 76.56
+score: 73.36
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 0.6354
   documentation: 0.5625
   i18n: null
-  performance: 0.697
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0.7
@@ -42,13 +42,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/dialog/DialogOverlay.tsx:Dialog.Overlay
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: ed56337202af
 ---
 
 # FormField.ErrorMessage
 
-[← all components](../../README.md) · 76.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 73.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: ed56337202af
 radar-beta
   title FormField.ErrorMessage
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["FormField.ErrorMessage"]{1.000, 0.833, 0.563, 0.700, 0.697, 1.000, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["FormField.ErrorMessage"]{1.000, 0.833, 0.563, 0.700, 0.167, 1.000, 0.635, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -102,8 +102,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -128,11 +126,11 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [DropdownField](spark-dropdownfield.md) | 50.0 |
-| [DropdownMultipleField](spark-dropdownmultiplefield.md) | 50.0 |
-| [InputField](spark-inputfield.md) | 50.7 |
-| [A11yRadioGroup](spark-a11yradiogroup.md) | 54.3 |
-| [A11yFormField](spark-a11yformfield.md) | 54.7 |
+| [DropdownField](spark-dropdownfield.md) | 47.8 |
+| [DropdownMultipleField](spark-dropdownmultiplefield.md) | 47.8 |
+| [InputField](spark-inputfield.md) | 48.1 |
+| [A11yFormField](spark-a11yformfield.md) | 51.5 |
+| [A11yRadioGroup](spark-a11yradiogroup.md) | 51.5 |
 
 ## Measures the same as
 
@@ -156,13 +154,13 @@ quadrantChart
     y-axis Low quality --> High quality
     FormField.ErrorMessage +14 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     InputAddon: [0.82, 0.62]
-    Badge +1 tied: [0.52, 0.37]
-    Slot: [0.43, 0.55]
-    AlertDialog.Description +3 tied: [0.21, 0.37]
-    Popover.CloseButton: [0.18, 0.59]
-    TextareaGroup.ClearButton: [0.10, 0.38]
+    Badge +1 tied: [0.52, 0.35]
+    Slot: [0.43, 0.54]
+    AlertDialog.Description +3 tied: [0.21, 0.38]
+    Popover.CloseButton: [0.18, 0.65]
+    TextareaGroup.ClearButton: [0.10, 0.45]
     Accordion.Item +12 tied: [0.09, 0.90]
-    Label: [0.08, 0.51]
+    Label: [0.08, 0.50]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

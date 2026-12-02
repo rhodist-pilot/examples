@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 59.94
+score: 59.84
 dimensions:
   accessibility: null
   api-design: 0.8
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.9838
+  performance: 1
   resilience: 0.5
   security: 0.8261
   testing: 0
@@ -48,13 +48,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/combobox-demo.svelte:ComboboxDemo
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 0c3571773116
 ---
 
 # ApiSection
 
-[← all components](../../README.md) · 59.9 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 59.8 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +64,7 @@ fingerprint: 0c3571773116
 radar-beta
   title ApiSection
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ApiSection"]{1.000, 0.800, 0.000, 0.000, 0.984, 0.938, 1.000, 0.000, 0.500, 0.375, 0.826}
+  curve c["ApiSection"]{1.000, 0.800, 0.000, 0.000, 1.000, 0.917, 1.000, 0.000, 0.500, 0.375, 0.826}
   max 1
   min 0
   showLegend false
@@ -77,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 · 2 could not be checked | 98% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -110,12 +110,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 7 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-
 ## What it renders
 
 11 elements, nested 5 deep: 0 interactive, 5 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -144,10 +138,10 @@ div
 | Component | From | Score |
 | :--- | :--- | ---: |
 | CSSVarsTable | `#lib/components/api-ref/css-vars/css-vars-table.svelte` | _not audited_ |
-| [DataAttrsTable](docs-dataattrstable.md) | `#lib/components/api-ref/data-attrs/data-attrs-table.svelte` | 59.9 |
-| [H2](docs-h2.md) | `#lib/components/markdown/index.js` | 52.5 |
+| [DataAttrsTable](docs-dataattrstable.md) | `#lib/components/api-ref/data-attrs/data-attrs-table.svelte` | 59.8 |
+| [H2](docs-h2.md) | `#lib/components/markdown/index.js` | 55.4 |
 | P | `#lib/components/markdown/index.js` | _not audited_ |
-| [PropsTable](docs-propstable.md) | `#lib/components/api-ref/props/props-table.svelte` | 61.0 |
+| [PropsTable](docs-propstable.md) | `#lib/components/api-ref/props/props-table.svelte` | 60.9 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -160,12 +154,12 @@ quadrantChart
     y-axis Low quality --> High quality
     ApiSection: [0.93, 0.50] radius: 8, color: #1a7f37
     MobileNav: [0.82, 0.10]
-    AccordionDemo: [0.63, 0.22]
-    TooltipDemoDelayDuration: [0.45, 0.24]
+    AccordionDemo: [0.63, 0.14]
+    TooltipDemoDelayDuration: [0.45, 0.19]
     CssVarsTable: [0.41, 0.50]
-    ComboboxDemo +1 tied: [0.33, 0.20]
-    RatingGroupDemoNoHover +1 tied: [0.33, 0.21]
-    TooltipDemoSkipDelay: [0.32, 0.19]
+    ComboboxDemo +1 tied: [0.33, 0.14]
+    RatingGroupDemoNoHover +1 tied: [0.33, 0.14]
+    TooltipDemoSkipDelay: [0.32, 0.14]
     DataAttrsTable: [0.08, 0.50]
 ```
 

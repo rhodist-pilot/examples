@@ -7,7 +7,7 @@
 | [IsUsingKeyboardTest](tests-isusingkeyboardtest.md) | `tests` | 61.5 | 10 |
 | [PortalTest](tests-portaltest.md) | `tests` | 61.8 | 15 |
 | [RadioGroupScrollLayoutTest](tests-radiogroupscrolllayouttest.md) | `tests` | 62.5 | 18 |
-| [MenubarMenuTest](tests-menubarmenutest.md) | `tests` | 62.6 | 14 |
+| [MenubarMenuTest](tests-menubarmenutest.md) | `tests` | 62.7 | 14 |
 | [ScrollAreaTest](tests-scrollareatest.md) | `tests` | 62.9 | 19 |
 | [AccordionTestIsolated](tests-accordiontestisolated.md) | `tests` | 63.3 | 14 |
 | [CommandGridTest](tests-commandgridtest.md) | `tests` | 63.3 | 14 |
@@ -17,11 +17,11 @@
 | [DateRangeFieldTest](tests-daterangefieldtest.md) | `tests` | 64.2 | 16 |
 | [TimeRangeFieldTest](tests-timerangefieldtest.md) | `tests` | 64.2 | 16 |
 | [TextSelectionLayerTest](tests-textselectionlayertest.md) | `tests` | 64.5 | 12 |
-| [SliderTestMulti](tests-slidertestmulti.md) | `tests` | 65.2 | 16 |
 | [LabelTest](tests-labeltest.md) | `tests` | 65.4 | 14 |
 | [CommandFlatScrollTest](tests-commandflatscrolltest.md) | `tests` | 65.5 | 14 |
 | [ContextMenuRapidTest](tests-contextmenurapidtest.md) | `tests` | 65.5 | 14 |
 | [SliderInAccordionTest](tests-sliderinaccordiontest.md) | `tests` | 65.5 | 14 |
+| [SliderTestMulti](tests-slidertestmulti.md) | `tests` | 65.5 | 16 |
 | [ComboboxPageScrollTest](tests-comboboxpagescrolltest.md) | `tests` | 66.0 | 14 |
 | [DateRangeFieldSpreadPropsTest](tests-daterangefieldspreadpropstest.md) | `tests` | 66.3 | 12 |
 | [TimeRangeFieldSpreadPropsTest](tests-timerangefieldspreadpropstest.md) | `tests` | 66.3 | 12 |

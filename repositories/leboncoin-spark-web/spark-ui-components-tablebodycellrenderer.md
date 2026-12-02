@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 53.2
+score: 53.68
 dimensions:
   accessibility: null
   api-design: 0.25
-  code-quality: 0.9763
+  code-quality: 0.9625
   composition: 0.375
   dependencies: 0.6354
   documentation: 0.1429
   i18n: 1
-  performance: 0.0606
+  performance: 0.1667
   resilience: 0.3333
   security: 1
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 17
+findings: 15
 failing:
   - component-description
   - composed-content
@@ -31,8 +31,6 @@ failing:
   - input-documentation
   - peer-dependency-correctness
   - required-input-defaults
-  - small-bundle
-  - small-compressed-bundle
   - small-dependency-tree
   - state-coverage
   - style-overrides
@@ -48,13 +46,13 @@ similar:
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/Viewer/FileUploadPreviewPDFViewer.swift:FileUploadPreviewPDFViewer
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: efc8ed36884c
 ---
 
 # TableBodyCellRenderer
 
-[← all components](../../README.md) · 53.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 53.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +62,7 @@ fingerprint: efc8ed36884c
 radar-beta
   title TableBodyCellRenderer
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["TableBodyCellRenderer"]{1.000, 0.250, 0.143, 0.000, 0.061, 0.976, 0.635, 1.000, 0.333, 0.375, 1.000, 1.000}
+  curve c["TableBodyCellRenderer"]{1.000, 0.250, 0.143, 0.000, 0.167, 0.963, 0.635, 1.000, 0.333, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 3 | 25%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 0 of 4 · 1 could not be checked | 6%, below threshold |
-| Code Quality | 0.08 | 70% | 8 of 8 | 98% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 96% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -98,8 +96,6 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: cell, state, resizeState. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 194005 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 25031 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -110,12 +106,19 @@ radar-beta
 | Missing required inputs | Resilience & Error Handling | 33% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'cell', 'state', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 194005 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 0% | Gzipped bundle is 25031 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -136,7 +139,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TableBodyRowRenderer](spark-ui-components-tablebodyrowrenderer.md) | 48.3 |
+| [TableBodyRowRenderer](spark-ui-components-tablebodyrowrenderer.md) | 48.8 |
 
 ## How it compares
 
@@ -146,13 +149,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TableBodyCellRenderer: [0.93, 0.50] radius: 8, color: #1a7f37
-    TableCell +1 tied: [0.82, 0.48]
-    Td · naive-ui: [0.81, 0.86]
-    ButtonDemo: [0.68, 0.61]
+    TableCell +1 tied: [0.82, 0.54]
+    Td · naive-ui: [0.81, 0.82]
+    ButtonDemo: [0.68, 0.60]
     FileUploadPreviewPDFViewer +2 tied: [0.67, 0.90]
     AccordionDemoMultiple +2 tied: [0.63, 0.80]
     DialogOpenOnMountTest +1 tied: [0.24, 0.72]
-    DropdownMenuDemoTransition: [0.16, 0.64]
+    DropdownMenuDemoTransition: [0.16, 0.65]
     ToggleGroupDemo: [0.08, 0.65]
 ```
 

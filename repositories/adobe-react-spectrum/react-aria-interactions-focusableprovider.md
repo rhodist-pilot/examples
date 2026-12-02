@@ -6,16 +6,16 @@ origin: installed
 owner: null
 ownerSource: null
 version: 3.25.0
-score: 69.49
+score: 68.03
 dimensions:
   accessibility: null
   api-design: 1
-  code-quality: 0.8421
+  code-quality: 0.75
   composition: 1
   dependencies: 1
   documentation: 0.2857
   i18n: 1
-  performance: 0.9554
+  performance: 0.8572
   resilience: 0
   security: 1
   testing: 0
@@ -40,13 +40,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/popover/PopoverPortal.tsx:Popover.Portal
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: "962154682120"
 ---
 
 # FocusableProvider
 
-[← all components](../../README.md) · 69.5 · react · adobe/react-spectrum
+[← all components](../../README.md) · 68.0 · react · adobe/react-spectrum
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: "962154682120"
 radar-beta
   title FocusableProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["FocusableProvider"]{1.000, 1.000, 0.286, 0.000, 0.955, 0.842, 1.000, 1.000, 0.000, 1.000, 1.000}
+  curve c["FocusableProvider"]{1.000, 1.000, 0.286, 0.000, 0.857, 0.750, 1.000, 1.000, 0.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 1 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 96% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 84% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 75% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -103,7 +103,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -131,14 +130,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FocusableProvider: [0.93, 0.50] radius: 8, color: #1a7f37
-    PressResponder: [0.82, 0.56]
+    PressResponder: [0.82, 0.59]
     Menu.Submenu: [0.40, 0.90]
-    Combobox.Portal +2 tied: [0.22, 0.58]
-    ToastProvider: [0.15, 0.78]
-    Meter.Value: [0.11, 0.70]
-    CircularMeter.Value +1 tied: [0.10, 0.59]
-    ClearPressResponder +2 tied: [0.10, 0.70]
-    MotionWrapper: [0.08, 0.67]
+    Combobox.Portal +2 tied: [0.22, 0.57]
+    ToastProvider: [0.15, 0.80]
+    Meter.Value: [0.11, 0.67]
+    CircularMeter.Value +1 tied: [0.10, 0.55]
+    ClearPressResponder +2 tied: [0.10, 0.69]
+    MotionWrapper: [0.08, 0.73]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

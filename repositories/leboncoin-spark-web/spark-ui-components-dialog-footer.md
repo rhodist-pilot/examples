@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.73
+score: 75.45
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 0.6354
   documentation: 0.5625
   i18n: 1
-  performance: 0.7385
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0.7
@@ -41,13 +41,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/popover/PopoverHeader.tsx:Popover.Header
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 09e3e354cdc1
 ---
 
 # Dialog.Footer
 
-[← all components](../../README.md) · 78.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 09e3e354cdc1
 radar-beta
   title Dialog.Footer
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Dialog.Footer"]{1.000, 0.833, 0.563, 0.700, 0.739, 1.000, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Dialog.Footer"]{1.000, 0.833, 0.563, 0.700, 0.167, 1.000, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 3 of 5 | 74% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -100,7 +100,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -122,7 +121,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yDialog](spark-a11ydialog.md) | 55.0 |
+| [A11yDialog](spark-a11ydialog.md) | 52.9 |
 
 ## Measures the same as
 
@@ -145,11 +144,11 @@ quadrantChart
     Dialog.Footer +4 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     Popover.Header: [0.82, 0.50]
     Card.Type: [0.19, 0.90]
-    Combobox.Group +2 tied: [0.18, 0.44]
-    FileUpload.Trigger: [0.17, 0.64]
-    Drawer.Body: [0.17, 0.47]
-    Drawer.Footer: [0.15, 0.41]
-    Combobox.Empty: [0.11, 0.43]
+    Combobox.Group +2 tied: [0.18, 0.51]
+    FileUpload.Trigger: [0.17, 0.74]
+    Drawer.Body: [0.17, 0.46]
+    Drawer.Footer: [0.15, 0.40]
+    Combobox.Empty: [0.11, 0.53]
     AlertDialog.Body +1 tied: [0.08, 0.55]
 ```
 

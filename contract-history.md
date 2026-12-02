@@ -4,6 +4,104 @@
 
 Every setting in this organization's contract that differs from Rhodist's default, with each change that set it, newest first. A setting not listed here uses Rhodist's default. Pull request titles and descriptions are shown as they were when this page was last updated.
 
+## `dimensions.code-quality.rules.framework-best-practices.weight`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `1.5` | `0` | pushed directly by Donnie D'Amato, without review | Weigh at zero the five checks no native platform can answer [skip ci] |
+| 2026-10-13 | `0` | `1.5` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.code-quality.rules.lint-compliance.weight`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `2` | `0` | pushed directly by Donnie D'Amato, without review | Weigh at zero the five checks no native platform can answer [skip ci] |
+| 2026-10-13 | `0` | `2` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.performance.rules.light-dependencies.weight`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `1` | `0` | pushed directly by Donnie D'Amato, without review | Weigh at zero the five checks no native platform can answer [skip ci] |
+| 2026-10-13 | `0` | `1` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.performance.rules.small-bundle.weight`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `1.5` | `0` | pushed directly by Donnie D'Amato, without review | Weigh at zero the five checks no native platform can answer [skip ci] |
+| 2026-10-13 | `0` | `1.5` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.performance.rules.small-compressed-bundle.weight`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `2` | `0` | pushed directly by Donnie D'Amato, without review | Weigh at zero the five checks no native platform can answer [skip ci] |
+| 2026-10-13 | `0` | `2` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.testing.rules.branch-coverage.enabled`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `true` | not set | pushed directly by Donnie D'Amato, without review | Remove the three testing rules Rhodist no longer has [skip ci] |
+| 2026-10-13 | not set | `true` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.testing.rules.branch-coverage.parameters.target`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `0.7` | not set | pushed directly by Donnie D'Amato, without review | Remove the three testing rules Rhodist no longer has [skip ci] |
+| 2026-10-13 | not set | `0.7` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.testing.rules.branch-coverage.weight`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `1.5` | not set | pushed directly by Donnie D'Amato, without review | Remove the three testing rules Rhodist no longer has [skip ci] |
+| 2026-10-13 | not set | `1.5` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.testing.rules.statement-coverage.enabled`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `true` | not set | pushed directly by Donnie D'Amato, without review | Remove the three testing rules Rhodist no longer has [skip ci] |
+| 2026-10-13 | not set | `true` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.testing.rules.statement-coverage.parameters.target`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `0.8` | not set | pushed directly by Donnie D'Amato, without review | Remove the three testing rules Rhodist no longer has [skip ci] |
+| 2026-10-13 | not set | `0.8` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.testing.rules.statement-coverage.weight`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `2` | not set | pushed directly by Donnie D'Amato, without review | Remove the three testing rules Rhodist no longer has [skip ci] |
+| 2026-10-13 | not set | `2` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.testing.rules.test-reliability.enabled`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `true` | not set | pushed directly by Donnie D'Amato, without review | Remove the three testing rules Rhodist no longer has [skip ci] |
+| 2026-10-13 | not set | `true` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.testing.rules.test-reliability.parameters`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `{}` | not set | pushed directly by Donnie D'Amato, without review | Remove the three testing rules Rhodist no longer has [skip ci] |
+| 2026-10-13 | not set | `{}` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.testing.rules.test-reliability.weight`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | `1` | not set | pushed directly by Donnie D'Amato, without review | Remove the three testing rules Rhodist no longer has [skip ci] |
+| 2026-10-13 | not set | `1` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
 ## `dimensions.accessibility.rules.focus-management.parameters.rolesRequiringFocusManagement`
 
 | When | From | To | Decided by | Why |
@@ -78,57 +176,3 @@ Every setting in this organization's contract that differs from Rhodist's defaul
 | When | From | To | Decided by | Why |
 | :--- | :--- | :--- | :--- | :--- |
 | 2026-10-24 | `0.7` | `0.6` | [#3 Flag token compliance below 0.6](https://github.com/rhodist-pilot/rhodist-results/pull/3) by @ddamato, with no approvals | Our themes resolve most colors through one wrapper token, so 0.7 flags components that are fine. |
-
-## `dimensions.testing.rules.branch-coverage.enabled`
-
-| When | From | To | Decided by | Why |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026-10-13 | not set | `true` | pushed directly by rhodist[bot], without review | Add the starter contract |
-
-## `dimensions.testing.rules.branch-coverage.parameters.target`
-
-| When | From | To | Decided by | Why |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026-10-13 | not set | `0.7` | pushed directly by rhodist[bot], without review | Add the starter contract |
-
-## `dimensions.testing.rules.branch-coverage.weight`
-
-| When | From | To | Decided by | Why |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026-10-13 | not set | `1.5` | pushed directly by rhodist[bot], without review | Add the starter contract |
-
-## `dimensions.testing.rules.statement-coverage.enabled`
-
-| When | From | To | Decided by | Why |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026-10-13 | not set | `true` | pushed directly by rhodist[bot], without review | Add the starter contract |
-
-## `dimensions.testing.rules.statement-coverage.parameters.target`
-
-| When | From | To | Decided by | Why |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026-10-13 | not set | `0.8` | pushed directly by rhodist[bot], without review | Add the starter contract |
-
-## `dimensions.testing.rules.statement-coverage.weight`
-
-| When | From | To | Decided by | Why |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026-10-13 | not set | `2` | pushed directly by rhodist[bot], without review | Add the starter contract |
-
-## `dimensions.testing.rules.test-reliability.enabled`
-
-| When | From | To | Decided by | Why |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026-10-13 | not set | `true` | pushed directly by rhodist[bot], without review | Add the starter contract |
-
-## `dimensions.testing.rules.test-reliability.parameters`
-
-| When | From | To | Decided by | Why |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026-10-13 | not set | `{}` | pushed directly by rhodist[bot], without review | Add the starter contract |
-
-## `dimensions.testing.rules.test-reliability.weight`
-
-| When | From | To | Decided by | Why |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026-10-13 | not set | `1` | pushed directly by rhodist[bot], without review | Add the starter contract |

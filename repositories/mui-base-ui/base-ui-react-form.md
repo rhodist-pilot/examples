@@ -6,29 +6,28 @@ origin: installed
 owner: MUI Team
 ownerSource: manifest
 version: 1.9.0
-score: 66.79
+score: 66.5
 dimensions:
   accessibility: null
   api-design: 0.6667
-  code-quality: 0.7974
+  code-quality: 0.8292
   composition: 0.75
   dependencies: 1
   documentation: 0.2143
   i18n: 1
-  performance: 0.956
+  performance: 0.8572
   resilience: 0.8095
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 12
+findings: 11
 failing:
   - component-description
   - composed-content
   - edge-case-coverage
   - import-hygiene
   - input-documentation
-  - lint-compliance
   - required-input-defaults
   - simple-functions
   - test-existence
@@ -43,13 +42,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/slider/SliderControl.tsx:Slider.Control
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 5862050e49d2
 ---
 
 # Form
 
-[← all components](../../README.md) · 66.8 · react · mui/base-ui
+[← all components](../../README.md) · 66.5 · react · mui/base-ui
 
 **Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -59,7 +58,7 @@ fingerprint: 5862050e49d2
 radar-beta
   title Form
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Form"]{1.000, 0.667, 0.214, 0.000, 0.956, 0.797, 1.000, 1.000, 0.809, 0.750, 1.000}
+  curve c["Form"]{1.000, 0.667, 0.214, 0.000, 0.857, 0.829, 1.000, 1.000, 0.809, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 96% |
-| Code Quality | 0.08 | 70% | 5 of 8 | 80% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 4 of 6 | 83% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 81% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -99,8 +98,15 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Missing required inputs | Resilience & Error Handling | 43% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'render', 'className', 'actionsRef', 'style', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Lint violations | Code Quality | 55% | The component's code meets the organization's lint rules. | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 | Complexity | Code Quality | 65% | No function in the component is too complex to follow. | The most complex function scores 17 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -119,7 +125,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -146,14 +151,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Form: [0.93, 0.50] radius: 8, color: #1a7f37
-    ProgressIndicator: [0.82, 0.67]
-    Prompts: [0.32, 0.22]
+    ProgressIndicator: [0.82, 0.54]
+    Prompts: [0.32, 0.18]
     MotionTreeNode: [0.32, 0.24]
     Content: [0.19, 0.10]
-    Slider.Control +2 tied: [0.13, 0.77]
-    ForwardSystemBubble: [0.12, 0.32]
-    ForwardDividerBubble: [0.11, 0.32]
-    ToolbarButton: [0.08, 0.48]
+    Slider.Control +2 tied: [0.13, 0.64]
+    ForwardSystemBubble: [0.12, 0.34]
+    ForwardDividerBubble: [0.11, 0.34]
+    ToolbarButton: [0.08, 0.47]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

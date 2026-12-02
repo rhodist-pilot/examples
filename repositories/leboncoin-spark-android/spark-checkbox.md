@@ -35,9 +35,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/RadioButton.kt:Standalone
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/iconbuttons/IconButtonStyleMapper.kt:RouteToRebrandedIconButton
 contract: 0.1.0
-ir: 0.25.0
-rhodist: source-815389b57d6c
-fingerprint: adaf9a71551c
+ir: 0.27.0
+rhodist: source-10e23495b988
+fingerprint: 8d6dd5561179
 ---
 
 # Checkbox
@@ -60,13 +60,13 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 3 of 3 · 1 could not be checked | 100% |
+| Accessibility | 0.15 | 80% | 3 of 3 | 100% |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 6 of 6 | 100% |
 | Documentation | 0.10 | 70% | 5 of 7 | 88% |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 33%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 6 · 2 could not be checked | 96% |
+| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 96% |
 | Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
@@ -90,12 +90,8 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Lint against the contract's rules.** Rhodist checks every component against the lint rules in the contract, never a repository's own lint setup. That did not happen here: the contract lists no lint rules, the linter could not run, or the component is in Swift or Kotlin, which Rhodist does not lint yet. Left out: Lint violations (Code Quality), Framework practices (Code Quality).
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -135,13 +131,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Checkbox +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkCheckbox: [0.82, 0.10]
-    RadioButton +1 tied: [0.72, 0.36]
-    RouteToRebrandedIconButton: [0.66, 0.13]
-    IconButton: [0.44, 0.26]
-    CheckboxLabelled: [0.19, 0.34]
-    NavigationRailItem: [0.14, 0.33]
+    RadioButton +1 tied: [0.72, 0.35]
+    RouteToRebrandedIconButton: [0.66, 0.11]
+    IconButton: [0.44, 0.25]
+    CheckboxLabelled: [0.19, 0.33]
+    NavigationRailItem: [0.14, 0.32]
     SparkButtonContrast: [0.09, 0.51]
-    FilledIconButton +1 tied: [0.08, 0.26]
+    FilledIconButton +1 tied: [0.08, 0.25]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +190,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/toggles/CheckBox.kt`
 - Read on 2026-12-02
-- Fingerprint `adaf9a71551c`
+- Fingerprint `8d6dd5561179`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

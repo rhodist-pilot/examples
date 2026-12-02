@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.49
+score: 77
 dimensions:
   accessibility: 1
   api-design: 0.8333
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 0.6354
   documentation: 0.5625
   i18n: null
-  performance: 0.5957
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0.8
@@ -43,13 +43,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 551972d230a0
 ---
 
 # Combobox.ClearButton
 
-[← all components](../../README.md) · 79.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 551972d230a0
 radar-beta
   title Combobox.ClearButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Combobox.ClearButton"]{1.000, 1.000, 0.833, 0.563, 0.800, 0.596, 0.947, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["Combobox.ClearButton"]{1.000, 1.000, 0.833, 0.563, 0.800, 0.167, 0.917, 0.635, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 60%, below threshold |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -104,8 +104,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -123,7 +121,7 @@ button
 | Component | From | Score |
 | :--- | :--- | ---: |
 | [DeleteOutline](spark-ui-icons-deleteoutline.md) | `@spark-ui/icons/DeleteOutline` | 61.9 |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 79.0 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
 
 ## What is built on it
 
@@ -131,8 +129,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yCombobox](spark-a11ycombobox.md) | 56.6 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.1 |
+| [A11yCombobox](spark-a11ycombobox.md) | 57.0 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
 
 ## How it compares
 
@@ -142,13 +140,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Combobox.ClearButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputGroup.ClearButton: [0.82, 0.59]
+    InputGroup.ClearButton: [0.82, 0.57]
     Button · playground-react: [0.19, 0.10]
-    Button · antd: [0.19, 0.56]
-    NzModalClose: [0.18, 0.58]
-    CopyCodeButton: [0.15, 0.11]
-    AddButton: [0.10, 0.16]
-    Button · playground-vue: [0.10, 0.35]
+    Button · antd: [0.19, 0.61]
+    NzModalClose: [0.18, 0.59]
+    CopyCodeButton: [0.15, 0.22]
+    AddButton: [0.10, 0.21]
+    Button · playground-vue: [0.10, 0.33]
     IconButton: [0.08, 0.34]
 ```
 

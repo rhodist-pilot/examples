@@ -41,7 +41,7 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/component-preview.svelte:ComponentPreview
 contract: 0.1.0
 ir: 0.26.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 57c998c46b1c
 ---
 
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 5 | 54%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 6 | 58%, below threshold |
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
-| Performance | 0.05 | 60% | 2 of 2 · 3 could not be checked | 100% |
-| Code Quality | 0.08 | 70% | 6 of 6 · 2 could not be checked | 98% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 98% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 10%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -99,10 +99,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Lint against the contract's rules.** Rhodist checks every component against the lint rules in the contract, never a repository's own lint setup. That did not happen here: the contract lists no lint rules, the linter could not run, or the component is in Swift or Kotlin, which Rhodist does not lint yet. Left out: Lint violations (Code Quality), Framework practices (Code Quality).
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -140,14 +136,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkRatingDisplay: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkAwarenessCard: [0.82, 0.35]
-    SparkCircularMeter: [0.69, 0.71]
-    SparkTag: [0.29, 0.25]
+    SparkAwarenessCard: [0.82, 0.34]
+    SparkCircularMeter: [0.69, 0.73]
+    SparkTag: [0.29, 0.23]
     ReversibleHStack: [0.23, 0.44]
     ComponentPreview: [0.22, 0.10]
-    SparkDivider: [0.21, 0.83]
-    DemoCodeContainer: [0.17, 0.16]
-    DemoContainer: [0.08, 0.27]
+    SparkDivider: [0.21, 0.86]
+    DemoCodeContainer: [0.17, 0.19]
+    DemoContainer: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

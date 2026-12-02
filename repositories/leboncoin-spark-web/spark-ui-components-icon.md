@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.97
+score: 75.64
 dimensions:
   accessibility: null
   api-design: 0.6667
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 1
   dependencies: 0.6354
   documentation: 0.8125
   i18n: 1
-  performance: 0.697
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0.7
@@ -42,13 +42,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/list/list-item-meta-cell.ts:NzListItemMetaAvatar
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 7a4ce70c9b33
 ---
 
 # Icon
 
-[← all components](../../README.md) · 79.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 7a4ce70c9b33
 radar-beta
   title Icon
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Icon"]{1.000, 0.667, 0.813, 0.700, 0.697, 0.947, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Icon"]{1.000, 0.667, 0.813, 0.700, 0.167, 0.917, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 6 of 7 | 81% |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -103,8 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -120,7 +118,7 @@ Fragment
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [VisuallyHidden](spark-ui-components-visuallyhidden.md) | `../visually-hidden` | 64.7 |
+| [VisuallyHidden](spark-ui-components-visuallyhidden.md) | `../visually-hidden` | 61.2 |
 
 ## What is built on it
 
@@ -128,38 +126,38 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TableColumnHeader](spark-ui-components-tablecolumnheader.md) | 56.7 |
-| [Carousel.NextButton](spark-ui-components-carousel-nextbutton.md) | 70.7 |
-| [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) | 70.7 |
-| [ScrollingList.NextButton](spark-ui-components-scrollinglist-nextbutton.md) | 70.9 |
-| [ScrollingList.PrevButton](spark-ui-components-scrollinglist-prevbutton.md) | 70.9 |
-| [Dropdown.LeadingIcon](spark-ui-components-dropdown-leadingicon.md) | 72.2 |
-| [Select.LeadingIcon](spark-ui-components-select-leadingicon.md) | 72.2 |
-| [Combobox.LeadingIcon](spark-ui-components-combobox-leadingicon.md) | 72.8 |
-| [FormField.StateMessage](spark-ui-components-formfield-statemessage.md) | 74.8 |
-| [InputIcon](spark-ui-components-inputicon.md) | 76.0 |
-| [Combobox.Disclosure](spark-ui-components-combobox-disclosure.md) | 77.3 |
-| [Select.Trigger](spark-ui-components-select-trigger.md) | 77.5 |
-| [FileUpload.ItemDeleteTrigger](spark-ui-components-fileupload-itemdeletetrigger.md) | 77.7 |
-| [FileUpload.RejectedFileDeleteTrigger](spark-ui-components-fileupload-rejectedfiledeletetrigger.md) | 77.7 |
-| [CheckboxInput](spark-ui-components-checkboxinput.md) | 77.8 |
-| [Popover.CloseButton](spark-ui-components-popover-closebutton.md) | 77.9 |
-| [RatingStar](spark-ui-components-ratingstar.md) | 78.2 |
-| [RatingDisplayStar](spark-ui-components-ratingdisplaystar.md) | 78.4 |
-| [Avatar.Action](spark-ui-components-avatar-action.md) | 78.9 |
-| [FileUpload.AcceptedFile](spark-ui-components-fileupload-acceptedfile.md) | 79.1 |
-| [Combobox.ClearButton](spark-ui-components-combobox-clearbutton.md) | 79.5 |
-| [FileUpload.RejectedFile](spark-ui-components-fileupload-rejectedfile.md) | 80.0 |
-| [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) | 81.2 |
-| [Accordion.ItemTrigger](spark-ui-components-accordion-itemtrigger.md) | 81.5 |
-| [Dialog.CloseButton](spark-ui-components-dialog-closebutton.md) | 81.7 |
-| [Drawer.CloseButton](spark-ui-components-drawer-closebutton.md) | 81.7 |
-| [Tabs.List](spark-ui-components-tabs-list.md) | 82.7 |
-| [Menu.SubmenuTrigger](spark-ui-components-menu-submenutrigger.md) | 83.0 |
-| [InputGroup.ClearButton](spark-ui-components-inputgroup-clearbutton.md) | 83.5 |
-| [Menu.LinkItem](spark-ui-components-menu-linkitem.md) | 84.7 |
-| [Menu.CheckboxItem](spark-ui-components-menu-checkboxitem.md) | 85.1 |
-| [Menu.RadioItem](spark-ui-components-menu-radioitem.md) | 85.1 |
+| [TableColumnHeader](spark-ui-components-tablecolumnheader.md) | 57.0 |
+| [ScrollingList.NextButton](spark-ui-components-scrollinglist-nextbutton.md) | 67.9 |
+| [ScrollingList.PrevButton](spark-ui-components-scrollinglist-prevbutton.md) | 67.9 |
+| [Dropdown.LeadingIcon](spark-ui-components-dropdown-leadingicon.md) | 69.2 |
+| [Select.LeadingIcon](spark-ui-components-select-leadingicon.md) | 69.2 |
+| [Carousel.NextButton](spark-ui-components-carousel-nextbutton.md) | 69.2 |
+| [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) | 69.2 |
+| [Combobox.LeadingIcon](spark-ui-components-combobox-leadingicon.md) | 69.7 |
+| [FormField.StateMessage](spark-ui-components-formfield-statemessage.md) | 71.5 |
+| [InputIcon](spark-ui-components-inputicon.md) | 72.9 |
+| [CheckboxInput](spark-ui-components-checkboxinput.md) | 74.4 |
+| [Select.Trigger](spark-ui-components-select-trigger.md) | 74.7 |
+| [RatingDisplayStar](spark-ui-components-ratingdisplaystar.md) | 74.7 |
+| [FileUpload.ItemDeleteTrigger](spark-ui-components-fileupload-itemdeletetrigger.md) | 75.1 |
+| [FileUpload.RejectedFileDeleteTrigger](spark-ui-components-fileupload-rejectedfiledeletetrigger.md) | 75.1 |
+| [RatingStar](spark-ui-components-ratingstar.md) | 75.3 |
+| [Popover.CloseButton](spark-ui-components-popover-closebutton.md) | 75.5 |
+| [Combobox.Disclosure](spark-ui-components-combobox-disclosure.md) | 76.0 |
+| [Avatar.Action](spark-ui-components-avatar-action.md) | 76.7 |
+| [Combobox.ClearButton](spark-ui-components-combobox-clearbutton.md) | 77.0 |
+| [Accordion.ItemTrigger](spark-ui-components-accordion-itemtrigger.md) | 78.2 |
+| [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) | 78.8 |
+| [FileUpload.AcceptedFile](spark-ui-components-fileupload-acceptedfile.md) | 78.9 |
+| [FileUpload.RejectedFile](spark-ui-components-fileupload-rejectedfile.md) | 79.0 |
+| [Dialog.CloseButton](spark-ui-components-dialog-closebutton.md) | 79.4 |
+| [Drawer.CloseButton](spark-ui-components-drawer-closebutton.md) | 79.4 |
+| [Menu.SubmenuTrigger](spark-ui-components-menu-submenutrigger.md) | 79.6 |
+| [Tabs.List](spark-ui-components-tabs-list.md) | 79.9 |
+| [InputGroup.ClearButton](spark-ui-components-inputgroup-clearbutton.md) | 80.5 |
+| [Menu.LinkItem](spark-ui-components-menu-linkitem.md) | 81.8 |
+| [Menu.CheckboxItem](spark-ui-components-menu-checkboxitem.md) | 81.8 |
+| [Menu.RadioItem](spark-ui-components-menu-radioitem.md) | 81.8 |
 
 ## How it compares
 
@@ -169,14 +167,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Icon: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccessibleIcon: [0.82, 0.43]
-    Carousel.Controls: [0.60, 0.63]
-    Avatar.Placeholder: [0.43, 0.47]
-    Carousel.Slides: [0.38, 0.58]
-    NzListItemMetaAvatar: [0.31, 0.14]
-    UploadFileList: [0.22, 0.10]
-    Skeleton.Node: [0.12, 0.46]
-    ScrollingList.Controls: [0.08, 0.72]
+    AccessibleIcon: [0.82, 0.56]
+    Carousel.Controls: [0.60, 0.71]
+    Avatar.Placeholder: [0.43, 0.48]
+    Carousel.Slides: [0.38, 0.64]
+    NzListItemMetaAvatar: [0.31, 0.10]
+    UploadFileList: [0.22, 0.12]
+    Skeleton.Node: [0.12, 0.61]
+    ScrollingList.Controls: [0.08, 0.87]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

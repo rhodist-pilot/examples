@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.98
+score: 76.99
 dimensions:
   accessibility: 0.8636
   api-design: 0.8453
-  code-quality: 0.8779
+  code-quality: 0.8567
   composition: 0.8
   dependencies: 0.6354
   documentation: 0.8125
   i18n: 0
-  performance: 0.731
+  performance: 0.1667
   resilience: 0.5441
   security: 1
   testing: 0.8
@@ -48,13 +48,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/file-upload/FileUpload.tsx:FileUpload
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 117d0d51ec2f
 ---
 
 # InputOTP
 
-[← all components](../../README.md) · 80.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +64,7 @@ fingerprint: 117d0d51ec2f
 radar-beta
   title InputOTP
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["InputOTP"]{0.864, 1.000, 0.845, 0.813, 0.800, 0.731, 0.878, 0.635, 0.000, 0.544, 0.800, 1.000, 1.000}
+  curve c["InputOTP"]{0.864, 1.000, 0.845, 0.813, 0.800, 0.167, 0.857, 0.635, 0.000, 0.544, 0.800, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 7 | 85% |
 | Documentation | 0.10 | 70% | 6 of 7 | 81% |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 3 of 5 | 73% |
-| Code Quality | 0.08 | 70% | 6 of 8 | 88% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 86% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 54% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -120,7 +120,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -153,7 +152,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yInputOTP](spark-a11yinputotp.md) | 59.8 |
+| [A11yInputOTP](spark-a11yinputotp.md) | 57.0 |
 
 ## How it compares
 
@@ -163,14 +162,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     InputOTP: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioGroup: [0.82, 0.83]
-    Accordion: [0.57, 0.62]
-    SegmentedControl: [0.42, 0.73]
-    Slider: [0.41, 0.90]
-    FileUpload: [0.36, 0.42]
+    RadioGroup: [0.82, 0.90]
+    Accordion: [0.57, 0.57]
+    SegmentedControl: [0.42, 0.76]
+    Slider: [0.41, 0.89]
+    FileUpload: [0.36, 0.36]
     SegmentedGauge: [0.30, 0.70]
-    Combobox.Input: [0.19, 0.49]
-    Rating: [0.08, 0.26]
+    Combobox.Input: [0.19, 0.60]
+    Rating: [0.08, 0.21]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

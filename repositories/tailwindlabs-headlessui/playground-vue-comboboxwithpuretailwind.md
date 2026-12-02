@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 57.99
+score: 53.98
 dimensions:
   accessibility: 0.5
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 0.8639
   documentation: 0
   i18n: 0.2666
-  performance: 0.7778
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -46,13 +46,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/_virtual-example.vue:VirtualExample
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: c6f5a994b589
 ---
 
 # ComboboxWithPureTailwind
 
-[← all components](../../README.md) · 58.0 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 54.0 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +62,7 @@ fingerprint: c6f5a994b589
 radar-beta
   title ComboboxWithPureTailwind
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ComboboxWithPureTailwind"]{0.500, 1.000, 1.000, 0.000, 0.000, 0.778, 1.000, 0.864, 0.267, 0.000, 0.750, 1.000}
+  curve c["ComboboxWithPureTailwind"]{0.500, 1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.864, 0.267, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 · 1 could not be checked | 78% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 86% |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 86% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 27%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -110,8 +110,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -155,12 +153,12 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Combobox](headlessui-vue-combobox.md) | `@headlessui/vue` | 74.1 |
-| [ComboboxButton](headlessui-vue-comboboxbutton.md) | `@headlessui/vue` | 80.7 |
-| [ComboboxInput](headlessui-vue-comboboxinput.md) | `@headlessui/vue` | 76.4 |
-| [ComboboxLabel](headlessui-vue-comboboxlabel.md) | `@headlessui/vue` | 78.3 |
-| [ComboboxOption](headlessui-vue-comboboxoption.md) | `@headlessui/vue` | 75.2 |
-| [ComboboxOptions](headlessui-vue-comboboxoptions.md) | `@headlessui/vue` | 77.9 |
+| [Combobox](headlessui-vue-combobox.md) | `@headlessui/vue` | 73.4 |
+| [ComboboxButton](headlessui-vue-comboboxbutton.md) | `@headlessui/vue` | 81.3 |
+| [ComboboxInput](headlessui-vue-comboboxinput.md) | `@headlessui/vue` | 76.1 |
+| [ComboboxLabel](headlessui-vue-comboboxlabel.md) | `@headlessui/vue` | 79.0 |
+| [ComboboxOption](headlessui-vue-comboboxoption.md) | `@headlessui/vue` | 74.6 |
+| [ComboboxOptions](headlessui-vue-comboboxoptions.md) | `@headlessui/vue` | 77.3 |
 
 ## Measures the same as
 
@@ -179,14 +177,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComboboxWithPureTailwind +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    MultipleElements · playground-vue: [0.82, 0.73]
+    MultipleElements · playground-vue: [0.82, 0.74]
     CommandPalette: [0.66, 0.48]
     VirtualExample: [0.63, 0.26]
     CommandPaletteWithGroups: [0.60, 0.49]
     Home · playground-react +1 tied: [0.28, 0.18]
     SimpleTabs: [0.27, 0.90]
-    Listbox: [0.21, 0.71]
-    MenuWithTransition: [0.08, 0.75]
+    Listbox: [0.21, 0.68]
+    MenuWithTransition: [0.08, 0.73]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

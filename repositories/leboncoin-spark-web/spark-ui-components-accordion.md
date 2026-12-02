@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.34
+score: 77.76
 dimensions:
   accessibility: null
   api-design: 0.9375
-  code-quality: 0.9158
+  code-quality: 0.8667
   composition: 0.75
   dependencies: 0.6354
   documentation: 0.757
   i18n: 0.8
-  performance: 0.697
+  performance: 0.1667
   resilience: 0.2778
   security: 1
   testing: 0.8
@@ -44,13 +44,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/drawer/Drawer.tsx:Drawer
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: e5a89bf2b83c
 ---
 
 # Accordion
 
-[← all components](../../README.md) · 81.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: e5a89bf2b83c
 radar-beta
   title Accordion
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Accordion"]{1.000, 0.938, 0.757, 0.800, 0.697, 0.916, 0.635, 0.800, 0.278, 0.750, 1.000, 1.000}
+  curve c["Accordion"]{1.000, 0.938, 0.757, 0.800, 0.167, 0.867, 0.635, 0.800, 0.278, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 6 of 7 | 94% |
 | Documentation | 0.10 | 70% | 6 of 7 | 76% |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 87% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 28%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -106,8 +106,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -136,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Accordion: [0.93, 0.50] radius: 8, color: #1a7f37
-    ToggleGroup: [0.82, 0.68]
+    ToggleGroup: [0.82, 0.67]
     AlertDialog: [0.72, 0.50]
-    RadioGroup: [0.50, 0.79]
-    Dialog: [0.25, 0.23]
-    Drawer: [0.22, 0.37]
-    Tabs: [0.12, 0.89]
-    FormField: [0.08, 0.90]
-    CircularMeter: [0.08, 0.86]
+    RadioGroup: [0.50, 0.83]
+    Dialog: [0.25, 0.18]
+    Drawer: [0.22, 0.38]
+    Tabs: [0.12, 0.83]
+    FormField: [0.08, 0.88]
+    CircularMeter: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

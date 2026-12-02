@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 54.35
+score: 54.56
 dimensions:
   accessibility: null
   api-design: 0.3
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.9314
+  performance: 1
   resilience: 0.25
   security: 1
   testing: 0
@@ -47,13 +47,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo-custom.svelte:AccordionDemoCustom
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 29e13ac3fc7b
 ---
 
 # SelectDemoCustom
 
-[← all components](../../README.md) · 54.4 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 54.6 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +63,7 @@ fingerprint: 29e13ac3fc7b
 radar-beta
   title SelectDemoCustom
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SelectDemoCustom"]{1.000, 0.300, 0.000, 0.000, 0.931, 0.938, 1.000, 0.000, 0.250, 0.750, 1.000}
+  curve c["SelectDemoCustom"]{1.000, 0.300, 0.000, 0.000, 1.000, 0.917, 1.000, 0.000, 0.250, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,9 +76,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 4 | 30%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 · 2 could not be checked | 93% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -108,12 +108,6 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 5 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-
 ## What it renders
 
 13 elements, nested 5 deep: 0 interactive, 1 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -138,18 +132,18 @@ Select.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [CaretDoubleDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretdoubledown.md) | `phosphor-svelte/lib/CaretDoubleDown` | 58.8 |
-| [CaretDoubleUp](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretdoubleup.md) | `phosphor-svelte/lib/CaretDoubleUp` | 58.8 |
-| [CaretUpDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretupdown.md) | `phosphor-svelte/lib/CaretUpDown` | 58.8 |
-| [Palette](../haruaki07-phosphor-svelte/p/phosphor-svelte-palette.md) | `phosphor-svelte/lib/Palette` | 58.8 |
+| [CaretDoubleDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretdoubledown.md) | `phosphor-svelte/lib/CaretDoubleDown` | 57.5 |
+| [CaretDoubleUp](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretdoubleup.md) | `phosphor-svelte/lib/CaretDoubleUp` | 57.5 |
+| [CaretUpDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretupdown.md) | `phosphor-svelte/lib/CaretUpDown` | 57.5 |
+| [Palette](../haruaki07-phosphor-svelte/p/phosphor-svelte-palette.md) | `phosphor-svelte/lib/Palette` | 57.5 |
 | Select.Content | `bits-ui` | _not audited_ |
-| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 81.3 |
+| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 78.0 |
 | Select.Portal | `bits-ui` | _not audited_ |
 | Select.Root | `bits-ui` | _not audited_ |
 | Select.ScrollDownButton | `bits-ui` | _not audited_ |
 | Select.ScrollUpButton | `bits-ui` | _not audited_ |
-| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 77.5 |
-| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `bits-ui` | 75.0 |
+| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 74.7 |
+| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `bits-ui` | 72.3 |
 | Select.Viewport | `bits-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -160,7 +154,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) | 58.0 |
+| [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) | 58.4 |
 
 ## How it compares
 
@@ -177,7 +171,7 @@ quadrantChart
     DateRangeFieldSpreadPropsTest +2 tied: [0.23, 0.84]
     DatePickerSpreadPropsTest +1 tied: [0.22, 0.86]
     SelectDemo +3 tied: [0.21, 0.49]
-    PreviewSwitch: [0.08, 0.59]
+    PreviewSwitch: [0.08, 0.62]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

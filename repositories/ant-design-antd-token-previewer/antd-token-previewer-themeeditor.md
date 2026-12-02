@@ -6,22 +6,22 @@ origin: installed
 owner: null
 ownerSource: null
 version: 3.0.1
-score: 60.77
+score: 61.71
 dimensions:
   accessibility: 0.5
   api-design: 1
-  code-quality: 0.7658
+  code-quality: 0.7792
   composition: 0.375
   dependencies: 1
   documentation: 0.3
   i18n: 0.6667
-  performance: 0.348
+  performance: 0.5
   resilience: null
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 13
+findings: 11
 failing:
   - changelog
   - component-description
@@ -30,8 +30,6 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - keyboard-operability
-  - light-dependencies
-  - lint-compliance
   - simple-functions
   - style-overrides
   - test-existence
@@ -44,13 +42,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/dialog-demo.svelte:DialogDemo
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 7e6524253d16
 ---
 
 # ThemeEditor
 
-[← all components](../../README.md) · 60.8 · react · ant-design/antd-token-previewer
+[← all components](../../README.md) · 61.7 · react · ant-design/antd-token-previewer
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +58,7 @@ fingerprint: 7e6524253d16
 radar-beta
   title ThemeEditor
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["ThemeEditor"]{0.500, 1.000, 1.000, 0.300, 0.000, 0.348, 0.766, 1.000, 0.667, 0.375, 1.000}
+  curve c["ThemeEditor"]{0.500, 1.000, 1.000, 0.300, 0.000, 0.500, 0.779, 1.000, 0.667, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 2 of 5 | 30%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 3 · 2 could not be checked | 35%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 8 | 77% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 78% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -97,10 +95,17 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Dependency weight | Performance | 4% | The component delivers little code from outside its own repository. | The component delivers 2.2 MB of code from outside its repository, most of it from vanilla-jsoneditor, @xyflow/react, @xyflow/system. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Complexity | Code Quality | 45% | No function in the component is too complex to follow. | The most complex function scores 21 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Lint violations | Code Quality | 55% | The component's code meets the organization's lint rules. | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 4% | The component delivers 2.2 MB of code from outside its repository, most of it from vanilla-jsoneditor, @xyflow/react, @xyflow/system. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -117,10 +122,8 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -163,16 +166,16 @@ LocaleContext.Provider
 | Component | From | Score |
 | :--- | :--- | ---: |
 | AdvancedContext.Provider | `./context` | _not audited_ |
-| [Button](../ant-design-ant-design/antd-button.md) | `antd` | 82.3 |
-| [CaretDownOutlined](../ant-design-ant-design-icons/ant-design-icons-caretdownoutlined.md) | `@ant-design/icons` | 67.1 |
+| [Button](../ant-design-ant-design/antd-button.md) | `antd` | 82.4 |
+| [CaretDownOutlined](../ant-design-ant-design-icons/ant-design-icons-caretdownoutlined.md) | `@ant-design/icons` | 66.8 |
 | ComponentTokenEditor | `./component-token-editor` | _not audited_ |
-| [Dropdown](../ant-design-ant-design/antd-dropdown.md) | `antd` | 71.0 |
+| [Dropdown](../ant-design-ant-design/antd-dropdown.md) | `antd` | 69.9 |
 | EditorModal | `./editor-modal` | _not audited_ |
 | GlobalTokenEditor | `./GlobalTokenEditor` | _not audited_ |
 | LocaleContext.Provider | `./locale` | _not audited_ |
 | [Segmented](../ant-design-ant-design/antd-segmented.md) | `antd` | 74.8 |
-| [Space](../ant-design-ant-design/antd-space.md) | `antd` | 72.3 |
-| [Tag](../ant-design-ant-design/antd-tag.md) | `antd` | 74.0 |
+| [Space](../ant-design-ant-design/antd-space.md) | `antd` | 72.0 |
+| [Tag](../ant-design-ant-design/antd-tag.md) | `antd` | 73.2 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -184,13 +187,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ThemeEditor: [0.93, 0.50] radius: 8, color: #1a7f37
-    AppearExample: [0.82, 0.19]
-    TooltipDemoControlledTriggerId: [0.56, 0.55]
+    AppearExample: [0.82, 0.17]
+    TooltipDemoControlledTriggerId: [0.56, 0.51]
     A11yDrawer: [0.31, 0.30]
-    Home · playground-react: [0.26, 0.19]
+    Home · playground-react: [0.26, 0.17]
     DialogDemo: [0.25, 0.43]
-    A11yPopover: [0.18, 0.31]
-    DocsPager: [0.12, 0.48]
+    A11yPopover: [0.18, 0.30]
+    DocsPager: [0.12, 0.50]
     Home · playground-react: [0.08, 0.10]
 ```
 

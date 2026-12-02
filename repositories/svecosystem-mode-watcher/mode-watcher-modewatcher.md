@@ -6,22 +6,22 @@ origin: installed
 owner: null
 ownerSource: null
 version: 1.1.0
-score: 63.33
+score: 64.87
 dimensions:
   accessibility: null
   api-design: 0.3267
-  code-quality: 0.85
+  code-quality: 1
   composition: 0.375
   dependencies: 1
   documentation: 0.5
   i18n: null
-  performance: 0.6603
+  performance: 0.6667
   resilience: 0.8333
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 11
+findings: 10
 failing:
   - changelog
   - component-description
@@ -29,7 +29,6 @@ failing:
   - edge-case-coverage
   - element-access
   - input-documentation
-  - lint-compliance
   - style-overrides
   - test-existence
   - tree-shakability
@@ -42,13 +41,13 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-sub-content-static.svelte:MenuSubContentStatic
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 28536385017e
 ---
 
 # ModeWatcher
 
-[← all components](../../README.md) · 63.3 · svelte · svecosystem/mode-watcher
+[← all components](../../README.md) · 64.9 · svelte · svecosystem/mode-watcher
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 28536385017e
 radar-beta
   title ModeWatcher
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ModeWatcher"]{1.000, 0.327, 0.500, 0.000, 0.660, 0.850, 1.000, 0.833, 0.375, 1.000}
+  curve c["ModeWatcher"]{1.000, 0.327, 0.500, 0.000, 0.667, 1.000, 1.000, 0.833, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 33%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 7 | 50%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 · 2 could not be checked | 66% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 85% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 67% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 83% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -96,7 +95,14 @@ radar-beta
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: track, defaultMode, themeColors, disableTransitions, darkClassNames, lightClassNames, defaultTheme, nonce, themeStorageKey, modeStorageKey, disableHeadScriptInjection, synchronousModeChanges. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Lint violations | Code Quality | 40% | The component's code meets the organization's lint rules. | Fix the 4 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Lint violations | Code Quality | 40% | Fix the 4 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -113,10 +119,8 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -132,8 +136,8 @@ ModeWatcherFull  when disableHeadScriptInjection is false
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ModeWatcherFull](mode-watcher-modewatcherfull.md) | `./mode-watcher-full.svelte` | 67.6 |
-| [ModeWatcherLite](mode-watcher-modewatcherlite.md) | `./mode-watcher-lite.svelte` | 67.0 |
+| [ModeWatcherFull](mode-watcher-modewatcherfull.md) | `./mode-watcher-full.svelte` | 66.2 |
+| [ModeWatcherLite](mode-watcher-modewatcherlite.md) | `./mode-watcher-lite.svelte` | 65.5 |
 
 ## How it compares
 
@@ -143,14 +147,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ModeWatcher: [0.93, 0.50] radius: 8, color: #1a7f37
-    FloatingLayerContent: [0.82, 0.36]
-    TooltipProvider: [0.56, 0.53]
+    FloatingLayerContent: [0.82, 0.32]
+    TooltipProvider: [0.56, 0.43]
     PopperLayerForceMount: [0.40, 0.10]
-    PopoverContent: [0.31, 0.42]
-    MenuSubContentStatic: [0.24, 0.42]
-    ContextMenuContent +2 tied: [0.16, 0.41]
-    ContextMenuContentStatic +2 tied: [0.13, 0.42]
-    TooltipContent: [0.08, 0.37]
+    PopoverContent: [0.31, 0.39]
+    MenuSubContentStatic: [0.24, 0.39]
+    ContextMenuContent +2 tied: [0.16, 0.38]
+    ContextMenuContentStatic +2 tied: [0.13, 0.39]
+    TooltipContent: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.41
+score: 74.7
 dimensions:
   accessibility: null
   api-design: 0.75
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 0.6354
   documentation: 0.5625
   i18n: null
-  performance: 0.697
+  performance: 0.1667
   resilience: null
   security: 1
   testing: 0.7
@@ -43,13 +43,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/menu/menu-with-framer-motion.tsx:Home
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: ff0371afe196
 ---
 
 # RatingDisplayStar
 
-[← all components](../../README.md) · 78.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 74.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: ff0371afe196
 radar-beta
   title RatingDisplayStar
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["RatingDisplayStar"]{1.000, 0.750, 0.563, 0.700, 0.697, 0.947, 0.635, 0.375, 1.000, 1.000}
+  curve c["RatingDisplayStar"]{1.000, 0.750, 0.563, 0.700, 0.167, 0.917, 0.635, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,8 +104,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -125,7 +123,7 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 79.0 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
 | [StarFill](spark-ui-icons-starfill.md) | `@spark-ui/icons/StarFill` | 61.9 |
 | [StarOutline](spark-ui-icons-staroutline.md) | `@spark-ui/icons/StarOutline` | 61.9 |
 
@@ -135,7 +133,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [RatingDisplay.Stars](spark-ui-components-ratingdisplay-stars.md) | 78.3 |
+| [RatingDisplay.Stars](spark-ui-components-ratingdisplay-stars.md) | 75.3 |
 
 ## How it compares
 
@@ -145,14 +143,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RatingDisplayStar: [0.93, 0.50] radius: 8, color: #1a7f37
-    Shell: [0.82, 0.21]
-    Home · playground-react: [0.65, 0.21]
+    Shell: [0.82, 0.16]
+    Home · playground-react: [0.65, 0.16]
     Page · repo/ssr-testing: [0.64, 0.10]
-    OnlineIndicator: [0.58, 0.51]
-    Home · playground-react: [0.32, 0.19]
-    Home · playground-react +2 tied: [0.28, 0.23]
-    DotsIndicatorDot: [0.19, 0.49]
-    PurePanel: [0.08, 0.42]
+    OnlineIndicator: [0.58, 0.56]
+    Home · playground-react: [0.32, 0.13]
+    Home · playground-react +2 tied: [0.28, 0.18]
+    DotsIndicatorDot: [0.19, 0.53]
+    PurePanel: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

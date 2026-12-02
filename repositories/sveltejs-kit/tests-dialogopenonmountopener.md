@@ -43,7 +43,7 @@ similar:
   - react-component/util#es/PortalWrapper.js:PortalWrapper
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 6d6cb943ccd4
 ---
 
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 4 of 4 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,7 +104,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -123,13 +122,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DialogOpenOnMountOpener: [0.93, 0.50] radius: 8, color: #1a7f37
-    AppCss +8 tied: [0.82, 0.23]
-    ColorSample: [0.80, 0.32]
-    DirectiveTestHost +1 tied: [0.80, 0.15]
+    AppCss +8 tied: [0.82, 0.21]
+    ColorSample: [0.80, 0.33]
+    DirectiveTestHost +1 tied: [0.80, 0.20]
     DraggableCore: [0.71, 0.10]
     DefaultRenderEmpty: [0.64, 0.47]
     SwitchCardPreviewContent: [0.57, 0.60]
-    ScrollLock: [0.28, 0.32]
+    ScrollLock: [0.28, 0.31]
     MockList +3 tied: [0.08, 0.43]
 ```
 

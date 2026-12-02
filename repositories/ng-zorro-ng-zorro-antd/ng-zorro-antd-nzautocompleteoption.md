@@ -6,16 +6,16 @@ origin: written
 owner: "@hsuanxyz"
 ownerSource: codeowners
 version: 22.2.1
-score: 75.31
+score: 73.68
 dimensions:
   accessibility: 0.8333
   api-design: 0.8222
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.8754
+  performance: 0.5952
   resilience: 0.3
   security: 1
   testing: 0.6
@@ -46,13 +46,13 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/menu/menu.ts:MenuItem
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: c33b9a7e5f1a
 ---
 
 # NzAutocompleteOption
 
-[← all components](../../README.md) · 75.3 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 73.7 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@hsuanxyz](https://github.com/hsuanxyz) · from CODEOWNERS
 
@@ -62,7 +62,7 @@ fingerprint: c33b9a7e5f1a
 radar-beta
   title NzAutocompleteOption
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["NzAutocompleteOption"]{0.833, 1.000, 0.822, 0.000, 0.600, 0.875, 0.938, 1.000, 0.300, 1.000, 1.000, 1.000}
+  curve c["NzAutocompleteOption"]{0.833, 1.000, 0.822, 0.000, 0.600, 0.595, 0.917, 1.000, 0.300, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 82% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
-| Performance | 0.05 | 60% | 4 of 5 | 88% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 30%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -110,7 +110,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -139,13 +138,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzAutocompleteOption: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuItem · fixture/feature-barrel-compound: [0.82, 0.36]
-    NMenuOption: [0.46, 0.18]
-    ScrollingList.NextButton +1 tied: [0.26, 0.35]
-    MenuItem · headlessui/vue: [0.16, 0.71]
+    MenuItem · fixture/feature-barrel-compound: [0.82, 0.41]
+    NMenuOption: [0.46, 0.23]
+    ScrollingList.NextButton +1 tied: [0.26, 0.30]
+    MenuItem · headlessui/vue: [0.16, 0.76]
     NgAntdColorBlock: [0.14, 0.24]
-    WaTab: [0.13, 0.80]
-    NzSelectClear: [0.12, 0.28]
+    WaTab: [0.13, 0.76]
+    NzSelectClear: [0.12, 0.27]
     NzUploadBtn: [0.08, 0.10]
 ```
 

@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 60.99
+score: 59.54
 dimensions:
   accessibility: null
   api-design: 0.4
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.1429
   i18n: 1
-  performance: 0.7515
+  performance: 0.5
   resilience: 0
   security: 1
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 13
+findings: 12
 failing:
   - changelog
   - component-description
@@ -29,7 +29,6 @@ failing:
   - element-access
   - few-runtime-dependencies
   - input-documentation
-  - light-dependencies
   - required-input-defaults
   - style-overrides
   - test-existence
@@ -44,13 +43,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/select/SelectLeadingIcon.tsx:Select.LeadingIcon
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 5890ba5804c0
 ---
 
 # Tooltip.UniqueProvider
 
-[← all components](../../README.md) · 61.0 · react · ant-design/ant-design
+[← all components](../../README.md) · 59.5 · react · ant-design/ant-design
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +59,7 @@ fingerprint: 5890ba5804c0
 radar-beta
   title Tooltip.UniqueProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Tooltip.UniqueProvider"]{1.000, 0.400, 0.143, 0.000, 0.751, 1.000, 1.000, 1.000, 0.000, 0.625, 1.000, 1.000}
+  curve c["Tooltip.UniqueProvider"]{1.000, 0.400, 0.143, 0.000, 0.500, 1.000, 1.000, 1.000, 0.000, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 40%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 5 | 75% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -100,14 +99,20 @@ radar-beta
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: children. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Dependency weight | Performance | 38% | The component delivers little code from outside its own repository. | The component delivers 160.0 KB of code from outside its repository, most of it from @rc-component/trigger, @rc-component/util, @rc-component/motion. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 38% | The component delivers 160.0 KB of code from outside its repository, most of it from @rc-component/trigger, @rc-component/util, @rc-component/motion. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -149,10 +154,10 @@ quadrantChart
     y-axis Low quality --> High quality
     Tooltip.UniqueProvider +7 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     IdProvider +2 tied: [0.82, 0.56]
-    MainTreeProvider: [0.76, 0.78]
-    ClearPressResponder +2 tied: [0.29, 0.85]
-    MotionWrapper: [0.23, 0.83]
-    DirectionProvider +1 tied: [0.22, 0.68]
+    MainTreeProvider: [0.76, 0.80]
+    ClearPressResponder +2 tied: [0.29, 0.84]
+    MotionWrapper: [0.23, 0.87]
+    DirectionProvider +1 tied: [0.22, 0.71]
     SizeContextProvider: [0.21, 0.90]
     DisabledContextProvider: [0.21, 0.90]
     Combobox.Portal +2 tied: [0.08, 0.75]

@@ -6,22 +6,22 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 75.61
+score: 75.2
 dimensions:
   accessibility: 0.6667
   api-design: 0.9111
-  code-quality: 0.9281
+  code-quality: 0.9042
   composition: 0.375
   dependencies: 1
   documentation: 0.2857
   i18n: null
-  performance: 0.2051
+  performance: 0.1667
   resilience: 0.75
   security: 0.8696
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 17
+findings: 15
 failing:
   - changelog
   - component-description
@@ -32,8 +32,6 @@ failing:
   - loading-state-handling
   - no-direct-markup
   - semantic-elements
-  - small-bundle
-  - small-compressed-bundle
   - ssr-compatibility
   - state-coverage
   - tree-shakability
@@ -48,13 +46,13 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/format-date/format-date.ts:WaFormatDate
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: cbd21c41340b
 ---
 
 # WaIcon
 
-[← all components](../../README.md) · 75.6 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 75.2 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -64,7 +62,7 @@ fingerprint: cbd21c41340b
 radar-beta
   title WaIcon
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["WaIcon"]{0.667, 1.000, 0.911, 0.286, 0.740, 0.205, 0.928, 1.000, 0.750, 0.375, 1.000, 0.870}
+  curve c["WaIcon"]{0.667, 1.000, 0.911, 0.286, 0.740, 0.167, 0.904, 1.000, 0.750, 0.375, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -77,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 5 | 91% |
 | Documentation | 0.10 | 70% | 1 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 1 of 5 | 21%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 7 | 93% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 90% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,8 +97,6 @@ radar-beta
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Markup written around the framework | Security | 0% | The component writes content through its framework, never straight into the render tree. | Write content through the framework rather than around it. Markup assigned straight into the render tree — an innerHTML write, a web view handed an HTML string — bypasses the framework's own injection safeguards. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 120381 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 23656 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -110,11 +106,19 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 120381 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 0% | Gzipped bundle is 23656 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -138,14 +142,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaIcon: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaQrCode: [0.82, 0.61]
-    WaAvatar: [0.41, 0.56]
-    WaInclude: [0.40, 0.51]
-    WaFormatNumber: [0.39, 0.64]
-    WaFormatDate: [0.26, 0.59]
+    WaQrCode: [0.82, 0.54]
+    WaAvatar: [0.41, 0.55]
+    WaInclude: [0.40, 0.43]
+    WaFormatNumber: [0.39, 0.57]
+    WaFormatDate: [0.26, 0.52]
     RatingDisplayView: [0.15, 0.90]
-    WaNumberTicker: [0.11, 0.57]
-    Layout.Content +2 tied: [0.08, 0.62]
+    WaNumberTicker: [0.11, 0.48]
+    Layout.Content +2 tied: [0.08, 0.63]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

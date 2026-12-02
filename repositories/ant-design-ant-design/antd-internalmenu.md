@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 70.06
+score: 69.35
 dimensions:
   accessibility: 0.5
   api-design: 0.8
-  code-quality: 0.8526
+  code-quality: 0.7667
   composition: 0.75
   dependencies: 1
   documentation: 0.1429
@@ -43,13 +43,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/skeleton/SkeletonItem.tsx:Skeleton.Circle
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 7614e6d103ae
 ---
 
 # InternalMenu
 
-[← all components](../../README.md) · 70.1 · react · ant-design/ant-design
+[← all components](../../README.md) · 69.3 · react · ant-design/ant-design
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 7614e6d103ae
 radar-beta
   title InternalMenu
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["InternalMenu"]{0.500, 1.000, 0.800, 0.143, 0.939, 0.500, 0.853, 1.000, 0.000, 0.750, 1.000, 1.000}
+  curve c["InternalMenu"]{0.500, 1.000, 0.800, 0.143, 0.939, 0.500, 0.767, 1.000, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 5 of 5 | 94% |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 8 | 85% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 77% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -104,10 +104,7 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -140,7 +137,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Menu](antd-menu.md) | 69.9 |
+| [Menu](antd-menu.md) | 69.1 |
 
 ## How it compares
 
@@ -150,14 +147,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     InternalMenu: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTabAddButton +1 tied: [0.82, 0.85]
-    NzOptionItemGroup: [0.72, 0.81]
-    NzTableTitleFooter: [0.65, 0.76]
-    Skeleton.Circle: [0.31, 0.90]
-    Skeleton.Rectangle: [0.29, 0.81]
-    RadioButton: [0.08, 0.57]
-    ComboboxPortal +5 tied: [0.08, 0.44]
-    NzGraphDefs: [0.08, 0.73]
+    NzTabAddButton +1 tied: [0.82, 0.90]
+    NzOptionItemGroup: [0.72, 0.79]
+    NzTableTitleFooter: [0.65, 0.74]
+    Skeleton.Circle: [0.31, 0.82]
+    Skeleton.Rectangle: [0.29, 0.73]
+    RadioButton: [0.08, 0.61]
+    ComboboxPortal +5 tied: [0.08, 0.46]
+    NzGraphDefs: [0.08, 0.71]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

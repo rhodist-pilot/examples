@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 62.04
+score: 60.16
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.1429
   i18n: null
-  performance: 0.8128
+  performance: 0.5
   resilience: 0
   security: 1
   testing: 0
@@ -43,13 +43,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/TableCell.tsx:Table.Cell
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 85aad52af052
 ---
 
 # Indicator
 
-[← all components](../../README.md) · 62.0 · react · ant-design/ant-design
+[← all components](../../README.md) · 60.2 · react · ant-design/ant-design
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 85aad52af052
 radar-beta
   title Indicator
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Indicator"]{1.000, 0.500, 0.143, 0.000, 0.813, 1.000, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Indicator"]{1.000, 0.500, 0.143, 0.000, 0.500, 1.000, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 5 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 81% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -108,7 +108,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -123,7 +122,7 @@ Looper
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Looper](antd-looper.md) | `./Looper` | 64.9 |
+| [Looper](antd-looper.md) | `./Looper` | 63.1 |
 
 ## How it compares
 
@@ -133,14 +132,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Indicator: [0.93, 0.50] radius: 8, color: #1a7f37
-    LinkBox.Raised: [0.82, 0.89]
-    Button.Group: [0.66, 0.82]
-    PurePanel · antd: [0.37, 0.66]
-    Menu.Divider: [0.33, 0.79]
-    Table.Cell: [0.24, 0.83]
+    LinkBox.Raised: [0.82, 0.82]
+    Button.Group: [0.66, 0.83]
+    PurePanel · antd: [0.37, 0.67]
+    Menu.Divider: [0.33, 0.80]
+    Table.Cell: [0.24, 0.76]
     PurePanel · antd: [0.11, 0.90]
-    ComboboxList: [0.10, 0.52]
-    ConfirmDialogWrapper: [0.08, 0.89]
+    ComboboxList: [0.10, 0.57]
+    ConfirmDialogWrapper: [0.08, 0.88]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

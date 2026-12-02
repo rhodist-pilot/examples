@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 57.34
+score: 57.54
 dimensions:
   accessibility: null
   api-design: 0.5
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.9347
+  performance: 1
   resilience: null
   security: 1
   testing: 0
@@ -43,13 +43,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/alert-dialog-demo.svelte:AlertDialogDemo
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: b82a0689a539
 ---
 
 # ContextMenuDemo
 
-[← all components](../../README.md) · 57.3 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 57.5 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: b82a0689a539
 radar-beta
   title ContextMenuDemo
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["ContextMenuDemo"]{1.000, 0.500, 0.000, 0.000, 0.935, 0.938, 1.000, 0.000, 0.375, 1.000}
+  curve c["ContextMenuDemo"]{1.000, 0.500, 0.000, 0.000, 1.000, 0.917, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 · 2 could not be checked | 93% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,12 +99,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 5 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
 
 ## What it renders
 
@@ -186,11 +180,11 @@ ContextMenu.Root
 | ContextMenu.SubContent | `bits-ui` | _not audited_ |
 | ContextMenu.SubTrigger | `bits-ui` | _not audited_ |
 | ContextMenu.Trigger | `bits-ui` | _not audited_ |
-| [CopySimple](../haruaki07-phosphor-svelte/c/phosphor-svelte-copysimple.md) | `phosphor-svelte/lib/CopySimple` | 58.8 |
-| [MouseSimple](../haruaki07-phosphor-svelte/m/phosphor-svelte-mousesimple.md) | `phosphor-svelte/lib/MouseSimple` | 58.8 |
-| [PencilSimpleLine](../haruaki07-phosphor-svelte/p/phosphor-svelte-pencilsimpleline.md) | `phosphor-svelte/lib/PencilSimpleLine` | 58.8 |
-| [PlusCircle](../haruaki07-phosphor-svelte/p/phosphor-svelte-pluscircle.md) | `phosphor-svelte/lib/PlusCircle` | 58.8 |
-| [Trash](../haruaki07-phosphor-svelte/t/phosphor-svelte-trash.md) | `phosphor-svelte/lib/Trash` | 58.8 |
+| [CopySimple](../haruaki07-phosphor-svelte/c/phosphor-svelte-copysimple.md) | `phosphor-svelte/lib/CopySimple` | 57.5 |
+| [MouseSimple](../haruaki07-phosphor-svelte/m/phosphor-svelte-mousesimple.md) | `phosphor-svelte/lib/MouseSimple` | 57.5 |
+| [PencilSimpleLine](../haruaki07-phosphor-svelte/p/phosphor-svelte-pencilsimpleline.md) | `phosphor-svelte/lib/PencilSimpleLine` | 57.5 |
+| [PlusCircle](../haruaki07-phosphor-svelte/p/phosphor-svelte-pluscircle.md) | `phosphor-svelte/lib/PlusCircle` | 57.5 |
+| [Trash](../haruaki07-phosphor-svelte/t/phosphor-svelte-trash.md) | `phosphor-svelte/lib/Trash` | 57.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -202,14 +196,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ContextMenuDemo: [0.93, 0.50] radius: 8, color: #1a7f37
-    DropdownMenuDemo: [0.82, 0.47]
-    Page · repo/ssr-testing: [0.18, 0.56]
-    TooltipDemoTether: [0.17, 0.57]
+    DropdownMenuDemo: [0.82, 0.50]
+    Page · repo/ssr-testing: [0.18, 0.50]
+    TooltipDemoTether: [0.17, 0.53]
     App: [0.15, 0.10]
-    AlertDialogDemo: [0.13, 0.57]
-    Page · repo/ssr-testing: [0.13, 0.52]
-    Page · repo/ssr-testing: [0.09, 0.52]
-    Page · repo/ssr-testing: [0.08, 0.54]
+    AlertDialogDemo: [0.13, 0.53]
+    Page · repo/ssr-testing: [0.13, 0.50]
+    Page · repo/ssr-testing: [0.09, 0.50]
+    Page · repo/ssr-testing: [0.08, 0.50]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

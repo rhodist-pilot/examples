@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 60.27
+score: 59.87
 dimensions:
   accessibility: null
   api-design: 0.8
-  code-quality: 0.875
+  code-quality: 0.8333
   composition: 0.375
   dependencies: 1
   documentation: 0
@@ -46,13 +46,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/open-in-stackblitz.svelte:OpenInStackblitz
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 53ff366d2b03
 ---
 
 # AlertDialog
 
-[← all components](../../README.md) · 60.3 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 59.9 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +62,7 @@ fingerprint: 53ff366d2b03
 radar-beta
   title AlertDialog
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["AlertDialog"]{1.000, 0.800, 0.000, 0.000, 1.000, 0.875, 1.000, 0.000, 0.500, 0.375, 1.000}
+  curve c["AlertDialog"]{1.000, 0.800, 0.000, 0.000, 1.000, 0.833, 1.000, 0.000, 0.500, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 · 2 could not be checked | 100% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 88% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 83% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -106,12 +106,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-
 ## What it renders
 
 8 elements, nested 5 deep: 0 interactive, 1 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -131,11 +125,11 @@ AlertDialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [AlertDialog.Content](../leboncoin-spark-web/spark-ui-components-alertdialog-content.md) | `bits-ui` | 78.2 |
-| [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) | `bits-ui` | 75.6 |
-| [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) | `bits-ui` | 68.6 |
+| [AlertDialog.Content](../leboncoin-spark-web/spark-ui-components-alertdialog-content.md) | `bits-ui` | 75.5 |
+| [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) | `bits-ui` | 72.6 |
+| [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) | `bits-ui` | 65.5 |
 | AlertDialog.Root | `bits-ui` | _not audited_ |
-| [AlertDialog.Title](../leboncoin-spark-web/spark-ui-components-alertdialog-title.md) | `bits-ui` | 75.6 |
+| [AlertDialog.Title](../leboncoin-spark-web/spark-ui-components-alertdialog-title.md) | `bits-ui` | 72.6 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -147,14 +141,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     AlertDialog: [0.93, 0.50] radius: 8, color: #1a7f37
-    LinkPreviewDemoTransition: [0.82, 0.15]
-    ContextMenuDemoTransition +1 tied: [0.63, 0.14]
-    HomeSelect: [0.58, 0.54]
+    LinkPreviewDemoTransition: [0.82, 0.25]
+    ContextMenuDemoTransition +1 tied: [0.63, 0.25]
+    HomeSelect: [0.58, 0.58]
     OpenInStackblitz: [0.51, 0.90]
-    SubCommand: [0.47, 0.66]
-    RadioGroupDemo +2 tied: [0.16, 0.26]
-    SelectDemoCustomAnchor: [0.12, 0.20]
-    AvatarDemo: [0.08, 0.26]
+    SubCommand: [0.47, 0.68]
+    RadioGroupDemo +2 tied: [0.16, 0.34]
+    SelectDemoCustomAnchor: [0.12, 0.34]
+    AvatarDemo: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

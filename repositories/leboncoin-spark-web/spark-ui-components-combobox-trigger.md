@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 70.6
+score: 68.67
 dimensions:
   accessibility: 0.3333
   api-design: 0.8333
-  code-quality: 0.8389
+  code-quality: 0.8542
   composition: 1
   dependencies: 0.6354
   documentation: 0.5625
   i18n: 1
-  performance: 0.5775
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0.8
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 13
 failing:
   - component-description
   - edge-case-coverage
@@ -33,7 +33,6 @@ failing:
   - null-tolerance
   - peer-dependency-correctness
   - semantic-elements
-  - small-bundle
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -45,13 +44,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxLabel.tsx:Combobox.Label
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: c11dcabaaea6
 ---
 
 # Combobox.Trigger
 
-[← all components](../../README.md) · 70.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 68.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +60,7 @@ fingerprint: c11dcabaaea6
 radar-beta
   title Combobox.Trigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Combobox.Trigger"]{0.333, 1.000, 0.833, 0.563, 0.800, 0.578, 0.839, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Combobox.Trigger"]{0.333, 1.000, 0.833, 0.563, 0.800, 0.167, 0.854, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 1 of 4 · 1 could not be checked | 58%, below threshold |
-| Code Quality | 0.08 | 70% | 7 of 8 | 84% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 85% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -100,7 +99,14 @@ radar-beta
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Bundle size | Performance | 56% | The component's built code stays within the organization's budget for its category. | Raw bundle is 57639 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 56% | Raw bundle is 57639 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## What the linter found
 
@@ -115,8 +121,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -139,7 +143,7 @@ Fragment
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Fragment](../sveltejs-svelte/svelte-fragment.md) | `react` | 55.4 |
+| [Fragment](../sveltejs-svelte/svelte-fragment.md) | `react` | 53.2 |
 
 ## What is built on it
 
@@ -147,13 +151,13 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Combobox](../huntabyte-bits-ui/docs-combobox.md) | 52.9 |
-| [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md) | 53.9 |
-| [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) | 53.9 |
-| [ComboboxDemoTransition](../huntabyte-bits-ui/docs-comboboxdemotransition.md) | 53.9 |
-| [A11yCombobox](spark-a11ycombobox.md) | 56.6 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.1 |
-| [SsrIdsTest](../huntabyte-bits-ui/bits-ui-ssridstest.md) | 65.5 |
+| [Combobox](../huntabyte-bits-ui/docs-combobox.md) | 52.8 |
+| [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md) | 54.1 |
+| [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) | 54.1 |
+| [ComboboxDemoTransition](../huntabyte-bits-ui/docs-comboboxdemotransition.md) | 54.1 |
+| [A11yCombobox](spark-a11ycombobox.md) | 57.0 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
+| [SsrIdsTest](../huntabyte-bits-ui/bits-ui-ssridstest.md) | 66.2 |
 | [ComboboxForceMountTest](../sveltejs-kit/tests-comboboxforcemounttest.md) | 67.7 |
 | [ComboboxMultiTest](../sveltejs-kit/tests-comboboxmultitest.md) | 68.0 |
 | [ComboboxTest](../sveltejs-kit/tests-comboboxtest.md) | 68.7 |
@@ -168,13 +172,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Combobox.Trigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    Combobox.Empty: [0.82, 0.73]
-    FileUpload.PreviewImage: [0.69, 0.88]
-    Drawer.Body: [0.60, 0.77]
-    Select.Trigger: [0.51, 0.75]
-    Combobox.Label +1 tied: [0.45, 0.72]
-    AlertDialog.Body +1 tied: [0.32, 0.83]
-    Combobox.Group +2 tied: [0.23, 0.75]
+    Combobox.Empty: [0.82, 0.74]
+    FileUpload.PreviewImage: [0.69, 0.83]
+    Drawer.Body: [0.60, 0.70]
+    Select.Trigger: [0.51, 0.70]
+    Combobox.Label +1 tied: [0.45, 0.73]
+    AlertDialog.Body +1 tied: [0.32, 0.76]
+    Combobox.Group +2 tied: [0.23, 0.73]
     FileUpload.Trigger: [0.08, 0.90]
 ```
 

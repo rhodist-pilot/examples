@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.95
+score: 77.37
 dimensions:
   accessibility: 1
   api-design: 0.875
-  code-quality: 0.7415
+  code-quality: 0.75
   composition: 0.75
   dependencies: 0.6354
   documentation: 0.7125
   i18n: 1
-  performance: 0.697
+  performance: 0.1667
   resilience: 0.4
   security: 1
   testing: 0.5385
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 14
 failing:
   - component-description
   - composed-content
@@ -31,7 +31,6 @@ failing:
   - input-defaults
   - input-documentation
   - interaction-tests
-  - lint-compliance
   - no-debug-output
   - null-tolerance
   - peer-dependency-correctness
@@ -46,13 +45,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/form-field/FormField.tsx:FormField
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: bb500cb82f75
 ---
 
 # Progress
 
-[← all components](../../README.md) · 80.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +61,7 @@ fingerprint: bb500cb82f75
 radar-beta
   title Progress
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Progress"]{1.000, 1.000, 0.875, 0.713, 0.538, 0.697, 0.742, 0.635, 1.000, 0.400, 0.750, 1.000, 1.000}
+  curve c["Progress"]{1.000, 1.000, 0.875, 0.713, 0.538, 0.167, 0.750, 0.635, 1.000, 0.400, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 88% |
 | Documentation | 0.10 | 70% | 5 of 7 | 71% |
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 5 of 8 | 74% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 75% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -101,8 +100,15 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Missing optional inputs | Resilience & Error Handling | 40% | Every optional input can be left out without breaking the component. | Add defensive access for the 3 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Lint violations | Code Quality | 55% | The component's code meets the organization's lint rules. | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 | Input documentation | Documentation | 60% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: shape, ref. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -118,8 +124,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -147,7 +151,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [FileUpload.AcceptedFile](spark-ui-components-fileupload-acceptedfile.md) | 79.1 |
+| [FileUpload.AcceptedFile](spark-ui-components-fileupload-acceptedfile.md) | 78.9 |
 
 ## How it compares
 
@@ -157,14 +161,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Progress: [0.93, 0.50] radius: 8, color: #1a7f37
-    Meter: [0.82, 0.70]
-    CircularMeter: [0.80, 0.79]
-    InputGroup: [0.54, 0.12]
-    Tabs: [0.33, 0.81]
-    FormField: [0.25, 0.81]
-    Divider: [0.19, 0.90]
-    Chip: [0.10, 0.38]
-    Card: [0.08, 0.84]
+    Meter: [0.82, 0.67]
+    CircularMeter: [0.80, 0.75]
+    InputGroup: [0.54, 0.10]
+    Tabs: [0.33, 0.71]
+    FormField: [0.25, 0.74]
+    Divider: [0.19, 0.84]
+    Chip: [0.10, 0.32]
+    Card: [0.08, 0.75]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

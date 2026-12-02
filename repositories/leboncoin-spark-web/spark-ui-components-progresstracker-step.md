@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 80.57
+score: 77.92
 dimensions:
   accessibility: 1
   api-design: 0.6667
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 0.6354
   documentation: 0.5625
   i18n: 0
-  performance: 0.697
+  performance: 0.1667
   resilience: 0.75
   security: 1
   testing: 0.8
@@ -42,13 +42,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/dialog/DialogCloseButton.tsx:Dialog.CloseButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 175ef9339539
 ---
 
 # ProgressTracker.Step
 
-[← all components](../../README.md) · 80.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 175ef9339539
 radar-beta
   title ProgressTracker.Step
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["ProgressTracker.Step"]{1.000, 1.000, 0.667, 0.563, 0.800, 0.697, 1.000, 0.635, 0.000, 0.750, 1.000, 1.000, 1.000}
+  curve c["ProgressTracker.Step"]{1.000, 1.000, 0.667, 0.563, 0.800, 0.167, 1.000, 0.635, 0.000, 0.750, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -100,8 +100,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -130,7 +128,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yProgressTracker](spark-a11yprogresstracker.md) | 58.6 |
+| [A11yProgressTracker](spark-a11yprogresstracker.md) | 57.0 |
 
 ## How it compares
 
@@ -140,13 +138,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ProgressTracker.Step: [0.93, 0.50] radius: 8, color: #1a7f37
-    Pagination.FirstPageTrigger +3 tied: [0.82, 0.48]
-    Dialog.CloseButton +1 tied: [0.62, 0.52]
-    Slider.Thumb: [0.56, 0.47]
-    Dropdown.Popover: [0.53, 0.47]
-    Stepper.DecrementButton +1 tied: [0.29, 0.48]
+    Pagination.FirstPageTrigger +3 tied: [0.82, 0.47]
+    Dialog.CloseButton +1 tied: [0.62, 0.53]
+    Slider.Thumb: [0.56, 0.45]
+    Dropdown.Popover: [0.53, 0.49]
+    Stepper.DecrementButton +1 tied: [0.29, 0.49]
     MenubarTrigger +1 tied: [0.20, 0.30]
-    CircularMeter.Label: [0.15, 0.43]
+    CircularMeter.Label: [0.15, 0.39]
     Li · docs: [0.08, 0.10]
 ```
 

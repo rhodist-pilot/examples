@@ -6,22 +6,22 @@ origin: written
 owner: "@OriginRing"
 ownerSource: codeowners
 version: 22.2.1
-score: 68.89
+score: 70.21
 dimensions:
   accessibility: null
   api-design: 1
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: 0.8571
-  performance: 0.337
+  performance: 0.5952
   resilience: 0.5
   security: 1
   testing: 0.3077
   token-compliance: 1
   versioning: 1
-findings: 18
+findings: 16
 failing:
   - accessibility-tests
   - changelog
@@ -34,8 +34,6 @@ failing:
   - input-documentation
   - interaction-tests
   - pluralization
-  - small-bundle
-  - small-compressed-bundle
   - state-coverage
   - tree-shakability
   - usage-examples
@@ -49,13 +47,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/slider/step.component.ts:NzSliderStep
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: e25f20d46c8a
 ---
 
 # NzCheckList
 
-[← all components](../../README.md) · 68.9 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 70.2 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@OriginRing](https://github.com/OriginRing) · from CODEOWNERS
 
@@ -65,7 +63,7 @@ fingerprint: e25f20d46c8a
 radar-beta
   title NzCheckList
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["NzCheckList"]{1.000, 1.000, 0.000, 0.308, 0.337, 0.938, 1.000, 0.857, 0.500, 0.750, 1.000, 1.000}
+  curve c["NzCheckList"]{1.000, 1.000, 0.000, 0.308, 0.595, 0.917, 1.000, 0.857, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,9 +76,9 @@ radar-beta
 | API Design | 0.10 | 70% | 6 of 6 | 100% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
-| Performance | 0.05 | 60% | 2 of 5 | 34%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 3 | 86% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -103,8 +101,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzItems, nzVisible, nzIndex, nzProgress, nzTriggerRender, nzTitle, nzFooter, onNzHide. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 217421 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 33494 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -112,11 +108,19 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 6 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 217421 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 0% | Gzipped bundle is 33494 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -152,13 +156,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzCheckList: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzGraphEdge: [0.82, 0.54]
-    NzCardMeta: [0.56, 0.84]
+    NzGraphEdge: [0.82, 0.41]
+    NzCardMeta: [0.56, 0.74]
     Row: [0.55, 0.90]
-    NzSliderMarks +1 tied: [0.45, 0.58]
-    NzSelectArrow: [0.43, 0.44]
-    NgAntdColorPreset: [0.13, 0.51]
-    NzSpace: [0.10, 0.52]
+    NzSliderMarks +1 tied: [0.45, 0.45]
+    NzSelectArrow: [0.43, 0.34]
+    NgAntdColorPreset: [0.13, 0.40]
+    NzSpace: [0.10, 0.40]
     NzFloatButtonContent: [0.08, 0.74]
 ```
 

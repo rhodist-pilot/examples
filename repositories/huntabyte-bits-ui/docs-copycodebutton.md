@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 61.58
+score: 62.81
 dimensions:
   accessibility: 1
   api-design: 0.2667
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.7363
+  performance: 1
   resilience: 0.3333
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 15
+findings: 14
 failing:
   - changelog
   - component-description
@@ -31,7 +31,6 @@ failing:
   - import-hygiene
   - input-defaults
   - input-documentation
-  - light-dependencies
   - null-tolerance
   - state-coverage
   - test-existence
@@ -46,13 +45,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/Button.vue:Button
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: dd065c475389
 ---
 
 # CopyCodeButton
 
-[← all components](../../README.md) · 61.6 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 62.8 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +61,7 @@ fingerprint: dd065c475389
 radar-beta
   title CopyCodeButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["CopyCodeButton"]{1.000, 1.000, 0.267, 0.000, 0.000, 0.736, 0.938, 1.000, 0.333, 0.750, 1.000}
+  curve c["CopyCodeButton"]{1.000, 1.000, 0.267, 0.000, 0.000, 1.000, 0.917, 1.000, 0.333, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 4 | 27%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 2 could not be checked | 74% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -103,14 +102,15 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Input defaults | API Design | 33% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 33% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Dependency weight | Performance | 47% | The component delivers little code from outside its own repository. | The component delivers 111.6 KB of code from outside its repository, most of it from tailwind-merge, phosphor-svelte, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 47% | The component delivers 111.6 KB of code from outside its repository, most of it from tailwind-merge, phosphor-svelte, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## What it renders
 
@@ -127,7 +127,7 @@ button         name "Copy"  ·  aria-label="Copy"
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Check | `phosphor-svelte/lib/Check` | _not audited_ |
-| [CopySimple](../haruaki07-phosphor-svelte/c/phosphor-svelte-copysimple.md) | `phosphor-svelte/lib/CopySimple` | 58.8 |
+| [CopySimple](../haruaki07-phosphor-svelte/c/phosphor-svelte-copysimple.md) | `phosphor-svelte/lib/CopySimple` | 57.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -139,14 +139,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CopyCodeButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    Button · playground-react: [0.82, 0.50]
-    Button · docs: [0.73, 0.54]
-    AddButton: [0.65, 0.55]
-    ProgressTrackerAccessibilityUIControl: [0.30, 0.75]
-    Button · playground-vue: [0.30, 0.71]
+    Button · playground-react: [0.82, 0.38]
+    Button · docs: [0.73, 0.56]
+    AddButton: [0.65, 0.49]
+    ProgressTrackerAccessibilityUIControl: [0.30, 0.76]
+    Button · playground-vue: [0.30, 0.62]
     NzModalClose: [0.22, 0.90]
-    DialogClose +1 tied: [0.17, 0.72]
-    Page: [0.08, 0.47]
+    DialogClose +1 tied: [0.17, 0.69]
+    Page: [0.08, 0.42]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

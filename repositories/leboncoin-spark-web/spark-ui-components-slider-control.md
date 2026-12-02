@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 73.82
+score: 70.33
 dimensions:
   accessibility: null
   api-design: 0.6
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 0.6354
   documentation: 0.5625
   i18n: null
-  performance: 0.697
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0.74
@@ -43,13 +43,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogTitle.tsx:AlertDialog.Title
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 0b06d343524c
 ---
 
 # Slider.Control
 
-[← all components](../../README.md) · 73.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 70.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 0b06d343524c
 radar-beta
   title Slider.Control
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Slider.Control"]{1.000, 0.600, 0.563, 0.740, 0.697, 0.947, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["Slider.Control"]{1.000, 0.600, 0.563, 0.740, 0.167, 0.917, 0.635, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 70% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -104,8 +104,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -130,7 +128,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11ySlider](spark-a11yslider.md) | 62.0 |
+| [A11ySlider](spark-a11yslider.md) | 59.6 |
 
 ## Measures the same as
 
@@ -150,13 +148,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Slider.Control +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     ImageIcon: [0.82, 0.10]
-    AlertDialog.Overlay +14 tied: [0.73, 0.57]
-    ToolbarLink: [0.65, 0.15]
-    FilterButton: [0.54, 0.12]
-    AvatarRoot +5 tied: [0.44, 0.16]
-    InputAddon: [0.35, 0.63]
-    TsConfigProvider: [0.17, 0.23]
-    RadioButton: [0.08, 0.45]
+    AlertDialog.Overlay +14 tied: [0.73, 0.58]
+    ToolbarLink: [0.65, 0.19]
+    FilterButton: [0.54, 0.25]
+    AvatarRoot +5 tied: [0.44, 0.24]
+    InputAddon: [0.35, 0.64]
+    TsConfigProvider: [0.17, 0.29]
+    RadioButton: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

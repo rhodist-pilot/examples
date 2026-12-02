@@ -6,16 +6,16 @@ origin: written
 owner: "@hsuanxyz"
 ownerSource: codeowners
 version: 22.2.1
-score: 77.36
+score: 75.56
 dimensions:
   accessibility: null
   api-design: 0.9333
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0
   i18n: 1
-  performance: 0.8754
+  performance: 0.5952
   resilience: 0.6667
   security: 1
   testing: 0.48
@@ -43,13 +43,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/card/card-meta.component.ts:NzCardMeta
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 7dfab492b317
 ---
 
 # NzRibbon
 
-[← all components](../../README.md) · 77.4 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 75.6 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@hsuanxyz](https://github.com/hsuanxyz) · from CODEOWNERS
 
@@ -59,7 +59,7 @@ fingerprint: 7dfab492b317
 radar-beta
   title NzRibbon
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["NzRibbon"]{1.000, 0.933, 0.000, 0.480, 0.875, 0.938, 1.000, 1.000, 0.667, 1.000, 1.000, 1.000}
+  curve c["NzRibbon"]{1.000, 0.933, 0.000, 0.480, 0.595, 0.917, 1.000, 1.000, 0.667, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 93% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 88% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -104,7 +104,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -135,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzRibbon: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzMenuGroup: [0.82, 0.28]
-    Row: [0.78, 0.53]
-    Typography.Text: [0.60, 0.42]
-    NzAnchorLink: [0.59, 0.46]
-    NzCardMeta: [0.40, 0.49]
-    WaTabPanel: [0.24, 0.66]
+    NzMenuGroup: [0.82, 0.20]
+    Row: [0.78, 0.61]
+    Typography.Text: [0.60, 0.47]
+    NzAnchorLink: [0.59, 0.49]
+    NzCardMeta: [0.40, 0.48]
+    WaTabPanel: [0.24, 0.65]
     NzFormLabel: [0.23, 0.10]
-    Typography.Paragraph: [0.08, 0.66]
+    Typography.Paragraph: [0.08, 0.78]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

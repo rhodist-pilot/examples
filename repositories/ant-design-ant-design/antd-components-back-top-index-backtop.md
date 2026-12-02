@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 62.06
+score: 62.12
 dimensions:
   accessibility: 0.3333
   api-design: 0.7143
-  code-quality: 0.9099
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0.1429
@@ -47,7 +47,7 @@ similar:
   - tusen-ai/naive-ui#src/layout/src/ToggleButton.tsx:ToggleButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 6478b7c2e226
 ---
 
@@ -63,7 +63,7 @@ fingerprint: 6478b7c2e226
 radar-beta
   title BackTop
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["BackTop"]{0.333, 1.000, 0.714, 0.143, 0.538, 0.500, 0.910, 1.000, 0.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["BackTop"]{0.333, 1.000, 0.714, 0.143, 0.538, 0.500, 0.917, 1.000, 0.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,9 +76,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 71% |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 7 of 8 | 91% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -118,10 +118,7 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -154,13 +151,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     BackTop · antd: [0.93, 0.50] radius: 8, color: #1a7f37
-    Steps: [0.82, 0.58]
-    BackTop · antd: [0.68, 0.71]
-    ThoughtChain.Item: [0.61, 0.42]
+    Steps: [0.82, 0.55]
+    BackTop · antd: [0.68, 0.70]
+    ThoughtChain.Item: [0.61, 0.39]
     IconButton · spark: [0.54, 0.90]
-    ToggleButton: [0.43, 0.59]
-    Card.Grid: [0.12, 0.79]
-    Table.BulkBarClearButton +1 tied: [0.09, 0.78]
+    ToggleButton: [0.43, 0.55]
+    Card.Grid: [0.12, 0.78]
+    Table.BulkBarClearButton +1 tied: [0.09, 0.73]
     ColorSteppers: [0.08, 0.47]
 ```
 

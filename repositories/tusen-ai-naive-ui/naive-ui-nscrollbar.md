@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 63.3
+score: 61.81
 dimensions:
   accessibility: null
   api-design: 0.7064
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.1429
   i18n: null
-  performance: 0.741
+  performance: 0.5
   resilience: 0.7143
   security: 1
   testing: 0
@@ -44,13 +44,13 @@ similar:
   - tusen-ai/naive-ui#src/data-table/src/HeaderButton/FilterButton.tsx:FilterButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: "121983175429"
 ---
 
 # NScrollbar
 
-[← all components](../../README.md) · 63.3 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 61.8 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -60,7 +60,7 @@ fingerprint: "121983175429"
 radar-beta
   title NScrollbar
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["NScrollbar"]{1.000, 0.706, 0.143, 0.000, 0.741, 1.000, 1.000, 0.714, 0.750, 0.250, 1.000}
+  curve c["NScrollbar"]{1.000, 0.706, 0.143, 0.000, 0.500, 1.000, 1.000, 0.714, 0.750, 0.250, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 71% |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 4 · 1 could not be checked | 74% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 71% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -109,10 +109,8 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -127,7 +125,7 @@ NScrollbar
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [NScrollbar](naive-ui-nscrollbar.md) | `../../_internal` | 63.3 |
+| [NScrollbar](naive-ui-nscrollbar.md) | `../../_internal` | 61.8 |
 
 ## What is built on it
 
@@ -135,23 +133,23 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Monthrange](naive-ui-monthrange.md) | 53.8 |
-| [SelectMenu](naive-ui-selectmenu.md) | 55.1 |
-| [Panel](naive-ui-panel.md) | 58.1 |
-| [CascaderSubmenu](naive-ui-cascadersubmenu.md) | 58.2 |
-| [Transfer](naive-ui-src-transfer-src-transfer-transfer.md) | 58.2 |
-| [BodyWrapper](naive-ui-bodywrapper.md) | 58.3 |
-| [NotificationContainer](naive-ui-notificationcontainer.md) | 59.6 |
-| [FilterMenu](naive-ui-filtermenu.md) | 59.8 |
-| [Month](naive-ui-month.md) | 61.9 |
-| [Input](naive-ui-input.md) | 62.0 |
-| [BaseAnchor](naive-ui-baseanchor.md) | 63.2 |
-| [NScrollbar](naive-ui-nscrollbar.md) | 63.3 |
-| [TransferList](naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) | 63.6 |
-| [Log](naive-ui-log.md) | 63.9 |
-| [TransferList](naive-ui-src-transfer-src-transferlist-transferlist.md) | 64.6 |
-| [DrawerContent](naive-ui-drawercontent.md) | 64.7 |
-| [LayoutSider](naive-ui-layoutsider.md) | 66.4 |
+| [SelectMenu](naive-ui-selectmenu.md) | 54.5 |
+| [Monthrange](naive-ui-monthrange.md) | 55.6 |
+| [Panel](naive-ui-panel.md) | 58.4 |
+| [CascaderSubmenu](naive-ui-cascadersubmenu.md) | 59.9 |
+| [NotificationContainer](naive-ui-notificationcontainer.md) | 59.9 |
+| [Transfer](naive-ui-src-transfer-src-transfer-transfer.md) | 59.9 |
+| [BodyWrapper](naive-ui-bodywrapper.md) | 60.0 |
+| [FilterMenu](naive-ui-filtermenu.md) | 60.7 |
+| [NScrollbar](naive-ui-nscrollbar.md) | 61.8 |
+| [Input](naive-ui-input.md) | 61.9 |
+| [BaseAnchor](naive-ui-baseanchor.md) | 62.8 |
+| [Log](naive-ui-log.md) | 62.9 |
+| [Month](naive-ui-month.md) | 64.0 |
+| [DrawerContent](naive-ui-drawercontent.md) | 65.3 |
+| [TransferList](naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) | 65.8 |
+| [TransferList](naive-ui-src-transfer-src-transferlist-transferlist.md) | 66.5 |
+| [LayoutSider](naive-ui-layoutsider.md) | 66.7 |
 
 ## How it compares
 
@@ -161,14 +159,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NScrollbar: [0.93, 0.50] radius: 8, color: #1a7f37
-    DropdownOption: [0.82, 0.20]
-    DropdownGroup: [0.41, 0.38]
-    Time: [0.40, 0.90]
-    ListyWithForwardRef: [0.37, 0.81]
-    FilterButton: [0.19, 0.27]
-    LoadingBarProvider: [0.13, 0.49]
-    AnchorAdapter: [0.09, 0.83]
-    SelectionMenu: [0.08, 0.61]
+    DropdownOption: [0.82, 0.40]
+    DropdownGroup: [0.41, 0.61]
+    Time: [0.40, 0.78]
+    ListyWithForwardRef: [0.37, 0.73]
+    FilterButton: [0.19, 0.51]
+    LoadingBarProvider: [0.13, 0.51]
+    AnchorAdapter: [0.09, 0.90]
+    SelectionMenu: [0.08, 0.79]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

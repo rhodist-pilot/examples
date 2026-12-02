@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 57.56
+score: 57.48
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -15,20 +15,19 @@ dimensions:
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.8702
+  performance: 0.8571
   resilience: null
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 12
+findings: 11
 failing:
   - changelog
   - component-description
   - composed-content
   - edge-case-coverage
   - element-access
-  - light-dependencies
   - state-coverage
   - style-overrides
   - test-existence
@@ -43,13 +42,13 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/toast/page.tsx:Page
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 429ce36396df
 ---
 
 # Page
 
-[← all components](../../README.md) · 57.6 · react · rhodist-pilot/primitives
+[← all components](../../README.md) · 57.5 · react · rhodist-pilot/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: 429ce36396df
 radar-beta
   title Page
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["Page"]{1.000, 0.500, 0.000, 0.000, 0.870, 1.000, 1.000, 0.000, 0.375, 1.000}
+  curve c["Page"]{1.000, 0.500, 0.000, 0.000, 0.857, 1.000, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 4 | 87% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 86% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -98,13 +97,19 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 2 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Dependency weight | Performance | 43% | The component delivers little code from outside its own repository. | The component delivers 133.1 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, tslib. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 43% | The component delivers 133.1 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, tslib. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -129,12 +134,12 @@ Popover.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Popover.Arrow](../leboncoin-spark-web/spark-ui-components-popover-arrow.md) | `radix-ui` | 76.2 |
+| [Popover.Arrow](../leboncoin-spark-web/spark-ui-components-popover-arrow.md) | `radix-ui` | 73.4 |
 | Popover.Close | `radix-ui` | _not audited_ |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `radix-ui` | 79.6 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `radix-ui` | 73.2 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `radix-ui` | 77.2 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `radix-ui` | 70.5 |
 | Popover.Root | `radix-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `radix-ui` | 77.3 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `radix-ui` | 74.6 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -146,14 +151,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Page · repo/ssr-testing: [0.93, 0.50] radius: 8, color: #1a7f37
-    Page · repo/ssr-testing: [0.82, 0.58]
-    Page · repo/ssr-testing: [0.63, 0.58]
-    Page · repo/ssr-testing: [0.52, 0.90]
-    Page · repo/ssr-testing: [0.26, 0.68]
-    Page · repo/ssr-testing: [0.24, 0.90]
-    Page · repo/ssr-testing: [0.20, 0.90]
-    Page · repo/ssr-testing: [0.10, 0.90]
-    Page · repo/ssr-testing +1 tied: [0.08, 0.90]
+    Page · repo/ssr-testing: [0.82, 0.50]
+    Page · repo/ssr-testing: [0.63, 0.50]
+    Page · repo/ssr-testing: [0.52, 0.50]
+    Page · repo/ssr-testing: [0.26, 0.50]
+    Page · repo/ssr-testing: [0.24, 0.50]
+    Page · repo/ssr-testing: [0.20, 0.50]
+    Page · repo/ssr-testing: [0.10, 0.50]
+    Page · repo/ssr-testing +1 tied: [0.08, 0.50]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

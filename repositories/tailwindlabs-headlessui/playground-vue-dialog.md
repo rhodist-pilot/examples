@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 52.8
+score: 53.67
 dimensions:
   accessibility: 0.75
   api-design: 0.5
-  code-quality: 0.816
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 0.8639
   documentation: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 15
+findings: 14
 failing:
   - changelog
   - component-description
@@ -31,7 +31,6 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - keyboard-operability
-  - lint-compliance
   - small-dependency-tree
   - state-coverage
   - test-existence
@@ -46,13 +45,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/menu/menu-with-transition.vue:MenuWithTransition
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 070481a5205c
 ---
 
 # Dialog
 
-[← all components](../../README.md) · 52.8 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 53.7 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +61,7 @@ fingerprint: 070481a5205c
 radar-beta
   title Dialog
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["Dialog"]{0.750, 1.000, 0.500, 0.000, 0.000, 0.000, 0.816, 0.864, 0.000, 0.750, 1.000}
+  curve c["Dialog"]{0.750, 1.000, 0.500, 0.000, 0.000, 0.000, 0.917, 0.864, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 0 of 1 · 3 could not be checked | 0%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 8 | 82% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 86% |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 86% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -102,9 +101,16 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 15 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Lint violations | Code Quality | 40% | The component's code meets the organization's lint rules. | Fix the 4 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Dependency tree size | Dependencies | 59% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 79 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Lint violations | Code Quality | 40% | Fix the 4 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -121,9 +127,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -202,19 +205,19 @@ TransitionRoot
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Button](playground-vue-button.md) | `../Button.vue` | 72.9 |
-| [Dialog](headlessui-vue-dialog.md) | `@headlessui/vue` | 73.1 |
-| [DialogPanel](headlessui-vue-dialogpanel.md) | `@headlessui/vue` | 80.4 |
-| [DialogTitle](headlessui-vue-dialogtitle.md) | `@headlessui/vue` | 77.9 |
+| [Button](playground-vue-button.md) | `../Button.vue` | 68.2 |
+| [Dialog](headlessui-vue-dialog.md) | `@headlessui/vue` | 72.9 |
+| [DialogPanel](headlessui-vue-dialogpanel.md) | `@headlessui/vue` | 81.7 |
+| [DialogTitle](headlessui-vue-dialogtitle.md) | `@headlessui/vue` | 79.2 |
 | Flatpickr | `vue-flatpickr-component` | _not audited_ |
-| [Menu](headlessui-vue-menu.md) | `@headlessui/vue` | 79.3 |
-| [MenuButton](headlessui-vue-menubutton.md) | `@headlessui/vue` | 83.8 |
-| [MenuItem](headlessui-vue-menuitem.md) | `@headlessui/vue` | 81.4 |
-| [MenuItems](headlessui-vue-menuitems.md) | `@headlessui/vue` | 81.0 |
+| [Menu](headlessui-vue-menu.md) | `@headlessui/vue` | 79.9 |
+| [MenuButton](headlessui-vue-menubutton.md) | `@headlessui/vue` | 84.4 |
+| [MenuItem](headlessui-vue-menuitem.md) | `@headlessui/vue` | 81.0 |
+| [MenuItems](headlessui-vue-menuitems.md) | `@headlessui/vue` | 81.6 |
 | Nested | — | _not audited_ |
-| [Portal](headlessui-vue-portal.md) | `@headlessui/vue` | 78.2 |
-| [TransitionChild](headlessui-vue-transitionchild.md) | `@headlessui/vue` | 75.7 |
-| [TransitionRoot](headlessui-vue-transitionroot.md) | `@headlessui/vue` | 77.3 |
+| [Portal](headlessui-vue-portal.md) | `@headlessui/vue` | 78.0 |
+| [TransitionChild](headlessui-vue-transitionchild.md) | `@headlessui/vue` | 76.9 |
+| [TransitionRoot](headlessui-vue-transitionroot.md) | `@headlessui/vue` | 76.4 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -226,14 +229,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Dialog: [0.93, 0.50] radius: 8, color: #1a7f37
-    Home · playground-react: [0.82, 0.53]
-    MultipleElements · playground-vue: [0.33, 0.82]
+    Home · playground-react: [0.82, 0.33]
+    MultipleElements · playground-vue: [0.33, 0.75]
     MenuWithTransitionAndPopper: [0.27, 0.90]
-    Home · playground-react: [0.20, 0.39]
-    MenuWithTransition: [0.19, 0.80]
-    Menu: [0.18, 0.79]
-    Home · playground-react: [0.09, 0.55]
-    Home · playground-react: [0.08, 0.52]
+    Home · playground-react: [0.20, 0.14]
+    MenuWithTransition: [0.19, 0.69]
+    Menu: [0.18, 0.69]
+    Home · playground-react: [0.09, 0.35]
+    Home · playground-react: [0.08, 0.28]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

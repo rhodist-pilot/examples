@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 52.48
+score: 55.42
 dimensions:
   accessibility: null
   api-design: 0.2
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.4963
+  performance: 1
   resilience: 0
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 15
+findings: 13
 failing:
   - changelog
   - component-description
@@ -30,9 +30,7 @@ failing:
   - import-hygiene
   - input-defaults
   - input-documentation
-  - light-dependencies
   - null-tolerance
-  - small-bundle
   - state-coverage
   - test-existence
   - typed-inputs
@@ -46,13 +44,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/h5.svelte:H5
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: e9f07c782069
 ---
 
 # H1
 
-[← all components](../../README.md) · 52.5 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 55.4 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +60,7 @@ fingerprint: e9f07c782069
 radar-beta
   title H1
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["H1"]{1.000, 0.200, 0.000, 0.000, 0.496, 0.938, 1.000, 0.000, 1.000, 1.000}
+  curve c["H1"]{1.000, 0.200, 0.000, 0.000, 1.000, 0.917, 1.000, 0.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 4 | 20%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 4 | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -97,14 +95,21 @@ radar-beta
 | Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: class, children. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 101118 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: class, children. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Dependency weight | Performance | 48% | The component delivers little code from outside its own repository. | The component delivers 106.5 KB of code from outside its repository, most of it from tailwind-merge, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 101118 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Dependency weight | Performance | 48% | The component delivers 106.5 KB of code from outside its repository, most of it from tailwind-merge, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## What it renders
 
@@ -140,13 +145,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     H1 +7 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzListItemMetaTitle: [0.82, 0.86]
-    RenderBlock: [0.32, 0.63]
-    ScrollArea: [0.22, 0.55]
-    AccordionHeader: [0.14, 0.85]
+    NzListItemMetaTitle: [0.82, 0.90]
+    RenderBlock: [0.32, 0.54]
+    ScrollArea: [0.22, 0.54]
+    AccordionHeader: [0.14, 0.83]
     NzCardTab: [0.11, 0.90]
-    PopoverContent: [0.09, 0.51]
-    PropsBindableBadge +1 tied: [0.08, 0.47]
+    PopoverContent: [0.09, 0.48]
+    PropsBindableBadge +1 tied: [0.08, 0.43]
     TableCaption: [0.08, 0.50]
 ```
 

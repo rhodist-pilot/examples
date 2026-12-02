@@ -33,7 +33,7 @@ similar:
   - leboncoin/spark-android#catalog/src/main/kotlin/com/adevinta/spark/catalog/BenchmarkActivity.kt:ScenarioShowcase
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 25548d079569
 ---
 
@@ -62,9 +62,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 5 | 100% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 6 of 6 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -109,13 +109,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Stack: [0.93, 0.50] radius: 8, color: #1a7f37
     CatalogTabBar: [0.82, 0.21]
-    ScrollingList.Controls: [0.75, 0.50]
+    ScrollingList.Controls: [0.75, 0.47]
     SparkBadgedBox: [0.53, 0.48]
-    DemoContainer: [0.49, 0.31]
+    DemoContainer: [0.49, 0.32]
     ScenarioShowcase: [0.34, 0.10]
     Space.Addon: [0.25, 0.41]
-    Carousel.Controls: [0.14, 0.48]
-    Carousel.Slides: [0.08, 0.46]
+    Carousel.Controls: [0.14, 0.45]
+    Carousel.Slides: [0.08, 0.43]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

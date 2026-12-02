@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.4.1
-score: 65.55
+score: 64.67
 dimensions:
   accessibility: 0.88
   api-design: 0.8
-  code-quality: 0.9823
+  code-quality: 0.972
   composition: 0.6
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.9341
+  performance: 0.7857
   resilience: 0
   security: 1
   testing: 0.7692
@@ -46,13 +46,13 @@ similar:
   - radix-ui/primitives#packages/react/switch/src/switch.tsx:SwitchBubbleInput
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 2edfcd926b49
 ---
 
 # SwitchTrigger
 
-[← all components](../../README.md) · 65.5 · react · radix-ui/primitives
+[← all components](../../README.md) · 64.7 · react · radix-ui/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +62,7 @@ fingerprint: 2edfcd926b49
 radar-beta
   title SwitchTrigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SwitchTrigger"]{0.880, 0.274, 0.800, 0.071, 0.769, 0.934, 0.982, 1.000, 0.000, 0.600, 1.000}
+  curve c["SwitchTrigger"]{0.880, 0.274, 0.800, 0.071, 0.769, 0.786, 0.972, 1.000, 0.000, 0.600, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
-| Performance | 0.05 | 60% | 4 of 5 | 93% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 98% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 79% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 97% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -110,7 +110,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -141,13 +140,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SwitchTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    CheckboxTrigger: [0.82, 0.57]
-    RadioTrigger: [0.77, 0.62]
-    CheckboxBubbleInput +2 tied: [0.74, 0.40]
-    MenuItem: [0.12, 0.39]
+    CheckboxTrigger: [0.82, 0.55]
+    RadioTrigger: [0.77, 0.59]
+    CheckboxBubbleInput +2 tied: [0.74, 0.37]
+    MenuItem: [0.12, 0.28]
     CollapsibleTrigger: [0.11, 0.90]
-    ButtonContainerView: [0.11, 0.45]
-    OneTimePasswordFieldHiddenInput: [0.09, 0.62]
+    ButtonContainerView: [0.11, 0.49]
+    OneTimePasswordFieldHiddenInput: [0.09, 0.53]
     FormControl: [0.08, 0.71]
 ```
 

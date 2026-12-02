@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.2.10
-score: 55.65
+score: 55.78
 dimensions:
   accessibility: null
   api-design: 0.4
-  code-quality: 0.9251
+  code-quality: 1
   composition: 0.375
   dependencies: 1
   documentation: 0.0714
   i18n: 0.8
-  performance: 0.956
+  performance: 0.8572
   resilience: 0.1333
   security: 1
   testing: 0
@@ -46,13 +46,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/app/[...slug]/page-loader.tsx:PageLoader
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 966c998e6959
 ---
 
 # FormFields
 
-[← all components](../../README.md) · 55.6 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 55.8 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +62,7 @@ fingerprint: 966c998e6959
 radar-beta
   title FormFields
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["FormFields"]{1.000, 0.400, 0.071, 0.000, 0.956, 0.925, 1.000, 0.800, 0.133, 0.375, 1.000}
+  curve c["FormFields"]{1.000, 0.400, 0.071, 0.000, 0.857, 1.000, 1.000, 0.800, 0.133, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 40%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 96% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 93% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 13%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -119,7 +119,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -138,7 +137,7 @@ HoistFormFields  text from i18n
 | :--- | :--- | ---: |
 | FormResolver | — | _not audited_ |
 | [Hidden](headlessui-vue-hidden.md) | `./hidden` | 70.2 |
-| [HoistFormFields](headlessui-react-hoistformfields.md) | — | 59.2 |
+| [HoistFormFields](headlessui-react-hoistformfields.md) | — | 59.4 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -148,11 +147,11 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Combobox](headlessui-react-combobox.md) | 64.0 |
-| [Listbox](headlessui-react-listbox.md) | 67.9 |
-| [RadioGroup](headlessui-react-radiogroup.md) | 72.5 |
-| [Checkbox](headlessui-react-checkbox.md) | 77.2 |
-| [Switch](headlessui-react-switch.md) | 77.8 |
+| [Combobox](headlessui-react-combobox.md) | 66.3 |
+| [Listbox](headlessui-react-listbox.md) | 69.4 |
+| [RadioGroup](headlessui-react-radiogroup.md) | 72.2 |
+| [Checkbox](headlessui-react-checkbox.md) | 76.6 |
+| [Switch](headlessui-react-switch.md) | 77.5 |
 
 ## How it compares
 
@@ -163,13 +162,13 @@ quadrantChart
     y-axis Low quality --> High quality
     FormFields: [0.93, 0.50] radius: 8, color: #1a7f37
     FormFieldsProvider: [0.82, 0.90]
-    Page · repo/ssr-testing: [0.65, 0.65]
-    ResponseBodyLine: [0.25, 0.76]
-    TableHeaderRowRenderer: [0.21, 0.25]
-    PageLoader +1 tied: [0.15, 0.16]
-    Page · repo/ssr-testing: [0.10, 0.63]
-    Page · repo/ssr-testing +1 tied: [0.10, 0.63]
-    Page · repo/ssr-testing: [0.08, 0.63]
+    Page · repo/ssr-testing: [0.65, 0.60]
+    ResponseBodyLine: [0.25, 0.71]
+    TableHeaderRowRenderer: [0.21, 0.27]
+    PageLoader +1 tied: [0.15, 0.15]
+    Page · repo/ssr-testing: [0.10, 0.58]
+    Page · repo/ssr-testing +1 tied: [0.10, 0.58]
+    Page · repo/ssr-testing: [0.08, 0.58]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 86.19
+score: 83.42
 dimensions:
   accessibility: 1
   api-design: 0.9206
-  code-quality: 0.887
+  code-quality: 0.8211
   composition: 0.75
   dependencies: 0.6354
   documentation: 0.7847
   i18n: 1
-  performance: 0.5983
+  performance: 0.1667
   resilience: 0.7778
   security: 1
   testing: 0.74
@@ -41,13 +41,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/radio-group/RadioInput.tsx:RadioInput
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: c614788d9b3c
 ---
 
 # Button
 
-[← all components](../../README.md) · 86.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 83.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: c614788d9b3c
 radar-beta
   title Button
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Button"]{1.000, 1.000, 0.921, 0.785, 0.740, 0.598, 0.887, 0.635, 1.000, 0.778, 0.750, 1.000, 1.000}
+  curve c["Button"]{1.000, 1.000, 0.921, 0.785, 0.740, 0.167, 0.821, 0.635, 1.000, 0.778, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 92% |
 | Documentation | 0.10 | 70% | 6 of 7 | 78% |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 60%, below threshold |
-| Code Quality | 0.08 | 70% | 7 of 8 | 89% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 82% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 78% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -98,8 +98,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -120,12 +118,12 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [IconButton](spark-ui-components-iconbutton.md) | 72.2 |
-| [Pagination.Item](spark-ui-components-pagination-item.md) | 75.1 |
-| [ScrollingList.SkipButton](spark-ui-components-scrollinglist-skipbutton.md) | 75.3 |
-| [Table.BulkBarClearButton](spark-ui-components-table-bulkbarclearbutton.md) | 76.8 |
-| [Table.BulkBarSelectAllButton](spark-ui-components-table-bulkbarselectallbutton.md) | 76.8 |
-| [Tabs.List](spark-ui-components-tabs-list.md) | 82.7 |
+| [IconButton](spark-ui-components-iconbutton.md) | 69.2 |
+| [Pagination.Item](spark-ui-components-pagination-item.md) | 72.4 |
+| [ScrollingList.SkipButton](spark-ui-components-scrollinglist-skipbutton.md) | 72.5 |
+| [Table.BulkBarClearButton](spark-ui-components-table-bulkbarclearbutton.md) | 74.2 |
+| [Table.BulkBarSelectAllButton](spark-ui-components-table-bulkbarselectallbutton.md) | 74.2 |
+| [Tabs.List](spark-ui-components-tabs-list.md) | 79.9 |
 
 ## How it compares
 
@@ -135,14 +133,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Button · spark-ui/components: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioIndicator: [0.82, 0.38]
-    Breadcrumb.Link: [0.78, 0.36]
-    Combobox.Disclosure: [0.62, 0.35]
-    Tabs.Content: [0.41, 0.45]
-    RadioInput: [0.40, 0.38]
-    Accordion.Item +12 tied: [0.31, 0.44]
+    RadioIndicator: [0.82, 0.36]
+    Breadcrumb.Link: [0.78, 0.34]
+    Combobox.Disclosure: [0.62, 0.36]
+    Tabs.Content: [0.41, 0.43]
+    RadioInput: [0.40, 0.36]
+    Accordion.Item +12 tied: [0.31, 0.42]
     Button · bits-ui: [0.19, 0.10]
-    ToggleGroup.Toggle: [0.08, 0.48]
+    ToggleGroup.Toggle: [0.08, 0.47]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

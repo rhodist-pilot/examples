@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.3.1
-score: 73.06
+score: 72.15
 dimensions:
   accessibility: null
   api-design: 0.9524
-  code-quality: 0.8391
+  code-quality: 0.7453
   composition: 0.375
   dependencies: 1
   documentation: 0.3571
@@ -45,13 +45,13 @@ similar:
   - tusen-ai/naive-ui#src/layout/src/LayoutFooter.tsx:LayoutFooter
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 698ceb4cf0bc
 ---
 
 # FocusScope
 
-[← all components](../../README.md) · 73.1 · react · radix-ui/primitives
+[← all components](../../README.md) · 72.2 · react · radix-ui/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: 698ceb4cf0bc
 radar-beta
   title FocusScope
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["FocusScope"]{1.000, 0.952, 0.357, 0.769, 1.000, 0.839, 1.000, 0.000, 0.200, 0.375, 1.000}
+  curve c["FocusScope"]{1.000, 0.952, 0.357, 0.769, 1.000, 0.745, 1.000, 0.000, 0.200, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 95% |
 | Documentation | 0.10 | 70% | 2 of 6 | 36%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 84% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 75% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 20%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -108,7 +108,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -135,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FocusScope: [0.93, 0.50] radius: 8, color: #1a7f37
-    Separator: [0.82, 0.85]
-    NzMessageContainer: [0.71, 0.30]
-    DatePicker: [0.31, 0.21]
+    Separator: [0.82, 0.84]
+    NzMessageContainer: [0.71, 0.35]
+    DatePicker: [0.31, 0.27]
     DropdownRenderOption: [0.23, 0.10]
-    LayoutFooter: [0.19, 0.42]
-    MenuDivider: [0.14, 0.40]
-    KeyCaster: [0.09, 0.34]
-    Col: [0.08, 0.30]
+    LayoutFooter: [0.19, 0.40]
+    MenuDivider: [0.14, 0.38]
+    KeyCaster: [0.09, 0.24]
+    Col: [0.08, 0.29]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

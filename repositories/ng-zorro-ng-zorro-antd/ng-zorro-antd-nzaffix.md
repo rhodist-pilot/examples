@@ -6,16 +6,16 @@ origin: written
 owner: "@cipchk"
 ownerSource: codeowners
 version: 22.2.1
-score: 65.26
+score: 63.69
 dimensions:
   accessibility: null
   api-design: 0.8333
-  code-quality: 0.8906
+  code-quality: 0.8542
   composition: 0.625
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.7917
+  performance: 0.5952
   resilience: 0.125
   security: 1
   testing: 0.3077
@@ -48,13 +48,13 @@ similar:
   - angular/components#fesm2022/stepper.mjs:CdkStep
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: f3a043b59b4f
 ---
 
 # NzAffix
 
-[← all components](../../README.md) · 65.3 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 63.7 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@cipchk](https://github.com/cipchk) · from CODEOWNERS
 
@@ -64,7 +64,7 @@ fingerprint: f3a043b59b4f
 radar-beta
   title NzAffix
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["NzAffix"]{1.000, 0.833, 0.000, 0.308, 0.792, 0.891, 1.000, 0.125, 0.625, 1.000, 1.000}
+  curve c["NzAffix"]{1.000, 0.833, 0.000, 0.308, 0.595, 0.854, 1.000, 0.125, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 79% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 89% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 85% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 13%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -114,7 +114,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -138,12 +137,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzAffix: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaMarkdown: [0.82, 0.71]
-    RouterLinkStub · vue/test-utils +1 tied: [0.37, 0.42]
-    NzModalTitle: [0.22, 0.75]
-    CdkStep: [0.19, 0.36]
-    WaResizeObserver: [0.12, 0.72]
-    NzOption: [0.11, 0.62]
+    WaMarkdown: [0.82, 0.67]
+    RouterLinkStub · vue/test-utils +1 tied: [0.37, 0.45]
+    NzModalTitle: [0.22, 0.73]
+    CdkStep: [0.19, 0.40]
+    WaResizeObserver: [0.12, 0.67]
+    NzOption: [0.11, 0.61]
     Tabs: [0.11, 0.90]
     Timeline: [0.08, 0.56]
 ```

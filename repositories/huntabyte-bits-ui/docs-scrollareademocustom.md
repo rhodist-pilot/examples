@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 57
+score: 58.33
 dimensions:
   accessibility: null
   api-design: 0.4167
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.7421
+  performance: 1
   resilience: 0.5
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 14
+findings: 13
 failing:
   - changelog
   - component-description
@@ -30,7 +30,6 @@ failing:
   - import-hygiene
   - input-defaults
   - input-documentation
-  - light-dependencies
   - state-coverage
   - test-existence
   - translatable-text
@@ -45,13 +44,13 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/switch/components/switch-thumb.svelte:SwitchThumb
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 8ad3eee9bc53
 ---
 
 # ScrollAreaDemoCustom
 
-[← all components](../../README.md) · 57.0 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 58.3 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +60,7 @@ fingerprint: 8ad3eee9bc53
 radar-beta
   title ScrollAreaDemoCustom
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ScrollAreaDemoCustom"]{1.000, 0.417, 0.000, 0.000, 0.742, 0.938, 1.000, 0.000, 0.500, 1.000, 1.000}
+  curve c["ScrollAreaDemoCustom"]{1.000, 0.417, 0.000, 0.000, 1.000, 0.917, 1.000, 0.000, 0.500, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 5 | 42%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 2 could not be checked | 74% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -100,15 +99,16 @@ radar-beta
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: ref, orientation, viewportClasses, children. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Dependency weight | Performance | 48% | The component delivers little code from outside its own repository. | The component delivers 106.5 KB of code from outside its repository, most of it from tailwind-merge, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 48% | The component delivers 106.5 KB of code from outside its repository, most of it from tailwind-merge, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## What it renders
 
@@ -135,7 +135,7 @@ DemoContainer
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [DemoContainer](docs-democontainer.md) | `../demo-container.svelte` | 64.0 |
+| [DemoContainer](docs-democontainer.md) | `../demo-container.svelte` | 65.4 |
 | ScrollArea.Corner | `bits-ui` | _not audited_ |
 | ScrollArea.Root | `bits-ui` | _not audited_ |
 | ScrollArea.Viewport | `bits-ui` | _not audited_ |
@@ -150,14 +150,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ScrollAreaDemoCustom: [0.93, 0.50] radius: 8, color: #1a7f37
-    AvatarFallback +5 tied: [0.82, 0.78]
-    DateFieldSegment +3 tied: [0.81, 0.73]
-    SliderThumb: [0.78, 0.83]
-    SliderThumbLabel +1 tied: [0.76, 0.73]
+    AvatarFallback +5 tied: [0.82, 0.67]
+    DateFieldSegment +3 tied: [0.81, 0.63]
+    SliderThumb: [0.78, 0.73]
+    SliderThumbLabel +1 tied: [0.76, 0.61]
     ContextMenuTrigger: [0.26, 0.78]
-    SelectValue: [0.17, 0.75]
+    SelectValue: [0.17, 0.63]
     MenuSubTrigger: [0.12, 0.90]
-    CommandLabel: [0.08, 0.76]
+    CommandLabel: [0.08, 0.73]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

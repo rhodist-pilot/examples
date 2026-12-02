@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 39.07
+score: 38.74
 dimensions:
   accessibility: null
   api-design: 0.4
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.625
   dependencies: 1
   documentation: 0
   i18n: 0.0526
-  performance: 0.8635
+  performance: 0.8571
   resilience: 0
   security: 1
   testing: 0
   token-compliance: 0.24
   versioning: null
-findings: 17
+findings: 16
 failing:
   - changelog
   - component-description
@@ -29,7 +29,6 @@ failing:
   - element-access
   - import-hygiene
   - input-documentation
-  - light-dependencies
   - required-input-defaults
   - spacing-tokens
   - state-coverage
@@ -48,13 +47,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/avatar-demo-link-preview.svelte:AvatarDemoLinkPreview
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 9b6a10221248
 ---
 
 # Layout
 
-[← all components](../../README.md) · 39.1 · react · rhodist-pilot/primitives
+[← all components](../../README.md) · 38.7 · react · rhodist-pilot/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +63,7 @@ fingerprint: 9b6a10221248
 radar-beta
   title Layout
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Layout"]{0.240, 0.400, 0.000, 0.000, 0.864, 0.947, 1.000, 0.053, 0.000, 0.625, 1.000}
+  curve c["Layout"]{0.240, 0.400, 0.000, 0.000, 0.857, 0.917, 1.000, 0.053, 0.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +76,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 40%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 4 | 86% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 86% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 5%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -107,14 +106,20 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Translatable text | Internationalization | 5% | Every piece of text the component shows can be translated. | Wrap the 36 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
-| Dependency weight | Performance | 39% | The component delivers little code from outside its own repository. | The component delivers 155.1 KB of code from outside its repository, most of it from next, path-to-regexp, @swc/helpers. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 39% | The component delivers 155.1 KB of code from outside its repository, most of it from next, path-to-regexp, @swc/helpers. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -228,14 +233,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Layout: [0.93, 0.50] radius: 8, color: #1a7f37
-    RootLayout: [0.82, 0.70]
-    ContextMenuDemo: [0.53, 0.73]
-    DropdownMenuDemo: [0.53, 0.72]
+    RootLayout: [0.82, 0.67]
+    ContextMenuDemo: [0.53, 0.76]
+    DropdownMenuDemo: [0.53, 0.76]
     CircularMeter.Track: [0.30, 0.90]
-    AvatarDemoLinkPreview +1 tied: [0.23, 0.73]
-    CollapsibleDemo: [0.13, 0.73]
-    AccordionDemoCheckoutSteps: [0.09, 0.72]
-    Page · repo/ssr-testing: [0.08, 0.74]
+    AvatarDemoLinkPreview +1 tied: [0.23, 0.76]
+    CollapsibleDemo: [0.13, 0.76]
+    AccordionDemoCheckoutSteps: [0.09, 0.77]
+    Page · repo/ssr-testing: [0.08, 0.75]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

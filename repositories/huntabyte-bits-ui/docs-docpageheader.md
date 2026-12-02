@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 60.66
+score: 61.56
 dimensions:
   accessibility: 1
   api-design: 0.75
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.7935
+  performance: 1
   resilience: 0
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 16
+findings: 15
 failing:
   - changelog
   - component-description
@@ -31,7 +31,6 @@ failing:
   - error-containment
   - import-hygiene
   - input-documentation
-  - light-dependencies
   - loading-state-handling
   - state-coverage
   - style-overrides
@@ -47,13 +46,13 @@ similar:
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-scroll-container-test.svelte:TooltipScrollContainerTest
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 81c3cc2d7a25
 ---
 
 # DocPageHeader
 
-[← all components](../../README.md) · 60.7 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 61.6 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +62,7 @@ fingerprint: 81c3cc2d7a25
 radar-beta
   title DocPageHeader
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["DocPageHeader"]{1.000, 1.000, 0.750, 0.000, 0.000, 0.793, 0.938, 1.000, 0.000, 0.000, 0.375, 1.000}
+  curve c["DocPageHeader"]{1.000, 1.000, 0.750, 0.000, 0.000, 1.000, 0.917, 1.000, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 2 could not be checked | 79% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -106,13 +105,14 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 5 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Dependency weight | Performance | 59% | The component delivers little code from outside its own repository. | The component delivers 70.4 KB of code from outside its repository, most of it from runed, phosphor-svelte, esm-env. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 59% | The component delivers 70.4 KB of code from outside its repository, most of it from runed, phosphor-svelte, esm-env. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## What it renders
 
@@ -145,10 +145,10 @@ PageHeader
 | :--- | :--- | ---: |
 | Check | `phosphor-svelte/lib/Check` | _not audited_ |
 | Copy | `phosphor-svelte/lib/Copy` | _not audited_ |
-| [CopyPageDropdown](docs-copypagedropdown.md) | `./copy-page-dropdown.svelte` | 61.4 |
-| [PageHeader](docs-pageheader.md) | `./page-header/page-header.svelte` | 52.5 |
-| [PageHeaderDescription](docs-pageheaderdescription.md) | `./page-header/page-header-description.svelte` | 52.5 |
-| [PageHeaderHeading](docs-pageheaderheading.md) | `./page-header/page-header-heading.svelte` | 52.5 |
+| [CopyPageDropdown](docs-copypagedropdown.md) | `./copy-page-dropdown.svelte` | 61.6 |
+| [PageHeader](docs-pageheader.md) | `./page-header/page-header.svelte` | 55.4 |
+| [PageHeaderDescription](docs-pageheaderdescription.md) | `./page-header/page-header-description.svelte` | 55.4 |
+| [PageHeaderHeading](docs-pageheaderheading.md) | `./page-header/page-header-heading.svelte` | 55.4 |
 | [SidebarSponsorMobile](docs-sidebarsponsormobile.md) | `./sidebar-sponsor-mobile.svelte` | 59.9 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -159,7 +159,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [DocPage](docs-docpage.md) | 60.1 |
+| [DocPage](docs-docpage.md) | 62.0 |
 
 ## How it compares
 
@@ -169,14 +169,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DocPageHeader: [0.93, 0.50] radius: 8, color: #1a7f37
-    CssVarsDetailsMobile: [0.82, 0.62]
-    TooltipDemoControlledTriggerId: [0.54, 0.55]
-    TableColumnHeader: [0.48, 0.37]
-    DataAttrsValueContentMobile: [0.21, 0.48]
+    CssVarsDetailsMobile: [0.82, 0.59]
+    TooltipDemoControlledTriggerId: [0.54, 0.52]
+    TableColumnHeader: [0.48, 0.34]
+    DataAttrsValueContentMobile: [0.21, 0.44]
     TooltipScrollContainerTest: [0.21, 0.90]
-    DialogTooltipTest: [0.12, 0.80]
-    DataAttrsValueContent +1 tied: [0.11, 0.64]
-    PropsTable: [0.08, 0.51]
+    DialogTooltipTest: [0.12, 0.79]
+    DataAttrsValueContent +1 tied: [0.11, 0.62]
+    PropsTable: [0.08, 0.48]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,7 +6,7 @@ origin: installed
 owner: null
 ownerSource: null
 version: 22.3.0
-score: 53.28
+score: 56.49
 dimensions:
   accessibility: null
   api-design: 0.4
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0
   i18n: 1
-  performance: 0.4615
+  performance: 1
   resilience: 0
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 19
+findings: 17
 failing:
   - changelog
   - component-description
@@ -34,8 +34,6 @@ failing:
   - loading-state-handling
   - null-tolerance
   - simple-functions
-  - small-bundle
-  - small-compressed-bundle
   - small-files
   - state-coverage
   - test-existence
@@ -50,13 +48,13 @@ similar:
   - angular/angular#fesm2022/testing.mjs:RootCmp
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 2c0af5439aca
 ---
 
 # CdkTextColumn
 
-[← all components](../../README.md) · 53.3 · angular · angular/components
+[← all components](../../README.md) · 56.5 · angular · angular/components
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -66,7 +64,7 @@ fingerprint: 2c0af5439aca
 radar-beta
   title CdkTextColumn
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["CdkTextColumn"]{1.000, 0.400, 0.000, 0.000, 0.462, 0.650, 1.000, 1.000, 0.000, 0.750, 1.000}
+  curve c["CdkTextColumn"]{1.000, 0.400, 0.000, 0.000, 1.000, 0.650, 1.000, 1.000, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 40%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 5 | 46%, below threshold |
-| Code Quality | 0.08 | 70% | 3 of 6 · 2 could not be checked | 65%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 3 of 6 | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -103,8 +101,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: name, headerText, dataAccessor, justify. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 4 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 151177 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 20168 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 2597 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -114,14 +110,21 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Complexity | Code Quality | 60% | No function in the component is too complex to follow. | The most complex function scores 18 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 151177 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 0% | Gzipped bundle is 20168 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the code its authors wrote.** The only code available is what a build produced, not the code its authors wrote, which is usual for an installed package. The checks on how code is written are left out, because nobody chose the code a build generates and nobody can fix it there. Left out: Lint violations (Code Quality), Framework practices (Code Quality).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -145,14 +148,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CdkTextColumn: [0.93, 0.50] radius: 8, color: #1a7f37
-    Th · naive-ui: [0.82, 0.87]
-    TableHead +1 tied: [0.51, 0.48]
-    PopperContent: [0.35, 0.61]
-    RootCmp: [0.28, 0.66]
+    Th · naive-ui: [0.82, 0.84]
+    TableHead +1 tied: [0.51, 0.47]
+    PopperContent: [0.35, 0.58]
+    RootCmp: [0.28, 0.73]
     ScrollAreaScrollbarVisible: [0.24, 0.72]
     NzListItemAction: [0.24, 0.90]
-    Marquee: [0.15, 0.68]
-    Td: [0.08, 0.87]
+    Marquee: [0.15, 0.60]
+    Td: [0.08, 0.84]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

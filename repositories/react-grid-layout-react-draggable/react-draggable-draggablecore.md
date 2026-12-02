@@ -6,7 +6,7 @@ origin: installed
 owner: Matt Zabriskie
 ownerSource: manifest
 version: 4.7.2
-score: 50.88
+score: 50.54
 dimensions:
   accessibility: null
   api-design: 0.25
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.3125
   i18n: null
-  performance: 0.7205
+  performance: 0.6667
   resilience: 0
   security: 0.8696
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 18
+findings: 17
 failing:
   - changelog
   - component-description
@@ -32,7 +32,6 @@ failing:
   - no-direct-markup
   - required-input-defaults
   - simple-functions
-  - small-bundle
   - small-files
   - ssr-compatibility
   - style-overrides
@@ -49,13 +48,13 @@ similar:
   - react-component/util#es/PortalWrapper.js:PortalWrapper
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 9e28bdf6d8dc
 ---
 
 # DraggableCore
 
-[← all components](../../README.md) · 50.9 · react · react-grid-layout/react-draggable
+[← all components](../../README.md) · 50.5 · react · react-grid-layout/react-draggable
 
 **Author:** `Matt Zabriskie` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -65,7 +64,7 @@ fingerprint: 9e28bdf6d8dc
 radar-beta
   title DraggableCore
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["DraggableCore"]{1.000, 0.250, 0.313, 0.000, 0.721, 0.625, 1.000, 0.000, 0.000, 0.870}
+  curve c["DraggableCore"]{1.000, 0.250, 0.313, 0.000, 0.667, 0.625, 1.000, 0.000, 0.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -78,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 3 | 25%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 7 | 31%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 5 | 72% |
-| Code Quality | 0.08 | 70% | 4 of 6 · 2 could not be checked | 62%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 67% |
+| Code Quality | 0.08 | 70% | 4 of 6 | 62%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -112,17 +111,22 @@ radar-beta
 | File size | Code Quality | 25% | The component is small enough to read in one sitting. | The component is 751 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Usage examples | Documentation | 33% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 1 of 3 found. |
-| Bundle size | Performance | 43% | The component's built code stays within the organization's budget for its category. | Raw bundle is 32904 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 43% | Raw bundle is 32904 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read the code its authors wrote.** The only code available is what a build produced, not the code its authors wrote, which is usual for an installed package. The checks on how code is written are left out, because nobody chose the code a build generates and nobody can fix it there. Left out: Lint violations (Code Quality), Framework practices (Code Quality).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -141,10 +145,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DraggableCore: [0.93, 0.50] radius: 8, color: #1a7f37
-    AppCss +8 tied: [0.82, 0.61]
+    AppCss +8 tied: [0.82, 0.59]
     ColorSample: [0.79, 0.68]
-    DirectiveTestHost +1 tied: [0.79, 0.54]
-    DefaultRenderEmpty: [0.67, 0.79]
+    DirectiveTestHost +1 tied: [0.79, 0.58]
+    DefaultRenderEmpty: [0.67, 0.80]
     SwitchCardPreviewContent: [0.65, 0.89]
     ScrollLock: [0.60, 0.67]
     BadgeIntentPreview: [0.25, 0.90]

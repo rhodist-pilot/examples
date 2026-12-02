@@ -6,7 +6,7 @@ origin: installed
 owner: null
 ownerSource: null
 version: 1.1.0
-score: 67.01
+score: 65.47
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.2143
   i18n: null
-  performance: 0.8974
+  performance: 0.6667
   resilience: null
   security: 1
   testing: 0
@@ -41,13 +41,13 @@ similar:
   - vercel/next.js#dist/esm/client/components/errors/graceful-degrade-boundary.js:GracefulDegradeBoundary
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: c17f48fc7bbb
 ---
 
 # ModeWatcherLite
 
-[← all components](../../README.md) · 67.0 · svelte · svecosystem/mode-watcher
+[← all components](../../README.md) · 65.5 · svelte · svecosystem/mode-watcher
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: c17f48fc7bbb
 radar-beta
   title ModeWatcherLite
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["ModeWatcherLite"]{1.000, 0.750, 0.214, 0.000, 0.897, 1.000, 1.000, 0.375, 1.000}
+  curve c["ModeWatcherLite"]{1.000, 0.750, 0.214, 0.000, 0.667, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 90% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 67% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -127,7 +126,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ModeWatcher](mode-watcher-modewatcher.md) | 63.3 |
+| [ModeWatcher](mode-watcher-modewatcher.md) | 64.9 |
 
 ## How it compares
 
@@ -137,11 +136,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ModeWatcherLite: [0.93, 0.50] radius: 8, color: #1a7f37
-    GradientColorBar: [0.82, 0.45]
+    GradientColorBar: [0.82, 0.48]
     PageLoader +1 tied: [0.46, 0.10]
-    CarouselImplementation +3 tied: [0.42, 0.35]
+    CarouselImplementation +3 tied: [0.42, 0.37]
     TextareaGroup.LeadingIcon +2 tied: [0.38, 0.66]
-    DumiDemo: [0.34, 0.24]
+    DumiDemo: [0.34, 0.21]
     Page · repo/ssr-testing +1 tied: [0.31, 0.31]
     Page · repo/ssr-testing +1 tied: [0.12, 0.31]
     Page · repo/ssr-testing: [0.08, 0.31]

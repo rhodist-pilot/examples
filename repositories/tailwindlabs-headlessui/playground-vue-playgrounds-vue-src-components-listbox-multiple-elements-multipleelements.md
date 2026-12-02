@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 62.84
+score: 58.83
 dimensions:
   accessibility: 0.8125
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 0.8639
   documentation: 0
   i18n: 0.4571
-  performance: 0.7778
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -46,13 +46,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/command-palette-with-groups.vue:CommandPaletteWithGroups
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 74aa425e0aca
 ---
 
 # MultipleElements
 
-[← all components](../../README.md) · 62.8 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 58.8 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +62,7 @@ fingerprint: 74aa425e0aca
 radar-beta
   title MultipleElements
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["MultipleElements"]{0.813, 1.000, 1.000, 0.000, 0.000, 0.778, 1.000, 0.864, 0.457, 0.000, 0.600, 1.000}
+  curve c["MultipleElements"]{0.813, 1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.864, 0.457, 0.000, 0.600, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 · 1 could not be checked | 78% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 86% |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 86% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 46%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -98,7 +98,7 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 10 runtime dependencies against a threshold of 3. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the attributes the page passes on the element that carries the component's role, or accept aria-label, aria-labelledby and aria-describedby as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -110,8 +110,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -176,11 +174,11 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Listbox](headlessui-vue-listbox.md) | `@headlessui/vue` | 77.7 |
-| [ListboxButton](headlessui-vue-listboxbutton.md) | `@headlessui/vue` | 83.1 |
-| [ListboxLabel](headlessui-vue-listboxlabel.md) | `@headlessui/vue` | 81.0 |
-| [ListboxOption](headlessui-vue-listboxoption.md) | `@headlessui/vue` | 78.3 |
-| [ListboxOptions](headlessui-vue-listboxoptions.md) | `@headlessui/vue` | 81.1 |
+| [Listbox](headlessui-vue-listbox.md) | `@headlessui/vue` | 77.0 |
+| [ListboxButton](headlessui-vue-listboxbutton.md) | `@headlessui/vue` | 83.5 |
+| [ListboxLabel](headlessui-vue-listboxlabel.md) | `@headlessui/vue` | 81.4 |
+| [ListboxOption](headlessui-vue-listboxoption.md) | `@headlessui/vue` | 77.5 |
+| [ListboxOptions](headlessui-vue-listboxoptions.md) | `@headlessui/vue` | 80.2 |
 
 ## How it compares
 
@@ -192,10 +190,10 @@ quadrantChart
     MultipleElements · playground-vue: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxCountries +2 tied: [0.82, 0.33]
     VirtualExample: [0.57, 0.16]
-    CommandPaletteWithGroups: [0.52, 0.33]
-    CommandPalette: [0.49, 0.32]
+    CommandPaletteWithGroups: [0.52, 0.32]
+    CommandPalette: [0.49, 0.31]
     MultipleElements · playground-vue: [0.38, 0.54]
-    MenuWithTransitionAndPopper: [0.09, 0.64]
+    MenuWithTransitionAndPopper: [0.09, 0.68]
     SimpleTabs: [0.08, 0.62]
     Home · playground-react +1 tied: [0.08, 0.10]
 ```

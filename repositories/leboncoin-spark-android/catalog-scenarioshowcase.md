@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-ios#Modules/Common/Sources/Core/Scaled/Stack/SwiftUI/SparkLazyHStack.swift:SparkLazyHStack
   - leboncoin/spark-ios#Modules/Common/Sources/Core/Scaled/Stack/SwiftUI/SparkLazyVStack.swift:SparkLazyVStack
 contract: 0.1.0
-ir: 0.25.0
-rhodist: source-815389b57d6c
-fingerprint: 90d77f66d0f1
+ir: 0.27.0
+rhodist: source-10e23495b988
+fingerprint: 8665659cdf9b
 ---
 
 # ScenarioShowcase
@@ -70,13 +70,13 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 0 of 1 · 1 could not be checked | 0%, below threshold |
+| Accessibility | 0.10 | 80% | 0 of 1 | 0%, below threshold |
 | Design Token Compliance | 0.16 | 60% | 1 of 2 | 40%, below threshold |
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 0 of 2 · 3 could not be checked | 38%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 · 2 could not be checked | 80% |
+| Performance | 0.05 | 60% | 0 of 2 | 38%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 80% |
 | Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
@@ -110,12 +110,8 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Lint against the contract's rules.** Rhodist checks every component against the lint rules in the contract, never a repository's own lint setup. That did not happen here: the contract lists no lint rules, the linter could not run, or the component is in Swift or Kotlin, which Rhodist does not lint yet. Left out: Lint violations (Code Quality), Framework practices (Code Quality).
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -142,7 +138,7 @@ quadrantChart
     TabLayout: [0.71, 0.88]
     SparkHStack +3 tied: [0.44, 0.83]
     AllComponentsShowcase: [0.12, 0.48]
-    AnimatedButtons +1 tied: [0.11, 0.84]
+    AnimatedButtons +1 tied: [0.11, 0.81]
     CardHeading: [0.10, 0.74]
     Skeleton.Node: [0.08, 0.90]
     NavigationBarItemLayout: [0.08, 0.78]
@@ -196,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `catalog/src/main/kotlin/com/adevinta/spark/catalog/BenchmarkActivity.kt`
 - Read on 2026-12-02
-- Fingerprint `90d77f66d0f1`
+- Fingerprint `8665659cdf9b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

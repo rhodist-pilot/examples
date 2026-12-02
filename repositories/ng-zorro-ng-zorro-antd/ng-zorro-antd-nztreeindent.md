@@ -6,16 +6,16 @@ origin: written
 owner: "@simplejason"
 ownerSource: codeowners
 version: 22.2.1
-score: 71.97
+score: 71.14
 dimensions:
   accessibility: 1
   api-design: 0.8
-  code-quality: 0.925
+  code-quality: 1
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.8754
+  performance: 0.5952
   resilience: 0.5
   security: 1
   testing: 0.44
@@ -46,13 +46,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handles.component.ts:NzResizeHandles
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: c19de91b160c
 ---
 
 # NzTreeIndent
 
-[← all components](../../README.md) · 72.0 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 71.1 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@simplejason](https://github.com/simplejason) · from CODEOWNERS
 
@@ -62,7 +62,7 @@ fingerprint: c19de91b160c
 radar-beta
   title NzTreeIndent
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["NzTreeIndent"]{1.000, 1.000, 0.800, 0.000, 0.440, 0.875, 0.925, 1.000, 0.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["NzTreeIndent"]{1.000, 1.000, 0.800, 0.000, 0.440, 0.595, 1.000, 1.000, 0.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 88% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 93% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -117,7 +117,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -147,12 +146,12 @@ quadrantChart
     NzTreeIndent: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTableSorters: [0.82, 0.10]
     NzTreeNodeIndents: [0.66, 0.45]
-    NzSliderMarks +1 tied: [0.62, 0.45]
-    NzResizeHandles: [0.57, 0.49]
-    Rate: [0.16, 0.29]
-    NzSelectArrow: [0.09, 0.31]
-    NzTreeNodeBuiltinCheckbox: [0.09, 0.37]
-    NzStatisticContentValue: [0.08, 0.44]
+    NzSliderMarks +1 tied: [0.62, 0.42]
+    NzResizeHandles: [0.57, 0.46]
+    Rate: [0.16, 0.31]
+    NzSelectArrow: [0.09, 0.33]
+    NzTreeNodeBuiltinCheckbox: [0.09, 0.34]
+    NzStatisticContentValue: [0.08, 0.41]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

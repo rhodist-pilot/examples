@@ -6,16 +6,16 @@ origin: installed
 owner: null
 ownerSource: null
 version: 2.10.0
-score: 71.69
+score: 69.1
 dimensions:
   accessibility: 1
   api-design: 1
-  code-quality: 0.8763
+  code-quality: 0.8042
   composition: 0.375
   dependencies: 1
   documentation: 0.2
   i18n: null
-  performance: 0.8397
+  performance: 0.5
   resilience: null
   security: 1
   testing: 0
@@ -42,13 +42,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/file-upload/FileUploadItemDeleteTrigger.tsx:FileUpload.ItemDeleteTrigger
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: d7ae1b304525
 ---
 
 # TextArea
 
-[← all components](../../README.md) · 71.7 · react · ant-design/x
+[← all components](../../README.md) · 69.1 · react · ant-design/x
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: d7ae1b304525
 radar-beta
   title TextArea
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
-  curve c["TextArea"]{1.000, 1.000, 1.000, 0.200, 0.000, 0.840, 0.876, 1.000, 0.375, 1.000}
+  curve c["TextArea"]{1.000, 1.000, 1.000, 0.200, 0.000, 0.500, 0.804, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 1 of 5 | 20%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 84% |
-| Code Quality | 0.08 | 70% | 6 of 8 | 88% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 80% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -125,7 +124,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Sender](ant-design-x-sender.md) | 59.4 |
+| [Sender](ant-design-x-sender.md) | 59.3 |
 
 ## How it compares
 
@@ -135,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TextArea: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuItem: [0.82, 0.24]
-    PickerButton: [0.64, 0.44]
-    PanelPresets: [0.63, 0.10]
-    IconButtonBellShakeScenario: [0.55, 0.25]
-    FileUpload.ItemDeleteTrigger +1 tied: [0.50, 0.68]
-    CloseButton: [0.39, 0.26]
-    Steps: [0.08, 0.34]
-    ActionButton: [0.08, 0.14]
+    MenuItem: [0.82, 0.19]
+    PickerButton: [0.64, 0.52]
+    PanelPresets: [0.63, 0.13]
+    IconButtonBellShakeScenario: [0.55, 0.30]
+    FileUpload.ItemDeleteTrigger +1 tied: [0.50, 0.70]
+    CloseButton: [0.39, 0.30]
+    Steps: [0.08, 0.36]
+    ActionButton: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

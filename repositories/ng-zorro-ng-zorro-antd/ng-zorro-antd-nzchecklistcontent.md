@@ -6,22 +6,22 @@ origin: written
 owner: "@OriginRing"
 ownerSource: codeowners
 version: 22.2.1
-score: 70.8
+score: 70.93
 dimensions:
   accessibility: 0.7692
   api-design: 1
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: 0.7857
-  performance: 0.5359
+  performance: 0.5952
   resilience: 0.5
   security: 1
   testing: 0.3077
   token-compliance: 1
   versioning: 1
-findings: 19
+findings: 18
 failing:
   - accessibility-tests
   - changelog
@@ -36,7 +36,6 @@ failing:
   - keyboard-operability
   - pluralization
   - semantic-elements
-  - small-bundle
   - state-coverage
   - tree-shakability
   - usage-examples
@@ -50,13 +49,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/cascader/cascader-option.component.ts:NzCascaderOption
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: a664c58a8bc9
 ---
 
 # NzCheckListContent
 
-[← all components](../../README.md) · 70.8 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 70.9 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@OriginRing](https://github.com/OriginRing) · from CODEOWNERS
 
@@ -66,7 +65,7 @@ fingerprint: a664c58a8bc9
 radar-beta
   title NzCheckListContent
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["NzCheckListContent"]{0.769, 1.000, 1.000, 0.000, 0.308, 0.536, 0.938, 1.000, 0.786, 0.500, 0.750, 1.000, 1.000}
+  curve c["NzCheckListContent"]{0.769, 1.000, 1.000, 0.000, 0.308, 0.595, 0.917, 1.000, 0.786, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,9 +78,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 5 | 100% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
-| Performance | 0.05 | 60% | 3 of 5 | 54%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 3 | 79% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -102,7 +101,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: locale, items, index, progress, title, footer, onClosePopover, onHide. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 103993 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -112,11 +110,18 @@ radar-beta
 | Keyboard operability | Accessibility | 50% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
 | Semantic elements | Accessibility | 50% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 103993 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -182,13 +187,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzCheckListContent: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzHashCode: [0.82, 0.37]
-    NzUploadList: [0.71, 0.53]
-    NzTableFilter: [0.65, 0.39]
-    NzPaginationItem: [0.64, 0.84]
-    NzCascaderOption: [0.58, 0.61]
-    NzCheckList: [0.19, 0.42]
-    NzCronExpressionPreview: [0.16, 0.40]
+    NzHashCode: [0.82, 0.30]
+    NzUploadList: [0.71, 0.57]
+    NzTableFilter: [0.65, 0.42]
+    NzPaginationItem: [0.64, 0.80]
+    NzCascaderOption: [0.58, 0.56]
+    NzCheckList: [0.19, 0.47]
+    NzCronExpressionPreview: [0.16, 0.32]
     ThemeEditor: [0.08, 0.10]
 ```
 

@@ -6,22 +6,22 @@ origin: written
 owner: "@hsuanxyz"
 ownerSource: codeowners
 version: 22.2.1
-score: 65.62
+score: 67.12
 dimensions:
   accessibility: 0.7159
   api-design: 0.767
-  code-quality: 0.9115
+  code-quality: 0.8819
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.2487
+  performance: 0.5952
   resilience: 0.3454
   security: 1
   testing: 0.6
   token-compliance: 1
   versioning: 1
-findings: 22
+findings: 19
 failing:
   - accessibility-tests
   - button-name
@@ -34,12 +34,9 @@ failing:
   - few-inputs
   - import-hygiene
   - input-documentation
-  - light-dependencies
   - loading-state-handling
   - pluralization
   - semantic-elements
-  - small-bundle
-  - small-compressed-bundle
   - state-coverage
   - tree-shakability
   - usage-examples
@@ -53,13 +50,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/select/option-item.component.ts:NzOptionItem
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: a8c260c6ddcf
 ---
 
 # NzTabs
 
-[← all components](../../README.md) · 65.6 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 67.1 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@hsuanxyz](https://github.com/hsuanxyz) · from CODEOWNERS
 
@@ -69,7 +66,7 @@ fingerprint: a8c260c6ddcf
 radar-beta
   title NzTabs
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["NzTabs"]{0.716, 1.000, 0.767, 0.000, 0.600, 0.249, 0.911, 1.000, 0.000, 0.345, 0.750, 1.000, 1.000}
+  curve c["NzTabs"]{0.716, 1.000, 0.767, 0.000, 0.600, 0.595, 0.882, 1.000, 0.000, 0.345, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -82,9 +79,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 77% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
-| Performance | 0.05 | 60% | 1 of 5 | 25%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 7 | 91% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 88% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 35%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -106,23 +103,29 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzSelectedIndex, nzTabPosition, nzTabBarExtraContent, nzCanDeactivate, nzAddIcon, nzTabBarStyle, nzType, nzSize, nzAnimated, nzTabBarGutter, nzHideAdd, nzCentered, nzHideAll, nzLinkRouter, nzLinkExact, nzDestroyInactiveTabPane, nzIndicator, onNzSelectChange, onNzSelectedIndexChange, onNzTabListScroll, onNzClose, onNzAdd. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 200353 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Compressed bundle size | Performance | 8% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 29159 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Semantic elements | Accessibility | 25% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Dependency weight | Performance | 27% | The component delivers little code from outside its own repository. | The component delivers 265.4 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 10 deep import(s) with imports from package entry points, which survive internal restructuring. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 200353 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 8% | Gzipped bundle is 29159 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+| Dependency weight | Performance | 27% | The component delivers 265.4 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -163,14 +166,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzTabs: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzCarousel: [0.82, 0.90]
-    NzTransfer: [0.63, 0.85]
-    NzDrawer: [0.29, 0.67]
-    NzColorPicker: [0.16, 0.48]
-    NzOptionItem: [0.14, 0.44]
-    NzCollapsePanel: [0.14, 0.72]
-    NzUpload: [0.08, 0.23]
-    NzFloatButton: [0.08, 0.65]
+    NzCarousel: [0.82, 0.85]
+    NzTransfer: [0.63, 0.90]
+    NzDrawer: [0.29, 0.62]
+    NzColorPicker: [0.16, 0.46]
+    NzOptionItem: [0.14, 0.25]
+    NzCollapsePanel: [0.14, 0.62]
+    NzUpload: [0.08, 0.16]
+    NzFloatButton: [0.08, 0.60]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

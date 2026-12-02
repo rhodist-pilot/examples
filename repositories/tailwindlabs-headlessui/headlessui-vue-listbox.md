@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.7.22
-score: 77.73
+score: 77.04
 dimensions:
   accessibility: null
   api-design: 0.9222
-  code-quality: 0.7361
+  code-quality: 0.6322
   composition: 0.625
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.9416
+  performance: 1
   resilience: 0.8
   security: 1
   testing: 0.8308
@@ -41,13 +41,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/dialog/Dialog.tsx:Dialog
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: c39b6d63c12a
 ---
 
 # Listbox
 
-[← all components](../../README.md) · 77.7 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 77.0 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: c39b6d63c12a
 radar-beta
   title Listbox
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Listbox"]{1.000, 0.922, 0.071, 0.831, 0.942, 0.736, 1.000, 0.800, 0.625, 1.000}
+  curve c["Listbox"]{1.000, 0.922, 0.071, 0.831, 1.000, 0.632, 1.000, 0.800, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 7 of 7 | 92% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 5 of 5 | 94% |
-| Code Quality | 0.08 | 70% | 6 of 8 | 74% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 80% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -111,7 +111,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -136,10 +135,10 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Listbox](playground-vue-listbox.md) | 62.3 |
-| [MultipleElements](playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) | 62.8 |
-| [Form](playground-vue-form.md) | 64.0 |
-| [MultiSelect](playground-vue-playgrounds-vue-src-components-listbox-multi-select-multiselect.md) | 64.1 |
+| [Listbox](playground-vue-listbox.md) | 57.7 |
+| [MultipleElements](playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) | 58.8 |
+| [MultiSelect](playground-vue-playgrounds-vue-src-components-listbox-multi-select-multiselect.md) | 59.6 |
+| [Form](playground-vue-form.md) | 60.0 |
 
 ## How it compares
 
@@ -149,14 +148,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Listbox: [0.93, 0.50] radius: 8, color: #1a7f37
-    Combobox: [0.82, 0.19]
-    RadioGroup: [0.51, 0.68]
-    Dialog · headlessui/vue: [0.21, 0.10]
-    Drawer: [0.13, 0.71]
-    Dialog · spark-ui/components: [0.11, 0.60]
-    TabGroup: [0.09, 0.69]
-    PopoverPanel: [0.08, 0.46]
-    DialogBackdrop: [0.08, 0.81]
+    Combobox: [0.82, 0.23]
+    RadioGroup: [0.51, 0.64]
+    Dialog · headlessui/vue: [0.21, 0.20]
+    Drawer: [0.13, 0.46]
+    Dialog · spark-ui/components: [0.11, 0.31]
+    TabGroup: [0.09, 0.63]
+    PopoverPanel: [0.08, 0.54]
+    DialogBackdrop: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -37,7 +37,7 @@ similar:
   - acme/design-system#feature-npm-peers/src/Chip/Chip.tsx:Chip
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 0c74342dd3e7
 ---
 
@@ -66,9 +66,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 5 | 92% |
 | Documentation | 0.10 | 70% | 6 of 7 | 81% |
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -121,11 +121,11 @@ quadrantChart
     Chip · fixture/feature-vue-indirection: [0.82, 0.52]
     Banner: [0.58, 0.45]
     Alert · docs: [0.37, 0.10]
-    NzModalClose: [0.21, 0.45]
-    Chip · fixture/feature-npm-peers: [0.19, 0.39]
-    TooltipTrigger: [0.11, 0.32]
-    Loading: [0.09, 0.28]
-    CarouselArrow: [0.08, 0.19]
+    NzModalClose: [0.21, 0.42]
+    Chip · fixture/feature-npm-peers: [0.19, 0.38]
+    TooltipTrigger: [0.11, 0.28]
+    Loading: [0.09, 0.24]
+    CarouselArrow: [0.08, 0.14]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

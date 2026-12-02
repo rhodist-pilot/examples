@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 53.29
+score: 52.58
 dimensions:
   accessibility: 0.9444
   api-design: 0.75
-  code-quality: 0.8526
+  code-quality: 0.7667
   composition: 0.375
   dependencies: 0.2972
   documentation: 0.0714
@@ -51,13 +51,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-open-on-focus.tsx:Home
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: f728ee604ba6
 ---
 
 # ComponentDecisionGuide
 
-[← all components](../../README.md) · 53.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 52.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -67,7 +67,7 @@ fingerprint: f728ee604ba6
 radar-beta
   title ComponentDecisionGuide
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ComponentDecisionGuide"]{0.944, 1.000, 0.750, 0.071, 0.000, 0.429, 0.853, 0.297, 0.229, 0.000, 0.375, 0.870}
+  curve c["ComponentDecisionGuide"]{0.944, 1.000, 0.750, 0.071, 0.000, 0.429, 0.767, 0.297, 0.229, 0.000, 0.375, 0.870}
   max 1
   min 0
   showLegend false
@@ -80,9 +80,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 0 of 1 · 3 could not be checked | 43%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 8 | 85% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 30%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 77% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 23%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -120,9 +120,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -173,15 +170,15 @@ div                                       text from computed
 | :--- | :--- | ---: |
 | [ArrowLeft](spark-ui-icons-arrowleft.md) | `@spark-ui/icons` | 61.9 |
 | Breadcrumb | `@spark-ui/components/breadcrumb` | _not audited_ |
-| [Breadcrumb.CurrentPage](spark-ui-components-breadcrumb-currentpage.md) | `@spark-ui/components/breadcrumb` | 78.7 |
+| [Breadcrumb.CurrentPage](spark-ui-components-breadcrumb-currentpage.md) | `@spark-ui/components/breadcrumb` | 75.9 |
 | Breadcrumb.Item | `@spark-ui/components/breadcrumb` | _not audited_ |
-| [Breadcrumb.Link](spark-ui-components-breadcrumb-link.md) | `@spark-ui/components/breadcrumb` | 78.1 |
+| [Breadcrumb.Link](spark-ui-components-breadcrumb-link.md) | `@spark-ui/components/breadcrumb` | 74.7 |
 | Breadcrumb.Separator | `@spark-ui/components/breadcrumb` | _not audited_ |
 | Button | `@spark-ui/components/button` | _not audited_ |
 | Card | `@spark-ui/components/card` | _not audited_ |
-| [Card.Content](spark-ui-components-card-content.md) | `@spark-ui/components/card` | 82.0 |
-| [ComponentDecisionTree](spark-componentdecisiontree.md) | `.` | 37.9 |
-| [Fragment](../sveltejs-svelte/svelte-fragment.md) | `react` | 55.4 |
+| [Card.Content](spark-ui-components-card-content.md) | `@spark-ui/components/card` | 79.0 |
+| [ComponentDecisionTree](spark-componentdecisiontree.md) | `.` | 35.4 |
+| [Fragment](../sveltejs-svelte/svelte-fragment.md) | `react` | 53.2 |
 | Icon | `@spark-ui/components/icon` | _not audited_ |
 | TextLink | `@spark-ui/components/text-link` | _not audited_ |
 | [TrashOutline](spark-ui-icons-trashoutline.md) | `@spark-ui/icons` | 61.9 |
@@ -196,14 +193,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComponentDecisionGuide: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComponentGuide: [0.82, 0.63]
-    Example: [0.70, 0.85]
-    App · playground-react: [0.56, 0.59]
-    Home · playground-react: [0.40, 0.75]
+    ComponentGuide: [0.82, 0.45]
+    Example: [0.70, 0.49]
+    App · playground-react: [0.56, 0.34]
+    Home · playground-react: [0.40, 0.45]
     Home · playground-react +1 tied: [0.13, 0.10]
     Home · playground-react: [0.12, 0.10]
-    Home · playground-react: [0.11, 0.80]
-    Home · playground-react +1 tied: [0.08, 0.29]
+    Home · playground-react: [0.11, 0.47]
+    Home · playground-react +1 tied: [0.08, 0.20]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

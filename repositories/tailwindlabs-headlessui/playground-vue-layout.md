@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 62.72
+score: 59.55
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 0.8639
   documentation: 0
   i18n: 0
-  performance: 0.5
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -41,13 +41,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/combobox-open-on-focus.vue:ComboboxOpenOnFocus
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 8cddc6e246b5
 ---
 
 # Layout
 
-[← all components](../../README.md) · 62.7 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 59.5 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 8cddc6e246b5
 radar-beta
   title Layout
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["Layout"]{1.000, 1.000, 0.000, 0.000, 0.500, 1.000, 0.864, 0.000, 1.000, 1.000}
+  curve c["Layout"]{1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.864, 0.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 2 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 86% |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 86% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -100,8 +100,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -152,7 +150,7 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [KeyCaster](playground-vue-keycaster.md) | `./KeyCaster.vue` | 67.4 |
+| [KeyCaster](playground-vue-keycaster.md) | `./KeyCaster.vue` | 62.2 |
 
 ## What is built on it
 
@@ -160,7 +158,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [App](playground-vue-app.md) | 56.4 |
+| [App](playground-vue-app.md) | 55.1 |
 
 ## How it compares
 
@@ -170,14 +168,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Layout: [0.93, 0.50] radius: 8, color: #1a7f37
-    Portal: [0.82, 0.53]
+    Portal: [0.82, 0.47]
     LayoutChrome: [0.75, 0.10]
-    Switch: [0.52, 0.52]
-    ComboboxCountries +2 tied: [0.44, 0.33]
-    MenuWithTransition: [0.36, 0.52]
-    Menu: [0.36, 0.50]
-    LogLoader: [0.14, 0.40]
-    RefOptionList: [0.08, 0.80]
+    Switch: [0.52, 0.47]
+    ComboboxCountries +2 tied: [0.44, 0.31]
+    MenuWithTransition: [0.36, 0.47]
+    Menu: [0.36, 0.47]
+    LogLoader: [0.14, 0.45]
+    RefOptionList: [0.08, 0.84]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

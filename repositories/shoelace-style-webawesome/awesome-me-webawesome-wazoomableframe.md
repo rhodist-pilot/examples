@@ -6,22 +6,22 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 78.37
+score: 78.25
 dimensions:
   accessibility: 1
   api-design: 0.8857
-  code-quality: 0.9
+  code-quality: 0.9167
   composition: 0.625
   dependencies: 1
   documentation: 0.2857
   i18n: 1
-  performance: 0.218
+  performance: 0.1667
   resilience: 1
   security: 0.6957
   testing: 0.5385
   token-compliance: 1
   versioning: 1
-findings: 17
+findings: 15
 failing:
   - accessibility-tests
   - changelog
@@ -31,8 +31,6 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - no-raw-markup
-  - small-bundle
-  - small-compressed-bundle
   - ssr-compatibility
   - state-coverage
   - tree-shakability
@@ -48,13 +46,13 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/carousel/carousel.ts:WaCarousel
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: c8369d57f77f
 ---
 
 # WaZoomableFrame
 
-[← all components](../../README.md) · 78.4 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 78.3 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -64,7 +62,7 @@ fingerprint: c8369d57f77f
 radar-beta
   title WaZoomableFrame
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaZoomableFrame"]{1.000, 1.000, 0.886, 0.286, 0.538, 0.218, 0.900, 1.000, 1.000, 1.000, 0.625, 1.000, 0.696}
+  curve c["WaZoomableFrame"]{1.000, 1.000, 0.886, 0.286, 0.538, 0.167, 0.917, 1.000, 1.000, 1.000, 0.625, 1.000, 0.696}
   max 1
   min 0
   showLegend false
@@ -77,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 89% |
 | Documentation | 0.10 | 70% | 1 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
-| Performance | 0.05 | 60% | 1 of 5 | 22%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 7 | 90% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -96,17 +94,24 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 143380 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Unsafe URLs | Security | 0% | Every dynamic value placed in a URL is validated first. | Validate or sanitize dynamic values interpolated into URL-position attributes (href, src, action). Unsanitized URLs enable open redirects and injection. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Compressed bundle size | Performance | 6% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 29431 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Input count | API Design | 60% | The component takes few enough inputs to be understood at a glance. | The component takes 14 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 143380 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 6% | Gzipped bundle is 29431 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
 ## What the linter found
 
@@ -120,7 +125,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -158,14 +162,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaZoomableFrame: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaStep: [0.82, 0.72]
-    WaCopyButton: [0.49, 0.24]
-    NzQRCode: [0.23, 0.53]
-    WaButton: [0.20, 0.45]
-    WaCarousel: [0.20, 0.35]
-    NzAlert: [0.20, 0.76]
+    WaStep: [0.82, 0.68]
+    WaCopyButton: [0.49, 0.28]
+    NzQRCode: [0.23, 0.58]
+    WaButton: [0.20, 0.43]
+    WaCarousel: [0.20, 0.34]
+    NzAlert: [0.20, 0.68]
     NzCollapsePanel: [0.17, 0.10]
-    WaTimelineItem: [0.08, 0.74]
+    WaTimelineItem: [0.08, 0.57]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

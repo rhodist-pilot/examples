@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.2.0
-score: 94.23
+score: 94.27
 dimensions:
   accessibility: 0.8323
   api-design: 0.9381
-  code-quality: 0.907
+  code-quality: 0.912
   composition: 1
   dependencies: 1
   documentation: 1
@@ -36,13 +36,13 @@ similar:
   - acme/design-system#calibration-react/src/Button/Button.tsx:Button
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: aafaeec8c582
 ---
 
 # DatePicker
 
-[← all components](../../README.md) · 94.2 · react · acme/ui-components
+[← all components](../../README.md) · 94.3 · react · acme/ui-components
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -52,7 +52,7 @@ fingerprint: aafaeec8c582
 radar-beta
   title DatePicker
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["DatePicker"]{0.832, 0.953, 0.938, 1.000, 1.000, 1.000, 0.907, 1.000, 0.767, 0.956, 1.000, 1.000}
+  curve c["DatePicker"]{0.832, 0.953, 0.938, 1.000, 1.000, 1.000, 0.912, 1.000, 0.767, 0.956, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -65,9 +65,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 94% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 5 of 5 | 100% |
-| Performance | 0.05 | 60% | 5 of 5 · 1 could not be checked | 100% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 91% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 91% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 4 of 5 | 77% |
 | Resilience & Error Handling | 0.05 | 50% | 4 of 4 | 96% |
 | Composition & Integration | 0.05 | 50% | 4 of 4 | 100% |
@@ -98,10 +98,8 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -172,12 +170,12 @@ quadrantChart
     y-axis Low quality --> High quality
     DatePicker: [0.93, 0.50] radius: 8, color: #1a7f37
     TextField: [0.82, 0.41]
-    Dialog · acme/react: [0.63, 0.36]
+    Dialog · acme/react: [0.63, 0.35]
     Button · fixture/scoring-button-good: [0.57, 0.54]
-    SparkStepperInput: [0.48, 0.28]
+    SparkStepperInput: [0.48, 0.26]
     Button · fixture/calibration-react: [0.33, 0.51]
     Button · acme/react: [0.24, 0.49]
-    Field: [0.13, 0.45]
+    Field: [0.13, 0.44]
     Switch: [0.08, 0.10]
 ```
 

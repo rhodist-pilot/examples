@@ -6,16 +6,16 @@ origin: installed
 owner: null
 ownerSource: null
 version: 1.2.2
-score: 59.27
+score: 57.75
 dimensions:
   accessibility: 0.5
   api-design: 0.5714
-  code-quality: 0.8281
+  code-quality: 0.7278
   composition: 0.375
   dependencies: 1
   documentation: 0.5
   i18n: 0
-  performance: 0.7999
+  performance: 0.6667
   resilience: 0.7549
   security: 1
   testing: 0
@@ -45,13 +45,13 @@ similar:
   - react-component/cascader#es/Cascader.js:Cascader
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 18f62bf9db21
 ---
 
 # Slider
 
-[← all components](../../README.md) · 59.3 · react · react-component/slider
+[← all components](../../README.md) · 57.8 · react · react-component/slider
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: 18f62bf9db21
 radar-beta
   title Slider
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Slider"]{0.500, 1.000, 0.571, 0.500, 0.000, 0.800, 0.828, 1.000, 0.000, 0.755, 0.375, 1.000}
+  curve c["Slider"]{0.500, 1.000, 0.571, 0.500, 0.000, 0.667, 0.728, 1.000, 0.000, 0.755, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 6 | 57%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 7 | 50%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 80% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 67% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 73% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 75% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -111,7 +111,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -137,7 +136,7 @@ SliderContext.Provider
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Handles](rc-component-slider-handles.md) | `./Handles` | 64.0 |
+| [Handles](rc-component-slider-handles.md) | `./Handles` | 63.3 |
 | Marks | `./Marks` | _not audited_ |
 | SliderContext.Provider | `./context` | _not audited_ |
 | Steps | `./Steps` | _not audited_ |
@@ -153,13 +152,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Slider: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorPicker · rc-component/color-picker: [0.82, 0.81]
-    Group: [0.69, 0.89]
-    SliderRoot: [0.41, 0.75]
-    Rate: [0.26, 0.90]
-    Cascader: [0.23, 0.90]
-    Input: [0.16, 0.67]
-    AccordionRoot: [0.16, 0.86]
+    ColorPicker · rc-component/color-picker: [0.82, 0.79]
+    Group: [0.69, 0.90]
+    SliderRoot: [0.41, 0.77]
+    Rate: [0.26, 0.84]
+    Cascader: [0.23, 0.87]
+    Input: [0.16, 0.59]
+    AccordionRoot: [0.16, 0.88]
     ToggleGroup: [0.08, 0.69]
 ```
 

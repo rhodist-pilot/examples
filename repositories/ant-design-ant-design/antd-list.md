@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 70.41
+score: 71.41
 dimensions:
   accessibility: null
   api-design: 0.6667
-  code-quality: 0.6404
+  code-quality: 0.7492
   composition: 1
   dependencies: 1
   documentation: 0.1429
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.58
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 13
 failing:
   - accessibility-tests
   - changelog
@@ -32,7 +32,6 @@ failing:
   - input-defaults
   - input-documentation
   - input-naming
-  - lint-compliance
   - null-tolerance
   - simple-functions
   - usage-examples
@@ -45,13 +44,13 @@ similar:
   - ant-design/ant-design#components/space/index.tsx:Space
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: ebc2a4bc44a6
 ---
 
 # List
 
-[← all components](../../README.md) · 70.4 · react · ant-design/ant-design
+[← all components](../../README.md) · 71.4 · react · ant-design/ant-design
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +60,7 @@ fingerprint: ebc2a4bc44a6
 radar-beta
   title List
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["List"]{1.000, 0.667, 0.143, 0.580, 0.500, 0.640, 1.000, 0.800, 0.476, 1.000, 1.000, 1.000}
+  curve c["List"]{1.000, 0.667, 0.143, 0.580, 0.500, 0.749, 1.000, 0.800, 0.476, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 6 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 8 | 64%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 75% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 48%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -98,11 +97,18 @@ radar-beta
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 41 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Lint violations | Code Quality | 10% | The component's code meets the organization's lint rules. | Fix the 6 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 | Input defaults | API Design | 33% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Input naming | API Design | 33% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: extra (slot), loadMore (slot), header (slot), footer (slot). |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: disabled, overflow, boundary. |
 | Missing optional inputs | Resilience & Error Handling | 48% | Every optional input can be left out without breaking the component. | Add defensive access for the 11 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Lint violations | Code Quality | 10% | Fix the 6 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -121,10 +127,7 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -145,7 +148,7 @@ ListContext.Provider
 | Component | From | Score |
 | :--- | :--- | ---: |
 | ListContext.Provider | `./context` | _not audited_ |
-| [Spin](antd-spin.md) | `../spin` | 79.3 |
+| [Spin](antd-spin.md) | `../spin` | 79.0 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -157,14 +160,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     List: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputNumber: [0.82, 0.70]
-    Badge: [0.70, 0.59]
-    Tree: [0.56, 0.69]
-    Spin: [0.25, 0.90]
-    Space: [0.20, 0.58]
-    Timeline: [0.18, 0.12]
-    Collapse: [0.08, 0.77]
-    Result: [0.08, 0.64]
+    InputNumber: [0.82, 0.62]
+    Badge: [0.70, 0.51]
+    Tree: [0.56, 0.62]
+    Spin: [0.25, 0.82]
+    Space: [0.20, 0.53]
+    Timeline: [0.18, 0.10]
+    Collapse: [0.08, 0.69]
+    Result: [0.08, 0.57]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

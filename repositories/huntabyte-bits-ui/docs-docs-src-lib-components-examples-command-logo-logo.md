@@ -41,7 +41,7 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/primitive-merge/providers.tsx:Providers
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: a1eab58c2be5
 ---
 
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 4 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -120,14 +120,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Logo: [0.93, 0.50] radius: 8, color: #1a7f37
-    Skeleton.Node: [0.82, 0.66]
-    CommandWrapper: [0.79, 0.38]
-    AnimatedButtons +1 tied: [0.65, 0.47]
+    Skeleton.Node: [0.82, 0.65]
+    CommandWrapper: [0.79, 0.39]
+    AnimatedButtons +1 tied: [0.65, 0.39]
     Providers: [0.40, 0.10]
-    Avatar.Placeholder: [0.21, 0.67]
-    Carousel.Controls: [0.13, 0.82]
-    NavigationBarItemLayout: [0.11, 0.32]
-    AccessibleIcon: [0.08, 0.63]
+    Avatar.Placeholder: [0.21, 0.58]
+    Carousel.Controls: [0.13, 0.71]
+    NavigationBarItemLayout: [0.11, 0.33]
+    AccessibleIcon: [0.08, 0.62]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

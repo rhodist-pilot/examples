@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 6.7.2
-score: 70.76
+score: 70.63
 dimensions:
   accessibility: null
   api-design: 0.4286
-  code-quality: 0.9763
+  code-quality: 0.9625
   composition: 0.75
   dependencies: 1
   documentation: 0.1429
@@ -44,13 +44,13 @@ similar:
   - mui/base-ui#menu/positioner/MenuPositioner.mjs:MenuPositioner
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: aabf7974162c
 ---
 
 # QRCode
 
-[← all components](../../README.md) · 70.8 · react · ant-design/ant-design
+[← all components](../../README.md) · 70.6 · react · ant-design/ant-design
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: aabf7974162c
 radar-beta
   title QRCode
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["QRCode"]{1.000, 0.429, 0.143, 0.877, 0.500, 0.976, 1.000, 0.000, 0.769, 0.750, 1.000, 1.000}
+  curve c["QRCode"]{1.000, 0.429, 0.143, 0.877, 0.500, 0.963, 1.000, 0.000, 0.769, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 6 | 43%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 8 of 8 | 98% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 96% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 77% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -106,10 +106,7 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -128,9 +125,9 @@ div                 text from computed
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | `@rc-component/qrcode` | 65.6 |
-| [QRcodeStatus](antd-qrcodestatus.md) | `./QrcodeStatus` | 73.4 |
-| [QRCodeSVG](../react-component-qrcode/rc-component-qrcode-qrcodesvg.md) | `@rc-component/qrcode` | 65.7 |
+| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | `@rc-component/qrcode` | 65.0 |
+| [QRcodeStatus](antd-qrcodestatus.md) | `./QrcodeStatus` | 73.1 |
+| [QRCodeSVG](../react-component-qrcode/rc-component-qrcode-qrcodesvg.md) | `@rc-component/qrcode` | 65.2 |
 
 ## How it compares
 
@@ -140,14 +137,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     QRCode: [0.93, 0.50] radius: 8, color: #1a7f37
-    QRCodeCanvas: [0.82, 0.35]
-    PtgCircle: [0.53, 0.27]
-    FixedHolder: [0.41, 0.16]
-    ThoughtChain: [0.24, 0.18]
-    MenuPositioner: [0.18, 0.17]
-    SelectPositioner: [0.13, 0.10]
-    PopoverPositioner: [0.09, 0.22]
-    ComboboxPositioner: [0.08, 0.16]
+    QRCodeCanvas: [0.82, 0.31]
+    PtgCircle: [0.53, 0.21]
+    FixedHolder: [0.41, 0.14]
+    ThoughtChain: [0.24, 0.10]
+    MenuPositioner: [0.18, 0.20]
+    SelectPositioner: [0.13, 0.11]
+    PopoverPositioner: [0.09, 0.26]
+    ComboboxPositioner: [0.08, 0.19]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 57.85
+score: 57.48
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.9151
+  performance: 0.8571
   resilience: null
   security: 1
   testing: 0
@@ -42,13 +42,13 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/tabs/page.tsx:Page
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 0cd3a1cdeb91
 ---
 
 # Page
 
-[← all components](../../README.md) · 57.9 · react · rhodist-pilot/primitives
+[← all components](../../README.md) · 57.5 · react · rhodist-pilot/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 0cd3a1cdeb91
 radar-beta
   title Page
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["Page"]{1.000, 0.500, 0.000, 0.000, 0.915, 1.000, 1.000, 0.000, 0.375, 1.000}
+  curve c["Page"]{1.000, 0.500, 0.000, 0.000, 0.857, 1.000, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 4 | 92% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 86% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,7 +102,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -133,15 +132,15 @@ AlertDialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [AlertDialog.Action](../leboncoin-spark-web/spark-ui-components-alertdialog-action.md) | `radix-ui` | 82.4 |
-| [AlertDialog.Cancel](../leboncoin-spark-web/spark-ui-components-alertdialog-cancel.md) | `radix-ui` | 82.4 |
-| [AlertDialog.Content](../leboncoin-spark-web/spark-ui-components-alertdialog-content.md) | `radix-ui` | 78.2 |
-| [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md) | `radix-ui` | 74.3 |
-| [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) | `radix-ui` | 75.6 |
-| [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) | `radix-ui` | 68.6 |
+| [AlertDialog.Action](../leboncoin-spark-web/spark-ui-components-alertdialog-action.md) | `radix-ui` | 79.1 |
+| [AlertDialog.Cancel](../leboncoin-spark-web/spark-ui-components-alertdialog-cancel.md) | `radix-ui` | 79.1 |
+| [AlertDialog.Content](../leboncoin-spark-web/spark-ui-components-alertdialog-content.md) | `radix-ui` | 75.5 |
+| [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md) | `radix-ui` | 71.2 |
+| [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) | `radix-ui` | 72.6 |
+| [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) | `radix-ui` | 65.5 |
 | AlertDialog.Root | `radix-ui` | _not audited_ |
-| [AlertDialog.Title](../leboncoin-spark-web/spark-ui-components-alertdialog-title.md) | `radix-ui` | 75.6 |
-| [AlertDialog.Trigger](../leboncoin-spark-web/spark-ui-components-alertdialog-trigger.md) | `radix-ui` | 82.4 |
+| [AlertDialog.Title](../leboncoin-spark-web/spark-ui-components-alertdialog-title.md) | `radix-ui` | 72.6 |
+| [AlertDialog.Trigger](../leboncoin-spark-web/spark-ui-components-alertdialog-trigger.md) | `radix-ui` | 79.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -154,13 +153,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Page · repo/ssr-testing: [0.93, 0.50] radius: 8, color: #1a7f37
     Page · repo/ssr-testing: [0.82, 0.50]
-    Page · repo/ssr-testing: [0.75, 0.48]
-    Page · repo/ssr-testing: [0.57, 0.53]
-    Page · repo/ssr-testing: [0.54, 0.53]
+    Page · repo/ssr-testing: [0.75, 0.50]
+    Page · repo/ssr-testing: [0.57, 0.50]
+    Page · repo/ssr-testing: [0.54, 0.50]
     Page · repo/ssr-testing: [0.48, 0.90]
-    Page · repo/ssr-testing: [0.46, 0.53]
-    Page · repo/ssr-testing: [0.23, 0.53]
-    Page · repo/ssr-testing: [0.08, 0.48]
+    Page · repo/ssr-testing: [0.46, 0.50]
+    Page · repo/ssr-testing: [0.23, 0.50]
+    Page · repo/ssr-testing: [0.08, 0.50]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -40,7 +40,7 @@ similar:
   - tusen-ai/naive-ui#src/_internal/icons/File.tsx:File
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: a9b833e4ce0d
 ---
 
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 4 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -135,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Logo: [0.93, 0.50] radius: 8, color: #1a7f37
-    Claude +1 tied: [0.82, 0.45]
-    XCom: [0.55, 0.79]
-    Photo: [0.33, 0.83]
-    File: [0.22, 0.83]
-    EyeOff: [0.19, 0.83]
-    ArrowUp +3 tied: [0.15, 0.88]
-    ArrowDown +4 tied: [0.10, 0.83]
-    ArrowBack +2 tied: [0.08, 0.90]
+    Claude +1 tied: [0.82, 0.40]
+    XCom: [0.55, 0.90]
+    Photo: [0.33, 0.73]
+    File: [0.22, 0.73]
+    EyeOff: [0.19, 0.73]
+    ArrowUp +3 tied: [0.15, 0.80]
+    ArrowDown +4 tied: [0.10, 0.73]
+    ArrowBack +2 tied: [0.08, 0.83]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

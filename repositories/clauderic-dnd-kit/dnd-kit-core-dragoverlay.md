@@ -6,7 +6,7 @@ origin: installed
 owner: Claudéric Demers
 ownerSource: manifest
 version: 6.3.1
-score: 53.24
+score: 54.78
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.1429
   i18n: 0.4445
-  performance: 0.4086
+  performance: 0.6667
   resilience: 0.4
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 19
+findings: 17
 failing:
   - component-description
   - edge-case-coverage
@@ -33,8 +33,6 @@ failing:
   - no-dead-code
   - required-input-defaults
   - simple-functions
-  - small-bundle
-  - small-compressed-bundle
   - small-files
   - ssr-compatibility
   - state-coverage
@@ -50,13 +48,13 @@ similar:
   - storybookjs/storybook#dist/_browser-chunks/WithTooltip-7X4HQR7L.js:Tooltip
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 0fad7eccafb2
 ---
 
 # DragOverlay
 
-[← all components](../../README.md) · 53.2 · react · clauderic/dnd-kit
+[← all components](../../README.md) · 54.8 · react · clauderic/dnd-kit
 
 **Author:** `Claudéric Demers` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -66,7 +64,7 @@ fingerprint: 0fad7eccafb2
 radar-beta
   title DragOverlay
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["DragOverlay"]{1.000, 0.500, 0.143, 0.000, 0.409, 0.450, 1.000, 0.445, 0.400, 0.625, 1.000}
+  curve c["DragOverlay"]{1.000, 0.500, 0.143, 0.000, 0.667, 0.450, 1.000, 0.445, 0.400, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 5 | 41%, below threshold |
-| Code Quality | 0.08 | 70% | 3 of 6 · 2 could not be checked | 45%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 67% |
+| Code Quality | 0.08 | 70% | 3 of 6 | 45%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 44%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -105,26 +103,31 @@ radar-beta
 | Locale-aware formatting | Internationalization | 0% | Dates, numbers and currency are formatted for the reader's locale. | Use locale-aware formatting APIs for dates, numbers and currency. A hardcoded format is correct in one locale and wrong in hundreds. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'children', 'dropAnimation', 'style', 'transition', 'modifiers', 'className', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 64 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 100104 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 3383 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: adjustScale, children, dropAnimation, style, transition, modifiers, wrapperElement, className, zIndex. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Compressed bundle size | Performance | 16% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 13707 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dead code | Code Quality | 20% | The component holds no code that can never run or is never used. | Remove the 4 piece(s) of dead code — statements that can never run, and private declarations nothing uses. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 100104 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 16% | Gzipped bundle is 13707 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read the code its authors wrote.** The only code available is what a build produced, not the code its authors wrote, which is usual for an installed package. The checks on how code is written are left out, because nobody chose the code a build generates and nobody can fix it there. Left out: Lint violations (Code Quality), Framework practices (Code Quality).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -156,13 +159,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DragOverlay: [0.93, 0.50] radius: 8, color: #1a7f37
-    EdgeText: [0.82, 0.51]
+    EdgeText: [0.82, 0.54]
     DndContext: [0.65, 0.52]
-    Panel: [0.20, 0.56]
-    SilentUploader: [0.19, 0.66]
-    Tooltip: [0.18, 0.52]
-    DrawerViewport: [0.13, 0.65]
-    InputIcon: [0.09, 0.87]
+    Panel: [0.20, 0.60]
+    SilentUploader: [0.19, 0.61]
+    Tooltip: [0.18, 0.49]
+    DrawerViewport: [0.13, 0.64]
+    InputIcon: [0.09, 0.82]
     Dropdown.Popover: [0.08, 0.90]
 ```
 

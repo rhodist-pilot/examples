@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 64.5
+score: 64.48
 dimensions:
   accessibility: null
   api-design: 0.5
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.9698
+  performance: 1
   resilience: 1
   security: 1
   testing: 0
@@ -43,7 +43,7 @@ similar:
   - leboncoin/spark-web#packages/components/src/input-otp/InputOTPGroup.tsx:InputOTP.Group
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: b65ceafb0044
 ---
 
@@ -59,7 +59,7 @@ fingerprint: b65ceafb0044
 radar-beta
   title HomeSwitch
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["HomeSwitch"]{1.000, 0.500, 0.000, 0.000, 0.970, 0.938, 1.000, 1.000, 0.750, 1.000}
+  curve c["HomeSwitch"]{1.000, 0.500, 0.000, 0.000, 1.000, 0.917, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 · 2 could not be checked | 97% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -100,12 +100,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-
 ## What it renders
 
 5 elements, nested 4 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -122,8 +116,8 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Pause](../haruaki07-phosphor-svelte/p/phosphor-svelte-pause.md) | `phosphor-svelte/lib/Pause` | 58.8 |
-| [Play](../haruaki07-phosphor-svelte/p/phosphor-svelte-play.md) | `phosphor-svelte/lib/Play` | 58.8 |
+| [Pause](../haruaki07-phosphor-svelte/p/phosphor-svelte-pause.md) | `phosphor-svelte/lib/Pause` | 57.5 |
+| [Play](../haruaki07-phosphor-svelte/p/phosphor-svelte-play.md) | `phosphor-svelte/lib/Play` | 57.5 |
 | Switch.Root | `bits-ui` | _not audited_ |
 | Switch.Thumb | `bits-ui` | _not audited_ |
 
@@ -135,7 +129,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [CardTimer](docs-cardtimer.md) | 50.5 |
+| [CardTimer](docs-cardtimer.md) | 50.7 |
 
 ## How it compares
 
@@ -145,14 +139,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     HomeSwitch: [0.93, 0.50] radius: 8, color: #1a7f37
-    SwitchDemoCustom: [0.82, 0.35]
-    CheckboxDemoCustom: [0.79, 0.34]
-    Stepper.Input: [0.32, 0.70]
-    InputOTP.Separator: [0.31, 0.88]
+    SwitchDemoCustom: [0.82, 0.31]
+    CheckboxDemoCustom: [0.79, 0.29]
+    Stepper.Input: [0.32, 0.69]
+    InputOTP.Separator: [0.31, 0.87]
     InputOTP.Group: [0.19, 0.90]
-    Col: [0.15, 0.54]
-    AccordionDemoCustom: [0.12, 0.33]
-    DropdownRenderOption: [0.08, 0.37]
+    Col: [0.15, 0.49]
+    AccordionDemoCustom: [0.12, 0.29]
+    DropdownRenderOption: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

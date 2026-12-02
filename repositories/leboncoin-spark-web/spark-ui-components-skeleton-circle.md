@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 80.66
+score: 77
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 0.6354
   documentation: 0.5625
   i18n: null
-  performance: 0.7385
+  performance: 0.1667
   resilience: null
   security: 1
   testing: 0.7
@@ -41,13 +41,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/tabs/tab-close-button.component.ts:NzTabCloseButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: fca37cbd7c9e
 ---
 
 # Skeleton.Circle
 
-[← all components](../../README.md) · 80.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: fca37cbd7c9e
 radar-beta
   title Skeleton.Circle
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["Skeleton.Circle"]{1.000, 0.750, 0.563, 0.700, 0.739, 1.000, 0.635, 0.750, 1.000, 1.000}
+  curve c["Skeleton.Circle"]{1.000, 0.750, 0.563, 0.700, 0.167, 1.000, 0.635, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 3 of 5 | 74% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -100,7 +100,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -125,7 +124,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11ySkeleton](spark-a11yskeleton.md) | 57.6 |
+| [A11ySkeleton](spark-a11yskeleton.md) | 54.2 |
 
 ## How it compares
 
@@ -135,13 +134,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Skeleton.Circle: [0.93, 0.50] radius: 8, color: #1a7f37
-    Skeleton.Rectangle: [0.82, 0.41]
-    NzOptionItemGroup: [0.42, 0.41]
-    NzTableTitleFooter: [0.37, 0.37]
-    NzTabAddButton +1 tied: [0.31, 0.46]
-    Menu.Separator: [0.20, 0.45]
-    PurePanel: [0.16, 0.38]
-    CheckboxLabel: [0.15, 0.39]
+    Skeleton.Rectangle: [0.82, 0.42]
+    NzOptionItemGroup: [0.42, 0.47]
+    NzTableTitleFooter: [0.37, 0.43]
+    NzTabAddButton +1 tied: [0.31, 0.57]
+    Menu.Separator: [0.20, 0.46]
+    PurePanel: [0.16, 0.51]
+    CheckboxLabel: [0.15, 0.40]
     AlertDialog.Portal +4 tied: [0.08, 0.10]
 ```
 

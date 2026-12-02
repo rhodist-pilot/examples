@@ -45,7 +45,7 @@ similar:
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-rapid-test.svelte:ContextMenuRapidTest
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: ef0ee4c01997
 ---
 
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 7 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -133,14 +133,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Loader: [0.93, 0.50] radius: 8, color: #1a7f37
-    SliderDemoMultiple +3 tied: [0.82, 0.41]
-    ContextMenuRapidTest: [0.57, 0.62]
-    SliderDemoCustomSteps: [0.32, 0.42]
-    NzMessageContainer: [0.12, 0.63]
+    SliderDemoMultiple +3 tied: [0.82, 0.40]
+    ContextMenuRapidTest: [0.57, 0.64]
+    SliderDemoCustomSteps: [0.32, 0.40]
+    NzMessageContainer: [0.12, 0.67]
     InputOTP.Separator: [0.12, 0.90]
-    SwitchDemo: [0.12, 0.49]
-    ToggleDemo: [0.09, 0.47]
-    CheckboxDemo +1 tied: [0.08, 0.47]
+    SwitchDemo: [0.12, 0.48]
+    ToggleDemo: [0.09, 0.46]
+    CheckboxDemo +1 tied: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

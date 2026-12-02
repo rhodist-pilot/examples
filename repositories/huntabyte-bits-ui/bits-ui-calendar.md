@@ -6,22 +6,22 @@ origin: written
 owner: Hunter Johnston
 ownerSource: manifest
 version: 2.22.0
-score: 60.39
+score: 61.74
 dimensions:
   accessibility: null
   api-design: 0.2816
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 1
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.5283
+  performance: 0.7857
   resilience: 0.6897
   security: 1
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 13
 failing:
   - component-description
   - edge-case-coverage
@@ -31,8 +31,6 @@ failing:
   - import-hygiene
   - input-defaults
   - input-documentation
-  - light-dependencies
-  - small-bundle
   - state-coverage
   - test-existence
   - typed-inputs
@@ -46,13 +44,13 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/time-range-field/components/time-range-field.svelte:TimeRangeField
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 45b8852bab79
 ---
 
 # Calendar
 
-[← all components](../../README.md) · 60.4 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 61.7 · svelte · huntabyte/bits-ui
 
 **Author:** `Hunter Johnston` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -62,7 +60,7 @@ fingerprint: 45b8852bab79
 radar-beta
   title Calendar
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Calendar"]{1.000, 0.282, 0.071, 0.000, 0.528, 0.938, 1.000, 0.690, 1.000, 1.000, 1.000}
+  curve c["Calendar"]{1.000, 0.282, 0.071, 0.000, 0.786, 0.917, 1.000, 0.690, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 5 | 28%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 5 | 53%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 79% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 69% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -95,22 +93,28 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 29 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: child, children, id, ref, value, onValueChange, placeholder, onPlaceholderChange, weekdayFormat, weekStartsOn, pagedNavigation, isDateDisabled, isDateUnavailable, fixedWeeks, numberOfMonths, locale, calendarLabel, headingLevel, disabled, readonly, minValue, maxValue, preventDeselect, type, disableDaysOutsideMonth, initialFocus, maxDays, monthFormat, yearFormat. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 52805 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: child, children, id, ref, value, onValueChange, placeholder, onPlaceholderChange, weekdayFormat, weekStartsOn, pagedNavigation, isDateDisabled, isDateUnavailable, fixedWeeks, numberOfMonths, locale, calendarLabel, headingLevel, disabled, readonly, minValue, maxValue, preventDeselect, type, disableDaysOutsideMonth, initialFocus, maxDays, monthFormat, yearFormat. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Dependency weight | Performance | 54% | The component delivers little code from outside its own repository. | The component delivers 83.7 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
 | Input defaults | API Design | 69% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 52805 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Dependency weight | Performance | 54% | The component delivers 83.7 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -144,14 +148,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Calendar +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    DateRangePicker: [0.82, 0.75]
-    RatingGroup: [0.46, 0.63]
-    TimeRangeField: [0.41, 0.72]
-    RadioGroup: [0.35, 0.73]
-    MenuCheckboxItem: [0.29, 0.79]
+    DateRangePicker: [0.82, 0.71]
+    RatingGroup: [0.46, 0.57]
+    TimeRangeField: [0.41, 0.61]
+    RadioGroup: [0.35, 0.68]
+    MenuCheckboxItem: [0.29, 0.69]
     Command: [0.15, 0.90]
-    Pagination: [0.15, 0.75]
-    ToggleGroup: [0.08, 0.68]
+    Pagination: [0.15, 0.62]
+    ToggleGroup: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

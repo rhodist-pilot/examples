@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.65
+score: 75.12
 dimensions:
   accessibility: 0.5
   api-design: 0.75
-  code-quality: 0.9395
+  code-quality: 0.9042
   composition: 0.75
   dependencies: 0.6354
   documentation: 0.8125
   i18n: null
-  performance: 0.5702
+  performance: 0.1667
   resilience: null
   security: 1
   testing: 0.8308
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - composed-content
@@ -31,7 +31,6 @@ failing:
   - import-hygiene
   - keyboard-operability
   - peer-dependency-correctness
-  - small-bundle
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -43,13 +42,13 @@ similar:
   - ant-design/ant-design#components/date-picker/PickerButton.tsx:PickerButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 60aff30cd2b4
 ---
 
 # FileUpload.RejectedFileDeleteTrigger
 
-[← all components](../../README.md) · 77.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: 60aff30cd2b4
 radar-beta
   title FileUpload.RejectedFileDeleteTrigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["FileUpload.RejectedFileDeleteTrigger"]{0.500, 1.000, 0.750, 0.813, 0.831, 0.570, 0.940, 0.635, 0.750, 1.000, 1.000}
+  curve c["FileUpload.RejectedFileDeleteTrigger"]{0.500, 1.000, 0.750, 0.813, 0.831, 0.167, 0.904, 0.635, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 6 of 7 | 81% |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 1 of 4 · 1 could not be checked | 57%, below threshold |
-| Code Quality | 0.08 | 70% | 7 of 8 | 94% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 90% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -98,14 +97,19 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Bundle size | Performance | 54% | The component's built code stays within the organization's budget for its category. | Raw bundle is 59270 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 54% | Raw bundle is 59270 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -127,8 +131,8 @@ IconButton
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Close | `@spark-ui/icons/Close` | _not audited_ |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 79.0 |
-| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 72.2 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
+| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 69.2 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -148,14 +152,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FileUpload.RejectedFileDeleteTrigger +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Steps: [0.82, 0.26]
-    ScrollingList.NextButton +1 tied: [0.58, 0.36]
-    PickerButton: [0.43, 0.34]
-    PanelPresets: [0.42, 0.10]
-    MenuItem: [0.23, 0.20]
-    TextArea: [0.14, 0.38]
-    ActionButton: [0.09, 0.12]
-    OneTimePasswordFieldHiddenInput: [0.08, 0.31]
+    Steps: [0.82, 0.28]
+    ScrollingList.NextButton +1 tied: [0.58, 0.34]
+    PickerButton: [0.43, 0.38]
+    PanelPresets: [0.42, 0.12]
+    MenuItem: [0.23, 0.16]
+    TextArea: [0.14, 0.37]
+    ActionButton: [0.09, 0.10]
+    OneTimePasswordFieldHiddenInput: [0.08, 0.28]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

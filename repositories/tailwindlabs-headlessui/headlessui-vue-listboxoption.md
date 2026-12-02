@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.7.22
-score: 78.35
+score: 77.5
 dimensions:
   accessibility: 0.8333
   api-design: 0.7083
-  code-quality: 0.7677
+  code-quality: 0.6322
   composition: 1
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.9416
+  performance: 1
   resilience: 0.75
   security: 1
   testing: 0.8308
@@ -42,13 +42,13 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/tabs/tabs.ts:Tab
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 236f79dae8d1
 ---
 
 # ListboxOption
 
-[← all components](../../README.md) · 78.3 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 77.5 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 236f79dae8d1
 radar-beta
   title ListboxOption
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ListboxOption"]{0.833, 1.000, 0.708, 0.071, 0.831, 0.942, 0.768, 1.000, 0.750, 1.000, 1.000}
+  curve c["ListboxOption"]{0.833, 1.000, 0.708, 0.071, 0.831, 1.000, 0.632, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 71% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 5 of 5 | 94% |
-| Code Quality | 0.08 | 70% | 6 of 8 | 77% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -128,12 +127,12 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Home](playground-react-page-examples-listbox-listbox-with-pure-tailwind-ba307042-home.md) | 51.1 |
-| [Home](playground-react-playgrounds-react-page-examples-listbox-listbox-overlaps-home.md) | 51.4 |
-| [Listbox](playground-vue-listbox.md) | 62.3 |
-| [MultipleElements](playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) | 62.8 |
-| [Form](playground-vue-form.md) | 64.0 |
-| [MultiSelect](playground-vue-playgrounds-vue-src-components-listbox-multi-select-multiselect.md) | 64.1 |
+| [Home](playground-react-page-examples-listbox-listbox-with-pure-tailwind-ba307042-home.md) | 47.4 |
+| [Home](playground-react-playgrounds-react-page-examples-listbox-listbox-overlaps-home.md) | 47.4 |
+| [Listbox](playground-vue-listbox.md) | 57.7 |
+| [MultipleElements](playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) | 58.8 |
+| [MultiSelect](playground-vue-playgrounds-vue-src-components-listbox-multi-select-multiselect.md) | 59.6 |
+| [Form](playground-vue-form.md) | 60.0 |
 
 ## How it compares
 
@@ -143,14 +142,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ListboxOption: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxOption: [0.82, 0.34]
+    ComboboxOption: [0.82, 0.37]
     RadioGroupOption: [0.27, 0.57]
-    ListboxOptions: [0.19, 0.64]
+    ListboxOptions: [0.19, 0.63]
     MenuItem · headlessui/vue: [0.13, 0.66]
-    Tab · headlessui/vue: [0.13, 0.73]
+    Tab · headlessui/vue: [0.13, 0.72]
     CarouselItem: [0.12, 0.10]
-    ComboboxOptions: [0.10, 0.48]
-    ComboboxButton: [0.08, 0.62]
+    ComboboxOptions: [0.10, 0.49]
+    ComboboxButton: [0.08, 0.68]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

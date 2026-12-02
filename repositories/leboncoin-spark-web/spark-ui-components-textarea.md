@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.62
+score: 78.92
 dimensions:
   accessibility: 0.9063
   api-design: 0.9167
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 0.6354
   documentation: 0.5625
   i18n: null
-  performance: 0.6835
+  performance: 0.1667
   resilience: 0.5
   security: 1
   testing: 0.8
@@ -43,13 +43,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/badge/Badge.tsx:Badge
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 84078e46fb15
 ---
 
 # Textarea
 
-[← all components](../../README.md) · 81.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 78.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 84078e46fb15
 radar-beta
   title Textarea
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Textarea"]{0.906, 1.000, 0.917, 0.563, 0.800, 0.683, 1.000, 0.635, 0.500, 0.600, 1.000, 1.000}
+  curve c["Textarea"]{0.906, 1.000, 0.917, 0.563, 0.800, 0.167, 1.000, 0.635, 0.500, 0.600, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 92% |
 | Documentation | 0.10 | 70% | 5 of 7 | 56%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 68% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -104,8 +104,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -125,7 +123,7 @@ Input
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Input](spark-ui-components-input.md) | `../input` | 84.2 |
+| [Input](spark-ui-components-input.md) | `../input` | 81.0 |
 
 ## What is built on it
 
@@ -133,7 +131,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yTextarea](spark-a11ytextarea.md) | 57.0 |
+| [A11yTextarea](spark-a11ytextarea.md) | 55.3 |
 
 ## How it compares
 
@@ -143,13 +141,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Textarea: [0.93, 0.50] radius: 8, color: #1a7f37
-    IconButton: [0.82, 0.12]
-    FileUpload.ItemDeleteTrigger +1 tied: [0.24, 0.34]
-    Slot: [0.15, 0.33]
-    Badge +1 tied: [0.14, 0.22]
-    InputGroup.ClearButton: [0.11, 0.58]
-    Input · spark-ui/components: [0.10, 0.60]
-    Combobox.ClearButton: [0.10, 0.41]
+    IconButton: [0.82, 0.10]
+    FileUpload.ItemDeleteTrigger +1 tied: [0.24, 0.35]
+    Slot: [0.15, 0.30]
+    Badge +1 tied: [0.14, 0.18]
+    InputGroup.ClearButton: [0.11, 0.56]
+    Input · spark-ui/components: [0.10, 0.59]
+    Combobox.ClearButton: [0.10, 0.42]
     TextArea: [0.08, 0.10]
 ```
 

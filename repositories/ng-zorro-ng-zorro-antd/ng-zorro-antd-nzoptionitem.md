@@ -6,16 +6,16 @@ origin: written
 owner: "@vthinkxie"
 ownerSource: codeowners
 version: 22.2.1
-score: 64.43
+score: 62.73
 dimensions:
   accessibility: null
   api-design: 0.6976
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.851
+  performance: 0.5952
   resilience: 0.3714
   security: 1
   testing: 0.3692
@@ -50,13 +50,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/select/select-top-control.component.ts:NzSelectTopControl
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 405a9df475b6
 ---
 
 # NzOptionItem
 
-[← all components](../../README.md) · 64.4 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 62.7 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@vthinkxie](https://github.com/vthinkxie) · from CODEOWNERS
 
@@ -66,7 +66,7 @@ fingerprint: 405a9df475b6
 radar-beta
   title NzOptionItem
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["NzOptionItem"]{1.000, 0.698, 0.000, 0.369, 0.851, 0.938, 1.000, 0.000, 0.371, 0.750, 1.000, 1.000}
+  curve c["NzOptionItem"]{1.000, 0.698, 0.000, 0.369, 0.595, 0.917, 1.000, 0.000, 0.371, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,9 +79,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 6 | 70%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 5 | 37%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 85% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 37%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -118,7 +118,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -149,13 +148,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzOptionItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzUpload: [0.82, 0.36]
-    NzPagination: [0.73, 0.49]
-    NzOptionContainer: [0.52, 0.53]
-    NzCheckList: [0.37, 0.64]
-    NzSelectTopControl: [0.23, 0.50]
-    NzColorPicker: [0.22, 0.52]
-    NzSlider: [0.20, 0.41]
+    NzUpload: [0.82, 0.46]
+    NzPagination: [0.73, 0.58]
+    NzOptionContainer: [0.52, 0.61]
+    NzCheckList: [0.37, 0.72]
+    NzSelectTopControl: [0.23, 0.54]
+    NzColorPicker: [0.22, 0.61]
+    NzSlider: [0.20, 0.47]
     NzSteps: [0.08, 0.90]
 ```
 

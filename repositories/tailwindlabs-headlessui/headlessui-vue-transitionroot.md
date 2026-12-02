@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.7.22
-score: 77.29
+score: 76.37
 dimensions:
   accessibility: null
   api-design: 0.9286
-  code-quality: 0.8468
+  code-quality: 0.7575
   composition: 0.625
   dependencies: 1
   documentation: 0.0714
@@ -41,13 +41,13 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/popover/popover.ts:PopoverButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: f457021b8c7e
 ---
 
 # TransitionRoot
 
-[← all components](../../README.md) · 77.3 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 76.4 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: f457021b8c7e
 radar-beta
   title TransitionRoot
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["TransitionRoot"]{1.000, 0.929, 0.071, 0.615, 1.000, 0.847, 1.000, 1.000, 0.625, 1.000}
+  curve c["TransitionRoot"]{1.000, 0.929, 0.071, 0.615, 1.000, 0.757, 1.000, 1.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 93% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 62% |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 85% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 76% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -128,10 +127,10 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Dialog](playground-vue-dialog.md) | 52.8 |
-| [Disclosure](playground-vue-disclosure.md) | 63.5 |
-| [SlideOver](playground-vue-slideover.md) | 67.4 |
-| [TransitionChild](headlessui-react-transitionchild.md) | 72.8 |
+| [Dialog](playground-vue-dialog.md) | 53.7 |
+| [Disclosure](playground-vue-disclosure.md) | 58.6 |
+| [SlideOver](playground-vue-slideover.md) | 63.2 |
+| [TransitionChild](headlessui-react-transitionchild.md) | 72.4 |
 
 ## How it compares
 
@@ -141,13 +140,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TransitionRoot: [0.93, 0.50] radius: 8, color: #1a7f37
-    TransitionChild: [0.82, 0.43]
+    TransitionChild: [0.82, 0.52]
     FadeInExpandTransition: [0.27, 0.10]
-    PopoverPanel: [0.21, 0.50]
+    PopoverPanel: [0.21, 0.55]
     TabPanel: [0.14, 0.76]
-    PopoverButton: [0.14, 0.50]
-    NzFloatButtonGroup: [0.10, 0.34]
-    Dialog: [0.09, 0.33]
+    PopoverButton: [0.14, 0.55]
+    NzFloatButtonGroup: [0.10, 0.41]
+    Dialog: [0.09, 0.37]
     Time: [0.08, 0.15]
 ```
 

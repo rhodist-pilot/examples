@@ -6,30 +6,28 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.2.10
-score: 65.95
+score: 66.72
 dimensions:
   accessibility: null
   api-design: 0.75
-  code-quality: 0.7316
+  code-quality: 0.7936
   composition: 0
   dependencies: 1
   documentation: 0.3571
   i18n: 1
-  performance: 0.8352
+  performance: 0.8572
   resilience: null
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 14
+findings: 12
 failing:
   - component-description
   - composed-content
   - edge-case-coverage
   - element-access
   - few-todos
-  - light-dependencies
-  - lint-compliance
   - simple-functions
   - ssr-compatibility
   - state-coverage
@@ -45,13 +43,13 @@ similar:
   - framer/motion#dist/es/components/Reorder/Item.mjs:Item
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: cc99f9b7b49b
 ---
 
 # FloatingProvider
 
-[← all components](../../README.md) · 66.0 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 66.7 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +59,7 @@ fingerprint: cc99f9b7b49b
 radar-beta
   title FloatingProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["FloatingProvider"]{1.000, 0.750, 0.357, 0.000, 0.835, 0.732, 1.000, 1.000, 0.000, 1.000}
+  curve c["FloatingProvider"]{1.000, 0.750, 0.357, 0.000, 0.857, 0.794, 1.000, 1.000, 0.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 2 of 6 | 36%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 5 | 84% |
-| Code Quality | 0.08 | 70% | 5 of 8 | 73% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 4 of 6 | 79% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -99,10 +97,17 @@ radar-beta
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Dependency weight | Performance | 29% | The component delivers little code from outside its own repository. | The component delivers 242.6 KB of code from outside its repository, most of it from @floating-ui/react, @floating-ui/core, @floating-ui/dom. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-| Lint violations | Code Quality | 40% | The component's code meets the organization's lint rules. | Fix the 4 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 | Complexity | Code Quality | 40% | No function in the component is too complex to follow. | The most complex function scores 22 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Deferred work | Code Quality | 60% | The component's source records little deferred work in comments. | Resolve or file issues for the 2 TODO/FIXME/HACK comment(s). Deferred work belongs in the issue tracker, not the source. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 29% | The component delivers 242.6 KB of code from outside its repository, most of it from @floating-ui/react, @floating-ui/core, @floating-ui/dom. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Lint violations | Code Quality | 40% | Fix the 4 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -119,7 +124,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -147,11 +151,11 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Combobox](headlessui-react-combobox.md) | 64.0 |
-| [Tooltip](headlessui-react-tooltip.md) | 65.7 |
-| [Listbox](headlessui-react-listbox.md) | 67.9 |
-| [Popover](headlessui-react-popover.md) | 70.4 |
-| [Menu](headlessui-react-menu.md) | 72.8 |
+| [Combobox](headlessui-react-combobox.md) | 66.3 |
+| [Tooltip](headlessui-react-tooltip.md) | 67.7 |
+| [Listbox](headlessui-react-listbox.md) | 69.4 |
+| [Popover](headlessui-react-popover.md) | 72.9 |
+| [Menu](headlessui-react-menu.md) | 75.2 |
 
 ## How it compares
 
@@ -161,14 +165,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FloatingProvider: [0.93, 0.50] radius: 8, color: #1a7f37
-    AntdProvider +1 tied: [0.82, 0.64]
-    Typography.Text: [0.60, 0.73]
-    Group: [0.52, 0.49]
-    Item: [0.46, 0.46]
-    Row: [0.38, 0.82]
+    AntdProvider +1 tied: [0.82, 0.58]
+    Typography.Text: [0.60, 0.77]
+    Group: [0.52, 0.56]
+    Item: [0.46, 0.55]
+    Row: [0.38, 0.89]
     Menu.Group +3 tied: [0.11, 0.90]
-    IdProvider +2 tied: [0.10, 0.44]
-    MainTreeProvider: [0.08, 0.71]
+    IdProvider +2 tied: [0.10, 0.34]
+    MainTreeProvider: [0.08, 0.72]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

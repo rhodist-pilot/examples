@@ -6,22 +6,22 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 77.36
+score: 76.02
 dimensions:
   accessibility: 0.9062
   api-design: 0.7554
-  code-quality: 0.7
+  code-quality: 0.6
   composition: 0.7
   dependencies: 1
   documentation: 0.2857
   i18n: 1
-  performance: 0.274
+  performance: 0.1667
   resilience: 0.5
   security: 0.8261
   testing: 0.9231
   token-compliance: 1
   versioning: 1
-findings: 21
+findings: 18
 failing:
   - changelog
   - component-description
@@ -30,13 +30,10 @@ failing:
   - few-runtime-dependencies
   - focus-management
   - import-hygiene
-  - light-dependencies
   - loading-state-handling
   - no-raw-markup
   - semantic-elements
   - simple-functions
-  - small-bundle
-  - small-compressed-bundle
   - small-files
   - ssr-compatibility
   - state-coverage
@@ -52,13 +49,13 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/otp-input/otp-input.ts:WaOtpInput
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 649725622cde
 ---
 
 # WaTimeInput
 
-[← all components](../../README.md) · 77.4 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 76.0 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -68,7 +65,7 @@ fingerprint: 649725622cde
 radar-beta
   title WaTimeInput
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaTimeInput"]{0.906, 1.000, 0.755, 0.286, 0.923, 0.274, 0.700, 1.000, 1.000, 0.500, 0.700, 1.000, 0.826}
+  curve c["WaTimeInput"]{0.906, 1.000, 0.755, 0.286, 0.923, 0.167, 0.600, 1.000, 1.000, 0.500, 0.700, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -81,9 +78,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 76% |
 | Documentation | 0.10 | 70% | 1 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 92% |
-| Performance | 0.05 | 60% | 0 of 5 | 27%, below threshold |
-| Code Quality | 0.08 | 70% | 4 of 7 | 70% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 3 of 6 | 60%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 70% |
@@ -101,7 +98,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 122650 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 925 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -111,16 +107,23 @@ radar-beta
 | Focus management | Accessibility | 33% | A component that shows and hides content moves focus into it when it opens, keeps focus inside while it is open, and returns focus when it closes. | Move focus into the overlay when it opens, contain focus while it is open, and return focus to the triggering element when it closes. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Complexity | Code Quality | 40% | No function in the component is too complex to follow. | The most complex function scores 22 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Compressed bundle size | Performance | 44% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 21659 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Dependency weight | Performance | 56% | The component delivers little code from outside its own repository. | The component delivers 77.6 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Semantic elements | Accessibility | 60% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 122650 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 44% | Gzipped bundle is 21659 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+| Dependency weight | Performance | 56% | The component delivers 77.6 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -171,14 +174,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaTimeInput: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaSelect: [0.82, 0.35]
+    WaSelect: [0.82, 0.36]
     WaKnownDate: [0.68, 0.90]
-    WaInput: [0.37, 0.66]
-    WaNumberInput: [0.24, 0.68]
-    WaOtpInput: [0.16, 0.66]
-    WaTextarea: [0.13, 0.57]
-    WaTagInput: [0.09, 0.67]
-    WaCheckbox: [0.08, 0.52]
+    WaInput: [0.37, 0.78]
+    WaNumberInput: [0.24, 0.82]
+    WaOtpInput: [0.16, 0.55]
+    WaTextarea: [0.13, 0.46]
+    WaTagInput: [0.09, 0.77]
+    WaCheckbox: [0.08, 0.59]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

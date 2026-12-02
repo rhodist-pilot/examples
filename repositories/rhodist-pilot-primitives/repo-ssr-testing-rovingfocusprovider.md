@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 44.55
+score: 43.56
 dimensions:
   accessibility: null
   api-design: 0.6
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 1
   documentation: 0
   i18n: 1
-  performance: 0.974
+  performance: 0.8571
   resilience: 0
   security: 1
   testing: 0
@@ -48,13 +48,13 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/toggles/RadioButtonExamples.kt:RadioButtonCardWithoutToggleExample
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: dcb1f8e80810
 ---
 
 # RovingFocusProvider
 
-[← all components](../../README.md) · 44.5 · react · rhodist-pilot/primitives
+[← all components](../../README.md) · 43.6 · react · rhodist-pilot/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +64,7 @@ fingerprint: dcb1f8e80810
 radar-beta
   title RovingFocusProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["RovingFocusProvider"]{0.178, 0.600, 0.000, 0.000, 0.974, 0.947, 1.000, 1.000, 0.000, 0.375, 1.000}
+  curve c["RovingFocusProvider"]{0.178, 0.600, 0.000, 0.000, 0.857, 0.917, 1.000, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 4 of 4 | 97% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 86% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -114,7 +114,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -141,7 +140,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Page](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md) | 45.1 |
+| [Page](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md) | 44.5 |
 
 ## How it compares
 
@@ -152,13 +151,13 @@ quadrantChart
     y-axis Low quality --> High quality
     RovingFocusProvider: [0.93, 0.50] radius: 8, color: #1a7f37
     ButtonGroup: [0.82, 0.48]
-    ShapeSample: [0.69, 0.64]
+    ShapeSample: [0.69, 0.67]
     RatingDisplayStar: [0.57, 0.90]
-    AllComponentsShowcase: [0.57, 0.43]
-    RadioButtonCardWithoutToggleExample: [0.47, 0.58]
+    AllComponentsShowcase: [0.57, 0.44]
+    RadioButtonCardWithoutToggleExample: [0.47, 0.59]
     Page · repo/ssr-testing: [0.37, 0.52]
-    SingleExampleShowcase: [0.26, 0.46]
-    RawPurePanel: [0.08, 0.80]
+    SingleExampleShowcase: [0.26, 0.47]
+    RawPurePanel: [0.08, 0.84]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 60.53
+score: 60.61
 dimensions:
   accessibility: null
   api-design: 0.5
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.9546
+  performance: 1
   resilience: null
   security: 1
   testing: 0
@@ -42,13 +42,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-transition.svelte:TooltipDemoTransition
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 3c8d6c634585
 ---
 
 # ToggleGroupDemo
 
-[← all components](../../README.md) · 60.5 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 60.6 · svelte · huntabyte/bits-ui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 3c8d6c634585
 radar-beta
   title ToggleGroupDemo
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["ToggleGroupDemo"]{1.000, 0.500, 0.000, 0.000, 0.955, 0.938, 1.000, 0.375, 1.000}
+  curve c["ToggleGroupDemo"]{1.000, 0.500, 0.000, 0.000, 1.000, 0.917, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 · 2 could not be checked | 95% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -98,12 +98,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-
 ## What it renders
 
 7 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -122,9 +116,9 @@ ToggleGroup.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TextB](../haruaki07-phosphor-svelte/t/phosphor-svelte-textb.md) | `phosphor-svelte/lib/TextB` | 58.8 |
-| [TextItalic](../haruaki07-phosphor-svelte/t/phosphor-svelte-textitalic.md) | `phosphor-svelte/lib/TextItalic` | 58.8 |
-| [TextStrikethrough](../haruaki07-phosphor-svelte/t/phosphor-svelte-textstrikethrough.md) | `phosphor-svelte/lib/TextStrikethrough` | 58.8 |
+| [TextB](../haruaki07-phosphor-svelte/t/phosphor-svelte-textb.md) | `phosphor-svelte/lib/TextB` | 57.5 |
+| [TextItalic](../haruaki07-phosphor-svelte/t/phosphor-svelte-textitalic.md) | `phosphor-svelte/lib/TextItalic` | 57.5 |
+| [TextStrikethrough](../haruaki07-phosphor-svelte/t/phosphor-svelte-textstrikethrough.md) | `phosphor-svelte/lib/TextStrikethrough` | 57.5 |
 | ToggleGroup.Item | `bits-ui` | _not audited_ |
 | ToggleGroup.Root | `bits-ui` | _not audited_ |
 
@@ -138,10 +132,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ToggleGroupDemo: [0.93, 0.50] radius: 8, color: #1a7f37
-    DropdownMenuDemoTransition: [0.82, 0.48]
+    DropdownMenuDemoTransition: [0.82, 0.50]
     DialogOpenOnMountTest +1 tied: [0.61, 0.65]
     HomeToolbar: [0.59, 0.50]
-    TooltipDemoTransition: [0.57, 0.51]
+    TooltipDemoTransition: [0.57, 0.50]
     DropdownMenuInitiallyOpenTest: [0.27, 0.90]
     TooltipPopoverTest: [0.17, 0.90]
     ContextMenuNestedTest: [0.17, 0.90]

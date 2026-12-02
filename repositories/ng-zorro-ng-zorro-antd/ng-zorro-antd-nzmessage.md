@@ -6,22 +6,22 @@ origin: written
 owner: "@simplejason"
 ownerSource: codeowners
 version: 22.2.1
-score: 74.24
+score: 72.99
 dimensions:
   accessibility: null
   api-design: 1
-  code-quality: 0.9375
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.7641
+  performance: 0.5952
   resilience: 1
   security: 1
   testing: 0.3385
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 13
 failing:
   - accessibility-tests
   - changelog
@@ -31,7 +31,6 @@ failing:
   - import-hygiene
   - input-documentation
   - interaction-tests
-  - small-bundle
   - state-coverage
   - tree-shakability
   - usage-examples
@@ -45,13 +44,13 @@ similar:
   - tusen-ai/naive-ui#src/log/src/LogLoader.tsx:LogLoader
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 6835b5e90299
 ---
 
 # NzMessage
 
-[← all components](../../README.md) · 74.2 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 73.0 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@simplejason](https://github.com/simplejason) · from CODEOWNERS
 
@@ -61,7 +60,7 @@ fingerprint: 6835b5e90299
 radar-beta
   title NzMessage
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["NzMessage"]{1.000, 1.000, 0.000, 0.339, 0.764, 0.938, 1.000, 1.000, 0.750, 1.000, 1.000}
+  curve c["NzMessage"]{1.000, 1.000, 0.000, 0.339, 0.595, 0.917, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 5 | 34%, below threshold |
-| Performance | 0.05 | 60% | 3 of 5 | 76% |
-| Code Quality | 0.08 | 70% | 6 of 7 | 94% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -102,13 +101,19 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Bundle size | Performance | 55% | The component's built code stays within the organization's budget for its category. | Raw bundle is 58633 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 55% | Raw bundle is 58633 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -149,12 +154,12 @@ quadrantChart
     NzMessage: [0.93, 0.50] radius: 8, color: #1a7f37
     NzNotification: [0.82, 0.37]
     NzModalTitle: [0.35, 0.62]
-    Switch: [0.33, 0.27]
-    NzStatistic: [0.32, 0.42]
-    LogLoader: [0.30, 0.20]
+    Switch: [0.33, 0.17]
+    NzStatistic: [0.32, 0.41]
+    LogLoader: [0.30, 0.16]
     Message: [0.15, 0.10]
-    NzTooltip: [0.13, 0.49]
-    ContextMenuTrigger: [0.08, 0.44]
+    NzTooltip: [0.13, 0.54]
+    ContextMenuTrigger: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

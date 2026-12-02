@@ -6,11 +6,11 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.7.22
-score: 79.92
+score: 78.82
 dimensions:
   accessibility: null
   api-design: 0.9375
-  code-quality: 0.8154
+  code-quality: 0.7078
   composition: 0.625
   dependencies: 1
   documentation: 0.0714
@@ -41,13 +41,13 @@ similar:
   - ant-design/ant-design#components/slider/SliderTooltip.tsx:SliderTooltip
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 76d0b7dbb303
 ---
 
 # TabGroup
 
-[← all components](../../README.md) · 79.9 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 78.8 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 76d0b7dbb303
 radar-beta
   title TabGroup
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["TabGroup"]{1.000, 0.938, 0.071, 0.800, 1.000, 0.815, 1.000, 1.000, 0.625, 1.000}
+  curve c["TabGroup"]{1.000, 0.938, 0.071, 0.800, 1.000, 0.708, 1.000, 1.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 6 of 7 | 94% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 5 of 5 | 100% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 82% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 71% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -126,9 +125,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TabsInDialog](playground-vue-tabsindialog.md) | 62.7 |
-| [Tabs](playground-vue-tabs.md) | 65.4 |
-| [SimpleTabs](playground-vue-simpletabs.md) | 66.3 |
+| [TabsInDialog](playground-vue-tabsindialog.md) | 58.5 |
+| [Tabs](playground-vue-tabs.md) | 61.6 |
+| [SimpleTabs](playground-vue-simpletabs.md) | 62.2 |
 
 ## How it compares
 
@@ -138,14 +137,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TabGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    PopoverPanel: [0.82, 0.43]
-    PopoverButton: [0.79, 0.43]
-    TabPanel: [0.48, 0.60]
-    PopoverGroup: [0.42, 0.43]
-    SliderTooltip: [0.33, 0.34]
-    PopoverOverlay: [0.26, 0.53]
+    PopoverPanel: [0.82, 0.47]
+    PopoverButton: [0.79, 0.47]
+    TabPanel: [0.48, 0.62]
+    PopoverGroup: [0.42, 0.47]
+    SliderTooltip: [0.33, 0.37]
+    PopoverOverlay: [0.26, 0.56]
     Skeleton: [0.11, 0.10]
-    DialogPanel: [0.08, 0.51]
+    DialogPanel: [0.08, 0.57]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

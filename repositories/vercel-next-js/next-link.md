@@ -6,7 +6,7 @@ origin: installed
 owner: null
 ownerSource: null
 version: 16.2.11
-score: 67.74
+score: 66.34
 dimensions:
   accessibility: 1
   api-design: 0.5833
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0
   i18n: 1
-  performance: 0.7234
+  performance: 0.4524
   resilience: 0.8205
   security: 1
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 16
+findings: 15
 failing:
   - changelog
   - component-description
@@ -32,7 +32,6 @@ failing:
   - input-documentation
   - required-input-defaults
   - simple-functions
-  - small-bundle
   - state-coverage
   - test-existence
   - tree-shakability
@@ -47,13 +46,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/dialog/DialogCloseButton.tsx:Dialog.CloseButton
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 9646c72a9485
 ---
 
 # Link
 
-[← all components](../../README.md) · 67.7 · react · vercel/next.js
+[← all components](../../README.md) · 66.3 · react · vercel/next.js
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +62,7 @@ fingerprint: 9646c72a9485
 radar-beta
   title Link
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Link"]{1.000, 1.000, 0.583, 0.000, 0.000, 0.723, 0.644, 1.000, 1.000, 0.821, 1.000, 1.000}
+  curve c["Link"]{1.000, 1.000, 0.583, 0.000, 0.000, 0.452, 0.644, 1.000, 1.000, 0.821, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 58%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 5 | 72% |
-| Code Quality | 0.08 | 70% | 4 of 6 · 2 could not be checked | 64%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 2 | 45%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 82% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -105,17 +104,22 @@ radar-beta
 | Missing required inputs | Resilience & Error Handling | 46% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'href', 'passHref', 'shallow', 'locale', 'onMouseEnter', 'onTouchStart', 'transitionTypes', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Input count | API Design | 50% | The component takes few enough inputs to be understood at a glance. | The component takes 15 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Bundle size | Performance | 53% | The component's built code stays within the organization's budget for its category. | Raw bundle is 59500 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 53% | Raw bundle is 59500 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the code its authors wrote.** The only code available is what a build produced, not the code its authors wrote, which is usual for an installed package. The checks on how code is written are left out, because nobody chose the code a build generates and nobody can fix it there. Left out: Lint violations (Code Quality), Framework practices (Code Quality).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -139,14 +143,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Link: [0.93, 0.50] radius: 8, color: #1a7f37
-    Icon: [0.82, 0.42]
-    RemoveScroll: [0.79, 0.62]
-    Link2: [0.52, 0.10]
-    Flex: [0.51, 0.66]
-    Dialog.CloseButton +1 tied: [0.41, 0.89]
-    Dropdown.Popover: [0.19, 0.79]
+    Icon: [0.82, 0.46]
+    RemoveScroll: [0.79, 0.66]
+    Link2: [0.52, 0.17]
+    Flex: [0.51, 0.72]
+    Dialog.CloseButton +1 tied: [0.41, 0.90]
+    Dropdown.Popover: [0.19, 0.84]
     Filler: [0.14, 0.33]
-    CircularMeter.Label: [0.08, 0.71]
+    CircularMeter.Label: [0.08, 0.67]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -202,7 +206,7 @@ This page describes version 16.2.11 (installed). The organization also uses thes
 
 | Version | Where | Score |
 | :--- | :--- | ---: |
-| 16.2.2 | installed from vercel/next.js | 67.7 |
+| 16.2.2 | installed from vercel/next.js | 66.3 |
 
 ## Where these numbers came from
 

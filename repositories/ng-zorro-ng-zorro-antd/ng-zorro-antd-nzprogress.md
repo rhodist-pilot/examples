@@ -6,22 +6,22 @@ origin: written
 owner: "@simplejason"
 ownerSource: codeowners
 version: 22.2.1
-score: 63.98
+score: 63.87
 dimensions:
   accessibility: null
   api-design: 0.82
-  code-quality: 0.7873
+  code-quality: 0.7164
   composition: 0.75
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.5014
+  performance: 0.5952
   resilience: 0.3215
   security: 1
   testing: 0.4
   token-compliance: 1
   versioning: 1
-findings: 20
+findings: 18
 failing:
   - accessibility-tests
   - changelog
@@ -36,8 +36,6 @@ failing:
   - input-documentation
   - pluralization
   - simple-functions
-  - small-bundle
-  - small-compressed-bundle
   - state-coverage
   - tree-shakability
   - usage-examples
@@ -51,13 +49,13 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/spin/spin.component.ts:NzSpin
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 21049c560544
 ---
 
 # NzProgress
 
-[← all components](../../README.md) · 64.0 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 63.9 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@simplejason](https://github.com/simplejason) · from CODEOWNERS
 
@@ -67,7 +65,7 @@ fingerprint: 21049c560544
 radar-beta
   title NzProgress
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["NzProgress"]{1.000, 0.820, 0.000, 0.400, 0.501, 0.787, 1.000, 0.000, 0.322, 0.750, 1.000, 1.000}
+  curve c["NzProgress"]{1.000, 0.820, 0.000, 0.400, 0.595, 0.716, 1.000, 0.000, 0.322, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -80,9 +78,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 82% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
-| Performance | 0.05 | 60% | 2 of 5 | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 7 | 79% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
+| Code Quality | 0.08 | 70% | 4 of 6 | 72% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 32%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -104,7 +102,6 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzShowInfo, nzWidth, nzStrokeColor, nzSize, nzFormat, nzSuccessPercent, nzPercent, nzStrokeWidth, nzGapDegree, nzStatus, nzType, nzGapPosition, nzStrokeLinecap, nzSteps. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 51562 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -112,15 +109,22 @@ radar-beta
 | Complexity | Code Quality | 25% | No function in the component is too complex to follow. | The most complex function scores 25 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 6 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Compressed bundle size | Performance | 56% | The component's built code, compressed as it is sent, stays within the organization's budget for its category. | Gzipped bundle is 9650 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Input count | API Design | 60% | The component takes few enough inputs to be understood at a glance. | The component takes 14 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Input defaults | API Design | 64% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 51562 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Compressed bundle size | Performance | 56% | Gzipped bundle is 9650 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -170,13 +174,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzProgress: [0.93, 0.50] radius: 8, color: #1a7f37
     ScrollingList: [0.82, 0.90]
-    NzDivider: [0.67, 0.69]
+    NzDivider: [0.67, 0.68]
     NzStatistic: [0.56, 0.63]
-    NzCronExpression: [0.48, 0.55]
-    NzSpin: [0.47, 0.69]
+    NzCronExpression: [0.48, 0.61]
+    NzSpin: [0.47, 0.70]
     NzAutocomplete: [0.08, 0.70]
-    NzFloatButtonContent: [0.08, 0.71]
-    NzSiderTrigger: [0.08, 0.70]
+    NzFloatButtonContent: [0.08, 0.77]
+    NzSiderTrigger: [0.08, 0.73]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

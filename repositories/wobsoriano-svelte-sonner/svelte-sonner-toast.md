@@ -6,11 +6,11 @@ origin: installed
 owner: sorianorobertc@gmail.com
 ownerSource: manifest
 version: 1.2.3
-score: 59.82
+score: 59.66
 dimensions:
   accessibility: 1
   api-design: 0.1218
-  code-quality: 0.6438
+  code-quality: 0.625
   composition: 0.625
   dependencies: 1
   documentation: 0.4375
@@ -48,13 +48,13 @@ similar:
   - sveltejs/kit#tests/src/tests/dropdown-menu/dropdown-menu-test.svelte:DropdownMenuTest
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 9a27841d1311
 ---
 
 # Toast
 
-[← all components](../../README.md) · 59.8 · svelte · wobsoriano/svelte-sonner
+[← all components](../../README.md) · 59.7 · svelte · wobsoriano/svelte-sonner
 
 **Author:** <sorianorobertc@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -64,7 +64,7 @@ fingerprint: 9a27841d1311
 radar-beta
   title Toast
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Toast"]{1.000, 1.000, 0.122, 0.438, 0.000, 1.000, 0.644, 1.000, 0.000, 0.231, 0.625, 1.000}
+  curve c["Toast"]{1.000, 1.000, 0.122, 0.438, 0.000, 1.000, 0.625, 1.000, 0.000, 0.231, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 0 of 5 | 12%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 7 | 44%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 3 · 2 could not be checked | 100% |
-| Code Quality | 0.08 | 70% | 4 of 7 | 64%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Code Quality | 0.08 | 70% | 3 of 6 | 63%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 23%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -123,7 +123,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
@@ -166,7 +165,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Toaster](svelte-sonner-toaster.md) | 52.9 |
+| [Toaster](svelte-sonner-toaster.md) | 52.4 |
 
 ## How it compares
 
@@ -176,14 +175,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Toast: [0.93, 0.50] radius: 8, color: #1a7f37
-    PopoverTrigger: [0.82, 0.71]
+    PopoverTrigger: [0.82, 0.72]
     ContextMenuForceMountTest +1 tied: [0.40, 0.90]
-    MenuTrigger: [0.34, 0.68]
+    MenuTrigger: [0.34, 0.69]
     DropdownMenuTest: [0.19, 0.88]
     ContextMenuTest: [0.18, 0.88]
     NavigationMenuTest: [0.11, 0.79]
-    MenubarTrigger +1 tied: [0.11, 0.66]
-    NavigationMenuTrigger: [0.08, 0.68]
+    MenubarTrigger +1 tied: [0.11, 0.67]
+    NavigationMenuTrigger: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

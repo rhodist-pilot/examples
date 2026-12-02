@@ -6,22 +6,22 @@ origin: installed
 owner: null
 ownerSource: null
 version: 2.10.0
-score: 64.69
+score: 63.31
 dimensions:
   accessibility: 0.8636
   api-design: 1
-  code-quality: 0.6082
+  code-quality: 0.5389
   composition: 0
   dependencies: 1
   documentation: 0.2
   i18n: 1
-  performance: 0.644
+  performance: 0.5
   resilience: null
   security: 0.8696
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 19
+findings: 16
 failing:
   - changelog
   - component-description
@@ -30,12 +30,9 @@ failing:
   - few-runtime-dependencies
   - form-integration
   - import-hygiene
-  - light-dependencies
-  - lint-compliance
   - no-direct-markup
   - semantic-elements
   - simple-functions
-  - small-bundle
   - small-files
   - ssr-compatibility
   - style-overrides
@@ -50,13 +47,13 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/command-palette.tsx:Home
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 72fae536dfcb
 ---
 
 # SlotTextArea
 
-[← all components](../../README.md) · 64.7 · react · ant-design/x
+[← all components](../../README.md) · 63.3 · react · ant-design/x
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -66,7 +63,7 @@ fingerprint: 72fae536dfcb
 radar-beta
   title SlotTextArea
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["SlotTextArea"]{0.864, 1.000, 1.000, 0.200, 0.000, 0.644, 0.608, 1.000, 1.000, 0.000, 0.870}
+  curve c["SlotTextArea"]{0.864, 1.000, 1.000, 0.200, 0.000, 0.500, 0.539, 1.000, 1.000, 0.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -79,9 +76,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 1 of 5 | 20%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 5 | 64% |
-| Code Quality | 0.08 | 70% | 4 of 8 | 61%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 3 of 6 | 54%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 0 of 4 | 0%, below threshold |
@@ -109,10 +106,17 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | File size | Code Quality | 23% | The component is small enough to read in one sitting. | The component is 760 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-| Dependency weight | Performance | 45% | The component delivers little code from outside its own repository. | The component delivers 121.6 KB of code from outside its repository, most of it from @ant-design/cssinjs, stylis, @ant-design/fast-color. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-| Bundle size | Performance | 49% | The component's built code stays within the organization's budget for its category. | Raw bundle is 62073 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Lint violations | Code Quality | 55% | The component's code meets the organization's lint rules. | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 45% | The component delivers 121.6 KB of code from outside its repository, most of it from @ant-design/cssinjs, stylis, @ant-design/fast-color. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Bundle size | Performance | 49% | Raw bundle is 62073 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
 
@@ -130,7 +134,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -153,7 +156,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Sender](ant-design-x-sender.md) | 59.4 |
+| [Sender](ant-design-x-sender.md) | 59.3 |
 
 ## How it compares
 
@@ -163,14 +166,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SlotTextArea: [0.93, 0.50] radius: 8, color: #1a7f37
-    Home · playground-react: [0.82, 0.33]
-    SingleContent: [0.71, 0.25]
-    DismissableLayerBranch: [0.29, 0.74]
+    Home · playground-react: [0.82, 0.28]
+    SingleContent: [0.71, 0.28]
+    DismissableLayerBranch: [0.29, 0.70]
     Home · playground-react +1 tied: [0.24, 0.10]
-    DatePicker: [0.12, 0.45]
-    ExtraContent: [0.10, 0.40]
-    Overlay: [0.09, 0.41]
-    CheckboxDemo +1 tied: [0.08, 0.30]
+    DatePicker: [0.12, 0.50]
+    ExtraContent: [0.10, 0.39]
+    Overlay: [0.09, 0.43]
+    CheckboxDemo +1 tied: [0.08, 0.36]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

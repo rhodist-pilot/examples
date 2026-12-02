@@ -6,9 +6,9 @@ origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
 version: null
-score: 82.54
+score: 83.08
 dimensions:
-  accessibility: 0.8
+  accessibility: 0.8333
   api-design: 0.8333
   code-quality: 0.8333
   composition: 1
@@ -38,14 +38,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/icons/IconButton.kt:FilledTonalIconButton
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/icons/IconButton.kt:OutlinedIconButton
 contract: 0.1.0
-ir: 0.25.0
-rhodist: source-815389b57d6c
-fingerprint: 31a16aa016b1
+ir: 0.27.0
+rhodist: source-10e23495b988
+fingerprint: 4390edab7373
 ---
 
 # SparkChip
 
-[← all components](../../README.md) · 82.5 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 83.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -55,7 +55,7 @@ fingerprint: 31a16aa016b1
 radar-beta
   title SparkChip
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SparkChip"]{0.800, 0.636, 0.833, 0.875, 0.892, 0.333, 0.833, 1.000, 1.000, 1.000, 1.000}
+  curve c["SparkChip"]{0.833, 0.636, 0.833, 0.875, 0.892, 0.333, 0.833, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -63,13 +63,13 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 4 of 5 · 1 could not be checked | 80% |
+| Accessibility | 0.15 | 80% | 5 of 6 | 83% |
 | Design Token Compliance | 0.12 | 60% | 4 of 5 | 64% |
 | API Design | 0.10 | 70% | 3 of 5 | 83% |
 | Documentation | 0.10 | 70% | 6 of 7 | 88% |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 · 3 could not be checked | 33%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 · 2 could not be checked | 83% |
+| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 83% |
 | Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
@@ -96,12 +96,8 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Lint against the contract's rules.** Rhodist checks every component against the lint rules in the contract, never a repository's own lint setup. That did not happen here: the contract lists no lint rules, the linter could not run, or the component is in Swift or Kotlin, which Rhodist does not lint yet. Left out: Lint violations (Code Quality), Framework practices (Code Quality).
-- **Build the component.** Size is measured by building the component, and that did not happen: the build failed, or Rhodist does not measure builds on this component's platform yet. Left out: Bundle size (Performance), Compressed bundle size (Performance).
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -134,13 +130,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SparkChip: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkChipSelectable: [0.82, 0.49]
-    IconButton · spark: [0.68, 0.22]
-    FilledIconButton +1 tied: [0.43, 0.61]
-    OutlinedIconButton: [0.41, 0.64]
+    IconButton · spark: [0.68, 0.21]
+    FilledIconButton +1 tied: [0.43, 0.59]
+    OutlinedIconButton: [0.41, 0.62]
     SegmentWrapper: [0.37, 0.10]
-    IconButton · spark: [0.24, 0.61]
-    ExtendedFloatingActionButton: [0.17, 0.38]
-    SparkButtonPrimary +1 tied: [0.08, 0.76]
+    IconButton · spark: [0.24, 0.59]
+    ExtendedFloatingActionButton: [0.17, 0.37]
+    SparkButtonPrimary +1 tied: [0.08, 0.73]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +190,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/chips/Chip.kt`
 - Read on 2026-12-02
-- Fingerprint `31a16aa016b1`
+- Fingerprint `4390edab7373`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

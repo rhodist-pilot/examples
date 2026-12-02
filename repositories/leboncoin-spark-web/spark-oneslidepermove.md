@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 65.7
+score: 64.85
 dimensions:
   accessibility: 1
   api-design: 0.5
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.375
   dependencies: 0.2972
   documentation: 0.1
   i18n: 0
-  performance: 0.5353
+  performance: 0.4286
   resilience: null
   security: 1
   testing: 0.7692
   token-compliance: 1
   versioning: null
-findings: 14
+findings: 13
 failing:
   - component-description
   - composed-content
@@ -30,7 +30,6 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - license-compatibility
-  - small-bundle
   - state-coverage
   - style-overrides
   - translatable-text
@@ -45,13 +44,13 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-controlled-trigger-id.svelte:TooltipDemoControlledTriggerId
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 31e9668f6d4f
 ---
 
 # OneSlidePerMove
 
-[← all components](../../README.md) · 65.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 64.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +60,7 @@ fingerprint: 31e9668f6d4f
 radar-beta
   title OneSlidePerMove
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["OneSlidePerMove"]{1.000, 1.000, 0.500, 0.100, 0.769, 0.535, 0.947, 0.297, 0.000, 0.375, 1.000}
+  curve c["OneSlidePerMove"]{1.000, 1.000, 0.500, 0.100, 0.769, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
-| Performance | 0.05 | 60% | 2 of 4 | 54%, below threshold |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 2 could not be checked | 30%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -94,7 +93,6 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | License compatibility | Dependencies | 0% | Every dependency carries a license the organization allows. | Replace the dependencies carrying disallowed licenses: @gsap/react (SEE LICENSE AT https://gsap.com/standard-license), gsap (Standard 'no charge' license: https://gsap.com/standard-license.). |
-| Bundle size | Performance | 0% | The component's built code stays within the organization's budget for its category. | Raw bundle is 96735 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 5 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
@@ -104,11 +102,18 @@ radar-beta
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Bundle size | Performance | 0% | Raw bundle is 96735 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -148,13 +153,13 @@ Carousel
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Carousel | `@spark-ui/components/carousel` | _not audited_ |
-| [Carousel.Controls](spark-ui-components-carousel-controls.md) | `@spark-ui/components/carousel` | 83.0 |
-| [Carousel.NextButton](spark-ui-components-carousel-nextbutton.md) | `@spark-ui/components/carousel` | 70.7 |
-| [Carousel.PagePicker](spark-ui-components-carousel-pagepicker.md) | `@spark-ui/components/carousel` | 72.0 |
-| [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) | `@spark-ui/components/carousel` | 70.7 |
-| [Carousel.Slide](spark-ui-components-carousel-slide.md) | `@spark-ui/components/carousel` | 82.0 |
-| [Carousel.Slides](spark-ui-components-carousel-slides.md) | `@spark-ui/components/carousel` | 81.4 |
-| [Carousel.Viewport](spark-ui-components-carousel-viewport.md) | `@spark-ui/components/carousel` | 81.8 |
+| [Carousel.Controls](spark-ui-components-carousel-controls.md) | `@spark-ui/components/carousel` | 79.6 |
+| [Carousel.NextButton](spark-ui-components-carousel-nextbutton.md) | `@spark-ui/components/carousel` | 69.2 |
+| [Carousel.PagePicker](spark-ui-components-carousel-pagepicker.md) | `@spark-ui/components/carousel` | 68.9 |
+| [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) | `@spark-ui/components/carousel` | 69.2 |
+| [Carousel.Slide](spark-ui-components-carousel-slide.md) | `@spark-ui/components/carousel` | 79.2 |
+| [Carousel.Slides](spark-ui-components-carousel-slides.md) | `@spark-ui/components/carousel` | 78.3 |
+| [Carousel.Viewport](spark-ui-components-carousel-viewport.md) | `@spark-ui/components/carousel` | 78.3 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -174,13 +179,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     OneSlidePerMove +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Page · repo/ssr-testing: [0.82, 0.42]
+    Page · repo/ssr-testing: [0.82, 0.43]
     DialogShadowRootTest: [0.62, 0.79]
-    App · playground-react: [0.44, 0.30]
-    TooltipDemoControlledTriggerId: [0.29, 0.41]
+    App · playground-react: [0.44, 0.24]
+    TooltipDemoControlledTriggerId: [0.29, 0.43]
     TooltipTriggerDetachTest: [0.27, 0.71]
-    DialogForm +1 tied: [0.25, 0.42]
-    DropdownWithinDialog: [0.21, 0.43]
+    DialogForm +1 tied: [0.25, 0.40]
+    DropdownWithinDialog: [0.21, 0.41]
     A11yAlertDialog: [0.08, 0.10]
 ```
 

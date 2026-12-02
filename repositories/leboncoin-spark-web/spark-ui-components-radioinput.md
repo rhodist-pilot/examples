@@ -6,16 +6,16 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.08
+score: 75.83
 dimensions:
   accessibility: null
   api-design: 0.8571
-  code-quality: 0.9474
+  code-quality: 0.9167
   composition: 0.75
   dependencies: 0.6354
   documentation: 0.7625
   i18n: null
-  performance: 0.6565
+  performance: 0.1667
   resilience: 0
   security: 1
   testing: 0.74
@@ -42,13 +42,13 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogAction.tsx:AlertDialog.Action
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: c24a114da772
 ---
 
 # RadioInput
 
-[← all components](../../README.md) · 79.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: c24a114da772
 radar-beta
   title RadioInput
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["RadioInput"]{1.000, 0.857, 0.762, 0.740, 0.656, 0.947, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["RadioInput"]{1.000, 0.857, 0.762, 0.740, 0.167, 0.917, 0.635, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 86% |
 | Documentation | 0.10 | 70% | 6 of 7 | 76% |
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
-| Performance | 0.05 | 60% | 2 of 4 · 1 could not be checked | 66% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 2 could not be checked | 64%, below threshold |
+| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -102,8 +102,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read the installed dependencies.** The dependencies were not installed where Rhodist could read them, or the platform compiles them into the app, which Rhodist does not build. Rhodist installs each repository's dependencies from its lockfile, and a repository whose install fails is still checked on its own code. Left out: Dependency weight (Performance).
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -119,7 +117,7 @@ RadixRadioGroup.RadioGroupItem
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [RadioIndicator](spark-ui-components-radioindicator.md) | `./RadioIndicator` | 78.9 |
+| [RadioIndicator](spark-ui-components-radioindicator.md) | `./RadioIndicator` | 75.7 |
 | RadixRadioGroup.RadioGroupItem | `radix-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -136,7 +134,7 @@ quadrantChart
     RadioIndicator: [0.39, 0.49]
     Accordion.Item +12 tied: [0.31, 0.73]
     Menu.CheckboxItem +1 tied: [0.27, 0.90]
-    Breadcrumb.Link: [0.27, 0.44]
+    Breadcrumb.Link: [0.27, 0.43]
     ToggleGroup.Toggle: [0.19, 0.90]
     Accordion.ItemTrigger: [0.16, 0.66]
     Menu.SubmenuTrigger: [0.08, 0.76]

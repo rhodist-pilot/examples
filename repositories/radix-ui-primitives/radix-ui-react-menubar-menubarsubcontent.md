@@ -6,22 +6,22 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.2.1
-score: 71.1
+score: 69.71
 dimensions:
   accessibility: null
   api-design: 0.8
-  code-quality: 0.8502
+  code-quality: 0.8628
   composition: 0.75
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.7426
+  performance: 0.5
   resilience: 0
   security: 1
   testing: 0.7
   token-compliance: 1
   versioning: null
-findings: 13
+findings: 12
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - input-documentation
-  - light-dependencies
   - null-tolerance
   - small-files
   - state-coverage
@@ -44,13 +43,13 @@ similar:
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialogTitle
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 435627d8a366
 ---
 
 # MenubarSubContent
 
-[← all components](../../README.md) · 71.1 · react · radix-ui/primitives
+[← all components](../../README.md) · 69.7 · react · radix-ui/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +59,7 @@ fingerprint: 435627d8a366
 radar-beta
   title MenubarSubContent
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["MenubarSubContent"]{1.000, 0.800, 0.071, 0.700, 0.743, 0.850, 1.000, 0.000, 0.750, 1.000}
+  curve c["MenubarSubContent"]{1.000, 0.800, 0.071, 0.700, 0.500, 0.863, 1.000, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
-| Performance | 0.05 | 60% | 3 of 5 | 74% |
-| Code Quality | 0.08 | 70% | 7 of 8 | 85% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 86% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -99,8 +98,15 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Dependency weight | Performance | 43% | The component delivers little code from outside its own repository. | The component delivers 133.1 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, tslib. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | File size | Code Quality | 55% | The component is small enough to read in one sitting. | The component is 569 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Dependency weight | Performance | 43% | The component delivers 133.1 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, tslib. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## What the linter found
 
@@ -115,7 +121,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders

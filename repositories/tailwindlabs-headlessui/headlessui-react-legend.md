@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.2.10
-score: 69.15
+score: 68.55
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.1
   i18n: null
-  performance: 0.9468
+  performance: 0.8572
   resilience: null
   security: 1
   testing: 0
@@ -39,13 +39,13 @@ similar:
   - radix-ui/primitives#packages/react/roving-focus/src/roving-focus-group.tsx:RovingFocusGroup
 contract: 0.1.0
 ir: 0.25.0
-rhodist: source-815389b57d6c
+rhodist: source-10e23495b988
 fingerprint: 9d783afab52e
 ---
 
 # Legend
 
-[← all components](../../README.md) · 69.2 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 68.5 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -55,7 +55,7 @@ fingerprint: 9d783afab52e
 radar-beta
   title Legend
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["Legend"]{1.000, 1.000, 0.100, 0.000, 0.947, 1.000, 1.000, 0.375, 1.000}
+  curve c["Legend"]{1.000, 1.000, 0.100, 0.000, 0.857, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,9 +68,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 5 of 5 | 95% |
-| Code Quality | 0.08 | 70% | 8 of 8 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 86% |
+| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -96,7 +96,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Look up security advisories.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -123,13 +122,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Legend: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuSection: [0.82, 0.69]
-    ToggleGroupItem: [0.59, 0.62]
+    MenuSection: [0.82, 0.78]
+    ToggleGroupItem: [0.59, 0.59]
     CommonGroup: [0.39, 0.90]
-    PopoverGroup: [0.38, 0.61]
-    RovingFocusGroup: [0.23, 0.17]
-    SwitchGroup: [0.19, 0.64]
-    AlertDialogAction +33 tied: [0.08, 0.57]
+    PopoverGroup: [0.38, 0.70]
+    RovingFocusGroup: [0.23, 0.12]
+    SwitchGroup: [0.19, 0.68]
+    AlertDialogAction +33 tied: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
