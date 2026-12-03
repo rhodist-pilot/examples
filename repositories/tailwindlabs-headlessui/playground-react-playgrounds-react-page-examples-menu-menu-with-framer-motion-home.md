@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 47.24
+score: 43.95
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 0.75
   composition: 0.375
-  dependencies: 0.7417
+  dependencies: 0.3708
   documentation: 0
   i18n: 0
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 15
+findings: 16
 failing:
   - changelog
   - component-description
@@ -31,6 +31,7 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - no-debug-output
+  - no-known-vulnerabilities
   - small-dependency-tree
   - state-coverage
   - style-overrides
@@ -45,14 +46,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/full-page-examples/full-page-transition.tsx:Shell
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/multi-select.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2a72ecc1877c
+fingerprint: cd3c6c8617d9
 ---
 
 # Home
 
-[← all components](../../README.md) · 47.2 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 44.0 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +63,7 @@ fingerprint: 2a72ecc1877c
 radar-beta
   title Home
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["Home"]{1.000, 0.500, 0.000, 0.000, 0.000, 0.750, 0.742, 0.000, 0.375, 1.000}
+  curve c["Home"]{1.000, 0.500, 0.000, 0.000, 0.000, 0.750, 0.371, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -97,6 +98,7 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 15 runtime dependencies against a threshold of 3. |
 | Debug leftovers | Code Quality | 0% | The component ships no debugging output. | Remove the 1 debug artifact(s). They pollute the console, risk leaking information, and signal unfinished work. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.2 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.2 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.2 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 40 more. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -138,12 +140,12 @@ quadrantChart
     Home · playground-react: [0.93, 0.50] radius: 8, color: #1a7f37
     Home · playground-react: [0.82, 0.54]
     PurePanel: [0.79, 0.90]
-    Page · repo/ssr-testing: [0.72, 0.66]
+    Page · repo/ssr-testing: [0.72, 0.63]
     Shell: [0.68, 0.54]
     Home · playground-react +2 tied: [0.52, 0.55]
     RawPurePanel: [0.47, 0.87]
     Home · playground-react: [0.29, 0.54]
-    ToggleDemo: [0.08, 0.67]
+    ToggleDemo: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -196,6 +198,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/react/page-examples/menu/menu-with-framer-motion.tsx`
 - Read on 2026-12-02
-- Fingerprint `2a72ecc1877c`
+- Fingerprint `cd3c6c8617d9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -34,9 +34,9 @@ similar:
   - vercel/next.js#dist/esm/client/components/errors/graceful-degrade-boundary.js:GracefulDegradeBoundary
   - leboncoin/spark-web#e2e/components/scrolling-list/index.tsx:ScrollingListImplementation
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7de43d47e107
+fingerprint: 05c8251484e0
 ---
 
 # StarView
@@ -66,7 +66,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -123,14 +123,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     StarView: [0.93, 0.50] radius: 8, color: #1a7f37
-    App: [0.82, 0.16]
-    CarouselImplementation +3 tied: [0.53, 0.21]
-    TextareaGroup.LeadingIcon +2 tied: [0.47, 0.34]
+    App: [0.82, 0.13]
+    CarouselImplementation +3 tied: [0.53, 0.24]
+    TextareaGroup.LeadingIcon +2 tied: [0.47, 0.35]
     PageLoader +1 tied: [0.41, 0.10]
-    DumiDemo: [0.39, 0.15]
-    Page · repo/ssr-testing +1 tied: [0.34, 0.19]
-    ModeWatcherLite: [0.30, 0.27]
-    GradientColorBar: [0.08, 0.26]
+    DumiDemo: [0.39, 0.16]
+    Page · repo/ssr-testing +1 tied: [0.34, 0.15]
+    ModeWatcherLite: [0.30, 0.28]
+    GradientColorBar: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,6 +169,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Rating/Sources/Core/Deprecated/View/SwiftUI/StarView.swift`
 - Read on 2026-12-02
-- Fingerprint `7de43d47e107`
+- Fingerprint `05c8251484e0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

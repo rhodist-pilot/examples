@@ -43,9 +43,9 @@ similar:
   - ant-design/antd-token-previewer#es/ThemeEditor.js:ThemeEditor
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/data-attrs/data-attrs-value-content-mobile.svelte:DataAttrsValueContentMobile
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: d277b2a29b99
+fingerprint: a9689a5caf16
 ---
 
 # DocsPager
@@ -155,13 +155,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DocsPager: [0.93, 0.50] radius: 8, color: #1a7f37
-    TooltipDemoControlledTriggerId: [0.82, 0.52]
-    TooltipTriggerDetachTest: [0.47, 0.83]
-    DialogDemo: [0.33, 0.42]
+    TooltipDemoControlledTriggerId: [0.82, 0.51]
+    TooltipTriggerDetachTest: [0.47, 0.77]
+    DialogDemo: [0.33, 0.43]
     ThemeEditor: [0.23, 0.50]
-    DataAttrsValueContentMobile: [0.20, 0.45]
-    TooltipDemoTether: [0.16, 0.41]
-    DialogTooltipTest: [0.14, 0.74]
+    DataAttrsValueContentMobile: [0.20, 0.46]
+    TooltipDemoTether: [0.16, 0.42]
+    DialogTooltipTest: [0.14, 0.70]
     AppearExample: [0.08, 0.10]
 ```
 
@@ -219,6 +219,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/docs-pager.svelte`
 - Read on 2026-12-02
-- Fingerprint `d277b2a29b99`
+- Fingerprint `a9689a5caf16`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

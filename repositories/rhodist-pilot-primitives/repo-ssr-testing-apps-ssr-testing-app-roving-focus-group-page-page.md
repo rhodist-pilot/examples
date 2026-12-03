@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 44.51
+score: 40.71
 dimensions:
   accessibility: 0.5
   api-design: 0.5
   code-quality: 1
   composition: 0.375
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0
   i18n: 0
   performance: 0.8571
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 0.2743
   versioning: null
-findings: 14
+findings: 15
 failing:
   - changelog
   - component-description
@@ -29,6 +29,7 @@ failing:
   - edge-case-coverage
   - element-access
   - keyboard-operability
+  - no-known-vulnerabilities
   - spacing-tokens
   - state-coverage
   - style-overrides
@@ -44,14 +45,14 @@ similar:
   - leboncoin/spark-web#e2e/components/dropdown-within-dialog/index.tsx:DropdownWithinDialog
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combinations/tabs-in-dialog.tsx:App
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a616b1b6041e
+fingerprint: 4620dd5a35d0
 ---
 
 # Page
 
-[← all components](../../README.md) · 44.5 · react · rhodist-pilot/primitives
+[← all components](../../README.md) · 40.7 · react · rhodist-pilot/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +62,7 @@ fingerprint: a616b1b6041e
 radar-beta
   title Page
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["Page"]{0.500, 0.274, 0.500, 0.000, 0.000, 0.857, 1.000, 1.000, 0.000, 0.375, 1.000}
+  curve c["Page"]{0.500, 0.274, 0.500, 0.000, 0.000, 0.857, 1.000, 0.500, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -95,6 +96,7 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
 | Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
@@ -220,9 +222,9 @@ Fragment
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Button | `./roving-focus.client` | _not audited_ |
-| [ButtonGroup](repo-ssr-testing-buttongroup.md) | `./roving-focus.client` | 42.1 |
-| [RovingFocusProvider](repo-ssr-testing-rovingfocusprovider.md) | `./roving-focus.client` | 43.6 |
-| [RovingFocusToggle](repo-ssr-testing-rovingfocustoggle.md) | `./roving-focus.client` | 46.0 |
+| [ButtonGroup](repo-ssr-testing-buttongroup.md) | `./roving-focus.client` | 37.8 |
+| [RovingFocusProvider](repo-ssr-testing-rovingfocusprovider.md) | `./roving-focus.client` | 39.4 |
+| [RovingFocusToggle](repo-ssr-testing-rovingfocustoggle.md) | `./roving-focus.client` | 42.4 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -234,14 +236,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Page · repo/ssr-testing: [0.93, 0.50] radius: 8, color: #1a7f37
-    App · playground-react: [0.82, 0.57]
-    Home · playground-react: [0.46, 0.57]
+    App · playground-react: [0.82, 0.56]
+    Home · playground-react: [0.46, 0.56]
     DropdownWithAdjacentButtons: [0.41, 0.90]
     DropdownWithinDialog: [0.30, 0.89]
-    App · playground-react: [0.21, 0.57]
-    App · playground-react: [0.19, 0.73]
-    AppearExample: [0.18, 0.57]
-    Home · playground-react: [0.08, 0.61]
+    App · playground-react: [0.21, 0.56]
+    App · playground-react: [0.19, 0.68]
+    AppearExample: [0.18, 0.56]
+    Home · playground-react: [0.08, 0.60]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -297,6 +299,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `apps/ssr-testing/app/roving-focus-group/page.tsx`
 - Read on 2026-12-02
-- Fingerprint `a616b1b6041e`
+- Fingerprint `4620dd5a35d0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

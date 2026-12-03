@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.13
+score: 80.26
 dimensions:
   accessibility: 1
   api-design: 0.8167
   code-quality: 0.9075
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: 0.5334
   performance: 0.1667
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/input/InputGroup.tsx:InputGroup
   - ant-design/ant-design#components/layout/layout.tsx:Layout
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e760c3812e67
+fingerprint: 28e357fa010d
 ---
 
 # SegmentedGauge
 
-[← all components](../../README.md) · 79.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: e760c3812e67
 radar-beta
   title SegmentedGauge
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SegmentedGauge"]{1.000, 1.000, 0.817, 0.813, 0.740, 0.167, 0.907, 0.635, 0.533, 0.182, 1.000, 1.000, 1.000}
+  curve c["SegmentedGauge"]{1.000, 1.000, 0.817, 0.813, 0.740, 0.167, 0.907, 0.792, 0.533, 0.182, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 91% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 53% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 18%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -140,12 +140,12 @@ quadrantChart
     SegmentedGauge: [0.93, 0.50] radius: 8, color: #1a7f37
     CircularMeter: [0.82, 0.62]
     Meter: [0.72, 0.56]
-    Divider: [0.71, 0.70]
+    Divider: [0.71, 0.71]
     InputGroup: [0.70, 0.10]
-    Layout: [0.65, 0.60]
+    Layout: [0.65, 0.55]
     Progress: [0.38, 0.42]
-    Avatar.Group: [0.21, 0.23]
-    ProgressTrackerView: [0.08, 0.25]
+    Avatar.Group: [0.21, 0.18]
+    ProgressTrackerView: [0.08, 0.20]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -199,6 +199,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/segmented-gauge/SegmentedGauge.tsx`
 - Read on 2026-12-02
-- Fingerprint `e760c3812e67`
+- Fingerprint `28e357fa010d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

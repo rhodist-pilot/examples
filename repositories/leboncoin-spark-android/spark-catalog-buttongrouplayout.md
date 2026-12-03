@@ -143,14 +143,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ButtonGroupLayout: [0.93, 0.50] radius: 8, color: #1a7f37
-    CatalogTabBar: [0.82, 0.43]
-    WipIllustration: [0.74, 0.59]
+    CatalogTabBar: [0.82, 0.44]
+    WipIllustration: [0.74, 0.58]
     BenchmarkExampleItem: [0.72, 0.41]
     CardContent · spark-catalog +1 tied: [0.47, 0.56]
-    ColorItemView: [0.21, 0.80]
-    Carousel.Slides: [0.18, 0.89]
-    SparkUITag: [0.13, 0.69]
-    SparkUISegmentedGauge: [0.08, 0.90]
+    ColorItemView: [0.21, 0.79]
+    Carousel.Slides: [0.18, 0.90]
+    SparkUITag: [0.13, 0.68]
+    SparkUISegmentedGauge: [0.08, 0.88]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

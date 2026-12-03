@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/avatar/AvatarPlaceholder.tsx:Avatar.Placeholder
   - ant-design/ant-design#components/popover/PurePanel.tsx:Overlay
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7c28dd03851b
+fingerprint: dc7992633518
 ---
 
 # Circle
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 84% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -126,13 +126,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Circle: [0.93, 0.50] radius: 8, color: #1a7f37
-    Carousel.Slides: [0.82, 0.62]
+    Carousel.Slides: [0.82, 0.65]
     SlotArea: [0.42, 0.10]
-    Carousel.PagePicker: [0.36, 0.33]
-    Avatar.Placeholder: [0.32, 0.52]
+    Carousel.PagePicker: [0.36, 0.37]
+    Avatar.Placeholder: [0.32, 0.56]
     Overlay: [0.15, 0.43]
     InternalPanel: [0.09, 0.45]
-    Slider.MaxValue +1 tied: [0.09, 0.63]
+    Slider.MaxValue +1 tied: [0.09, 0.67]
     Line: [0.08, 0.32]
 ```
 
@@ -190,6 +190,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/progress/Circle.tsx`
 - Read on 2026-12-02
-- Fingerprint `7c28dd03851b`
+- Fingerprint `dc7992633518`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

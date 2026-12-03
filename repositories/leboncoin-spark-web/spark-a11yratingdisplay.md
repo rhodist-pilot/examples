@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 59.63
+score: 62.52
 dimensions:
   accessibility: 1
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: null
   performance: 0.4286
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Rating.tsx:A11yRating
   - leboncoin/spark-web#e2e/a11y/pages/Chip.tsx:A11yChip
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f5a70290b7ac
+fingerprint: 810a1abb147e
 ---
 
 # A11yRatingDisplay
 
-[← all components](../../README.md) · 59.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 62.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: f5a70290b7ac
 radar-beta
   title A11yRatingDisplay
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
-  curve c["A11yRatingDisplay"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.375, 1.000}
+  curve c["A11yRatingDisplay"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -127,9 +127,9 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | RatingDisplay | `@spark-ui/components/rating-display` | _not audited_ |
-| [RatingDisplay.Count](spark-ui-components-ratingdisplay-count.md) | `@spark-ui/components/rating-display` | 79.1 |
-| [RatingDisplay.Stars](spark-ui-components-ratingdisplay-stars.md) | `@spark-ui/components/rating-display` | 75.3 |
-| [RatingDisplay.Value](spark-ui-components-ratingdisplay-value.md) | `@spark-ui/components/rating-display` | 83.7 |
+| [RatingDisplay.Count](spark-ui-components-ratingdisplay-count.md) | `@spark-ui/components/rating-display` | 80.3 |
+| [RatingDisplay.Stars](spark-ui-components-ratingdisplay-stars.md) | `@spark-ui/components/rating-display` | 76.5 |
+| [RatingDisplay.Value](spark-ui-components-ratingdisplay-value.md) | `@spark-ui/components/rating-display` | 84.9 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -142,13 +142,13 @@ quadrantChart
     y-axis Low quality --> High quality
     A11yRatingDisplay: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yStepper: [0.82, 0.50]
-    A11yPagination: [0.66, 0.39]
-    A11yBreadcrumb: [0.49, 0.39]
+    A11yPagination: [0.66, 0.38]
+    A11yBreadcrumb: [0.49, 0.38]
     A11yRating: [0.34, 0.50]
     A11yChip: [0.27, 0.10]
     A11yDivider: [0.21, 0.17]
-    A11ySwitch: [0.08, 0.39]
-    A11yToast: [0.08, 0.28]
+    A11ySwitch: [0.08, 0.38]
+    A11yToast: [0.08, 0.29]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -206,6 +206,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/RatingDisplay.tsx`
 - Read on 2026-12-02
-- Fingerprint `f5a70290b7ac`
+- Fingerprint `810a1abb147e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

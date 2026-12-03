@@ -44,9 +44,9 @@ similar:
   - tusen-ai/naive-ui#src/notification/src/NotificationContainer.tsx:NotificationContainer
   - tusen-ai/naive-ui#src/data-table/src/MainTable.tsx:MainTable
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9b6815d3b567
+fingerprint: 4575bb0bfa88
 ---
 
 # NzNotificationContainer
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -219,6 +219,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/notification/notification-container.component.ts`
 - Read on 2026-12-02
-- Fingerprint `9b6815d3b567`
+- Fingerprint `4575bb0bfa88`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

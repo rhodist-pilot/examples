@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/drawer/Drawer.tsx:Drawer
   - leboncoin/spark-web#packages/components/src/dialog/Dialog.tsx:Dialog
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2ba910510ac4
+fingerprint: 45b2e518f1ec
 ---
 
 # Combobox
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 53%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 83% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 25%, below threshold |
@@ -139,15 +139,15 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [VirtualExample](playground-vue-virtualexample.md) | 49.0 |
-| [CommandPalette](playground-vue-commandpalette.md) | 53.5 |
-| [CommandPaletteWithGroups](playground-vue-commandpalettewithgroups.md) | 53.8 |
-| [ComboboxCountries](playground-vue-comboboxcountries.md) | 54.0 |
-| [ComboboxOpenOnFocus](playground-vue-comboboxopenonfocus.md) | 54.0 |
-| [ComboboxWithPureTailwind](playground-vue-comboboxwithpuretailwind.md) | 54.0 |
-| [ComboboxVirtualWithEmptyStates](playground-vue-comboboxvirtualwithemptystates.md) | 56.8 |
-| [Form](playground-vue-form.md) | 60.0 |
-| [MultiSelect](playground-vue-playgrounds-vue-src-components-combobox-multi-select-multiselect.md) | 60.2 |
+| [VirtualExample](playground-vue-virtualexample.md) | 45.9 |
+| [CommandPalette](playground-vue-commandpalette.md) | 50.4 |
+| [CommandPaletteWithGroups](playground-vue-commandpalettewithgroups.md) | 50.7 |
+| [ComboboxCountries](playground-vue-comboboxcountries.md) | 50.9 |
+| [ComboboxOpenOnFocus](playground-vue-comboboxopenonfocus.md) | 50.9 |
+| [ComboboxWithPureTailwind](playground-vue-comboboxwithpuretailwind.md) | 50.9 |
+| [ComboboxVirtualWithEmptyStates](playground-vue-comboboxvirtualwithemptystates.md) | 53.6 |
+| [Form](playground-vue-form.md) | 56.9 |
+| [MultiSelect](playground-vue-playgrounds-vue-src-components-combobox-multi-select-multiselect.md) | 57.0 |
 
 ## How it compares
 
@@ -160,8 +160,8 @@ quadrantChart
     Listbox: [0.82, 0.66]
     RadioGroup · headlessui/vue: [0.50, 0.74]
     Dialog · headlessui/vue: [0.22, 0.48]
-    Drawer: [0.13, 0.64]
-    Dialog · spark-ui/components: [0.12, 0.55]
+    Drawer: [0.13, 0.70]
+    Dialog · spark-ui/components: [0.12, 0.61]
     TabGroup: [0.10, 0.74]
     PopoverPanel: [0.09, 0.69]
     DialogBackdrop: [0.08, 0.90]
@@ -219,6 +219,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-vue/src/components/combobox/combobox.ts`
 - Read on 2026-12-02
-- Fingerprint `2ba910510ac4`
+- Fingerprint `45b2e518f1ec`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

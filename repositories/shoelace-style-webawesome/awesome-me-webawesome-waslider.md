@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 73.45
+score: 69.95
 dimensions:
   accessibility: 0.8636
   api-design: 0.7141
   code-quality: 0.5281
   composition: 1
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: 0.6667
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8308
   token-compliance: 1
   versioning: 1
-findings: 19
+findings: 20
 failing:
   - changelog
   - component-description
@@ -33,6 +33,7 @@ failing:
   - input-naming
   - loading-state-handling
   - locale-aware-formatting
+  - no-known-vulnerabilities
   - no-raw-markup
   - semantic-elements
   - simple-functions
@@ -49,14 +50,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/color-picker/color-picker.ts:WaColorPicker
   - shoelace-style/webawesome#packages/webawesome/src/components/radio-group/radio-group.ts:WaRadioGroup
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e04a2aad5f81
+fingerprint: 451758a99080
 ---
 
 # WaSlider
 
-[← all components](../../README.md) · 73.5 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 70.0 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -66,7 +67,7 @@ fingerprint: e04a2aad5f81
 radar-beta
   title WaSlider
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaSlider"]{0.864, 1.000, 0.714, 0.286, 0.831, 0.167, 0.528, 1.000, 0.667, 0.500, 1.000, 1.000, 0.826}
+  curve c["WaSlider"]{0.864, 1.000, 0.714, 0.286, 0.831, 0.167, 0.528, 0.500, 0.667, 0.500, 1.000, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -81,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 53%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 4 of 4 | 100% |
@@ -100,6 +101,7 @@ radar-beta
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: valueFormatter (event). |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Locale-aware formatting | Internationalization | 0% | Dates, numbers and currency are formatted for the reader's locale. | Use locale-aware formatting APIs for dates, numbers and currency. A hardcoded format is correct in one locale and wrong in hundreds. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 33 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
@@ -226,6 +228,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/slider/slider.ts`
 - Read on 2026-12-02
-- Fingerprint `e04a2aad5f81`
+- Fingerprint `451758a99080`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

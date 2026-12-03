@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 76.96
+score: 73.46
 dimensions:
   accessibility: 0.8636
   api-design: 0.9184
   code-quality: 0.8625
   composition: 0.5
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2449
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8615
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 16
 failing:
   - changelog
   - component-description
@@ -31,6 +31,7 @@ failing:
   - import-hygiene
   - labels-from-page
   - loading-state-handling
+  - no-known-vulnerabilities
   - no-raw-markup
   - ssr-compatibility
   - state-coverage
@@ -45,14 +46,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/known-date/known-date.ts:WaKnownDate
   - shoelace-style/webawesome#packages/webawesome/src/components/number-input/number-input.ts:WaNumberInput
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 470c7043d093
+fingerprint: 574047d1c119
 ---
 
 # WaCheckbox
 
-[← all components](../../README.md) · 77.0 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 73.5 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -62,7 +63,7 @@ fingerprint: 470c7043d093
 radar-beta
   title WaCheckbox
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaCheckbox"]{0.864, 1.000, 0.918, 0.245, 0.862, 0.167, 0.863, 1.000, 1.000, 0.500, 0.500, 1.000, 0.826}
+  curve c["WaCheckbox"]{0.864, 1.000, 0.918, 0.245, 0.862, 0.167, 0.863, 0.500, 1.000, 0.500, 0.500, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -77,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 86% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
@@ -95,6 +96,7 @@ radar-beta
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -148,12 +150,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaCheckbox: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaSwitch: [0.82, 0.76]
+    WaSwitch: [0.82, 0.77]
     WaOtpInput: [0.37, 0.46]
-    WaTextarea: [0.32, 0.39]
-    WaKnownDate: [0.24, 0.77]
-    WaNumberInput: [0.22, 0.70]
-    WaInput: [0.19, 0.66]
+    WaTextarea: [0.32, 0.38]
+    WaKnownDate: [0.24, 0.78]
+    WaNumberInput: [0.22, 0.71]
+    WaInput: [0.19, 0.67]
     WaRadioGroup: [0.15, 0.52]
     WaRadio: [0.08, 0.90]
 ```
@@ -211,6 +213,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/checkbox/checkbox.ts`
 - Read on 2026-12-02
-- Fingerprint `470c7043d093`
+- Fingerprint `574047d1c119`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

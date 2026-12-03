@@ -5,7 +5,7 @@ repository: react-component/virtual-list
 origin: installed
 owner: smith3816@gmail.com
 ownerSource: manifest
-version: 1.6.0
+version: 1.6.1
 score: 63.65
 dimensions:
   accessibility: null
@@ -40,9 +40,9 @@ similar:
   - react-component/tooltip#es/Tooltip.js:Tooltip
   - ant-design/x#es/think/Think.js:Think
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9640e02f2889
+fingerprint: 87b674518463
 ---
 
 # List
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 71% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 83% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -126,6 +126,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -147,7 +148,7 @@ div                text from computed
 | :--- | :--- | ---: |
 | [Filler](rc-component-virtual-list-filler.md) | `./Filler` | 60.7 |
 | ResizeObserver | `@rc-component/resize-observer` | _not audited_ |
-| [ScrollBar](rc-component-virtual-list-scrollbar.md) | `./ScrollBar` | 56.5 |
+| [ScrollBar](rc-component-virtual-list-scrollbar.md) | `./ScrollBar` | 56.2 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -233,6 +234,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `es/List.js`
 - Read on 2026-12-02
-- Fingerprint `9640e02f2889`
+- Fingerprint `87b674518463`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

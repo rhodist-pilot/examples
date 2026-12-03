@@ -39,9 +39,9 @@ similar:
   - react-component/color-picker#es/ColorPicker.js:ColorPicker
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/combobox/combobox.tsx:Combobox
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b6edada226aa
+fingerprint: 007c2d077c77
 ---
 
 # Switch
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 88% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -125,9 +125,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Home](playground-react-playgrounds-react-page-examples-tabs-tabs-with-pure-tailwind-home.md) | 46.6 |
-| [Home](playground-react-page-examples-switch-switch-with-pure-tailwind-50fa8f3c-home.md) | 47.4 |
-| [App](playground-react-playgrounds-react-page-examples-combinations-form-app.md) | 49.9 |
+| [Home](playground-react-playgrounds-react-page-examples-tabs-tabs-with-pure-tailwind-home.md) | 43.9 |
+| [Home](playground-react-page-examples-switch-switch-with-pure-tailwind-50fa8f3c-home.md) | 44.5 |
+| [App](playground-react-playgrounds-react-page-examples-combinations-form-app.md) | 47.2 |
 
 ## How it compares
 
@@ -200,6 +200,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/components/switch/switch.tsx`
 - Read on 2026-12-02
-- Fingerprint `b6edada226aa`
+- Fingerprint `007c2d077c77`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

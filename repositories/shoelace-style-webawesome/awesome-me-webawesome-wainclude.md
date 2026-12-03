@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 72.42
+score: 68.2
 dimensions:
   accessibility: null
   api-design: 1
   code-quality: 0.8792
   composition: 0.625
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.4
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 16
 failing:
   - accessibility-tests
   - changelog
@@ -32,6 +32,7 @@ failing:
   - loading-state-handling
   - no-direct-markup
   - no-injected-scripts
+  - no-known-vulnerabilities
   - ssr-compatibility
   - state-coverage
   - tree-shakability
@@ -45,14 +46,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/accordion/accordion.ts:WaAccordion
   - shoelace-style/webawesome#packages/webawesome/src/components/markdown/markdown.ts:WaMarkdown
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 79da43baef7c
+fingerprint: 530d50b6cf0e
 ---
 
 # WaInclude
 
-[← all components](../../README.md) · 72.4 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 68.2 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -62,7 +63,7 @@ fingerprint: 79da43baef7c
 radar-beta
   title WaInclude
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["WaInclude"]{1.000, 1.000, 0.286, 0.400, 0.167, 0.879, 1.000, 0.750, 0.625, 1.000, 0.739}
+  curve c["WaInclude"]{1.000, 1.000, 0.286, 0.400, 0.167, 0.879, 0.500, 0.750, 0.625, 1.000, 0.739}
   max 1
   min 0
   showLegend false
@@ -77,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -98,6 +99,7 @@ radar-beta
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Markup written around the framework | Security | 0% | The component writes content through its framework, never straight into the render tree. | Write content through the framework rather than around it. Markup assigned straight into the render tree — an innerHTML write, a web view handed an HTML string — bypasses the framework's own injection safeguards. |
 | Injected scripts | Security | 0% | The component never creates script elements of its own. | Avoid creating script elements dynamically. Load any required third-party scripts through the application's controlled script-loading infrastructure. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -132,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaInclude: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaResizeObserver: [0.82, 0.64]
-    WaMutationObserver: [0.61, 0.84]
-    WaIntersectionObserver: [0.60, 0.36]
-    WaAccordion: [0.44, 0.85]
-    WaMarkdown: [0.13, 0.65]
-    WaToast: [0.11, 0.75]
-    UploadTrigger: [0.09, 0.10]
-    WaSkeleton: [0.08, 0.74]
+    WaResizeObserver: [0.82, 0.66]
+    WaMutationObserver: [0.61, 0.89]
+    WaIntersectionObserver: [0.60, 0.33]
+    WaAccordion: [0.44, 0.90]
+    WaMarkdown: [0.13, 0.67]
+    WaToast: [0.11, 0.79]
+    UploadTrigger: [0.09, 0.36]
+    WaSkeleton: [0.08, 0.78]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +196,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/include/include.ts`
 - Read on 2026-12-02
-- Fingerprint `79da43baef7c`
+- Fingerprint `530d50b6cf0e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

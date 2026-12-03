@@ -45,9 +45,9 @@ similar:
   - ant-design/ant-design#components/pagination/Pagination.tsx:Pagination
   - ant-design/ant-design#components/watermark/index.tsx:Watermark
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 1196885b6c9a
+fingerprint: 3e585421ef01
 ---
 
 # BorderBeam
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 5%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -134,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     BorderBeam: [0.93, 0.50] radius: 8, color: #1a7f37
-    Circle: [0.82, 0.73]
-    Meta: [0.75, 0.59]
-    Carousel: [0.59, 0.82]
-    Pagination: [0.41, 0.32]
+    Circle: [0.82, 0.71]
+    Meta: [0.75, 0.58]
+    Carousel: [0.59, 0.79]
+    Pagination: [0.41, 0.34]
     Watermark: [0.19, 0.57]
     Carousel.Slide: [0.17, 0.90]
-    Carousel.Slides: [0.14, 0.87]
-    StatusProvider: [0.08, 0.27]
+    Carousel.Slides: [0.14, 0.88]
+    StatusProvider: [0.08, 0.29]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -199,6 +199,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/border-beam/BorderBeam.tsx`
 - Read on 2026-12-02
-- Fingerprint `1196885b6c9a`
+- Fingerprint `3e585421ef01`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

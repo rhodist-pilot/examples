@@ -121,12 +121,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Autofill: [0.93, 0.50] radius: 8, color: #1a7f37
-    Slider.MaxValue +1 tied: [0.82, 0.86]
-    Carousel.Slides: [0.57, 0.84]
+    Slider.MaxValue +1 tied: [0.82, 0.89]
+    Carousel.Slides: [0.57, 0.88]
     LabelledDivider: [0.49, 0.90]
     SlotArea: [0.47, 0.40]
     BackdropStack: [0.42, 0.33]
-    Carousel.PagePicker: [0.38, 0.60]
+    Carousel.PagePicker: [0.38, 0.63]
     Frozen: [0.11, 0.44]
     TabsIndicator: [0.08, 0.58]
 ```

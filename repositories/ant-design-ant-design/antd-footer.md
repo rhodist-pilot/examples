@@ -42,9 +42,9 @@ similar:
   - react-component/table#es/VirtualTable/BodyGrid.js:ResponseGrid
   - rhodist-pilot/primitives#apps/ssr-testing/app/label/page.tsx:Page
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 4f684adea52a
+fingerprint: 978a050fdf5a
 ---
 
 # Footer
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -134,10 +134,10 @@ quadrantChart
     Countdown: [0.31, 0.46]
     FocusSentinel: [0.27, 0.31]
     ResponseGrid: [0.24, 0.10]
-    Page · repo/ssr-testing +1 tied: [0.11, 0.21]
+    Page · repo/ssr-testing +1 tied: [0.11, 0.13]
     DumiDemo: [0.11, 0.13]
-    TextareaGroup.LeadingIcon +2 tied: [0.09, 0.49]
-    CarouselImplementation +3 tied: [0.08, 0.26]
+    TextareaGroup.LeadingIcon +2 tied: [0.09, 0.51]
+    CarouselImplementation +3 tied: [0.08, 0.29]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -177,6 +177,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/modal/shared.tsx`
 - Read on 2026-12-02
-- Fingerprint `4f684adea52a`
+- Fingerprint `978a050fdf5a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

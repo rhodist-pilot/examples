@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-ios#Modules/Common/Sources/Core/View/Stack/SwiftUI/ReversibleHStack.swift:ReversibleHStack
   - leboncoin/spark-ios#Modules/Components/Rating/Sources/Core/Display/View/SwiftUI/SparkRatingDisplay.swift:SparkRatingDisplay
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a4dbcd11c40d
+fingerprint: a7cf45956947
 ---
 
 # SparkAwarenessCard
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 29%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -206,6 +206,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Card/Sources/Core/Template/AwarenessCard/View/SparkAwarenessCard.swift`
 - Read on 2026-12-02
-- Fingerprint `a4dbcd11c40d`
+- Fingerprint `a7cf45956947`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

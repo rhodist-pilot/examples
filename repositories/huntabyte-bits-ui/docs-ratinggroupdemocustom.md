@@ -45,9 +45,9 @@ similar:
   - sveltejs/kit#tests/src/tests/date-range-picker/date-range-picker-spread-props-test.svelte:DateRangePickerSpreadPropsTest
   - sveltejs/kit#tests/src/tests/time-range-field/time-range-field-spread-props-test.svelte:TimeRangeFieldSpreadPropsTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 28d7b81e10f3
+fingerprint: 3693a5328dd0
 ---
 
 # RatingGroupDemoCustom
@@ -176,6 +176,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/rating-group-demo-custom.svelte`
 - Read on 2026-12-02
-- Fingerprint `28d7b81e10f3`
+- Fingerprint `3693a5328dd0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

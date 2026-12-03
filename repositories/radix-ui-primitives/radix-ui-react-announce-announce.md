@@ -39,9 +39,9 @@ similar:
   - ant-design/ant-design#components/typography/Title.tsx:Typography.Title
   - ant-design/ant-design#components/locale/index.tsx:LocaleProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: eb3d05eb093f
+fingerprint: 3da2e9d87da8
 ---
 
 # Announce
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -129,10 +129,10 @@ quadrantChart
     Announce: [0.93, 0.50] radius: 8, color: #1a7f37
     PressResponder: [0.82, 0.25]
     FocusableProvider: [0.81, 0.10]
-    Menu.Submenu: [0.53, 0.77]
+    Menu.Submenu: [0.53, 0.83]
     Typography.Title: [0.37, 0.79]
     LocaleProvider: [0.33, 0.17]
-    ToastProvider: [0.23, 0.60]
+    ToastProvider: [0.23, 0.66]
     DirectionProvider +1 tied: [0.09, 0.14]
     SizeContextProvider: [0.08, 0.55]
 ```
@@ -181,6 +181,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/react/announce/src/announce.tsx`
 - Read on 2026-12-02
-- Fingerprint `eb3d05eb093f`
+- Fingerprint `3da2e9d87da8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

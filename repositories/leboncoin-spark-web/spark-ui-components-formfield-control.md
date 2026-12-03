@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.16
+score: 78.56
 dimensions:
   accessibility: null
   api-design: 0.8
   code-quality: 1
   composition: 0.625
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - vercel/next.js#dist/esm/client/components/error-boundary.js:ErrorBoundaryHandler
   - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/frozen.tsx:Frozen
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f512d5aa5bb9
+fingerprint: 386df425259b
 ---
 
 # FormField.Control
 
-[← all components](../../README.md) · 77.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 78.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: f512d5aa5bb9
 radar-beta
   title FormField.Control
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["FormField.Control"]{1.000, 0.800, 0.563, 0.700, 0.167, 1.000, 0.635, 0.625, 1.000, 1.000}
+  curve c["FormField.Control"]{1.000, 0.800, 0.563, 0.700, 0.167, 1.000, 0.792, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -120,7 +120,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yFormField](spark-a11yformfield.md) | 51.5 |
+| [A11yFormField](spark-a11yformfield.md) | 54.6 |
 
 ## Measures the same as
 
@@ -138,14 +138,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FormField.Control +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Providers: [0.82, 0.17]
+    Providers: [0.82, 0.10]
     ErrorBoundaryHandler · next +1 tied: [0.79, 0.10]
-    Frozen: [0.64, 0.25]
-    Carousel.PagePicker: [0.36, 0.35]
-    AnimatedButtons +1 tied: [0.15, 0.35]
-    FormFieldDynamicUIView: [0.14, 0.64]
-    CommandWrapper: [0.11, 0.35]
-    Transform: [0.08, 0.24]
+    Frozen: [0.64, 0.24]
+    Carousel.PagePicker: [0.36, 0.36]
+    AnimatedButtons +1 tied: [0.15, 0.37]
+    FormFieldDynamicUIView: [0.14, 0.61]
+    CommandWrapper: [0.11, 0.34]
+    Transform: [0.08, 0.23]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/form-field/FormFieldControl.tsx`
 - Read on 2026-12-02
-- Fingerprint `f512d5aa5bb9`
+- Fingerprint `386df425259b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,12 +5,12 @@ repository: react-component/virtual-list
 origin: installed
 owner: smith3816@gmail.com
 ownerSource: manifest
-version: 1.6.0
-score: 56.48
+version: 1.6.1
+score: 56.22
 dimensions:
   accessibility: null
   api-design: 0.54
-  code-quality: 0.8
+  code-quality: 0.775
   composition: 0.75
   dependencies: 1
   documentation: 0.2143
@@ -41,14 +41,14 @@ similar:
   - react-component/listy#es/VirtualList/index.js:VirtualListWithRef
   - react-component/listy#es/GroupHeader.js:GroupHeaderWithRef
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: d3f210883ab7
+fingerprint: efc523c8c3bf
 ---
 
 # ScrollBar
 
-[← all components](../../README.md) · 56.5 · react · react-component/virtual-list
+[← all components](../../README.md) · 56.2 · react · react-component/virtual-list
 
 **Author:** <smith3816@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -58,7 +58,7 @@ fingerprint: d3f210883ab7
 radar-beta
   title ScrollBar
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ScrollBar"]{1.000, 0.540, 0.214, 0.000, 0.595, 0.800, 1.000, 0.077, 0.750, 1.000}
+  curve c["ScrollBar"]{1.000, 0.540, 0.214, 0.000, 0.595, 0.775, 1.000, 0.077, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,8 +72,8 @@ radar-beta
 | Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 80% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 78% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 8%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -97,7 +97,7 @@ radar-beta
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: prefixCls, rtl, scrollOffset, scrollRange, onStartMove, onStopMove, onScroll, horizontal, spinSize, containerSize, style, thumbStyle, showScrollBar. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Missing required inputs | Resilience & Error Handling | 8% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'prefixCls', 'rtl', 'scrollOffset', 'scrollRange', 'onStartMove', 'onStopMove', 'onScroll', 'spinSize', 'containerSize', 'style', 'thumbStyle', 'showScrollBar', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Complexity | Code Quality | 20% | No function in the component is too complex to follow. | The most complex function scores 26 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
+| Complexity | Code Quality | 10% | No function in the component is too complex to follow. | The most complex function scores 28 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
 ## What the linter found
@@ -106,8 +106,8 @@ radar-beta
 
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
-| `es/ScrollBar.js:165` | `react/exhaustive-deps` | error | React Hook useEffect has missing dependencies: 'horizontal', 'containerSize', 'onStopMove', 'isLTR', and 'onScroll' |
-| `es/ScrollBar.js:208` | `react/exhaustive-deps` | error | React Hook useEffect has a missing dependency: 'delayHidden' |
+| `es/ScrollBar.js:169` | `react/exhaustive-deps` | error | React Hook useEffect has missing dependencies: 'horizontal', 'containerSize', 'onStopMove', 'isLTR', and 'onScroll' |
+| `es/ScrollBar.js:212` | `react/exhaustive-deps` | error | React Hook useEffect has a missing dependency: 'delayHidden' |
 
 ## Could not be checked
 
@@ -116,6 +116,7 @@ The audit could not do everything these checks need, so they are left out of the
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -148,12 +149,12 @@ quadrantChart
     y-axis Low quality --> High quality
     ScrollBar: [0.93, 0.50] radius: 8, color: #1a7f37
     RawListWithRef: [0.82, 0.79]
-    FixedHolder: [0.37, 0.69]
-    StickyScrollBar: [0.35, 0.22]
-    VirtualListWithRef: [0.29, 0.40]
-    GroupHeaderWithRef: [0.22, 0.72]
-    ForwardBubbleList: [0.13, 0.75]
-    PtgCircle: [0.13, 0.81]
+    FixedHolder: [0.37, 0.70]
+    StickyScrollBar: [0.35, 0.25]
+    VirtualListWithRef: [0.29, 0.42]
+    GroupHeaderWithRef: [0.22, 0.73]
+    ForwardBubbleList: [0.13, 0.76]
+    PtgCircle: [0.13, 0.82]
     Handles: [0.08, 0.90]
 ```
 
@@ -210,6 +211,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `es/ScrollBar.js`
 - Read on 2026-12-02
-- Fingerprint `d3f210883ab7`
+- Fingerprint `efc523c8c3bf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -180,7 +180,7 @@ quadrantChart
     RadioButtonContentSideExample: [0.29, 0.62]
     VerticalAlignmentExample: [0.28, 0.83]
     ShakeErrorExample: [0.15, 0.37]
-    Page: [0.13, 0.22]
+    Page: [0.13, 0.12]
     CounterFormattedExample: [0.09, 0.40]
     SizesExample: [0.08, 0.12]
 ```

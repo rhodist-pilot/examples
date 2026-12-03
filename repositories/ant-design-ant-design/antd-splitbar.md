@@ -46,9 +46,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/zoomable-frame/zoomable-frame.ts:WaZoomableFrame
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/toggles/CheckboxConfigurator.kt:ConfigedCheckbox
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 12480aaddecb
+fingerprint: acaf4e252a60
 ---
 
 # SplitBar
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 67%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 60% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 83% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -152,9 +152,9 @@ quadrantChart
     NzSplitterBar: [0.82, 0.53]
     CalendarFooter: [0.33, 0.86]
     Overlay: [0.22, 0.37]
-    WaZoomableFrame: [0.21, 0.72]
+    WaZoomableFrame: [0.21, 0.61]
     ConfigedCheckbox: [0.09, 0.46]
-    Chip: [0.08, 0.75]
+    Chip: [0.08, 0.76]
     Banner · fixture/feature-rhodist-ignore: [0.08, 0.90]
     ConfiguredIconButton: [0.08, 0.22]
 ```
@@ -212,6 +212,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/splitter/SplitBar.tsx`
 - Read on 2026-12-02
-- Fingerprint `12480aaddecb`
+- Fingerprint `acaf4e252a60`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

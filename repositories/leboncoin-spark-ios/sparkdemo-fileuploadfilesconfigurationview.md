@@ -37,9 +37,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/ColorTokensConfigurationItemView.swift:ColorTokensConfigurationItemView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/EnumConfigurationItemView.swift:OptionalEnumConfigurationItemView
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8d6bd648f7a4
+fingerprint: a50543330145
 ---
 
 # FileUploadFilesConfigurationView
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -134,13 +134,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FileUploadFilesConfigurationView: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextFieldCommonConfigurationView: [0.82, 0.57]
-    Drawer.Footer: [0.67, 0.41]
-    ColorSchemeConfigurationItemView: [0.63, 0.55]
-    ColorTokensConfigurationItemView: [0.34, 0.38]
-    OptionalEnumConfigurationItemView: [0.26, 0.42]
-    EnumConfigurationItemView: [0.25, 0.44]
-    AccordionContent: [0.21, 0.43]
+    TextFieldCommonConfigurationView: [0.82, 0.58]
+    Drawer.Footer: [0.67, 0.42]
+    ColorSchemeConfigurationItemView: [0.63, 0.56]
+    ColorTokensConfigurationItemView: [0.34, 0.36]
+    OptionalEnumConfigurationItemView: [0.26, 0.41]
+    EnumConfigurationItemView: [0.25, 0.43]
+    AccordionContent: [0.21, 0.42]
     A11yChip: [0.08, 0.10]
 ```
 
@@ -180,6 +180,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Components/Components/FileUpload/Common/Configuration/FileUploadFilesConfigurationView.swift`
 - Read on 2026-12-02
-- Fingerprint `8d6bd648f7a4`
+- Fingerprint `a50543330145`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

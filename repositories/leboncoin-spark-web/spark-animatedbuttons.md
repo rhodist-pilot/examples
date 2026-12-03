@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 59.26
+score: 62.37
 dimensions:
   accessibility: null
   api-design: 0.8
   code-quality: 1
   composition: 0.625
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.0714
   i18n: 1
   performance: 0.4286
@@ -41,14 +41,14 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/primitive-merge/providers.tsx:Providers
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/icons/IconsExamples.kt:NavigationBarItemLayout
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 93350bf87c05
+fingerprint: 8568cb1989f3
 ---
 
 # AnimatedButtons
 
-[← all components](../../README.md) · 59.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 62.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 93350bf87c05
 radar-beta
   title AnimatedButtons
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["AnimatedButtons"]{1.000, 0.800, 0.071, 0.000, 0.429, 1.000, 0.297, 1.000, 0.625, 1.000}
+  curve c["AnimatedButtons"]{1.000, 0.800, 0.071, 0.000, 0.429, 1.000, 0.649, 1.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -141,14 +141,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     AnimatedButtons +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    CommandWrapper: [0.82, 0.68]
-    Skeleton.Node: [0.71, 0.86]
-    Providers: [0.49, 0.49]
-    NavigationBarItemLayout: [0.31, 0.64]
+    CommandWrapper: [0.82, 0.63]
+    Skeleton.Node: [0.71, 0.83]
+    Providers: [0.49, 0.33]
+    NavigationBarItemLayout: [0.31, 0.59]
     Carousel.Controls: [0.27, 0.90]
-    Transform: [0.13, 0.56]
-    AccessibleIcon: [0.11, 0.84]
-    SlotArea: [0.08, 0.54]
+    Transform: [0.13, 0.50]
+    AccessibleIcon: [0.11, 0.81]
+    SlotArea: [0.08, 0.48]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -203,6 +203,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `documentation/components/AnimatedHero.tsx`
 - Read on 2026-12-02
-- Fingerprint `93350bf87c05`
+- Fingerprint `8568cb1989f3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

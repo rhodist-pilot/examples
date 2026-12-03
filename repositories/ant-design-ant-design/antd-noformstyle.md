@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/modal/PurePanel.tsx:PurePanel
   - timolins/react-hot-toast#src/components/toast-bar.tsx:ToastBar
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f69e36675736
+fingerprint: b5a306197f9a
 ---
 
 # NoFormStyle
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -151,7 +151,7 @@ quadrantChart
     ToastBar: [0.28, 0.10]
     Listy: [0.21, 0.34]
     Placeholder: [0.20, 0.14]
-    CircularMeter.Label: [0.08, 0.39]
+    CircularMeter.Label: [0.08, 0.41]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -206,6 +206,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/form/context.tsx`
 - Read on 2026-12-02
-- Fingerprint `f69e36675736`
+- Fingerprint `b5a306197f9a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

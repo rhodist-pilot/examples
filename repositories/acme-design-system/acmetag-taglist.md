@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-thumb-labels.svelte:SliderDemoThumbLabels
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-tick-labels.svelte:SliderDemoTickLabels
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: cf8b1dade828
+fingerprint: 4392dbdf5837
 ---
 
 # TagList
@@ -143,7 +143,7 @@ quadrantChart
     y-axis Low quality --> High quality
     TagList: [0.93, 0.50] radius: 8, color: #1a7f37
     AdaptativeStackIllustrationView: [0.82, 0.79]
-    Combobox.SelectedItems: [0.47, 0.64]
+    Combobox.SelectedItems: [0.47, 0.66]
     SliderDemoMultiple +3 tied: [0.19, 0.43]
     RatingInputSample: [0.17, 0.28]
     LabeledCheckboxGroupExample +1 tied: [0.16, 0.37]
@@ -199,6 +199,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-swiftui-module/Sources/AcmeTag/TagList.swift`
 - Read on 2026-12-02
-- Fingerprint `cf8b1dade828`
+- Fingerprint `4392dbdf5837`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/AdaptativeStack/Illustration/AdaptativeStackIllustrationView.swift:AdaptativeStackIllustrationView
   - tailwindlabs/headlessui#playgrounds/vue/src/components/disclosure/disclosure.vue:Disclosure
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e479d5f74d48
+fingerprint: 989eb780e05d
 ---
 
 # FixedWidgets
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -145,14 +145,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FixedWidgets: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzCronExpressionPreview: [0.82, 0.36]
-    NzMessageContainer: [0.60, 0.35]
-    Home · playground-vue: [0.59, 0.22]
+    NzCronExpressionPreview: [0.82, 0.37]
+    NzMessageContainer: [0.60, 0.36]
+    Home · playground-vue: [0.59, 0.15]
     AdaptativeStackIllustrationView: [0.30, 0.57]
-    Disclosure: [0.25, 0.17]
-    Message: [0.24, 0.10]
-    NzNotificationContainer: [0.18, 0.34]
-    NotificationContainer: [0.08, 0.20]
+    Disclosure: [0.25, 0.10]
+    Message: [0.24, 0.12]
+    NzNotificationContainer: [0.18, 0.35]
+    NotificationContainer: [0.08, 0.21]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -211,6 +211,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `scripts/site/doc/app/fixed-widgets/fixed-widgets.component.ts`
 - Read on 2026-12-02
-- Fingerprint `e479d5f74d48`
+- Fingerprint `989eb780e05d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

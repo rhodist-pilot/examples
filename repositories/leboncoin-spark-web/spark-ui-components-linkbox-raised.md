@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 74.52
+score: 75.83
 dimensions:
   accessibility: null
   api-design: 0.6667
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.75
   i18n: null
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - ant-design/ant-design#components/spin/Indicator/index.tsx:Indicator
   - mui/base-ui#combobox/list/ComboboxList.mjs:ComboboxList
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3ca32cb5f969
+fingerprint: 701838b6f3ae
 ---
 
 # LinkBox.Raised
 
-[← all components](../../README.md) · 74.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 3ca32cb5f969
 radar-beta
   title LinkBox.Raised
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["LinkBox.Raised"]{1.000, 0.667, 0.750, 0.700, 0.167, 1.000, 0.635, 0.000, 1.000, 1.000, 1.000}
+  curve c["LinkBox.Raised"]{1.000, 0.667, 0.750, 0.700, 0.167, 1.000, 0.792, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -116,7 +116,7 @@ Slot
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Slot](spark-ui-components-slot.md) | `../slot` | 74.0 |
+| [Slot](spark-ui-components-slot.md) | `../slot` | 75.3 |
 
 ## What is built on it
 
@@ -124,8 +124,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yLinkBox](spark-a11ylinkbox.md) | 57.0 |
-| [A11yCard](spark-a11ycard.md) | 57.0 |
+| [A11yCard](spark-a11ycard.md) | 59.7 |
+| [A11yLinkBox](spark-a11ylinkbox.md) | 59.7 |
 
 ## How it compares
 
@@ -135,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     LinkBox.Raised: [0.93, 0.50] radius: 8, color: #1a7f37
-    PurePanel · antd: [0.82, 0.58]
-    ForcePortalRoot: [0.22, 0.37]
+    PurePanel · antd: [0.82, 0.55]
+    ForcePortalRoot: [0.22, 0.35]
     TableCaption: [0.22, 0.10]
-    Indicator: [0.21, 0.20]
-    ComboboxList: [0.13, 0.27]
-    AlertDialog.Portal +4 tied: [0.10, 0.32]
-    Button.Group: [0.09, 0.51]
-    Menu.SubMenu: [0.08, 0.50]
+    Indicator: [0.21, 0.19]
+    ComboboxList: [0.13, 0.26]
+    AlertDialog.Portal +4 tied: [0.10, 0.33]
+    Button.Group: [0.09, 0.48]
+    Menu.SubMenu: [0.08, 0.47]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -189,6 +189,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/link-box/LinkBoxRaised.tsx`
 - Read on 2026-12-02
-- Fingerprint `3ca32cb5f969`
+- Fingerprint `701838b6f3ae`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

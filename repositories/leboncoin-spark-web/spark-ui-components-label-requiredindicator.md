@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.57
+score: 76.7
 dimensions:
   accessibility: 0.6667
   api-design: 0.6
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/progress/ProgressLabel.tsx:Progress.Label
   - leboncoin/spark-web#packages/components/src/breadcrumb/BreadcrumbSeparator.tsx:Breadcrumb.Separator
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2b06a3d02b6f
+fingerprint: 63583574ab73
 ---
 
 # Label.RequiredIndicator
 
-[← all components](../../README.md) · 75.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 2b06a3d02b6f
 radar-beta
   title Label.RequiredIndicator
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Label.RequiredIndicator"]{0.667, 1.000, 0.600, 0.563, 0.700, 0.167, 1.000, 0.635, 1.000, 0.667, 1.000, 1.000, 1.000}
+  curve c["Label.RequiredIndicator"]{0.667, 1.000, 0.600, 0.563, 0.700, 0.167, 1.000, 0.792, 1.000, 0.667, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -121,8 +121,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yLabel](../leboncoin-spark-ios/spark-a11ylabel.md) | 53.5 |
-| [FormField.RequiredIndicator](spark-ui-components-formfield-requiredindicator.md) | 73.4 |
+| [A11yLabel](../leboncoin-spark-ios/spark-a11ylabel.md) | 56.2 |
+| [FormField.RequiredIndicator](spark-ui-components-formfield-requiredindicator.md) | 74.7 |
 
 ## How it compares
 
@@ -132,12 +132,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Label.RequiredIndicator: [0.93, 0.50] radius: 8, color: #1a7f37
-    Slider.Thumb: [0.82, 0.49]
-    CircularMeter.Label: [0.62, 0.40]
-    Meter.Label +1 tied: [0.49, 0.40]
+    Slider.Thumb: [0.82, 0.50]
+    CircularMeter.Label: [0.62, 0.41]
+    Meter.Label +1 tied: [0.49, 0.41]
     Breadcrumb.Separator: [0.49, 0.48]
-    InternalBackdrop: [0.48, 0.24]
-    Dialog.CloseButton +1 tied: [0.45, 0.61]
+    InternalBackdrop: [0.48, 0.23]
+    Dialog.CloseButton +1 tied: [0.45, 0.60]
     Dropdown.Popover: [0.35, 0.55]
     ContextMenuTrigger: [0.08, 0.10]
 ```
@@ -181,6 +181,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/label/LabelRequiredIndicator.tsx`
 - Read on 2026-12-02
-- Fingerprint `2b06a3d02b6f`
+- Fingerprint `63583574ab73`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

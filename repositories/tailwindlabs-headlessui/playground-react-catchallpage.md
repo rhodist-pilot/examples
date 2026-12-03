@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 45.19
+score: 41.94
 dimensions:
   accessibility: null
   api-design: 0.25
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.7417
+  dependencies: 0.3708
   documentation: 0
   i18n: null
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 18
+findings: 19
 failing:
   - changelog
   - component-description
@@ -33,6 +33,7 @@ failing:
   - import-hygiene
   - input-documentation
   - loading-state-handling
+  - no-known-vulnerabilities
   - required-input-defaults
   - small-dependency-tree
   - state-coverage
@@ -48,14 +49,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/app/[...slug]/page-loader.tsx:PageLoader
   - leboncoin/spark-web#packages/components/src/table/internal/TableHeaderSelectionCheckbox.tsx:TableHeaderSelectionCheckbox
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 5b19f0bf6f05
+fingerprint: 36e985257c7e
 ---
 
 # CatchAllPage
 
-[← all components](../../README.md) · 45.2 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 41.9 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -65,7 +66,7 @@ fingerprint: 5b19f0bf6f05
 radar-beta
   title CatchAllPage
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["CatchAllPage"]{1.000, 0.250, 0.000, 0.000, 0.000, 0.917, 0.742, 0.000, 0.375, 1.000}
+  curve c["CatchAllPage"]{1.000, 0.250, 0.000, 0.000, 0.000, 0.917, 0.371, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -80,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,6 +103,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 15 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: params. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.2 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.2 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.2 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 40 more. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'params', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
@@ -130,7 +132,7 @@ PageLoader
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [PageLoader](playground-react-pageloader.md) | `./page-loader` | 45.2 |
+| [PageLoader](playground-react-pageloader.md) | `./page-loader` | 41.9 |
 
 ## How it compares
 
@@ -140,13 +142,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CatchAllPage: [0.93, 0.50] radius: 8, color: #1a7f37
-    App · next +1 tied: [0.82, 0.58]
-    ThemeEditor: [0.13, 0.70]
-    PageLoader +1 tied: [0.12, 0.55]
-    CarouselImplementation +3 tied: [0.11, 0.72]
+    App · next +1 tied: [0.82, 0.61]
+    ThemeEditor: [0.13, 0.71]
+    PageLoader +1 tied: [0.12, 0.58]
+    CarouselImplementation +3 tied: [0.11, 0.75]
     TextareaGroup.LeadingIcon +2 tied: [0.10, 0.90]
-    Page · repo/ssr-testing +1 tied: [0.09, 0.68]
-    DumiDemo: [0.08, 0.62]
+    Page · repo/ssr-testing +1 tied: [0.09, 0.64]
+    DumiDemo: [0.08, 0.65]
     GradientColorBar: [0.08, 0.79]
 ```
 
@@ -189,6 +191,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/react/app/[...slug]/page.tsx`
 - Read on 2026-12-02
-- Fingerprint `5b19f0bf6f05`
+- Fingerprint `36e985257c7e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

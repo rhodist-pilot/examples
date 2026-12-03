@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.93
+score: 81.03
 dimensions:
   accessibility: 0.75
   api-design: 0.9524
   code-quality: 0.7542
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.6875
   i18n: 0.5
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/input/InputLeadingAddon.tsx:InputGroup.LeadingAddon
   - leboncoin/spark-web#packages/components/src/input/InputTrailingAddon.tsx:InputGroup.TrailingAddon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 1b0ced62dab5
+fingerprint: 7b43667535eb
 ---
 
 # Tabs.List
 
-[← all components](../../README.md) · 79.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 81.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 1b0ced62dab5
 radar-beta
   title Tabs.List
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Tabs.List"]{0.750, 1.000, 0.952, 0.688, 0.831, 0.167, 0.754, 0.635, 0.500, 1.000, 1.000, 1.000, 1.000}
+  curve c["Tabs.List"]{0.750, 1.000, 0.952, 0.688, 0.831, 0.167, 0.754, 0.792, 0.500, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -135,8 +135,8 @@ div                          text from computed
 | [ArrowVerticalLeft](spark-ui-icons-arrowverticalleft.md) | `@spark-ui/icons/ArrowVerticalLeft` | 61.9 |
 | [ArrowVerticalRight](spark-ui-icons-arrowverticalright.md) | `@spark-ui/icons/ArrowVerticalRight` | 61.9 |
 | BaseTabs.List | `@base-ui/react/tabs` | _not audited_ |
-| [Button](spark-ui-components-button.md) | `../button` | 83.4 |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
+| [Button](spark-ui-components-button.md) | `../button` | 84.5 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -146,11 +146,11 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yTabs](spark-a11ytabs.md) | 51.5 |
 | [CardAir](../huntabyte-bits-ui/docs-cardair.md) | 52.0 |
+| [A11yTabs](spark-a11ytabs.md) | 54.6 |
 | [TabsDemo](../huntabyte-bits-ui/docs-tabsdemo.md) | 57.5 |
+| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-tabs-page-page.md) | 58.3 |
 | [CardToggle](../huntabyte-bits-ui/docs-cardtoggle.md) | 58.5 |
-| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-tabs-page-page.md) | 62.3 |
 | [DemoCodeTabs](../huntabyte-bits-ui/docs-democodetabs.md) | 66.5 |
 | [TabsNestedTest](../sveltejs-kit/tests-tabsnestedtest.md) | 69.0 |
 | [TabsTest](../sveltejs-kit/tests-tabstest.md) | 70.3 |
@@ -163,12 +163,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Tabs.List: [0.93, 0.50] radius: 8, color: #1a7f37
-    Combobox.Trigger: [0.82, 0.25]
-    Tabs.Trigger: [0.63, 0.53]
-    Accordion.ItemTrigger: [0.28, 0.46]
-    InputGroup.LeadingAddon +1 tied: [0.25, 0.37]
+    Combobox.Trigger: [0.82, 0.26]
+    Tabs.Trigger: [0.63, 0.54]
+    Accordion.ItemTrigger: [0.28, 0.47]
+    InputGroup.LeadingAddon +1 tied: [0.25, 0.38]
     FileUpload.PreviewImage: [0.19, 0.47]
-    Drawer.Body: [0.09, 0.38]
+    Drawer.Body: [0.09, 0.39]
     Menu.CheckboxItem +1 tied: [0.09, 0.54]
     Button: [0.08, 0.10]
 ```
@@ -216,6 +216,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/tabs/TabsList.tsx`
 - Read on 2026-12-02
-- Fingerprint `1b0ced62dab5`
+- Fingerprint `7b43667535eb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

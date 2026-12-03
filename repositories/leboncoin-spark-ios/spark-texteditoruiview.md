@@ -38,9 +38,9 @@ similar:
   - codesandbox/sandpack#dist/index.mjs:CodeMirror
   - codesandbox/sandpack#dist/unstyled/index.mjs:CodeMirror
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: ef9047d3463a
+fingerprint: 38476084252b
 ---
 
 # TextEditorUIView
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 42%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
@@ -125,14 +125,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TextEditorUIView: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextFieldUIView: [0.82, 0.37]
-    Input · dumi: [0.53, 0.28]
+    TextFieldUIView: [0.82, 0.38]
+    Input · dumi: [0.53, 0.31]
     Input · playground-react: [0.52, 0.10]
-    CodeMirror · codesandbox/sandpack-react +1 tied: [0.29, 0.13]
+    CodeMirror · codesandbox/sandpack-react +1 tied: [0.29, 0.17]
     SteppedSlider: [0.12, 0.47]
-    ProgressTrackerAccessibilityUIControl: [0.10, 0.41]
-    PanelPresets: [0.08, 0.13]
-    PickerButton: [0.08, 0.32]
+    ProgressTrackerAccessibilityUIControl: [0.10, 0.42]
+    PanelPresets: [0.08, 0.17]
+    PickerButton: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/TextInput/Sources/Core/TextEditor/View/UIKit/TextEditorUIView.swift`
 - Read on 2026-12-02
-- Fingerprint `ef9047d3463a`
+- Fingerprint `38476084252b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/date-picker/lib/quarter-header.component.ts:QuarterHeader
   - tusen-ai/naive-ui#src/carousel/src/CarouselArrow.tsx:CarouselArrow
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7b416acb5b00
+fingerprint: 42432c7da76c
 ---
 
 # YearHeader
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -149,14 +149,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     YearHeader +4 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    CarouselArrow: [0.82, 0.29]
-    FocusTrap: [0.49, 0.31]
-    ThemeSwitcher: [0.38, 0.32]
-    ConditionalPortal: [0.23, 0.27]
-    SimpleTabs: [0.22, 0.27]
+    CarouselArrow: [0.82, 0.32]
+    FocusTrap: [0.49, 0.28]
+    ThemeSwitcher: [0.38, 0.34]
+    ConditionalPortal: [0.23, 0.23]
+    SimpleTabs: [0.22, 0.24]
     Home · playground-react: [0.20, 0.10]
-    Popover: [0.18, 0.24]
-    MicroAnimationContentUIView: [0.08, 0.63]
+    Popover: [0.18, 0.22]
+    MicroAnimationContentUIView: [0.08, 0.61]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -210,6 +210,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/date-picker/lib/year-header.component.ts`
 - Read on 2026-12-02
-- Fingerprint `7b416acb5b00`
+- Fingerprint `42432c7da76c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

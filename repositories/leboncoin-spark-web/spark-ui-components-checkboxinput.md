@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 74.37
+score: 75.66
 dimensions:
   accessibility: null
   api-design: 0.8125
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7875
   i18n: 0
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - mui/base-ui#menu/checkbox-item/MenuCheckboxItem.mjs:MenuCheckboxItem
   - leboncoin/spark-web#packages/components/src/file-upload/FileUploadTrigger.tsx:FileUpload.Trigger
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 786a2227a6f5
+fingerprint: 53196f2e8264
 ---
 
 # CheckboxInput
 
-[← all components](../../README.md) · 74.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 786a2227a6f5
 radar-beta
   title CheckboxInput
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["CheckboxInput"]{1.000, 0.813, 0.787, 0.800, 0.167, 0.917, 0.635, 0.000, 0.200, 1.000, 1.000, 1.000}
+  curve c["CheckboxInput"]{1.000, 0.813, 0.787, 0.800, 0.167, 0.917, 0.792, 0.000, 0.200, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 20%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -120,9 +120,9 @@ CheckboxPrimitive
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [CheckboxIndicator](spark-ui-components-checkboxindicator.md) | `./CheckboxIndicator` | 72.6 |
+| [CheckboxIndicator](spark-ui-components-checkboxindicator.md) | `./CheckboxIndicator` | 73.9 |
 | CheckboxPrimitive | — | _not audited_ |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -134,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CheckboxInput: [0.93, 0.50] radius: 8, color: #1a7f37
-    SwitchInput: [0.82, 0.78]
+    SwitchInput: [0.82, 0.74]
     Combobox.Item +1 tied: [0.47, 0.52]
     MenuCheckboxItem: [0.45, 0.10]
-    FileUpload.Trigger: [0.36, 0.77]
+    FileUpload.Trigger: [0.36, 0.73]
     Combobox.Group +2 tied: [0.23, 0.55]
-    Dropdown.Button: [0.09, 0.53]
-    FormField.Label +1 tied: [0.08, 0.68]
-    RadioInput: [0.08, 0.56]
+    Dropdown.Button: [0.09, 0.48]
+    FormField.Label +1 tied: [0.08, 0.65]
+    RadioInput: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/checkbox/CheckboxInput.tsx`
 - Read on 2026-12-02
-- Fingerprint `786a2227a6f5`
+- Fingerprint `53196f2e8264`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

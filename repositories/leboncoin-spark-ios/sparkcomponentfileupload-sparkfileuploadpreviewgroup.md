@@ -38,9 +38,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/ThemeConfigurationItemView.swift:ThemeConfigurationItemView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Type/PickerConfigurationItemView.swift:PickerConfigurationItemView
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b3ba28bfd087
+fingerprint: a06cb7d42933
 ---
 
 # SparkFileUploadPreviewGroup
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -145,9 +145,9 @@ quadrantChart
     ThemeConfigurationItemView: [0.62, 0.68]
     PickerConfigurationItemView: [0.37, 0.52]
     SparkRatingInput: [0.27, 0.50]
-    AlertDialog.Description +3 tied: [0.25, 0.57]
+    AlertDialog.Description +3 tied: [0.25, 0.60]
     AdaptativeStackIllustrationView: [0.10, 0.68]
-    TextareaGroup.ClearButton: [0.08, 0.60]
+    TextareaGroup.ClearButton: [0.08, 0.63]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -189,6 +189,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/FileUpload/Sources/Core/Components/PreviewGroup/View/SparkFileUploadPreviewGroup.swift`
 - Read on 2026-12-02
-- Fingerprint `b3ba28bfd087`
+- Fingerprint `a06cb7d42933`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

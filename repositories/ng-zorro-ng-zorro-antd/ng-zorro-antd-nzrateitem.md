@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/color-picker/components/PanelPicker/index.tsx:PanelPicker
   - ant-design/ant-design#components/back-top/index.tsx:BackTop
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e2cca3578ccd
+fingerprint: 6cbd501b308b
 ---
 
 # NzRateItem
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -205,6 +205,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/rate/rate-item.component.ts`
 - Read on 2026-12-02
-- Fingerprint `e2cca3578ccd`
+- Fingerprint `6cbd501b308b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

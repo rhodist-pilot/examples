@@ -47,9 +47,9 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/example/ExampleItem.kt:ExampleItem
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/themes/ThemePicker.kt:ThemePicker
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 69a887a07427
+fingerprint: 6e02e499b055
 ---
 
 # Metadata
@@ -182,6 +182,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/metadata.svelte`
 - Read on 2026-12-02
-- Fingerprint `69a887a07427`
+- Fingerprint `6e02e499b055`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

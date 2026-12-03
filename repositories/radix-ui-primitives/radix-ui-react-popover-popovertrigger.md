@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/collapsible/src/collapsible.tsx:CollapsibleTrigger
   - tailwindlabs/headlessui#playgrounds/react/components/button.tsx:Button
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: aefdd11acb1d
+fingerprint: 4d7ae8a05bf7
 ---
 
 # PopoverTrigger
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -152,14 +152,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PopoverTrigger +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    DialogClose +1 tied: [0.82, 0.47]
-    CollapsibleTrigger: [0.79, 0.53]
+    DialogClose +1 tied: [0.82, 0.48]
+    CollapsibleTrigger: [0.79, 0.52]
     Button · playground-react: [0.29, 0.10]
     PasswordToggleFieldToggle: [0.28, 0.47]
-    CopyCodeButton: [0.26, 0.25]
-    AddButton: [0.24, 0.24]
-    ProgressTrackerUIControl: [0.15, 0.84]
-    ProgressTrackerAccessibilityUIControl: [0.08, 0.57]
+    CopyCodeButton: [0.26, 0.29]
+    AddButton: [0.24, 0.28]
+    ProgressTrackerUIControl: [0.15, 0.79]
+    ProgressTrackerAccessibilityUIControl: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -216,6 +216,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/react/popover/src/popover.tsx`
 - Read on 2026-12-02
-- Fingerprint `aefdd11acb1d`
+- Fingerprint `4d7ae8a05bf7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -35,9 +35,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Divider/Sources/Core/View/Deprecated/DividerView.swift:DividerView
   - sveltejs/kit#tests/src/tests/calendar/calendar-spread-props-test.svelte:CalendarSpreadPropsTest
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: da840f5911b1
+fingerprint: 4cc82f30dcea
 ---
 
 # SparkProgressBarIndeterminate
@@ -67,7 +67,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -116,12 +116,12 @@ quadrantChart
     y-axis Low quality --> High quality
     SparkProgressBarIndeterminate: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkProgressBar: [0.82, 0.50]
-    RatingDisplayView: [0.23, 0.54]
-    RatingSimpleLarge: [0.22, 0.45]
-    DividerView: [0.17, 0.26]
-    CalendarSpreadPropsTest: [0.17, 0.27]
+    RatingDisplayView: [0.23, 0.53]
+    RatingSimpleLarge: [0.22, 0.46]
+    DividerView: [0.17, 0.31]
+    CalendarSpreadPropsTest: [0.17, 0.32]
     RatingSimple: [0.12, 0.46]
-    ConfigurationItemView +1 tied: [0.11, 0.42]
+    ConfigurationItemView +1 tied: [0.11, 0.43]
     WaFormatBytes: [0.08, 0.10]
 ```
 
@@ -174,6 +174,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/ProgressBar/Sources/Core/Indeterminate/View/SwiftUI/SparkProgressBarIndeterminate.swift`
 - Read on 2026-12-02
-- Fingerprint `da840f5911b1`
+- Fingerprint `4cc82f30dcea`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

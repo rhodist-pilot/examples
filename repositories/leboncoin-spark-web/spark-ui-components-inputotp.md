@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 76.99
+score: 78.08
 dimensions:
   accessibility: 0.8636
   api-design: 0.8453
   code-quality: 0.8567
   composition: 0.8
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: 0
   performance: 0.1667
@@ -47,14 +47,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/slider/Slider.tsx:Slider
   - leboncoin/spark-web#packages/components/src/file-upload/FileUpload.tsx:FileUpload
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 117d0d51ec2f
+fingerprint: 2968c09481f4
 ---
 
 # InputOTP
 
-[← all components](../../README.md) · 77.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 78.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +64,7 @@ fingerprint: 117d0d51ec2f
 radar-beta
   title InputOTP
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["InputOTP"]{0.864, 1.000, 0.845, 0.813, 0.800, 0.167, 0.857, 0.635, 0.000, 0.544, 0.800, 1.000, 1.000}
+  curve c["InputOTP"]{0.864, 1.000, 0.845, 0.813, 0.800, 0.167, 0.857, 0.792, 0.000, 0.544, 0.800, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 54% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -152,7 +152,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yInputOTP](spark-a11yinputotp.md) | 57.0 |
+| [A11yInputOTP](spark-a11yinputotp.md) | 59.7 |
 
 ## How it compares
 
@@ -163,11 +163,11 @@ quadrantChart
     y-axis Low quality --> High quality
     InputOTP: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioGroup: [0.82, 0.90]
-    Accordion: [0.57, 0.57]
+    Accordion: [0.57, 0.59]
     SegmentedControl: [0.42, 0.76]
     Slider: [0.41, 0.89]
     FileUpload: [0.36, 0.36]
-    SegmentedGauge: [0.30, 0.70]
+    SegmentedGauge: [0.30, 0.71]
     Combobox.Input: [0.19, 0.60]
     Rating: [0.08, 0.21]
 ```
@@ -228,6 +228,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/input-otp/InputOTP.tsx`
 - Read on 2026-12-02
-- Fingerprint `117d0d51ec2f`
+- Fingerprint `2968c09481f4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

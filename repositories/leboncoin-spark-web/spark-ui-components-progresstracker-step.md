@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.92
+score: 79.02
 dimensions:
   accessibility: 1
   api-design: 0.6667
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 0
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/pagination/PaginationPrevTrigger.tsx:Pagination.PrevTrigger
   - leboncoin/spark-web#packages/components/src/dialog/DialogCloseButton.tsx:Dialog.CloseButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 175ef9339539
+fingerprint: c2e6b9eba932
 ---
 
 # ProgressTracker.Step
 
-[← all components](../../README.md) · 77.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 79.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 175ef9339539
 radar-beta
   title ProgressTracker.Step
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["ProgressTracker.Step"]{1.000, 1.000, 0.667, 0.563, 0.800, 0.167, 1.000, 0.635, 0.000, 0.750, 1.000, 1.000, 1.000}
+  curve c["ProgressTracker.Step"]{1.000, 1.000, 0.667, 0.563, 0.800, 0.167, 1.000, 0.792, 0.000, 0.750, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -128,7 +128,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yProgressTracker](spark-a11yprogresstracker.md) | 57.0 |
+| [A11yProgressTracker](spark-a11yprogresstracker.md) | 59.7 |
 
 ## How it compares
 
@@ -140,11 +140,11 @@ quadrantChart
     ProgressTracker.Step: [0.93, 0.50] radius: 8, color: #1a7f37
     Pagination.FirstPageTrigger +3 tied: [0.82, 0.47]
     Dialog.CloseButton +1 tied: [0.62, 0.53]
-    Slider.Thumb: [0.56, 0.45]
+    Slider.Thumb: [0.56, 0.46]
     Dropdown.Popover: [0.53, 0.49]
     Stepper.DecrementButton +1 tied: [0.29, 0.49]
-    MenubarTrigger +1 tied: [0.20, 0.30]
-    CircularMeter.Label: [0.15, 0.39]
+    MenubarTrigger +1 tied: [0.20, 0.29]
+    CircularMeter.Label: [0.15, 0.40]
     Li · docs: [0.08, 0.10]
 ```
 
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/progress-tracker/ProgressTrackerStep.tsx`
 - Read on 2026-12-02
-- Fingerprint `175ef9339539`
+- Fingerprint `c2e6b9eba932`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 56.95
+score: 59.71
 dimensions:
   accessibility: 1
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Checkbox.tsx:A11yCheckbox
   - leboncoin/spark-web#e2e/a11y/pages/Switch.tsx:A11ySwitch
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 61a6b5118842
+fingerprint: 1dcc4c0c284d
 ---
 
 # A11yProgress
 
-[← all components](../../README.md) · 57.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 59.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 61a6b5118842
 radar-beta
   title A11yProgress
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11yProgress"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yProgress"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -132,8 +132,8 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Progress | `@spark-ui/components/progress` | _not audited_ |
-| [Progress.Label](spark-ui-components-progress-label.md) | `@spark-ui/components/progress` | 72.0 |
-| [Progress.Track](spark-ui-components-progress-track.md) | `@spark-ui/components/progress` | 65.5 |
+| [Progress.Label](spark-ui-components-progress-label.md) | `@spark-ui/components/progress` | 73.3 |
+| [Progress.Track](spark-ui-components-progress-track.md) | `@spark-ui/components/progress` | 66.8 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -208,6 +208,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/Progress.tsx`
 - Read on 2026-12-02
-- Fingerprint `61a6b5118842`
+- Fingerprint `1dcc4c0c284d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

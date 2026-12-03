@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 51.19
+score: 52.45
 dimensions:
   accessibility: null
   api-design: 0.25
   code-quality: 1
   composition: 0.375
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.1429
   i18n: 0.8
   performance: 0.1667
@@ -48,14 +48,14 @@ similar:
   - huntabyte/bits-ui#docs/src/routes/(docs)/sink/date-field.svelte:DateField
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-singleton.svelte:TooltipDemoSingleton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 25d1d9864a9e
+fingerprint: c7ffa63e4c36
 ---
 
 # TableHeaderRowRenderer
 
-[← all components](../../README.md) · 51.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 52.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -65,7 +65,7 @@ fingerprint: 25d1d9864a9e
 radar-beta
   title TableHeaderRowRenderer
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["TableHeaderRowRenderer"]{1.000, 0.250, 0.143, 0.000, 0.167, 1.000, 0.635, 0.800, 0.000, 0.375, 1.000, 1.000}
+  curve c["TableHeaderRowRenderer"]{1.000, 0.250, 0.143, 0.000, 0.167, 1.000, 0.792, 0.800, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -140,7 +140,7 @@ tr                    text from i18n
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TableColumnHeader](spark-ui-components-tablecolumnheader.md) | `./TableColumnHeader` | 57.0 |
+| [TableColumnHeader](spark-ui-components-tablecolumnheader.md) | `./TableColumnHeader` | 58.1 |
 
 ## What is built on it
 
@@ -148,7 +148,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TableRoot](spark-ui-components-tableroot.md) | 60.3 |
+| [TableRoot](spark-ui-components-tableroot.md) | 61.5 |
 
 ## How it compares
 
@@ -158,14 +158,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TableHeaderRowRenderer: [0.93, 0.50] radius: 8, color: #1a7f37
-    TableBodyRowRenderer: [0.82, 0.44]
-    Page · repo/ssr-testing: [0.27, 0.67]
-    Combobox.SelectedItems: [0.17, 0.89]
-    DateField +2 tied: [0.11, 0.59]
-    Projects: [0.10, 0.59]
-    TooltipTetherRegistryTest: [0.10, 0.88]
-    CalendarDemo +6 tied: [0.10, 0.58]
-    AccordionSingleForceMountTest: [0.08, 0.90]
+    TableBodyRowRenderer: [0.82, 0.43]
+    Page · repo/ssr-testing: [0.27, 0.53]
+    Combobox.SelectedItems: [0.17, 0.90]
+    DateField +2 tied: [0.11, 0.56]
+    Projects: [0.10, 0.56]
+    TooltipTetherRegistryTest: [0.10, 0.86]
+    CalendarDemo +6 tied: [0.10, 0.55]
+    AccordionSingleForceMountTest: [0.08, 0.88]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -211,6 +211,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/table/internal/TableHeaderRowRenderer.tsx`
 - Read on 2026-12-02
-- Fingerprint `25d1d9864a9e`
+- Fingerprint `c7ffa63e4c36`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

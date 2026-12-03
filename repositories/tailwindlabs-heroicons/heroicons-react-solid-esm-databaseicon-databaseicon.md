@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/heroicons#solid/esm/BriefcaseIcon.js:BriefcaseIcon
   - tailwindlabs/heroicons#outline/esm/CameraIcon.js:CameraIcon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a0484d3f4766
+fingerprint: 07252df044e3
 ---
 
 # DatabaseIcon
@@ -159,6 +159,6 @@ quadrantChart
 
 - Source: `solid/esm/DatabaseIcon.js`
 - Read on 2026-12-02
-- Fingerprint `a0484d3f4766`
+- Fingerprint `07252df044e3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

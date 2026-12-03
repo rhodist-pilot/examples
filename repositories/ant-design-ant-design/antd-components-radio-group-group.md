@@ -41,9 +41,9 @@ similar:
   - react-component/rate#es/Rate.js:Rate
   - ant-design/x#es/sender/SenderSwitch.js:SenderSwitch
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7a2f3f18ee0f
+fingerprint: "11e219593000"
 ---
 
 # Group
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 91% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 73% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -132,7 +132,7 @@ quadrantChart
     ColorPicker · rc-component/color-picker: [0.82, 0.39]
     Slider: [0.73, 0.10]
     Checkbox: [0.58, 0.90]
-    Rate: [0.46, 0.44]
+    Rate: [0.46, 0.51]
     SenderSwitch: [0.35, 0.22]
     Cascader: [0.33, 0.47]
     TypedSegmented: [0.29, 0.55]
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/radio/group.tsx`
 - Read on 2026-12-02
-- Fingerprint `7a2f3f18ee0f`
+- Fingerprint `11e219593000`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

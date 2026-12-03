@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 72.44
+score: 73.54
 dimensions:
   accessibility: 0.8461
   api-design: 0.7143
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.75
   i18n: 0
   performance: 0.1667
@@ -44,14 +44,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/pagination/PaginationPrevTrigger.tsx:Pagination.PrevTrigger
   - leboncoin/spark-web#packages/components/src/breadcrumb/BreadcrumbItem.tsx:Breadcrumb.Item
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2f5acbbd1e2f
+fingerprint: 2c45f1993eb4
 ---
 
 # Pagination.Item
 
-[← all components](../../README.md) · 72.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 73.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: 2f5acbbd1e2f
 radar-beta
   title Pagination.Item
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Pagination.Item"]{0.846, 1.000, 0.714, 0.750, 0.800, 0.167, 1.000, 0.635, 0.000, 0.000, 0.750, 1.000, 0.870}
+  curve c["Pagination.Item"]{0.846, 1.000, 0.714, 0.750, 0.800, 0.167, 1.000, 0.792, 0.000, 0.000, 0.750, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -123,7 +123,7 @@ li         text from computed
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Button](spark-ui-components-button.md) | `../button` | 83.4 |
+| [Button](spark-ui-components-button.md) | `../button` | 84.5 |
 
 ## How it compares
 
@@ -134,12 +134,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Pagination.Item: [0.93, 0.50] radius: 8, color: #1a7f37
     Pagination.FirstPageTrigger +3 tied: [0.82, 0.66]
-    Breadcrumb.Item: [0.20, 0.54]
+    Breadcrumb.Item: [0.20, 0.55]
     Menu.LinkItem: [0.12, 0.90]
     FileUpload.AcceptedFile: [0.12, 0.78]
     Combobox.ClearButton: [0.11, 0.70]
     ProgressTracker.Step: [0.10, 0.73]
-    InputGroup.ClearButton: [0.10, 0.84]
+    InputGroup.ClearButton: [0.10, 0.85]
     IconButton: [0.08, 0.36]
 ```
 
@@ -181,6 +181,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/pagination/PaginationItem.tsx`
 - Read on 2026-12-02
-- Fingerprint `2f5acbbd1e2f`
+- Fingerprint `2c45f1993eb4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

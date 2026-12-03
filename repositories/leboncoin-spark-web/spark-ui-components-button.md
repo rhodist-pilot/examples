@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 83.42
+score: 84.55
 dimensions:
   accessibility: 1
   api-design: 0.9206
   code-quality: 0.8211
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7847
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/tabs/TabsContent.tsx:Tabs.Content
   - leboncoin/spark-web#packages/components/src/radio-group/RadioInput.tsx:RadioInput
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c614788d9b3c
+fingerprint: 00b10db1e6e9
 ---
 
 # Button
 
-[← all components](../../README.md) · 83.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 84.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: c614788d9b3c
 radar-beta
   title Button
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Button"]{1.000, 1.000, 0.921, 0.785, 0.740, 0.167, 0.821, 0.635, 1.000, 0.778, 0.750, 1.000, 1.000}
+  curve c["Button"]{1.000, 1.000, 0.921, 0.785, 0.740, 0.167, 0.821, 0.792, 1.000, 0.778, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 82% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 78% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -118,12 +118,12 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [IconButton](spark-ui-components-iconbutton.md) | 69.2 |
-| [Pagination.Item](spark-ui-components-pagination-item.md) | 72.4 |
-| [ScrollingList.SkipButton](spark-ui-components-scrollinglist-skipbutton.md) | 72.5 |
-| [Table.BulkBarClearButton](spark-ui-components-table-bulkbarclearbutton.md) | 74.2 |
-| [Table.BulkBarSelectAllButton](spark-ui-components-table-bulkbarselectallbutton.md) | 74.2 |
-| [Tabs.List](spark-ui-components-tabs-list.md) | 79.9 |
+| [IconButton](spark-ui-components-iconbutton.md) | 70.3 |
+| [Pagination.Item](spark-ui-components-pagination-item.md) | 73.5 |
+| [ScrollingList.SkipButton](spark-ui-components-scrollinglist-skipbutton.md) | 73.6 |
+| [Table.BulkBarClearButton](spark-ui-components-table-bulkbarclearbutton.md) | 75.3 |
+| [Table.BulkBarSelectAllButton](spark-ui-components-table-bulkbarselectallbutton.md) | 75.3 |
+| [Tabs.List](spark-ui-components-tabs-list.md) | 81.0 |
 
 ## How it compares
 
@@ -133,12 +133,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Button · spark-ui/components: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioIndicator: [0.82, 0.36]
-    Breadcrumb.Link: [0.78, 0.34]
-    Combobox.Disclosure: [0.62, 0.36]
-    Tabs.Content: [0.41, 0.43]
-    RadioInput: [0.40, 0.36]
-    Accordion.Item +12 tied: [0.31, 0.42]
+    RadioIndicator: [0.82, 0.37]
+    Breadcrumb.Link: [0.78, 0.35]
+    Combobox.Disclosure: [0.62, 0.37]
+    Tabs.Content: [0.41, 0.44]
+    RadioInput: [0.40, 0.37]
+    Accordion.Item +12 tied: [0.31, 0.43]
     Button · bits-ui: [0.19, 0.10]
     ToggleGroup.Toggle: [0.08, 0.47]
 ```
@@ -182,6 +182,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/button/Button.tsx`
 - Read on 2026-12-02
-- Fingerprint `c614788d9b3c`
+- Fingerprint `00b10db1e6e9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

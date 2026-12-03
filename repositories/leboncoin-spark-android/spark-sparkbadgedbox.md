@@ -134,7 +134,7 @@ quadrantChart
     SparkBadgedBox: [0.93, 0.50] radius: 8, color: #1a7f37
     CatalogTabBar: [0.82, 0.10]
     NavigationBarItemLayout: [0.42, 0.28]
-    Carousel.Slides: [0.36, 0.43]
+    Carousel.Slides: [0.36, 0.45]
     SlotArea: [0.29, 0.21]
     LabelledDivider: [0.28, 0.46]
     BackdropStack: [0.28, 0.18]

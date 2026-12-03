@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/ColorTokensConfigurationItemView.swift:ColorTokensConfigurationItemView
   - umijs/dumi#theme-default/slots/SearchBar/Input.js:Input
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8978c180cb16
+fingerprint: c4e7193c5179
 ---
 
 # TextField
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 43%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
@@ -126,11 +126,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TextField: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextFieldConfigurationItemView: [0.82, 0.53]
+    TextFieldConfigurationItemView: [0.82, 0.52]
     ToggleConfigurationItemView: [0.45, 0.52]
-    TextFieldUIView: [0.35, 0.40]
-    ColorTokensConfigurationItemView: [0.14, 0.37]
-    Input · dumi: [0.11, 0.31]
+    TextFieldUIView: [0.35, 0.41]
+    ColorTokensConfigurationItemView: [0.14, 0.39]
+    Input · dumi: [0.11, 0.33]
     Input · playground-react: [0.10, 0.10]
     TextEditorUIView: [0.10, 0.55]
     SparkToggle: [0.08, 0.54]
@@ -189,6 +189,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Type/TextFieldConfigurationItemView.swift`
 - Read on 2026-12-02
-- Fingerprint `8978c180cb16`
+- Fingerprint `c4e7193c5179`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

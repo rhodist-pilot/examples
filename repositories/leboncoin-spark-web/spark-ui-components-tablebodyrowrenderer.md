@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 48.79
+score: 49.88
 dimensions:
   accessibility: 0.5
   api-design: 0.25
   code-quality: 1
   composition: 0.375
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.1429
   i18n: 0.8
   performance: 0.1667
@@ -49,14 +49,14 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/primitive-merge/page.tsx:Page
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxSelectedItems.tsx:Combobox.SelectedItems
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e84d5eaca627
+fingerprint: cfdd92899678
 ---
 
 # TableBodyRowRenderer
 
-[← all components](../../README.md) · 48.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 49.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -66,7 +66,7 @@ fingerprint: e84d5eaca627
 radar-beta
   title TableBodyRowRenderer
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["TableBodyRowRenderer"]{0.500, 1.000, 0.250, 0.143, 0.000, 0.167, 1.000, 0.635, 0.800, 0.000, 0.375, 1.000, 1.000}
+  curve c["TableBodyRowRenderer"]{0.500, 1.000, 0.250, 0.143, 0.000, 0.167, 1.000, 0.792, 0.800, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -144,7 +144,7 @@ tr                        text from i18n
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TableBodyCellRenderer](spark-ui-components-tablebodycellrenderer.md) | `./TableBodyCellRenderer` | 53.7 |
+| [TableBodyCellRenderer](spark-ui-components-tablebodycellrenderer.md) | `./TableBodyCellRenderer` | 54.9 |
 
 ## What is built on it
 
@@ -152,7 +152,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TableRoot](spark-ui-components-tableroot.md) | 60.3 |
+| [TableRoot](spark-ui-components-tableroot.md) | 61.5 |
 
 ## How it compares
 
@@ -164,12 +164,12 @@ quadrantChart
     TableBodyRowRenderer: [0.93, 0.50] radius: 8, color: #1a7f37
     TableHeaderRowRenderer: [0.82, 0.55]
     PickerButton: [0.29, 0.90]
-    PanelPresets: [0.29, 0.68]
-    Page · repo/ssr-testing: [0.17, 0.67]
-    Combobox.SelectedItems: [0.12, 0.85]
+    PanelPresets: [0.29, 0.67]
+    Page · repo/ssr-testing: [0.17, 0.58]
+    Combobox.SelectedItems: [0.12, 0.87]
     IconButtonBellShakeScenario: [0.11, 0.77]
-    DateField +2 tied: [0.09, 0.61]
-    Projects: [0.08, 0.62]
+    DateField +2 tied: [0.09, 0.60]
+    Projects: [0.08, 0.60]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -215,6 +215,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/table/internal/TableBodyRowRenderer.tsx`
 - Read on 2026-12-02
-- Fingerprint `e84d5eaca627`
+- Fingerprint `cfdd92899678`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -34,9 +34,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Main/ItemConfigurationView.swift:ItemConfigurationView
   - shoelace-style/webawesome#packages/webawesome/src/components/relative-time/relative-time.ts:WaRelativeTime
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bfbd46a4b6a7
+fingerprint: 8105bb5fbebc
 ---
 
 # RatingDisplayView
@@ -66,7 +66,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -118,13 +118,13 @@ quadrantChart
     y-axis Low quality --> High quality
     RatingDisplayView: [0.93, 0.50] radius: 8, color: #1a7f37
     DividerView: [0.82, 0.29]
-    SparkDivider: [0.67, 0.31]
+    SparkDivider: [0.67, 0.32]
     ConfigurationItemView +1 tied: [0.52, 0.41]
-    WaRelativeTime: [0.27, 0.22]
+    WaRelativeTime: [0.27, 0.14]
     Snackbar: [0.13, 0.10]
     Layout.Content +2 tied: [0.11, 0.29]
-    WaFormatNumber: [0.09, 0.25]
-    WaFormatBytes: [0.08, 0.17]
+    WaFormatNumber: [0.09, 0.18]
+    WaFormatBytes: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -174,6 +174,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Rating/Sources/Core/Deprecated/View/SwiftUI/RatingDisplayView.swift`
 - Read on 2026-12-02
-- Fingerprint `bfbd46a4b6a7`
+- Fingerprint `8105bb5fbebc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/h3.svelte:H3
   - huntabyte/bits-ui#docs/src/lib/components/markdown/h5.svelte:H5
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c341000cc9fa
+fingerprint: 7f78f52dfa88
 ---
 
 # H4
@@ -196,6 +196,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/markdown/h4.svelte`
 - Read on 2026-12-02
-- Fingerprint `c341000cc9fa`
+- Fingerprint `7f78f52dfa88`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

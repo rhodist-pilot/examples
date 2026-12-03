@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 56.98
+score: 58.07
 dimensions:
   accessibility: 0.8929
   api-design: 0.4
   code-quality: 0.7917
   composition: 0.375
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.1429
   i18n: 0.5
   performance: 0.1667
@@ -48,14 +48,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/css-vars/css-vars-details-mobile.svelte:CssVarsDetailsMobile
   - tailwindlabs/headlessui#playgrounds/vue/src/components/dialog/slide-over.vue:SlideOver
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 514f92349e80
+fingerprint: 912005462e3c
 ---
 
 # TableColumnHeader
 
-[← all components](../../README.md) · 57.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 58.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -65,7 +65,7 @@ fingerprint: 514f92349e80
 radar-beta
   title TableColumnHeader
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["TableColumnHeader"]{0.893, 1.000, 0.400, 0.143, 0.000, 0.167, 0.792, 0.635, 0.500, 0.733, 0.375, 1.000, 1.000}
+  curve c["TableColumnHeader"]{0.893, 1.000, 0.400, 0.143, 0.000, 0.167, 0.792, 0.792, 0.500, 0.733, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 73% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -152,8 +152,8 @@ th                     text from computed  ·  onKeyDown  ·  role="columnheader
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Icon](spark-ui-components-icon.md) | `../../icon` | 75.6 |
-| [TableColumnResizer](spark-ui-components-tablecolumnresizer.md) | `./TableColumnResizer` | 55.1 |
+| [Icon](spark-ui-components-icon.md) | `../../icon` | 76.9 |
+| [TableColumnResizer](spark-ui-components-tablecolumnresizer.md) | `./TableColumnResizer` | 56.3 |
 
 ## What is built on it
 
@@ -161,7 +161,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TableHeaderRowRenderer](spark-ui-components-tableheaderrowrenderer.md) | 51.2 |
+| [TableHeaderRowRenderer](spark-ui-components-tableheaderrowrenderer.md) | 52.5 |
 
 ## How it compares
 
@@ -171,14 +171,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TableColumnHeader: [0.93, 0.50] radius: 8, color: #1a7f37
-    DocPageHeader: [0.82, 0.75]
-    ConditionalPortal: [0.32, 0.78]
-    Home · playground-react: [0.30, 0.34]
-    CssVarsDetailsMobile: [0.24, 0.90]
-    SlideOver: [0.21, 0.84]
-    TooltipDemoControlledTriggerId: [0.20, 0.78]
-    Home · playground-react +1 tied: [0.19, 0.42]
-    MeterDemoCustom +1 tied: [0.08, 0.47]
+    DocPageHeader: [0.82, 0.70]
+    ConditionalPortal: [0.32, 0.52]
+    Home · playground-react: [0.30, 0.10]
+    CssVarsDetailsMobile: [0.24, 0.87]
+    SlideOver: [0.21, 0.61]
+    TooltipDemoControlledTriggerId: [0.20, 0.74]
+    Home · playground-react +1 tied: [0.19, 0.18]
+    MeterDemoCustom +1 tied: [0.08, 0.40]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -234,6 +234,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/table/internal/TableColumnHeader.tsx`
 - Read on 2026-12-02
-- Fingerprint `514f92349e80`
+- Fingerprint `912005462e3c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

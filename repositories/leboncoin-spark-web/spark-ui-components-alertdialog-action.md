@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.09
+score: 80.35
 dimensions:
   accessibility: null
   api-design: 0.9167
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.6875
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogTrigger.tsx:AlertDialog.Trigger
   - leboncoin/spark-web#packages/components/src/dialog/DialogClose.tsx:Dialog.Close
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3e44f97e4822
+fingerprint: a0ec64f1305c
 ---
 
 # AlertDialog.Action
 
-[← all components](../../README.md) · 79.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 3e44f97e4822
 radar-beta
   title AlertDialog.Action
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["AlertDialog.Action"]{1.000, 0.917, 0.688, 0.700, 0.167, 0.917, 0.635, 1.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["AlertDialog.Action"]{1.000, 0.917, 0.688, 0.700, 0.167, 0.917, 0.792, 1.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -126,8 +126,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yAlertDialog](spark-a11yalertdialog.md) | 48.8 |
-| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-alert-dialog-page-page.md) | 57.5 |
+| [A11yAlertDialog](spark-a11yalertdialog.md) | 51.5 |
+| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-alert-dialog-page-page.md) | 53.0 |
 | [AlertDialogDemo](../huntabyte-bits-ui/docs-alertdialogdemo.md) | 58.4 |
 | [DialogAlertDialogNestedTest](../sveltejs-kit/tests-dialogalertdialognestedtest.md) | 70.2 |
 | [AlertDialogTest](../sveltejs-kit/tests-alertdialogtest.md) | 76.0 |
@@ -193,6 +193,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/alert-dialog/AlertDialogAction.tsx`
 - Read on 2026-12-02
-- Fingerprint `3e44f97e4822`
+- Fingerprint `a0ec64f1305c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

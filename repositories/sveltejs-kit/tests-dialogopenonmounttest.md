@@ -41,9 +41,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dropdown-menu/dropdown-menu-initially-open-test.svelte:DropdownMenuInitiallyOpenTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-transition.svelte:TooltipDemoTransition
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f5a81b1ff0d6
+fingerprint: 55c9b144a7d9
 ---
 
 # DialogOpenOnMountTest
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -123,8 +123,8 @@ Dialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 80.4 |
-| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 65.5 |
+| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 81.6 |
+| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 66.8 |
 | Dialog.Root | `bits-ui` | _not audited_ |
 | Opener | `./dialog-open-on-mount-opener.svelte` | _not audited_ |
 
@@ -202,6 +202,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `tests/src/tests/dialog/dialog-open-on-mount-test.svelte`
 - Read on 2026-12-02
-- Fingerprint `f5a81b1ff0d6`
+- Fingerprint `55c9b144a7d9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

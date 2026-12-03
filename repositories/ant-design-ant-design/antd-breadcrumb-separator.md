@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/ContentColor.kt:EmphasizeDim2
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/ContentColor.kt:EmphasizeDim3
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 04bd469fa78b
+fingerprint: ec529d5693b9
 ---
 
 # Breadcrumb.Separator
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -175,6 +175,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/breadcrumb/BreadcrumbSeparator.tsx`
 - Read on 2026-12-02
-- Fingerprint `04bd469fa78b`
+- Fingerprint `ec529d5693b9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

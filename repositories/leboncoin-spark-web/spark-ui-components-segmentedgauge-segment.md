@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 82.01
+score: 83.14
 dimensions:
   accessibility: 1
   api-design: 0.9167
   code-quality: 0.95
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.6875
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownDivider.tsx:Dropdown.Divider
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogBody.tsx:AlertDialog.Body
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 09b28b9c2e02
+fingerprint: 254e83cb577a
 ---
 
 # SegmentedGauge.Segment
 
-[← all components](../../README.md) · 82.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 83.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 09b28b9c2e02
 radar-beta
   title SegmentedGauge.Segment
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SegmentedGauge.Segment"]{1.000, 1.000, 0.917, 0.688, 0.740, 0.167, 0.950, 0.635, 1.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["SegmentedGauge.Segment"]{1.000, 1.000, 0.917, 0.688, 0.740, 0.167, 0.950, 0.792, 1.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -122,12 +122,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SegmentedGauge.Segment: [0.93, 0.50] radius: 8, color: #1a7f37
-    SegmentedGauge.Track: [0.82, 0.31]
-    InputGroup.LeadingAddon +1 tied: [0.44, 0.27]
-    Dropdown.Divider: [0.33, 0.26]
-    AlertDialog.Body +1 tied: [0.23, 0.35]
-    Stepper.Input: [0.15, 0.19]
-    Drawer.Body: [0.14, 0.29]
+    SegmentedGauge.Track: [0.82, 0.32]
+    InputGroup.LeadingAddon +1 tied: [0.44, 0.30]
+    Dropdown.Divider: [0.33, 0.28]
+    AlertDialog.Body +1 tied: [0.23, 0.36]
+    Stepper.Input: [0.15, 0.22]
+    Drawer.Body: [0.14, 0.31]
     Popover.Content: [0.11, 0.37]
     Wave: [0.08, 0.10]
 ```
@@ -181,6 +181,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/segmented-gauge/SegmentedGaugeSegment.tsx`
 - Read on 2026-12-02
-- Fingerprint `09b28b9c2e02`
+- Fingerprint `254e83cb577a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

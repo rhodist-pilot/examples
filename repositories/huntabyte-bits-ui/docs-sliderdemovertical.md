@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/InputOTP/Sources/Core/View/Internal/InputOTPSlot.swift:InputOTPSlot
   - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo.svelte:MeterDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: db8b9f51d5bb
+fingerprint: fa15303cd6d1
 ---
 
 # SliderDemoVertical
@@ -114,7 +114,7 @@ div
 | :--- | :--- | ---: |
 | Slider.Range | `bits-ui` | _not audited_ |
 | Slider.Root | `bits-ui` | _not audited_ |
-| [Slider.Thumb](../leboncoin-spark-web/spark-ui-components-slider-thumb.md) | `bits-ui` | 75.4 |
+| [Slider.Thumb](../leboncoin-spark-web/spark-ui-components-slider-thumb.md) | `bits-ui` | 76.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -138,7 +138,7 @@ quadrantChart
     InputOTPSlot: [0.79, 0.66]
     MeterDemo: [0.63, 0.46]
     ProgressDemo: [0.40, 0.44]
-    CustomPortalContainer: [0.32, 0.44]
+    CustomPortalContainer: [0.32, 0.38]
     ContentView: [0.09, 0.90]
     SwitchDemo: [0.08, 0.46]
     DataAttrsValueContent +1 tied: [0.08, 0.55]
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/slider-demo-vertical.svelte`
 - Read on 2026-12-02
-- Fingerprint `db8b9f51d5bb`
+- Fingerprint `fa15303cd6d1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

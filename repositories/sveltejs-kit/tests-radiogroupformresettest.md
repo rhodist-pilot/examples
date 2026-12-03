@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/theme-switcher.svelte:ThemeSwitcher
   - sveltejs/kit#tests/src/tests/radio-group/radio-group-test.svelte:RadioGroupTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 1ea2b8d38a43
+fingerprint: 1c39a8ede9e9
 ---
 
 # RadioGroupFormResetTest
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -147,14 +147,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RadioGroupFormResetTest: [0.93, 0.50] radius: 8, color: #1a7f37
-    DialogShadowRootTest: [0.82, 0.53]
-    TooltipDemoControlledTriggerId: [0.65, 0.10]
-    TabsTest: [0.63, 0.34]
-    ThemeSwitcher: [0.45, 0.16]
-    RadioGroupTest: [0.36, 0.37]
-    TooltipScrollContainerTest: [0.21, 0.43]
+    DialogShadowRootTest: [0.82, 0.52]
+    TooltipDemoControlledTriggerId: [0.65, 0.19]
+    TabsTest: [0.63, 0.38]
+    ThemeSwitcher: [0.45, 0.23]
+    RadioGroupTest: [0.36, 0.40]
+    TooltipScrollContainerTest: [0.21, 0.45]
     ConditionalPortal: [0.10, 0.10]
-    TooltipTriggerTeardownTest: [0.08, 0.43]
+    TooltipTriggerTeardownTest: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -210,6 +210,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `tests/src/tests/radio-group/radio-group-form-reset-test.svelte`
 - Read on 2026-12-02
-- Fingerprint `1ea2b8d38a43`
+- Fingerprint `1c39a8ede9e9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

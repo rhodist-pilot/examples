@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 73.36
+score: 74.68
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dialog/DialogOverlay.tsx:Dialog.Overlay
   - leboncoin/spark-web#packages/components/src/dialog/DialogTitle.tsx:Dialog.Title
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: cf4525dcd312
+fingerprint: e0ebfad30a0a
 ---
 
 # Chip.LeadingIcon
 
-[← all components](../../README.md) · 73.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 74.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: cf4525dcd312
 radar-beta
   title Chip.LeadingIcon
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Chip.LeadingIcon"]{1.000, 0.833, 0.563, 0.700, 0.167, 1.000, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["Chip.LeadingIcon"]{1.000, 0.833, 0.563, 0.700, 0.167, 1.000, 0.792, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -116,7 +116,7 @@ ChipIcon
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ChipIcon](spark-ui-components-chipicon.md) | `./ChipIcon` | 73.3 |
+| [ChipIcon](spark-ui-components-chipicon.md) | `./ChipIcon` | 74.5 |
 
 ## Measures the same as
 
@@ -140,10 +140,10 @@ quadrantChart
     y-axis Low quality --> High quality
     Chip.LeadingIcon +14 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     InputAddon: [0.82, 0.62]
-    Badge +1 tied: [0.52, 0.35]
+    Badge +1 tied: [0.52, 0.34]
     Slot: [0.43, 0.54]
     AlertDialog.Description +3 tied: [0.21, 0.38]
-    Popover.CloseButton: [0.18, 0.65]
+    Popover.CloseButton: [0.18, 0.64]
     TextareaGroup.ClearButton: [0.10, 0.45]
     Accordion.Item +12 tied: [0.09, 0.90]
     Label: [0.08, 0.50]
@@ -176,6 +176,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/chip/ChipLeadingIcon.tsx`
 - Read on 2026-12-02
-- Fingerprint `cf4525dcd312`
+- Fingerprint `e0ebfad30a0a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/slider/components/slider-range.svelte:SliderRange
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/switch/components/switch-thumb.svelte:SwitchThumb
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8ad3eee9bc53
+fingerprint: 4b7773049c37
 ---
 
 # ScrollAreaDemoCustom
@@ -191,6 +191,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/scroll-area-demo-custom.svelte`
 - Read on 2026-12-02
-- Fingerprint `8ad3eee9bc53`
+- Fingerprint `4b7773049c37`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

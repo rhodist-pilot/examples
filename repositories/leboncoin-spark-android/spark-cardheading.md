@@ -142,7 +142,7 @@ quadrantChart
     CommandWrapper: [0.26, 0.60]
     NavigationBarItemLayout: [0.20, 0.56]
     ScenarioShowcase: [0.16, 0.10]
-    AnimatedButtons +1 tied: [0.16, 0.61]
+    AnimatedButtons +1 tied: [0.16, 0.65]
     OnlineIndicator: [0.15, 0.79]
     TabBackgroundLineDeprecated: [0.08, 0.66]
 ```

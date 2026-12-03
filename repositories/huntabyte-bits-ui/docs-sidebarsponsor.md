@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/link-preview-demo.svelte:LinkPreviewDemo
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-built-in-transition.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 212ba5e0e12b
+fingerprint: 272e7a108949
 ---
 
 # SidebarSponsor
@@ -152,12 +152,12 @@ quadrantChart
     SidebarSponsor: [0.93, 0.50] radius: 8, color: #1a7f37
     SidebarSponsorMobile: [0.82, 0.50]
     Home · playground-react: [0.18, 0.10]
-    AvatarDemoLinkPreview +1 tied: [0.16, 0.44]
-    Home · playground-react: [0.12, 0.18]
-    DocsPager: [0.11, 0.55]
-    CollapsibleHiddenUntilFoundDemo: [0.09, 0.44]
-    ExampleMenu: [0.08, 0.19]
-    Home · playground-react: [0.08, 0.19]
+    AvatarDemoLinkPreview +1 tied: [0.16, 0.45]
+    Home · playground-react: [0.12, 0.16]
+    DocsPager: [0.11, 0.54]
+    CollapsibleHiddenUntilFoundDemo: [0.09, 0.45]
+    ExampleMenu: [0.08, 0.17]
+    Home · playground-react: [0.08, 0.17]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -213,6 +213,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/sidebar-sponsor.svelte`
 - Read on 2026-12-02
-- Fingerprint `212ba5e0e12b`
+- Fingerprint `272e7a108949`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -124,7 +124,7 @@ quadrantChart
     Chip: [0.41, 0.90]
     ChipSelectable: [0.23, 0.87]
     Progressbar: [0.16, 0.83]
-    WaFormatNumber: [0.14, 0.67]
+    WaFormatNumber: [0.14, 0.59]
     ChipDashed: [0.08, 0.85]
 ```
 

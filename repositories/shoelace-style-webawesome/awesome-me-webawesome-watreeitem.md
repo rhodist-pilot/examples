@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 79.94
+score: 76.33
 dimensions:
   accessibility: 0.8333
   api-design: 0.9444
   code-quality: 0.9
   composition: 1
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.4048
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 15
 failing:
   - changelog
   - edge-case-coverage
@@ -30,6 +30,7 @@ failing:
   - import-hygiene
   - input-documentation
   - loading-state-handling
+  - no-known-vulnerabilities
   - no-raw-markup
   - semantic-elements
   - state-coverage
@@ -44,14 +45,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/dialog/dialog.ts:WaDialog
   - shoelace-style/webawesome#packages/webawesome/src/components/tab-panel/tab-panel.ts:WaTabPanel
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9dcbdc0dbf55
+fingerprint: a34a72e48fe3
 ---
 
 # WaTreeItem
 
-[← all components](../../README.md) · 79.9 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 76.3 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -61,7 +62,7 @@ fingerprint: 9dcbdc0dbf55
 radar-beta
   title WaTreeItem
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaTreeItem"]{0.833, 1.000, 0.944, 0.405, 0.740, 0.167, 0.900, 1.000, 1.000, 0.500, 1.000, 1.000, 0.826}
+  curve c["WaTreeItem"]{0.833, 1.000, 0.944, 0.405, 0.740, 0.167, 0.900, 0.500, 1.000, 0.500, 1.000, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -76,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -91,6 +92,7 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -151,13 +153,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaTreeItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaOption: [0.82, 0.23]
-    WaTab: [0.73, 0.56]
-    WaCopyButton: [0.37, 0.10]
+    WaOption: [0.82, 0.24]
+    WaTab: [0.73, 0.55]
+    WaCopyButton: [0.37, 0.12]
     WaDialog: [0.34, 0.30]
-    WaTabPanel: [0.10, 0.47]
+    WaTabPanel: [0.10, 0.46]
     WaTree: [0.09, 0.12]
-    NzAlertMarquee: [0.09, 0.70]
+    NzAlertMarquee: [0.09, 0.90]
     WaBreadcrumb: [0.08, 0.31]
 ```
 
@@ -217,6 +219,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/tree-item/tree-item.ts`
 - Read on 2026-12-02
-- Fingerprint `9dcbdc0dbf55`
+- Fingerprint `a34a72e48fe3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

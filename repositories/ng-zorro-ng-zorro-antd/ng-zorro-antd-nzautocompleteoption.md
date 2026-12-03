@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListPrevButton.tsx:ScrollingList.PrevButton
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/menu/menu.ts:MenuItem
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c33b9a7e5f1a
+fingerprint: 13d3813559b3
 ---
 
 # NzAutocompleteOption
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 30%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -140,10 +140,10 @@ quadrantChart
     NzAutocompleteOption: [0.93, 0.50] radius: 8, color: #1a7f37
     MenuItem · fixture/feature-barrel-compound: [0.82, 0.41]
     NMenuOption: [0.46, 0.23]
-    ScrollingList.NextButton +1 tied: [0.26, 0.30]
+    ScrollingList.NextButton +1 tied: [0.26, 0.34]
     MenuItem · headlessui/vue: [0.16, 0.76]
     NgAntdColorBlock: [0.14, 0.24]
-    WaTab: [0.13, 0.76]
+    WaTab: [0.13, 0.62]
     NzSelectClear: [0.12, 0.27]
     NzUploadBtn: [0.08, 0.10]
 ```
@@ -200,6 +200,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/auto-complete/autocomplete-option.component.ts`
 - Read on 2026-12-02
-- Fingerprint `c33b9a7e5f1a`
+- Fingerprint `13d3813559b3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

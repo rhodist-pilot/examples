@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/icons/src/icons/AddFill.tsx:AddFill
   - leboncoin/spark-web#packages/icons/src/icons/AddImageFill.tsx:AddImageFill
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 96d7930122c5
+fingerprint: 1eb0122f72a6
 ---
 
 # AlertOutline
@@ -122,8 +122,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Callout](spark-callout.md) | 57.1 |
-| [FormField.StateMessage](spark-ui-components-formfield-statemessage.md) | 71.5 |
+| [Callout](spark-callout.md) | 60.1 |
+| [FormField.StateMessage](spark-ui-components-formfield-statemessage.md) | 72.8 |
 
 ## Measures the same as
 
@@ -164,6 +164,6 @@ quadrantChart
 
 - Source: `packages/icons/src/icons/AlertOutline.tsx`
 - Read on 2026-12-02
-- Fingerprint `96d7930122c5`
+- Fingerprint `1eb0122f72a6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

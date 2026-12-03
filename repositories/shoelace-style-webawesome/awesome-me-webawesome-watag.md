@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 76.9
+score: 72.68
 dimensions:
   accessibility: null
   api-design: 1
   code-quality: 0.9167
   composition: 1
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.4
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 12
 failing:
   - accessibility-tests
   - changelog
@@ -29,6 +29,7 @@ failing:
   - edge-case-coverage
   - few-runtime-dependencies
   - import-hygiene
+  - no-known-vulnerabilities
   - state-coverage
   - tree-shakability
   - usage-examples
@@ -41,14 +42,14 @@ similar:
   - ant-design/ant-design#components/skeleton/Avatar.tsx:Skeleton.Avatar
   - shoelace-style/webawesome#packages/webawesome/src/components/button-group/button-group.ts:WaButtonGroup
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 1f224b501d00
+fingerprint: 25e53d6e8007
 ---
 
 # WaTag
 
-[← all components](../../README.md) · 76.9 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 72.7 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -58,7 +59,7 @@ fingerprint: 1f224b501d00
 radar-beta
   title WaTag
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["WaTag"]{1.000, 1.000, 0.286, 0.400, 0.167, 0.917, 1.000, 1.000, 1.000, 1.000, 1.000}
+  curve c["WaTag"]{1.000, 1.000, 0.286, 0.400, 0.167, 0.917, 0.500, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -91,6 +92,7 @@ radar-beta
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -143,10 +145,10 @@ quadrantChart
     WaCallout: [0.82, 0.50]
     WaCard: [0.69, 0.41]
     WaSkeleton: [0.27, 0.46]
-    Skeleton.Avatar: [0.25, 0.72]
+    Skeleton.Avatar: [0.25, 0.90]
     WaButtonGroup: [0.20, 0.61]
-    NzListItemMetaAvatar: [0.10, 0.10]
-    WaAccordionItem: [0.09, 0.31]
+    NzListItemMetaAvatar: [0.10, 0.30]
+    WaAccordionItem: [0.09, 0.35]
     WaToast: [0.08, 0.47]
 ```
 
@@ -204,6 +206,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/tag/tag.ts`
 - Read on 2026-12-02
-- Fingerprint `1f224b501d00`
+- Fingerprint `25e53d6e8007`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -37,9 +37,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Tab/Sources/Core/View/SwiftUI/Internal/SparkTabItemAccessibilityRenderer.swift:SparkTabItemAccessibilityRenderer
   - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarContentViewDeprecated.swift:ProgressBarContentViewDeprecated
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: eccacd08f104
+fingerprint: 22e0ed6c66d8
 ---
 
 # ComponentDisplayView
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 91% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -139,14 +139,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComponentDisplayView: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkSegmentedControlItemRenderer: [0.82, 0.37]
-    PopoverViewDeprecated: [0.82, 0.26]
-    SparkSegmentedControlItemAccessibilityRenderer +1 tied: [0.78, 0.37]
+    SparkSegmentedControlItemRenderer: [0.82, 0.38]
+    PopoverViewDeprecated: [0.82, 0.29]
+    SparkSegmentedControlItemAccessibilityRenderer +1 tied: [0.78, 0.39]
     ProgressBarContentViewDeprecated: [0.44, 0.47]
     Page · repo/ssr-testing: [0.31, 0.10]
-    SparkHStack +3 tied: [0.11, 0.37]
-    ToastDescription +1 tied: [0.09, 0.27]
-    SparkOptionalHStack +1 tied: [0.08, 0.38]
+    SparkHStack +3 tied: [0.11, 0.38]
+    ToastDescription +1 tied: [0.09, 0.30]
+    SparkOptionalHStack +1 tied: [0.08, 0.39]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Components/Common/Display/View/SwiftUI/ComponentDisplayView.swift`
 - Read on 2026-12-02
-- Fingerprint `eccacd08f104`
+- Fingerprint `22e0ed6c66d8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

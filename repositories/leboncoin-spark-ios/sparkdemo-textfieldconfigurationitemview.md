@@ -39,9 +39,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/ColorSchemeConfigurationItemView.swift:ColorSchemeConfigurationItemView
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/command/components/command-input.svelte:CommandInput
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 055d4ce4da0a
+fingerprint: 1bc888f4200e
 ---
 
 # TextFieldConfigurationItemView
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Type/TextFieldConfigurationItemView.swift`
 - Read on 2026-12-02
-- Fingerprint `055d4ce4da0a`
+- Fingerprint `1bc888f4200e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

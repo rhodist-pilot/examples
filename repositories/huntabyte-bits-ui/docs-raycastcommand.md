@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combinations/tabs-in-dialog.tsx:App
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-with-shadow-children.tsx:App
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 60c8f539e687
+fingerprint: a80587267f90
 ---
 
 # RaycastCommand
@@ -210,14 +210,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RaycastCommand: [0.93, 0.50] radius: 8, color: #1a7f37
-    Example: [0.82, 0.31]
-    Home · playground-react +1 tied: [0.78, 0.31]
+    Example: [0.82, 0.28]
+    Home · playground-react +1 tied: [0.78, 0.28]
     App · playground-react: [0.73, 0.10]
-    App · playground-react: [0.72, 0.28]
-    ComboboxWithinDialog: [0.47, 0.46]
-    LinearCommand: [0.33, 0.37]
-    Home · playground-react: [0.32, 0.27]
-    DropdownWithinDialog: [0.08, 0.46]
+    App · playground-react: [0.72, 0.25]
+    ComboboxWithinDialog: [0.47, 0.52]
+    LinearCommand: [0.33, 0.39]
+    Home · playground-react: [0.32, 0.25]
+    DropdownWithinDialog: [0.08, 0.52]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -274,6 +274,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/examples/command/raycast/raycast-command.svelte`
 - Read on 2026-12-02
-- Fingerprint `60c8f539e687`
+- Fingerprint `a80587267f90`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

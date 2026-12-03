@@ -43,9 +43,9 @@ similar:
   - sveltejs/kit#tests/src/tests/tabs/tabs-nested-test.svelte:TabsNestedTest
   - sveltejs/kit#tests/src/tests/menubar/menubar-nested-test.svelte:MenubarNestedTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 97fd13dfd2ee
+fingerprint: ee60877af13b
 ---
 
 # Home
@@ -237,6 +237,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/examples/command/vercel/home.svelte`
 - Read on 2026-12-02
-- Fingerprint `97fd13dfd2ee`
+- Fingerprint `ee60877af13b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/toggle-demo.svelte:ToggleDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/switch-demo.svelte:SwitchDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 261e64268c49
+fingerprint: 58edd91f62fd
 ---
 
 # OpenInStackblitz
@@ -148,14 +148,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     OpenInStackblitz: [0.93, 0.50] radius: 8, color: #1a7f37
-    TooltipDemoCustomAnchor: [0.82, 0.32]
-    BitsConfigDirInheritTest: [0.76, 0.66]
-    RawPurePanel: [0.65, 0.69]
-    ToggleDemo: [0.61, 0.32]
-    SwitchDemo: [0.59, 0.35]
-    CheckboxDemo +1 tied: [0.31, 0.32]
+    TooltipDemoCustomAnchor: [0.82, 0.36]
+    BitsConfigDirInheritTest: [0.76, 0.63]
+    RawPurePanel: [0.65, 0.65]
+    ToggleDemo: [0.61, 0.36]
+    SwitchDemo: [0.59, 0.38]
+    CheckboxDemo +1 tied: [0.31, 0.36]
     Shell: [0.18, 0.10]
-    DateTimePicker: [0.08, 0.54]
+    DateTimePicker: [0.08, 0.53]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -207,6 +207,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/open-in-stackblitz.svelte`
 - Read on 2026-12-02
-- Fingerprint `261e64268c49`
+- Fingerprint `58edd91f62fd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

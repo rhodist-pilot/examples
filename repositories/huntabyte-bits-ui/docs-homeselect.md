@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-custom-value.svelte:SelectDemoCustomValue
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-multiple.svelte:SelectDemoMultiple
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 85fea98e27c6
+fingerprint: fa2df4298b9d
 ---
 
 # HomeSelect
@@ -134,12 +134,12 @@ Select.Root
 | [CaretDoubleUp](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretdoubleup.md) | `phosphor-svelte/lib/CaretDoubleUp` | 57.5 |
 | [CaretUpDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretupdown.md) | `phosphor-svelte/lib/CaretUpDown` | 57.5 |
 | Select.Content | `bits-ui` | _not audited_ |
-| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 78.0 |
+| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 79.2 |
 | Select.Portal | `bits-ui` | _not audited_ |
 | Select.Root | `bits-ui` | _not audited_ |
 | Select.ScrollDownButton | `bits-ui` | _not audited_ |
 | Select.ScrollUpButton | `bits-ui` | _not audited_ |
-| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 74.7 |
+| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 75.9 |
 | Select.Viewport | `bits-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -209,6 +209,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/homepage/home-select.svelte`
 - Read on 2026-12-02
-- Fingerprint `85fea98e27c6`
+- Fingerprint `fa2df4298b9d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

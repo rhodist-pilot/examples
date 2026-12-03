@@ -36,9 +36,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/FormField/Integration/FormFieldComponentUIView.swift:FormFieldDynamicUIView
   - leboncoin/spark-ios#Modules/Components/Divider/Sources/Core/View/UIKit/Subview/DividerSeparatorUIView.swift:DividerSeparatorUIView
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e7665e6d0123
+fingerprint: 4f2364f6d1a5
 ---
 
 # MicroAnimationContentUIView
@@ -68,7 +68,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 97% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -122,14 +122,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MicroAnimationContentUIView: [0.93, 0.50] radius: 8, color: #1a7f37
-    App: [0.82, 0.12]
-    PropCopy: [0.70, 0.28]
-    CarouselArrow: [0.53, 0.24]
+    App: [0.82, 0.10]
+    PropCopy: [0.70, 0.29]
+    CarouselArrow: [0.53, 0.26]
     FormFieldDynamicUIView: [0.39, 0.60]
     DividerSeparatorUIView: [0.28, 0.51]
-    Example: [0.26, 0.12]
+    Example: [0.26, 0.10]
     RatingStarUIView: [0.18, 0.46]
-    SingleContent: [0.08, 0.10]
+    SingleContent: [0.08, 0.12]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -182,6 +182,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Components/Components/MicroAnimation/Integration/MicroAnimationComponentUIView.swift`
 - Read on 2026-12-02
-- Fingerprint `e7665e6d0123`
+- Fingerprint `4f2364f6d1a5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

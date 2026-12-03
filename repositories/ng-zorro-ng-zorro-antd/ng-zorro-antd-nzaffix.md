@@ -47,9 +47,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-title.component.ts:NzModalTitle
   - angular/components#fesm2022/stepper.mjs:CdkStep
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f3a043b59b4f
+fingerprint: a19fbe15edf4
 ---
 
 # NzAffix
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 85% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 13%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -137,11 +137,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzAffix: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaMarkdown: [0.82, 0.67]
+    WaMarkdown: [0.82, 0.61]
     RouterLinkStub · vue/test-utils +1 tied: [0.37, 0.45]
     NzModalTitle: [0.22, 0.73]
     CdkStep: [0.19, 0.40]
-    WaResizeObserver: [0.12, 0.67]
+    WaResizeObserver: [0.12, 0.60]
     NzOption: [0.11, 0.61]
     Tabs: [0.11, 0.90]
     Timeline: [0.08, 0.56]
@@ -199,6 +199,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/affix/affix.component.ts`
 - Read on 2026-12-02
-- Fingerprint `f3a043b59b4f`
+- Fingerprint `a19fbe15edf4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

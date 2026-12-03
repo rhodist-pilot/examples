@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.87
+score: 80.13
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -39,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/file-upload/FileUploadContext.tsx:FileUpload.Context
   - leboncoin/spark-web#packages/components/src/form-field/FormFieldControl.tsx:FormField.Control
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 354a2f2b2b28
+fingerprint: f0c07c023131
 ---
 
 # Slider.MinValue
 
-[← all components](../../README.md) · 78.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: 354a2f2b2b28
 radar-beta
   title Slider.MinValue
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Slider.MinValue"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.635, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["Slider.MinValue"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.792, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -128,14 +128,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Slider.MinValue +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Carousel.PagePicker: [0.82, 0.25]
+    Carousel.PagePicker: [0.82, 0.27]
     Carousel.Slides: [0.33, 0.49]
-    FileUpload.Context +1 tied: [0.26, 0.51]
+    FileUpload.Context +1 tied: [0.26, 0.52]
     Frozen: [0.25, 0.10]
-    TabsIndicator: [0.17, 0.23]
+    TabsIndicator: [0.17, 0.22]
     StepIcon: [0.09, 0.12]
-    A +3 tied: [0.09, 0.24]
-    CircularMeter.Content: [0.08, 0.29]
+    A +3 tied: [0.09, 0.23]
+    CircularMeter.Content: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -190,6 +190,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/slider/SliderMinValue.tsx`
 - Read on 2026-12-02
-- Fingerprint `354a2f2b2b28`
+- Fingerprint `f0c07c023131`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

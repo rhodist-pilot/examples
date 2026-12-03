@@ -40,9 +40,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/primitive-merge/providers.tsx:Providers
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/icons/IconsExamples.kt:NavigationBarItemLayout
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e3768e7ec26d
+fingerprint: "337309641704"
 ---
 
 # CommandWrapper
@@ -118,14 +118,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CommandWrapper: [0.93, 0.50] radius: 8, color: #1a7f37
-    AnimatedButtons +1 tied: [0.82, 0.51]
-    Skeleton.Node: [0.62, 0.83]
-    Providers: [0.48, 0.14]
-    NavigationBarItemLayout: [0.39, 0.42]
-    Carousel.Controls: [0.20, 0.90]
-    AccessibleIcon: [0.13, 0.79]
-    SlotArea: [0.13, 0.23]
-    FileUpload.Context +1 tied: [0.08, 0.89]
+    AnimatedButtons +1 tied: [0.82, 0.57]
+    Skeleton.Node: [0.62, 0.75]
+    Providers: [0.48, 0.10]
+    NavigationBarItemLayout: [0.39, 0.44]
+    Carousel.Controls: [0.20, 0.85]
+    AccessibleIcon: [0.13, 0.73]
+    SlotArea: [0.13, 0.29]
+    FileUpload.Context +1 tied: [0.08, 0.84]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -179,6 +179,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/examples/command/command-wrapper.svelte`
 - Read on 2026-12-02
-- Fingerprint `e3768e7ec26d`
+- Fingerprint `337309641704`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

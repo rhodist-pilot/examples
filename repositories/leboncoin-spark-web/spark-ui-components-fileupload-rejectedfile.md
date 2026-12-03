@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79
+score: 80.13
 dimensions:
   accessibility: 1
   api-design: 0.8333
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7125
   i18n: 0.8
   performance: 0.1667
@@ -44,14 +44,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/pagination/PaginationLastPageTrigger.tsx:Pagination.LastPageTrigger
   - leboncoin/spark-web#packages/components/src/pagination/PaginationNextTrigger.tsx:Pagination.NextTrigger
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 74d17e6b909d
+fingerprint: bd540e65870d
 ---
 
 # FileUpload.RejectedFile
 
-[← all components](../../README.md) · 79.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: 74d17e6b909d
 radar-beta
   title FileUpload.RejectedFile
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["FileUpload.RejectedFile"]{1.000, 1.000, 0.833, 0.713, 0.780, 0.167, 0.917, 0.635, 0.800, 0.000, 1.000, 1.000, 1.000}
+  curve c["FileUpload.RejectedFile"]{1.000, 1.000, 0.833, 0.713, 0.780, 0.167, 0.917, 0.792, 0.800, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -139,7 +139,7 @@ li
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
 | RejectedFileDeleteTrigger | `./FileUploadRejectedFileDeleteTrigger` | _not audited_ |
 | [WarningOutline](spark-ui-icons-warningoutline.md) | `@spark-ui/icons/WarningOutline` | 61.9 |
 
@@ -154,13 +154,13 @@ quadrantChart
     y-axis Low quality --> High quality
     FileUpload.RejectedFile: [0.93, 0.50] radius: 8, color: #1a7f37
     FileUpload.AcceptedFile: [0.82, 0.50]
-    Select.Trigger: [0.26, 0.39]
+    Select.Trigger: [0.26, 0.40]
     Pagination.FirstPageTrigger +3 tied: [0.20, 0.43]
     Combobox.Group +2 tied: [0.15, 0.42]
-    Combobox.ItemText: [0.11, 0.42]
+    Combobox.ItemText: [0.11, 0.43]
     Looper: [0.09, 0.10]
     Dropdown.Trigger: [0.08, 0.49]
-    FileUpload.Trigger: [0.08, 0.54]
+    FileUpload.Trigger: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -212,6 +212,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/file-upload/FileUploadRejectedFile.tsx`
 - Read on 2026-12-02
-- Fingerprint `74d17e6b909d`
+- Fingerprint `bd540e65870d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

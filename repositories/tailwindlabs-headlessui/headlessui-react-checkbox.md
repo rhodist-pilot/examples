@@ -40,9 +40,9 @@ similar:
   - react-component/segmented#es/index.js:TypedSegmented
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/listbox/listbox.tsx:Listbox
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0c3df212015c
+fingerprint: f9e74e9428d4
 ---
 
 # Checkbox
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 92% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/components/checkbox/checkbox.tsx`
 - Read on 2026-12-02
-- Fingerprint `0c3df212015c`
+- Fingerprint `f9e74e9428d4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 71.57
+score: 72.83
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 0.6125
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -44,14 +44,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/segmented-gauge/SegmentedGaugeLabel.tsx:SegmentedGauge.Label
   - leboncoin/spark-web#packages/components/src/chip/ChipContent.tsx:Chip.Content
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 1b80738646aa
+fingerprint: bc45b097d058
 ---
 
 # Checkbox
 
-[← all components](../../README.md) · 71.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 72.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: 1b80738646aa
 radar-beta
   title Checkbox
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Checkbox"]{1.000, 0.833, 0.563, 0.740, 0.167, 0.613, 0.635, 1.000, 0.000, 0.750, 1.000, 1.000}
+  curve c["Checkbox"]{1.000, 0.833, 0.563, 0.740, 0.167, 0.613, 0.792, 1.000, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 61%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -129,7 +129,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TableSelectionCheckbox](spark-ui-components-tableselectioncheckbox.md) | 65.1 |
+| [TableSelectionCheckbox](spark-ui-components-tableselectioncheckbox.md) | 66.5 |
 
 ## How it compares
 
@@ -139,13 +139,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Checkbox: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioGroup.Radio: [0.82, 0.66]
-    FormFieldMessage: [0.64, 0.58]
-    SegmentedControl.Indicator: [0.49, 0.74]
-    SegmentedGauge.Label: [0.33, 0.80]
-    Chip.Content +1 tied: [0.17, 0.58]
-    NzSkeletonElementInput: [0.12, 0.70]
-    LogLine: [0.09, 0.35]
+    RadioGroup.Radio: [0.82, 0.64]
+    FormFieldMessage: [0.64, 0.57]
+    SegmentedControl.Indicator: [0.49, 0.70]
+    SegmentedGauge.Label: [0.33, 0.76]
+    Chip.Content +1 tied: [0.17, 0.57]
+    NzSkeletonElementInput: [0.12, 0.62]
+    LogLine: [0.09, 0.32]
     NzHighlight: [0.08, 0.10]
 ```
 
@@ -188,6 +188,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/checkbox/Checkbox.tsx`
 - Read on 2026-12-02
-- Fingerprint `1b80738646aa`
+- Fingerprint `bc45b097d058`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

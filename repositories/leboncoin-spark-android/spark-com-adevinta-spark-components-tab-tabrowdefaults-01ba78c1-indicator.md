@@ -134,7 +134,7 @@ quadrantChart
     MenuDivider: [0.21, 0.29]
     Col · naive-ui: [0.18, 0.23]
     DismissableLayerBranch: [0.16, 0.36]
-    KeyCaster: [0.13, 0.20]
+    KeyCaster: [0.13, 0.13]
     Timeline: [0.08, 0.29]
 ```
 

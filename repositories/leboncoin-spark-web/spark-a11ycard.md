@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 56.99
+score: 59.66
 dimensions:
   accessibility: 1
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -42,14 +42,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-controlled-trigger-id.svelte:TooltipDemoControlledTriggerId
   - leboncoin/spark-web#e2e/a11y/pages/Dialog.tsx:A11yDialog
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b829c89f9a9d
+fingerprint: 35a881d8f752
 ---
 
 # A11yCard
 
-[← all components](../../README.md) · 57.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 59.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: b829c89f9a9d
 radar-beta
   title A11yCard
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11yCard"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yCard"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -146,10 +146,10 @@ section                        text from computed
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Card | `@spark-ui/components/card` | _not audited_ |
-| [Card.Content](spark-ui-components-card-content.md) | `@spark-ui/components/card` | 79.0 |
-| [LinkBox](spark-ui-components-linkbox.md) | `@spark-ui/components/link-box` | 75.0 |
-| [LinkBox.Link](spark-ui-components-linkbox-link.md) | `@spark-ui/components/link-box` | 75.8 |
-| [LinkBox.Raised](spark-ui-components-linkbox-raised.md) | `@spark-ui/components/link-box` | 74.5 |
+| [Card.Content](spark-ui-components-card-content.md) | `@spark-ui/components/card` | 80.2 |
+| [LinkBox](spark-ui-components-linkbox.md) | `@spark-ui/components/link-box` | 76.3 |
+| [LinkBox.Link](spark-ui-components-linkbox-link.md) | `@spark-ui/components/link-box` | 77.1 |
+| [LinkBox.Raised](spark-ui-components-linkbox-raised.md) | `@spark-ui/components/link-box` | 75.8 |
 | TextLink | `@spark-ui/components/text-link` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -165,11 +165,11 @@ quadrantChart
     A11yDrawer: [0.82, 0.30]
     A11yPopover: [0.70, 0.30]
     A11yAlertDialog: [0.44, 0.10]
-    TooltipDemoControlledTriggerId: [0.26, 0.75]
+    TooltipDemoControlledTriggerId: [0.26, 0.62]
     A11yDialog: [0.21, 0.30]
-    A11yTextLink: [0.19, 0.23]
+    A11yTextLink: [0.19, 0.25]
     A11yAccordion: [0.10, 0.50]
-    A11yFileUpload: [0.08, 0.23]
+    A11yFileUpload: [0.08, 0.25]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -227,6 +227,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/Card.tsx`
 - Read on 2026-12-02
-- Fingerprint `b829c89f9a9d`
+- Fingerprint `35a881d8f752`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

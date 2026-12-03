@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 51.5
+score: 54.61
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Breadcrumb.tsx:A11yBreadcrumb
   - leboncoin/spark-web#e2e/a11y/pages/Switch.tsx:A11ySwitch
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6a87e4875551
+fingerprint: 2d6539e02ec1
 ---
 
 # A11yDivider
 
-[← all components](../../README.md) · 51.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 54.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 6a87e4875551
 radar-beta
   title A11yDivider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["A11yDivider"]{1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yDivider"]{1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -125,7 +125,7 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Divider | `@spark-ui/components/divider` | _not audited_ |
-| [Divider.Content](spark-ui-components-divider-content.md) | `@spark-ui/components/divider` | 78.9 |
+| [Divider.Content](spark-ui-components-divider-content.md) | `@spark-ui/components/divider` | 80.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -137,14 +137,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     A11yDivider: [0.93, 0.50] radius: 8, color: #1a7f37
-    A11yChip: [0.82, 0.42]
-    A11yToast: [0.65, 0.63]
+    A11yChip: [0.82, 0.41]
+    A11yToast: [0.65, 0.65]
     A11yKbd: [0.26, 0.50]
-    A11yBreadcrumb: [0.24, 0.77]
-    A11ySwitch: [0.21, 0.77]
+    A11yBreadcrumb: [0.24, 0.76]
+    A11ySwitch: [0.21, 0.76]
     A11yTag: [0.18, 0.50]
     A11yRatingDisplay: [0.09, 0.90]
-    A11yAvatar: [0.08, 0.60]
+    A11yAvatar: [0.08, 0.61]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -196,6 +196,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/Divider.tsx`
 - Read on 2026-12-02
-- Fingerprint `6a87e4875551`
+- Fingerprint `2d6539e02ec1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

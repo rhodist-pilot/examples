@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 73.7
+score: 70.09
 dimensions:
   accessibility: 0.9277
   api-design: 0.9583
   code-quality: 0.5
   composition: 0.625
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.5
   i18n: 0.25
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7692
   token-compliance: 1
   versioning: null
-findings: 18
+findings: 19
 failing:
   - changelog
   - edge-case-coverage
@@ -30,6 +30,7 @@ failing:
   - focus-management
   - import-hygiene
   - loading-state-handling
+  - no-known-vulnerabilities
   - no-raw-markup
   - semantic-elements
   - simple-functions
@@ -48,14 +49,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/drawer/drawer.ts:WaDrawer
   - shoelace-style/webawesome#packages/webawesome/src/components/zoomable-frame/zoomable-frame.ts:WaZoomableFrame
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 520f770181da
+fingerprint: 875d1fa689ed
 ---
 
 # WaLightbox
 
-[← all components](../../README.md) · 73.7 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 70.1 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -65,7 +66,7 @@ fingerprint: 520f770181da
 radar-beta
   title WaLightbox
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["WaLightbox"]{0.928, 1.000, 0.958, 0.500, 0.769, 0.167, 0.500, 1.000, 0.250, 0.500, 0.625, 0.826}
+  curve c["WaLightbox"]{0.928, 1.000, 0.958, 0.500, 0.769, 0.167, 0.500, 0.500, 0.250, 0.500, 0.625, 0.826}
   max 1
   min 0
   showLegend false
@@ -80,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 50%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 25%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -98,6 +99,7 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 31 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 1434 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
@@ -187,14 +189,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaLightbox: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaCarousel: [0.82, 0.55]
+    WaCarousel: [0.82, 0.56]
     WaDialog: [0.78, 0.66]
     WaToastItem: [0.55, 0.64]
     WaDrawer: [0.48, 0.66]
     WaZoomableFrame: [0.33, 0.75]
     WaDetails: [0.32, 0.90]
     WaCopyButton: [0.18, 0.48]
-    WaPage: [0.08, 0.29]
+    WaPage: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -250,6 +252,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/lightbox/lightbox.ts`
 - Read on 2026-12-02
-- Fingerprint `520f770181da`
+- Fingerprint `875d1fa689ed`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

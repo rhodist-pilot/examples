@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 47.76
+score: 50.76
 dimensions:
   accessibility: null
   api-design: 0.7143
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.0714
   i18n: 0
   performance: 0.4286
@@ -48,14 +48,14 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/radio-group/page.tsx:Page
   - NG-ZORRO/ng-zorro-antd#components/color-picker/src/ng-antd-color-preset.component.ts:NgAntdColorPreset
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 559d52724283
+fingerprint: 46e947bc28cd
 ---
 
 # DropdownMultipleField
 
-[← all components](../../README.md) · 47.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 50.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -65,7 +65,7 @@ fingerprint: 559d52724283
 radar-beta
   title DropdownMultipleField
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["DropdownMultipleField"]{1.000, 0.714, 0.071, 0.000, 0.429, 0.917, 0.297, 0.000, 0.000, 0.750, 1.000}
+  curve c["DropdownMultipleField"]{1.000, 0.714, 0.071, 0.000, 0.429, 0.917, 0.649, 0.000, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -167,16 +167,16 @@ FormField
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Dropdown | `@spark-ui/components/dropdown` | _not audited_ |
-| [Dropdown.Item](spark-ui-components-dropdown-item.md) | `@spark-ui/components/dropdown` | 74.7 |
-| [Dropdown.ItemIndicator](spark-ui-components-dropdown-itemindicator.md) | `@spark-ui/components/dropdown` | 71.5 |
-| [Dropdown.Items](spark-ui-components-dropdown-items.md) | `@spark-ui/components/dropdown` | 74.7 |
-| [Dropdown.ItemText](spark-ui-components-dropdown-itemtext.md) | `@spark-ui/components/dropdown` | 74.2 |
-| [Dropdown.Popover](spark-ui-components-dropdown-popover.md) | `@spark-ui/components/dropdown` | 77.4 |
-| [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) | `@spark-ui/components/dropdown` | 78.8 |
-| [Dropdown.Value](spark-ui-components-dropdown-value.md) | `@spark-ui/components/dropdown` | 74.3 |
+| [Dropdown.Item](spark-ui-components-dropdown-item.md) | `@spark-ui/components/dropdown` | 75.9 |
+| [Dropdown.ItemIndicator](spark-ui-components-dropdown-itemindicator.md) | `@spark-ui/components/dropdown` | 72.8 |
+| [Dropdown.Items](spark-ui-components-dropdown-items.md) | `@spark-ui/components/dropdown` | 75.9 |
+| [Dropdown.ItemText](spark-ui-components-dropdown-itemtext.md) | `@spark-ui/components/dropdown` | 75.4 |
+| [Dropdown.Popover](spark-ui-components-dropdown-popover.md) | `@spark-ui/components/dropdown` | 78.6 |
+| [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) | `@spark-ui/components/dropdown` | 79.9 |
+| [Dropdown.Value](spark-ui-components-dropdown-value.md) | `@spark-ui/components/dropdown` | 75.6 |
 | FormField | `@spark-ui/components/form-field` | _not audited_ |
-| [FormField.ErrorMessage](spark-ui-components-formfield-errormessage.md) | `@spark-ui/components/form-field` | 73.4 |
-| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 78.8 |
+| [FormField.ErrorMessage](spark-ui-components-formfield-errormessage.md) | `@spark-ui/components/form-field` | 74.7 |
+| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -189,13 +189,13 @@ quadrantChart
     y-axis Low quality --> High quality
     DropdownMultipleField: [0.93, 0.50] radius: 8, color: #1a7f37
     DropdownField: [0.82, 0.50]
-    InputField: [0.35, 0.51]
-    TabsRoot: [0.13, 0.83]
-    Page · repo/ssr-testing: [0.13, 0.69]
+    InputField: [0.35, 0.50]
+    TabsRoot: [0.13, 0.82]
+    Page · repo/ssr-testing: [0.13, 0.55]
     NgAntdColorPreset: [0.12, 0.90]
-    Page · repo/ssr-testing: [0.11, 0.69]
-    Page · repo/ssr-testing: [0.09, 0.69]
-    MenuRadioGroupPlain: [0.08, 0.88]
+    Page · repo/ssr-testing: [0.11, 0.55]
+    Page · repo/ssr-testing: [0.09, 0.55]
+    MenuRadioGroupPlain: [0.08, 0.87]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -254,6 +254,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/components/form/fields/DropdownMultipleField.tsx`
 - Read on 2026-12-02
-- Fingerprint `559d52724283`
+- Fingerprint `46e947bc28cd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

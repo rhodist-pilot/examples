@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 80.48
+score: 81.62
 dimensions:
   accessibility: 1
   api-design: 0.9167
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-close.component.ts:NzModalClose
   - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8f52f2bcf3dd
+fingerprint: 0776194ce13a
 ---
 
 # InputGroup.ClearButton
 
-[← all components](../../README.md) · 80.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 81.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 8f52f2bcf3dd
 radar-beta
   title InputGroup.ClearButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["InputGroup.ClearButton"]{1.000, 1.000, 0.917, 0.563, 0.800, 0.167, 0.917, 0.635, 0.500, 0.750, 1.000, 1.000}
+  curve c["InputGroup.ClearButton"]{1.000, 1.000, 0.917, 0.563, 0.800, 0.167, 0.917, 0.792, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -119,7 +119,7 @@ button
 | Component | From | Score |
 | :--- | :--- | ---: |
 | [DeleteOutline](spark-ui-icons-deleteoutline.md) | `@spark-ui/icons/DeleteOutline` | 61.9 |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
 
 ## What is built on it
 
@@ -127,8 +127,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yInput](spark-a11yinput.md) | 52.9 |
-| [TextareaGroup.ClearButton](spark-ui-components-textareagroup-clearbutton.md) | 72.6 |
+| [A11yInput](spark-a11yinput.md) | 55.6 |
+| [TextareaGroup.ClearButton](spark-ui-components-textareagroup-clearbutton.md) | 73.9 |
 
 ## How it compares
 
@@ -138,14 +138,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     InputGroup.ClearButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    Combobox.ClearButton: [0.82, 0.44]
-    Button · antd: [0.21, 0.53]
+    Combobox.ClearButton: [0.82, 0.45]
+    Button · antd: [0.21, 0.51]
     Button · playground-react: [0.18, 0.10]
-    NzModalClose: [0.17, 0.52]
-    CopyCodeButton: [0.15, 0.20]
-    AddButton: [0.10, 0.19]
-    Button · playground-vue: [0.10, 0.29]
-    IconButton: [0.08, 0.31]
+    NzModalClose: [0.17, 0.50]
+    CopyCodeButton: [0.15, 0.23]
+    AddButton: [0.10, 0.22]
+    Button · playground-vue: [0.10, 0.26]
+    IconButton: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/input/InputClearButton.tsx`
 - Read on 2026-12-02
-- Fingerprint `8f52f2bcf3dd`
+- Fingerprint `0776194ce13a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

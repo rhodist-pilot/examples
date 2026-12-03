@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogPortal.tsx:AlertDialog.Portal
   - leboncoin/spark-web#packages/components/src/dialog/DialogPortal.tsx:Dialog.Portal
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3a2a3df8329d
+fingerprint: 19453eb6dc88
 ---
 
 # Menu.Divider
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -128,10 +128,10 @@ quadrantChart
     y-axis Low quality --> High quality
     Menu.Divider: [0.93, 0.50] radius: 8, color: #1a7f37
     PurePanel · antd: [0.82, 0.33]
-    Table.Cell: [0.32, 0.44]
+    Table.Cell: [0.32, 0.48]
     PurePanel · antd: [0.22, 0.47]
-    AlertDialog.Portal +4 tied: [0.17, 0.28]
-    Progress.Track: [0.15, 0.26]
+    AlertDialog.Portal +4 tied: [0.17, 0.31]
+    Progress.Track: [0.15, 0.30]
     ConfirmDialogWrapper: [0.10, 0.60]
     ToolbarLink: [0.09, 0.10]
     AvatarRoot +4 tied: [0.08, 0.15]
@@ -184,6 +184,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/menu/MenuDivider.tsx`
 - Read on 2026-12-02
-- Fingerprint `3a2a3df8329d`
+- Fingerprint `19453eb6dc88`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

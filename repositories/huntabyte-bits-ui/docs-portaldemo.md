@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/light-switch.svelte:LightSwitch
   - huntabyte/bits-ui#docs/src/lib/components/demos/avatar-demo.svelte:AvatarDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 875124c8c4f4
+fingerprint: a28a217da330
 ---
 
 # PortalDemo
@@ -124,14 +124,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PortalDemo: [0.93, 0.50] radius: 8, color: #1a7f37
-    LinkPreviewDemoTransition: [0.82, 0.34]
-    ContextMenuDemoTransition +1 tied: [0.77, 0.34]
-    LightSwitch: [0.63, 0.46]
-    AvatarDemo: [0.61, 0.38]
-    SelectDemoCustomAnchor: [0.58, 0.38]
-    RadioGroupDemo +2 tied: [0.27, 0.38]
+    LinkPreviewDemoTransition: [0.82, 0.27]
+    ContextMenuDemoTransition +1 tied: [0.77, 0.27]
+    LightSwitch: [0.63, 0.45]
+    AvatarDemo: [0.61, 0.32]
+    SelectDemoCustomAnchor: [0.58, 0.32]
+    RadioGroupDemo +2 tied: [0.27, 0.32]
     A11yKbd: [0.17, 0.10]
-    CollapsibleDemoTransitions: [0.08, 0.34]
+    CollapsibleDemoTransitions: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -186,6 +186,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/portal-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `875124c8c4f4`
+- Fingerprint `a28a217da330`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

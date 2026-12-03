@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 74.32
+score: 70.82
 dimensions:
   accessibility: 0.8
   api-design: 0.7809
   code-quality: 0.8167
   composition: 0.75
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.4762
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.5692
   token-compliance: 1
   versioning: 1
-findings: 17
+findings: 18
 failing:
   - changelog
   - composed-content
@@ -32,6 +32,7 @@ failing:
   - input-naming
   - interaction-tests
   - loading-state-handling
+  - no-known-vulnerabilities
   - no-raw-markup
   - semantic-elements
   - simple-functions
@@ -47,14 +48,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/slider/slider.ts:WaSlider
   - NG-ZORRO/ng-zorro-antd#components/collapse/collapse-panel.component.ts:NzCollapsePanel
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 27ddfe0c7e0e
+fingerprint: 980be14e64fc
 ---
 
 # WaRating
 
-[← all components](../../README.md) · 74.3 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 70.8 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -64,7 +65,7 @@ fingerprint: 27ddfe0c7e0e
 radar-beta
   title WaRating
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaRating"]{0.800, 1.000, 0.781, 0.476, 0.569, 0.167, 0.817, 1.000, 1.000, 0.500, 0.750, 1.000, 0.826}
+  curve c["WaRating"]{0.800, 1.000, 0.781, 0.476, 0.569, 0.167, 0.817, 0.500, 1.000, 0.500, 0.750, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -79,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 82% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -97,6 +98,7 @@ radar-beta
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: getSymbol (event). |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -150,13 +152,13 @@ quadrantChart
     y-axis Low quality --> High quality
     WaRating: [0.93, 0.50] radius: 8, color: #1a7f37
     WaStep: [0.82, 0.90]
-    WaTooltip: [0.67, 0.44]
+    WaTooltip: [0.67, 0.43]
     WaRadioGroup: [0.58, 0.64]
     WaSlider: [0.43, 0.46]
-    NzCollapsePanel: [0.41, 0.25]
-    WaPopup: [0.24, 0.36]
-    NzCascaderOption: [0.18, 0.40]
-    WaQrCode: [0.08, 0.63]
+    NzCollapsePanel: [0.41, 0.42]
+    WaPopup: [0.24, 0.35]
+    NzCascaderOption: [0.18, 0.57]
+    WaQrCode: [0.08, 0.62]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -215,6 +217,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/rating/rating.ts`
 - Read on 2026-12-02
-- Fingerprint `27ddfe0c7e0e`
+- Fingerprint `980be14e64fc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -136,14 +136,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CloseIconButton · spark: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextFieldClearButton: [0.82, 0.25]
-    TabItemViewDeprecated: [0.64, 0.39]
-    UpNavigationIcon: [0.56, 0.60]
+    TextFieldClearButton: [0.82, 0.29]
+    TabItemViewDeprecated: [0.64, 0.40]
+    UpNavigationIcon: [0.56, 0.59]
     ProgressTrackerAccessibilityUIControl: [0.27, 0.51]
-    CopyCodeButton: [0.13, 0.23]
+    CopyCodeButton: [0.13, 0.27]
     Button · playground-react: [0.10, 0.10]
-    IconButtonBellShakeScenario: [0.10, 0.24]
-    AddButton: [0.08, 0.22]
+    IconButtonBellShakeScenario: [0.10, 0.27]
+    AddButton: [0.08, 0.26]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

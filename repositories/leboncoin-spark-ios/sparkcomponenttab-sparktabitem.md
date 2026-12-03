@@ -37,9 +37,9 @@ similar:
   - ant-design/ant-design#components/skeleton/Node.tsx:Skeleton.Node
   - leboncoin/spark-web#documentation/components/AnimatedHero.tsx:AnimatedButtons
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6a6327ba3767
+fingerprint: 70870ac4f2b4
 ---
 
 # SparkTabItem
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -130,10 +130,10 @@ quadrantChart
     NavigationBarItemLayout: [0.20, 0.19]
     SlotArea: [0.12, 0.10]
     Skeleton.Node: [0.10, 0.39]
-    AnimatedButtons +1 tied: [0.09, 0.23]
+    AnimatedButtons +1 tied: [0.09, 0.27]
     CommandWrapper: [0.09, 0.23]
     AccessibleIcon: [0.08, 0.37]
-    Carousel.Slides: [0.08, 0.40]
+    Carousel.Slides: [0.08, 0.43]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -179,6 +179,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Tab/Sources/Core/View/SwiftUI/Public/SparkTabItem.swift`
 - Read on 2026-12-02
-- Fingerprint `6a6327ba3767`
+- Fingerprint `70870ac4f2b4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

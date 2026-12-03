@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 51.5
+score: 54.61
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/RadioGroup.tsx:A11yRadioGroup
   - leboncoin/spark-web#e2e/a11y/pages/Breadcrumb.tsx:A11yBreadcrumb
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b53c182025ef
+fingerprint: "327708002e45"
 ---
 
 # A11yFormField
 
-[← all components](../../README.md) · 51.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 54.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: b53c182025ef
 radar-beta
   title A11yFormField
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["A11yFormField"]{1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yFormField"]{1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -140,11 +140,11 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | FormField | `@spark-ui/components/form-field` | _not audited_ |
-| [FormField.Control](spark-ui-components-formfield-control.md) | `@spark-ui/components/form-field` | 77.2 |
-| [FormField.Description](spark-ui-components-formfield-description.md) | `@spark-ui/components/form-field` | 73.4 |
-| [FormField.ErrorMessage](spark-ui-components-formfield-errormessage.md) | `@spark-ui/components/form-field` | 73.4 |
-| [FormField.HelperMessage](spark-ui-components-formfield-helpermessage.md) | `@spark-ui/components/form-field` | 73.4 |
-| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 78.8 |
+| [FormField.Control](spark-ui-components-formfield-control.md) | `@spark-ui/components/form-field` | 78.6 |
+| [FormField.Description](spark-ui-components-formfield-description.md) | `@spark-ui/components/form-field` | 74.7 |
+| [FormField.ErrorMessage](spark-ui-components-formfield-errormessage.md) | `@spark-ui/components/form-field` | 74.7 |
+| [FormField.HelperMessage](spark-ui-components-formfield-helpermessage.md) | `@spark-ui/components/form-field` | 74.7 |
+| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -219,6 +219,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/FormField.tsx`
 - Read on 2026-12-02
-- Fingerprint `b53c182025ef`
+- Fingerprint `327708002e45`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

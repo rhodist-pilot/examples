@@ -44,9 +44,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-built-in-transition.tsx:Home
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-controlled-trigger-id.svelte:TooltipDemoControlledTriggerId
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 678d8f76a207
+fingerprint: ea02aa517db9
 ---
 
 # PopoverDemoOverlay
@@ -153,11 +153,11 @@ Popover.Root
 | :--- | :--- | ---: |
 | [ImageSquare](../haruaki07-phosphor-svelte/i/phosphor-svelte-imagesquare.md) | `phosphor-svelte/lib/ImageSquare` | 57.5 |
 | [LinkSimpleHorizontalBreak](../haruaki07-phosphor-svelte/l/phosphor-svelte-linksimplehorizontalbreak.md) | `phosphor-svelte/lib/LinkSimpleHorizontalBreak` | 57.5 |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 77.2 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
 | Popover.Overlay | `bits-ui` | _not audited_ |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 70.5 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 74.6 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
 | Separator.Root | `bits-ui` | _not audited_ |
 | Toggle.Root | `bits-ui` | _not audited_ |
 
@@ -172,13 +172,13 @@ quadrantChart
     y-axis Low quality --> High quality
     PopoverDemoOverlay: [0.93, 0.50] radius: 8, color: #1a7f37
     PopoverDemo: [0.82, 0.50]
-    AvatarDemoLinkPreview +1 tied: [0.16, 0.47]
+    AvatarDemoLinkPreview +1 tied: [0.16, 0.48]
     Home · playground-react: [0.15, 0.10]
-    TooltipDemoControlledTriggerId: [0.13, 0.64]
+    TooltipDemoControlledTriggerId: [0.13, 0.61]
     AppearExample: [0.10, 0.10]
     DialogDemo: [0.09, 0.51]
-    CssVarsDetailsMobile: [0.08, 0.72]
-    A11yPopover: [0.08, 0.30]
+    CssVarsDetailsMobile: [0.08, 0.67]
+    A11yPopover: [0.08, 0.42]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -236,6 +236,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/popover-demo-overlay.svelte`
 - Read on 2026-12-02
-- Fingerprint `678d8f76a207`
+- Fingerprint `ea02aa517db9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -37,9 +37,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Rating/Sources/Core/Deprecated/View/SwiftUI/RatingDisplayView.swift:RatingDisplayView
   - ant-design/ant-design#components/layout/layout.tsx:Layout.Content
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b9c3c7710719
+fingerprint: bad2b5fa4070
 ---
 
 # SparkDivider
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 60% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -130,7 +130,7 @@ quadrantChart
     Snackbar: [0.22, 0.10]
     SparkSegmentedGauge: [0.22, 0.12]
     SparkProgressBar: [0.18, 0.79]
-    WaRelativeTime: [0.08, 0.32]
+    WaRelativeTime: [0.08, 0.18]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Divider/Sources/Core/View/SwiftUI/SparkDivider.swift`
 - Read on 2026-12-02
-- Fingerprint `b9c3c7710719`
+- Fingerprint `bad2b5fa4070`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

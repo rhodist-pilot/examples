@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/table/src/Tbody.tsx:Tbody
   - tusen-ai/naive-ui#src/table/src/Thead.tsx:Thead
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3ab869ec551b
+fingerprint: 885b48d9df6a
 ---
 
 # TableHeader
@@ -202,6 +202,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/ui/table/table-header.svelte`
 - Read on 2026-12-02
-- Fingerprint `3ab869ec551b`
+- Fingerprint `885b48d9df6a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

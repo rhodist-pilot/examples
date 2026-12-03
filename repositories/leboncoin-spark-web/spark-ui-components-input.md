@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.03
+score: 82.17
 dimensions:
   accessibility: 1
   api-design: 0.9167
   code-quality: 0.8792
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuItem
   - leboncoin/spark-web#packages/components/src/accordion/AccordionItem.tsx:Accordion.Item
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c6f4b32571ac
+fingerprint: 182c25029bd8
 ---
 
 # Input
 
-[← all components](../../README.md) · 81.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 82.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: c6f4b32571ac
 radar-beta
   title Input
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Input"]{1.000, 1.000, 0.917, 0.563, 0.800, 0.167, 0.879, 0.635, 0.667, 0.750, 1.000, 1.000}
+  curve c["Input"]{1.000, 1.000, 0.917, 0.563, 0.800, 0.167, 0.879, 0.792, 0.667, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -122,7 +122,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Textarea](spark-ui-components-textarea.md) | 78.9 |
+| [Textarea](spark-ui-components-textarea.md) | 80.1 |
 
 ## How it compares
 
@@ -132,14 +132,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Input: [0.93, 0.50] radius: 8, color: #1a7f37
-    IconButton: [0.82, 0.28]
+    IconButton: [0.82, 0.29]
     Textarea: [0.57, 0.46]
-    TextArea: [0.20, 0.28]
+    TextArea: [0.20, 0.27]
     MenuItem: [0.16, 0.10]
     Accordion.Item +12 tied: [0.15, 0.47]
-    Slot: [0.13, 0.37]
-    Badge +1 tied: [0.11, 0.31]
-    NzSelectClear: [0.08, 0.24]
+    Slot: [0.13, 0.38]
+    Badge +1 tied: [0.11, 0.33]
+    NzSelectClear: [0.08, 0.23]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -179,6 +179,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/input/Input.tsx`
 - Read on 2026-12-02
-- Fingerprint `c6f4b32571ac`
+- Fingerprint `182c25029bd8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

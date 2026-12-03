@@ -45,9 +45,9 @@ similar:
   - ant-design/ant-design#components/modal/ConfirmDialog.tsx:ConfirmDialogWrapper
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogPortal.tsx:AlertDialog.Portal
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b38e139d2543
+fingerprint: a14c56cf9547
 ---
 
 # PurePanel
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 17%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -141,9 +141,9 @@ quadrantChart
     PureList · antd: [0.78, 0.42]
     NzResizeHandles: [0.54, 0.60]
     ConfirmDialogWrapper: [0.21, 0.90]
-    AlertDialog.Portal +4 tied: [0.14, 0.43]
+    AlertDialog.Portal +4 tied: [0.14, 0.49]
     ConfiguratorComponentsScreen: [0.11, 0.13]
-    Progress.Track: [0.11, 0.41]
+    Progress.Track: [0.11, 0.46]
     Rate: [0.08, 0.45]
 ```
 
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/float-button/PurePanel.tsx`
 - Read on 2026-12-02
-- Fingerprint `b38e139d2543`
+- Fingerprint `a14c56cf9547`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 42.14
+score: 37.77
 dimensions:
   accessibility: null
   api-design: 0.6
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0
   i18n: null
   performance: 0.8571
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 0.1778
   versioning: null
-findings: 16
+findings: 17
 failing:
   - border-tokens
   - changelog
@@ -32,6 +32,7 @@ failing:
   - import-hygiene
   - input-defaults
   - input-documentation
+  - no-known-vulnerabilities
   - null-tolerance
   - spacing-tokens
   - state-coverage
@@ -46,14 +47,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/meter/MeterTrack.tsx:Meter.Track
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/tabbar/CatalogTabBar.kt:AppIcon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 46f44aff00ba
+fingerprint: ac98351d0271
 ---
 
 # ButtonGroup
 
-[← all components](../../README.md) · 42.1 · react · rhodist-pilot/primitives
+[← all components](../../README.md) · 37.8 · react · rhodist-pilot/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +64,7 @@ fingerprint: 46f44aff00ba
 radar-beta
   title ButtonGroup
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ButtonGroup"]{0.178, 0.600, 0.000, 0.000, 0.857, 0.917, 1.000, 0.000, 0.750, 1.000}
+  curve c["ButtonGroup"]{0.178, 0.600, 0.000, 0.000, 0.857, 0.917, 0.500, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -99,6 +100,7 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: defaultValue. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -142,7 +144,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Page](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md) | 44.5 |
+| [Page](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md) | 40.7 |
 
 ## How it compares
 
@@ -153,13 +155,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ButtonGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     RovingFocusProvider: [0.82, 0.52]
-    Equation: [0.57, 0.70]
+    Equation: [0.57, 0.73]
     PurePanel: [0.17, 0.90]
-    Meter.Track: [0.17, 0.77]
-    AppIcon: [0.16, 0.60]
+    Meter.Track: [0.17, 0.79]
+    AppIcon: [0.16, 0.63]
     Page: [0.14, 0.53]
-    Menu.Separator: [0.14, 0.88]
-    CheckboxLabel: [0.08, 0.86]
+    Menu.Separator: [0.14, 0.90]
+    CheckboxLabel: [0.08, 0.88]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -206,6 +208,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `apps/ssr-testing/app/roving-focus-group/roving-focus.client.tsx`
 - Read on 2026-12-02
-- Fingerprint `46f44aff00ba`
+- Fingerprint `ac98351d0271`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

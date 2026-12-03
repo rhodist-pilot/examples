@@ -42,9 +42,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combinations/tabs-in-dialog.tsx:App
   - huntabyte/bits-ui#docs/src/lib/components/demos/alert-dialog-demo.svelte:AlertDialogDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3115cd1c60fa
+fingerprint: 4913cf5338db
 ---
 
 # DropdownMenuDemo
@@ -196,13 +196,13 @@ quadrantChart
     y-axis Low quality --> High quality
     DropdownMenuDemo: [0.93, 0.50] radius: 8, color: #1a7f37
     ContextMenuDemo: [0.82, 0.50]
-    Page · repo/ssr-testing: [0.18, 0.50]
+    Page · repo/ssr-testing: [0.18, 0.36]
     TooltipDemoTether: [0.17, 0.53]
     App: [0.15, 0.10]
     AlertDialogDemo: [0.13, 0.53]
-    Page · repo/ssr-testing: [0.13, 0.50]
-    Page · repo/ssr-testing: [0.09, 0.50]
-    Page · repo/ssr-testing: [0.08, 0.50]
+    Page · repo/ssr-testing: [0.13, 0.36]
+    Page · repo/ssr-testing: [0.09, 0.36]
+    Page · repo/ssr-testing: [0.08, 0.36]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -259,6 +259,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/dropdown-menu-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `3115cd1c60fa`
+- Fingerprint `4913cf5338db`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

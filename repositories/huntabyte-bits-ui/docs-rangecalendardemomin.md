@@ -48,9 +48,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/range-calendar-demo-max.svelte:RangeCalendarDemoMax
   - huntabyte/bits-ui#docs/src/lib/components/demos/range-calendar-demo-min-max.svelte:RangeCalendarDemoMinMax
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 5522929e4a65
+fingerprint: 8106a4c60021
 ---
 
 # RangeCalendarDemoMin
@@ -202,6 +202,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/range-calendar-demo-min.svelte`
 - Read on 2026-12-02
-- Fingerprint `5522929e4a65`
+- Fingerprint `8106a4c60021`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

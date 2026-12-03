@@ -35,9 +35,9 @@ similar:
   - tusen-ai/naive-ui#src/typography/src/p.tsx:P
   - tusen-ai/naive-ui#src/gradient-text/src/GradientText.tsx:GradientText
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2da31b2c293f
+fingerprint: 35dc90c6f40e
 ---
 
 # Chip
@@ -117,7 +117,7 @@ quadrantChart
     Chip · fixture/feature-vue-indirection: [0.93, 0.50] radius: 8, color: #1a7f37
     Banner: [0.82, 0.44]
     Blockquote · naive-ui: [0.43, 0.27]
-    Chip · fixture/feature-npm-peers: [0.38, 0.38]
+    Chip · fixture/feature-npm-peers: [0.38, 0.39]
     P · naive-ui: [0.33, 0.10]
     GradientText: [0.31, 0.12]
     NzHighlight: [0.15, 0.18]
@@ -174,6 +174,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-vue-indirection/src/Chip/Chip.ts`
 - Read on 2026-12-02
-- Fingerprint `2da31b2c293f`
+- Fingerprint `35dc90c6f40e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

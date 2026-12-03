@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 60.04
+score: 56.75
 dimensions:
   accessibility: 0.8125
   api-design: 1
   code-quality: 1
   composition: 0.6
-  dependencies: 0.8639
+  dependencies: 0.432
   documentation: 0
   i18n: 0
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 13
+findings: 14
 failing:
   - changelog
   - component-description
@@ -30,6 +30,7 @@ failing:
   - few-runtime-dependencies
   - form-integration
   - labels-from-page
+  - no-known-vulnerabilities
   - small-dependency-tree
   - state-coverage
   - test-existence
@@ -43,14 +44,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/menu/menu-with-transition-and-popper.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/menu/menu-with-transition.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2f2ed92c17e1
+fingerprint: 9d3c92415c3e
 ---
 
 # MultipleElements
 
-[← all components](../../README.md) · 60.0 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 56.8 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +61,7 @@ fingerprint: 2f2ed92c17e1
 radar-beta
   title MultipleElements
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["MultipleElements"]{0.813, 1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.864, 0.000, 0.600, 1.000}
+  curve c["MultipleElements"]{0.813, 1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.432, 0.000, 0.600, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 86% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -95,6 +96,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 10 runtime dependencies against a threshold of 3. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: postcss 8.5.3 (high, GHSA-6g55-p6wh-862q, fixed in 8.5.12); postcss 8.5.3 (high, GHSA-r28c-9q8g-f849, fixed in 8.5.18); postcss 8.5.3 (moderate, GHSA-fxqj-rqcc-2cmp, fixed in 8.5.23); and 1 more. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 16 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
@@ -201,13 +203,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MultipleElements · playground-vue: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuWithTransition: [0.82, 0.45]
-    Menu: [0.81, 0.45]
+    MenuWithTransition: [0.82, 0.43]
+    Menu: [0.81, 0.43]
     MenuWithTransitionAndPopper: [0.48, 0.63]
     Home · playground-react: [0.24, 0.16]
     Home · playground-react: [0.23, 0.10]
     ExampleMenu: [0.21, 0.10]
-    MultipleElements · playground-vue: [0.15, 0.46]
+    MultipleElements · playground-vue: [0.15, 0.47]
     MenuWithFloatingUi +1 tied: [0.08, 0.63]
 ```
 
@@ -262,6 +264,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/vue/src/components/menu/multiple-elements.vue`
 - Read on 2026-12-02
-- Fingerprint `2f2ed92c17e1`
+- Fingerprint `9d3c92415c3e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

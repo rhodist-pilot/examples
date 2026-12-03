@@ -47,9 +47,9 @@ similar:
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-safe-polygon-intermediate-target-test.svelte:TooltipSafePolygonIntermediateTargetTest
   - sveltejs/kit#tests/src/tests/dropdown-menu/dropdown-menu-tooltip-trigger-test.svelte:DropdownMenuTooltipTriggerTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: cde88406b649
+fingerprint: 4a663e33d2b8
 ---
 
 # SelectValueLabelPersistSingleTest
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -140,11 +140,11 @@ main
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Select.Content | `bits-ui` | _not audited_ |
-| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 78.0 |
+| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 79.2 |
 | Select.Portal | `bits-ui` | _not audited_ |
 | Select.Root | `bits-ui` | _not audited_ |
-| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 74.7 |
-| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `bits-ui` | 72.3 |
+| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 75.9 |
+| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `bits-ui` | 73.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -218,6 +218,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `tests/src/tests/select/select-value-label-persist-single-test.svelte`
 - Read on 2026-12-02
-- Fingerprint `cde88406b649`
+- Fingerprint `4a663e33d2b8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

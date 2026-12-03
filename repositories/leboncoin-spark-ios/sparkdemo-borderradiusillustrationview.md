@@ -35,9 +35,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Color/ColorItemView.swift:ColorItemShape
   - huntabyte/bits-ui#docs/src/lib/components/demos/checkbox-demo.svelte:CheckboxDemo
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 644c34c46a3f
+fingerprint: 3d0789047649
 ---
 
 # BorderRadiusIllustrationView
@@ -67,7 +67,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -124,13 +124,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     BorderRadiusIllustrationView +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    LabeledSwitchGroupExample: [0.82, 0.25]
+    LabeledSwitchGroupExample: [0.82, 0.28]
     ColorItemShape: [0.58, 0.49]
-    CheckboxDemo +1 tied: [0.55, 0.18]
-    SwitchDemo: [0.36, 0.19]
-    ToggleDemo: [0.32, 0.18]
-    DismissableLayerBranch: [0.27, 0.34]
-    DateTimePicker: [0.26, 0.27]
+    CheckboxDemo +1 tied: [0.55, 0.21]
+    SwitchDemo: [0.36, 0.22]
+    ToggleDemo: [0.32, 0.21]
+    DismissableLayerBranch: [0.27, 0.36]
+    DateTimePicker: [0.26, 0.29]
     Home · playground-react +2 tied: [0.08, 0.10]
 ```
 
@@ -180,6 +180,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Components/Components/BorderRadius/Illustration/BorderRadiusIllustrationView.swift`
 - Read on 2026-12-02
-- Fingerprint `644c34c46a3f`
+- Fingerprint `3d0789047649`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

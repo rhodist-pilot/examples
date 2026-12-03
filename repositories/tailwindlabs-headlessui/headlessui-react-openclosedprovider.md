@@ -39,9 +39,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxItemContext.tsx:ComboboxItemProvider
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownItemContext.tsx:DropdownItemProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6ff00104081e
+fingerprint: 8dca9b54cdb0
 ---
 
 # OpenClosedProvider
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -146,10 +146,10 @@ quadrantChart
     y-axis Low quality --> High quality
     OpenClosedProvider +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     CloseProvider +1 tied: [0.82, 0.13]
-    ComboboxItemProvider +1 tied: [0.73, 0.76]
+    ComboboxItemProvider +1 tied: [0.73, 0.82]
     DirectionProvider +1 tied: [0.33, 0.53]
     SizeContextProvider: [0.29, 0.90]
-    ClearPressResponder +2 tied: [0.23, 0.78]
+    ClearPressResponder +2 tied: [0.23, 0.82]
     MotionWrapper: [0.12, 0.84]
     DisabledContextProvider: [0.09, 0.90]
     LocaleProvider: [0.08, 0.56]
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/internal/open-closed.tsx`
 - Read on 2026-12-02
-- Fingerprint `6ff00104081e`
+- Fingerprint `8dca9b54cdb0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

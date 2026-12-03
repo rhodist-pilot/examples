@@ -43,9 +43,9 @@ similar:
   - acme/design-system#feature-swiftui-module/Sources/AcmeTag/TagList.swift:TagList
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxSelectedItems.tsx:Combobox.SelectedItems
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 682582f114d9
+fingerprint: e0c354822006
 ---
 
 # ListBody
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 91% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -149,13 +149,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ListBody: [0.93, 0.50] radius: 8, color: #1a7f37
     Tag.CheckableTagGroup: [0.82, 0.48]
-    AdaptativeStackIllustrationView: [0.68, 0.57]
+    AdaptativeStackIllustrationView: [0.68, 0.56]
     Home · playground-react: [0.60, 0.10]
-    TagList: [0.58, 0.30]
-    Combobox.SelectedItems: [0.38, 0.43]
+    TagList: [0.58, 0.32]
+    Combobox.SelectedItems: [0.38, 0.45]
     Home · playground-react: [0.27, 0.11]
-    SingleContent: [0.17, 0.22]
-    InternalTable: [0.08, 0.63]
+    SingleContent: [0.17, 0.25]
+    InternalTable: [0.08, 0.62]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -209,6 +209,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/transfer/ListBody.tsx`
 - Read on 2026-12-02
-- Fingerprint `682582f114d9`
+- Fingerprint `e0c354822006`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverPortal
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/switch/switch.tsx:SwitchGroup
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3241e4c0e6b2
+fingerprint: 3a37587aa41e
 ---
 
 # HoverCardPortal
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 99% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -163,7 +163,7 @@ quadrantChart
     TooltipProvider: [0.60, 0.61]
     PopoverPortal: [0.42, 0.67]
     SwitchGroup: [0.32, 0.90]
-    AntdProvider +1 tied: [0.21, 0.72]
+    AntdProvider +1 tied: [0.21, 0.74]
     MenuSub: [0.19, 0.16]
     Group: [0.14, 0.69]
     ToggleGroupItem: [0.08, 0.80]
@@ -217,6 +217,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/react/hover-card/src/hover-card.tsx`
 - Read on 2026-12-02
-- Fingerprint `3241e4c0e6b2`
+- Fingerprint `3a37587aa41e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 73.94
+score: 75.26
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownDivider.tsx:Dropdown.Divider
   - leboncoin/spark-web#packages/components/src/segmented-gauge/SegmentedGaugeSegment.tsx:SegmentedGauge.Segment
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e3564f02e8d9
+fingerprint: 3fae22a50080
 ---
 
 # InputGroup.TrailingAddon
 
-[← all components](../../README.md) · 73.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: e3564f02e8d9
 radar-beta
   title InputGroup.TrailingAddon
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["InputGroup.TrailingAddon"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["InputGroup.TrailingAddon"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.792, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -117,7 +117,7 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [InputAddon](spark-ui-components-inputaddon.md) | `./InputAddon` | 75.1 |
+| [InputAddon](spark-ui-components-inputaddon.md) | `./InputAddon` | 76.4 |
 
 ## What is built on it
 
@@ -125,7 +125,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yInput](spark-a11yinput.md) | 52.9 |
+| [A11yInput](spark-a11yinput.md) | 55.6 |
 
 ## Measures the same as
 
@@ -144,11 +144,11 @@ quadrantChart
     y-axis Low quality --> High quality
     InputGroup.TrailingAddon +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     SegmentedGauge.Track: [0.82, 0.53]
-    Stepper.Input: [0.80, 0.41]
+    Stepper.Input: [0.80, 0.42]
     Dropdown.Divider: [0.42, 0.48]
-    SegmentedGauge.Segment: [0.28, 0.73]
+    SegmentedGauge.Segment: [0.28, 0.70]
     Popover.Anchor +1 tied: [0.23, 0.52]
-    Popover.Content: [0.17, 0.59]
+    Popover.Content: [0.17, 0.58]
     NotificationContainer: [0.11, 0.10]
     Combobox.Popover: [0.08, 0.53]
 ```
@@ -193,6 +193,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/input/InputTrailingAddon.tsx`
 - Read on 2026-12-02
-- Fingerprint `e3564f02e8d9`
+- Fingerprint `3fae22a50080`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

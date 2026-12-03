@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 43.71
+score: 39.28
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 1
   composition: 0.375
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0
   i18n: 0
   performance: 0.8571
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 0.32
   versioning: null
-findings: 13
+findings: 14
 failing:
   - border-tokens
   - changelog
@@ -29,6 +29,7 @@ failing:
   - composed-content
   - edge-case-coverage
   - element-access
+  - no-known-vulnerabilities
   - state-coverage
   - style-overrides
   - test-existence
@@ -43,14 +44,14 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/slot/page.tsx:Page
   - rhodist-pilot/primitives#apps/ssr-testing/app/portal/custom-portal-container.tsx:CustomPortalContainer
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8ffe3d7149a6
+fingerprint: 9034d94d300a
 ---
 
 # Page
 
-[← all components](../../README.md) · 43.7 · react · rhodist-pilot/primitives
+[← all components](../../README.md) · 39.3 · react · rhodist-pilot/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +61,7 @@ fingerprint: 8ffe3d7149a6
 radar-beta
   title Page
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["Page"]{0.320, 0.500, 0.000, 0.000, 0.857, 1.000, 1.000, 0.000, 0.375, 1.000}
+  curve c["Page"]{0.320, 0.500, 0.000, 0.000, 0.857, 1.000, 0.500, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -94,6 +95,7 @@ radar-beta
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -140,8 +142,8 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ConditionalPortal](repo-ssr-testing-conditionalportal.md) | `./conditional-portal` | 62.1 |
-| [CustomPortalContainer](repo-ssr-testing-customportalcontainer.md) | `./custom-portal-container` | 57.5 |
+| [ConditionalPortal](repo-ssr-testing-conditionalportal.md) | `./conditional-portal` | 58.3 |
+| [CustomPortalContainer](repo-ssr-testing-customportalcontainer.md) | `./custom-portal-container` | 53.0 |
 | Portal.Root | `radix-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -154,14 +156,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Page · repo/ssr-testing: [0.93, 0.50] radius: 8, color: #1a7f37
-    SeparatorDemo: [0.82, 0.89]
-    CollapsibleHiddenUntilFoundDemo: [0.64, 0.87]
-    Page · repo/ssr-testing: [0.52, 0.90]
-    Page · repo/ssr-testing: [0.34, 0.87]
-    CustomPortalContainer: [0.22, 0.87]
-    RatingGroupDemoNoHover +1 tied: [0.19, 0.78]
-    Error · next +1 tied: [0.18, 0.75]
-    Page · repo/ssr-testing: [0.08, 0.87]
+    SeparatorDemo: [0.82, 0.90]
+    CollapsibleHiddenUntilFoundDemo: [0.64, 0.88]
+    Page · repo/ssr-testing: [0.52, 0.81]
+    Page · repo/ssr-testing: [0.34, 0.79]
+    CustomPortalContainer: [0.22, 0.79]
+    RatingGroupDemoNoHover +1 tied: [0.19, 0.81]
+    Error · next +1 tied: [0.18, 0.79]
+    Page · repo/ssr-testing: [0.08, 0.79]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -215,6 +217,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `apps/ssr-testing/app/portal/page.tsx`
 - Read on 2026-12-02
-- Fingerprint `8ffe3d7149a6`
+- Fingerprint `9034d94d300a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

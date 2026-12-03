@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/vercel/icons/docs.svelte:Docs
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/icons/figma.svelte:Figma
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bd7b7eab08d8
+fingerprint: f80f6c882b5a
 ---
 
 # Projects
@@ -172,6 +172,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/examples/command/vercel/icons/projects.svelte`
 - Read on 2026-12-02
-- Fingerprint `bd7b7eab08d8`
+- Fingerprint `f80f6c882b5a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

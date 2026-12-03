@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/form/src/form.tsx:FormLabel
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/tooltip/tooltip.tsx:TooltipPanel
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: fb6057b544d0
+fingerprint: 78d8d573f38f
 ---
 
 # NzThead
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 87% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -142,13 +142,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzThead: [0.93, 0.50] radius: 8, color: #1a7f37
     NzListItemAction: [0.82, 0.50]
-    NzCardTab: [0.32, 0.67]
-    FormMessage: [0.29, 0.37]
-    FormLabel: [0.29, 0.49]
-    TooltipPanel: [0.21, 0.10]
+    NzCardTab: [0.32, 0.64]
+    FormMessage: [0.29, 0.39]
+    FormLabel: [0.29, 0.50]
+    TooltipPanel: [0.21, 0.17]
     NzListItemExtra: [0.20, 0.50]
-    NzImageGroup: [0.10, 0.73]
-    ComponentAnatomy: [0.08, 0.17]
+    NzImageGroup: [0.10, 0.69]
+    ComponentAnatomy: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/table/src/table/thead.component.ts`
 - Read on 2026-12-02
-- Fingerprint `fb6057b544d0`
+- Fingerprint `78d8d573f38f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

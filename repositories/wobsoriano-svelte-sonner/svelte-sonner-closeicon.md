@@ -39,9 +39,9 @@ similar:
   - wobsoriano/svelte-sonner#dist/icons/SuccessIcon.svelte:SuccessIcon
   - ant-design/ant-design#components/steps/PanelArrow.tsx:PanelArrow
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f143a0907ef1
+fingerprint: db913810e092
 ---
 
 # CloseIcon
@@ -160,6 +160,6 @@ quadrantChart
 
 - Source: `dist/icons/CloseIcon.svelte`
 - Read on 2026-12-02
-- Fingerprint `f143a0907ef1`
+- Fingerprint `db913810e092`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -48,9 +48,9 @@ similar:
   - leboncoin/spark-web#documentation/helpers/TokenPreview/index.tsx:SpacingValue
   - react-component/select#es/OptionList.js:RefOptionList
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8e66ff058710
+fingerprint: b4abbe6b92a9
 ---
 
 # SandpackLayout
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 2 of 6 | 43%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 50% |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -163,6 +163,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -194,12 +195,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SandpackLayout · codesandbox/sandpack-react +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    CssVariableValue +2 tied: [0.82, 0.12]
+    CssVariableValue +2 tied: [0.82, 0.20]
     RefOptionList: [0.62, 0.74]
     DateTimePicker: [0.33, 0.73]
     DismissableLayerBranch: [0.32, 0.90]
     ExtraContent: [0.14, 0.57]
-    RelativeLineHeight: [0.14, 0.15]
+    RelativeLineHeight: [0.14, 0.23]
     CheckboxDemo +1 tied: [0.09, 0.53]
     Overlay: [0.08, 0.61]
 ```
@@ -254,6 +255,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `dist/unstyled/index.mjs`
 - Read on 2026-12-02
-- Fingerprint `8e66ff058710`
+- Fingerprint `b4abbe6b92a9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

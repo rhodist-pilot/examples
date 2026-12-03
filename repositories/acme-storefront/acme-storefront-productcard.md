@@ -49,9 +49,9 @@ similar:
   - tusen-ai/naive-ui#src/_internal/loading/src/Loading.tsx:Loading
   - tusen-ai/naive-ui#src/upload/src/UploadProgress.tsx:UploadProgress
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0778c71a69b9
+fingerprint: 27d0b5e93c66
 ---
 
 # ProductCard
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 33%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -154,14 +154,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ProductCard: [0.93, 0.50] radius: 8, color: #1a7f37
-    PriceTag · acme/storefront: [0.82, 0.28]
-    NzQrcodeSvg: [0.42, 0.40]
-    PromoBanner: [0.18, 0.43]
-    Loading: [0.18, 0.69]
-    UploadProgress: [0.17, 0.59]
+    PriceTag · acme/storefront: [0.82, 0.33]
+    NzQrcodeSvg: [0.42, 0.42]
+    PromoBanner: [0.18, 0.45]
+    Loading: [0.18, 0.65]
+    UploadProgress: [0.17, 0.57]
     ButtonGroup: [0.13, 0.10]
-    MotionWrapper: [0.08, 0.54]
-    NzTreeDropIndicator: [0.08, 0.75]
+    MotionWrapper: [0.08, 0.53]
+    NzTreeDropIndicator: [0.08, 0.71]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -219,6 +219,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `src/components/ProductCard.vue`
 - Read on 2026-12-02
-- Fingerprint `0778c71a69b9`
+- Fingerprint `27d0b5e93c66`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

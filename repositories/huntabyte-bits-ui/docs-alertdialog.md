@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/homepage/home-select.svelte:HomeSelect
   - huntabyte/bits-ui#docs/src/lib/components/open-in-stackblitz.svelte:OpenInStackblitz
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 53ff366d2b03
+fingerprint: 5f72da8fec26
 ---
 
 # AlertDialog
@@ -125,11 +125,11 @@ AlertDialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [AlertDialog.Content](../leboncoin-spark-web/spark-ui-components-alertdialog-content.md) | `bits-ui` | 75.5 |
-| [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) | `bits-ui` | 72.6 |
-| [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) | `bits-ui` | 65.5 |
+| [AlertDialog.Content](../leboncoin-spark-web/spark-ui-components-alertdialog-content.md) | `bits-ui` | 76.7 |
+| [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) | `bits-ui` | 73.9 |
+| [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) | `bits-ui` | 66.8 |
 | AlertDialog.Root | `bits-ui` | _not audited_ |
-| [AlertDialog.Title](../leboncoin-spark-web/spark-ui-components-alertdialog-title.md) | `bits-ui` | 72.6 |
+| [AlertDialog.Title](../leboncoin-spark-web/spark-ui-components-alertdialog-title.md) | `bits-ui` | 73.9 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -201,6 +201,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/routes/(docs)/sink/alert-dialog.svelte`
 - Read on 2026-12-02
-- Fingerprint `53ff366d2b03`
+- Fingerprint `5f72da8fec26`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

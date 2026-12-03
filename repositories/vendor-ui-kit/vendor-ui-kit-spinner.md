@@ -42,9 +42,9 @@ similar:
   - wobsoriano/svelte-sonner#dist/icons/InfoIcon.svelte:InfoIcon
   - wobsoriano/svelte-sonner#dist/icons/SuccessIcon.svelte:SuccessIcon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8b24b7c3a116
+fingerprint: c551177e3552
 ---
 
 # Spinner
@@ -138,7 +138,7 @@ quadrantChart
     PanelArrow: [0.57, 0.90]
     ErrorIcon +2 tied: [0.39, 0.51]
     CloseIcon +1 tied: [0.39, 0.45]
-    WaSpinner: [0.28, 0.63]
+    WaSpinner: [0.28, 0.45]
     AcademicCapIcon +31 tied: [0.08, 0.55]
 ```
 
@@ -163,6 +163,6 @@ quadrantChart
 
 - Source: `src/Spinner.tsx`
 - Read on 2026-12-02
-- Fingerprint `8b24b7c3a116`
+- Fingerprint `c551177e3552`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

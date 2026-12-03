@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/tabs/tab-add-button.component.ts:NzTabAddButton
   - NG-ZORRO/ng-zorro-antd#components/tabs/tab-close-button.component.ts:NzTabCloseButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: aa7f117fc4c4
+fingerprint: d358f5f16aeb
 ---
 
 # NzFloatButtonContent
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -149,9 +149,9 @@ quadrantChart
     y-axis Low quality --> High quality
     NzFloatButtonContent: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCardMeta: [0.82, 0.50]
-    Row: [0.30, 0.56]
+    Row: [0.30, 0.55]
     Typography.Text: [0.29, 0.49]
-    NzTabAddButton +1 tied: [0.19, 0.57]
+    NzTabAddButton +1 tied: [0.19, 0.56]
     NzTableTitleFooter: [0.17, 0.50]
     NzOptionItemGroup: [0.14, 0.52]
     NzFormItemFeedbackIcon: [0.09, 0.50]
@@ -206,6 +206,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/float-button/float-button-content.component.ts`
 - Read on 2026-12-02
-- Fingerprint `aa7f117fc4c4`
+- Fingerprint `d358f5f16aeb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

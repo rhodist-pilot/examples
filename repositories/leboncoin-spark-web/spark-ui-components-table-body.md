@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 71.95
+score: 73.21
 dimensions:
   accessibility: null
   api-design: 0.6667
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7292
   i18n: 0
   performance: 0.1667
@@ -44,14 +44,14 @@ similar:
   - ant-design/ant-design#components/float-button/PurePanel.tsx:PurePanel
   - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handles.component.ts:NzResizeHandles
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3017ea897d6e
+fingerprint: 8b417953345f
 ---
 
 # Table.Body
 
-[← all components](../../README.md) · 72.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 73.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: 3017ea897d6e
 radar-beta
   title Table.Body
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Table.Body"]{1.000, 0.667, 0.729, 0.780, 0.167, 1.000, 0.635, 0.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Table.Body"]{1.000, 0.667, 0.729, 0.780, 0.167, 1.000, 0.792, 0.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -145,14 +145,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Table.Body: [0.93, 0.50] radius: 8, color: #1a7f37
-    Form.List: [0.82, 0.50]
-    Table.Header: [0.49, 0.68]
-    Form.ErrorList: [0.41, 0.55]
-    PurePanel: [0.35, 0.23]
-    NzResizeHandles: [0.32, 0.38]
+    Form.List: [0.82, 0.44]
+    Table.Header: [0.49, 0.65]
+    Form.ErrorList: [0.41, 0.47]
+    PurePanel: [0.35, 0.21]
+    NzResizeHandles: [0.32, 0.33]
     PureList · antd: [0.22, 0.10]
-    PureList · antd: [0.09, 0.38]
-    LinkBox.Raised: [0.08, 0.67]
+    PureList · antd: [0.09, 0.34]
+    LinkBox.Raised: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/table/TableBody.tsx`
 - Read on 2026-12-02
-- Fingerprint `3017ea897d6e`
+- Fingerprint `8b417953345f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

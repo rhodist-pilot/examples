@@ -37,9 +37,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/internal/TableHeaderSelectionCheckbox.tsx:TableHeaderSelectionCheckbox
   - leboncoin/spark-web#e2e/components/carousel/index.tsx:CarouselImplementation
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 81e320f3c573
+fingerprint: a282d64f0c85
 ---
 
 # SparkButtonImage
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -126,11 +126,11 @@ quadrantChart
     ForcePortalRoot: [0.82, 0.33]
     SparkIcon: [0.76, 0.46]
     PageLoader +1 tied: [0.28, 0.10]
-    CarouselImplementation +3 tied: [0.27, 0.23]
-    TextareaGroup.LeadingIcon +2 tied: [0.24, 0.38]
-    Page · repo/ssr-testing +1 tied: [0.16, 0.20]
-    DumiDemo: [0.13, 0.15]
-    GradientColorBar: [0.08, 0.29]
+    CarouselImplementation +3 tied: [0.27, 0.26]
+    TextareaGroup.LeadingIcon +2 tied: [0.24, 0.39]
+    Page · repo/ssr-testing +1 tied: [0.16, 0.16]
+    DumiDemo: [0.13, 0.16]
+    GradientColorBar: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -171,6 +171,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Button/Sources/Core/View/SwiftUI/SparkButtonImage.swift`
 - Read on 2026-12-02
-- Fingerprint `81e320f3c573`
+- Fingerprint `a282d64f0c85`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 55.06
+score: 51.03
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 1
   composition: 0.75
-  dependencies: 0.8639
+  dependencies: 0.432
   documentation: 0
   i18n: null
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 11
+findings: 12
 failing:
   - changelog
   - component-description
@@ -29,6 +29,7 @@ failing:
   - edge-case-coverage
   - element-access
   - few-runtime-dependencies
+  - no-known-vulnerabilities
   - small-dependency-tree
   - state-coverage
   - test-existence
@@ -41,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/carousel/CarouselPrevButton.tsx:Carousel.PrevButton
   - leboncoin/spark-web#packages/components/src/checkbox/CheckboxLabel.tsx:CheckboxLabel
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bd2134f2112f
+fingerprint: 8bcdd10ee48b
 ---
 
 # App
 
-[← all components](../../README.md) · 55.1 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 51.0 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +59,7 @@ fingerprint: bd2134f2112f
 radar-beta
   title App
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["App"]{1.000, 0.500, 0.000, 0.000, 0.000, 1.000, 0.864, 0.750, 1.000}
+  curve c["App"]{1.000, 0.500, 0.000, 0.000, 0.000, 1.000, 0.432, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 86% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -92,6 +93,7 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 10 runtime dependencies against a threshold of 3. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: postcss 8.5.3 (high, GHSA-6g55-p6wh-862q, fixed in 8.5.12); postcss 8.5.3 (high, GHSA-r28c-9q8g-f849, fixed in 8.5.18); postcss 8.5.3 (moderate, GHSA-fxqj-rqcc-2cmp, fixed in 8.5.23); and 1 more. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -132,8 +134,8 @@ Layout          when layout is not 'raw'
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [KeyCaster](playground-vue-keycaster.md) | `./KeyCaster.vue` | 62.2 |
-| [Layout](playground-vue-layout.md) | `./Layout.vue` | 59.5 |
+| [KeyCaster](playground-vue-keycaster.md) | `./KeyCaster.vue` | 58.4 |
+| [Layout](playground-vue-layout.md) | `./Layout.vue` | 55.7 |
 
 ## How it compares
 
@@ -144,13 +146,13 @@ quadrantChart
     y-axis Low quality --> High quality
     App: [0.93, 0.50] radius: 8, color: #1a7f37
     PurePanel: [0.82, 0.90]
-    Menu.Separator: [0.64, 0.88]
-    Carousel.NextButton +1 tied: [0.45, 0.75]
-    CheckboxLabel: [0.45, 0.84]
-    Progress.Track: [0.30, 0.69]
-    AlertDialog.Portal +4 tied: [0.17, 0.70]
+    Menu.Separator: [0.64, 0.90]
+    Carousel.NextButton +1 tied: [0.45, 0.79]
+    CheckboxLabel: [0.45, 0.87]
+    Progress.Track: [0.30, 0.74]
+    AlertDialog.Portal +4 tied: [0.17, 0.75]
     NzGraphDefs: [0.15, 0.85]
-    RadioButton: [0.08, 0.80]
+    RadioButton: [0.08, 0.82]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,6 +199,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/vue/src/App.vue`
 - Read on 2026-12-02
-- Fingerprint `bd2134f2112f`
+- Fingerprint `8bcdd10ee48b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

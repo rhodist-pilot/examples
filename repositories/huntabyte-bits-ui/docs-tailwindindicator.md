@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/checkbox-demo.svelte:CheckboxDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/label-demo.svelte:LabelDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: fcebbc964e9d
+fingerprint: f69beea75696
 ---
 
 # TailwindIndicator
@@ -139,7 +139,7 @@ quadrantChart
     CheckboxDemo +1 tied: [0.63, 0.47]
     DateTimePicker: [0.61, 0.74]
     SwitchDemo: [0.52, 0.50]
-    Page · repo/ssr-testing: [0.18, 0.47]
+    Page · repo/ssr-testing: [0.18, 0.30]
     RadioGroupDemo +2 tied: [0.08, 0.50]
 ```
 
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/tailwind-indicator.svelte`
 - Read on 2026-12-02
-- Fingerprint `fcebbc964e9d`
+- Fingerprint `f69beea75696`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

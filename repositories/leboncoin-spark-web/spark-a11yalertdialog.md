@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 48.84
+score: 51.51
 dimensions:
   accessibility: 0.5
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Select.tsx:A11ySelect
   - leboncoin/spark-web#e2e/a11y/pages/Input.tsx:A11yInput
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3797ab2702b6
+fingerprint: db2349cfd663
 ---
 
 # A11yAlertDialog
 
-[← all components](../../README.md) · 48.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 51.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 3797ab2702b6
 radar-beta
   title A11yAlertDialog
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11yAlertDialog"]{0.500, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yAlertDialog"]{0.500, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -152,17 +152,17 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | AlertDialog | `@spark-ui/components/alert-dialog` | _not audited_ |
-| [AlertDialog.Action](spark-ui-components-alertdialog-action.md) | `@spark-ui/components/alert-dialog` | 79.1 |
-| [AlertDialog.Body](spark-ui-components-alertdialog-body.md) | `@spark-ui/components/alert-dialog` | 76.6 |
-| [AlertDialog.Cancel](spark-ui-components-alertdialog-cancel.md) | `@spark-ui/components/alert-dialog` | 79.1 |
-| [AlertDialog.Content](spark-ui-components-alertdialog-content.md) | `@spark-ui/components/alert-dialog` | 75.5 |
-| [AlertDialog.Description](spark-ui-components-alertdialog-description.md) | `@spark-ui/components/alert-dialog` | 71.2 |
-| [AlertDialog.Footer](spark-ui-components-alertdialog-footer.md) | `@spark-ui/components/alert-dialog` | 75.5 |
-| [AlertDialog.Header](spark-ui-components-alertdialog-header.md) | `@spark-ui/components/alert-dialog` | 75.5 |
-| [AlertDialog.Overlay](spark-ui-components-alertdialog-overlay.md) | `@spark-ui/components/alert-dialog` | 72.6 |
-| [AlertDialog.Portal](spark-ui-components-alertdialog-portal.md) | `@spark-ui/components/alert-dialog` | 65.5 |
-| [AlertDialog.Title](spark-ui-components-alertdialog-title.md) | `@spark-ui/components/alert-dialog` | 72.6 |
-| [AlertDialog.Trigger](spark-ui-components-alertdialog-trigger.md) | `@spark-ui/components/alert-dialog` | 79.1 |
+| [AlertDialog.Action](spark-ui-components-alertdialog-action.md) | `@spark-ui/components/alert-dialog` | 80.3 |
+| [AlertDialog.Body](spark-ui-components-alertdialog-body.md) | `@spark-ui/components/alert-dialog` | 77.9 |
+| [AlertDialog.Cancel](spark-ui-components-alertdialog-cancel.md) | `@spark-ui/components/alert-dialog` | 80.3 |
+| [AlertDialog.Content](spark-ui-components-alertdialog-content.md) | `@spark-ui/components/alert-dialog` | 76.7 |
+| [AlertDialog.Description](spark-ui-components-alertdialog-description.md) | `@spark-ui/components/alert-dialog` | 72.5 |
+| [AlertDialog.Footer](spark-ui-components-alertdialog-footer.md) | `@spark-ui/components/alert-dialog` | 76.7 |
+| [AlertDialog.Header](spark-ui-components-alertdialog-header.md) | `@spark-ui/components/alert-dialog` | 76.7 |
+| [AlertDialog.Overlay](spark-ui-components-alertdialog-overlay.md) | `@spark-ui/components/alert-dialog` | 73.9 |
+| [AlertDialog.Portal](spark-ui-components-alertdialog-portal.md) | `@spark-ui/components/alert-dialog` | 66.8 |
+| [AlertDialog.Title](spark-ui-components-alertdialog-title.md) | `@spark-ui/components/alert-dialog` | 73.9 |
+| [AlertDialog.Trigger](spark-ui-components-alertdialog-trigger.md) | `@spark-ui/components/alert-dialog` | 80.3 |
 | Button | `@spark-ui/components/button` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -240,6 +240,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/AlertDialog.tsx`
 - Read on 2026-12-02
-- Fingerprint `3797ab2702b6`
+- Fingerprint `db2349cfd663`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

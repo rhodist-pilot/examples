@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/toggle-group-demo.svelte:ToggleGroupDemo
   - haruaki07/phosphor-svelte#lib/IconContext.svelte:IconContext
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3fa9e3342cdf
+fingerprint: aa8be46f919f
 ---
 
 # CopyPageDropdown
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/copy-page-dropdown.svelte`
 - Read on 2026-12-02
-- Fingerprint `3fa9e3342cdf`
+- Fingerprint `aa8be46f919f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

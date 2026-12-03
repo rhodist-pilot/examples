@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-skip-delay.svelte:TooltipDemoSkipDelay
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/FileUpload/Main/View/FileUploadComponentsView.swift:FileUploadComponentsView
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9b5674ea595e
+fingerprint: 779e0a533b75
 ---
 
 # ComponentsView
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 70%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 3 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -161,11 +161,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComponentsView: [0.93, 0.50] radius: 8, color: #1a7f37
-    OtherView: [0.82, 0.35]
+    OtherView: [0.82, 0.33]
     TypographyView: [0.61, 0.48]
     FeatureTogglesView: [0.42, 0.48]
-    TooltipDemoSkipDelay: [0.19, 0.22]
-    FileUploadComponentsView: [0.17, 0.44]
+    TooltipDemoSkipDelay: [0.19, 0.20]
+    FileUploadComponentsView: [0.17, 0.43]
     BorderView: [0.14, 0.48]
     DropShadowView: [0.10, 0.48]
     A11yReport: [0.08, 0.10]
@@ -224,6 +224,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Components/Main/ComponentsView.swift`
 - Read on 2026-12-02
-- Fingerprint `9b5674ea595e`
+- Fingerprint `779e0a533b75`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

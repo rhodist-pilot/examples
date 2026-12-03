@@ -38,9 +38,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Button/Sources/Core/View/Deprecated/SwiftUI/Public/Icon/IconButtonView.swift:IconButtonView
   - leboncoin/spark-ios#Modules/Components/Avatar/Sources/Core/View/Internal/Avatar.swift:Avatar
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 79c38ab52fc1
+fingerprint: "52608e093699"
 ---
 
 # SparkTextLink
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 38%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -130,7 +130,7 @@ quadrantChart
     IconButtonView: [0.26, 0.10]
     Avatar: [0.24, 0.31]
     CheckboxView: [0.18, 0.44]
-    Carousel.PageIndicator: [0.18, 0.42]
+    Carousel.PageIndicator: [0.18, 0.44]
     SparkCard: [0.08, 0.38]
 ```
 
@@ -189,6 +189,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/TextLink/Sources/Core/View/SparkTextLink.swift`
 - Read on 2026-12-02
-- Fingerprint `79c38ab52fc1`
+- Fingerprint `52608e093699`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

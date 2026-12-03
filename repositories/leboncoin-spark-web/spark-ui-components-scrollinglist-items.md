@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.57
+score: 78.69
 dimensions:
   accessibility: 0.75
   api-design: 0.8333
   code-quality: 0.95
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - tusen-ai/naive-ui#src/typography/src/ul.tsx:Ul
   - leboncoin/spark-web#packages/components/src/link-box/LinkBoxRaised.tsx:LinkBox.Raised
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b0fd63a0673c
+fingerprint: 2794b1eeb4c8
 ---
 
 # ScrollingList.Items
 
-[← all components](../../README.md) · 77.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 78.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: b0fd63a0673c
 radar-beta
   title ScrollingList.Items
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["ScrollingList.Items"]{0.750, 1.000, 0.833, 0.563, 0.700, 0.167, 0.950, 0.635, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["ScrollingList.Items"]{0.750, 1.000, 0.833, 0.563, 0.700, 0.167, 0.950, 0.792, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -121,11 +121,11 @@ quadrantChart
     y-axis Low quality --> High quality
     ScrollingList.Items: [0.93, 0.50] radius: 8, color: #1a7f37
     Ol · docs +1 tied: [0.82, 0.10]
-    Ol · naive-ui +1 tied: [0.63, 0.36]
-    LinkBox.Raised: [0.26, 0.44]
-    Legend: [0.15, 0.34]
-    EmphasizeDim1 +7 tied: [0.10, 0.28]
-    PurePanel: [0.10, 0.51]
+    Ol · naive-ui +1 tied: [0.63, 0.35]
+    LinkBox.Raised: [0.26, 0.45]
+    Legend: [0.15, 0.33]
+    EmphasizeDim1 +7 tied: [0.10, 0.27]
+    PurePanel: [0.10, 0.49]
     SparkTenantTheme: [0.08, 0.20]
     Dropdown.Items: [0.08, 0.45]
 ```
@@ -171,6 +171,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/scrolling-list/ScrollingListItems.tsx`
 - Read on 2026-12-02
-- Fingerprint `b0fd63a0673c`
+- Fingerprint `2794b1eeb4c8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

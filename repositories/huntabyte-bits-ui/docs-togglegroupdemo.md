@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/homepage/home-toolbar.svelte:HomeToolbar
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-transition.svelte:TooltipDemoTransition
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3c8d6c634585
+fingerprint: ff7a1104f4da
 ---
 
 # ToggleGroupDemo
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/toggle-group-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `3c8d6c634585`
+- Fingerprint `ff7a1104f4da`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

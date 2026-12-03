@@ -46,9 +46,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/combobox-countries.vue:ComboboxCountries
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/combobox-open-on-focus.vue:ComboboxOpenOnFocus
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b4b7f7db781a
+fingerprint: 24a3604cb5c1
 ---
 
 # CardAir
@@ -156,10 +156,10 @@ div
 | :--- | :--- | ---: |
 | [Fan](../haruaki07-phosphor-svelte/f/phosphor-svelte-fan.md) | `phosphor-svelte/lib/Fan` | 57.5 |
 | [HomeSlider](docs-homeslider.md) | `#lib/components/homepage/home-slider.svelte` | 60.7 |
-| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 79.8 |
-| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 79.9 |
+| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 81.1 |
+| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 81.0 |
 | Tabs.Root | `bits-ui` | _not audited_ |
-| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 81.5 |
+| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 82.7 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -171,13 +171,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CardAir: [0.93, 0.50] radius: 8, color: #1a7f37
-    CardTimer: [0.82, 0.44]
-    Home · playground-react +1 tied: [0.43, 0.31]
-    ComboboxCountries +2 tied: [0.30, 0.58]
-    Home · playground-react: [0.29, 0.41]
-    Home · playground-react: [0.29, 0.34]
-    ExampleMenu: [0.27, 0.34]
-    CardSound: [0.22, 0.64]
+    CardTimer: [0.82, 0.46]
+    Home · playground-react +1 tied: [0.43, 0.27]
+    ComboboxCountries +2 tied: [0.30, 0.46]
+    Home · playground-react: [0.29, 0.32]
+    Home · playground-react: [0.29, 0.27]
+    ExampleMenu: [0.27, 0.27]
+    CardSound: [0.22, 0.61]
     DropdownWithAdjacentButtons: [0.08, 0.90]
 ```
 
@@ -232,6 +232,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/homepage/card-air.svelte`
 - Read on 2026-12-02
-- Fingerprint `b4b7f7db781a`
+- Fingerprint `24a3604cb5c1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

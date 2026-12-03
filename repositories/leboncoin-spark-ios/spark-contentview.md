@@ -33,9 +33,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/icons/switch-on.svelte:SwitchOn
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo.svelte:SliderDemo
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9de37a23570d
+fingerprint: bf60742eb4b5
 ---
 
 # ContentView
@@ -65,7 +65,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -175,6 +175,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Components/Components/Card/Integration/CardComponentUIView.swift`
 - Read on 2026-12-02
-- Fingerprint `9de37a23570d`
+- Fingerprint `bf60742eb4b5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

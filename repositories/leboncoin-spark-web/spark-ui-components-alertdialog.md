@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.74
+score: 79.09
 dimensions:
   accessibility: null
   api-design: 0.9
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7708
   i18n: null
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/form-field/FormField.tsx:FormField
   - leboncoin/spark-web#packages/components/src/tabs/Tabs.tsx:Tabs
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 914df75e58e0
+fingerprint: 69c6ec92314a
 ---
 
 # AlertDialog
 
-[← all components](../../README.md) · 77.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 79.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 914df75e58e0
 radar-beta
   title AlertDialog
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["AlertDialog"]{1.000, 0.900, 0.771, 0.769, 0.167, 0.917, 0.635, 0.333, 0.750, 1.000, 1.000}
+  curve c["AlertDialog"]{1.000, 0.900, 0.771, 0.769, 0.167, 0.917, 0.792, 0.333, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -117,7 +117,7 @@ AlertDialogProvider
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [AlertDialogProvider](spark-ui-components-alertdialogprovider.md) | `./AlertDialogContext` | 76.1 |
+| [AlertDialogProvider](spark-ui-components-alertdialogprovider.md) | `./AlertDialogContext` | 77.3 |
 | BaseAlertDialog.Root | `@base-ui/react/alert-dialog` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -132,12 +132,12 @@ quadrantChart
     AlertDialog: [0.93, 0.50] radius: 8, color: #1a7f37
     Drawer: [0.82, 0.38]
     Dialog: [0.80, 0.17]
-    ToggleGroup: [0.60, 0.68]
+    ToggleGroup: [0.60, 0.67]
     FormField: [0.34, 0.90]
-    Tabs: [0.29, 0.85]
+    Tabs: [0.29, 0.84]
     Accordion: [0.18, 0.50]
-    RadioInput: [0.11, 0.31]
-    Tabs.Content: [0.08, 0.71]
+    RadioInput: [0.11, 0.30]
+    Tabs.Content: [0.08, 0.70]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/alert-dialog/AlertDialog.tsx`
 - Read on 2026-12-02
-- Fingerprint `914df75e58e0`
+- Fingerprint `69c6ec92314a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

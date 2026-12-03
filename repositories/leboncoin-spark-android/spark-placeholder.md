@@ -137,13 +137,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PlaceHolder: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputOTPSlot: [0.82, 0.43]
-    SwitchOff +1 tied: [0.80, 0.18]
-    SliderDemo +1 tied: [0.56, 0.17]
-    Colors: [0.55, 0.18]
+    InputOTPSlot: [0.82, 0.44]
+    SwitchOff +1 tied: [0.80, 0.24]
+    SliderDemo +1 tied: [0.56, 0.24]
+    Colors: [0.55, 0.24]
     DotsIndicatorDot: [0.48, 0.51]
-    MeterDemo: [0.48, 0.12]
-    ProgressDemo: [0.21, 0.10]
+    MeterDemo: [0.48, 0.19]
+    ProgressDemo: [0.21, 0.18]
     CustomPortalContainer: [0.08, 0.10]
 ```
 

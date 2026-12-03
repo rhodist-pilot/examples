@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/menu/MenuPositioner.tsx:Menu.Positioner
   - leboncoin/spark-web#packages/components/src/menu/MenuRadioGroup.tsx:Menu.RadioGroup
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 297c728f9c93
+fingerprint: 9259a413df1c
 ---
 
 # Typography.Link
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -129,7 +129,7 @@ quadrantChart
     y-axis Low quality --> High quality
     Typography.Link: [0.93, 0.50] radius: 8, color: #1a7f37
     Typography.Paragraph: [0.82, 0.73]
-    Menu.Group +3 tied: [0.44, 0.62]
+    Menu.Group +3 tied: [0.44, 0.65]
     Typography.Text: [0.21, 0.50]
     Item: [0.19, 0.30]
     Group: [0.15, 0.31]
@@ -181,6 +181,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/typography/Link.tsx`
 - Read on 2026-12-02
-- Fingerprint `297c728f9c93`
+- Fingerprint `9259a413df1c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

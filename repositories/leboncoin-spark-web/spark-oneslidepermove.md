@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 64.85
+score: 67.52
 dimensions:
   accessibility: 1
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.1
   i18n: 0
   performance: 0.4286
@@ -43,14 +43,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-with-shadow-children.tsx:App
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-controlled-trigger-id.svelte:TooltipDemoControlledTriggerId
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 31e9668f6d4f
+fingerprint: e11155fa49c0
 ---
 
 # OneSlidePerMove
 
-[← all components](../../README.md) · 64.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 67.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 31e9668f6d4f
 radar-beta
   title OneSlidePerMove
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["OneSlidePerMove"]{1.000, 1.000, 0.500, 0.100, 0.769, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["OneSlidePerMove"]{1.000, 1.000, 0.500, 0.100, 0.769, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -153,13 +153,13 @@ Carousel
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Carousel | `@spark-ui/components/carousel` | _not audited_ |
-| [Carousel.Controls](spark-ui-components-carousel-controls.md) | `@spark-ui/components/carousel` | 79.6 |
-| [Carousel.NextButton](spark-ui-components-carousel-nextbutton.md) | `@spark-ui/components/carousel` | 69.2 |
-| [Carousel.PagePicker](spark-ui-components-carousel-pagepicker.md) | `@spark-ui/components/carousel` | 68.9 |
-| [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) | `@spark-ui/components/carousel` | 69.2 |
-| [Carousel.Slide](spark-ui-components-carousel-slide.md) | `@spark-ui/components/carousel` | 79.2 |
-| [Carousel.Slides](spark-ui-components-carousel-slides.md) | `@spark-ui/components/carousel` | 78.3 |
-| [Carousel.Viewport](spark-ui-components-carousel-viewport.md) | `@spark-ui/components/carousel` | 78.3 |
+| [Carousel.Controls](spark-ui-components-carousel-controls.md) | `@spark-ui/components/carousel` | 81.0 |
+| [Carousel.NextButton](spark-ui-components-carousel-nextbutton.md) | `@spark-ui/components/carousel` | 70.4 |
+| [Carousel.PagePicker](spark-ui-components-carousel-pagepicker.md) | `@spark-ui/components/carousel` | 70.2 |
+| [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) | `@spark-ui/components/carousel` | 70.4 |
+| [Carousel.Slide](spark-ui-components-carousel-slide.md) | `@spark-ui/components/carousel` | 80.3 |
+| [Carousel.Slides](spark-ui-components-carousel-slides.md) | `@spark-ui/components/carousel` | 79.6 |
+| [Carousel.Viewport](spark-ui-components-carousel-viewport.md) | `@spark-ui/components/carousel` | 79.6 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -179,11 +179,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     OneSlidePerMove +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Page · repo/ssr-testing: [0.82, 0.43]
-    DialogShadowRootTest: [0.62, 0.79]
-    App · playground-react: [0.44, 0.24]
-    TooltipDemoControlledTriggerId: [0.29, 0.43]
-    TooltipTriggerDetachTest: [0.27, 0.71]
+    Page · repo/ssr-testing: [0.82, 0.27]
+    DialogShadowRootTest: [0.62, 0.72]
+    App · playground-react: [0.44, 0.10]
+    TooltipDemoControlledTriggerId: [0.29, 0.37]
+    TooltipTriggerDetachTest: [0.27, 0.64]
     DialogForm +1 tied: [0.25, 0.40]
     DropdownWithinDialog: [0.21, 0.41]
     A11yAlertDialog: [0.08, 0.10]
@@ -244,6 +244,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/components/carousel/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `31e9668f6d4f`
+- Fingerprint `e11155fa49c0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.61
+score: 80.79
 dimensions:
   accessibility: 0.8
   api-design: 0.8
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-scrollbar-scroll.svelte:ScrollAreaScrollbarScroll
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-scrollbar-x.svelte:ScrollAreaScrollbarX
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: ff7ef9f7799d
+fingerprint: 30372189843d
 ---
 
 # Avatar.OnlineBadge
 
-[← all components](../../README.md) · 79.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: ff7ef9f7799d
 radar-beta
   title Avatar.OnlineBadge
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Avatar.OnlineBadge"]{0.800, 1.000, 0.800, 0.563, 0.740, 0.167, 1.000, 0.635, 1.000, 0.750, 1.000, 1.000}
+  curve c["Avatar.OnlineBadge"]{0.800, 1.000, 0.800, 0.563, 0.740, 0.167, 1.000, 0.792, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -130,7 +130,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yAvatar](spark-a11yavatar.md) | 53.5 |
+| [A11yAvatar](spark-a11yavatar.md) | 56.8 |
 
 ## How it compares
 
@@ -140,13 +140,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Avatar.OnlineBadge: [0.93, 0.50] radius: 8, color: #1a7f37
-    Spinner: [0.82, 0.32]
-    ScrollAreaScrollbarAuto +2 tied: [0.23, 0.26]
+    Spinner: [0.82, 0.33]
+    ScrollAreaScrollbarAuto +2 tied: [0.23, 0.25]
     ScrollAreaScrollbarX +1 tied: [0.22, 0.26]
     HOC: [0.21, 0.10]
     MenubarMenu: [0.21, 0.19]
-    CheckboxInput +5 tied: [0.21, 0.25]
-    RangeCalendarSpreadPropsTest: [0.15, 0.44]
+    CheckboxInput +5 tied: [0.21, 0.24]
+    RangeCalendarSpreadPropsTest: [0.15, 0.42]
     PopoverContent: [0.08, 0.11]
 ```
 
@@ -193,6 +193,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/avatar/AvatarOnlineBadge.tsx`
 - Read on 2026-12-02
-- Fingerprint `ff7ef9f7799d`
+- Fingerprint `30372189843d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

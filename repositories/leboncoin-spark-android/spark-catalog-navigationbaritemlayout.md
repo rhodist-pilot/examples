@@ -126,13 +126,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NavigationBarItemLayout: [0.93, 0.50] radius: 8, color: #1a7f37
-    CommandWrapper: [0.82, 0.57]
-    AnimatedButtons +1 tied: [0.77, 0.57]
-    Skeleton.Node: [0.44, 0.84]
-    SlotArea: [0.38, 0.34]
-    AccessibleIcon: [0.30, 0.81]
+    CommandWrapper: [0.82, 0.56]
+    AnimatedButtons +1 tied: [0.77, 0.63]
+    Skeleton.Node: [0.44, 0.81]
+    SlotArea: [0.38, 0.36]
+    AccessibleIcon: [0.30, 0.78]
     Carousel.Slides: [0.15, 0.86]
-    Providers: [0.11, 0.26]
+    Providers: [0.11, 0.17]
     Carousel.Controls: [0.08, 0.90]
 ```
 

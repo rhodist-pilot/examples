@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 41.81
+score: 44.74
 dimensions:
   accessibility: null
   api-design: 0.25
   code-quality: 0.9603
   composition: 0
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.0714
   i18n: 0
   performance: 0.4286
@@ -46,14 +46,14 @@ similar:
   - leboncoin/spark-web#documentation/helpers/TokenPreview/index.tsx:ComputedValue
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/Border/Illustration/BorderIllustrationView.swift:BorderIllustrationView
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 978f01db6354
+fingerprint: 25eff14e36f2
 ---
 
 # CssVariableValue
 
-[← all components](../../README.md) · 41.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 44.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +63,7 @@ fingerprint: 978f01db6354
 radar-beta
   title CssVariableValue
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["CssVariableValue"]{1.000, 0.250, 0.071, 0.000, 0.429, 0.960, 0.297, 0.000, 0.000, 0.000, 1.000}
+  curve c["CssVariableValue"]{1.000, 0.250, 0.071, 0.000, 0.429, 0.960, 0.649, 0.000, 0.000, 0.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -132,9 +132,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [BackgroundColorPreview](spark-backgroundcolorpreview.md) | 46.9 |
-| [TextColorPreview](spark-textcolorpreview.md) | 46.9 |
-| [OutlineColorPreview](spark-outlinecolorpreview.md) | 47.9 |
+| [BackgroundColorPreview](spark-backgroundcolorpreview.md) | 49.9 |
+| [TextColorPreview](spark-textcolorpreview.md) | 49.9 |
+| [OutlineColorPreview](spark-outlinecolorpreview.md) | 50.8 |
 
 ## Measures the same as
 
@@ -156,11 +156,11 @@ quadrantChart
     RelativeLineHeight: [0.82, 0.51]
     ComputedValue: [0.79, 0.51]
     BorderIllustrationView +2 tied: [0.47, 0.90]
-    LabeledSwitchGroupExample: [0.45, 0.70]
+    LabeledSwitchGroupExample: [0.45, 0.69]
     ColorItemShape: [0.39, 0.89]
-    CheckboxDemo +1 tied: [0.31, 0.65]
-    SwitchDemo: [0.13, 0.65]
-    ToggleDemo: [0.08, 0.65]
+    CheckboxDemo +1 tied: [0.31, 0.63]
+    SwitchDemo: [0.13, 0.64]
+    ToggleDemo: [0.08, 0.63]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -209,6 +209,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `documentation/helpers/TokenPreview/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `978f01db6354`
+- Fingerprint `25eff14e36f2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

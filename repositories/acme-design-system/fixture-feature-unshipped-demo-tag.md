@@ -36,9 +36,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/TableBulkBar.tsx:Table.BulkBarSelectedCount
   - acme/design-system#feature-vue-indirection/src/Chip/Chip.ts:Chip
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6368355af215
+fingerprint: 5517a1cc549d
 ---
 
 # Tag
@@ -121,14 +121,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Tag: [0.93, 0.50] radius: 8, color: #1a7f37
-    Chip · fixture/feature-npm-peers: [0.82, 0.54]
-    ProgressTracker.StepLabel: [0.75, 0.54]
-    ProgressTracker.StepIndicator: [0.31, 0.43]
-    Table.BulkBarSelectedCount: [0.28, 0.53]
-    Chip · fixture/feature-vue-indirection: [0.24, 0.71]
-    ConditionalPortal: [0.09, 0.24]
+    Chip · fixture/feature-npm-peers: [0.82, 0.56]
+    ProgressTracker.StepLabel: [0.75, 0.58]
+    ProgressTracker.StepIndicator: [0.31, 0.44]
+    Table.BulkBarSelectedCount: [0.28, 0.56]
+    Chip · fixture/feature-vue-indirection: [0.24, 0.74]
+    ConditionalPortal: [0.09, 0.12]
     AnimatedHero: [0.09, 0.10]
-    TooltipScrollContainerTest: [0.08, 0.44]
+    TooltipScrollContainerTest: [0.08, 0.43]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -180,6 +180,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-unshipped-demo/src/Tag/Tag.tsx`
 - Read on 2026-12-02
-- Fingerprint `6368355af215`
+- Fingerprint `5517a1cc549d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

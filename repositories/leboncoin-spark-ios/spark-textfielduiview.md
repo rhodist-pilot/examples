@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Slider/Sources/Core/View/UIKit/SparkUISlider.swift:SteppedSlider
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/scenarios/components/IconButtonScenarios.kt:IconButtonBellShakeScenario
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2d37efd3a297
+fingerprint: b202ed19de81
 ---
 
 # TextFieldUIView
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 42%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
@@ -128,14 +128,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TextFieldUIView: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextEditorUIView: [0.82, 0.70]
-    Input · dumi: [0.63, 0.38]
+    TextEditorUIView: [0.82, 0.67]
+    Input · dumi: [0.63, 0.39]
     Input · playground-react: [0.60, 0.10]
-    SteppedSlider: [0.13, 0.64]
-    IconButtonBellShakeScenario: [0.11, 0.27]
-    ProgressTrackerAccessibilityUIControl: [0.10, 0.57]
-    PanelPresets: [0.08, 0.15]
-    PickerButton: [0.08, 0.43]
+    SteppedSlider: [0.13, 0.62]
+    IconButtonBellShakeScenario: [0.11, 0.30]
+    ProgressTrackerAccessibilityUIControl: [0.10, 0.56]
+    PanelPresets: [0.08, 0.20]
+    PickerButton: [0.08, 0.44]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/TextInput/Sources/Core/TextField/View/UIKit/TextFieldUIView.swift`
 - Read on 2026-12-02
-- Fingerprint `2d37efd3a297`
+- Fingerprint `b202ed19de81`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

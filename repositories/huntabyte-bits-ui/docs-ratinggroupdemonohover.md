@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo.svelte:MeterDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/collapsible-hidden-until-found-demo.svelte:CollapsibleHiddenUntilFoundDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6e7ff6dac391
+fingerprint: 8c6ac3db9680
 ---
 
 # RatingGroupDemoNoHover
@@ -155,7 +155,7 @@ quadrantChart
     CollapsibleHiddenUntilFoundDemo: [0.31, 0.57]
     TooltipDemoDelayDuration: [0.19, 0.52]
     ProgressDemo: [0.18, 0.57]
-    CustomPortalContainer: [0.08, 0.57]
+    CustomPortalContainer: [0.08, 0.48]
     InputOTPSlot: [0.08, 0.90]
 ```
 
@@ -208,6 +208,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/rating-group-demo-no-hover.svelte`
 - Read on 2026-12-02
-- Fingerprint `6e7ff6dac391`
+- Fingerprint `8c6ac3db9680`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

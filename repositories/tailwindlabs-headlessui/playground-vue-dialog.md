@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 53.67
+score: 50.39
 dimensions:
   accessibility: 0.75
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.8639
+  dependencies: 0.432
   documentation: 0
   i18n: 0
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 14
+findings: 15
 failing:
   - changelog
   - component-description
@@ -31,6 +31,7 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - keyboard-operability
+  - no-known-vulnerabilities
   - small-dependency-tree
   - state-coverage
   - test-existence
@@ -44,14 +45,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-virtual-with-empty-states.tsx:Home
   - tailwindlabs/headlessui#playgrounds/vue/src/components/menu/menu-with-transition.vue:MenuWithTransition
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 070481a5205c
+fingerprint: d303e4d9953d
 ---
 
 # Dialog
 
-[← all components](../../README.md) · 53.7 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 50.4 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +62,7 @@ fingerprint: 070481a5205c
 radar-beta
   title Dialog
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["Dialog"]{0.750, 1.000, 0.500, 0.000, 0.000, 0.000, 0.917, 0.864, 0.000, 0.750, 1.000}
+  curve c["Dialog"]{0.750, 1.000, 0.500, 0.000, 0.000, 0.000, 0.917, 0.432, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 86% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -96,6 +97,7 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 10 runtime dependencies against a threshold of 3. |
 | Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: postcss 8.5.3 (high, GHSA-6g55-p6wh-862q, fixed in 8.5.12); postcss 8.5.3 (high, GHSA-r28c-9q8g-f849, fixed in 8.5.18); postcss 8.5.3 (moderate, GHSA-fxqj-rqcc-2cmp, fixed in 8.5.23); and 1 more. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 15 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
@@ -205,7 +207,7 @@ TransitionRoot
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Button](playground-vue-button.md) | `../Button.vue` | 68.2 |
+| [Button](playground-vue-button.md) | `../Button.vue` | 64.8 |
 | [Dialog](headlessui-vue-dialog.md) | `@headlessui/vue` | 72.9 |
 | [DialogPanel](headlessui-vue-dialogpanel.md) | `@headlessui/vue` | 81.7 |
 | [DialogTitle](headlessui-vue-dialogtitle.md) | `@headlessui/vue` | 79.2 |
@@ -229,12 +231,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Dialog: [0.93, 0.50] radius: 8, color: #1a7f37
-    Home · playground-react: [0.82, 0.33]
+    Home · playground-react: [0.82, 0.35]
     MultipleElements · playground-vue: [0.33, 0.75]
     MenuWithTransitionAndPopper: [0.27, 0.90]
-    Home · playground-react: [0.20, 0.14]
-    MenuWithTransition: [0.19, 0.69]
-    Menu: [0.18, 0.69]
+    Home · playground-react: [0.20, 0.16]
+    MenuWithTransition: [0.19, 0.67]
+    Menu: [0.18, 0.67]
     Home · playground-react: [0.09, 0.35]
     Home · playground-react: [0.08, 0.28]
 ```
@@ -290,6 +292,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/vue/src/components/dialog/dialog.vue`
 - Read on 2026-12-02
-- Fingerprint `070481a5205c`
+- Fingerprint `d303e4d9953d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

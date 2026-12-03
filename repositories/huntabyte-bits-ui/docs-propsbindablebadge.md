@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-scrollbar-y.svelte:ScrollAreaScrollbarY
   - storybookjs/storybook#svelte/HOC.svelte:HOC
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a29a23e012e7
+fingerprint: c0519d189270
 ---
 
 # PropsBindableBadge
@@ -208,6 +208,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/api-ref/props/props-bindable-badge.svelte`
 - Read on 2026-12-02
-- Fingerprint `a29a23e012e7`
+- Fingerprint `c0519d189270`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 83.58
+score: 84.84
 dimensions:
   accessibility: null
   api-design: 0.9524
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7411
   i18n: 1
   performance: 0.1667
@@ -39,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/progress/Progress.tsx:Progress
   - leboncoin/spark-web#packages/components/src/form-field/FormField.tsx:FormField
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 38dbfd72194c
+fingerprint: 555cca6d2e71
 ---
 
 # Divider
 
-[← all components](../../README.md) · 83.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 84.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: 38dbfd72194c
 radar-beta
   title Divider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Divider"]{1.000, 0.952, 0.741, 0.740, 0.167, 0.917, 0.635, 1.000, 0.857, 1.000, 1.000, 1.000}
+  curve c["Divider"]{1.000, 0.952, 0.741, 0.740, 0.167, 0.917, 0.792, 1.000, 0.857, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 86% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -137,8 +137,8 @@ quadrantChart
     CircularMeter: [0.82, 0.45]
     Meter: [0.75, 0.41]
     Tabs: [0.29, 0.43]
-    Progress: [0.22, 0.32]
-    FormField: [0.20, 0.44]
+    Progress: [0.22, 0.31]
+    FormField: [0.20, 0.45]
     InputGroup: [0.09, 0.10]
     FileUpload.Trigger: [0.09, 0.42]
     FormField.Label +1 tied: [0.08, 0.35]
@@ -184,6 +184,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/divider/Divider.tsx`
 - Read on 2026-12-02
-- Fingerprint `38dbfd72194c`
+- Fingerprint `555cca6d2e71`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

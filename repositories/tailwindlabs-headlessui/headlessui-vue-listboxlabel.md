@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/internal/hidden.ts:Hidden
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/popover/popover.ts:PopoverOverlay
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 11788a92dbd9
+fingerprint: b46fab74b131
 ---
 
 # ListboxLabel
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -133,9 +133,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Listbox](playground-vue-listbox.md) | 57.7 |
-| [MultipleElements](playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) | 58.8 |
-| [MultiSelect](playground-vue-playgrounds-vue-src-components-listbox-multi-select-multiselect.md) | 59.6 |
+| [Listbox](playground-vue-listbox.md) | 54.1 |
+| [MultipleElements](playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) | 55.7 |
+| [MultiSelect](playground-vue-playgrounds-vue-src-components-listbox-multi-select-multiselect.md) | 56.5 |
 
 ## Measures the same as
 
@@ -207,6 +207,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-vue/src/components/listbox/listbox.ts`
 - Read on 2026-12-02
-- Fingerprint `11788a92dbd9`
+- Fingerprint `b46fab74b131`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

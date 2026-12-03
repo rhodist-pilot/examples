@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/link-preview-demo-transition.svelte:LinkPreviewDemoTransition
   - sveltejs/kit#tests/src/tests/popover/popover-hide-when-detached-test.svelte:PopoverHideWhenDetachedTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0986696aef3e
+fingerprint: 0e3e9a6d6b5f
 ---
 
 # MenuSubDirectionTest
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -206,6 +206,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `tests/src/tests/dropdown-menu/menu-sub-direction-test.svelte`
 - Read on 2026-12-02
-- Fingerprint `0986696aef3e`
+- Fingerprint `0e3e9a6d6b5f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - tusen-ai/naive-ui#src/menu/src/MenuOptionGroup.tsx:NMenuOptionGroup
   - ant-design/ant-design#components/locale/index.tsx:LocaleProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f72b12007502
+fingerprint: b4587e7fe677
 ---
 
 # BadgeGroup
@@ -124,13 +124,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     BadgeGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaCarouselItem: [0.82, 0.49]
+    WaCarouselItem: [0.82, 0.40]
     ChipGroup: [0.49, 0.64]
     ButtonGroup: [0.29, 0.22]
     NMenuOptionGroup: [0.15, 0.10]
     LocaleProvider: [0.14, 0.34]
     FloatButtonGroup: [0.12, 0.15]
-    ClearPressResponder +2 tied: [0.09, 0.46]
+    ClearPressResponder +2 tied: [0.09, 0.47]
     Skeleton.Node: [0.08, 0.51]
 ```
 
@@ -174,6 +174,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-react-wrapper/src/Badge/Badge.tsx`
 - Read on 2026-12-02
-- Fingerprint `f72b12007502`
+- Fingerprint `b4587e7fe677`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

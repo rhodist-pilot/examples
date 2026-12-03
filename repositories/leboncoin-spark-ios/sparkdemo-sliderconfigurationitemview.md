@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/chip/ChipIcon.tsx:ChipIcon
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Type/ToggleConfigurationItemView.swift:ToggleConfigurationItemView
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: "978846746337"
+fingerprint: 0144adc46cc6
 ---
 
 # SliderConfigurationItemView
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
@@ -146,12 +146,12 @@ quadrantChart
     SliderConfigurationItemView: [0.93, 0.50] radius: 8, color: #1a7f37
     StepperConfigurationItemView: [0.82, 0.59]
     FileUploadPreviewFileViewer: [0.43, 0.26]
-    Chip.Content +1 tied: [0.21, 0.48]
+    Chip.Content +1 tied: [0.21, 0.53]
     ToggleConfigurationItemView: [0.19, 0.69]
-    SegmentedGauge.Label: [0.14, 0.66]
+    SegmentedGauge.Label: [0.14, 0.70]
     OptionalPickerConfigurationItemView: [0.13, 0.45]
     ColorSchemeConfigurationItemView: [0.13, 0.90]
-    Dropdown.ItemText: [0.08, 0.52]
+    Dropdown.ItemText: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -207,6 +207,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Type/SliderConfigurationItemView.swift`
 - Read on 2026-12-02
-- Fingerprint `978846746337`
+- Fingerprint `0144adc46cc6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -35,9 +35,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/ui/badge.svelte:Badge
   - huntabyte/bits-ui#docs/src/lib/components/markdown/blockquote.svelte:Blockquote
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: df2dbfe8fd66
+fingerprint: baa78a47b740
 ---
 
 # Badge
@@ -114,13 +114,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Badge · fixture/feature-react-wrapper: [0.93, 0.50] radius: 8, color: #1a7f37
-    Table.BulkBarSelectedCount: [0.82, 0.40]
+    Table.BulkBarSelectedCount: [0.82, 0.42]
     IconWrapper: [0.59, 0.40]
-    ProgressTracker.StepLabel: [0.53, 0.41]
+    ProgressTracker.StepLabel: [0.53, 0.43]
     Badge · docs +5 tied: [0.33, 0.10]
     Blockquote · naive-ui: [0.12, 0.29]
-    RatingDisplay.Count +1 tied: [0.11, 0.44]
-    TableRootWrapper: [0.10, 0.22]
+    RatingDisplay.Count +1 tied: [0.11, 0.46]
+    TableRootWrapper: [0.10, 0.23]
     P · naive-ui: [0.08, 0.11]
 ```
 
@@ -173,6 +173,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-react-wrapper/src/Badge/Badge.tsx`
 - Read on 2026-12-02
-- Fingerprint `df2dbfe8fd66`
+- Fingerprint `baa78a47b740`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

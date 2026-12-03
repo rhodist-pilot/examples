@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Typography/TypographyItemView.swift:TypographyItemView
   - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarMainUIViewDeprecated.swift:ProgressBarMainUIViewDeprecated
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 97ffaf68412e
+fingerprint: 18cbc2dcf2e1
 ---
 
 # Badge
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Sources/Badge.swift`
 - Read on 2026-12-02
-- Fingerprint `97ffaf68412e`
+- Fingerprint `18cbc2dcf2e1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

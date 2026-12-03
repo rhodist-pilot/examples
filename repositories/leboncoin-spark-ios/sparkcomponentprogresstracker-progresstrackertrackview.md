@@ -37,9 +37,9 @@ similar:
   - vercel/next.js#dist/esm/client/components/errors/graceful-degrade-boundary.js:GracefulDegradeBoundary
   - leboncoin/spark-web#e2e/components/scrolling-list/index.tsx:ScrollingListImplementation
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 17dac2de5d9a
+fingerprint: 83ba8c9afb09
 ---
 
 # ProgressTrackerTrackView
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -126,13 +126,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ProgressTrackerTrackView: [0.93, 0.50] radius: 8, color: #1a7f37
     FileUploadPreviewWebViewer: [0.82, 0.52]
-    CarouselImplementation +3 tied: [0.13, 0.29]
-    SliderThumbProvider: [0.12, 0.30]
-    TextareaGroup.LeadingIcon +2 tied: [0.12, 0.45]
-    PageLoader +1 tied: [0.10, 0.15]
-    DumiDemo: [0.09, 0.21]
+    CarouselImplementation +3 tied: [0.13, 0.33]
+    SliderThumbProvider: [0.12, 0.32]
+    TextareaGroup.LeadingIcon +2 tied: [0.12, 0.46]
+    PageLoader +1 tied: [0.10, 0.18]
+    DumiDemo: [0.09, 0.24]
     Page · repo/ssr-testing: [0.09, 0.10]
-    Page · repo/ssr-testing +1 tied: [0.08, 0.26]
+    Page · repo/ssr-testing +1 tied: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -173,6 +173,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/ProgressTracker/Sources/Core/View/SwiftUI/ProgressTrackerTrackView.swift`
 - Read on 2026-12-02
-- Fingerprint `17dac2de5d9a`
+- Fingerprint `83ba8c9afb09`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Tab/Sources/Core/View/Deprecated/UIKit/TabItemUIView.swift:TabItemUIView
   - leboncoin/spark-ios#Modules/Components/TextLink/Sources/Core/View/Deprecated/TextLinkUIView.swift:TextLinkUIView
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 47aae09868d1
+fingerprint: 7ffafa769027
 ---
 
 # SparkUIButton
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 42%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 2 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -201,6 +201,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Button/Sources/Core/View/UIKit/SparkUIButton.swift`
 - Read on 2026-12-02
-- Fingerprint `47aae09868d1`
+- Fingerprint `7ffafa769027`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

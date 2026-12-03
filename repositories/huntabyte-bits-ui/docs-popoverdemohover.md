@@ -42,9 +42,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dialog/dialog-tooltip-test.svelte:DialogTooltipTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/avatar-demo-link-preview.svelte:AvatarDemoLinkPreview
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8814de91fcec
+fingerprint: 09df3ae1dbce
 ---
 
 # PopoverDemoHover
@@ -144,10 +144,10 @@ Popover.Root
 | Button.Root | `bits-ui` | _not audited_ |
 | Calendar | `phosphor-svelte/lib/Calendar` | _not audited_ |
 | [MapPin](../haruaki07-phosphor-svelte/m/phosphor-svelte-mappin.md) | `phosphor-svelte/lib/MapPin` | 57.5 |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 77.2 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 70.5 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 74.6 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
 | Separator.Root | `bits-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -221,6 +221,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/popover-demo-hover.svelte`
 - Read on 2026-12-02
-- Fingerprint `8814de91fcec`
+- Fingerprint `09df3ae1dbce`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

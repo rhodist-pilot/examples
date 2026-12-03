@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 80.98
+score: 82.07
 dimensions:
   accessibility: 1
   api-design: 0.6698
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: 0.6667
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#e2e/components/form/fields/DropdownField.tsx:DropdownField
   - leboncoin/spark-web#e2e/components/form/fields/InputField.tsx:InputField
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 48ec9c8b8aab
+fingerprint: f29099ae3c0f
 ---
 
 # SwitchInput
 
-[← all components](../../README.md) · 81.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 82.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 48ec9c8b8aab
 radar-beta
   title SwitchInput
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SwitchInput"]{1.000, 1.000, 0.670, 0.813, 0.800, 0.167, 0.917, 0.635, 0.667, 0.455, 1.000, 1.000, 1.000}
+  curve c["SwitchInput"]{1.000, 1.000, 0.670, 0.813, 0.800, 0.167, 0.917, 0.792, 0.667, 0.455, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 45%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -122,7 +122,7 @@ BaseSwitch.Root         aria-required="(dynamic)"  ·  aria-invalid="(dynamic)" 
 | :--- | :--- | ---: |
 | BaseSwitch.Root | `@base-ui/react/switch` | _not audited_ |
 | BaseSwitch.Thumb | `@base-ui/react/switch` | _not audited_ |
-| [Slot](spark-ui-components-slot.md) | `../slot` | 74.0 |
+| [Slot](spark-ui-components-slot.md) | `../slot` | 75.3 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -135,11 +135,11 @@ quadrantChart
     y-axis Low quality --> High quality
     SwitchInput: [0.93, 0.50] radius: 8, color: #1a7f37
     CheckboxInput: [0.82, 0.42]
-    MenuCheckboxItem: [0.23, 0.30]
-    FormItemLabel: [0.20, 0.41]
+    MenuCheckboxItem: [0.23, 0.28]
+    FormItemLabel: [0.20, 0.39]
     DropdownField: [0.18, 0.10]
     InputField: [0.14, 0.10]
-    OverrideProvider: [0.10, 0.40]
+    OverrideProvider: [0.10, 0.38]
     Card: [0.08, 0.62]
     Drawer · spark-ui/components: [0.08, 0.45]
 ```
@@ -198,6 +198,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/switch/SwitchInput.tsx`
 - Read on 2026-12-02
-- Fingerprint `48ec9c8b8aab`
+- Fingerprint `f29099ae3c0f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

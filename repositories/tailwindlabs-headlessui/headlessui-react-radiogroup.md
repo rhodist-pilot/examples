@@ -43,9 +43,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/checkbox/checkbox.tsx:Checkbox
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/disclosure/disclosure.tsx:Disclosure
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a9c95912ab17
+fingerprint: 17b24cd5d0c1
 ---
 
 # RadioGroup
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 77% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 83% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -147,8 +147,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [App](playground-react-playgrounds-react-page-examples-combinations-form-app.md) | 49.9 |
-| [Home](playground-react-playgrounds-react-page-examples-radio-group-radio-group-home.md) | 52.1 |
+| [App](playground-react-playgrounds-react-page-examples-combinations-form-app.md) | 47.2 |
+| [Home](playground-react-playgrounds-react-page-examples-radio-group-radio-group-home.md) | 49.4 |
 
 ## How it compares
 
@@ -221,6 +221,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/components/radio-group/radio-group.tsx`
 - Read on 2026-12-02
-- Fingerprint `a9c95912ab17`
+- Fingerprint `17b24cd5d0c1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/heroicons#solid/esm/AnnotationIcon.js:AnnotationIcon
   - tailwindlabs/heroicons#outline/esm/ArchiveIcon.js:ArchiveIcon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 637754ad452d
+fingerprint: d2d727904624
 ---
 
 # AcademicCapIcon
@@ -157,6 +157,6 @@ quadrantChart
 
 - Source: `solid/esm/AcademicCapIcon.js`
 - Read on 2026-12-02
-- Fingerprint `637754ad452d`
+- Fingerprint `d2d727904624`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

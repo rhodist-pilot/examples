@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 80.45
+score: 81.58
 dimensions:
   accessibility: 1
   api-design: 0.6
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/menu/MenuPortal.tsx:Menu.Portal
   - leboncoin/spark-web#packages/components/src/menu/MenuPositioner.tsx:Menu.Positioner
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6d260d986b3b
+fingerprint: 5335e5084bab
 ---
 
 # Avatar.User
 
-[← all components](../../README.md) · 80.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 81.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 6d260d986b3b
 radar-beta
   title Avatar.User
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Avatar.User"]{1.000, 1.000, 0.600, 0.563, 0.740, 0.167, 1.000, 0.635, 1.000, 1.000, 0.750, 1.000, 1.000}
+  curve c["Avatar.User"]{1.000, 1.000, 0.600, 0.563, 0.740, 0.167, 1.000, 0.792, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -121,7 +121,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yAvatar](spark-a11yavatar.md) | 53.5 |
+| [A11yAvatar](spark-a11yavatar.md) | 56.8 |
 
 ## How it compares
 
@@ -131,14 +131,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Avatar.User: [0.93, 0.50] radius: 8, color: #1a7f37
-    Card.Content: [0.82, 0.40]
-    TextLink: [0.56, 0.61]
-    Menu.Group +3 tied: [0.24, 0.38]
+    Card.Content: [0.82, 0.42]
+    TextLink: [0.56, 0.60]
+    Menu.Group +3 tied: [0.24, 0.41]
     Collapsible.Content +1 tied: [0.23, 0.55]
-    LinkBox.Link: [0.20, 0.19]
-    Avatar.Image: [0.12, 0.41]
-    Typography.Link: [0.12, 0.12]
-    Tag: [0.08, 0.10]
+    LinkBox.Link: [0.20, 0.24]
+    Avatar.Image: [0.12, 0.42]
+    Typography.Link: [0.12, 0.10]
+    Tag: [0.08, 0.16]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -184,6 +184,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/avatar/AvatarUser.tsx`
 - Read on 2026-12-02
-- Fingerprint `6d260d986b3b`
+- Fingerprint `5335e5084bab`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

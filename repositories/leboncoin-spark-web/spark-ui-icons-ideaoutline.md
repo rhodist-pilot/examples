@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/icons/src/icons/AddFill.tsx:AddFill
   - leboncoin/spark-web#packages/icons/src/icons/AddImageFill.tsx:AddImageFill
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 455ac4a83419
+fingerprint: 2bfd7408198b
 ---
 
 # IdeaOutline
@@ -122,7 +122,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Callout](spark-callout.md) | 57.1 |
+| [Callout](spark-callout.md) | 60.1 |
 
 ## Measures the same as
 
@@ -163,6 +163,6 @@ quadrantChart
 
 - Source: `packages/icons/src/icons/IdeaOutline.tsx`
 - Read on 2026-12-02
-- Fingerprint `455ac4a83419`
+- Fingerprint `2bfd7408198b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - nanxiaobei/antd-img-crop#dist/antd-img-crop.esm.js:ImgCrop
   - react-component/collapse#es/Panel.js:CollapsePanel
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7f43d4b9018f
+fingerprint: 4d7af418fd65
 ---
 
 # Marquee
@@ -190,6 +190,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `dist/components/Marquee.js`
 - Read on 2026-12-02
-- Fingerprint `7f43d4b9018f`
+- Fingerprint `4d7af418fd65`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

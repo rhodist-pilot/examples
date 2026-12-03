@@ -40,9 +40,9 @@ similar:
   - tusen-ai/naive-ui#src/_internal/icons/Add.tsx:Add
   - tusen-ai/naive-ui#src/_internal/icons/Backward.tsx:Backward
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 934fe4fa0a57
+fingerprint: 90c870cb340b
 ---
 
 # XCom
@@ -161,6 +161,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/icons/x-com.svelte`
 - Read on 2026-12-02
-- Fingerprint `934fe4fa0a57`
+- Fingerprint `90c870cb340b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

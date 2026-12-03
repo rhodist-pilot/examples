@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/Viewer/FileUploadPreviewPDFViewer.swift:FileUploadPreviewPDFViewer
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/Viewer/FileUploadPreviewVideoViewer.swift:FileUploadPreviewVideoViewer
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 84823dabf68b
+fingerprint: 26e1805c2a99
 ---
 
 # AccordionDemoSingle
@@ -175,6 +175,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/accordion-demo-single.svelte`
 - Read on 2026-12-02
-- Fingerprint `84823dabf68b`
+- Fingerprint `26e1805c2a99`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

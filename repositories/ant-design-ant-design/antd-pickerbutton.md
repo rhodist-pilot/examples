@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/modal/components/NormalCancelBtn.tsx:NormalCancelBtn
   - ant-design/ant-design#components/modal/components/NormalOkBtn.tsx:NormalOkBtn
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b886ebd7ef92
+fingerprint: f64f9b80a2e6
 ---
 
 # PickerButton
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -130,7 +130,7 @@ quadrantChart
     Steps: [0.26, 0.34]
     NormalCancelBtn +1 tied: [0.24, 0.12]
     IconButtonBellShakeScenario: [0.15, 0.27]
-    FileUpload.ItemDeleteTrigger +1 tied: [0.09, 0.69]
+    FileUpload.ItemDeleteTrigger +1 tied: [0.09, 0.73]
     OneTimePasswordFieldHiddenInput: [0.08, 0.35]
     TextArea: [0.08, 0.48]
 ```
@@ -173,6 +173,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/date-picker/PickerButton.tsx`
 - Read on 2026-12-02
-- Fingerprint `b886ebd7ef92`
+- Fingerprint `f64f9b80a2e6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

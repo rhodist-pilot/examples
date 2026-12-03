@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/listbox/listbox.ts:ListboxOptions
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/popover/popover.ts:PopoverButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 793fe56718ca
+fingerprint: eaece391d9d1
 ---
 
 # MenuItem
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -127,12 +127,12 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Dialog](playground-vue-dialog.md) | 53.7 |
-| [MenuWithTransition](playground-vue-menuwithtransition.md) | 58.6 |
-| [MultipleElements](playground-vue-playgrounds-vue-src-components-menu-multiple-elements-multipleelements.md) | 60.0 |
-| [MenuWithFloatingUi](playground-vue-menuwithfloatingui.md) | 63.9 |
-| [MenuWithPopper](playground-vue-menuwithpopper.md) | 63.9 |
-| [MenuWithTransitionAndPopper](playground-vue-menuwithtransitionandpopper.md) | 63.9 |
+| [Dialog](playground-vue-dialog.md) | 50.4 |
+| [MenuWithTransition](playground-vue-menuwithtransition.md) | 54.8 |
+| [MultipleElements](playground-vue-playgrounds-vue-src-components-menu-multiple-elements-multipleelements.md) | 56.8 |
+| [MenuWithFloatingUi](playground-vue-menuwithfloatingui.md) | 60.6 |
+| [MenuWithPopper](playground-vue-menuwithpopper.md) | 60.6 |
+| [MenuWithTransitionAndPopper](playground-vue-menuwithtransitionandpopper.md) | 60.6 |
 
 ## How it compares
 
@@ -207,6 +207,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-vue/src/components/menu/menu.ts`
 - Read on 2026-12-02
-- Fingerprint `793fe56718ca`
+- Fingerprint `eaece391d9d1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

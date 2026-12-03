@@ -43,9 +43,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/command-palette-with-groups.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/command-palette.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c09437a20d02
+fingerprint: ec1754e97818
 ---
 
 # PropCopy
@@ -124,9 +124,9 @@ div
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Code | `#lib/components/markdown/code.svelte` | _not audited_ |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 77.2 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 74.6 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -138,14 +138,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PropCopy: [0.93, 0.50] radius: 8, color: #1a7f37
-    Example: [0.82, 0.29]
-    App · playground-react: [0.54, 0.29]
-    TooltipScrollContainerTest: [0.43, 0.69]
+    Example: [0.82, 0.27]
+    App · playground-react: [0.54, 0.27]
+    TooltipScrollContainerTest: [0.43, 0.66]
     Home · playground-react +1 tied: [0.15, 0.10]
-    MicroAnimationContentUIView: [0.14, 0.80]
-    BitsConfigDirInheritTest: [0.13, 0.59]
-    TooltipDemoCustomAnchor: [0.09, 0.34]
-    OpenInStackblitz: [0.08, 0.47]
+    MicroAnimationContentUIView: [0.14, 0.76]
+    BitsConfigDirInheritTest: [0.13, 0.58]
+    TooltipDemoCustomAnchor: [0.09, 0.36]
+    OpenInStackblitz: [0.08, 0.48]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -198,6 +198,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/api-ref/prop-copy.svelte`
 - Read on 2026-12-02
-- Fingerprint `c09437a20d02`
+- Fingerprint `ec1754e97818`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

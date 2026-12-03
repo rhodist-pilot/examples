@@ -39,9 +39,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/menu/MenuSubmenu.tsx:Menu.Submenu
   - ant-design/ant-design#components/menu/MenuItem.tsx:Menu.Item
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9d18b71ab918
+fingerprint: e2f2305ba610
 ---
 
 # PurePanel
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -123,14 +123,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PurePanel · antd: [0.93, 0.50] radius: 8, color: #1a7f37
-    LinkBox.Raised: [0.82, 0.44]
+    LinkBox.Raised: [0.82, 0.46]
     ForcePortalRoot: [0.35, 0.33]
     Menu.SubMenu: [0.18, 0.44]
-    Menu.Submenu: [0.13, 0.57]
+    Menu.Submenu: [0.13, 0.60]
     Menu.Item: [0.12, 0.41]
     MotionContent: [0.11, 0.10]
     SparkButtonImage: [0.08, 0.58]
-    DialogProvider +1 tied: [0.08, 0.43]
+    DialogProvider +1 tied: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -172,6 +172,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/popover/PurePanel.tsx`
 - Read on 2026-12-02
-- Fingerprint `9d18b71ab918`
+- Fingerprint `e2f2305ba610`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

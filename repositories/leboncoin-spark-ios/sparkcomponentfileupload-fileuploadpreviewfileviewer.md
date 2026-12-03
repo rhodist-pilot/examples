@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/ColorTokensConfigurationItemView.swift:ColorTokensConfigurationItemView
   - huntabyte/bits-ui#docs/src/lib/components/demos/checkbox-demo-custom.svelte:CheckboxDemoCustom
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a31ba6c56e51
+fingerprint: 18c1251ac3f3
 ---
 
 # FileUploadPreviewFileViewer
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 42%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -149,7 +149,7 @@ quadrantChart
     CheckboxDemoCustom: [0.20, 0.27]
     SwitchDemoCustom: [0.18, 0.29]
     ProgressTrackerHorizontalView +1 tied: [0.16, 0.76]
-    TextareaGroup.ClearButton: [0.08, 0.62]
+    TextareaGroup.ClearButton: [0.08, 0.65]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -199,6 +199,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/FileUploadPreviewFileViewer.swift`
 - Read on 2026-12-02
-- Fingerprint `a31ba6c56e51`
+- Fingerprint `18c1251ac3f3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

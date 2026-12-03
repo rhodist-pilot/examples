@@ -47,9 +47,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/TextInput/Sources/Core/TextField/View/UIKit/TextFieldUIView.swift:TextFieldUIView
   - ant-design/ant-design#components/steps/index.tsx:Steps
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3366ef491427
+fingerprint: 9ed0e5ac996d
 ---
 
 # HiddenInput
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -154,11 +154,11 @@ quadrantChart
     Input · playground-react: [0.82, 0.10]
     CommandInput: [0.48, 0.48]
     Input · dumi: [0.42, 0.49]
-    TextFieldUIView: [0.19, 0.67]
-    Steps: [0.15, 0.41]
-    IconButtonBellShakeScenario: [0.12, 0.34]
-    PickerButton: [0.09, 0.57]
-    PanelPresets: [0.08, 0.17]
+    TextFieldUIView: [0.19, 0.64]
+    Steps: [0.15, 0.43]
+    IconButtonBellShakeScenario: [0.12, 0.37]
+    PickerButton: [0.09, 0.56]
+    PanelPresets: [0.08, 0.23]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -210,6 +210,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/bits-ui/src/lib/bits/utilities/hidden-input.svelte`
 - Read on 2026-12-02
-- Fingerprint `3366ef491427`
+- Fingerprint `9ed0e5ac996d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

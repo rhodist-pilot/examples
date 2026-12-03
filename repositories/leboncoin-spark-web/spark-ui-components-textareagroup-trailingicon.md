@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.37
+score: 76.77
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 1
   composition: 0.375
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.75
   i18n: null
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - vercel/next.js#dist/esm/client/components/errors/graceful-degrade-boundary.js:GracefulDegradeBoundary
   - vercel/next.js#dist/esm/client/components/errors/graceful-degrade-boundary.js:GracefulDegradeBoundary
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0bd06106bc5d
+fingerprint: d3b423553804
 ---
 
 # TextareaGroup.TrailingIcon
 
-[← all components](../../README.md) · 75.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 0bd06106bc5d
 radar-beta
   title TextareaGroup.TrailingIcon
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["TextareaGroup.TrailingIcon"]{1.000, 0.500, 0.750, 0.740, 0.167, 1.000, 0.635, 0.375, 1.000, 1.000}
+  curve c["TextareaGroup.TrailingIcon"]{1.000, 0.500, 0.750, 0.740, 0.167, 1.000, 0.792, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -122,7 +122,7 @@ InputGroup.TrailingIcon
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [InputGroup.TrailingIcon](spark-ui-components-inputgroup-trailingicon.md) | `../input` | 66.9 |
+| [InputGroup.TrailingIcon](spark-ui-components-inputgroup-trailingicon.md) | `../input` | 68.2 |
 
 ## What is built on it
 
@@ -130,7 +130,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yTextarea](spark-a11ytextarea.md) | 55.3 |
+| [A11yTextarea](spark-a11ytextarea.md) | 58.1 |
 
 ## Measures the same as
 
@@ -149,14 +149,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TextareaGroup.TrailingIcon +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    CarouselImplementation +3 tied: [0.82, 0.27]
-    Page · repo/ssr-testing +1 tied: [0.65, 0.23]
-    DumiDemo: [0.57, 0.17]
+    CarouselImplementation +3 tied: [0.82, 0.29]
+    Page · repo/ssr-testing +1 tied: [0.65, 0.17]
+    DumiDemo: [0.57, 0.18]
     PageLoader +1 tied: [0.56, 0.10]
-    Page · repo/ssr-testing +1 tied: [0.22, 0.23]
-    GradientColorBar: [0.15, 0.34]
-    Page · repo/ssr-testing: [0.13, 0.23]
-    ModeWatcherLite: [0.08, 0.35]
+    Page · repo/ssr-testing +1 tied: [0.22, 0.17]
+    GradientColorBar: [0.15, 0.33]
+    Page · repo/ssr-testing: [0.13, 0.17]
+    ModeWatcherLite: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -189,6 +189,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/textarea/TextareaTrailingIcon.tsx`
 - Read on 2026-12-02
-- Fingerprint `0bd06106bc5d`
+- Fingerprint `d3b423553804`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

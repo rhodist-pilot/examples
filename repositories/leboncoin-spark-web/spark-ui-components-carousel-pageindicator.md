@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.41
+score: 82.51
 dimensions:
   accessibility: 1
   api-design: 0.7778
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/TableBulkBar.tsx:Table.BulkBarClearButton
   - leboncoin/spark-web#packages/components/src/table/TableBulkBar.tsx:Table.BulkBarSelectAllButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c75ace3a1ddb
+fingerprint: adebb2e463ed
 ---
 
 # Carousel.PageIndicator
 
-[← all components](../../README.md) · 81.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 82.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: c75ace3a1ddb
 radar-beta
   title Carousel.PageIndicator
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Carousel.PageIndicator"]{1.000, 1.000, 0.778, 0.563, 0.769, 0.167, 1.000, 0.635, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["Carousel.PageIndicator"]{1.000, 1.000, 0.778, 0.563, 0.769, 0.167, 1.000, 0.792, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -121,14 +121,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Carousel.PageIndicator: [0.93, 0.50] radius: 8, color: #1a7f37
-    ExternalOverlayTrigger: [0.82, 0.26]
-    Button · docs: [0.51, 0.17]
-    Button · playground-vue: [0.48, 0.22]
-    Table.BulkBarClearButton +1 tied: [0.40, 0.35]
+    ExternalOverlayTrigger: [0.82, 0.25]
+    Button · docs: [0.51, 0.16]
+    Button · playground-vue: [0.48, 0.15]
+    Table.BulkBarClearButton +1 tied: [0.40, 0.36]
     AddButton: [0.27, 0.10]
     CopyCodeButton: [0.23, 0.11]
-    ProgressTrackerAccessibilityUIControl: [0.08, 0.37]
-    MenuTrigger: [0.08, 0.27]
+    ProgressTrackerAccessibilityUIControl: [0.08, 0.36]
+    MenuTrigger: [0.08, 0.26]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -186,6 +186,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/carousel/CarouselPageIndicator.tsx`
 - Read on 2026-12-02
-- Fingerprint `c75ace3a1ddb`
+- Fingerprint `adebb2e463ed`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

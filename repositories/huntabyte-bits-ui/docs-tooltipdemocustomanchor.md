@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/checkbox-demo.svelte:CheckboxDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/label-demo.svelte:LabelDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bf41c982494b
+fingerprint: 21738d89ab83
 ---
 
 # TooltipDemoCustomAnchor
@@ -140,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TooltipDemoCustomAnchor: [0.93, 0.50] radius: 8, color: #1a7f37
-    BitsConfigDirInheritTest: [0.82, 0.90]
+    BitsConfigDirInheritTest: [0.82, 0.84]
     ToggleDemo: [0.57, 0.50]
     SwitchDemo: [0.53, 0.53]
     CheckboxDemo +1 tied: [0.27, 0.50]
-    Home · playground-react: [0.19, 0.23]
-    Shell: [0.18, 0.23]
-    DateTimePicker: [0.13, 0.76]
-    Home · playground-react: [0.08, 0.14]
+    Home · playground-react: [0.19, 0.17]
+    Shell: [0.18, 0.17]
+    DateTimePicker: [0.13, 0.72]
+    Home · playground-react: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/tooltip-demo-custom-anchor.svelte`
 - Read on 2026-12-02
-- Fingerprint `bf41c982494b`
+- Fingerprint `21738d89ab83`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

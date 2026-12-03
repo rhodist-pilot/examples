@@ -36,9 +36,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-close.component.ts:NzModalClose
   - acme/design-system#feature-npm-peers/src/Chip/Chip.tsx:Chip
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0c74342dd3e7
+fingerprint: 23ad8fa8fdec
 ---
 
 # Alert
@@ -180,6 +180,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-vue-jsx/src/Alert/Alert.tsx`
 - Read on 2026-12-02
-- Fingerprint `0c74342dd3e7`
+- Fingerprint `23ad8fa8fdec`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/tabs/tabs.ts:TabPanel
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/popover/popover.ts:PopoverButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f457021b8c7e
+fingerprint: d54edb9899c9
 ---
 
 # TransitionRoot
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 62% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 76% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -127,9 +127,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Dialog](playground-vue-dialog.md) | 53.7 |
-| [Disclosure](playground-vue-disclosure.md) | 58.6 |
-| [SlideOver](playground-vue-slideover.md) | 63.2 |
+| [Dialog](playground-vue-dialog.md) | 50.4 |
+| [Disclosure](playground-vue-disclosure.md) | 54.8 |
+| [SlideOver](playground-vue-slideover.md) | 59.9 |
 | [TransitionChild](headlessui-react-transitionchild.md) | 72.4 |
 
 ## How it compares
@@ -205,6 +205,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-vue/src/components/transitions/transition.ts`
 - Read on 2026-12-02
-- Fingerprint `f457021b8c7e`
+- Fingerprint `d54edb9899c9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -119,13 +119,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Content: [0.93, 0.50] radius: 8, color: #1a7f37
-    RatingFull: [0.82, 0.68]
-    TabsPanel: [0.69, 0.21]
-    ChipOutlined +1 tied: [0.53, 0.63]
-    RatingSimpleLarge: [0.32, 0.62]
-    AccessibleCounterText: [0.23, 0.12]
-    TabsTab: [0.20, 0.18]
-    RatingSimple: [0.14, 0.62]
+    RatingFull: [0.82, 0.65]
+    TabsPanel: [0.69, 0.25]
+    ChipOutlined +1 tied: [0.53, 0.61]
+    RatingSimpleLarge: [0.32, 0.60]
+    AccessibleCounterText: [0.23, 0.17]
+    TabsTab: [0.20, 0.23]
+    RatingSimple: [0.14, 0.60]
     MyCustomElement: [0.08, 0.10]
 ```
 

@@ -39,9 +39,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/checkbox/page.tsx:Page
   - rhodist-pilot/primitives#apps/ssr-testing/app/label/page.tsx:Page
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 88b143f62b6e
+fingerprint: 07324011153f
 ---
 
 # FormFieldsProvider
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -138,14 +138,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FormFieldsProvider: [0.93, 0.50] radius: 8, color: #1a7f37
-    Page · repo/ssr-testing +1 tied: [0.82, 0.26]
-    Page · repo/ssr-testing: [0.76, 0.26]
-    Page · repo/ssr-testing: [0.57, 0.26]
-    Page · repo/ssr-testing +1 tied: [0.44, 0.26]
-    DumiDemo: [0.35, 0.10]
-    TextareaGroup.LeadingIcon +2 tied: [0.19, 0.82]
-    Page · repo/ssr-testing +1 tied: [0.16, 0.26]
-    CarouselImplementation +3 tied: [0.08, 0.35]
+    Page · repo/ssr-testing +1 tied: [0.82, 0.10]
+    Page · repo/ssr-testing: [0.76, 0.10]
+    Page · repo/ssr-testing: [0.57, 0.10]
+    Page · repo/ssr-testing +1 tied: [0.44, 0.10]
+    DumiDemo: [0.35, 0.11]
+    TextareaGroup.LeadingIcon +2 tied: [0.19, 0.85]
+    Page · repo/ssr-testing +1 tied: [0.16, 0.10]
+    CarouselImplementation +3 tied: [0.08, 0.41]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -182,6 +182,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/internal/form-fields.tsx`
 - Read on 2026-12-02
-- Fingerprint `88b143f62b6e`
+- Fingerprint `07324011153f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -54,9 +54,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Popover.tsx:A11yPopover
   - leboncoin/spark-web#e2e/a11y/pages/Drawer.tsx:A11yDrawer
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: fb48ce133dc3
+fingerprint: fec6977fd883
 ---
 
 # ComponentsOverview
@@ -86,7 +86,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 3 | 16%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -190,14 +190,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComponentsOverview: [0.93, 0.50] radius: 8, color: #1a7f37
-    A11yLinkBox: [0.82, 0.80]
-    A11yAccordion: [0.71, 0.80]
-    Header: [0.71, 0.90]
-    A11yPopover: [0.34, 0.54]
-    A11yDrawer: [0.33, 0.54]
-    A11yCollapsible: [0.31, 0.80]
-    A11yFileUpload: [0.15, 0.45]
-    A11yTabs: [0.08, 0.45]
+    A11yLinkBox: [0.82, 0.90]
+    A11yAccordion: [0.71, 0.90]
+    Header: [0.71, 0.83]
+    A11yPopover: [0.34, 0.68]
+    A11yDrawer: [0.33, 0.68]
+    A11yCollapsible: [0.31, 0.90]
+    A11yFileUpload: [0.15, 0.62]
+    A11yTabs: [0.08, 0.62]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -254,6 +254,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `scripts/site/doc/app/components-overview/components-overview.component.ts`
 - Read on 2026-12-02
-- Fingerprint `fb48ce133dc3`
+- Fingerprint `fec6977fd883`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/page-header/page-header-description.svelte:PageHeaderDescription
   - huntabyte/bits-ui#docs/src/lib/components/markdown/pre.svelte:Pre
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: ea28f6dae99a
+fingerprint: 75edd35a032f
 ---
 
 # P
@@ -203,6 +203,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/markdown/p.svelte`
 - Read on 2026-12-02
-- Fingerprint `ea28f6dae99a`
+- Fingerprint `75edd35a032f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

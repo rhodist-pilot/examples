@@ -130,13 +130,13 @@ quadrantChart
     y-axis Low quality --> High quality
     LabelledDivider: [0.93, 0.50] radius: 8, color: #1a7f37
     Space.Addon: [0.82, 0.39]
-    Carousel.Slides: [0.76, 0.45]
+    Carousel.Slides: [0.76, 0.48]
     SlotArea: [0.70, 0.10]
     LayoutFooter: [0.55, 0.25]
     InternalPanel: [0.39, 0.34]
     TabsIndicator: [0.28, 0.25]
     Frozen: [0.18, 0.14]
-    Slider.MaxValue +1 tied: [0.08, 0.47]
+    Slider.MaxValue +1 tied: [0.08, 0.49]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

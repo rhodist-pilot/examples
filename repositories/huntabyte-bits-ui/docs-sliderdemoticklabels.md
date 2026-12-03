@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-custom-steps.svelte:SliderDemoCustomSteps
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-rapid-test.svelte:ContextMenuRapidTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6d6f11b0d530
+fingerprint: 41b12209c0fb
 ---
 
 # SliderDemoTickLabels
@@ -193,6 +193,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/slider-demo-tick-labels.svelte`
 - Read on 2026-12-02
-- Fingerprint `6d6f11b0d530`
+- Fingerprint `41b12209c0fb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -171,10 +171,10 @@ quadrantChart
     EdgeToEdgeExample: [0.27, 0.53]
     RadioButtonContentSideExample: [0.25, 0.70]
     BadgedBoxIntentPreview: [0.25, 0.90]
-    ConditionalPortal: [0.16, 0.74]
-    Home · playground-react: [0.16, 0.59]
-    Home · playground-react: [0.13, 0.53]
-    Home · playground-react +1 tied: [0.08, 0.62]
+    ConditionalPortal: [0.16, 0.67]
+    Home · playground-react: [0.16, 0.54]
+    Home · playground-react: [0.13, 0.48]
+    Home · playground-react +1 tied: [0.08, 0.57]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

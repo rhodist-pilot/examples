@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.19
+score: 82.33
 dimensions:
   accessibility: 1
   api-design: 0.8841
   code-quality: 0.9131
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7917
   i18n: null
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialog.tsx:AlertDialog
   - leboncoin/spark-web#packages/components/src/segmented-control/SegmentedControl.tsx:SegmentedControl
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3cd78f7a3bd7
+fingerprint: 5fae50f8272e
 ---
 
 # RadioGroup
 
-[← all components](../../README.md) · 81.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 82.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 3cd78f7a3bd7
 radar-beta
   title RadioGroup
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["RadioGroup"]{1.000, 1.000, 0.884, 0.792, 0.800, 0.167, 0.913, 0.635, 0.250, 0.750, 1.000, 1.000}
+  curve c["RadioGroup"]{1.000, 1.000, 0.884, 0.792, 0.800, 0.167, 0.913, 0.792, 0.250, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 91% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -125,7 +125,7 @@ RadioGroupProvider
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [RadioGroupProvider](spark-ui-components-radiogroupprovider.md) | `./RadioGroupProvider` | 78.9 |
+| [RadioGroupProvider](spark-ui-components-radiogroupprovider.md) | `./RadioGroupProvider` | 80.2 |
 | RadixRadioGroup.RadioGroup | `radix-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -138,14 +138,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RadioGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    Accordion: [0.82, 0.29]
-    ToggleGroup: [0.66, 0.40]
+    Accordion: [0.82, 0.30]
+    ToggleGroup: [0.66, 0.41]
     Slider: [0.55, 0.49]
-    AlertDialog: [0.46, 0.29]
+    AlertDialog: [0.46, 0.30]
     SegmentedControl: [0.44, 0.41]
-    Button · spark-ui/components: [0.33, 0.63]
+    Button · spark-ui/components: [0.33, 0.64]
     Dialog: [0.10, 0.10]
-    Drawer: [0.08, 0.22]
+    Drawer: [0.08, 0.23]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -201,6 +201,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/radio-group/RadioGroup.tsx`
 - Read on 2026-12-02
-- Fingerprint `3cd78f7a3bd7`
+- Fingerprint `5fae50f8272e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

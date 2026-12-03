@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/card/CardMeta.tsx:Card.Meta
   - ant-design/ant-design#components/result/index.tsx:Result
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 58c133def845
+fingerprint: d90fb1f4ce0c
 ---
 
 # Item
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -135,8 +135,8 @@ quadrantChart
     Card.Meta: [0.29, 0.57]
     Result: [0.25, 0.50]
     Table.Grid: [0.16, 0.10]
-    PurePanel · antd: [0.16, 0.29]
-    Table.BulkBarSelectedCount: [0.08, 0.65]
+    PurePanel · antd: [0.16, 0.27]
+    Table.BulkBarSelectedCount: [0.08, 0.70]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/space/Item.tsx`
 - Read on 2026-12-02
-- Fingerprint `58c133def845`
+- Fingerprint `d90fb1f4ce0c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

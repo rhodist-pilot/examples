@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 51.27
+score: 48.18
 dimensions:
   accessibility: null
   api-design: 0.4
   code-quality: 1
   composition: 0.625
-  dependencies: 0.7417
+  dependencies: 0.3708
   documentation: 0
   i18n: 1
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 14
+findings: 15
 failing:
   - changelog
   - component-description
@@ -29,6 +29,7 @@ failing:
   - element-access
   - few-runtime-dependencies
   - input-documentation
+  - no-known-vulnerabilities
   - required-input-defaults
   - small-dependency-tree
   - state-coverage
@@ -44,14 +45,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownItemsGroupContext.tsx:DropdownGroupProvider
   - leboncoin/spark-web#packages/components/src/select/SelectLeadingIcon.tsx:Select.LeadingIcon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bfc5b869ee81
+fingerprint: 13609fff004d
 ---
 
 # RootLayout
 
-[← all components](../../README.md) · 51.3 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 48.2 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +62,7 @@ fingerprint: bfc5b869ee81
 radar-beta
   title RootLayout
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["RootLayout"]{1.000, 0.400, 0.000, 0.000, 0.000, 1.000, 0.742, 1.000, 0.000, 0.625, 1.000}
+  curve c["RootLayout"]{1.000, 0.400, 0.000, 0.000, 0.000, 1.000, 0.371, 1.000, 0.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -95,6 +96,7 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 15 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.2 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.2 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.2 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 40 more. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'children', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
@@ -151,7 +153,7 @@ html
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [LayoutChrome](playground-react-layoutchrome.md) | `./layout-chrome` | 47.5 |
+| [LayoutChrome](playground-react-layoutchrome.md) | `./layout-chrome` | 44.5 |
 | Suspense | `react` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -164,12 +166,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RootLayout: [0.93, 0.50] radius: 8, color: #1a7f37
-    Combobox.LeadingIcon +7 tied: [0.82, 0.76]
-    MainTreeProvider: [0.82, 0.83]
-    IdProvider +2 tied: [0.78, 0.66]
+    Combobox.LeadingIcon +7 tied: [0.82, 0.79]
+    MainTreeProvider: [0.82, 0.84]
+    IdProvider +2 tied: [0.78, 0.68]
     MotionWrapper: [0.67, 0.88]
-    ClearPressResponder +2 tied: [0.21, 0.86]
-    DirectionProvider +1 tied: [0.10, 0.77]
+    ClearPressResponder +2 tied: [0.21, 0.87]
+    DirectionProvider +1 tied: [0.10, 0.78]
     SizeContextProvider: [0.09, 0.90]
     DisabledContextProvider: [0.08, 0.90]
 ```
@@ -213,6 +215,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/react/app/layout.tsx`
 - Read on 2026-12-02
-- Fingerprint `bfc5b869ee81`
+- Fingerprint `13609fff004d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

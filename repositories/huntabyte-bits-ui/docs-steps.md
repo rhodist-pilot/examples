@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/input/src/InputGroupLabel.tsx:InputGroupLabel
   - tusen-ai/naive-ui#src/typography/src/a.tsx:A
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 222655a27ef2
+fingerprint: 624dda1d739f
 ---
 
 # Steps
@@ -124,10 +124,10 @@ quadrantChart
     y-axis Low quality --> High quality
     Steps: [0.93, 0.50] radius: 8, color: #1a7f37
     AlertDescription: [0.82, 0.50]
-    NzListItemMetaDescription: [0.60, 0.85]
-    NzDropdownMenu: [0.50, 0.85]
+    NzListItemMetaDescription: [0.60, 0.83]
+    NzDropdownMenu: [0.50, 0.83]
     InputGroupLabel: [0.31, 0.59]
-    A +3 tied: [0.27, 0.73]
+    A +3 tied: [0.27, 0.72]
     InputOTP.Group: [0.27, 0.90]
     InputOTP.Separator: [0.19, 0.88]
     CircularMeter.Content: [0.08, 0.77]
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/steps.svelte`
 - Read on 2026-12-02
-- Fingerprint `222655a27ef2`
+- Fingerprint `624dda1d739f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

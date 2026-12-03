@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-custom-anchor.svelte:SelectDemoCustomAnchor
   - huntabyte/bits-ui#docs/src/lib/components/light-switch.svelte:LightSwitch
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8fe097493c83
+fingerprint: d75ff29015d2
 ---
 
 # ContextMenuDemoTransition
@@ -203,6 +203,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/context-menu-demo-transition.svelte`
 - Read on 2026-12-02
-- Fingerprint `8fe097493c83`
+- Fingerprint `d75ff29015d2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -45,9 +45,9 @@ similar:
   - ant-design/ant-design#components/flex/index.tsx:Flex
   - leboncoin/spark-web#packages/components/src/dialog/DialogCloseButton.tsx:Dialog.CloseButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9646c72a9485
+fingerprint: 52a0a9ec6692
 ---
 
 # Link
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 45%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 64%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 82% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -120,6 +120,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -144,13 +145,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Link: [0.93, 0.50] radius: 8, color: #1a7f37
     Icon: [0.82, 0.46]
-    RemoveScroll: [0.79, 0.66]
-    Link2: [0.52, 0.17]
-    Flex: [0.51, 0.72]
+    RemoveScroll: [0.79, 0.64]
+    Link2: [0.52, 0.20]
+    Flex: [0.51, 0.70]
     Dialog.CloseButton +1 tied: [0.41, 0.90]
-    Dropdown.Popover: [0.19, 0.84]
-    Filler: [0.14, 0.33]
-    CircularMeter.Label: [0.08, 0.67]
+    Dropdown.Popover: [0.19, 0.85]
+    Filler: [0.14, 0.34]
+    CircularMeter.Label: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -206,12 +207,12 @@ This page describes version 16.2.11 (installed). The organization also uses thes
 
 | Version | Where | Score |
 | :--- | :--- | ---: |
-| 16.2.2 | installed from vercel/next.js | 66.3 |
+| 16.2.2 | installed from vercel/next.js | 62.0 |
 
 ## Where these numbers came from
 
 - Source: `dist/esm/client/link.js`
 - Read on 2026-12-02
-- Fingerprint `9646c72a9485`
+- Fingerprint `52a0a9ec6692`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

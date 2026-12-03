@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/vercel/item.svelte:Item
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Component/ComponentViewable.swift:ComponentViewable
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f5250f93f1da
+fingerprint: d1ab80d0be34
 ---
 
 # DemoCodeContainer
@@ -130,11 +130,11 @@ Collapsible.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | AppCSS | `./code-renders/app-css.svelte` | _not audited_ |
-| [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md) | `bits-ui` | 81.2 |
+| [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md) | `bits-ui` | 82.4 |
 | Collapsible.Root | `bits-ui` | _not audited_ |
 | [DemoCodeTabs](docs-democodetabs.md) | `./demo-code-tabs.svelte` | 66.5 |
 | ScrollArea | `#lib/components/ui/scroll-area.svelte` | _not audited_ |
-| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 79.8 |
+| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 81.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -215,6 +215,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demo-code-container.svelte`
 - Read on 2026-12-02
-- Fingerprint `f5250f93f1da`
+- Fingerprint `d1ab80d0be34`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

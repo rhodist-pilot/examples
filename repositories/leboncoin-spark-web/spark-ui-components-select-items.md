@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 74.71
+score: 75.8
 dimensions:
   accessibility: 0.9048
   api-design: 0.6
   code-quality: 1
   composition: 0.8
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/meter/MeterLabel.tsx:Meter.Label
   - leboncoin/spark-web#packages/components/src/progress/ProgressLabel.tsx:Progress.Label
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8278c131304a
+fingerprint: f26847e0bf4c
 ---
 
 # Select.Items
 
-[← all components](../../README.md) · 74.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 8278c131304a
 radar-beta
   title Select.Items
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Select.Items"]{0.905, 1.000, 0.600, 0.563, 0.769, 0.167, 1.000, 0.635, 1.000, 0.000, 0.800, 1.000, 1.000}
+  curve c["Select.Items"]{0.905, 1.000, 0.600, 0.563, 0.769, 0.167, 1.000, 0.792, 1.000, 0.000, 0.800, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -123,7 +123,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11ySelect](spark-a11yselect.md) | 52.9 |
+| [A11ySelect](spark-a11yselect.md) | 55.6 |
 
 ## How it compares
 
@@ -133,14 +133,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Select.Items: [0.93, 0.50] radius: 8, color: #1a7f37
-    ScrollingList.SkipButton: [0.82, 0.36]
-    Slider.Thumb: [0.56, 0.54]
-    CircularMeter.Label: [0.51, 0.33]
-    Meter.Label +1 tied: [0.34, 0.33]
+    ScrollingList.SkipButton: [0.82, 0.42]
+    Slider.Thumb: [0.56, 0.53]
+    CircularMeter.Label: [0.51, 0.41]
+    Meter.Label +1 tied: [0.34, 0.41]
     Button · playground-vue: [0.15, 0.10]
-    Table.BulkBarClearButton +1 tied: [0.10, 0.47]
-    Dropdown.Popover: [0.09, 0.66]
-    Dialog.CloseButton +1 tied: [0.08, 0.79]
+    Table.BulkBarClearButton +1 tied: [0.10, 0.48]
+    Dropdown.Popover: [0.09, 0.60]
+    Dialog.CloseButton +1 tied: [0.08, 0.67]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -188,6 +188,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/select/SelectItems.tsx`
 - Read on 2026-12-02
-- Fingerprint `8278c131304a`
+- Fingerprint `f26847e0bf4c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

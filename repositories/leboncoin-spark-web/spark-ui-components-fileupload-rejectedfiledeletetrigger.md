@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.12
+score: 76.32
 dimensions:
   accessibility: 0.5
   api-design: 0.75
   code-quality: 0.9042
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: null
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListPrevButton.tsx:ScrollingList.PrevButton
   - ant-design/ant-design#components/date-picker/PickerButton.tsx:PickerButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 60aff30cd2b4
+fingerprint: 97182e76d1a6
 ---
 
 # FileUpload.RejectedFileDeleteTrigger
 
-[← all components](../../README.md) · 75.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 60aff30cd2b4
 radar-beta
   title FileUpload.RejectedFileDeleteTrigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["FileUpload.RejectedFileDeleteTrigger"]{0.500, 1.000, 0.750, 0.813, 0.831, 0.167, 0.904, 0.635, 0.750, 1.000, 1.000}
+  curve c["FileUpload.RejectedFileDeleteTrigger"]{0.500, 1.000, 0.750, 0.813, 0.831, 0.167, 0.904, 0.792, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -131,8 +131,8 @@ IconButton
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Close | `@spark-ui/icons/Close` | _not audited_ |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
-| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 69.2 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
+| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 70.3 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -152,14 +152,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FileUpload.RejectedFileDeleteTrigger +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Steps: [0.82, 0.28]
-    ScrollingList.NextButton +1 tied: [0.58, 0.34]
-    PickerButton: [0.43, 0.38]
+    Steps: [0.82, 0.26]
+    ScrollingList.NextButton +1 tied: [0.58, 0.35]
+    PickerButton: [0.43, 0.36]
     PanelPresets: [0.42, 0.12]
-    MenuItem: [0.23, 0.16]
-    TextArea: [0.14, 0.37]
+    MenuItem: [0.23, 0.15]
+    TextArea: [0.14, 0.35]
     ActionButton: [0.09, 0.10]
-    OneTimePasswordFieldHiddenInput: [0.08, 0.28]
+    OneTimePasswordFieldHiddenInput: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -208,6 +208,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/file-upload/FileUploadRejectedFileDeleteTrigger.tsx`
 - Read on 2026-12-02
-- Fingerprint `60aff30cd2b4`
+- Fingerprint `97182e76d1a6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

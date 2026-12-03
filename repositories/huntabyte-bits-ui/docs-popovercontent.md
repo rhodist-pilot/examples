@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-scrollbar-y.svelte:ScrollAreaScrollbarY
   - storybookjs/storybook#svelte/HOC.svelte:HOC
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a249a47edb87
+fingerprint: e5decda7dbba
 ---
 
 # PopoverContent
@@ -124,7 +124,7 @@ Popover.Content
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 77.2 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
 
 ## How it compares
 
@@ -182,6 +182,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/ui/popover/popover-content.svelte`
 - Read on 2026-12-02
-- Fingerprint `a249a47edb87`
+- Fingerprint `e5decda7dbba`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

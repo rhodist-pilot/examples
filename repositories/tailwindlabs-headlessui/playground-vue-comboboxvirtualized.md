@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 58.57
+score: 55.28
 dimensions:
   accessibility: 0.7222
   api-design: 1
   code-quality: 1
   composition: 0.6
-  dependencies: 0.8639
+  dependencies: 0.432
   documentation: 0
   i18n: 0
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 14
+findings: 15
 failing:
   - changelog
   - component-description
@@ -31,6 +31,7 @@ failing:
   - focus-management
   - form-integration
   - labels-from-page
+  - no-known-vulnerabilities
   - small-dependency-tree
   - state-coverage
   - test-existence
@@ -44,14 +45,14 @@ similar:
   - react-component/tree-select#es/OptionList.js:RefOptionList
   - tailwindlabs/headlessui#playgrounds/vue/src/components/tabs/simple-tabs.vue:SimpleTabs
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c1ba9e6f2f7e
+fingerprint: "2987e1283276"
 ---
 
 # ComboboxVirtualized
 
-[← all components](../../README.md) · 58.6 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 55.3 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +62,7 @@ fingerprint: c1ba9e6f2f7e
 radar-beta
   title ComboboxVirtualized
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["ComboboxVirtualized"]{0.722, 1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.864, 0.000, 0.600, 1.000}
+  curve c["ComboboxVirtualized"]{0.722, 1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.432, 0.000, 0.600, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 86% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -97,6 +98,7 @@ radar-beta
 | Focus management | Accessibility | 0% | A component that shows and hides content moves focus into it when it opens, keeps focus inside while it is open, and returns focus when it closes. | Move focus into the overlay when it opens, contain focus while it is open, and return focus to the triggering element when it closes. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: postcss 8.5.3 (high, GHSA-6g55-p6wh-862q, fixed in 8.5.12); postcss 8.5.3 (high, GHSA-r28c-9q8g-f849, fixed in 8.5.18); postcss 8.5.3 (moderate, GHSA-fxqj-rqcc-2cmp, fixed in 8.5.23); and 1 more. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 5 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
@@ -156,13 +158,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComboboxVirtualized: [0.93, 0.50] radius: 8, color: #1a7f37
-    Home · playground-react: [0.82, 0.34]
-    Switch: [0.23, 0.50]
-    Page: [0.21, 0.50]
-    RefOptionList: [0.12, 0.76]
-    SimpleTabs: [0.12, 0.58]
-    AppearExample: [0.11, 0.24]
-    Disclosure: [0.10, 0.50]
+    Home · playground-react: [0.82, 0.37]
+    Switch: [0.23, 0.49]
+    Page: [0.21, 0.48]
+    RefOptionList: [0.12, 0.78]
+    SimpleTabs: [0.12, 0.57]
+    AppearExample: [0.11, 0.29]
+    Disclosure: [0.10, 0.49]
     ConfirmContent: [0.08, 0.90]
 ```
 
@@ -219,6 +221,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/vue/src/components/combobox/combobox-virtualized.vue`
 - Read on 2026-12-02
-- Fingerprint `c1ba9e6f2f7e`
+- Fingerprint `2987e1283276`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

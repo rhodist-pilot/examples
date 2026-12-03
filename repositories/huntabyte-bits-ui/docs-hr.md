@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/props/props-required-badge.svelte:PropsRequiredBadge
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-scrollbar-x.svelte:ScrollAreaScrollbarX
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6b7e1c33a435
+fingerprint: 9a30bbe18320
 ---
 
 # Hr
@@ -184,6 +184,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/markdown/hr.svelte`
 - Read on 2026-12-02
-- Fingerprint `6b7e1c33a435`
+- Fingerprint `9a30bbe18320`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

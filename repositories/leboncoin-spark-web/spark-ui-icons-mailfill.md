@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/icons/src/icons/AddFill.tsx:AddFill
   - leboncoin/spark-web#packages/icons/src/icons/AddImageFill.tsx:AddImageFill
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bf6c07a5dedf
+fingerprint: 51fec8d9ef1f
 ---
 
 # MailFill
@@ -122,7 +122,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yTabs](spark-a11ytabs.md) | 51.5 |
+| [A11yTabs](spark-a11ytabs.md) | 54.6 |
 
 ## Measures the same as
 
@@ -163,6 +163,6 @@ quadrantChart
 
 - Source: `packages/icons/src/icons/MailFill.tsx`
 - Read on 2026-12-02
-- Fingerprint `bf6c07a5dedf`
+- Fingerprint `51fec8d9ef1f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

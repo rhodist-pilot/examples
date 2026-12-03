@@ -42,9 +42,9 @@ similar:
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverClose
   - tailwindlabs/headlessui#playgrounds/react/components/button.tsx:Button
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: dc80e4ab911d
+fingerprint: 44eb822fe513
 ---
 
 # CollapsibleTrigger
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 64% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -135,13 +135,13 @@ quadrantChart
     y-axis Low quality --> High quality
     CollapsibleTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogTrigger +1 tied: [0.82, 0.47]
-    DialogClose +1 tied: [0.47, 0.45]
+    DialogClose +1 tied: [0.47, 0.46]
     Button · playground-react: [0.36, 0.10]
-    CopyCodeButton: [0.28, 0.24]
-    AddButton: [0.25, 0.23]
+    CopyCodeButton: [0.28, 0.28]
+    AddButton: [0.25, 0.27]
     PasswordToggleFieldToggle: [0.20, 0.45]
-    ProgressTrackerAccessibilityUIControl: [0.11, 0.54]
-    Button · playground-vue: [0.08, 0.37]
+    ProgressTrackerAccessibilityUIControl: [0.11, 0.53]
+    Button · playground-vue: [0.08, 0.32]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -196,6 +196,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/react/collapsible/src/collapsible.tsx`
 - Read on 2026-12-02
-- Fingerprint `dc80e4ab911d`
+- Fingerprint `44eb822fe513`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

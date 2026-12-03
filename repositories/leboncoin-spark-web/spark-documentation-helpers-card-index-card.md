@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 64.35
+score: 66.88
 dimensions:
   accessibility: 1
   api-design: 0.875
   code-quality: 1
   composition: 1
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.0714
   i18n: 1
   performance: 0.4286
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/TableBulkBar.tsx:Table.BulkBarClearButton
   - leboncoin/spark-web#packages/components/src/table/TableBulkBar.tsx:Table.BulkBarSelectAllButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0baf17c90362
+fingerprint: 93c95dda79af
 ---
 
 # Card
 
-[← all components](../../README.md) · 64.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 66.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 0baf17c90362
 radar-beta
   title Card
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Card"]{1.000, 1.000, 0.875, 0.071, 0.000, 0.429, 1.000, 0.297, 1.000, 0.250, 1.000, 0.870}
+  curve c["Card"]{1.000, 1.000, 0.875, 0.071, 0.000, 0.429, 1.000, 0.649, 1.000, 0.250, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -132,13 +132,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Card: [0.93, 0.50] radius: 8, color: #1a7f37
     Menu.LinkItem: [0.82, 0.90]
-    FooterItem: [0.41, 0.59]
-    Select.Trigger: [0.29, 0.74]
-    Table.BulkBarClearButton +1 tied: [0.24, 0.73]
-    IconWrapper: [0.18, 0.81]
+    FooterItem: [0.41, 0.53]
+    Select.Trigger: [0.29, 0.73]
+    Table.BulkBarClearButton +1 tied: [0.24, 0.71]
+    IconWrapper: [0.18, 0.78]
     Table.BulkBarSelectedCount: [0.14, 0.82]
-    NzAnchorLink: [0.09, 0.75]
-    A: [0.08, 0.48]
+    NzAnchorLink: [0.09, 0.71]
+    A: [0.08, 0.42]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -190,6 +190,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `documentation/helpers/Card/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `0baf17c90362`
+- Fingerprint `93c95dda79af`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

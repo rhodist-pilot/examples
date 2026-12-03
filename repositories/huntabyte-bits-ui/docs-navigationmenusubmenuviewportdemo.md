@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/navigation-menu-no-hover-demo.svelte:NavigationMenuNoHoverDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/navigation-menu-no-viewport-demo.svelte:NavigationMenuNoViewportDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6979c5329afc
+fingerprint: 45af147b7fd0
 ---
 
 # NavigationMenuSubmenuViewportDemo
@@ -250,6 +250,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/navigation-menu-submenu-viewport-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `6979c5329afc`
+- Fingerprint `45af147b7fd0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

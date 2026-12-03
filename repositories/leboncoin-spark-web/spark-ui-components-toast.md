@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 60.48
+score: 61.74
 dimensions:
   accessibility: null
   api-design: 0.25
   code-quality: 0.5861
   composition: 0.375
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 0.5
   performance: 0.1667
@@ -46,14 +46,14 @@ similar:
   - radix-ui/primitives#packages/react/context-menu/src/context-menu.tsx:ContextMenu
   - radix-ui/primitives#packages/react/dropdown-menu/src/dropdown-menu.tsx:DropdownMenu
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bd646df4b5c3
+fingerprint: 825140c2bfac
 ---
 
 # Toast
 
-[← all components](../../README.md) · 60.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 61.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +63,7 @@ fingerprint: bd646df4b5c3
 radar-beta
   title Toast
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Toast"]{1.000, 0.250, 0.563, 0.700, 0.167, 0.586, 0.635, 0.500, 0.000, 0.375, 1.000, 1.000}
+  curve c["Toast"]{1.000, 0.250, 0.563, 0.700, 0.167, 0.586, 0.792, 0.500, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 59%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -153,14 +153,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Toast: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuSub: [0.82, 0.10]
-    Menu: [0.68, 0.10]
-    Page · repo/ssr-testing: [0.37, 0.33]
-    ContextMenu +2 tied: [0.31, 0.86]
-    Page · repo/ssr-testing: [0.29, 0.33]
-    Page · repo/ssr-testing: [0.19, 0.33]
-    Page · repo/ssr-testing: [0.15, 0.33]
-    Page · repo/ssr-testing: [0.08, 0.60]
+    MenuSub: [0.82, 0.11]
+    Menu: [0.68, 0.11]
+    Page · repo/ssr-testing: [0.37, 0.10]
+    ContextMenu +2 tied: [0.31, 0.74]
+    Page · repo/ssr-testing: [0.29, 0.10]
+    Page · repo/ssr-testing: [0.19, 0.10]
+    Page · repo/ssr-testing: [0.15, 0.10]
+    Page · repo/ssr-testing: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -212,6 +212,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/toast/Toast.tsx`
 - Read on 2026-12-02
-- Fingerprint `bd646df4b5c3`
+- Fingerprint `825140c2bfac`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

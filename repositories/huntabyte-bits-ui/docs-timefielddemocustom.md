@@ -46,9 +46,9 @@ similar:
   - sveltejs/kit#tests/src/tests/time-range-field/time-range-field-test.svelte:TimeRangeFieldTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo-custom.svelte:AccordionDemoCustom
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7a9ef0b8d93a
+fingerprint: e810d28f953b
 ---
 
 # TimeFieldDemoCustom
@@ -193,6 +193,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/time-field-demo-custom.svelte`
 - Read on 2026-12-02
-- Fingerprint `7a9ef0b8d93a`
+- Fingerprint `e810d28f953b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

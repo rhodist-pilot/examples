@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/float-button/BackTop.tsx:BackTop
   - ant-design/ant-design#components/input/Search.tsx:Input.Search
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7ebace4cead5
+fingerprint: 6a88df90010a
 ---
 
 # Switch
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 5%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -143,7 +143,7 @@ quadrantChart
     Switch: [0.93, 0.50] radius: 8, color: #1a7f37
     Dropdown.Button: [0.82, 0.77]
     Breadcrumb.Item: [0.64, 0.74]
-    CheckboxInput: [0.46, 0.74]
+    CheckboxInput: [0.46, 0.80]
     BackTop: [0.43, 0.67]
     Input.Search: [0.36, 0.54]
     FloatButtonGroup: [0.27, 0.49]
@@ -206,6 +206,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/switch/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `7ebace4cead5`
+- Fingerprint `6a88df90010a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

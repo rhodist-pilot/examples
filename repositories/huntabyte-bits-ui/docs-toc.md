@@ -43,9 +43,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dialog/dialog-tooltip-test.svelte:DialogTooltipTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo-custom.svelte:MeterDemoCustom
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b22cf9d82e93
+fingerprint: a0db1fb81cd7
 ---
 
 # Toc
@@ -213,6 +213,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/toc/toc.svelte`
 - Read on 2026-12-02
-- Fingerprint `b22cf9d82e93`
+- Fingerprint `a0db1fb81cd7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

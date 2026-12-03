@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 44.64
+score: 47.57
 dimensions:
   accessibility: null
   api-design: 0.25
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.0714
   i18n: 0.4
   performance: 0.4286
@@ -49,14 +49,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/navigation-menu-demo-force-mount.svelte:NavigationMenuDemoForceMount
   - huntabyte/bits-ui#docs/src/lib/components/demos/navigation-menu-no-hover-demo.svelte:NavigationMenuNoHoverDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 4a7ef1c48a6e
+fingerprint: e23f5520790e
 ---
 
 # A11yReport
 
-[← all components](../../README.md) · 44.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 47.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -66,7 +66,7 @@ fingerprint: 4a7ef1c48a6e
 radar-beta
   title A11yReport
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11yReport"]{1.000, 0.250, 0.071, 0.000, 0.429, 0.917, 0.297, 0.400, 0.000, 0.375, 1.000}
+  curve c["A11yReport"]{1.000, 0.250, 0.071, 0.000, 0.429, 0.917, 0.649, 0.400, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 40%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 4 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -158,13 +158,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     A11yReport: [0.93, 0.50] radius: 8, color: #1a7f37
-    TooltipDemoSkipDelay: [0.82, 0.74]
-    NavigationMenuNoViewportDemo: [0.80, 0.76]
-    NavigationMenuDemo +2 tied: [0.74, 0.76]
-    NavigationMenuSubmenuDemo: [0.41, 0.76]
-    Page · repo/ssr-testing: [0.33, 0.84]
-    NavigationMenuSubmenuViewportDemo: [0.29, 0.76]
-    TextColorPreview: [0.24, 0.56]
+    TooltipDemoSkipDelay: [0.82, 0.71]
+    NavigationMenuNoViewportDemo: [0.80, 0.73]
+    NavigationMenuDemo +2 tied: [0.74, 0.73]
+    NavigationMenuSubmenuDemo: [0.41, 0.73]
+    Page · repo/ssr-testing: [0.33, 0.69]
+    NavigationMenuSubmenuViewportDemo: [0.29, 0.73]
+    TextColorPreview: [0.24, 0.57]
     Search: [0.08, 0.90]
 ```
 
@@ -221,6 +221,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `documentation/helpers/A11yReport/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `4a7ef1c48a6e`
+- Fingerprint `e23f5520790e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 78.76
+score: 75.26
 dimensions:
   accessibility: 0.9655
   api-design: 0.7746
   code-quality: 0.6531
   composition: 0.8
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.5
   i18n: 0.8
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8308
   token-compliance: 1
   versioning: 1
-findings: 18
+findings: 19
 failing:
   - changelog
   - edge-case-coverage
@@ -31,6 +31,7 @@ failing:
   - form-integration
   - import-hygiene
   - loading-state-handling
+  - no-known-vulnerabilities
   - no-raw-markup
   - pluralization
   - semantic-elements
@@ -48,14 +49,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/number-input/number-input.ts:WaNumberInput
   - shoelace-style/webawesome#packages/webawesome/src/components/switch/switch.ts:WaSwitch
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 14c3bc16117c
+fingerprint: cfecf4623b8f
 ---
 
 # WaTagInput
 
-[← all components](../../README.md) · 78.8 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 75.3 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -65,7 +66,7 @@ fingerprint: 14c3bc16117c
 radar-beta
   title WaTagInput
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaTagInput"]{0.966, 1.000, 0.775, 0.500, 0.831, 0.167, 0.653, 1.000, 0.800, 0.600, 0.800, 1.000, 0.826}
+  curve c["WaTagInput"]{0.966, 1.000, 0.775, 0.500, 0.831, 0.167, 0.653, 0.500, 0.800, 0.600, 0.800, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -80,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 65%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 60% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -97,6 +98,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -223,6 +225,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/tag-input/tag-input.ts`
 - Read on 2026-12-02
-- Fingerprint `14c3bc16117c`
+- Fingerprint `cfecf4623b8f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

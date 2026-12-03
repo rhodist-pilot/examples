@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/ui/scroll-area.svelte:ScrollArea
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListItems.tsx:ScrollingList.Items
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f880f83f41c3
+fingerprint: 638d995a68be
 ---
 
 # Ul
@@ -140,11 +140,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Ul · docs +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Ol · naive-ui +1 tied: [0.82, 0.76]
+    Ol · naive-ui +1 tied: [0.82, 0.75]
     ScrollArea: [0.26, 0.53]
     ScrollingList.Items: [0.25, 0.90]
-    Legend: [0.24, 0.74]
-    NzCardTab: [0.12, 0.86]
+    Legend: [0.24, 0.73]
+    NzCardTab: [0.12, 0.84]
     PopoverContent: [0.10, 0.48]
     PropsBindableBadge +1 tied: [0.09, 0.44]
     TableCaption: [0.08, 0.50]
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/markdown/ul.svelte`
 - Read on 2026-12-02
-- Fingerprint `f880f83f41c3`
+- Fingerprint `638d995a68be`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

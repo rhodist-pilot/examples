@@ -42,9 +42,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/visually-hidden/page.tsx:Page
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/full-page-examples/full-page-transition.tsx:Shell
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9e997d374cc7
+fingerprint: 385f4bce3c6a
 ---
 
 # RawPurePanel
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -146,11 +146,11 @@ quadrantChart
     Home · playground-react: [0.82, 0.10]
     Home · playground-react: [0.73, 0.14]
     PurePanel: [0.71, 0.53]
-    Page · repo/ssr-testing: [0.65, 0.28]
+    Page · repo/ssr-testing: [0.65, 0.24]
     Shell: [0.65, 0.14]
-    Home · playground-react +2 tied: [0.49, 0.16]
+    Home · playground-react +2 tied: [0.49, 0.15]
     Home · playground-react: [0.30, 0.14]
-    ToggleDemo: [0.08, 0.28]
+    ToggleDemo: [0.08, 0.31]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -203,6 +203,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/popover/PurePanel.tsx`
 - Read on 2026-12-02
-- Fingerprint `9e997d374cc7`
+- Fingerprint `385f4bce3c6a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

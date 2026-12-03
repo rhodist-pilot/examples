@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.38
+score: 76.51
 dimensions:
   accessibility: 1
   api-design: 0.6
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dialog/DialogCloseButton.tsx:Dialog.CloseButton
   - leboncoin/spark-web#packages/components/src/drawer/DrawerCloseButton.tsx:Drawer.CloseButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b1be415d98ae
+fingerprint: 619ca8864020
 ---
 
 # Slider.Thumb
 
-[← all components](../../README.md) · 75.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: b1be415d98ae
 radar-beta
   title Slider.Thumb
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Slider.Thumb"]{1.000, 1.000, 0.600, 0.563, 0.740, 0.167, 0.917, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Slider.Thumb"]{1.000, 1.000, 0.600, 0.563, 0.740, 0.167, 0.917, 0.792, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -127,10 +127,10 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slider-page-page.md) | 43.7 |
-| [A11ySlider](spark-a11yslider.md) | 59.6 |
+| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slider-page-page.md) | 39.0 |
 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md) | 60.6 |
 | [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) | 61.5 |
+| [A11ySlider](spark-a11yslider.md) | 62.5 |
 | [BitsConfigDirectionTest](../sveltejs-kit/tests-bitsconfigdirectiontest.md) | 70.3 |
 
 ## How it compares
@@ -141,14 +141,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Slider.Thumb: [0.93, 0.50] radius: 8, color: #1a7f37
-    CircularMeter.Label: [0.82, 0.39]
-    Meter.Label +1 tied: [0.63, 0.39]
-    Dialog.CloseButton +1 tied: [0.59, 0.63]
+    CircularMeter.Label: [0.82, 0.41]
+    Meter.Label +1 tied: [0.63, 0.41]
+    Dialog.CloseButton +1 tied: [0.59, 0.62]
     Dropdown.Popover: [0.43, 0.56]
     AlertDialogProvider: [0.19, 0.52]
     DrawerViewport: [0.16, 0.10]
-    InputIcon: [0.09, 0.42]
-    CircularMeter.Value +1 tied: [0.08, 0.32]
+    InputIcon: [0.09, 0.43]
+    CircularMeter.Value +1 tied: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/slider/SliderThumb.tsx`
 - Read on 2026-12-02
-- Fingerprint `b1be415d98ae`
+- Fingerprint `619ca8864020`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

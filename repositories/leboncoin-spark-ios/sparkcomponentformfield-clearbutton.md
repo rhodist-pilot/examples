@@ -44,9 +44,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Checkbox/Sources/Core/View/UIKit/CheckboxUIView.swift:CheckboxUIView
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-close.component.ts:NzModalClose
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 30ce8f483730
+fingerprint: add5c291e7d5
 ---
 
 # ClearButton
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 38%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -141,7 +141,7 @@ quadrantChart
     ClearButton: [0.93, 0.50] radius: 8, color: #1a7f37
     TextFieldClearButton: [0.82, 0.56]
     ProgressTrackerIndicatorUIControl: [0.74, 0.59]
-    Page: [0.54, 0.46]
+    Page: [0.54, 0.39]
     CheckboxUIView: [0.41, 0.62]
     NzModalClose: [0.34, 0.90]
     TabItemViewDeprecated: [0.22, 0.67]
@@ -205,6 +205,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/FormField/Sources/Core/View/SwiftUI/ClearButton.swift`
 - Read on 2026-12-02
-- Fingerprint `30ce8f483730`
+- Fingerprint `add5c291e7d5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 44.45
+score: 41.63
 dimensions:
   accessibility: 0.5
   api-design: 0.5
   code-quality: 0.9
   composition: 0
-  dependencies: 0.7417
+  dependencies: 0.3708
   documentation: 0
   i18n: 0
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 16
+findings: 17
 failing:
   - changelog
   - component-description
@@ -31,6 +31,7 @@ failing:
   - few-runtime-dependencies
   - few-todos
   - keyboard-operability
+  - no-known-vulnerabilities
   - small-dependency-tree
   - ssr-compatibility
   - state-coverage
@@ -46,14 +47,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-with-pure-tailwind.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-built-in-transition.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 97e8882b16d1
+fingerprint: 260b18ee2f71
 ---
 
 # Home
 
-[← all components](../../README.md) · 44.5 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 41.6 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +64,7 @@ fingerprint: 97e8882b16d1
 radar-beta
   title Home
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["Home"]{0.500, 1.000, 0.500, 0.000, 0.000, 0.000, 0.900, 0.742, 0.000, 0.000, 1.000}
+  curve c["Home"]{0.500, 1.000, 0.500, 0.000, 0.000, 0.000, 0.900, 0.371, 0.000, 0.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 0 of 3 | 0%, below threshold |
@@ -98,6 +99,7 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 15 runtime dependencies against a threshold of 3. |
 | Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.2 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.2 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.2 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 40 more. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
@@ -149,8 +151,8 @@ div
 | :--- | :--- | ---: |
 | [Combobox](headlessui-react-combobox.md) | `@headlessui/react` | 66.3 |
 | Combobox.Button | `@headlessui/react` | _not audited_ |
-| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `@headlessui/react` | 78.0 |
-| [Combobox.Label](../leboncoin-spark-web/spark-ui-components-combobox-label.md) | `@headlessui/react` | 76.0 |
+| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `@headlessui/react` | 79.1 |
+| [Combobox.Label](../leboncoin-spark-web/spark-ui-components-combobox-label.md) | `@headlessui/react` | 77.3 |
 | Combobox.Options | `@headlessui/react` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -163,13 +165,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Home · playground-react: [0.93, 0.50] radius: 8, color: #1a7f37
-    AppearExample: [0.82, 0.57]
+    AppearExample: [0.82, 0.55]
     Home · playground-react: [0.43, 0.53]
     Home · playground-react +1 tied: [0.42, 0.53]
-    Home · playground-react: [0.39, 0.57]
-    Home · playground-react +1 tied: [0.28, 0.57]
-    Home · playground-react: [0.13, 0.72]
-    Home · playground-react +1 tied: [0.10, 0.76]
+    Home · playground-react: [0.39, 0.55]
+    Home · playground-react +1 tied: [0.28, 0.55]
+    Home · playground-react: [0.13, 0.67]
+    Home · playground-react +1 tied: [0.10, 0.69]
     DropdownWithAdjacentButtons: [0.08, 0.90]
 ```
 
@@ -223,6 +225,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/react/page-examples/combobox/combobox-virtual-with-empty-states.tsx`
 - Read on 2026-12-02
-- Fingerprint `97e8882b16d1`
+- Fingerprint `260b18ee2f71`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

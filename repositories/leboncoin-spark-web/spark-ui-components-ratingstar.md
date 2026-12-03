@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.33
+score: 76.42
 dimensions:
   accessibility: 0.88
   api-design: 0.7429
   code-quality: 0.9167
   composition: 0.3
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.6736
   i18n: 1
   performance: 0.1667
@@ -46,14 +46,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/toggles/RadioButtonConfigurator.kt:ConfiguredRadioButton
   - ant-design/ant-design#components/back-top/index.tsx:BackTop
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b0d9827b90e0
+fingerprint: e52c411c2eb5
 ---
 
 # RatingStar
 
-[← all components](../../README.md) · 75.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +63,7 @@ fingerprint: b0d9827b90e0
 radar-beta
   title RatingStar
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["RatingStar"]{0.880, 1.000, 0.743, 0.674, 0.800, 0.167, 0.917, 0.635, 1.000, 0.250, 0.300, 1.000, 1.000}
+  curve c["RatingStar"]{0.880, 1.000, 0.743, 0.674, 0.800, 0.167, 0.917, 0.792, 1.000, 0.250, 0.300, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -130,7 +130,7 @@ div                text from prop  ·  onKeyDown  ·  role="radio"  ·  aria-che
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
 | [StarFill](spark-ui-icons-starfill.md) | `@spark-ui/icons/StarFill` | 61.9 |
 | [StarOutline](spark-ui-icons-staroutline.md) | `@spark-ui/icons/StarOutline` | 61.9 |
 
@@ -140,7 +140,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Rating](spark-ui-components-rating.md) | 73.9 |
+| [Rating](spark-ui-components-rating.md) | 75.0 |
 
 ## How it compares
 
@@ -150,14 +150,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RatingStar: [0.93, 0.50] radius: 8, color: #1a7f37
-    SegmentedControl.Item: [0.82, 0.64]
+    SegmentedControl.Item: [0.82, 0.63]
     Star: [0.33, 0.10]
-    SparkRadioButton: [0.18, 0.68]
-    ConfiguredRadioButton: [0.17, 0.32]
-    BackTop: [0.13, 0.12]
-    NgAntdColorBlock: [0.10, 0.25]
-    ConfiguredSwitch: [0.08, 0.32]
-    SparkNavigationRailItem: [0.08, 0.79]
+    SparkRadioButton: [0.18, 0.65]
+    ConfiguredRadioButton: [0.17, 0.30]
+    BackTop: [0.13, 0.10]
+    NgAntdColorBlock: [0.10, 0.22]
+    ConfiguredSwitch: [0.08, 0.30]
+    SparkNavigationRailItem: [0.08, 0.75]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -213,6 +213,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/rating/RatingStar.tsx`
 - Read on 2026-12-02
-- Fingerprint `b0d9827b90e0`
+- Fingerprint `e52c411c2eb5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

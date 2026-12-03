@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/table/src/table/title-footer.component.ts:NzTableTitleFooter
   - leboncoin/spark-web#packages/components/src/skeleton/SkeletonItem.tsx:Skeleton.Circle
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7614e6d103ae
+fingerprint: bb22ebf2cff6
 ---
 
 # InternalMenu
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 5 of 5 | 94% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 77% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -150,8 +150,8 @@ quadrantChart
     NzTabAddButton +1 tied: [0.82, 0.90]
     NzOptionItemGroup: [0.72, 0.79]
     NzTableTitleFooter: [0.65, 0.74]
-    Skeleton.Circle: [0.31, 0.82]
-    Skeleton.Rectangle: [0.29, 0.73]
+    Skeleton.Circle: [0.31, 0.88]
+    Skeleton.Rectangle: [0.29, 0.78]
     RadioButton: [0.08, 0.61]
     ComboboxPortal +5 tied: [0.08, 0.46]
     NzGraphDefs: [0.08, 0.71]
@@ -204,6 +204,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/menu/menu.tsx`
 - Read on 2026-12-02
-- Fingerprint `7614e6d103ae`
+- Fingerprint `bb22ebf2cff6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

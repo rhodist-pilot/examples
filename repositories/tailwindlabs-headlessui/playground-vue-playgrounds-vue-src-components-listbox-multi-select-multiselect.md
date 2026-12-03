@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 59.57
+score: 56.45
 dimensions:
   accessibility: 0.7692
   api-design: 1
   code-quality: 0.8333
   composition: 0.75
-  dependencies: 0.8639
+  dependencies: 0.432
   documentation: 0
   i18n: 0.32
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 16
+findings: 17
 failing:
   - changelog
   - component-description
@@ -31,6 +31,7 @@ failing:
   - few-runtime-dependencies
   - keyboard-operability
   - no-debug-output
+  - no-known-vulnerabilities
   - pluralization
   - semantic-elements
   - small-dependency-tree
@@ -46,14 +47,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/command-palette.vue:CommandPalette
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/_virtual-example.vue:VirtualExample
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9cdbdea5ae40
+fingerprint: 345d71a9f385
 ---
 
 # MultiSelect
 
-[← all components](../../README.md) · 59.6 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 56.5 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +64,7 @@ fingerprint: 9cdbdea5ae40
 radar-beta
   title MultiSelect
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["MultiSelect"]{0.769, 1.000, 1.000, 0.000, 0.000, 0.000, 0.833, 0.864, 0.320, 0.500, 0.750, 1.000}
+  curve c["MultiSelect"]{0.769, 1.000, 1.000, 0.000, 0.000, 0.000, 0.833, 0.432, 0.320, 0.500, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 86% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 32%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -98,6 +99,7 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 10 runtime dependencies against a threshold of 3. |
 | Debug leftovers | Code Quality | 0% | The component ships no debugging output. | Remove the 1 debug artifact(s). They pollute the console, risk leaking information, and signal unfinished work. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: postcss 8.5.3 (high, GHSA-6g55-p6wh-862q, fixed in 8.5.12); postcss 8.5.3 (high, GHSA-r28c-9q8g-f849, fixed in 8.5.18); postcss 8.5.3 (moderate, GHSA-fxqj-rqcc-2cmp, fixed in 8.5.23); and 1 more. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -184,7 +186,7 @@ quadrantChart
     VirtualExample: [0.19, 0.10]
     ComboboxCountries +2 tied: [0.16, 0.29]
     MultipleElements · playground-vue: [0.09, 0.47]
-    App · playground-react: [0.08, 0.13]
+    App · playground-react: [0.08, 0.15]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -238,6 +240,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/vue/src/components/listbox/multi-select.vue`
 - Read on 2026-12-02
-- Fingerprint `9cdbdea5ae40`
+- Fingerprint `345d71a9f385`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

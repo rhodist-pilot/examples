@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/collapsible-demo-transitions.svelte:CollapsibleDemoTransitions
   - huntabyte/bits-ui#docs/src/lib/components/demos/date-picker-demo.svelte:DatePickerDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 30f537b45000
+fingerprint: 7ff408ab2799
 ---
 
 # MobileNav
@@ -143,10 +143,10 @@ Popover.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | [MobileLink](docs-mobilelink.md) | `./mobile-link.svelte` | 63.0 |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 77.2 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 70.5 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 74.6 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
 | ScrollArea | `#lib/components/ui/scroll-area.svelte` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -223,6 +223,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/navigation/mobile-nav.svelte`
 - Read on 2026-12-02
-- Fingerprint `30f537b45000`
+- Fingerprint `7ff408ab2799`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

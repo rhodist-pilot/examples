@@ -133,7 +133,7 @@ quadrantChart
     Content: [0.12, 0.35]
     ChipOutlined +1 tied: [0.09, 0.51]
     Spacer: [0.09, 0.10]
-    WaFormatBytes: [0.08, 0.19]
+    WaFormatBytes: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

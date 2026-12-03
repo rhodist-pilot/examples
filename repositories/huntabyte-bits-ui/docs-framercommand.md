@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-web#documentation/helpers/ComponentDecisionTree/ComponentDecisionGuide.tsx:ComponentDecisionGuide
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/scrollable-page-with-dialog.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 4fb44870d6a1
+fingerprint: 3db070492fdc
 ---
 
 # FramerCommand
@@ -172,14 +172,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FramerCommand: [0.93, 0.50] radius: 8, color: #1a7f37
-    Example: [0.82, 0.27]
-    TooltipDemoControlledTriggerId: [0.48, 0.60]
+    Example: [0.82, 0.24]
+    TooltipDemoControlledTriggerId: [0.48, 0.58]
     AppearExample: [0.43, 0.10]
-    ComponentDecisionGuide: [0.34, 0.28]
+    ComponentDecisionGuide: [0.34, 0.39]
     Home · playground-react: [0.31, 0.13]
-    Home · playground-react: [0.24, 0.25]
+    Home · playground-react: [0.24, 0.22]
     DialogDemo: [0.13, 0.48]
-    Popover: [0.08, 0.54]
+    Popover: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -233,6 +233,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/examples/command/framer/framer-command.svelte`
 - Read on 2026-12-02
-- Fingerprint `4fb44870d6a1`
+- Fingerprint `3db070492fdc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

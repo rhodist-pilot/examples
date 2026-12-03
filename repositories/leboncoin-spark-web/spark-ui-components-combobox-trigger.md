@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 68.67
+score: 69.77
 dimensions:
   accessibility: 0.3333
   api-design: 0.8333
   code-quality: 0.8542
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/select/SelectTrigger.tsx:Select.Trigger
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxLabel.tsx:Combobox.Label
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c11dcabaaea6
+fingerprint: 07a2f2be4989
 ---
 
 # Combobox.Trigger
 
-[← all components](../../README.md) · 68.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 69.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: c11dcabaaea6
 radar-beta
   title Combobox.Trigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Combobox.Trigger"]{0.333, 1.000, 0.833, 0.563, 0.800, 0.167, 0.854, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Combobox.Trigger"]{0.333, 1.000, 0.833, 0.563, 0.800, 0.167, 0.854, 0.792, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 85% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -155,8 +155,8 @@ Fixing this component improves these too. They do not affect this component's ow
 | [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md) | 54.1 |
 | [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) | 54.1 |
 | [ComboboxDemoTransition](../huntabyte-bits-ui/docs-comboboxdemotransition.md) | 54.1 |
-| [A11yCombobox](spark-a11ycombobox.md) | 57.0 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
+| [A11yCombobox](spark-a11ycombobox.md) | 59.7 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.8 |
 | [SsrIdsTest](../huntabyte-bits-ui/bits-ui-ssridstest.md) | 66.2 |
 | [ComboboxForceMountTest](../sveltejs-kit/tests-comboboxforcemounttest.md) | 67.7 |
 | [ComboboxMultiTest](../sveltejs-kit/tests-comboboxmultitest.md) | 68.0 |
@@ -173,10 +173,10 @@ quadrantChart
     y-axis Low quality --> High quality
     Combobox.Trigger: [0.93, 0.50] radius: 8, color: #1a7f37
     Combobox.Empty: [0.82, 0.74]
-    FileUpload.PreviewImage: [0.69, 0.83]
+    FileUpload.PreviewImage: [0.69, 0.82]
     Drawer.Body: [0.60, 0.70]
     Select.Trigger: [0.51, 0.70]
-    Combobox.Label +1 tied: [0.45, 0.73]
+    Combobox.Label +1 tied: [0.45, 0.74]
     AlertDialog.Body +1 tied: [0.32, 0.76]
     Combobox.Group +2 tied: [0.23, 0.73]
     FileUpload.Trigger: [0.08, 0.90]
@@ -229,6 +229,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/combobox/ComboboxTrigger.tsx`
 - Read on 2026-12-02
-- Fingerprint `c11dcabaaea6`
+- Fingerprint `07a2f2be4989`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

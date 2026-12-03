@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.92
+score: 80.06
 dimensions:
   accessibility: 0.9063
   api-design: 0.9167
   code-quality: 1
   composition: 0.6
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/slot/Slot.tsx:Slot
   - leboncoin/spark-web#packages/components/src/badge/Badge.tsx:Badge
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 84078e46fb15
+fingerprint: 550404f7d33f
 ---
 
 # Textarea
 
-[← all components](../../README.md) · 78.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 84078e46fb15
 radar-beta
   title Textarea
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Textarea"]{0.906, 1.000, 0.917, 0.563, 0.800, 0.167, 1.000, 0.635, 0.500, 0.600, 1.000, 1.000}
+  curve c["Textarea"]{0.906, 1.000, 0.917, 0.563, 0.800, 0.167, 1.000, 0.792, 0.500, 0.600, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -123,7 +123,7 @@ Input
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Input](spark-ui-components-input.md) | `../input` | 81.0 |
+| [Input](spark-ui-components-input.md) | `../input` | 82.2 |
 
 ## What is built on it
 
@@ -131,7 +131,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yTextarea](spark-a11ytextarea.md) | 55.3 |
+| [A11yTextarea](spark-a11ytextarea.md) | 58.1 |
 
 ## How it compares
 
@@ -141,13 +141,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Textarea: [0.93, 0.50] radius: 8, color: #1a7f37
-    IconButton: [0.82, 0.10]
-    FileUpload.ItemDeleteTrigger +1 tied: [0.24, 0.35]
-    Slot: [0.15, 0.30]
-    Badge +1 tied: [0.14, 0.18]
+    IconButton: [0.82, 0.14]
+    FileUpload.ItemDeleteTrigger +1 tied: [0.24, 0.36]
+    Slot: [0.15, 0.33]
+    Badge +1 tied: [0.14, 0.22]
     InputGroup.ClearButton: [0.11, 0.56]
-    Input · spark-ui/components: [0.10, 0.59]
-    Combobox.ClearButton: [0.10, 0.42]
+    Input · spark-ui/components: [0.10, 0.58]
+    Combobox.ClearButton: [0.10, 0.43]
     TextArea: [0.08, 0.10]
 ```
 
@@ -191,6 +191,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/textarea/Textarea.tsx`
 - Read on 2026-12-02
-- Fingerprint `84078e46fb15`
+- Fingerprint `550404f7d33f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

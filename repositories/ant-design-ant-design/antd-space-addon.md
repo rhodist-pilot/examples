@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/icon/Icon.tsx:Icon
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/divider/Divider.kt:LabelledDivider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 64cb7b970229
+fingerprint: 13fe010cf36e
 ---
 
 # Space.Addon
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -124,14 +124,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Space.Addon: [0.93, 0.50] radius: 8, color: #1a7f37
-    Carousel.Controls: [0.82, 0.83]
-    Col: [0.24, 0.62]
-    Skeleton.Node: [0.19, 0.68]
-    Icon: [0.14, 0.53]
-    LabelledDivider: [0.14, 0.90]
-    NzListItemMetaDescription: [0.12, 0.49]
-    Carousel.Slides: [0.11, 0.73]
-    Avatar.Placeholder: [0.08, 0.50]
+    Carousel.Controls: [0.82, 0.90]
+    Col: [0.24, 0.61]
+    Skeleton.Node: [0.19, 0.67]
+    Icon: [0.14, 0.62]
+    LabelledDivider: [0.14, 0.87]
+    NzListItemMetaDescription: [0.12, 0.50]
+    Carousel.Slides: [0.11, 0.80]
+    Avatar.Placeholder: [0.08, 0.58]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -185,6 +185,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/space/Addon.tsx`
 - Read on 2026-12-02
-- Fingerprint `64cb7b970229`
+- Fingerprint `13fe010cf36e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

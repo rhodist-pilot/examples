@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/collapsible-demo-transitions.svelte:CollapsibleDemoTransitions
   - huntabyte/bits-ui#docs/src/lib/components/demos/collapsible-demo.svelte:CollapsibleDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 604e6e2bfc41
+fingerprint: 6b0b336412fa
 ---
 
 # SidebarNav
@@ -208,6 +208,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/navigation/sidebar-nav.svelte`
 - Read on 2026-12-02
-- Fingerprint `604e6e2bfc41`
+- Fingerprint `6b0b336412fa`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

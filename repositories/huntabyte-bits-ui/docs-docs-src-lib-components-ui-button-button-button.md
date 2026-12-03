@@ -42,9 +42,9 @@ similar:
   - react-component/tabs#es/TabNavList/AddButton.js:AddButton
   - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerAccessibilityUIControl.swift:ProgressTrackerAccessibilityUIControl
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3042932b4d1f
+fingerprint: 9bbba23fceeb
 ---
 
 # Button
@@ -129,14 +129,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Button · docs: [0.93, 0.50] radius: 8, color: #1a7f37
-    CopyCodeButton: [0.82, 0.39]
-    Button · playground-react: [0.67, 0.16]
-    Button · playground-vue: [0.59, 0.61]
-    AddButton: [0.49, 0.37]
-    ProgressTrackerAccessibilityUIControl: [0.48, 0.90]
-    MobileLink: [0.09, 0.40]
-    A: [0.08, 0.43]
-    DialogClose · radix-ui/react-dialog +1 tied: [0.08, 0.75]
+    CopyCodeButton: [0.82, 0.41]
+    Button · playground-react: [0.67, 0.10]
+    Button · playground-vue: [0.59, 0.48]
+    AddButton: [0.49, 0.39]
+    ProgressTrackerAccessibilityUIControl: [0.48, 0.85]
+    MobileLink: [0.09, 0.41]
+    A: [0.08, 0.44]
+    DialogClose · radix-ui/react-dialog +1 tied: [0.08, 0.72]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -182,6 +182,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/ui/button/button.svelte`
 - Read on 2026-12-02
-- Fingerprint `3042932b4d1f`
+- Fingerprint `9bbba23fceeb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

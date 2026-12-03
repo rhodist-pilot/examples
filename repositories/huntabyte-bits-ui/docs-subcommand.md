@@ -42,9 +42,9 @@ similar:
   - sveltejs/kit#tests/src/tests/tabs/tabs-nested-test.svelte:TabsNestedTest
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-tooltip-test.svelte:ContextMenuTooltipTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7d0ead784221
+fingerprint: 3cc7c718a917
 ---
 
 # SubCommand
@@ -141,10 +141,10 @@ Popover.Root
 | Command.List | `bits-ui` | _not audited_ |
 | Command.Root | `bits-ui` | _not audited_ |
 | FinderIcon | `./icons/index.js` | _not audited_ |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 77.2 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 70.5 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 74.6 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
 | StarIcon | `./icons/index.js` | _not audited_ |
 | [SubItem](docs-subitem.md) | `./sub-item.svelte` | 59.4 |
 | WindowIcon | `./icons/index.js` | _not audited_ |
@@ -226,6 +226,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/examples/command/raycast/sub-command.svelte`
 - Read on 2026-12-02
-- Fingerprint `7d0ead784221`
+- Fingerprint `3cc7c718a917`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

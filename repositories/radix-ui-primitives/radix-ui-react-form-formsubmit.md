@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/password-toggle-field/src/password-toggle-field.tsx:PasswordToggleFieldInput
   - radix-ui/primitives#packages/react/form/src/form.tsx:FormField
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 551ecf209ee5
+fingerprint: 26139b7fe053
 ---
 
 # FormSubmit
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -149,14 +149,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FormSubmit: [0.93, 0.50] radius: 8, color: #1a7f37
-    FormLabel: [0.82, 0.39]
-    FormMessage: [0.78, 0.28]
-    ToolbarButton: [0.65, 0.56]
-    PasswordToggleFieldInput: [0.23, 0.34]
-    FormField: [0.21, 0.39]
+    FormLabel: [0.82, 0.42]
+    FormMessage: [0.78, 0.34]
+    ToolbarButton: [0.65, 0.54]
+    PasswordToggleFieldInput: [0.23, 0.38]
+    FormField: [0.21, 0.42]
     ComponentAnatomy: [0.13, 0.10]
-    NzListItemAction: [0.09, 0.40]
-    AlertDialogAction +32 tied: [0.08, 0.39]
+    NzListItemAction: [0.09, 0.42]
+    AlertDialogAction +32 tied: [0.08, 0.42]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -182,6 +182,6 @@ quadrantChart
 
 - Source: `packages/react/form/src/form.tsx`
 - Read on 2026-12-02
-- Fingerprint `551ecf209ee5`
+- Fingerprint `26139b7fe053`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

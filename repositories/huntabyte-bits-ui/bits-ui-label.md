@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/avatar/components/avatar-fallback.svelte:AvatarFallback
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/checkbox/components/checkbox-group-label.svelte:CheckboxGroupLabel
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b5c815a55549
+fingerprint: facc87942069
 ---
 
 # Label
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 20%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -177,6 +177,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/bits-ui/src/lib/bits/label/components/label.svelte`
 - Read on 2026-12-02
-- Fingerprint `b5c815a55549`
+- Fingerprint `facc87942069`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

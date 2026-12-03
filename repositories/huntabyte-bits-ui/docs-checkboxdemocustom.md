@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/navigation-menu/components/navigation-menu-viewport.svelte:NavigationMenuViewport
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-thumb.svelte:ScrollAreaThumb
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: eddaae3dcdbc
+fingerprint: fd8f2a6f9d3b
 ---
 
 # CheckboxDemoCustom
@@ -191,6 +191,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/checkbox-demo-custom.svelte`
 - Read on 2026-12-02
-- Fingerprint `eddaae3dcdbc`
+- Fingerprint `fd8f2a6f9d3b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

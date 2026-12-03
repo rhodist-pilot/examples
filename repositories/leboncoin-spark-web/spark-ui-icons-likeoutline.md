@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/icons/src/icons/AddFill.tsx:AddFill
   - leboncoin/spark-web#packages/icons/src/icons/AddImageFill.tsx:AddImageFill
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: ca71758ee493
+fingerprint: 8cd8c27104ed
 ---
 
 # LikeOutline
@@ -122,7 +122,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yIconButton](spark-a11yiconbutton.md) | 59.6 |
+| [A11yIconButton](spark-a11yiconbutton.md) | 62.5 |
 
 ## Measures the same as
 
@@ -163,6 +163,6 @@ quadrantChart
 
 - Source: `packages/icons/src/icons/LikeOutline.tsx`
 - Read on 2026-12-02
-- Fingerprint `ca71758ee493`
+- Fingerprint `8cd8c27104ed`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

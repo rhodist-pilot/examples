@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/config-provider/MotionWrapper.tsx:MotionWrapper
   - ant-design/ant-design#components/config-provider/SizeContext.tsx:SizeContextProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 82245c5819a9
+fingerprint: 71789cfff3d5
 ---
 
 # DisabledContextProvider
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -137,12 +137,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DisabledContextProvider: [0.93, 0.50] radius: 8, color: #1a7f37
-    ClearPressResponder +2 tied: [0.82, 0.43]
+    ClearPressResponder +2 tied: [0.82, 0.45]
     MotionWrapper: [0.70, 0.47]
     SizeContextProvider: [0.69, 0.50]
-    DirectionProvider +1 tied: [0.66, 0.28]
-    LocaleProvider: [0.35, 0.29]
-    Combobox.LeadingIcon +7 tied: [0.15, 0.26]
+    DirectionProvider +1 tied: [0.66, 0.29]
+    LocaleProvider: [0.35, 0.30]
+    Combobox.LeadingIcon +7 tied: [0.15, 0.30]
     IdProvider +2 tied: [0.10, 0.10]
     MainTreeProvider: [0.08, 0.39]
 ```
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/config-provider/DisabledContext.tsx`
 - Read on 2026-12-02
-- Fingerprint `82245c5819a9`
+- Fingerprint `71789cfff3d5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

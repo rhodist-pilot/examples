@@ -48,9 +48,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-delay-duration.svelte:TooltipDemoDelayDuration
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-custom.svelte:SelectDemoCustom
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 95040e15fcf3
+fingerprint: 1065ef1d5728
 ---
 
 # Combobox
@@ -138,11 +138,11 @@ Combobox.Root
 | :--- | :--- | ---: |
 | ChevronUpDown | `phosphor-svelte/lib/CaretUpDown` | _not audited_ |
 | Combobox.Content | `bits-ui` | _not audited_ |
-| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `bits-ui` | 78.0 |
-| [Combobox.Item](../leboncoin-spark-web/spark-ui-components-combobox-item.md) | `bits-ui` | 75.2 |
-| [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md) | `bits-ui` | 71.0 |
+| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `bits-ui` | 79.1 |
+| [Combobox.Item](../leboncoin-spark-web/spark-ui-components-combobox-item.md) | `bits-ui` | 76.5 |
+| [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md) | `bits-ui` | 72.3 |
 | Combobox.Root | `bits-ui` | _not audited_ |
-| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `bits-ui` | 68.7 |
+| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `bits-ui` | 69.8 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -213,6 +213,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/routes/(docs)/sink/combobox.svelte`
 - Read on 2026-12-02
-- Fingerprint `95040e15fcf3`
+- Fingerprint `1065ef1d5728`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

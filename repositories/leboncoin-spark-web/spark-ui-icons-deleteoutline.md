@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/icons/src/icons/AddFill.tsx:AddFill
   - leboncoin/spark-web#packages/icons/src/icons/AddImageFill.tsx:AddImageFill
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 017c5f974a08
+fingerprint: 0e7b13954a9a
 ---
 
 # DeleteOutline
@@ -122,8 +122,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Combobox.ClearButton](spark-ui-components-combobox-clearbutton.md) | 77.0 |
-| [InputGroup.ClearButton](spark-ui-components-inputgroup-clearbutton.md) | 80.5 |
+| [Combobox.ClearButton](spark-ui-components-combobox-clearbutton.md) | 78.1 |
+| [InputGroup.ClearButton](spark-ui-components-inputgroup-clearbutton.md) | 81.6 |
 
 ## Measures the same as
 
@@ -164,6 +164,6 @@ quadrantChart
 
 - Source: `packages/icons/src/icons/DeleteOutline.tsx`
 - Read on 2026-12-02
-- Fingerprint `017c5f974a08`
+- Fingerprint `0e7b13954a9a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

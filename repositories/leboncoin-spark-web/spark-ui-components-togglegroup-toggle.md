@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.73
+score: 82.98
 dimensions:
   accessibility: null
   api-design: 0.9524
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.75
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/accordion/AccordionItemContent.tsx:Accordion.ItemContent
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogAction.tsx:AlertDialog.Action
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 92b46931c3e7
+fingerprint: 072b6251e75b
 ---
 
 # ToggleGroup.Toggle
 
-[← all components](../../README.md) · 81.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 83.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 92b46931c3e7
 radar-beta
   title ToggleGroup.Toggle
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["ToggleGroup.Toggle"]{1.000, 0.952, 0.750, 0.740, 0.167, 0.917, 0.635, 1.000, 0.667, 0.750, 1.000, 1.000}
+  curve c["ToggleGroup.Toggle"]{1.000, 0.952, 0.750, 0.740, 0.167, 0.917, 0.792, 1.000, 0.667, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -165,6 +165,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/toggle-group/ToggleGroupToggle.tsx`
 - Read on 2026-12-02
-- Fingerprint `92b46931c3e7`
+- Fingerprint `072b6251e75b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

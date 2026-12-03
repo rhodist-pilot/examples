@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 70.34
+score: 66.02
 dimensions:
   accessibility: null
   api-design: 0.7143
   code-quality: 0.9167
   composition: 1
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.3385
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 16
 failing:
   - accessibility-tests
   - changelog
@@ -32,6 +32,7 @@ failing:
   - input-naming
   - interaction-tests
   - loading-state-handling
+  - no-known-vulnerabilities
   - state-coverage
   - tree-shakability
   - typed-inputs
@@ -45,14 +46,14 @@ similar:
   - tusen-ai/naive-ui#src/layout/src/LayoutFooter.tsx:LayoutFooter
   - shoelace-style/webawesome#packages/webawesome/src/components/markdown/markdown.ts:WaMarkdown
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c170c99a0bea
+fingerprint: e21e227c36ea
 ---
 
 # WaIntersectionObserver
 
-[← all components](../../README.md) · 70.3 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 66.0 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -62,7 +63,7 @@ fingerprint: c170c99a0bea
 radar-beta
   title WaIntersectionObserver
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["WaIntersectionObserver"]{1.000, 0.714, 0.286, 0.339, 0.167, 0.917, 1.000, 0.750, 1.000, 1.000, 1.000}
+  curve c["WaIntersectionObserver"]{1.000, 0.714, 0.286, 0.339, 0.167, 0.917, 0.500, 0.750, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 34%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -97,6 +98,7 @@ radar-beta
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: once (event). |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -132,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaIntersectionObserver: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaResizeObserver: [0.82, 0.66]
-    WaMutationObserver: [0.73, 0.78]
-    WaInclude: [0.27, 0.58]
-    LayoutFooter: [0.18, 0.43]
-    WaMarkdown: [0.17, 0.67]
-    TabPane: [0.15, 0.10]
-    UploadTrigger: [0.11, 0.35]
-    Timeline: [0.08, 0.39]
+    WaResizeObserver: [0.82, 0.73]
+    WaMutationObserver: [0.73, 0.90]
+    WaInclude: [0.27, 0.62]
+    LayoutFooter: [0.18, 0.63]
+    WaMarkdown: [0.17, 0.74]
+    TabPane: [0.15, 0.17]
+    UploadTrigger: [0.11, 0.52]
+    Timeline: [0.08, 0.58]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +196,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/intersection-observer/intersection-observer.ts`
 - Read on 2026-12-02
-- Fingerprint `c170c99a0bea`
+- Fingerprint `e21e227c36ea`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/close-button/close-button.tsx:CloseButton
   - leboncoin/spark-ios#Modules/Components/TextInput/Sources/Core/TextField/Addons/View/SwiftUI/Deprecated/TextFieldAddon.swift:TextFieldAddon
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a329d7a8f6ab
+fingerprint: 3d4118d8f4c2
 ---
 
 # SparkCompanyAvatar
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 45%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Avatar/Sources/Core/View/Public/Company/SparkCompanyAvatar.swift`
 - Read on 2026-12-02
-- Fingerprint `a329d7a8f6ab`
+- Fingerprint `3d4118d8f4c2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

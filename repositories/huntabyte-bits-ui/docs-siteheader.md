@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Kbd.tsx:A11yKbd
   - leboncoin/spark-web#e2e/a11y/pages/Switch.tsx:A11ySwitch
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e0ca7b8b07cb
+fingerprint: 1acb68ae7034
 ---
 
 # SiteHeader
@@ -154,14 +154,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SiteHeader: [0.93, 0.50] radius: 8, color: #1a7f37
-    A11yBadge: [0.82, 0.26]
-    A11yTextarea: [0.53, 0.35]
+    A11yBadge: [0.82, 0.31]
+    A11yTextarea: [0.53, 0.45]
     A11yButton: [0.51, 0.10]
-    A11yKbd: [0.43, 0.20]
-    A11ySwitch: [0.37, 0.41]
-    A11yTag: [0.22, 0.20]
-    A11ySkeleton: [0.17, 0.31]
-    A11yToast: [0.08, 0.31]
+    A11yKbd: [0.43, 0.26]
+    A11ySwitch: [0.37, 0.53]
+    A11yTag: [0.22, 0.26]
+    A11ySkeleton: [0.17, 0.41]
+    A11yToast: [0.08, 0.41]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -218,6 +218,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/site-header.svelte`
 - Read on 2026-12-02
-- Fingerprint `e0ca7b8b07cb`
+- Fingerprint `1acb68ae7034`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 69.94
+score: 66.44
 dimensions:
   accessibility: 0.6538
   api-design: 0.9762
   code-quality: 0.855
   composition: 0.625
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: 0.8571
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.3077
   token-compliance: 1
   versioning: 1
-findings: 16
+findings: 17
 failing:
   - accessibility-tests
   - changelog
@@ -31,6 +31,7 @@ failing:
   - import-hygiene
   - interaction-tests
   - keyboard-operability
+  - no-known-vulnerabilities
   - no-raw-markup
   - semantic-elements
   - ssr-compatibility
@@ -46,14 +47,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/card/card.ts:WaCard
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/footer/footer-item.component.ts:FooterItem
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: dd8516674d34
+fingerprint: b106e90cae41
 ---
 
 # WaPage
 
-[← all components](../../README.md) · 69.9 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 66.4 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -63,7 +64,7 @@ fingerprint: dd8516674d34
 radar-beta
   title WaPage
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaPage"]{0.654, 1.000, 0.976, 0.286, 0.308, 0.167, 0.855, 1.000, 0.857, 0.857, 0.625, 1.000, 0.826}
+  curve c["WaPage"]{0.654, 1.000, 0.976, 0.286, 0.308, 0.167, 0.855, 0.500, 0.857, 0.857, 0.625, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -78,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 86% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 86% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -95,6 +96,7 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -198,14 +200,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaPage: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaTimelineItem: [0.82, 0.81]
+    WaTimelineItem: [0.82, 0.79]
     WaBreadcrumbItem: [0.62, 0.90]
-    Link: [0.60, 0.63]
-    WaCard: [0.49, 0.66]
-    FooterItem: [0.23, 0.45]
-    WaCallout: [0.17, 0.72]
-    NzCodeBox: [0.11, 0.20]
-    Popover: [0.08, 0.20]
+    Link: [0.60, 0.74]
+    WaCard: [0.49, 0.64]
+    FooterItem: [0.23, 0.56]
+    WaCallout: [0.17, 0.70]
+    NzCodeBox: [0.11, 0.31]
+    Popover: [0.08, 0.21]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -262,6 +264,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/page/page.ts`
 - Read on 2026-12-02
-- Fingerprint `dd8516674d34`
+- Fingerprint `b106e90cae41`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

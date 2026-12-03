@@ -43,9 +43,9 @@ similar:
   - sveltejs/svelte#src/legacy/legacy-server.js:LegacyServer
   - sveltejs/svelte#src/compiler/migrate/index.js:Migrate
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 62a83df89035
+fingerprint: 9d3317c0ea7e
 ---
 
 # Dist
@@ -152,7 +152,7 @@ quadrantChart
     y-axis Low quality --> High quality
     Dist: [0.93, 0.50] radius: 8, color: #1a7f37
     LoadingBar: [0.82, 0.68]
-    ComponentAnatomy: [0.71, 0.74]
+    ComponentAnatomy: [0.71, 0.57]
     LegacyClient +4 tied: [0.38, 0.33]
     RenderSorter: [0.22, 0.76]
     CodeHighlighter: [0.15, 0.90]
@@ -210,6 +210,6 @@ This page describes version 5.2.4 (installed). The organization also uses these 
 
 - Source: `dist/index.mjs`
 - Read on 2026-12-02
-- Fingerprint `62a83df89035`
+- Fingerprint `9d3317c0ea7e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

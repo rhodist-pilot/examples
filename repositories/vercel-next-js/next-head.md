@@ -47,9 +47,9 @@ similar:
   - vercel/next.js#dist/esm/pages/_document.js:NextScript
   - storybookjs/storybook#dist/manager-api/index.js:ManagerProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: ad8a7dc1371c
+fingerprint: b052107a7d37
 ---
 
 # Head
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 45%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 59%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 26%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -119,6 +119,7 @@ The audit could not do everything these checks need, so they are left out of the
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -163,10 +164,10 @@ quadrantChart
     Document · next +1 tied: [0.82, 0.50]
     NextScript · next +1 tied: [0.59, 0.50]
     ManagerProvider: [0.28, 0.55]
-    MeterRoot +1 tied: [0.20, 0.78]
-    RemoveScroll: [0.14, 0.79]
-    ComboboxItemProvider +1 tied: [0.12, 0.83]
-    InputIcon: [0.09, 0.81]
+    MeterRoot +1 tied: [0.20, 0.77]
+    RemoveScroll: [0.14, 0.78]
+    ComboboxItemProvider +1 tied: [0.12, 0.84]
+    InputIcon: [0.09, 0.82]
     Dialog.CloseButton +1 tied: [0.08, 0.90]
 ```
 
@@ -217,12 +218,12 @@ This page describes version 16.2.11 (installed). The organization also uses thes
 
 | Version | Where | Score |
 | :--- | :--- | ---: |
-| 16.2.2 | installed from vercel/next.js | 50.4 |
+| 16.2.2 | installed from vercel/next.js | 45.4 |
 
 ## Where these numbers came from
 
 - Source: `dist/esm/pages/_document.js`
 - Read on 2026-12-02
-- Fingerprint `ad8a7dc1371c`
+- Fingerprint `b052107a7d37`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

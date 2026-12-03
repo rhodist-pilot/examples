@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Button/Sources/Core/View/Deprecated/UIKit/Button/ButtonUIView.swift:ButtonUIView
   - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarMainUIViewDeprecated.swift:ProgressBarMainUIViewDeprecated
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 64bd9e3a07f6
+fingerprint: 7fc0572ef827
 ---
 
 # PriceTag
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `installed-pods/Sources/Storefront/PriceTag.swift`
 - Read on 2026-12-02
-- Fingerprint `64bd9e3a07f6`
+- Fingerprint `7fc0572ef827`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

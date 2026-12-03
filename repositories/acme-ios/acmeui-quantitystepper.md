@@ -50,9 +50,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/DynamicTypeConfigurationItemView.swift:DynamicTypeConfigurationItemView
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/Color.kt:ColorItem
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 354db6f235fa
+fingerprint: c436f768ebcc
 ---
 
 # QuantityStepper
@@ -216,6 +216,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Sources/AcmeUI/QuantityStepper.swift`
 - Read on 2026-12-02
-- Fingerprint `354db6f235fa`
+- Fingerprint `c436f768ebcc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

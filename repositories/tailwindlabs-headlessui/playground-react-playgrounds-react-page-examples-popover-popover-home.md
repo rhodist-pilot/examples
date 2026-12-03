@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 51.69
+score: 49.01
 dimensions:
   accessibility: 0.8772
   api-design: 0.5
   code-quality: 1
   composition: 0.375
-  dependencies: 0.7417
+  dependencies: 0.3708
   documentation: 0
   i18n: 0.2286
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 17
+findings: 18
 failing:
   - changelog
   - component-description
@@ -32,6 +32,7 @@ failing:
   - error-containment
   - few-runtime-dependencies
   - keyboard-operability
+  - no-known-vulnerabilities
   - pluralization
   - small-dependency-tree
   - state-coverage
@@ -47,14 +48,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/scrollable-page-with-dialog.tsx:Home
   - leboncoin/spark-web#e2e/components/dropdown-within-dialog/index.tsx:DropdownWithinDialog
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2d29ae038cb7
+fingerprint: 427d28f012eb
 ---
 
 # Home
 
-[← all components](../../README.md) · 51.7 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 49.0 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +65,7 @@ fingerprint: 2d29ae038cb7
 radar-beta
   title Home
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Home"]{0.877, 1.000, 0.500, 0.000, 0.000, 0.000, 1.000, 0.742, 0.229, 0.000, 0.375, 1.000}
+  curve c["Home"]{0.877, 1.000, 0.500, 0.000, 0.000, 0.000, 1.000, 0.371, 0.229, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 23%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,6 +101,7 @@ radar-beta
 | Empty state | Resilience & Error Handling | 0% | The component shows something meaningful when it has no data. | Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 15 runtime dependencies against a threshold of 3. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.2 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.2 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.2 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 40 more. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
@@ -167,7 +169,7 @@ div
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Button | — | _not audited_ |
-| [ExampleMenu](playground-react-examplemenu.md) | `../menu/menu` | 48.1 |
+| [ExampleMenu](playground-react-examplemenu.md) | `../menu/menu` | 44.8 |
 | [Popover](headlessui-react-popover.md) | `@headlessui/react` | 72.9 |
 | Popover.Button | `@headlessui/react` | _not audited_ |
 | Popover.Group | `@headlessui/react` | _not audited_ |
@@ -186,13 +188,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Home · playground-react: [0.93, 0.50] radius: 8, color: #1a7f37
     Example · playground-react: [0.82, 0.51]
-    Popover: [0.54, 0.63]
-    App · playground-react: [0.34, 0.54]
+    Popover: [0.54, 0.61]
+    App · playground-react: [0.34, 0.53]
     Home · playground-react: [0.22, 0.45]
-    DropdownWithinDialog: [0.20, 0.64]
-    ComponentGuide: [0.13, 0.50]
+    DropdownWithinDialog: [0.20, 0.69]
+    ComponentGuide: [0.13, 0.57]
     DropdownMenuMultipleTest: [0.10, 0.90]
-    App · playground-react: [0.08, 0.47]
+    App · playground-react: [0.08, 0.48]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -248,6 +250,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/react/page-examples/popover/popover.tsx`
 - Read on 2026-12-02
-- Fingerprint `2d29ae038cb7`
+- Fingerprint `427d28f012eb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

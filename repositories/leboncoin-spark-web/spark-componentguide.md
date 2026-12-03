@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 51.7
+score: 54.24
 dimensions:
   accessibility: 0.8816
   api-design: 0.75
   code-quality: 0.8167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.0714
   i18n: 0.15
   performance: 0.4286
@@ -50,14 +50,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/scrollable-page-with-dialog.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-open-on-focus.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: ca08da436bb6
+fingerprint: 9f4019c6018d
 ---
 
 # ComponentGuide
 
-[← all components](../../README.md) · 51.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 54.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -67,7 +67,7 @@ fingerprint: ca08da436bb6
 radar-beta
   title ComponentGuide
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ComponentGuide"]{0.882, 1.000, 0.750, 0.071, 0.000, 0.429, 0.817, 0.297, 0.150, 0.000, 0.375, 0.870}
+  curve c["ComponentGuide"]{0.882, 1.000, 0.750, 0.071, 0.000, 0.429, 0.817, 0.649, 0.150, 0.000, 0.375, 0.870}
   max 1
   min 0
   showLegend false
@@ -82,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 82% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 15%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -174,14 +174,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComponentGuide: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComponentDecisionGuide: [0.82, 0.56]
-    Example: [0.78, 0.55]
-    Home · playground-react: [0.52, 0.50]
-    Home · playground-react: [0.33, 0.27]
+    ComponentDecisionGuide: [0.82, 0.53]
+    Example: [0.78, 0.34]
+    Home · playground-react: [0.52, 0.31]
+    Home · playground-react: [0.33, 0.19]
     Home · playground-react +1 tied: [0.14, 0.10]
     Home · playground-react: [0.13, 0.10]
-    App · playground-react: [0.11, 0.38]
-    Home · playground-react +1 tied: [0.08, 0.21]
+    App · playground-react: [0.11, 0.25]
+    Home · playground-react +1 tied: [0.08, 0.16]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -232,6 +232,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `documentation/helpers/ComponentDecisionTree/ComponentGuide.tsx`
 - Read on 2026-12-02
-- Fingerprint `ca08da436bb6`
+- Fingerprint `9f4019c6018d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

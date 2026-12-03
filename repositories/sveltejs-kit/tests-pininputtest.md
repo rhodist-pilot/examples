@@ -45,9 +45,9 @@ similar:
   - sveltejs/kit#tests/src/tests/date-picker/date-picker-test.svelte:DatePickerTest
   - sveltejs/kit#tests/src/tests/combobox/combobox-force-mount-test.svelte:ComboboxForceMountTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6d2e735e7fe3
+fingerprint: 3326b812e9a0
 ---
 
 # PinInputTest
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -206,6 +206,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `tests/src/tests/pin-input/pin-input-test.svelte`
 - Read on 2026-12-02
-- Fingerprint `6d2e735e7fe3`
+- Fingerprint `3326b812e9a0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

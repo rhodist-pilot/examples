@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/link-preview-demo-transition.svelte:LinkPreviewDemoTransition
   - huntabyte/bits-ui#docs/src/lib/components/demos/context-menu-demo-transition.svelte:ContextMenuDemoTransition
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: fe6e7e443275
+fingerprint: c176955897ea
 ---
 
 # AlertDialogDemo
@@ -128,15 +128,15 @@ AlertDialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [AlertDialog.Action](../leboncoin-spark-web/spark-ui-components-alertdialog-action.md) | `bits-ui` | 79.1 |
-| [AlertDialog.Cancel](../leboncoin-spark-web/spark-ui-components-alertdialog-cancel.md) | `bits-ui` | 79.1 |
-| [AlertDialog.Content](../leboncoin-spark-web/spark-ui-components-alertdialog-content.md) | `bits-ui` | 75.5 |
-| [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md) | `bits-ui` | 71.2 |
-| [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) | `bits-ui` | 72.6 |
-| [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) | `bits-ui` | 65.5 |
+| [AlertDialog.Action](../leboncoin-spark-web/spark-ui-components-alertdialog-action.md) | `bits-ui` | 80.3 |
+| [AlertDialog.Cancel](../leboncoin-spark-web/spark-ui-components-alertdialog-cancel.md) | `bits-ui` | 80.3 |
+| [AlertDialog.Content](../leboncoin-spark-web/spark-ui-components-alertdialog-content.md) | `bits-ui` | 76.7 |
+| [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md) | `bits-ui` | 72.5 |
+| [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) | `bits-ui` | 73.9 |
+| [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) | `bits-ui` | 66.8 |
 | AlertDialog.Root | `bits-ui` | _not audited_ |
-| [AlertDialog.Title](../leboncoin-spark-web/spark-ui-components-alertdialog-title.md) | `bits-ui` | 72.6 |
-| [AlertDialog.Trigger](../leboncoin-spark-web/spark-ui-components-alertdialog-trigger.md) | `bits-ui` | 79.1 |
+| [AlertDialog.Title](../leboncoin-spark-web/spark-ui-components-alertdialog-title.md) | `bits-ui` | 73.9 |
+| [AlertDialog.Trigger](../leboncoin-spark-web/spark-ui-components-alertdialog-trigger.md) | `bits-ui` | 80.3 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -208,6 +208,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/alert-dialog-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `fe6e7e443275`
+- Fingerprint `c176955897ea`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

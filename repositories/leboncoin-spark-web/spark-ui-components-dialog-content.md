@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 80.44
+score: 81.61
 dimensions:
   accessibility: 1
   api-design: 0.9167
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.6875
   i18n: null
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogTitle.tsx:AlertDialog.Title
   - leboncoin/spark-web#packages/components/src/chip/ChipLeadingIcon.tsx:Chip.LeadingIcon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 17c1906327ce
+fingerprint: 19aec0045f0a
 ---
 
 # Dialog.Content
 
-[← all components](../../README.md) · 80.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 81.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 17c1906327ce
 radar-beta
   title Dialog.Content
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Dialog.Content"]{1.000, 1.000, 0.917, 0.688, 0.700, 0.167, 0.917, 0.635, 0.500, 0.750, 1.000, 1.000}
+  curve c["Dialog.Content"]{1.000, 1.000, 0.917, 0.688, 0.700, 0.167, 0.917, 0.792, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -134,16 +134,16 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yDialog](spark-a11ydialog.md) | 52.9 |
+| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-dialog-page-page.md) | 53.0 |
 | [DialogDemoCustom](../huntabyte-bits-ui/docs-dialogdemocustom.md) | 54.2 |
-| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-dialog-page-page.md) | 57.5 |
+| [A11yDialog](spark-a11ydialog.md) | 55.6 |
 | [CommandDemoDialog](../huntabyte-bits-ui/docs-commanddemodialog.md) | 57.5 |
 | [DialogDemoNested](../huntabyte-bits-ui/docs-dialogdemonested.md) | 57.5 |
 | [DialogDemo](../huntabyte-bits-ui/docs-dialogdemo.md) | 58.7 |
 | [Search](../huntabyte-bits-ui/docs-docs-src-lib-components-search-search.md) | 60.3 |
-| [DialogForm](spark-dialogform.md) | 60.8 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
-| [DropdownWithinDialog](spark-dropdownwithindialog.md) | 61.2 |
+| [DialogForm](spark-dialogform.md) | 63.5 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.8 |
+| [DropdownWithinDialog](spark-dropdownwithindialog.md) | 63.9 |
 | [DialogAlertDialogNestedTest](../sveltejs-kit/tests-dialogalertdialognestedtest.md) | 70.2 |
 | [DialogIntegrationTest](../sveltejs-kit/tests-dialogintegrationtest.md) | 70.2 |
 | [DialogNestedTest](../sveltejs-kit/tests-dialognestedtest.md) | 70.2 |
@@ -168,11 +168,11 @@ quadrantChart
     y-axis Low quality --> High quality
     Dialog.Content: [0.93, 0.50] radius: 8, color: #1a7f37
     Drawer.Content: [0.82, 0.40]
-    MenuFilterPopup: [0.17, 0.35]
-    AlertDialog.Overlay +14 tied: [0.15, 0.35]
-    InputAddon: [0.14, 0.39]
-    Badge +1 tied: [0.11, 0.30]
-    Slot: [0.09, 0.37]
+    MenuFilterPopup: [0.17, 0.34]
+    AlertDialog.Overlay +14 tied: [0.15, 0.36]
+    InputAddon: [0.14, 0.40]
+    Badge +1 tied: [0.11, 0.32]
+    Slot: [0.09, 0.38]
     MenuArrow +2 tied: [0.08, 0.18]
     DatePickerContent +2 tied: [0.08, 0.10]
 ```
@@ -212,6 +212,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/dialog/DialogContent.tsx`
 - Read on 2026-12-02
-- Fingerprint `17c1906327ce`
+- Fingerprint `19aec0045f0a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

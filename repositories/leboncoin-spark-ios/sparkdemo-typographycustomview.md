@@ -38,9 +38,9 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/gauge/SegmentedGaugeExamples.kt:PriceLevelExample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/gauge/SegmentedGaugeExamples.kt:CustomColorsExample
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 718599f39b84
+fingerprint: 9dd396f337a5
 ---
 
 # TypographyCustomView
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -151,12 +151,12 @@ quadrantChart
     TypographyCustomView: [0.93, 0.50] radius: 8, color: #1a7f37
     ColorItemView: [0.82, 0.50]
     SizesExample: [0.23, 0.10]
-    Page · repo/ssr-testing: [0.20, 0.15]
+    Page · repo/ssr-testing: [0.20, 0.10]
     PriceLevelExample: [0.15, 0.10]
     CustomColorsExample +1 tied: [0.11, 0.10]
     CardContent · spark-catalog +1 tied: [0.10, 0.34]
     ProgressTrackerIndicatorView: [0.09, 0.33]
-    ShakePresetsExample: [0.08, 0.22]
+    ShakePresetsExample: [0.08, 0.23]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -210,6 +210,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Other/Theme/Typography/TypographyCustomView.swift`
 - Read on 2026-12-02
-- Fingerprint `718599f39b84`
+- Fingerprint `9dd396f337a5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

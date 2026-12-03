@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 57.66
+score: 54.06
 dimensions:
   accessibility: null
   api-design: 1
   code-quality: 1
   composition: 0.75
-  dependencies: 0.8639
+  dependencies: 0.432
   documentation: 0
   i18n: 0.5334
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 13
+findings: 14
 failing:
   - changelog
   - component-description
@@ -30,6 +30,7 @@ failing:
   - empty-state-handling
   - error-containment
   - few-runtime-dependencies
+  - no-known-vulnerabilities
   - pluralization
   - small-dependency-tree
   - state-coverage
@@ -43,14 +44,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/combobox-open-on-focus.vue:ComboboxOpenOnFocus
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/combobox-with-pure-tailwind.vue:ComboboxWithPureTailwind
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e0c41a28e8a1
+fingerprint: bc1fbc97b58b
 ---
 
 # Listbox
 
-[← all components](../../README.md) · 57.7 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 54.1 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +61,7 @@ fingerprint: e0c41a28e8a1
 radar-beta
   title Listbox
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Listbox"]{1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.864, 0.533, 0.000, 0.750, 1.000}
+  curve c["Listbox"]{1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.432, 0.533, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 86% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 53% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -95,6 +96,7 @@ radar-beta
 | Empty state | Resilience & Error Handling | 0% | The component shows something meaningful when it has no data. | Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 10 runtime dependencies against a threshold of 3. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: postcss 8.5.3 (high, GHSA-6g55-p6wh-862q, fixed in 8.5.12); postcss 8.5.3 (high, GHSA-r28c-9q8g-f849, fixed in 8.5.18); postcss 8.5.3 (moderate, GHSA-fxqj-rqcc-2cmp, fixed in 8.5.23); and 1 more. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -159,14 +161,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Listbox: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuWithTransition: [0.82, 0.54]
-    Menu: [0.82, 0.54]
-    ComboboxCountries +2 tied: [0.59, 0.35]
-    VirtualExample: [0.27, 0.14]
+    MenuWithTransition: [0.82, 0.53]
+    Menu: [0.82, 0.53]
+    ComboboxCountries +2 tied: [0.59, 0.36]
+    VirtualExample: [0.27, 0.15]
     Home · playground-react: [0.15, 0.10]
     Home · playground-react: [0.15, 0.17]
     ExampleMenu: [0.15, 0.10]
-    MultipleElements · playground-vue: [0.08, 0.60]
+    MultipleElements · playground-vue: [0.08, 0.62]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -220,6 +222,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/vue/src/components/listbox/listbox.vue`
 - Read on 2026-12-02
-- Fingerprint `e0c41a28e8a1`
+- Fingerprint `bc1fbc97b58b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

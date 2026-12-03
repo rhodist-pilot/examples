@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 51.5
+score: 54.61
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Checkbox.tsx:A11yCheckbox
   - leboncoin/spark-web#e2e/a11y/pages/FormField.tsx:A11yFormField
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 765bea94b62c
+fingerprint: 601ff0e231a8
 ---
 
 # A11yFileUpload
 
-[← all components](../../README.md) · 51.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 54.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 765bea94b62c
 radar-beta
   title A11yFileUpload
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["A11yFileUpload"]{1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yFileUpload"]{1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -131,10 +131,10 @@ section
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [FileUpload](spark-ui-components-fileupload.md) | `@spark-ui/components/file-upload` | 75.5 |
-| [FileUpload.Context](spark-ui-components-fileupload-context.md) | `@spark-ui/components/file-upload` | 81.6 |
-| [FileUpload.Dropzone](spark-ui-components-fileupload-dropzone.md) | `@spark-ui/components/file-upload` | 76.9 |
-| [FileUpload.Trigger](spark-ui-components-fileupload-trigger.md) | `@spark-ui/components/file-upload` | 80.8 |
+| [FileUpload](spark-ui-components-fileupload.md) | `@spark-ui/components/file-upload` | 76.6 |
+| [FileUpload.Context](spark-ui-components-fileupload-context.md) | `@spark-ui/components/file-upload` | 83.0 |
+| [FileUpload.Dropzone](spark-ui-components-fileupload-dropzone.md) | `@spark-ui/components/file-upload` | 78.0 |
+| [FileUpload.Trigger](spark-ui-components-fileupload-trigger.md) | `@spark-ui/components/file-upload` | 82.0 |
 
 ## How it compares
 
@@ -210,6 +210,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/FileUpload.tsx`
 - Read on 2026-12-02
-- Fingerprint `765bea94b62c`
+- Fingerprint `601ff0e231a8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

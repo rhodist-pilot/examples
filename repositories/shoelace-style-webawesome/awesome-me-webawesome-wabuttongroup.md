@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 79.4
+score: 75.19
 dimensions:
   accessibility: null
   api-design: 0.8
   code-quality: 0.9167
   composition: 1
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: null
   performance: 0.1667
@@ -21,13 +21,14 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 12
 failing:
   - changelog
   - component-description
   - edge-case-coverage
   - few-runtime-dependencies
   - import-hygiene
+  - no-known-vulnerabilities
   - state-coverage
   - tree-shakability
   - typed-inputs
@@ -41,14 +42,14 @@ similar:
   - tusen-ai/naive-ui#src/input/src/InputGroupLabel.tsx:InputGroupLabel
   - tusen-ai/naive-ui#src/typography/src/a.tsx:A
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 713631f1d8a5
+fingerprint: 7459f2c8a419
 ---
 
 # WaButtonGroup
 
-[← all components](../../README.md) · 79.4 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 75.2 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -58,7 +59,7 @@ fingerprint: 713631f1d8a5
 radar-beta
   title WaButtonGroup
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["WaButtonGroup"]{1.000, 0.800, 0.286, 0.740, 0.167, 0.917, 1.000, 1.000, 1.000, 1.000, 1.000}
+  curve c["WaButtonGroup"]{1.000, 0.800, 0.286, 0.740, 0.167, 0.917, 0.500, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -89,6 +90,7 @@ radar-beta
 | Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -125,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaButtonGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaSkeleton: [0.82, 0.44]
-    NzDropdownMenu: [0.74, 0.43]
-    NzListItemMetaDescription: [0.73, 0.43]
-    InputGroupLabel: [0.57, 0.19]
-    A +3 tied: [0.40, 0.32]
+    WaSkeleton: [0.82, 0.43]
+    NzDropdownMenu: [0.74, 0.50]
+    NzListItemMetaDescription: [0.73, 0.50]
+    InputGroupLabel: [0.57, 0.21]
+    A +3 tied: [0.40, 0.37]
     Steps: [0.33, 0.10]
-    ScrollingList.Controls: [0.18, 0.55]
-    LayoutFooter: [0.08, 0.32]
+    ScrollingList.Controls: [0.18, 0.68]
+    LayoutFooter: [0.08, 0.36]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -189,6 +191,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/button-group/button-group.ts`
 - Read on 2026-12-02
-- Fingerprint `713631f1d8a5`
+- Fingerprint `7459f2c8a419`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

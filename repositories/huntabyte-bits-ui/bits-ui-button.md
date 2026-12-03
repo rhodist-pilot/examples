@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/accordion/AccordionItemContent.tsx:Accordion.ItemContent
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogAction.tsx:AlertDialog.Action
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2045c98b07da
+fingerprint: 49ac32552a79
 ---
 
 # Button
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -133,13 +133,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Button: [0.93, 0.50] radius: 8, color: #1a7f37
-    Stepper.DecrementButton +1 tied: [0.82, 0.81]
+    Stepper.DecrementButton +1 tied: [0.82, 0.82]
     Accordion.Item +12 tied: [0.69, 0.85]
-    Hidden: [0.61, 0.66]
-    Slider.Control +2 tied: [0.37, 0.67]
+    Hidden: [0.61, 0.65]
+    Slider.Control +2 tied: [0.37, 0.68]
     Menu.CheckboxItem +1 tied: [0.30, 0.90]
-    NzAvatarGroup +10 tied: [0.26, 0.77]
-    NzFormItem: [0.23, 0.64]
+    NzAvatarGroup +10 tied: [0.26, 0.75]
+    NzFormItem: [0.23, 0.63]
     LoadingBarProvider: [0.08, 0.50]
 ```
 
@@ -173,6 +173,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/bits-ui/src/lib/bits/button/components/button.svelte`
 - Read on 2026-12-02
-- Fingerprint `2045c98b07da`
+- Fingerprint `49ac32552a79`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

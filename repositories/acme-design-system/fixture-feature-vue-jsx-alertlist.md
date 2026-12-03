@@ -36,9 +36,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/blockquote.svelte:Blockquote
   - huntabyte/bits-ui#docs/src/lib/components/markdown/code.svelte:Code
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b44b65a510b9
+fingerprint: dfed14718eb9
 ---
 
 # AlertList
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-vue-jsx/src/Alert/Alert.tsx`
 - Read on 2026-12-02
-- Fingerprint `b44b65a510b9`
+- Fingerprint `dfed14718eb9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

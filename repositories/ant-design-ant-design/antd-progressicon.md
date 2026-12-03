@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/multi-select.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/listbox/multi-select.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6f86c0439137
+fingerprint: d26bddf475bc
 ---
 
 # ProgressIcon
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -135,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ProgressIcon: [0.93, 0.50] radius: 8, color: #1a7f37
-    RawPurePanel: [0.82, 0.39]
+    RawPurePanel: [0.82, 0.40]
     Home · playground-react: [0.21, 0.13]
     Shell: [0.16, 0.13]
     Home · playground-react +2 tied: [0.12, 0.14]
-    Progress: [0.12, 0.35]
-    PurePanel: [0.11, 0.42]
+    Progress: [0.12, 0.36]
+    PurePanel: [0.11, 0.43]
     Home · playground-react: [0.09, 0.10]
-    OpenInStackblitz: [0.08, 0.31]
+    OpenInStackblitz: [0.08, 0.33]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/steps/ProgressIcon.tsx`
 - Read on 2026-12-02
-- Fingerprint `6f86c0439137`
+- Fingerprint `d26bddf475bc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

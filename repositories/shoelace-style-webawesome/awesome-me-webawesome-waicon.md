@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 75.2
+score: 71.44
 dimensions:
   accessibility: 0.6667
   api-design: 0.9111
   code-quality: 0.9042
   composition: 0.375
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 16
 failing:
   - changelog
   - component-description
@@ -31,6 +31,7 @@ failing:
   - import-hygiene
   - loading-state-handling
   - no-direct-markup
+  - no-known-vulnerabilities
   - semantic-elements
   - ssr-compatibility
   - state-coverage
@@ -45,14 +46,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/format-number/format-number.ts:WaFormatNumber
   - shoelace-style/webawesome#packages/webawesome/src/components/format-date/format-date.ts:WaFormatDate
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: cbd21c41340b
+fingerprint: e5061f912a40
 ---
 
 # WaIcon
 
-[← all components](../../README.md) · 75.2 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 71.4 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -62,7 +63,7 @@ fingerprint: cbd21c41340b
 radar-beta
   title WaIcon
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["WaIcon"]{0.667, 1.000, 0.911, 0.286, 0.740, 0.167, 0.904, 1.000, 0.750, 0.375, 1.000, 0.870}
+  curve c["WaIcon"]{0.667, 1.000, 0.911, 0.286, 0.740, 0.167, 0.904, 0.500, 0.750, 0.375, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -77,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -96,6 +97,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Markup written around the framework | Security | 0% | The component writes content through its framework, never straight into the render tree. | Write content through the framework rather than around it. Markup assigned straight into the render tree — an innerHTML write, a web view handed an HTML string — bypasses the framework's own injection safeguards. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -143,13 +145,13 @@ quadrantChart
     y-axis Low quality --> High quality
     WaIcon: [0.93, 0.50] radius: 8, color: #1a7f37
     WaQrCode: [0.82, 0.54]
-    WaAvatar: [0.41, 0.55]
-    WaInclude: [0.40, 0.43]
-    WaFormatNumber: [0.39, 0.57]
-    WaFormatDate: [0.26, 0.52]
+    WaAvatar: [0.41, 0.53]
+    WaInclude: [0.40, 0.44]
+    WaFormatNumber: [0.39, 0.55]
+    WaFormatDate: [0.26, 0.51]
     RatingDisplayView: [0.15, 0.90]
     WaNumberTicker: [0.11, 0.48]
-    Layout.Content +2 tied: [0.08, 0.63]
+    Layout.Content +2 tied: [0.08, 0.68]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -206,6 +208,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/icon/icon.ts`
 - Read on 2026-12-02
-- Fingerprint `cbd21c41340b`
+- Fingerprint `e5061f912a40`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

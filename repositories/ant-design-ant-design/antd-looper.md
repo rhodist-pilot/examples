@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-web#documentation/helpers/TokenPreview/index.tsx:TextColorPreview
   - huntabyte/bits-ui#docs/src/lib/components/demos/calendar-demo-presets.svelte:CalendarDemoPresets
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b4539e3df56b
+fingerprint: 65eb5fdc635c
 ---
 
 # Looper
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 17%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -154,14 +154,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Looper: [0.93, 0.50] radius: 8, color: #1a7f37
-    Loader: [0.82, 0.40]
-    OutlineColorPreview: [0.75, 0.12]
-    Combobox.SelectedItems: [0.57, 0.59]
+    Loader: [0.82, 0.38]
+    OutlineColorPreview: [0.75, 0.13]
+    Combobox.SelectedItems: [0.57, 0.65]
     TextColorPreview: [0.54, 0.10]
-    CalendarDemoPresets: [0.48, 0.28]
-    LogLoader: [0.23, 0.38]
-    CustomPortalContainer: [0.09, 0.36]
-    ConfirmContent: [0.08, 0.82]
+    CalendarDemoPresets: [0.48, 0.23]
+    LogLoader: [0.23, 0.35]
+    CustomPortalContainer: [0.09, 0.20]
+    ConfirmContent: [0.08, 0.89]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -217,6 +217,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/spin/Indicator/Looper.tsx`
 - Read on 2026-12-02
-- Fingerprint `b4539e3df56b`
+- Fingerprint `65eb5fdc635c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -38,9 +38,9 @@ similar:
   - leboncoin/spark-ios#Modules/Common/Sources/Core/Scaled/Stack/SwiftUI/SparkLazyVStack.swift:SparkLazyVStack
   - leboncoin/spark-ios#Modules/Common/Sources/Core/Scaled/Stack/SwiftUI/SparkVStack.swift:SparkVStack
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a136e1f301c5
+fingerprint: 9d5d2faee7af
 ---
 
 # TextFieldView
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -128,13 +128,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TextFieldView: [0.93, 0.50] radius: 8, color: #1a7f37
-    Combobox.Empty: [0.82, 0.64]
+    Combobox.Empty: [0.82, 0.67]
     SparkHStack +3 tied: [0.66, 0.50]
     SparkTabItem: [0.65, 0.84]
     SparkSegmentedControlItem: [0.40, 0.84]
-    Drawer.Body: [0.31, 0.60]
+    Drawer.Body: [0.31, 0.64]
     SparkFileUploadButton: [0.28, 0.78]
-    AlertDialog.Body +1 tied: [0.23, 0.65]
+    AlertDialog.Body +1 tied: [0.23, 0.69]
     TextFieldCommonConfigurationView: [0.08, 0.90]
 ```
 
@@ -188,6 +188,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/TextInput/Sources/Core/TextField/View/SwiftUI/Deprecated/TextFieldView.swift`
 - Read on 2026-12-02
-- Fingerprint `a136e1f301c5`
+- Fingerprint `9d5d2faee7af`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

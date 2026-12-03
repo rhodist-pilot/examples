@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/drawer/Drawer.tsx:Drawer
   - leboncoin/spark-web#packages/components/src/dialog/Dialog.tsx:Dialog
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c39b6d63c12a
+fingerprint: 538ccbf1af0e
 ---
 
 # Listbox
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 80% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -135,10 +135,10 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Listbox](playground-vue-listbox.md) | 57.7 |
-| [MultipleElements](playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) | 58.8 |
-| [MultiSelect](playground-vue-playgrounds-vue-src-components-listbox-multi-select-multiselect.md) | 59.6 |
-| [Form](playground-vue-form.md) | 60.0 |
+| [Listbox](playground-vue-listbox.md) | 54.1 |
+| [MultipleElements](playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) | 55.7 |
+| [MultiSelect](playground-vue-playgrounds-vue-src-components-listbox-multi-select-multiselect.md) | 56.5 |
+| [Form](playground-vue-form.md) | 56.9 |
 
 ## How it compares
 
@@ -151,8 +151,8 @@ quadrantChart
     Combobox: [0.82, 0.23]
     RadioGroup: [0.51, 0.64]
     Dialog · headlessui/vue: [0.21, 0.20]
-    Drawer: [0.13, 0.46]
-    Dialog · spark-ui/components: [0.11, 0.31]
+    Drawer: [0.13, 0.56]
+    Dialog · spark-ui/components: [0.11, 0.41]
     TabGroup: [0.09, 0.63]
     PopoverPanel: [0.08, 0.54]
     DialogBackdrop: [0.08, 0.90]
@@ -210,6 +210,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-vue/src/components/listbox/listbox.ts`
 - Read on 2026-12-02
-- Fingerprint `c39b6d63c12a`
+- Fingerprint `538ccbf1af0e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

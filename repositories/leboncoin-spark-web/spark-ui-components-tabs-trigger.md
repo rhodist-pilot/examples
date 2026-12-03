@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.46
+score: 82.72
 dimensions:
   accessibility: null
   api-design: 0.9524
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7625
   i18n: 0.5
   performance: 0.1667
@@ -39,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/input/InputTrailingAddon.tsx:InputGroup.TrailingAddon
   - leboncoin/spark-web#packages/components/src/accordion/AccordionItemTrigger.tsx:Accordion.ItemTrigger
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 986c3c00c422
+fingerprint: ecaf410ac4e0
 ---
 
 # Tabs.Trigger
 
-[← all components](../../README.md) · 81.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 82.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: 986c3c00c422
 radar-beta
   title Tabs.Trigger
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Tabs.Trigger"]{1.000, 0.952, 0.762, 0.780, 0.167, 0.917, 0.635, 0.500, 0.750, 1.000, 1.000, 1.000}
+  curve c["Tabs.Trigger"]{1.000, 0.952, 0.762, 0.780, 0.167, 0.917, 0.792, 0.500, 0.750, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -133,11 +133,11 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yTabs](spark-a11ytabs.md) | 51.5 |
 | [CardAir](../huntabyte-bits-ui/docs-cardair.md) | 52.0 |
+| [A11yTabs](spark-a11ytabs.md) | 54.6 |
 | [TabsDemo](../huntabyte-bits-ui/docs-tabsdemo.md) | 57.5 |
+| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-tabs-page-page.md) | 58.3 |
 | [CardToggle](../huntabyte-bits-ui/docs-cardtoggle.md) | 58.5 |
-| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-tabs-page-page.md) | 62.3 |
 | [DemoCodeTabs](../huntabyte-bits-ui/docs-democodetabs.md) | 66.5 |
 | [TabsNestedTest](../sveltejs-kit/tests-tabsnestedtest.md) | 69.0 |
 | [TabsTest](../sveltejs-kit/tests-tabstest.md) | 70.3 |
@@ -157,7 +157,7 @@ quadrantChart
     Drawer.Body: [0.41, 0.14]
     AlertDialog.Body +1 tied: [0.37, 0.24]
     Combobox.Label +1 tied: [0.28, 0.19]
-    FileUpload.PreviewImage: [0.08, 0.34]
+    FileUpload.PreviewImage: [0.08, 0.33]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/tabs/TabsTrigger.tsx`
 - Read on 2026-12-02
-- Fingerprint `986c3c00c422`
+- Fingerprint `ecaf410ac4e0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

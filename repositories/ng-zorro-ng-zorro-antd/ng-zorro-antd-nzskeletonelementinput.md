@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/codebox/highlight.component.ts:NzHighlight
   - tusen-ai/naive-ui#src/typography/src/p.tsx:P
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2f238b34562a
+fingerprint: bc7135ecb7f5
 ---
 
 # NzSkeletonElementInput
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -178,6 +178,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/skeleton/skeleton-element.component.ts`
 - Read on 2026-12-02
-- Fingerprint `2f238b34562a`
+- Fingerprint `bc7135ecb7f5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

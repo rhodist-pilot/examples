@@ -32,9 +32,9 @@ similar:
   - acme/design-system#calibration-webcomponents/src/Button/Button.ts:Button
   - acme/design-system#calibration-svelte/src/Button/Button.svelte:Button
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 89fcb535b75f
+fingerprint: 292da0f4a8f0
 ---
 
 # Button
@@ -176,6 +176,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `calibration-svelte4/src/Button/Button.svelte`
 - Read on 2026-12-02
-- Fingerprint `89fcb535b75f`
+- Fingerprint `292da0f4a8f0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

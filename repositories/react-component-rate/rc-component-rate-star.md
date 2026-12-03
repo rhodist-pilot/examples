@@ -5,12 +5,12 @@ repository: react-component/rate
 origin: installed
 owner: null
 ownerSource: null
-version: 1.0.1
-score: 61.26
+version: 1.0.2
+score: 61.95
 dimensions:
   accessibility: 0.8636
   api-design: 0.4833
-  code-quality: 0.7875
+  code-quality: 0.8708
   composition: 0.3
   dependencies: 1
   documentation: 0.2143
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 16
+findings: 15
 failing:
   - changelog
   - component-description
@@ -29,7 +29,6 @@ failing:
   - controlled-uncontrolled-support
   - edge-case-coverage
   - form-integration
-  - import-hygiene
   - input-documentation
   - required-input-defaults
   - semantic-elements
@@ -46,14 +45,14 @@ similar:
   - ant-design/x#es/thought-chain/Item.js:ThoughtChain.Item
   - react-component/qrcode#es/QRCodeCanvas.js:QRCodeCanvas
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 62700d2a8f2b
+fingerprint: cb84fea4adaf
 ---
 
 # Star
 
-[← all components](../../README.md) · 61.3 · react · react-component/rate
+[← all components](../../README.md) · 62.0 · react · react-component/rate
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +62,7 @@ fingerprint: 62700d2a8f2b
 radar-beta
   title Star
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Star"]{0.864, 1.000, 0.483, 0.214, 0.000, 0.667, 0.787, 1.000, 1.000, 0.273, 0.300, 1.000}
+  curve c["Star"]{0.864, 1.000, 0.483, 0.214, 0.000, 0.667, 0.871, 1.000, 1.000, 0.273, 0.300, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,8 +76,8 @@ radar-beta
 | Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
-| Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 87% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 27%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -105,7 +104,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Missing required inputs | Resilience & Error Handling | 27% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'prefixCls', 'character', 'index', 'count', 'value', 'allowHalf', 'onHover', 'onClick', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Complexity | Code Quality | 55% | No function in the component is too complex to follow. | The most complex function scores 19 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 
 ## Could not be checked
@@ -115,6 +113,7 @@ The audit could not do everything these checks need, so they are left out of the
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -140,12 +139,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Star: [0.93, 0.50] radius: 8, color: #1a7f37
-    Icon · ant-design/icons +1 tied: [0.82, 0.52]
-    RawOptionList: [0.65, 0.59]
-    ThoughtChain.Item: [0.39, 0.26]
-    QRCodeCanvas: [0.23, 0.69]
-    QRCodeSVG: [0.22, 0.70]
-    Filler: [0.19, 0.47]
+    Icon · ant-design/icons +1 tied: [0.82, 0.48]
+    RawOptionList: [0.65, 0.56]
+    ThoughtChain.Item: [0.39, 0.20]
+    QRCodeCanvas: [0.23, 0.67]
+    QRCodeSVG: [0.22, 0.68]
+    Filler: [0.19, 0.43]
     ConfiguredRadioButton: [0.10, 0.90]
     ListItem: [0.08, 0.82]
 ```
@@ -203,6 +202,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `es/Star.js`
 - Read on 2026-12-02
-- Fingerprint `62700d2a8f2b`
+- Fingerprint `cb84fea4adaf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

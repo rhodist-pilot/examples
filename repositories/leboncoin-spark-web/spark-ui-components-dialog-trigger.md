@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.09
+score: 80.35
 dimensions:
   accessibility: null
   api-design: 0.9167
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.6875
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogCancel.tsx:AlertDialog.Cancel
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogTrigger.tsx:AlertDialog.Trigger
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7edf47715b26
+fingerprint: 8851f877e889
 ---
 
 # Dialog.Trigger
 
-[← all components](../../README.md) · 79.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 7edf47715b26
 radar-beta
   title Dialog.Trigger
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Dialog.Trigger"]{1.000, 0.917, 0.688, 0.700, 0.167, 0.917, 0.635, 1.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["Dialog.Trigger"]{1.000, 0.917, 0.688, 0.700, 0.167, 0.917, 0.792, 1.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -126,16 +126,16 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yDialog](spark-a11ydialog.md) | 52.9 |
+| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-dialog-page-page.md) | 53.0 |
 | [DialogDemoCustom](../huntabyte-bits-ui/docs-dialogdemocustom.md) | 54.2 |
-| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-dialog-page-page.md) | 57.5 |
+| [A11yDialog](spark-a11ydialog.md) | 55.6 |
 | [CommandDemoDialog](../huntabyte-bits-ui/docs-commanddemodialog.md) | 57.5 |
 | [DialogDemoNested](../huntabyte-bits-ui/docs-dialogdemonested.md) | 57.5 |
 | [DialogDemo](../huntabyte-bits-ui/docs-dialogdemo.md) | 58.7 |
 | [Search](../huntabyte-bits-ui/docs-docs-src-lib-components-search-search.md) | 60.3 |
-| [DialogForm](spark-dialogform.md) | 60.8 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
-| [DropdownWithinDialog](spark-dropdownwithindialog.md) | 61.2 |
+| [DialogForm](spark-dialogform.md) | 63.5 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.8 |
+| [DropdownWithinDialog](spark-dropdownwithindialog.md) | 63.9 |
 | [DialogAlertDialogNestedTest](../sveltejs-kit/tests-dialogalertdialognestedtest.md) | 70.2 |
 | [DialogIntegrationTest](../sveltejs-kit/tests-dialogintegrationtest.md) | 70.2 |
 | [DialogNestedTest](../sveltejs-kit/tests-dialognestedtest.md) | 70.2 |
@@ -210,6 +210,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/dialog/DialogTrigger.tsx`
 - Read on 2026-12-02
-- Fingerprint `7edf47715b26`
+- Fingerprint `8851f877e889`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -35,9 +35,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Indeterminate/View/UIKit/SparkUIProgressBarIndeterminate.swift:SparkUIProgressBarIndeterminate
   - NG-ZORRO/ng-zorro-antd#components/image/image-group.component.ts:NzImageGroup
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bbb2de9105e5
+fingerprint: d9b85341ce8c
 ---
 
 # TabList
@@ -163,6 +163,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-vue-compound/src/Tabs/Tabs.ts`
 - Read on 2026-12-02
-- Fingerprint `bbb2de9105e5`
+- Fingerprint `d9b85341ce8c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

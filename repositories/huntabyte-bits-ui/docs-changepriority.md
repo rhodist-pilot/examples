@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/icons/copy.svelte:Copy
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/vercel/icons/plus.svelte:Plus
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 50a42bb29e90
+fingerprint: 1d3eeb1e5acd
 ---
 
 # ChangePriority
@@ -167,6 +167,6 @@ quadrantChart
 
 - Source: `docs/src/lib/components/examples/command/linear/icons/change-priority.svelte`
 - Read on 2026-12-02
-- Fingerprint `50a42bb29e90`
+- Fingerprint `1d3eeb1e5acd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -164,10 +164,10 @@ quadrantChart
     CheckboxStates: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioButtonContentSideExample: [0.82, 0.36]
     SliderSample: [0.72, 0.30]
-    Page: [0.57, 0.15]
-    Home · playground-react: [0.27, 0.21]
-    App: [0.24, 0.19]
-    DropdownWithinDialog: [0.12, 0.38]
+    Page: [0.57, 0.10]
+    Home · playground-react: [0.27, 0.18]
+    App: [0.24, 0.15]
+    DropdownWithinDialog: [0.12, 0.41]
     FiveSegmentTypesExample: [0.11, 0.10]
     SizesExample: [0.08, 0.10]
 ```

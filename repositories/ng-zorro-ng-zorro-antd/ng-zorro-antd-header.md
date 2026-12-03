@@ -49,9 +49,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Drawer.tsx:A11yDrawer
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/components-overview/components-overview.component.ts:ComponentsOverview
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 301294e167ca
+fingerprint: a138b1c307e2
 ---
 
 # Header
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 3 | 37%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -171,13 +171,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Header: [0.93, 0.50] radius: 8, color: #1a7f37
-    A11yCard: [0.82, 0.46]
+    A11yCard: [0.82, 0.53]
     Navigation: [0.60, 0.90]
     ComponentMeta: [0.40, 0.37]
-    A11yDrawer: [0.23, 0.34]
+    A11yDrawer: [0.23, 0.42]
     ComponentsOverview: [0.17, 0.32]
-    A11yVisuallyHidden: [0.16, 0.46]
-    A11yPopover: [0.13, 0.34]
+    A11yVisuallyHidden: [0.16, 0.53]
+    A11yPopover: [0.13, 0.42]
     PromoBanner: [0.08, 0.48]
 ```
 
@@ -237,6 +237,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `scripts/site/doc/app/header/header.component.ts`
 - Read on 2026-12-02
-- Fingerprint `301294e167ca`
+- Fingerprint `a138b1c307e2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

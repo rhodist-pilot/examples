@@ -37,9 +37,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxClearButton.tsx:Combobox.ClearButton
   - leboncoin/spark-web#packages/components/src/carousel/CarouselPageIndicator.tsx:Carousel.PageIndicator
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 44bce5c48c25
+fingerprint: 25d8019e532a
 ---
 
 # CheckboxView
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 62% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -124,10 +124,10 @@ quadrantChart
     y-axis Low quality --> High quality
     CheckboxView: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkTextLink: [0.82, 0.70]
-    InputGroup.ClearButton: [0.29, 0.38]
+    InputGroup.ClearButton: [0.29, 0.46]
     ProgressBarView: [0.28, 0.82]
-    Combobox.ClearButton: [0.24, 0.14]
-    Carousel.PageIndicator: [0.14, 0.45]
+    Combobox.ClearButton: [0.24, 0.22]
+    Carousel.PageIndicator: [0.14, 0.52]
     Avatar: [0.10, 0.10]
     SparkChip: [0.10, 0.28]
     SparkRadioButton: [0.08, 0.41]
@@ -186,6 +186,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Checkbox/Sources/Core/View/SwiftUI/CheckboxView.swift`
 - Read on 2026-12-02
-- Fingerprint `44bce5c48c25`
+- Fingerprint `25d8019e532a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

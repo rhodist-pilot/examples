@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.23
+score: 76.49
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownGroup.tsx:Dropdown.Group
   - leboncoin/spark-web#packages/components/src/select/SelectGroup.tsx:Select.Group
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e427c1ed0441
+fingerprint: 54610341de62
 ---
 
 # Combobox.Item
 
-[← all components](../../README.md) · 75.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: e427c1ed0441
 radar-beta
   title Combobox.Item
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Combobox.Item"]{1.000, 0.833, 0.563, 0.740, 0.167, 0.917, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Combobox.Item"]{1.000, 0.833, 0.563, 0.740, 0.167, 0.917, 0.792, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -126,7 +126,7 @@ ComboboxItemProvider
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ComboboxItemProvider](spark-ui-components-comboboxitemprovider.md) | `./ComboboxItemContext` | 74.7 |
+| [ComboboxItemProvider](spark-ui-components-comboboxitemprovider.md) | `./ComboboxItemContext` | 76.0 |
 | ItemContent | — | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -140,8 +140,8 @@ Fixing this component improves these too. They do not affect this component's ow
 | [Combobox](../huntabyte-bits-ui/docs-combobox.md) | 52.8 |
 | [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md) | 54.1 |
 | [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) | 54.1 |
-| [A11yCombobox](spark-a11ycombobox.md) | 57.0 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
+| [A11yCombobox](spark-a11ycombobox.md) | 59.7 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.8 |
 | [ComboboxPageScrollTest](../sveltejs-kit/tests-comboboxpagescrolltest.md) | 66.0 |
 | [ComboboxMultiTest](../sveltejs-kit/tests-comboboxmultitest.md) | 68.0 |
 | [ComboboxTest](../sveltejs-kit/tests-comboboxtest.md) | 68.7 |
@@ -167,9 +167,9 @@ quadrantChart
     FileUpload.Trigger: [0.82, 0.90]
     Combobox.Group +2 tied: [0.81, 0.53]
     FormField.Label +1 tied: [0.45, 0.74]
-    Combobox.Disclosure: [0.32, 0.56]
+    Combobox.Disclosure: [0.32, 0.55]
     Select.Item: [0.12, 0.70]
-    Slider.Thumb: [0.09, 0.51]
+    Slider.Thumb: [0.09, 0.50]
     Drawer.Body: [0.08, 0.46]
     CircularMeter.Label: [0.08, 0.27]
 ```
@@ -219,6 +219,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/combobox/ComboboxItem.tsx`
 - Read on 2026-12-02
-- Fingerprint `e427c1ed0441`
+- Fingerprint `54610341de62`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

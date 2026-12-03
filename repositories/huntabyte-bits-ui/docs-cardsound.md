@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/gauge/SegmentedGaugeExamples.kt:SizesExample
   - huntabyte/bits-ui#docs/src/lib/components/demos/collapsible-hidden-until-found-demo.svelte:CollapsibleHiddenUntilFoundDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 34265095bd36
+fingerprint: 67f2232515b7
 ---
 
 # CardSound
@@ -146,7 +146,7 @@ quadrantChart
     y-axis Low quality --> High quality
     CardSound: [0.93, 0.50] radius: 8, color: #1a7f37
     MeterDemo: [0.82, 0.59]
-    Page: [0.63, 0.60]
+    Page: [0.63, 0.47]
     CardTimer: [0.35, 0.37]
     SizesExample: [0.21, 0.10]
     CollapsibleHiddenUntilFoundDemo: [0.20, 0.56]
@@ -207,6 +207,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/homepage/card-sound.svelte`
 - Read on 2026-12-02
-- Fingerprint `34265095bd36`
+- Fingerprint `67f2232515b7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

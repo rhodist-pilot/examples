@@ -39,9 +39,9 @@ similar:
   - acme/design-system#feature-vue-indirection/src/Chip/Chip.ts:Chip
   - acme/storefront#src/components/PromoBanner.vue:PromoBanner
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e829d7a465ff
+fingerprint: 30133a9e3d13
 ---
 
 # Toast
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-vue-imported-props/src/Toast/Toast.vue`
 - Read on 2026-12-02
-- Fingerprint `e829d7a465ff`
+- Fingerprint `30133a9e3d13`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

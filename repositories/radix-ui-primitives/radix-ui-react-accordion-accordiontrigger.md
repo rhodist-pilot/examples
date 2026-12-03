@@ -41,9 +41,9 @@ similar:
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuRadioGroup
   - radix-ui/primitives#packages/react/toolbar/src/toolbar.tsx:ToolbarToggleItem
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: fd13a9adaf32
+fingerprint: 7296469dd7e8
 ---
 
 # AccordionTrigger
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 82% |
 | Performance | 0.05 | 60% | 1 of 2 | 57%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -158,6 +158,6 @@ quadrantChart
 
 - Source: `packages/react/accordion/src/accordion.tsx`
 - Read on 2026-12-02
-- Fingerprint `fd13a9adaf32`
+- Fingerprint `7296469dd7e8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -148,7 +148,7 @@ quadrantChart
     TextFieldWithButton: [0.38, 0.44]
     TextFieldWithDropdown: [0.28, 0.42]
     Input · dumi: [0.09, 0.90]
-    Input · playground-react: [0.08, 0.53]
+    Input · playground-react: [0.08, 0.44]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

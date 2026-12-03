@@ -42,9 +42,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dropdown-menu/dropdown-menu-initially-open-test.svelte:DropdownMenuInitiallyOpenTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-transition.svelte:TooltipDemoTransition
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 12e2bbcfe2af
+fingerprint: 8450a5c73576
 ---
 
 # PopoverDemoTransition
@@ -119,10 +119,10 @@ Popover.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 77.2 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 70.5 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 74.6 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -198,6 +198,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/popover-demo-transition.svelte`
 - Read on 2026-12-02
-- Fingerprint `12e2bbcfe2af`
+- Fingerprint `8450a5c73576`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 60.77
+score: 63.45
 dimensions:
   accessibility: 0.75
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.1
   i18n: 0
   performance: 0.4286
@@ -44,14 +44,14 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/dialog/page.tsx:Page
   - rhodist-pilot/primitives#apps/ssr-testing/app/popover/page.tsx:Page
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e575d6f2a81c
+fingerprint: e609a1558c82
 ---
 
 # DrawerForm
 
-[← all components](../../README.md) · 60.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 63.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: e575d6f2a81c
 radar-beta
   title DrawerForm
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["DrawerForm"]{0.750, 1.000, 0.500, 0.100, 0.769, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["DrawerForm"]{0.750, 1.000, 0.500, 0.100, 0.769, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -146,13 +146,13 @@ Drawer
 | :--- | :--- | ---: |
 | Button | `@spark-ui/components/button` | _not audited_ |
 | Drawer | `@spark-ui/components/drawer` | _not audited_ |
-| [Drawer.CloseButton](spark-ui-components-drawer-closebutton.md) | `@spark-ui/components/drawer` | 79.4 |
-| [Drawer.Content](spark-ui-components-drawer-content.md) | `@spark-ui/components/drawer` | 75.5 |
-| [Drawer.Header](spark-ui-components-drawer-header.md) | `@spark-ui/components/drawer` | 75.5 |
-| [Drawer.Overlay](spark-ui-components-drawer-overlay.md) | `@spark-ui/components/drawer` | 72.6 |
-| [Drawer.Portal](spark-ui-components-drawer-portal.md) | `@spark-ui/components/drawer` | 65.5 |
-| [Drawer.Title](spark-ui-components-drawer-title.md) | `@spark-ui/components/drawer` | 72.6 |
-| [Drawer.Trigger](spark-ui-components-drawer-trigger.md) | `@spark-ui/components/drawer` | 79.1 |
+| [Drawer.CloseButton](spark-ui-components-drawer-closebutton.md) | `@spark-ui/components/drawer` | 80.6 |
+| [Drawer.Content](spark-ui-components-drawer-content.md) | `@spark-ui/components/drawer` | 76.7 |
+| [Drawer.Header](spark-ui-components-drawer-header.md) | `@spark-ui/components/drawer` | 76.7 |
+| [Drawer.Overlay](spark-ui-components-drawer-overlay.md) | `@spark-ui/components/drawer` | 73.9 |
+| [Drawer.Portal](spark-ui-components-drawer-portal.md) | `@spark-ui/components/drawer` | 66.8 |
+| [Drawer.Title](spark-ui-components-drawer-title.md) | `@spark-ui/components/drawer` | 73.9 |
+| [Drawer.Trigger](spark-ui-components-drawer-trigger.md) | `@spark-ui/components/drawer` | 80.3 |
 | SparkForm | — | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -233,6 +233,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/components/form/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `e575d6f2a81c`
+- Fingerprint `e609a1558c82`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

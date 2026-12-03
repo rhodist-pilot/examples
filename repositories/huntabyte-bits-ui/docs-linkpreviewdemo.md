@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/popover-demo-hover.svelte:PopoverDemoHover
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/data-attrs/data-attrs-value-content-mobile.svelte:DataAttrsValueContentMobile
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 5f59e6945272
+fingerprint: 2dc85570cd8b
 ---
 
 # LinkPreviewDemo
@@ -143,7 +143,7 @@ LinkPreview.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Avatar.Fallback | `bits-ui` | _not audited_ |
-| [Avatar.Image](../leboncoin-spark-web/spark-ui-components-avatar-image.md) | `bits-ui` | 79.0 |
+| [Avatar.Image](../leboncoin-spark-web/spark-ui-components-avatar-image.md) | `bits-ui` | 80.2 |
 | Avatar.Root | `bits-ui` | _not audited_ |
 | [CalendarBlank](../haruaki07-phosphor-svelte/c/phosphor-svelte-calendarblank.md) | `phosphor-svelte/lib/CalendarBlank` | 57.5 |
 | LinkPreview.Content | `bits-ui` | _not audited_ |
@@ -233,6 +233,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/link-preview-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `5f59e6945272`
+- Fingerprint `2dc85570cd8b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

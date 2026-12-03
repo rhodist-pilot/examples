@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 56.93
+score: 54.14
 dimensions:
   accessibility: 1
   api-design: 0.5
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7417
+  dependencies: 0.3708
   documentation: 0
   i18n: null
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 13
+findings: 14
 failing:
   - changelog
   - component-description
@@ -29,6 +29,7 @@ failing:
   - edge-case-coverage
   - few-runtime-dependencies
   - input-documentation
+  - no-known-vulnerabilities
   - required-input-defaults
   - small-dependency-tree
   - state-coverage
@@ -43,14 +44,14 @@ similar:
   - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerAccessibilityUIControl.swift:ProgressTrackerAccessibilityUIControl
   - tailwindlabs/headlessui#playgrounds/vue/src/components/Button.vue:Button
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a48580c3b3bf
+fingerprint: a40742a9e76b
 ---
 
 # Button
 
-[← all components](../../README.md) · 56.9 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 54.1 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +61,7 @@ fingerprint: a48580c3b3bf
 radar-beta
   title Button
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Button"]{1.000, 1.000, 0.500, 0.000, 0.000, 0.000, 1.000, 0.742, 0.000, 0.750, 1.000}
+  curve c["Button"]{1.000, 1.000, 0.500, 0.000, 0.000, 0.000, 1.000, 0.371, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -94,6 +95,7 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 15 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: className. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.2 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.2 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.2 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 40 more. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'className', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -126,13 +128,13 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [AppearExample](playground-react-appearexample.md) | 47.4 |
-| [DialogFocusIssue](playground-react-dialogfocusissue.md) | 47.4 |
-| [Home](playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) | 47.4 |
-| [App](playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) | 47.4 |
-| [App](playground-react-playgrounds-react-page-examples-dialog-sibling-dialogs-app.md) | 47.4 |
-| [Home](playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 49.3 |
-| [App](playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) | 54.3 |
+| [AppearExample](playground-react-appearexample.md) | 44.5 |
+| [DialogFocusIssue](playground-react-dialogfocusissue.md) | 44.5 |
+| [Home](playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) | 44.5 |
+| [App](playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) | 44.5 |
+| [App](playground-react-playgrounds-react-page-examples-dialog-sibling-dialogs-app.md) | 44.5 |
+| [Home](playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 46.4 |
+| [App](playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) | 51.4 |
 
 ## How it compares
 
@@ -142,12 +144,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Button · playground-react: [0.93, 0.50] radius: 8, color: #1a7f37
-    CopyCodeButton: [0.82, 0.59]
-    AddButton: [0.82, 0.58]
-    Button · docs: [0.57, 0.63]
-    ProgressTrackerAccessibilityUIControl: [0.49, 0.78]
-    Button · playground-vue: [0.44, 0.67]
-    DialogClose +1 tied: [0.30, 0.73]
+    CopyCodeButton: [0.82, 0.62]
+    AddButton: [0.82, 0.61]
+    Button · docs: [0.57, 0.66]
+    ProgressTrackerAccessibilityUIControl: [0.49, 0.79]
+    Button · playground-vue: [0.44, 0.65]
+    DialogClose +1 tied: [0.30, 0.74]
     NzModalClose: [0.18, 0.88]
     Toggle: [0.08, 0.90]
 ```
@@ -205,6 +207,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/react/components/button.tsx`
 - Read on 2026-12-02
-- Fingerprint `a48580c3b3bf`
+- Fingerprint `a40742a9e76b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

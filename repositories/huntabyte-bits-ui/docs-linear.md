@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/linear/icons/assign-to-me.svelte:AssignToMe
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/linear/icons/change-priority.svelte:ChangePriority
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: ae0532244f2b
+fingerprint: 5b512bced1e6
 ---
 
 # Linear
@@ -168,6 +168,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/examples/command/icons/linear.svelte`
 - Read on 2026-12-02
-- Fingerprint `ae0532244f2b`
+- Fingerprint `5b512bced1e6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

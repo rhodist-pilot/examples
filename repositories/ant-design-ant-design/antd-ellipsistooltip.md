@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/config-provider/SizeContext.tsx:SizeContextProvider
   - ant-design/ant-design#components/locale/index.tsx:LocaleProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8836badd78f0
+fingerprint: c03d4005c1c0
 ---
 
 # EllipsisTooltip
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -132,9 +132,9 @@ quadrantChart
     DirectionProvider +1 tied: [0.54, 0.60]
     SizeContextProvider: [0.48, 0.90]
     LocaleProvider: [0.40, 0.62]
-    ClearPressResponder +2 tied: [0.40, 0.80]
+    ClearPressResponder +2 tied: [0.40, 0.83]
     MotionWrapper: [0.29, 0.85]
-    IdProvider +2 tied: [0.10, 0.36]
+    IdProvider +2 tied: [0.10, 0.33]
     MainTreeProvider: [0.08, 0.75]
 ```
 
@@ -178,6 +178,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/typography/Base/EllipsisTooltip.tsx`
 - Read on 2026-12-02
-- Fingerprint `8836badd78f0`
+- Fingerprint `c03d4005c1c0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/tree/utils/iconUtil.tsx:SwitcherIconCom
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/popover/Tooltip.kt:TooltipBox
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: aee0714960a9
+fingerprint: 27aff71461ab
 ---
 
 # CollapsePanel
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 11%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -134,7 +134,7 @@ quadrantChart
     TooltipBox: [0.29, 0.68]
     FormItemInput: [0.27, 0.44]
     Button.Group: [0.21, 0.48]
-    LinkBox.Raised: [0.08, 0.47]
+    LinkBox.Raised: [0.08, 0.51]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/collapse/CollapsePanel.tsx`
 - Read on 2026-12-02
-- Fingerprint `aee0714960a9`
+- Fingerprint `27aff71461ab`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

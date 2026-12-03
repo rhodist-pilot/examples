@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.52
+score: 76.61
 dimensions:
   accessibility: 0.8125
   api-design: 0.7606
   code-quality: 0.6875
   composition: 0.8
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7708
   i18n: 0.5334
   performance: 0.1667
@@ -47,14 +47,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/segmented-control/SegmentedControl.tsx:SegmentedControl
   - leboncoin/spark-web#packages/components/src/segmented-gauge/SegmentedGauge.tsx:SegmentedGauge
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 43280110f322
+fingerprint: f1d2d7eea71a
 ---
 
 # FileUpload
 
-[← all components](../../README.md) · 75.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +64,7 @@ fingerprint: 43280110f322
 radar-beta
   title FileUpload
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["FileUpload"]{0.813, 1.000, 0.761, 0.771, 0.831, 0.167, 0.688, 0.635, 0.533, 0.426, 0.800, 1.000, 1.000}
+  curve c["FileUpload"]{0.813, 1.000, 0.761, 0.771, 0.831, 0.167, 0.688, 0.792, 0.533, 0.426, 0.800, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 69%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 53% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 43%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -139,7 +139,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yFileUpload](spark-a11yfileupload.md) | 51.5 |
+| [A11yFileUpload](spark-a11yfileupload.md) | 54.6 |
 
 ## How it compares
 
@@ -152,9 +152,9 @@ quadrantChart
     Slider: [0.82, 0.89]
     RadioGroup: [0.52, 0.90]
     InputOTP: [0.50, 0.60]
-    SegmentedControl: [0.32, 0.80]
-    SegmentedGauge: [0.30, 0.75]
-    Accordion: [0.29, 0.66]
+    SegmentedControl: [0.32, 0.79]
+    SegmentedGauge: [0.30, 0.76]
+    Accordion: [0.29, 0.67]
     CheckboxGroup: [0.13, 0.47]
     Progress: [0.08, 0.63]
 ```
@@ -215,6 +215,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/file-upload/FileUpload.tsx`
 - Read on 2026-12-02
-- Fingerprint `43280110f322`
+- Fingerprint `f1d2d7eea71a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

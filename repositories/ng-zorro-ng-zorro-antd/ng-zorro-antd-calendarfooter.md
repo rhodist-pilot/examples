@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/table/src/addon/filter.component.ts:NzTableFilter
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/fixed-widgets/fixed-widgets.component.ts:FixedWidgets
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c86a91b1f704
+fingerprint: e80bf71a831b
 ---
 
 # CalendarFooter
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 80% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -137,14 +137,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CalendarFooter: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzCronExpressionPreview: [0.82, 0.16]
-    NzPaginationItem: [0.50, 0.40]
-    NzPaginationSimple: [0.43, 0.27]
-    NzTableFilter: [0.43, 0.21]
-    FixedWidgets: [0.31, 0.29]
-    NzTabNavOperation: [0.23, 0.27]
+    NzCronExpressionPreview: [0.82, 0.22]
+    NzPaginationItem: [0.50, 0.42]
+    NzPaginationSimple: [0.43, 0.30]
+    NzTableFilter: [0.43, 0.26]
+    FixedWidgets: [0.31, 0.32]
+    NzTabNavOperation: [0.23, 0.30]
     FocusTrap: [0.18, 0.10]
-    NzModalFooter: [0.08, 0.44]
+    NzModalFooter: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -199,6 +199,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/date-picker/calendar-footer.component.ts`
 - Read on 2026-12-02
-- Fingerprint `c86a91b1f704`
+- Fingerprint `e80bf71a831b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

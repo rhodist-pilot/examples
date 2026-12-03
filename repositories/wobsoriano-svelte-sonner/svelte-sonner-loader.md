@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-ticks.svelte:SliderDemoTicks
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-rapid-test.svelte:ContextMenuRapidTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: ef0ee4c01997
+fingerprint: 36ac322fcd0d
 ---
 
 # Loader
@@ -133,14 +133,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Loader: [0.93, 0.50] radius: 8, color: #1a7f37
-    SliderDemoMultiple +3 tied: [0.82, 0.40]
-    ContextMenuRapidTest: [0.57, 0.64]
-    SliderDemoCustomSteps: [0.32, 0.40]
-    NzMessageContainer: [0.12, 0.67]
+    SliderDemoMultiple +3 tied: [0.82, 0.41]
+    ContextMenuRapidTest: [0.57, 0.63]
+    SliderDemoCustomSteps: [0.32, 0.41]
+    NzMessageContainer: [0.12, 0.65]
     InputOTP.Separator: [0.12, 0.90]
     SwitchDemo: [0.12, 0.48]
-    ToggleDemo: [0.09, 0.46]
-    CheckboxDemo +1 tied: [0.08, 0.46]
+    ToggleDemo: [0.09, 0.47]
+    CheckboxDemo +1 tied: [0.08, 0.47]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -193,6 +193,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `dist/Loader.svelte`
 - Read on 2026-12-02
-- Fingerprint `ef0ee4c01997`
+- Fingerprint `36ac322fcd0d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

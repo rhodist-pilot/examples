@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.86
+score: 80.19
 dimensions:
   accessibility: null
   api-design: 0.8
   code-quality: 1
   composition: 0.625
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - radix-ui/primitives#packages/react/direction/src/direction.tsx:DirectionProvider
   - radix-ui/primitives#packages/react/focus-scope/src/focus-scope.tsx:FocusScopeBranchProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f10853a5a67c
+fingerprint: 90d9e1b7a360
 ---
 
 # RadioGroupProvider
 
-[← all components](../../README.md) · 78.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: f10853a5a67c
 radar-beta
   title RadioGroupProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["RadioGroupProvider"]{1.000, 0.800, 0.563, 0.740, 0.167, 1.000, 0.635, 1.000, 0.625, 1.000, 1.000}
+  curve c["RadioGroupProvider"]{1.000, 0.800, 0.563, 0.740, 0.167, 1.000, 0.792, 1.000, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -125,7 +125,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [RadioGroup](spark-ui-components-radiogroup.md) | 81.2 |
+| [RadioGroup](spark-ui-components-radiogroup.md) | 82.3 |
 
 ## Measures the same as
 
@@ -144,14 +144,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RadioGroupProvider +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    MotionWrapper: [0.82, 0.44]
+    MotionWrapper: [0.82, 0.42]
     DirectionProvider +1 tied: [0.78, 0.26]
-    SizeContextProvider: [0.75, 0.47]
-    DisabledContextProvider: [0.73, 0.47]
+    SizeContextProvider: [0.75, 0.45]
+    DisabledContextProvider: [0.73, 0.45]
     LocaleProvider: [0.34, 0.28]
-    Combobox.LeadingIcon +7 tied: [0.16, 0.25]
+    Combobox.LeadingIcon +7 tied: [0.16, 0.27]
     IdProvider +2 tied: [0.11, 0.10]
-    MainTreeProvider: [0.08, 0.36]
+    MainTreeProvider: [0.08, 0.35]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/radio-group/RadioGroupProvider.tsx`
 - Read on 2026-12-02
-- Fingerprint `f10853a5a67c`
+- Fingerprint `90d9e1b7a360`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

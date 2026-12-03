@@ -49,9 +49,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/appear.tsx:AppearExample
   - sveltejs/kit#tests/src/tests/accordion/accordion-single-test-controlled.svelte:AccordionSingleTestControlled
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: edd1916d7658
+fingerprint: c8f1662d24dd
 ---
 
 # ScrollAreaTest
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -184,14 +184,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ScrollAreaTest: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxVirtualized: [0.82, 0.39]
-    Home · playground-react: [0.69, 0.21]
-    AccordionMultiTestControlled: [0.39, 0.76]
+    ComboboxVirtualized: [0.82, 0.33]
+    Home · playground-react: [0.69, 0.19]
+    AccordionMultiTestControlled: [0.39, 0.72]
     AppearExample: [0.18, 0.10]
-    AccordionSingleTestControlled: [0.17, 0.71]
+    AccordionSingleTestControlled: [0.17, 0.68]
     Home · playground-react: [0.12, 0.10]
     DocsPager: [0.12, 0.47]
-    ComboboxCountries +2 tied: [0.08, 0.27]
+    ComboboxCountries +2 tied: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -242,6 +242,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `tests/src/tests/scroll-area/scroll-area-test.svelte`
 - Read on 2026-12-02
-- Fingerprint `edd1916d7658`
+- Fingerprint `c8f1662d24dd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

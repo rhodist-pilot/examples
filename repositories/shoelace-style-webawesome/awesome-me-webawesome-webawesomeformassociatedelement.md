@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 78.31
+score: 74.09
 dimensions:
   accessibility: null
   api-design: 1
   code-quality: 0.865
   composition: 1
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.1905
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.82
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 13
 failing:
   - changelog
   - component-description
@@ -30,6 +30,7 @@ failing:
   - import-hygiene
   - input-documentation
   - loading-state-handling
+  - no-known-vulnerabilities
   - state-coverage
   - tree-shakability
   - usage-examples
@@ -42,14 +43,14 @@ similar:
   - vitejs/vite-plugin-vue#dist/index.mjs:Dist
   - vitejs/vite-plugin-vue#dist/index.mjs:Dist
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6dfcc2111295
+fingerprint: 50e3436e1733
 ---
 
 # WebAwesomeFormAssociatedElement
 
-[← all components](../../README.md) · 78.3 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 74.1 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -59,7 +60,7 @@ fingerprint: 6dfcc2111295
 radar-beta
   title WebAwesomeFormAssociatedElement
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["WebAwesomeFormAssociatedElement"]{1.000, 1.000, 0.191, 0.820, 0.167, 0.865, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["WebAwesomeFormAssociatedElement"]{1.000, 1.000, 0.191, 0.820, 0.167, 0.865, 0.500, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 82% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 87% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 2 · 1 could not be checked | 100% |
@@ -94,6 +95,7 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -127,14 +129,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WebAwesomeFormAssociatedElement: [0.93, 0.50] radius: 8, color: #1a7f37
-    LoadingBar: [0.82, 0.18]
-    ComponentAnatomy: [0.53, 0.20]
+    LoadingBar: [0.82, 0.20]
+    ComponentAnatomy: [0.53, 0.14]
     WebAwesomeElement: [0.41, 0.49]
     Dist · vitejs/plugin-vue +1 tied: [0.27, 0.10]
-    Highlight: [0.13, 0.30]
-    AcmeFormElement: [0.10, 0.48]
-    MenuMask: [0.09, 0.23]
-    SelectGroupHeader +1 tied: [0.08, 0.13]
+    Highlight: [0.13, 0.35]
+    AcmeFormElement: [0.10, 0.57]
+    MenuMask: [0.09, 0.26]
+    SelectGroupHeader +1 tied: [0.08, 0.14]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -183,6 +185,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/internal/webawesome-form-associated-element.ts`
 - Read on 2026-12-02
-- Fingerprint `6dfcc2111295`
+- Fingerprint `50e3436e1733`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

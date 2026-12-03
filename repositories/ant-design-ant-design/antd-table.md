@@ -37,9 +37,9 @@ similar:
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialog
   - ant-design/compatible#es/form/Form.js:Form
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: cedc5a9b33c6
+fingerprint: 25baae649604
 ---
 
 # Table
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -124,7 +124,7 @@ quadrantChart
     Menu · headlessui/react: [0.56, 0.34]
     AlertDialog: [0.43, 0.25]
     Form: [0.38, 0.10]
-    TextareaGroup: [0.27, 0.33]
+    TextareaGroup: [0.27, 0.35]
     Transition: [0.17, 0.31]
     ContextMenuSub +2 tied: [0.08, 0.20]
 ```
@@ -180,6 +180,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/table/Table.tsx`
 - Read on 2026-12-02
-- Fingerprint `cedc5a9b33c6`
+- Fingerprint `25baae649604`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

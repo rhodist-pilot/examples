@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 69.02
+score: 70.34
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogTitle.tsx:AlertDialog.Title
   - leboncoin/spark-web#packages/components/src/chip/ChipLeadingIcon.tsx:Chip.LeadingIcon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f56b87c025c6
+fingerprint: 2f685b69f68c
 ---
 
 # Kbd
 
-[← all components](../../README.md) · 69.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 70.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: f56b87c025c6
 radar-beta
   title Kbd
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Kbd"]{1.000, 0.833, 0.563, 0.400, 0.167, 1.000, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["Kbd"]{1.000, 0.833, 0.563, 0.400, 0.167, 1.000, 0.792, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -128,7 +128,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yKbd](spark-a11ykbd.md) | 51.5 |
+| [A11yKbd](spark-a11ykbd.md) | 54.6 |
 
 ## Measures the same as
 
@@ -146,7 +146,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Kbd +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Slot: [0.82, 0.69]
+    Slot: [0.82, 0.70]
     AlertDialog.Overlay +14 tied: [0.52, 0.66]
     InputAddon: [0.50, 0.74]
     AlertDialog.Description +3 tied: [0.16, 0.60]
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/kbd/Kbd.tsx`
 - Read on 2026-12-02
-- Fingerprint `f56b87c025c6`
+- Fingerprint `2f685b69f68c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

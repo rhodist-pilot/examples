@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 35.42
+score: 38.35
 dimensions:
   accessibility: null
   api-design: 0.6667
   code-quality: 0.8139
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.2429
   i18n: 0
   performance: 0.4286
@@ -52,14 +52,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-multiple.svelte:SliderDemoMultiple
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-thumb-labels.svelte:SliderDemoThumbLabels
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: ca41044bf571
+fingerprint: dd671feb2821
 ---
 
 # ComponentDecisionTree
 
-[← all components](../../README.md) · 35.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 38.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -69,7 +69,7 @@ fingerprint: ca41044bf571
 radar-beta
   title ComponentDecisionTree
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ComponentDecisionTree"]{0.196, 0.667, 0.243, 0.000, 0.429, 0.814, 0.297, 0.000, 0.333, 0.375, 1.000}
+  curve c["ComponentDecisionTree"]{0.196, 0.667, 0.243, 0.000, 0.429, 0.814, 0.649, 0.000, 0.333, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -84,7 +84,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 81% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -169,7 +169,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ComponentDecisionGuide](spark-componentdecisionguide.md) | 52.6 |
+| [ComponentDecisionGuide](spark-componentdecisionguide.md) | 55.1 |
 
 ## How it compares
 
@@ -180,13 +180,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ComponentDecisionTree: [0.93, 0.50] radius: 8, color: #1a7f37
     RawPurePanel: [0.82, 0.90]
-    ShapeSample: [0.72, 0.74]
-    Item: [0.56, 0.68]
-    SliderDemoMultiple +3 tied: [0.52, 0.72]
-    ContextMenuRapidTest: [0.40, 0.85]
-    Loader: [0.29, 0.77]
-    Home · playground-react: [0.12, 0.67]
-    Home · playground-react: [0.08, 0.64]
+    ShapeSample: [0.72, 0.73]
+    Item: [0.56, 0.66]
+    SliderDemoMultiple +3 tied: [0.52, 0.71]
+    ContextMenuRapidTest: [0.40, 0.84]
+    Loader: [0.29, 0.76]
+    Home · playground-react: [0.12, 0.60]
+    Home · playground-react: [0.08, 0.57]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -237,6 +237,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `documentation/helpers/ComponentDecisionTree/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `ca41044bf571`
+- Fingerprint `dd671feb2821`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

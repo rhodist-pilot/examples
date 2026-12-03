@@ -44,9 +44,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/file-upload/FileUploadRejectedFileDeleteTrigger.tsx:FileUpload.RejectedFileDeleteTrigger
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/close-button/close-button.tsx:CloseButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 02d9705e71f1
+fingerprint: a0c8c2f02fda
 ---
 
 # MenuItem
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -134,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MenuItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    OneTimePasswordFieldHiddenInput: [0.82, 0.65]
-    TextArea: [0.73, 0.74]
+    OneTimePasswordFieldHiddenInput: [0.82, 0.64]
+    TextArea: [0.73, 0.73]
     FileUpload.ItemDeleteTrigger +1 tied: [0.46, 0.90]
-    CloseButton: [0.39, 0.59]
-    FormControl: [0.18, 0.75]
-    AccordionItem: [0.16, 0.82]
-    AccordionTrigger: [0.12, 0.90]
-    RadioGroupItemTrigger: [0.08, 0.85]
+    CloseButton: [0.39, 0.58]
+    FormControl: [0.18, 0.74]
+    AccordionItem: [0.16, 0.79]
+    AccordionTrigger: [0.12, 0.87]
+    RadioGroupItemTrigger: [0.08, 0.83]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -178,6 +178,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/react/menu/src/menu.tsx`
 - Read on 2026-12-02
-- Fingerprint `02d9705e71f1`
+- Fingerprint `a0c8c2f02fda`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.01
+score: 79.27
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/checkbox/Checkbox.tsx:Checkbox
   - leboncoin/spark-web#packages/components/src/form-field/FormFieldMessage.tsx:FormFieldMessage
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8b8ee36e6eb5
+fingerprint: 70c61e9835af
 ---
 
 # SegmentedGauge.Label
 
-[← all components](../../README.md) · 78.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 79.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 8b8ee36e6eb5
 radar-beta
   title SegmentedGauge.Label
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["SegmentedGauge.Label"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.635, 1.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["SegmentedGauge.Label"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.792, 1.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/segmented-gauge/SegmentedGaugeLabel.tsx`
 - Read on 2026-12-02
-- Fingerprint `8b8ee36e6eb5`
+- Fingerprint `70c61e9835af`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

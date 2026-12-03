@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.87
+score: 80.13
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.6458
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/chip/ChipIcon.tsx:ChipIcon
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxItemText.tsx:Combobox.ItemText
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 4648acf3ec6e
+fingerprint: 41f4685ab3e9
 ---
 
 # Divider.Content
 
-[← all components](../../README.md) · 78.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 4648acf3ec6e
 radar-beta
   title Divider.Content
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Divider.Content"]{1.000, 0.833, 0.646, 0.740, 0.167, 1.000, 0.635, 1.000, 0.333, 1.000, 1.000, 1.000}
+  curve c["Divider.Content"]{1.000, 0.833, 0.646, 0.740, 0.167, 1.000, 0.792, 1.000, 0.333, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -121,7 +121,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yDivider](spark-a11ydivider.md) | 51.5 |
+| [A11yDivider](spark-a11ydivider.md) | 54.6 |
 
 ## How it compares
 
@@ -188,6 +188,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/divider/DividerContent.tsx`
 - Read on 2026-12-02
-- Fingerprint `4648acf3ec6e`
+- Fingerprint `41f4685ab3e9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

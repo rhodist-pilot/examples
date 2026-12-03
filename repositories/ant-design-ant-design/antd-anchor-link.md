@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/skeleton/Node.tsx:Skeleton.Node
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/icons/IconsExamples.kt:NavigationBarItemLayout
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 36c3201c3138
+fingerprint: c2aa79369b89
 ---
 
 # Anchor.Link
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 65% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 99% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 25%, below threshold |
@@ -137,12 +137,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Anchor.Link: [0.93, 0.50] radius: 8, color: #1a7f37
-    AnimatedButtons +1 tied: [0.82, 0.44]
+    AnimatedButtons +1 tied: [0.82, 0.49]
     CommandWrapper: [0.59, 0.44]
     Skeleton.Node: [0.56, 0.65]
     NavigationBarItemLayout: [0.42, 0.39]
     AccessibleIcon: [0.38, 0.63]
-    Providers: [0.25, 0.20]
+    Providers: [0.25, 0.10]
     SingleContent: [0.17, 0.10]
     SlotArea: [0.08, 0.26]
 ```
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/anchor/AnchorLink.tsx`
 - Read on 2026-12-02
-- Fingerprint `36c3201c3138`
+- Fingerprint `c2aa79369b89`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

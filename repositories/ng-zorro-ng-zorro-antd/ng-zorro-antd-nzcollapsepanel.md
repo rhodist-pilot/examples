@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/badge/ribbon.component.ts:NzRibbon
   - NG-ZORRO/ng-zorro-antd#components/form/form-control.component.ts:NzFormControl
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: abb4a80273b6
+fingerprint: c49f6c2a0433
 ---
 
 # NzCollapsePanel
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 21%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -156,13 +156,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzCollapsePanel: [0.93, 0.50] radius: 8, color: #1a7f37
     WaStep: [0.82, 0.90]
-    NzPageHeader: [0.51, 0.47]
-    NzSider: [0.32, 0.42]
-    NzRibbon: [0.30, 0.69]
+    NzPageHeader: [0.51, 0.46]
+    NzSider: [0.32, 0.39]
+    NzRibbon: [0.30, 0.76]
     NzFormControl: [0.18, 0.48]
-    NzFormLabel: [0.16, 0.39]
-    SlideOver: [0.12, 0.32]
-    NzAnchorLink: [0.08, 0.68]
+    NzFormLabel: [0.16, 0.35]
+    SlideOver: [0.12, 0.11]
+    NzAnchorLink: [0.08, 0.75]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -218,6 +218,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/collapse/collapse-panel.component.ts`
 - Read on 2026-12-02
-- Fingerprint `abb4a80273b6`
+- Fingerprint `c49f6c2a0433`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

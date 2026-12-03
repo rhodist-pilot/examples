@@ -38,9 +38,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Snackbar/Sources/Core/View/Deprecated/UIKit/SnackbarUIView.swift:SnackbarUIView
   - acme/storefront#src/components/PromoBanner.vue:PromoBanner
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 00f2339b60b6
+fingerprint: 51cc5f67abaa
 ---
 
 # Field
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-lit-base-class/src/Field/field.component.ts`
 - Read on 2026-12-02
-- Fingerprint `00f2339b60b6`
+- Fingerprint `51cc5f67abaa`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

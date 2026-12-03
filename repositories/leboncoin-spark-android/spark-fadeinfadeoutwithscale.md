@@ -133,7 +133,7 @@ quadrantChart
     BackdropStack: [0.82, 0.10]
     SlotArea: [0.33, 0.15]
     LabelledDivider: [0.26, 0.50]
-    Carousel.Slides: [0.23, 0.46]
+    Carousel.Slides: [0.23, 0.48]
     DismissibleNavigationDrawer: [0.14, 0.50]
     LargeTopAppBar +1 tied: [0.13, 0.51]
     SnackbarHost: [0.08, 0.54]

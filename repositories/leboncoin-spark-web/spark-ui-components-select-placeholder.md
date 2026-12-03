@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.99
+score: 79.24
 dimensions:
   accessibility: null
   api-design: 0.9167
   code-quality: 1
   composition: 0.625
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogContext.tsx:AlertDialogProvider
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownItemText.tsx:Dropdown.ItemText
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c4b941c4bcc0
+fingerprint: eaf2a6c4ec77
 ---
 
 # Select.Placeholder
 
-[← all components](../../README.md) · 78.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 79.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: c4b941c4bcc0
 radar-beta
   title Select.Placeholder
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Select.Placeholder"]{1.000, 0.917, 0.563, 0.700, 0.167, 1.000, 0.635, 1.000, 0.500, 0.625, 1.000, 1.000}
+  curve c["Select.Placeholder"]{1.000, 0.917, 0.563, 0.700, 0.167, 1.000, 0.792, 1.000, 0.500, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -133,7 +133,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11ySelect](spark-a11yselect.md) | 52.9 |
+| [A11ySelect](spark-a11yselect.md) | 55.6 |
 
 ## How it compares
 
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/select/SelectPlaceholder.tsx`
 - Read on 2026-12-02
-- Fingerprint `c4b941c4bcc0`
+- Fingerprint `eaf2a6c4ec77`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

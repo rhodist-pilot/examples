@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 74.57
+score: 71.07
 dimensions:
   accessibility: 0.9328
   api-design: 0.7078
   code-quality: 0.5206
   composition: 0.7
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8615
   token-compliance: 1
   versioning: 1
-findings: 19
+findings: 20
 failing:
   - changelog
   - component-description
@@ -32,6 +32,7 @@ failing:
   - import-hygiene
   - input-naming
   - loading-state-handling
+  - no-known-vulnerabilities
   - no-raw-markup
   - semantic-elements
   - simple-functions
@@ -49,14 +50,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/tag-input/tag-input.ts:WaTagInput
   - shoelace-style/webawesome#packages/webawesome/src/components/number-input/number-input.ts:WaNumberInput
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 534db8f9f140
+fingerprint: 899344b7bce3
 ---
 
 # WaSelect
 
-[← all components](../../README.md) · 74.6 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 71.1 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -66,7 +67,7 @@ fingerprint: 534db8f9f140
 radar-beta
   title WaSelect
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaSelect"]{0.933, 1.000, 0.708, 0.286, 0.862, 0.167, 0.521, 1.000, 1.000, 0.500, 0.700, 1.000, 0.826}
+  curve c["WaSelect"]{0.933, 1.000, 0.708, 0.286, 0.862, 0.167, 0.521, 0.500, 1.000, 0.500, 0.700, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -81,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 86% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 52%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 70% |
@@ -98,6 +99,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: getTag (event). |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 34 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
@@ -237,6 +239,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/select/select.ts`
 - Read on 2026-12-02
-- Fingerprint `534db8f9f140`
+- Fingerprint `899344b7bce3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

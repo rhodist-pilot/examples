@@ -38,9 +38,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownDivider.tsx:Dropdown.Divider
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/ColorSchemeConfigurationItemView.swift:ColorSchemeConfigurationItemView
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 334dc9dda7c9
+fingerprint: 44112a06a3fa
 ---
 
 # ProgressTrackerHorizontalView
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 97% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -134,13 +134,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ProgressTrackerHorizontalView +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputGroup.LeadingAddon +1 tied: [0.82, 0.44]
-    Dropdown.Divider: [0.44, 0.43]
-    ColorSchemeConfigurationItemView: [0.36, 0.59]
-    Stepper.Input: [0.35, 0.39]
-    SegmentedGauge.Track: [0.33, 0.45]
+    InputGroup.LeadingAddon +1 tied: [0.82, 0.46]
+    Dropdown.Divider: [0.44, 0.45]
+    ColorSchemeConfigurationItemView: [0.36, 0.58]
+    Stepper.Input: [0.35, 0.42]
+    SegmentedGauge.Track: [0.33, 0.47]
     OnlineIndicator: [0.16, 0.51]
-    HomeSwitch: [0.16, 0.30]
+    HomeSwitch: [0.16, 0.32]
     Home · playground-react +2 tied: [0.08, 0.10]
 ```
 
@@ -193,6 +193,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/ProgressTracker/Sources/Core/View/SwiftUI/ProgressTrackerHorizontalView.swift`
 - Read on 2026-12-02
-- Fingerprint `334dc9dda7c9`
+- Fingerprint `44112a06a3fa`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - angular/components#fesm2022/table.mjs:CdkFooterRow
   - angular/components#fesm2022/table.mjs:CdkHeaderRow
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 225e7b379759
+fingerprint: a7126e9af156
 ---
 
 # Tr
@@ -193,6 +193,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/markdown/tr.svelte`
 - Read on 2026-12-02
-- Fingerprint `225e7b379759`
+- Fingerprint `a7126e9af156`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

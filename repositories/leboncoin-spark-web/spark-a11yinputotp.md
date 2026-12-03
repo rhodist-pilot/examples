@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 56.95
+score: 59.71
 dimensions:
   accessibility: 1
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Dropdown.tsx:A11yDropdown
   - leboncoin/spark-web#e2e/a11y/pages/Pagination.tsx:A11yPagination
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: edcaa53a2997
+fingerprint: e4bea86147ae
 ---
 
 # A11yInputOTP
 
-[← all components](../../README.md) · 57.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 59.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: edcaa53a2997
 radar-beta
   title A11yInputOTP
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11yInputOTP"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yInputOTP"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -163,11 +163,11 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | FormField | `@spark-ui/components/form-field` | _not audited_ |
-| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 78.8 |
-| [InputOTP](spark-ui-components-inputotp.md) | `@spark-ui/components/input-otp` | 77.0 |
-| [InputOTP.Group](spark-ui-components-inputotp-group.md) | `@spark-ui/components/input-otp` | 77.9 |
-| [InputOTP.Separator](spark-ui-components-inputotp-separator.md) | `@spark-ui/components/input-otp` | 76.8 |
-| [InputOTP.Slot](spark-ui-components-inputotp-slot.md) | `@spark-ui/components/input-otp` | 73.5 |
+| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.1 |
+| [InputOTP](spark-ui-components-inputotp.md) | `@spark-ui/components/input-otp` | 78.1 |
+| [InputOTP.Group](spark-ui-components-inputotp-group.md) | `@spark-ui/components/input-otp` | 79.3 |
+| [InputOTP.Separator](spark-ui-components-inputotp-separator.md) | `@spark-ui/components/input-otp` | 78.2 |
+| [InputOTP.Slot](spark-ui-components-inputotp-slot.md) | `@spark-ui/components/input-otp` | 74.7 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -185,7 +185,7 @@ quadrantChart
     A11yDropdown: [0.66, 0.50]
     A11yPagination: [0.54, 0.50]
     A11yRadioGroup: [0.45, 0.10]
-    A11yStepper: [0.43, 0.70]
+    A11yStepper: [0.43, 0.72]
     A11yCollapsible: [0.08, 0.50]
 ```
 
@@ -242,6 +242,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/InputOTP.tsx`
 - Read on 2026-12-02
-- Fingerprint `edcaa53a2997`
+- Fingerprint `e4bea86147ae`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

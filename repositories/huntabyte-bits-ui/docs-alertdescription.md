@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/dropdown/dropdown-menu.component.ts:NzDropdownMenu
   - tusen-ai/naive-ui#src/input/src/InputGroupLabel.tsx:InputGroupLabel
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 96c85cb51917
+fingerprint: d82cb86e698e
 ---
 
 # AlertDescription
@@ -134,10 +134,10 @@ quadrantChart
     AlertDescription: [0.93, 0.50] radius: 8, color: #1a7f37
     Steps: [0.82, 0.50]
     CircularMeter.Content: [0.43, 0.77]
-    NzListItemMetaDescription: [0.36, 0.85]
-    NzDropdownMenu: [0.29, 0.85]
+    NzListItemMetaDescription: [0.36, 0.83]
+    NzDropdownMenu: [0.29, 0.83]
     InputGroupLabel: [0.19, 0.59]
-    A +3 tied: [0.13, 0.73]
+    A +3 tied: [0.13, 0.72]
     InputOTP.Group: [0.13, 0.90]
     Table · docs +1 tied: [0.08, 0.50]
 ```
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/ui/alert/alert-description.svelte`
 - Read on 2026-12-02
-- Fingerprint `96c85cb51917`
+- Fingerprint `d82cb86e698e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -45,9 +45,9 @@ similar:
   - sveltejs/kit#tests/src/tests/accordion/accordion-multi-test.svelte:AccordionMultiTest
   - sveltejs/kit#tests/src/tests/accordion/accordion-single-test.svelte:AccordionSingleTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 20fb806990c7
+fingerprint: ec2136d6b070
 ---
 
 # AccordionDemoCustom
@@ -186,6 +186,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/accordion-demo-custom.svelte`
 - Read on 2026-12-02
-- Fingerprint `20fb806990c7`
+- Fingerprint `ec2136d6b070`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

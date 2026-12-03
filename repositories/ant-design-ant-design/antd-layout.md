@@ -39,9 +39,9 @@ similar:
   - ant-design/ant-design#components/layout/layout.tsx:Layout.Content
   - ant-design/ant-design#components/layout/layout.tsx:Layout.Footer
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 81b9f0d4319e
+fingerprint: 4cbbac9c7890
 ---
 
 # Layout
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -127,13 +127,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Layout: [0.93, 0.50] radius: 8, color: #1a7f37
-    Pagination: [0.82, 0.12]
-    Popover: [0.53, 0.44]
+    Pagination: [0.82, 0.17]
+    Popover: [0.53, 0.49]
     NzSpaceCompact: [0.47, 0.27]
     Layout.Content +2 tied: [0.37, 0.46]
     NzTreeView: [0.15, 0.25]
     Collapsible: [0.10, 0.10]
-    Card: [0.08, 0.53]
+    Card: [0.08, 0.58]
     NzLayout: [0.08, 0.21]
 ```
 
@@ -184,6 +184,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/layout/layout.tsx`
 - Read on 2026-12-02
-- Fingerprint `81b9f0d4319e`
+- Fingerprint `4cbbac9c7890`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

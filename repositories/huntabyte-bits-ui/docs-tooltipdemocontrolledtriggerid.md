@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-tether.svelte:TooltipDemoTether
   - ant-design/antd-token-previewer#es/ThemeEditor.js:ThemeEditor
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 327835a0d055
+fingerprint: 20a0db88350b
 ---
 
 # TooltipDemoControlledTriggerId
@@ -153,14 +153,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TooltipDemoControlledTriggerId: [0.93, 0.50] radius: 8, color: #1a7f37
-    DialogDemo: [0.82, 0.41]
+    DialogDemo: [0.82, 0.42]
     AppearExample: [0.60, 0.10]
-    TooltipScrollContainerTest: [0.59, 0.80]
-    TooltipDemoTether: [0.50, 0.40]
+    TooltipScrollContainerTest: [0.59, 0.75]
+    TooltipDemoTether: [0.50, 0.41]
     ThemeEditor: [0.31, 0.49]
-    TooltipTriggerDetachTest: [0.20, 0.80]
-    DocsPager: [0.13, 0.48]
-    TooltipTetherTest: [0.08, 0.80]
+    TooltipTriggerDetachTest: [0.20, 0.75]
+    DocsPager: [0.13, 0.49]
+    TooltipTetherTest: [0.08, 0.75]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -217,6 +217,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/tooltip-demo-controlled-trigger-id.svelte`
 - Read on 2026-12-02
-- Fingerprint `327835a0d055`
+- Fingerprint `20a0db88350b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

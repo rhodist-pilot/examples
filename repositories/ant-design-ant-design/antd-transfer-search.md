@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/color-picker/components/ColorHsbInput.tsx:ColorHsbInput
   - ant-design/ant-design#components/color-picker/components/ColorRgbInput.tsx:ColorRgbInput
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 048781606b1a
+fingerprint: 7cc9c41383cc
 ---
 
 # Transfer.Search
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 91% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -134,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Transfer.Search: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorAlphaInput +1 tied: [0.82, 0.34]
-    ColorSteppers: [0.48, 0.33]
-    ColorHsbInput +1 tied: [0.20, 0.34]
-    FilterSearch: [0.13, 0.31]
-    NgAntdColorBlock: [0.11, 0.44]
+    ColorAlphaInput +1 tied: [0.82, 0.32]
+    ColorSteppers: [0.48, 0.31]
+    ColorHsbInput +1 tied: [0.20, 0.32]
+    FilterSearch: [0.13, 0.29]
+    NgAntdColorBlock: [0.11, 0.43]
     InputField: [0.10, 0.10]
     PickerButton: [0.08, 0.50]
-    PanelPresets: [0.08, 0.29]
+    PanelPresets: [0.08, 0.26]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/transfer/search.tsx`
 - Read on 2026-12-02
-- Fingerprint `048781606b1a`
+- Fingerprint `7cc9c41383cc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

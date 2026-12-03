@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Tabs.tsx:A11yTabs
   - leboncoin/spark-web#e2e/a11y/pages/TextLink.tsx:A11yTextLink
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9a27b2842975
+fingerprint: 220b2edd092b
 ---
 
 # Footer
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -177,14 +177,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Footer: [0.93, 0.50] radius: 8, color: #1a7f37
-    A11yCollapsible: [0.82, 0.24]
-    A11yProgress: [0.68, 0.24]
+    A11yCollapsible: [0.82, 0.27]
+    A11yProgress: [0.68, 0.27]
     A11yFileUpload: [0.67, 0.10]
     A11yTabs: [0.42, 0.10]
     A11yTextLink: [0.14, 0.10]
-    A11yDropdown: [0.13, 0.24]
+    A11yDropdown: [0.13, 0.27]
     A11yFormField: [0.08, 0.10]
-    A11yAccordion: [0.08, 0.24]
+    A11yAccordion: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -243,6 +243,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `scripts/site/doc/app/footer/footer.component.ts`
 - Read on 2026-12-02
-- Fingerprint `9a27b2842975`
+- Fingerprint `220b2edd092b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

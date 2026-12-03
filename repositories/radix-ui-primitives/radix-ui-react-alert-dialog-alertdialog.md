@@ -41,9 +41,9 @@ similar:
   - radix-ui/primitives#packages/react/collapsible/src/collapsible.tsx:Collapsible
   - ant-design/ant-design#components/table/Table.tsx:Table
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c6d3a3e9f3ff
+fingerprint: 46d47d21d3d4
 ---
 
 # AlertDialog
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -179,6 +179,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/react/alert-dialog/src/alert-dialog.tsx`
 - Read on 2026-12-02
-- Fingerprint `c6d3a3e9f3ff`
+- Fingerprint `46d47d21d3d4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

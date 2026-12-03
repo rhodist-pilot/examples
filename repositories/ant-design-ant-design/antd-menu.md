@@ -45,9 +45,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/menu/menu.tsx:Menu
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialog
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 56a037153f60
+fingerprint: c3295005cb1d
 ---
 
 # Menu
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -141,7 +141,7 @@ quadrantChart
     Menu · headlessui/react: [0.25, 0.68]
     AlertDialog: [0.19, 0.55]
     Form: [0.16, 0.35]
-    TextareaGroup: [0.11, 0.66]
+    TextareaGroup: [0.11, 0.70]
     Transition: [0.08, 0.63]
 ```
 
@@ -196,6 +196,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/menu/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `56a037153f60`
+- Fingerprint `c3295005cb1d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

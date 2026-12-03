@@ -135,7 +135,7 @@ quadrantChart
     ChipDashed: [0.20, 0.90]
     IconExampleScreen: [0.18, 0.36]
     ContextMenuTrigger: [0.16, 0.43]
-    ComponentAnatomy: [0.13, 0.43]
+    ComponentAnatomy: [0.13, 0.36]
     CodeHighlighter: [0.12, 0.50]
     ChangeSelectedNavControllerOnPageChange: [0.08, 0.41]
 ```

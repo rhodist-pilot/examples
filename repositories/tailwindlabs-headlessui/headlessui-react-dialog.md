@@ -40,9 +40,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/disclosure/disclosure.tsx:Disclosure
   - radix-ui/primitives#packages/react/accordion/src/accordion.tsx:Accordion
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: ee6c1aec4df6
+fingerprint: a7944697039e
 ---
 
 # Dialog
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -135,12 +135,12 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Home](playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) | 47.4 |
-| [App](playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) | 47.4 |
-| [Home](playground-react-page-examples-dialog-scrollable-page-with-dialog-eef25832-home.md) | 48.2 |
-| [Home](playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 49.3 |
-| [Example](playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) | 52.4 |
-| [App](playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) | 54.3 |
+| [Home](playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) | 44.5 |
+| [App](playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) | 44.5 |
+| [Home](playground-react-page-examples-dialog-scrollable-page-with-dialog-eef25832-home.md) | 45.5 |
+| [Home](playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 46.4 |
+| [Example](playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) | 49.8 |
+| [App](playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) | 51.4 |
 
 ## How it compares
 
@@ -212,6 +212,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/components/dialog/dialog.tsx`
 - Read on 2026-12-02
-- Fingerprint `ee6c1aec4df6`
+- Fingerprint `a7944697039e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

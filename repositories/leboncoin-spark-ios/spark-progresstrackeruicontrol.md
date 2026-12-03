@@ -37,9 +37,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Card/Sources/Core/View/UIKit/SparkUICard.swift:SparkUICard
   - leboncoin/spark-ios#Modules/Components/Slider/Sources/Core/Deprecated/Handle/View/SliderHandleUIControlDeprecated.swift:SliderHandleUIControlDeprecated
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 851ebbebd7ad
+fingerprint: 1ac55b227653
 ---
 
 # ProgressTrackerUIControl
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 42%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 2 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -119,14 +119,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ProgressTrackerUIControl: [0.93, 0.50] radius: 8, color: #1a7f37
-    ProgressTrackerAccessibilityUIControl: [0.82, 0.35]
-    TextFieldAddonsUIView: [0.74, 0.31]
-    AddButton: [0.60, 0.17]
-    SparkUICard: [0.51, 0.27]
-    SliderHandleUIControlDeprecated: [0.27, 0.23]
-    CopyCodeButton: [0.16, 0.18]
+    ProgressTrackerAccessibilityUIControl: [0.82, 0.37]
+    TextFieldAddonsUIView: [0.74, 0.33]
+    AddButton: [0.60, 0.20]
+    SparkUICard: [0.51, 0.29]
+    SliderHandleUIControlDeprecated: [0.27, 0.26]
+    CopyCodeButton: [0.16, 0.21]
     Button · playground-react: [0.14, 0.10]
-    Button · docs: [0.08, 0.22]
+    Button · docs: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerUIControl.swift`
 - Read on 2026-12-02
-- Fingerprint `851ebbebd7ad`
+- Fingerprint `1ac55b227653`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

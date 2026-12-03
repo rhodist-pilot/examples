@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/toolbar/components/toolbar-link.svelte:ToolbarLink
   - huntabyte/bits-ui#docs/src/lib/components/ui/scroll-area.svelte:ScrollArea
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: d7626954713e
+fingerprint: a6a50804142e
 ---
 
 # A
@@ -135,13 +135,13 @@ quadrantChart
     y-axis Low quality --> High quality
     A: [0.93, 0.50] radius: 8, color: #1a7f37
     MobileLink: [0.82, 0.47]
-    Button · docs: [0.17, 0.58]
-    Steps: [0.14, 0.57]
-    ToolbarLink: [0.11, 0.55]
-    ScrollArea: [0.09, 0.21]
-    CopyCodeButton: [0.08, 0.46]
+    Button · docs: [0.17, 0.57]
+    Steps: [0.14, 0.56]
+    ToolbarLink: [0.11, 0.54]
+    ScrollArea: [0.09, 0.24]
+    CopyCodeButton: [0.08, 0.47]
     ScrollingList.SkipButton: [0.08, 0.90]
-    RouterLink · vue-router: [0.08, 0.58]
+    RouterLink · vue-router: [0.08, 0.57]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/markdown/a.svelte`
 - Read on 2026-12-02
-- Fingerprint `d7626954713e`
+- Fingerprint `a6a50804142e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

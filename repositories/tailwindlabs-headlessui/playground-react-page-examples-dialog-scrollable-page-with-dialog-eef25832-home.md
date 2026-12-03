@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 48.2
+score: 45.52
 dimensions:
   accessibility: 0.8261
   api-design: 0.5
   code-quality: 0.8333
   composition: 0.3
-  dependencies: 0.7417
+  dependencies: 0.3708
   documentation: 0
   i18n: 0
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 19
+findings: 20
 failing:
   - changelog
   - component-description
@@ -34,6 +34,7 @@ failing:
   - form-field-name
   - form-integration
   - no-debug-output
+  - no-known-vulnerabilities
   - pluralization
   - small-dependency-tree
   - state-coverage
@@ -49,14 +50,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-with-pure-tailwind.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-countries.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: fe3cd7e85848
+fingerprint: 0a109b81a267
 ---
 
 # Home
 
-[← all components](../../README.md) · 48.2 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 45.5 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -66,7 +67,7 @@ fingerprint: fe3cd7e85848
 radar-beta
   title Home
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Home"]{0.826, 1.000, 0.500, 0.000, 0.000, 0.000, 0.833, 0.742, 0.000, 0.000, 0.300, 1.000}
+  curve c["Home"]{0.826, 1.000, 0.500, 0.000, 0.000, 0.000, 0.833, 0.371, 0.000, 0.000, 0.300, 1.000}
   max 1
   min 0
   showLegend false
@@ -81,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -105,6 +106,7 @@ radar-beta
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Debug leftovers | Code Quality | 0% | The component ships no debugging output. | Remove the 13 debug artifact(s). They pollute the console, risk leaking information, and signal unfinished work. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.2 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.2 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.2 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 40 more. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
@@ -172,7 +174,7 @@ Fragment
 | :--- | :--- | ---: |
 | [Dialog](headlessui-react-dialog.md) | `@headlessui/react` | 75.2 |
 | Dialog.Panel | `@headlessui/react` | _not audited_ |
-| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `@headlessui/react` | 72.6 |
+| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `@headlessui/react` | 73.9 |
 | [Transition](headlessui-react-transition.md) | `@headlessui/react` | 73.7 |
 | Transition.Child | `@headlessui/react` | _not audited_ |
 
@@ -186,14 +188,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Home · playground-react: [0.93, 0.50] radius: 8, color: #1a7f37
-    Example: [0.82, 0.90]
-    Home · playground-react: [0.48, 0.83]
-    Home · playground-react +1 tied: [0.43, 0.27]
-    Home · playground-react: [0.42, 0.27]
-    Home · playground-react +1 tied: [0.38, 0.42]
-    Home · playground-react: [0.27, 0.85]
-    ComponentGuide: [0.20, 0.83]
-    Home · playground-react: [0.08, 0.60]
+    Example: [0.82, 0.69]
+    Home · playground-react: [0.48, 0.66]
+    Home · playground-react +1 tied: [0.43, 0.39]
+    Home · playground-react: [0.42, 0.39]
+    Home · playground-react +1 tied: [0.38, 0.46]
+    Home · playground-react: [0.27, 0.67]
+    ComponentGuide: [0.20, 0.90]
+    Home · playground-react: [0.08, 0.54]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -248,6 +250,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/react/page-examples/dialog/scrollable-page-with-dialog.tsx`
 - Read on 2026-12-02
-- Fingerprint `fe3cd7e85848`
+- Fingerprint `0a109b81a267`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -141,12 +141,12 @@ quadrantChart
     CatalogTabBar: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkBadgedBox: [0.82, 0.90]
     ScenarioShowcase: [0.67, 0.34]
-    Carousel.Slides: [0.31, 0.83]
+    Carousel.Slides: [0.31, 0.85]
     TabLayout: [0.26, 0.80]
     SlotArea: [0.22, 0.61]
     SparkSegmentedGauge: [0.16, 0.74]
     LabelledDivider: [0.13, 0.86]
-    Slider.MaxValue +1 tied: [0.08, 0.84]
+    Slider.MaxValue +1 tied: [0.08, 0.86]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

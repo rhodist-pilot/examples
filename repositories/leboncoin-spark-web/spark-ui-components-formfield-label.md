@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.8
+score: 80.06
 dimensions:
   accessibility: null
   api-design: 0.75
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.6875
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/select/SelectGroup.tsx:Select.Group
   - leboncoin/spark-web#packages/components/src/file-upload/FileUploadTrigger.tsx:FileUpload.Trigger
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e4bf2f32616b
+fingerprint: a259b239b876
 ---
 
 # FormField.Label
 
-[← all components](../../README.md) · 78.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: e4bf2f32616b
 radar-beta
   title FormField.Label
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["FormField.Label"]{1.000, 0.750, 0.688, 0.700, 0.167, 1.000, 0.635, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["FormField.Label"]{1.000, 0.750, 0.688, 0.700, 0.167, 1.000, 0.792, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -117,7 +117,7 @@ Label
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Label](spark-ui-components-label.md) | `../label` | 73.4 |
+| [Label](spark-ui-components-label.md) | `../label` | 74.7 |
 | Slottable | `../slot` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -128,16 +128,16 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [DropdownField](spark-dropdownfield.md) | 47.8 |
-| [DropdownMultipleField](spark-dropdownmultiplefield.md) | 47.8 |
-| [InputField](spark-inputfield.md) | 48.1 |
-| [A11yFormField](spark-a11yformfield.md) | 51.5 |
-| [A11yRadioGroup](spark-a11yradiogroup.md) | 51.5 |
-| [A11yDialog](spark-a11ydialog.md) | 52.9 |
-| [A11yInputOTP](spark-a11yinputotp.md) | 57.0 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
-| [DropdownWithinDialog](spark-dropdownwithindialog.md) | 61.2 |
-| [DropdownWithAdjacentButtons](spark-dropdownwithadjacentbuttons.md) | 61.7 |
+| [InputField](spark-inputfield.md) | 50.6 |
+| [DropdownField](spark-dropdownfield.md) | 50.8 |
+| [DropdownMultipleField](spark-dropdownmultiplefield.md) | 50.8 |
+| [A11yFormField](spark-a11yformfield.md) | 54.6 |
+| [A11yRadioGroup](spark-a11yradiogroup.md) | 54.6 |
+| [A11yDialog](spark-a11ydialog.md) | 55.6 |
+| [A11yInputOTP](spark-a11yinputotp.md) | 59.7 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.8 |
+| [DropdownWithinDialog](spark-dropdownwithindialog.md) | 63.9 |
+| [DropdownWithAdjacentButtons](spark-dropdownwithadjacentbuttons.md) | 64.4 |
 
 ## Measures the same as
 
@@ -155,13 +155,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FormField.Label +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Combobox.Group +2 tied: [0.82, 0.38]
+    Combobox.Group +2 tied: [0.82, 0.39]
     FileUpload.Trigger: [0.63, 0.57]
-    Popover.Anchor +1 tied: [0.25, 0.34]
+    Popover.Anchor +1 tied: [0.25, 0.36]
     Popover.Content: [0.21, 0.44]
-    Meter.Label +1 tied: [0.19, 0.25]
-    Combobox.Popover: [0.14, 0.36]
-    Slider.Thumb: [0.13, 0.37]
+    Meter.Label +1 tied: [0.19, 0.27]
+    Combobox.Popover: [0.14, 0.38]
+    Slider.Thumb: [0.13, 0.38]
     FocusableProvider: [0.08, 0.10]
 ```
 
@@ -203,6 +203,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/form-field/FormFieldLabel.tsx`
 - Read on 2026-12-02
-- Fingerprint `e4bf2f32616b`
+- Fingerprint `a259b239b876`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 76.86
+score: 77.99
 dimensions:
   accessibility: 0.6667
   api-design: 0.7
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: 1
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/Combobox.tsx:Combobox
   - leboncoin/spark-web#packages/components/src/dropdown/Dropdown.tsx:Dropdown
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 20697c7cdf52
+fingerprint: fab0e58963da
 ---
 
 # Skeleton
 
-[← all components](../../README.md) · 76.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 78.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 20697c7cdf52
 radar-beta
   title Skeleton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Skeleton"]{0.667, 1.000, 0.700, 0.813, 0.700, 0.167, 0.917, 0.635, 1.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["Skeleton"]{0.667, 1.000, 0.700, 0.813, 0.700, 0.167, 0.917, 0.792, 1.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -118,7 +118,7 @@ div                text from prop  ·  role="presentation"
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [VisuallyHidden](spark-ui-components-visuallyhidden.md) | `../visually-hidden` | 61.2 |
+| [VisuallyHidden](spark-ui-components-visuallyhidden.md) | `../visually-hidden` | 62.6 |
 
 ## How it compares
 
@@ -130,11 +130,11 @@ quadrantChart
     Skeleton: [0.93, 0.50] radius: 8, color: #1a7f37
     Popover: [0.82, 0.60]
     Pagination: [0.80, 0.36]
-    Card: [0.44, 0.66]
+    Card: [0.44, 0.67]
     Combobox +1 tied: [0.37, 0.25]
     Menu · spark-ui/components: [0.19, 0.62]
     Carousel: [0.16, 0.31]
-    Layout: [0.16, 0.64]
+    Layout: [0.16, 0.61]
     TableRootWrapper: [0.08, 0.10]
 ```
 
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/skeleton/Skeleton.tsx`
 - Read on 2026-12-02
-- Fingerprint `20697c7cdf52`
+- Fingerprint `fab0e58963da`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

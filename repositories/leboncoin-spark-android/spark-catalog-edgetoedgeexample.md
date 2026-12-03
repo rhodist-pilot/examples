@@ -174,8 +174,8 @@ quadrantChart
     ModalSample: [0.71, 0.45]
     ShakePresetsExample: [0.22, 0.50]
     PulseColorsExample +2 tied: [0.21, 0.50]
-    Home · playground-react: [0.16, 0.60]
-    Home · playground-react +1 tied: [0.14, 0.64]
+    Home · playground-react: [0.16, 0.52]
+    Home · playground-react +1 tied: [0.14, 0.56]
     BasicPulseExample: [0.13, 0.53]
     ThemeSwitcher: [0.08, 0.90]
 ```

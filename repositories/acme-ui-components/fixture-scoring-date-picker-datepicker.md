@@ -35,9 +35,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/stepper/internal/SparkStepperInput.kt:SparkStepperInput
   - acme/design-system#calibration-react/src/Button/Button.tsx:Button
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: aafaeec8c582
+fingerprint: 0ae01e8670b5
 ---
 
 # DatePicker
@@ -67,7 +67,7 @@ radar-beta
 | Testing | 0.12 | 60% | 5 of 5 | 100% |
 | Performance | 0.05 | 60% | 3 of 3 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 91% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 4 of 5 | 77% |
 | Resilience & Error Handling | 0.05 | 50% | 4 of 4 | 96% |
 | Composition & Integration | 0.05 | 50% | 4 of 4 | 100% |
@@ -100,6 +100,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -235,6 +236,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `scoring-date-picker/src/DatePicker/DatePicker.tsx`
 - Read on 2026-12-02
-- Fingerprint `aafaeec8c582`
+- Fingerprint `0ae01e8670b5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

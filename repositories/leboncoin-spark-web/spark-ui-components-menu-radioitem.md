@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.8
+score: 83.05
 dimensions:
   accessibility: null
   api-design: 0.9167
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.875
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogAction.tsx:AlertDialog.Action
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogCancel.tsx:AlertDialog.Cancel
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 4b2872aae951
+fingerprint: f537673e6a27
 ---
 
 # Menu.RadioItem
 
-[← all components](../../README.md) · 81.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 83.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 4b2872aae951
 radar-beta
   title Menu.RadioItem
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Menu.RadioItem"]{1.000, 0.917, 0.875, 0.740, 0.167, 0.917, 0.635, 1.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["Menu.RadioItem"]{1.000, 0.917, 0.875, 0.740, 0.167, 0.917, 0.792, 1.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -120,7 +120,7 @@ BaseMenu.RadioItem              text from prop
 | BaseMenu.RadioItem | `@base-ui/react/menu` | _not audited_ |
 | BaseMenu.RadioItemIndicator | `@base-ui/react/menu` | _not audited_ |
 | Check | `@spark-ui/icons/Check` | _not audited_ |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -130,7 +130,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yMenu](spark-a11ymenu.md) | 48.8 |
+| [A11yMenu](spark-a11ymenu.md) | 51.5 |
 
 ## Measures the same as
 
@@ -148,12 +148,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Menu.RadioItem +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Accordion.Item +12 tied: [0.82, 0.39]
-    Accordion.ItemTrigger: [0.60, 0.34]
+    Accordion.Item +12 tied: [0.82, 0.38]
+    Accordion.ItemTrigger: [0.60, 0.33]
     RadioIndicator: [0.36, 0.22]
     Menu.SubmenuTrigger: [0.33, 0.40]
     Popover.CloseButton: [0.21, 0.21]
-    InputAddon: [0.13, 0.20]
+    InputAddon: [0.13, 0.19]
     AlertDialog.Overlay +14 tied: [0.12, 0.10]
     Breadcrumb.Link: [0.08, 0.18]
 ```
@@ -188,6 +188,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/menu/MenuRadioItem.tsx`
 - Read on 2026-12-02
-- Fingerprint `4b2872aae951`
+- Fingerprint `f537673e6a27`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/link-preview-demo.svelte:LinkPreviewDemo
   - huntabyte/bits-ui#docs/src/lib/components/docs-pager.svelte:DocsPager
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 35236600ef17
+fingerprint: b2738eac38d5
 ---
 
 # SidebarSponsorMobile
@@ -150,12 +150,12 @@ quadrantChart
     SidebarSponsorMobile: [0.93, 0.50] radius: 8, color: #1a7f37
     SidebarSponsor: [0.82, 0.50]
     Home · playground-react: [0.16, 0.10]
-    AvatarDemoLinkPreview +1 tied: [0.13, 0.44]
-    DocsPager: [0.12, 0.55]
-    Home · playground-react: [0.11, 0.18]
-    ScrollAreaDemo: [0.10, 0.46]
-    SeparatorDemo: [0.09, 0.46]
-    CollapsibleDemo: [0.08, 0.44]
+    AvatarDemoLinkPreview +1 tied: [0.13, 0.45]
+    DocsPager: [0.12, 0.54]
+    Home · playground-react: [0.11, 0.16]
+    ScrollAreaDemo: [0.10, 0.47]
+    SeparatorDemo: [0.09, 0.47]
+    CollapsibleDemo: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -211,6 +211,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/sidebar-sponsor-mobile.svelte`
 - Read on 2026-12-02
-- Fingerprint `35236600ef17`
+- Fingerprint `b2738eac38d5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

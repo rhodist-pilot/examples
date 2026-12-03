@@ -145,7 +145,7 @@ quadrantChart
     CloseIconButton · spark: [0.78, 0.82]
     TextFieldClearButton: [0.76, 0.39]
     UpNavigationIcon: [0.38, 0.90]
-    ConditionalPortal: [0.23, 0.33]
+    ConditionalPortal: [0.23, 0.21]
     CloseIconButton · spark: [0.13, 0.75]
     BadgedBoxIntentPreview: [0.10, 0.63]
     ProgressTrackerIndicatorView: [0.08, 0.23]

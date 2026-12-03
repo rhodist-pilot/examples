@@ -47,9 +47,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-trigger.svelte:MenuTrigger
   - sveltejs/kit#tests/src/tests/dropdown-menu/dropdown-menu-test.svelte:DropdownMenuTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9a27841d1311
+fingerprint: b1c4aacf8650
 ---
 
 # Toast
@@ -228,6 +228,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `dist/Toast.svelte`
 - Read on 2026-12-02
-- Fingerprint `9a27841d1311`
+- Fingerprint `b1c4aacf8650`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

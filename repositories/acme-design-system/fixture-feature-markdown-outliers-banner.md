@@ -38,9 +38,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Progress.tsx:A11yProgress
   - leboncoin/spark-web#packages/components/src/card/Type.tsx:Card.Type
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 4f1b09807e1b
+fingerprint: 445486c8d6f5
 ---
 
 # Banner
@@ -127,10 +127,10 @@ quadrantChart
     y-axis Low quality --> High quality
     Banner · fixture/feature-markdown-outliers: [0.93, 0.50] radius: 8, color: #1a7f37
     Chip · fixture/feature-npm-peers: [0.82, 0.44]
-    Tag: [0.68, 0.41]
-    Banner · vendor/ui-kit: [0.61, 0.23]
-    A11yProgress: [0.22, 0.15]
-    Card.Type: [0.14, 0.51]
+    Tag: [0.68, 0.40]
+    Banner · vendor/ui-kit: [0.61, 0.21]
+    A11yProgress: [0.22, 0.16]
+    Card.Type: [0.14, 0.53]
     A11yBadge: [0.14, 0.10]
     Banner · fixture/feature-rhodist-ignore: [0.12, 0.50]
     Chip · fixture/feature-vue-indirection: [0.08, 0.56]
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-markdown-outliers/src/Banner/Banner.tsx`
 - Read on 2026-12-02
-- Fingerprint `4f1b09807e1b`
+- Fingerprint `445486c8d6f5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

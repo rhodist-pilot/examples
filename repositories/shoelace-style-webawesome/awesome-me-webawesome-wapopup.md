@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 71.55
+score: 67.79
 dimensions:
   accessibility: 0.6667
   api-design: 0.8188
   code-quality: 0.6342
   composition: 1
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.5
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.44
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 16
 failing:
   - accessibility-tests
   - changelog
@@ -31,6 +31,7 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - loading-state-handling
+  - no-known-vulnerabilities
   - semantic-elements
   - simple-functions
   - state-coverage
@@ -45,14 +46,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/step/step.ts:WaStep
   - NG-ZORRO/ng-zorro-antd#components/layout/sider.component.ts:NzSider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 1f12e28b5e8e
+fingerprint: 5a16b08b536c
 ---
 
 # WaPopup
 
-[← all components](../../README.md) · 71.5 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 67.8 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -62,7 +63,7 @@ fingerprint: 1f12e28b5e8e
 radar-beta
   title WaPopup
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["WaPopup"]{0.667, 1.000, 0.819, 0.500, 0.440, 0.167, 0.634, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["WaPopup"]{0.667, 1.000, 0.819, 0.500, 0.440, 0.167, 0.634, 0.500, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -96,6 +97,7 @@ radar-beta
 | Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 23 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 42 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -150,14 +152,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaPopup: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzRibbon: [0.82, 0.65]
-    NzFormLabel: [0.76, 0.28]
-    NzFormControl: [0.60, 0.39]
+    NzRibbon: [0.82, 0.78]
+    NzFormLabel: [0.76, 0.42]
+    NzFormControl: [0.60, 0.53]
     WaStep: [0.49, 0.90]
-    NzSider: [0.31, 0.32]
+    NzSider: [0.31, 0.46]
     WaAccordionItem: [0.25, 0.55]
-    WaTimelineItem: [0.21, 0.80]
-    NzStep: [0.08, 0.11]
+    WaTimelineItem: [0.21, 0.78]
+    NzStep: [0.08, 0.25]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -213,6 +215,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/popup/popup.ts`
 - Read on 2026-12-02
-- Fingerprint `1f12e28b5e8e`
+- Fingerprint `5a16b08b536c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

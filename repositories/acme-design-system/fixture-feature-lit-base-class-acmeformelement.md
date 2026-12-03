@@ -36,9 +36,9 @@ similar:
   - tusen-ai/naive-ui#src/data-table/src/HeaderButton/RenderSorter.ts:RenderSorter
   - tusen-ai/naive-ui#src/_internal/menu-mask/src/MenuMask.tsx:MenuMask
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6b554acfd6ed
+fingerprint: fd8c324fe726
 ---
 
 # AcmeFormElement
@@ -117,13 +117,13 @@ quadrantChart
     y-axis Low quality --> High quality
     AcmeFormElement: [0.93, 0.50] radius: 8, color: #1a7f37
     AcmeElement: [0.82, 0.45]
-    MyCustomElement: [0.62, 0.14]
-    RenderFilter: [0.41, 0.27]
-    RenderSorter: [0.40, 0.19]
-    MenuMask: [0.22, 0.21]
-    SelectGroupHeader +1 tied: [0.20, 0.10]
-    DropdownGroupHeader: [0.14, 0.28]
-    MockList +3 tied: [0.08, 0.35]
+    MyCustomElement: [0.62, 0.10]
+    RenderFilter: [0.41, 0.29]
+    RenderSorter: [0.40, 0.21]
+    MenuMask: [0.22, 0.23]
+    SelectGroupHeader +1 tied: [0.20, 0.13]
+    DropdownGroupHeader: [0.14, 0.29]
+    MockList +3 tied: [0.08, 0.36]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -162,6 +162,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-lit-base-class/src/internal/form-element.ts`
 - Read on 2026-12-02
-- Fingerprint `6b554acfd6ed`
+- Fingerprint `fd8c324fe726`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

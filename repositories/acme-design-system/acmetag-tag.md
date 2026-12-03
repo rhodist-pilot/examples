@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/DevMode/DevModeView.swift:DevModeView
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/segmentedcontrol/SegmentedControlExamples.kt:EnergyRatingExample
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6a5e7228250c
+fingerprint: 7df450c23a19
 ---
 
 # Tag
@@ -198,6 +198,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-swiftui-module/Sources/AcmeTag/Tag.swift`
 - Read on 2026-12-02
-- Fingerprint `6a5e7228250c`
+- Fingerprint `7df450c23a19`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 70.33
+score: 71.64
 dimensions:
   accessibility: null
   api-design: 0.6
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogOverlay.tsx:AlertDialog.Overlay
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogTitle.tsx:AlertDialog.Title
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 781778618c81
+fingerprint: 92bec58d3dc1
 ---
 
 # Slider.Track
 
-[← all components](../../README.md) · 70.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 71.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 781778618c81
 radar-beta
   title Slider.Track
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Slider.Track"]{1.000, 0.600, 0.563, 0.740, 0.167, 0.917, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["Slider.Track"]{1.000, 0.600, 0.563, 0.740, 0.167, 0.917, 0.792, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -136,8 +136,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slider-page-page.md) | 43.7 |
-| [A11ySlider](spark-a11yslider.md) | 59.6 |
+| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slider-page-page.md) | 39.0 |
+| [A11ySlider](spark-a11yslider.md) | 62.5 |
 
 ## Measures the same as
 
@@ -157,13 +157,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Slider.Track +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     ImageIcon: [0.82, 0.10]
-    AlertDialog.Overlay +14 tied: [0.73, 0.58]
-    ToolbarLink: [0.65, 0.19]
-    FilterButton: [0.54, 0.25]
-    AvatarRoot +5 tied: [0.44, 0.24]
-    InputAddon: [0.35, 0.64]
-    TsConfigProvider: [0.17, 0.29]
-    RadioButton: [0.08, 0.55]
+    AlertDialog.Overlay +14 tied: [0.73, 0.57]
+    ToolbarLink: [0.65, 0.18]
+    FilterButton: [0.54, 0.24]
+    AvatarRoot +5 tied: [0.44, 0.23]
+    InputAddon: [0.35, 0.63]
+    TsConfigProvider: [0.17, 0.28]
+    RadioButton: [0.08, 0.51]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -198,6 +198,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/slider/SliderTrack.tsx`
 - Read on 2026-12-02
-- Fingerprint `781778618c81`
+- Fingerprint `92bec58d3dc1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

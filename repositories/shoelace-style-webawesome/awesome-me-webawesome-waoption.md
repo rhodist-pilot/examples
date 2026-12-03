@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 75.46
+score: 71.81
 dimensions:
   accessibility: 0.8571
   api-design: 0.8571
   code-quality: 0.9167
   composition: 1
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2143
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.6
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 16
 failing:
   - changelog
   - component-description
@@ -32,6 +32,7 @@ failing:
   - import-hygiene
   - interaction-tests
   - loading-state-handling
+  - no-known-vulnerabilities
   - semantic-elements
   - state-coverage
   - tree-shakability
@@ -45,14 +46,14 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/segmented/segmented-item.component.ts:NzSegmentedItem
   - tusen-ai/naive-ui#src/carousel/src/CarouselItem.tsx:CarouselItem
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c2274947c506
+fingerprint: ee239935d26d
 ---
 
 # WaOption
 
-[← all components](../../README.md) · 75.5 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 71.8 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -62,7 +63,7 @@ fingerprint: c2274947c506
 radar-beta
   title WaOption
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["WaOption"]{0.857, 1.000, 0.857, 0.214, 0.600, 0.167, 0.917, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["WaOption"]{0.857, 1.000, 0.857, 0.214, 0.600, 0.167, 0.917, 0.500, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -96,6 +97,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -151,14 +153,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaOption: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaBreadcrumb: [0.82, 0.55]
+    WaBreadcrumb: [0.82, 0.54]
     WaTab: [0.63, 0.69]
-    WaLightboxItem: [0.37, 0.69]
-    NzSegmentedItem: [0.28, 0.19]
-    CarouselItem: [0.27, 0.27]
-    WaTabPanel: [0.26, 0.64]
-    NzMenuItem: [0.11, 0.10]
-    NzAlertMarquee: [0.08, 0.77]
+    WaLightboxItem: [0.37, 0.68]
+    NzSegmentedItem: [0.28, 0.32]
+    CarouselItem: [0.27, 0.40]
+    WaTabPanel: [0.26, 0.63]
+    NzMenuItem: [0.11, 0.23]
+    NzAlertMarquee: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -214,6 +216,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/option/option.ts`
 - Read on 2026-12-02
-- Fingerprint `c2274947c506`
+- Fingerprint `ee239935d26d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -135,7 +135,7 @@ quadrantChart
     ContextMenuTrigger: [0.14, 0.34]
     ChangeSelectedNavControllerOnPageChange: [0.08, 0.32]
     MonitorPagerChanges: [0.08, 0.26]
-    ComponentAnatomy: [0.08, 0.35]
+    ComponentAnatomy: [0.08, 0.26]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

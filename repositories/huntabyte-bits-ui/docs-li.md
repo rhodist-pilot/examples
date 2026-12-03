@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/list/src/ListItem.tsx:ListItem
   - leboncoin/spark-web#packages/components/src/pagination/PaginationEllipsis.tsx:Pagination.Ellipsis
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f112fd4ae731
+fingerprint: b8c4b7121c3a
 ---
 
 # Li
@@ -136,7 +136,7 @@ quadrantChart
     Breadcrumb.Separator: [0.27, 0.82]
     ScrollArea: [0.24, 0.54]
     ListItem: [0.22, 0.75]
-    Pagination.Ellipsis: [0.12, 0.87]
+    Pagination.Ellipsis: [0.12, 0.90]
     NzCardTab: [0.11, 0.90]
     PopoverContent: [0.09, 0.48]
     PropsBindableBadge +1 tied: [0.08, 0.43]
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/markdown/li.svelte`
 - Read on 2026-12-02
-- Fingerprint `f112fd4ae731`
+- Fingerprint `b8c4b7121c3a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

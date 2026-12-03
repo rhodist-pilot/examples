@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 76.54
+score: 77.89
 dimensions:
   accessibility: null
   api-design: 0.775
   code-quality: 0.8997
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: null
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/toggle-group/ToggleGroup.tsx:ToggleGroup
   - leboncoin/spark-web#packages/components/src/collapsible/Root.tsx:Root
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f55829522615
+fingerprint: 02755d9e5096
 ---
 
 # Drawer
 
-[← all components](../../README.md) · 76.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: f55829522615
 radar-beta
   title Drawer
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Drawer"]{1.000, 0.775, 0.813, 0.769, 0.167, 0.900, 0.635, 0.333, 0.750, 1.000, 1.000}
+  curve c["Drawer"]{1.000, 0.775, 0.813, 0.769, 0.167, 0.900, 0.792, 0.333, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -120,7 +120,7 @@ DrawerProvider
 | Component | From | Score |
 | :--- | :--- | ---: |
 | BaseDialog.Root | `@base-ui/react/dialog` | _not audited_ |
-| [DrawerProvider](spark-ui-components-drawerprovider.md) | `./DrawerContext` | 74.2 |
+| [DrawerProvider](spark-ui-components-drawerprovider.md) | `./DrawerContext` | 75.4 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -132,14 +132,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Drawer · spark-ui/components: [0.93, 0.50] radius: 8, color: #1a7f37
-    Dialog · spark-ui/components: [0.82, 0.41]
-    AlertDialog · spark-ui/components: [0.42, 0.55]
+    Dialog · spark-ui/components: [0.82, 0.42]
+    AlertDialog · spark-ui/components: [0.42, 0.54]
     LinkBox: [0.17, 0.44]
-    ToggleGroup: [0.16, 0.63]
-    Root: [0.16, 0.70]
-    Card: [0.14, 0.73]
+    ToggleGroup: [0.16, 0.61]
+    Root: [0.16, 0.67]
+    Card: [0.14, 0.70]
     CollapsibleRoot: [0.10, 0.10]
-    FormField: [0.08, 0.72]
+    FormField: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/drawer/Drawer.tsx`
 - Read on 2026-12-02
-- Fingerprint `f55829522615`
+- Fingerprint `02755d9e5096`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

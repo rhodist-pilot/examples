@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/carousel/CarouselViewport.tsx:Carousel.Viewport
   - rhodist-pilot/primitives#apps/ssr-testing/app/primitive-merge/providers.tsx:Providers
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a1eab58c2be5
+fingerprint: 0a26125a8d3e
 ---
 
 # Logo
@@ -120,14 +120,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Logo: [0.93, 0.50] radius: 8, color: #1a7f37
-    Skeleton.Node: [0.82, 0.65]
-    CommandWrapper: [0.79, 0.39]
-    AnimatedButtons +1 tied: [0.65, 0.39]
+    Skeleton.Node: [0.82, 0.61]
+    CommandWrapper: [0.79, 0.41]
+    AnimatedButtons +1 tied: [0.65, 0.47]
     Providers: [0.40, 0.10]
-    Avatar.Placeholder: [0.21, 0.58]
-    Carousel.Controls: [0.13, 0.71]
-    NavigationBarItemLayout: [0.11, 0.33]
-    AccessibleIcon: [0.08, 0.62]
+    Avatar.Placeholder: [0.21, 0.59]
+    Carousel.Controls: [0.13, 0.69]
+    NavigationBarItemLayout: [0.11, 0.37]
+    AccessibleIcon: [0.08, 0.59]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/examples/command/logo.svelte`
 - Read on 2026-12-02
-- Fingerprint `a1eab58c2be5`
+- Fingerprint `0a26125a8d3e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/icons/src/icons/AddFill.tsx:AddFill
   - leboncoin/spark-web#packages/icons/src/icons/AddImageFill.tsx:AddImageFill
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 086a2d8b302e
+fingerprint: 9c66d92d66f9
 ---
 
 # Computer
@@ -155,6 +155,6 @@ quadrantChart
 
 - Source: `packages/icons/src/icons/Computer.tsx`
 - Read on 2026-12-02
-- Fingerprint `086a2d8b302e`
+- Fingerprint `9c66d92d66f9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

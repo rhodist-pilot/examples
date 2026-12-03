@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.32
+score: 79.58
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -39,14 +39,14 @@ similar:
   - ant-design/ant-design#components/skeleton/Node.tsx:Skeleton.Node
   - leboncoin/spark-web#packages/components/src/carousel/CarouselControls.tsx:Carousel.Controls
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8fac0fae43ff
+fingerprint: 4621325566ce
 ---
 
 # Carousel.Slides
 
-[← all components](../../README.md) · 78.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 79.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: 8fac0fae43ff
 radar-beta
   title Carousel.Slides
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Carousel.Slides"]{1.000, 0.833, 0.563, 0.700, 0.167, 1.000, 0.635, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["Carousel.Slides"]{1.000, 0.833, 0.563, 0.700, 0.167, 1.000, 0.792, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -118,8 +118,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [OneSlidePerMove](spark-oneslidepermove.md) | 64.8 |
-| [TwoSlidesPerPage](spark-twoslidesperpage.md) | 64.8 |
+| [OneSlidePerMove](spark-oneslidepermove.md) | 67.5 |
+| [TwoSlidesPerPage](spark-twoslidesperpage.md) | 67.5 |
 
 ## How it compares
 
@@ -130,13 +130,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Carousel.Slides: [0.93, 0.50] radius: 8, color: #1a7f37
     Avatar.Placeholder: [0.82, 0.43]
-    Carousel.PagePicker: [0.70, 0.28]
+    Carousel.PagePicker: [0.70, 0.30]
     SlotArea: [0.45, 0.10]
-    Skeleton.Node: [0.32, 0.48]
+    Skeleton.Node: [0.32, 0.46]
     Carousel.Controls: [0.31, 0.53]
     Slider.MaxValue +1 tied: [0.30, 0.51]
-    AnimatedButtons +1 tied: [0.27, 0.28]
-    AccessibleIcon: [0.08, 0.46]
+    AnimatedButtons +1 tied: [0.27, 0.31]
+    AccessibleIcon: [0.08, 0.44]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -189,6 +189,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/carousel/CarouselSlides.tsx`
 - Read on 2026-12-02
-- Fingerprint `8fac0fae43ff`
+- Fingerprint `4621325566ce`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

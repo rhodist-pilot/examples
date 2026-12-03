@@ -134,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     BackLayerTransition: [0.93, 0.50] radius: 8, color: #1a7f37
-    NavigationBarItemLayout: [0.82, 0.65]
-    BackdropStack: [0.45, 0.53]
+    NavigationBarItemLayout: [0.82, 0.64]
+    BackdropStack: [0.45, 0.52]
     ScrollingList.Controls: [0.37, 0.90]
-    CommandWrapper: [0.36, 0.68]
-    AnimatedButtons +1 tied: [0.34, 0.68]
-    Skeleton.Node: [0.15, 0.82]
-    SlotArea: [0.14, 0.57]
-    AccessibleIcon: [0.08, 0.81]
+    CommandWrapper: [0.36, 0.67]
+    AnimatedButtons +1 tied: [0.34, 0.71]
+    Skeleton.Node: [0.15, 0.81]
+    SlotArea: [0.14, 0.56]
+    AccessibleIcon: [0.08, 0.79]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

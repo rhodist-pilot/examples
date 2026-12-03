@@ -35,9 +35,9 @@ similar:
   - tusen-ai/naive-ui#src/collapse/src/CollapseItemContent.tsx:CollapseItemContent
   - tusen-ai/naive-ui#src/loading-bar/src/LoadingBarProvider.tsx:LoadingBarProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b11abf099aec
+fingerprint: 9d8bfa67fea0
 ---
 
 # TabPanel
@@ -162,6 +162,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-vue-compound/src/Tabs/Tabs.ts`
 - Read on 2026-12-02
-- Fingerprint `b11abf099aec`
+- Fingerprint `9d8bfa67fea0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

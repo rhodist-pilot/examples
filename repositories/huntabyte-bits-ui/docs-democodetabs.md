@@ -45,9 +45,9 @@ similar:
   - sveltejs/kit#tests/src/tests/accordion/accordion-hidden-until-found-test.svelte:AccordionHiddenUntilFoundTest
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/raycast/sub-item.svelte:SubItem
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6a00d144be9b
+fingerprint: 98afa1a20032
 ---
 
 # DemoCodeTabs
@@ -146,11 +146,11 @@ Tabs.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Check | `phosphor-svelte/lib/Check` | _not audited_ |
-| [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) | `bits-ui` | 81.2 |
+| [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) | `bits-ui` | 82.4 |
 | [CopySimple](../haruaki07-phosphor-svelte/c/phosphor-svelte-copysimple.md) | `phosphor-svelte/lib/CopySimple` | 57.5 |
-| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 79.9 |
+| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 81.0 |
 | Tabs.Root | `bits-ui` | _not audited_ |
-| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 81.5 |
+| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 82.7 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -235,6 +235,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demo-code-tabs.svelte`
 - Read on 2026-12-02
-- Fingerprint `6a00d144be9b`
+- Fingerprint `98afa1a20032`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

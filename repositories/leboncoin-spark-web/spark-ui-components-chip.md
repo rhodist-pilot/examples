@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 74.01
+score: 75.3
 dimensions:
   accessibility: null
   api-design: 0.8571
   code-quality: 0.6711
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7708
   i18n: 1
   performance: 0.1667
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/progress/Progress.tsx:Progress
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialog.tsx:AlertDialog
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b1194d2a7388
+fingerprint: 3662cd5270f8
 ---
 
 # Chip
 
-[← all components](../../README.md) · 74.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: b1194d2a7388
 radar-beta
   title Chip
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Chip"]{1.000, 0.857, 0.771, 0.769, 0.167, 0.671, 0.635, 1.000, 0.000, 0.750, 1.000, 1.000}
+  curve c["Chip"]{1.000, 0.857, 0.771, 0.769, 0.167, 0.671, 0.792, 1.000, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 67%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -142,11 +142,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Chip: [0.93, 0.50] radius: 8, color: #1a7f37
-    Tabs: [0.82, 0.86]
+    Tabs: [0.82, 0.87]
     InputGroup: [0.77, 0.30]
-    FormField: [0.72, 0.89]
-    Progress: [0.65, 0.67]
-    AlertDialog: [0.43, 0.69]
+    FormField: [0.72, 0.90]
+    Progress: [0.65, 0.66]
+    AlertDialog: [0.43, 0.70]
     CircularMeter: [0.21, 0.90]
     Meter: [0.19, 0.83]
     Label: [0.08, 0.47]
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/chip/Chip.tsx`
 - Read on 2026-12-02
-- Fingerprint `b1194d2a7388`
+- Fingerprint `3662cd5270f8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

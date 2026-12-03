@@ -35,9 +35,9 @@ similar:
   - acme/design-system#calibration-lit/src/Button/Button.ts:Button
   - acme/design-system#calibration-webcomponents/src/Button/Button.ts:Button
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 715a5b9389b2
+fingerprint: 0ca02fa4c400
 ---
 
 # Button
@@ -67,7 +67,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 3 of 3 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 3 of 3 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `calibration-views/acme-button-views/src/main/kotlin/com/acme/design/Button.kt`
 - Read on 2026-12-02
-- Fingerprint `715a5b9389b2`
+- Fingerprint `0ca02fa4c400`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

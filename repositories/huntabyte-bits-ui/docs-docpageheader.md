@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/data-attrs/data-attrs-value-content-mobile.svelte:DataAttrsValueContentMobile
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-scroll-container-test.svelte:TooltipScrollContainerTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 81c3cc2d7a25
+fingerprint: 5a916bfe4987
 ---
 
 # DocPageHeader
@@ -171,7 +171,7 @@ quadrantChart
     DocPageHeader: [0.93, 0.50] radius: 8, color: #1a7f37
     CssVarsDetailsMobile: [0.82, 0.59]
     TooltipDemoControlledTriggerId: [0.54, 0.52]
-    TableColumnHeader: [0.48, 0.34]
+    TableColumnHeader: [0.48, 0.38]
     DataAttrsValueContentMobile: [0.21, 0.44]
     TooltipScrollContainerTest: [0.21, 0.90]
     DialogTooltipTest: [0.12, 0.79]
@@ -232,6 +232,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/doc-page-header.svelte`
 - Read on 2026-12-02
-- Fingerprint `81c3cc2d7a25`
+- Fingerprint `5a916bfe4987`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

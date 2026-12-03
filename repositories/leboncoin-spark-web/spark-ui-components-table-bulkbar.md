@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.96
+score: 77.09
 dimensions:
   accessibility: 0.75
   api-design: 0.6667
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.6875
   i18n: 1
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/menu/Menu.tsx:Menu
   - ant-design/ant-design#components/button/ButtonGroup.tsx:Button.Group
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a89539a28bee
+fingerprint: 6a3f4b070a35
 ---
 
 # Table.BulkBar
 
-[← all components](../../README.md) · 76.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: a89539a28bee
 radar-beta
   title Table.BulkBar
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Table.BulkBar"]{0.750, 1.000, 0.667, 0.688, 0.780, 0.167, 1.000, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Table.BulkBar"]{0.750, 1.000, 0.667, 0.688, 0.780, 0.167, 1.000, 0.792, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -139,13 +139,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Table.BulkBar: [0.93, 0.50] radius: 8, color: #1a7f37
     TableRootWrapper: [0.82, 0.10]
-    Carousel: [0.72, 0.32]
+    Carousel: [0.72, 0.33]
     Pagination: [0.54, 0.38]
-    Menu: [0.35, 0.66]
-    Button.Group: [0.28, 0.46]
+    Menu: [0.35, 0.67]
+    Button.Group: [0.28, 0.42]
     Combobox +1 tied: [0.18, 0.26]
-    Menu.Submenu: [0.11, 0.72]
-    LocaleProvider: [0.08, 0.28]
+    Menu.Submenu: [0.11, 0.73]
+    LocaleProvider: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/table/TableBulkBar.tsx`
 - Read on 2026-12-02
-- Fingerprint `a89539a28bee`
+- Fingerprint `6a3f4b070a35`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

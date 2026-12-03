@@ -36,9 +36,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/DotsIndicator/Sources/Core/View/Internal/DotsIndicatorDot.swift:DotsIndicatorDot
   - shoelace-style/webawesome#packages/webawesome/src/components/skeleton/skeleton.ts:WaSkeleton
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7c96e4e9ac87
+fingerprint: 9d75ab76242c
 ---
 
 # TextFieldSideView
@@ -68,7 +68,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -127,13 +127,13 @@ quadrantChart
     y-axis Low quality --> High quality
     TextFieldSideView: [0.93, 0.50] radius: 8, color: #1a7f37
     DividerView: [0.82, 0.44]
-    Skeleton.Avatar: [0.82, 0.45]
-    PortalTest: [0.77, 0.23]
+    Skeleton.Avatar: [0.82, 0.46]
+    PortalTest: [0.77, 0.25]
     DotsIndicatorDot: [0.55, 0.41]
-    WaSkeleton: [0.37, 0.39]
+    WaSkeleton: [0.37, 0.36]
     Home · playground-react +2 tied: [0.15, 0.10]
-    PurePanel: [0.09, 0.35]
-    NzEmbedEmpty: [0.08, 0.29]
+    PurePanel: [0.09, 0.36]
+    NzEmbedEmpty: [0.08, 0.31]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -188,6 +188,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Components/Components/TextField/Common/View/TextFieldSideView.swift`
 - Read on 2026-12-02
-- Fingerprint `7c96e4e9ac87`
+- Fingerprint `9d75ab76242c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

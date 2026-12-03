@@ -39,9 +39,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerAccessibilityUIControl.swift:ProgressTrackerAccessibilityUIControl
   - leboncoin/spark-ios#Modules/Components/Checkbox/Sources/Core/View/UIKit/CheckboxUIView.swift:CheckboxUIView
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c6e23478ae2b
+fingerprint: c5839b136b91
 ---
 
 # SparkUICard
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 38%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -131,7 +131,7 @@ quadrantChart
     ProgressTrackerAccessibilityUIControl: [0.31, 0.65]
     CheckboxUIView: [0.29, 0.46]
     Button · docs: [0.28, 0.42]
-    Button · playground-react: [0.23, 0.21]
+    Button · playground-react: [0.23, 0.15]
     CopyCodeButton: [0.08, 0.35]
 ```
 
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Card/Sources/Core/View/UIKit/SparkUICard.swift`
 - Read on 2026-12-02
-- Fingerprint `c6e23478ae2b`
+- Fingerprint `c5839b136b91`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

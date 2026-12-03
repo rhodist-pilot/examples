@@ -34,9 +34,9 @@ similar:
   - acme/design-system#calibration-views/acme-button-views/src/main/kotlin/com/acme/design/Button.kt:Button
   - acme/design-system#calibration-react/src/Button/Button.tsx:Button
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9de4bfd91beb
+fingerprint: 7c73406eb9f7
 ---
 
 # Button
@@ -59,14 +59,14 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 7 of 7 · 1 could not be checked | 100% |
+| Accessibility | 0.15 | 80% | 8 of 8 | 100% |
 | Design Token Compliance | 0.12 | 60% | 6 of 6 | 96% |
 | API Design | 0.10 | 70% | 5 of 7 | 85% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -88,7 +88,6 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
@@ -183,6 +182,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `calibration-compose/acme-button/src/main/kotlin/com/acme/design/Button.kt`
 - Read on 2026-12-02
-- Fingerprint `9de4bfd91beb`
+- Fingerprint `7c73406eb9f7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

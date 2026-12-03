@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/avatar-demo-link-preview.svelte:AvatarDemoLinkPreview
   - huntabyte/bits-ui#docs/src/lib/components/demos/link-preview-demo.svelte:LinkPreviewDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0c8e2faa132c
+fingerprint: 317c8739872d
 ---
 
 # TabsDemo
@@ -160,10 +160,10 @@ div
 | Component | From | Score |
 | :--- | :--- | ---: |
 | [Airplane](../haruaki07-phosphor-svelte/a/phosphor-svelte-airplane.md) | `phosphor-svelte/lib/Airplane` | 57.5 |
-| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 79.8 |
-| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 79.9 |
+| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 81.1 |
+| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 81.0 |
 | Tabs.Root | `bits-ui` | _not audited_ |
-| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 81.5 |
+| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 82.7 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -175,12 +175,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TabsDemo: [0.93, 0.50] radius: 8, color: #1a7f37
-    Page · repo/ssr-testing: [0.82, 0.50]
+    Page · repo/ssr-testing: [0.82, 0.34]
     CollapsibleHiddenUntilFoundDemo: [0.72, 0.50]
     SeparatorDemo: [0.47, 0.53]
     AvatarDemoLinkPreview +1 tied: [0.43, 0.50]
     BitsConfigTest: [0.13, 0.90]
-    Page · repo/ssr-testing: [0.08, 0.54]
+    Page · repo/ssr-testing: [0.08, 0.39]
     PopoverDemoHover: [0.08, 0.67]
     TooltipDemoTether: [0.08, 0.53]
 ```
@@ -237,6 +237,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/tabs-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `0c8e2faa132c`
+- Fingerprint `317c8739872d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

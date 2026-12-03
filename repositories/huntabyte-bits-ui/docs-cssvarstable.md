@@ -47,9 +47,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo.svelte:AccordionDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/combobox-demo.svelte:ComboboxDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0c6c3e026603
+fingerprint: 476be11cf170
 ---
 
 # CssVarsTable
@@ -143,10 +143,10 @@ Table.Root                        when cssVars.length is true
 | :--- | :--- | ---: |
 | Code | `#lib/components/markdown/code.svelte` | _not audited_ |
 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) | `./css-vars-details-mobile.svelte` | 64.3 |
-| [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) | `#lib/components/ui/table/index.js` | 72.0 |
-| [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) | `#lib/components/ui/table/index.js` | 71.7 |
+| [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) | `#lib/components/ui/table/index.js` | 73.2 |
+| [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) | `#lib/components/ui/table/index.js` | 73.0 |
 | Table.Head | `#lib/components/ui/table/index.js` | _not audited_ |
-| [Table.Header](../leboncoin-spark-web/spark-ui-components-table-header.md) | `#lib/components/ui/table/index.js` | 74.7 |
+| [Table.Header](../leboncoin-spark-web/spark-ui-components-table-header.md) | `#lib/components/ui/table/index.js` | 76.0 |
 | Table.Root | `#lib/components/ui/table/index.js` | _not audited_ |
 | Table.Row | `#lib/components/ui/table/index.js` | _not audited_ |
 
@@ -223,6 +223,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/api-ref/css-vars/css-vars-table.svelte`
 - Read on 2026-12-02
-- Fingerprint `0c6c3e026603`
+- Fingerprint `476be11cf170`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

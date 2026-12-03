@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/description/description.ts:Description
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/label/label.ts:Label
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: dd7ce32656f3
+fingerprint: 68fe33ba0d03
 ---
 
 # PortalGroup
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -117,7 +117,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Portal](playground-vue-portal.md) | 58.6 |
+| [Portal](playground-vue-portal.md) | 54.8 |
 
 ## How it compares
 
@@ -186,6 +186,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-vue/src/components/portal/portal.ts`
 - Read on 2026-12-02
-- Fingerprint `dd7ce32656f3`
+- Fingerprint `68fe33ba0d03`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

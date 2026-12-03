@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 76.67
+score: 77.8
 dimensions:
   accessibility: 1
   api-design: 0.7
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 0
   performance: 0.1667
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/collapsible/Trigger.tsx:Collapsible.Trigger
   - leboncoin/spark-web#packages/components/src/link-box/LinkBoxLink.tsx:LinkBox.Link
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: "121988310660"
+fingerprint: 1504c98709bc
 ---
 
 # Avatar.Action
 
-[← all components](../../README.md) · 76.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: "121988310660"
 radar-beta
   title Avatar.Action
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Avatar.Action"]{1.000, 1.000, 0.700, 0.563, 0.740, 0.167, 0.917, 0.635, 0.000, 1.000, 0.750, 1.000, 1.000}
+  curve c["Avatar.Action"]{1.000, 1.000, 0.700, 0.563, 0.740, 0.167, 0.917, 0.792, 0.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -132,7 +132,7 @@ Comp              text from computed  ·  aria-label="(dynamic)"  ·  1 styles, 
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
 | [PenOutline](spark-ui-icons-penoutline.md) | `@spark-ui/icons/PenOutline` | 61.9 |
 
 ## What is built on it
@@ -141,7 +141,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yAvatar](spark-a11yavatar.md) | 53.5 |
+| [A11yAvatar](spark-a11yavatar.md) | 56.8 |
 
 ## How it compares
 
@@ -152,10 +152,10 @@ quadrantChart
     y-axis Low quality --> High quality
     Avatar.Action: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioLabel +1 tied: [0.82, 0.44]
-    Collapsible.Content +1 tied: [0.71, 0.66]
-    LinkBox.Link: [0.67, 0.47]
+    Collapsible.Content +1 tied: [0.71, 0.67]
+    LinkBox.Link: [0.67, 0.48]
     Meter.Track: [0.53, 0.10]
-    Tag: [0.51, 0.42]
+    Tag: [0.51, 0.43]
     Avatar.Image: [0.50, 0.59]
     Avatar.User: [0.10, 0.64]
     Carousel.NextButton +1 tied: [0.08, 0.23]
@@ -206,6 +206,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/avatar/AvatarAction.tsx`
 - Read on 2026-12-02
-- Fingerprint `121988310660`
+- Fingerprint `1504c98709bc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

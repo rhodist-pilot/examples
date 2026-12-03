@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Slider/Sources/Core/Deprecated/Handle/View/SliderHandleUIControlDeprecated.swift:SliderHandleUIControlDeprecated
   - huntabyte/bits-ui#docs/src/lib/components/ui/button/button.svelte:Button
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 948256b44a79
+fingerprint: 594193b1b1c7
 ---
 
 # MenuTrigger
@@ -125,12 +125,12 @@ quadrantChart
     y-axis Low quality --> High quality
     MenuTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
     ExternalOverlayTrigger: [0.82, 0.48]
-    Button · playground-vue: [0.73, 0.41]
-    ProgressTrackerAccessibilityUIControl: [0.64, 0.67]
-    SliderHandleUIControlDeprecated: [0.57, 0.35]
-    Button · docs: [0.49, 0.31]
-    AddButton: [0.23, 0.19]
-    CopyCodeButton: [0.18, 0.21]
+    Button · playground-vue: [0.73, 0.31]
+    ProgressTrackerAccessibilityUIControl: [0.64, 0.66]
+    SliderHandleUIControlDeprecated: [0.57, 0.36]
+    Button · docs: [0.49, 0.33]
+    AddButton: [0.23, 0.22]
+    CopyCodeButton: [0.18, 0.24]
     Carousel.PageIndicator: [0.08, 0.90]
 ```
 
@@ -189,6 +189,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-barrel-compound/src/Menu/MenuTrigger.tsx`
 - Read on 2026-12-02
-- Fingerprint `948256b44a79`
+- Fingerprint `594193b1b1c7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

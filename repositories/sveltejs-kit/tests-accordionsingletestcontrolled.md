@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-custom-steps.svelte:SliderDemoCustomSteps
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-rapid-test.svelte:ContextMenuRapidTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 832da0ae5af3
+fingerprint: e748af662526
 ---
 
 # AccordionSingleTestControlled
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -138,7 +138,7 @@ Accordion.Root
 | :--- | :--- | ---: |
 | Accordion.Content | `bits-ui` | _not audited_ |
 | Accordion.Header | `bits-ui` | _not audited_ |
-| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 78.2 |
+| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 79.5 |
 | Accordion.Root | `bits-ui` | _not audited_ |
 | Accordion.Trigger | `bits-ui` | _not audited_ |
 
@@ -152,14 +152,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     AccordionSingleTestControlled: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccordionMultiTestControlled: [0.82, 0.55]
-    ComboboxPageScrollTest: [0.33, 0.38]
-    PropCopy: [0.28, 0.35]
-    SliderDemoCustomSteps: [0.22, 0.10]
-    ContextMenuRapidTest: [0.16, 0.36]
-    Example: [0.13, 0.11]
-    TooltipTriggerTeardownTest: [0.12, 0.56]
-    TooltipScrollContainerTest: [0.08, 0.56]
+    AccordionMultiTestControlled: [0.82, 0.54]
+    ComboboxPageScrollTest: [0.33, 0.39]
+    PropCopy: [0.28, 0.37]
+    SliderDemoCustomSteps: [0.22, 0.15]
+    ContextMenuRapidTest: [0.16, 0.38]
+    Example: [0.13, 0.10]
+    TooltipTriggerTeardownTest: [0.12, 0.55]
+    TooltipScrollContainerTest: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -213,6 +213,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `tests/src/tests/accordion/accordion-single-test-controlled.svelte`
 - Read on 2026-12-02
-- Fingerprint `832da0ae5af3`
+- Fingerprint `e748af662526`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

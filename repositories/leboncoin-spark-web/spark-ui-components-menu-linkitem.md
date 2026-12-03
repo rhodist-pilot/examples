@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.78
+score: 82.87
 dimensions:
   accessibility: 1
   api-design: 0.8333
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 1
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - tusen-ai/naive-ui#src/upload/src/UploadFile.tsx:UploadFile
   - NG-ZORRO/ng-zorro-antd#components/badge/ribbon.component.ts:NzRibbon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 99acb03e5119
+fingerprint: 819551ef2f1a
 ---
 
 # Menu.LinkItem
 
-[← all components](../../README.md) · 81.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 82.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 99acb03e5119
 radar-beta
   title Menu.LinkItem
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Menu.LinkItem"]{1.000, 1.000, 0.833, 1.000, 0.800, 0.167, 0.917, 0.635, 1.000, 0.000, 0.750, 1.000, 0.870}
+  curve c["Menu.LinkItem"]{1.000, 1.000, 0.833, 1.000, 0.800, 0.167, 0.917, 0.792, 1.000, 0.000, 0.750, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -119,7 +119,7 @@ MenuItem
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
 | Link | `@spark-ui/icons/Link` | _not audited_ |
 | MenuItem | `./MenuItem` | _not audited_ |
 
@@ -131,7 +131,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yMenu](spark-a11ymenu.md) | 48.8 |
+| [A11yMenu](spark-a11ymenu.md) | 51.5 |
 
 ## How it compares
 
@@ -141,14 +141,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Menu.LinkItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    FooterItem: [0.82, 0.28]
+    FooterItem: [0.82, 0.29]
     NzAnchorLink: [0.51, 0.39]
-    LogLoader: [0.14, 0.11]
-    UploadFile: [0.11, 0.10]
+    LogLoader: [0.14, 0.15]
+    UploadFile: [0.11, 0.14]
     NzRibbon: [0.11, 0.40]
-    Switch: [0.10, 0.12]
-    Popover.Anchor +1 tied: [0.10, 0.38]
-    Typography.Paragraph: [0.08, 0.51]
+    Switch: [0.10, 0.10]
+    Popover.Anchor +1 tied: [0.10, 0.40]
+    Typography.Paragraph: [0.08, 0.49]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/menu/MenuLinkItem.tsx`
 - Read on 2026-12-02
-- Fingerprint `99acb03e5119`
+- Fingerprint `819551ef2f1a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

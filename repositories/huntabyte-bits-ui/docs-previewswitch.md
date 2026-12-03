@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/props/props-required-badge.svelte:PropsRequiredBadge
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menubar/components/menubar-menu.svelte:MenubarMenu
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 95b11342112d
+fingerprint: 16f9a726984b
 ---
 
 # PreviewSwitch
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/preview-switch.svelte`
 - Read on 2026-12-02
-- Fingerprint `95b11342112d`
+- Fingerprint `16f9a726984b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

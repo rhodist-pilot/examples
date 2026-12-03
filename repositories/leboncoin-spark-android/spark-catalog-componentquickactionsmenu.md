@@ -154,7 +154,7 @@ quadrantChart
     DialogShadowRootTest: [0.11, 0.90]
     DialogDemo: [0.10, 0.25]
     DataAttrsValueContentMobile: [0.09, 0.29]
-    ConditionalPortal: [0.08, 0.38]
+    ConditionalPortal: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

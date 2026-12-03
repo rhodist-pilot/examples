@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-auto-scroll-delay.svelte:SelectDemoAutoScrollDelay
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-custom-value.svelte:SelectDemoCustomValue
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 1ae93e703ad6
+fingerprint: "9e4084058689"
 ---
 
 # AccordionSingleForceMountTest
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -133,7 +133,7 @@ Accordion.Root
 | :--- | :--- | ---: |
 | Accordion.Content | `bits-ui` | _not audited_ |
 | Accordion.Header | `bits-ui` | _not audited_ |
-| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 78.2 |
+| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 79.5 |
 | Accordion.Root | `bits-ui` | _not audited_ |
 | Accordion.Trigger | `bits-ui` | _not audited_ |
 
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `tests/src/tests/accordion/accordion-single-force-mount-test.svelte`
 - Read on 2026-12-02
-- Fingerprint `1ae93e703ad6`
+- Fingerprint `9e4084058689`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

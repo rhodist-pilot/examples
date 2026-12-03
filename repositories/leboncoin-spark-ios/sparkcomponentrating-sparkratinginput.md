@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/SelectionControls/Sources/Core/Components/RadioButton/View/SwiftUI/SparkRadioGroup.swift:SparkRadioGroup
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Type/PickerConfigurationItemView.swift:PickerConfigurationItemView
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 1b95d7dad10c
+fingerprint: 3293dd46afcf
 ---
 
 # SparkRatingInput
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -133,13 +133,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SparkRatingInput: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkFileUploadPreviewGroup: [0.82, 0.50]
-    ToggleConfigurationItemView: [0.40, 0.75]
-    SparkCheckboxGroup +1 tied: [0.29, 0.80]
+    ToggleConfigurationItemView: [0.40, 0.71]
+    SparkCheckboxGroup +1 tied: [0.29, 0.75]
     PickerConfigurationItemView: [0.24, 0.51]
-    ColorSchemeConfigurationItemView: [0.12, 0.90]
-    LinkButton · repo/ssr-testing +1 tied: [0.09, 0.12]
-    SparkSegmentedControl: [0.09, 0.77]
-    ThemeConfigurationItemView: [0.08, 0.68]
+    ColorSchemeConfigurationItemView: [0.12, 0.84]
+    LinkButton · repo/ssr-testing +1 tied: [0.09, 0.10]
+    SparkSegmentedControl: [0.09, 0.73]
+    ThemeConfigurationItemView: [0.08, 0.65]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Rating/Sources/Core/Input/View/SparkRatingInput.swift`
 - Read on 2026-12-02
-- Fingerprint `1b95d7dad10c`
+- Fingerprint `3293dd46afcf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

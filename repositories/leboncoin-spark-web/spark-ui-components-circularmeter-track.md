@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 68.17
+score: 69.43
 dimensions:
   accessibility: null
   api-design: 0.4
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 0.6667
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/input/InputIcon.tsx:InputIcon
   - mui/base-ui#drawer/viewport/DrawerViewport.mjs:DrawerViewport
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6ea0d45fee4b
+fingerprint: d1ccc2200fee
 ---
 
 # CircularMeter.Track
 
-[← all components](../../README.md) · 68.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 69.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 6ea0d45fee4b
 radar-beta
   title CircularMeter.Track
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["CircularMeter.Track"]{1.000, 0.400, 0.563, 0.700, 0.167, 0.917, 0.635, 0.667, 0.000, 1.000, 1.000, 1.000}
+  curve c["CircularMeter.Track"]{1.000, 0.400, 0.563, 0.700, 0.167, 0.917, 0.792, 0.667, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -145,7 +145,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yCircularMeter](spark-a11ycircularmeter.md) | 57.0 |
+| [A11yCircularMeter](spark-a11ycircularmeter.md) | 59.7 |
 
 ## How it compares
 
@@ -156,13 +156,13 @@ quadrantChart
     y-axis Low quality --> High quality
     CircularMeter.Track: [0.93, 0.50] radius: 8, color: #1a7f37
     RootLayout: [0.82, 0.10]
-    CircularMeter.Value +1 tied: [0.78, 0.54]
-    InputIcon: [0.75, 0.61]
+    CircularMeter.Value +1 tied: [0.78, 0.53]
+    InputIcon: [0.75, 0.59]
     DrawerViewport: [0.52, 0.37]
-    Menu.Submenu: [0.49, 0.84]
-    Combobox.Portal +2 tied: [0.48, 0.56]
-    ToastProvider: [0.43, 0.75]
-    Meter.Value: [0.08, 0.65]
+    Menu.Submenu: [0.49, 0.77]
+    Combobox.Portal +2 tied: [0.48, 0.55]
+    ToastProvider: [0.43, 0.70]
+    Meter.Value: [0.08, 0.62]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -205,6 +205,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/circular-meter/CircularMeterTrack.tsx`
 - Read on 2026-12-02
-- Fingerprint `6ea0d45fee4b`
+- Fingerprint `d1ccc2200fee`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

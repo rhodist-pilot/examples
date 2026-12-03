@@ -43,9 +43,9 @@ similar:
   - react-component/util#es/PortalWrapper.js:PortalWrapper
   - sveltejs/svelte#src/internal/client/render.js:Render
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 34541c009fc3
+fingerprint: d90d35156a2c
 ---
 
 # Fragment
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 69%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 2 · 1 could not be checked | 50% |
@@ -119,6 +119,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -139,14 +140,14 @@ Fixing this component improves these too. They do not affect this component's ow
 | :--- | ---: |
 | [SandpackConsole](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackconsole.md) | 49.6 |
 | [SandpackConsole](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackconsole.md) | 49.6 |
-| [ComponentDecisionGuide](../leboncoin-spark-web/spark-componentdecisionguide.md) | 52.6 |
+| [ComponentDecisionGuide](../leboncoin-spark-web/spark-componentdecisionguide.md) | 55.1 |
 | [ImgCrop](../nanxiaobei-antd-img-crop/antd-img-crop-imgcrop.md) | 56.1 |
 | [Controls](../xyflow-xyflow/xyflow-react-controls.md) | 57.0 |
-| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | 68.7 |
+| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | 69.8 |
 | [TransitionChild](../tailwindlabs-headlessui/headlessui-react-transitionchild.md) | 72.4 |
 | [Switch](../tailwindlabs-headlessui/headlessui-react-switch.md) | 77.5 |
-| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | 78.0 |
-| [Dropdown.Trigger](../leboncoin-spark-web/spark-ui-components-dropdown-trigger.md) | 78.8 |
+| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | 79.1 |
+| [Dropdown.Trigger](../leboncoin-spark-web/spark-ui-components-dropdown-trigger.md) | 79.9 |
 
 ## Measures the same as
 
@@ -217,6 +218,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `src/compiler/phases/3-transform/client/visitors/Fragment.js`
 - Read on 2026-12-02
-- Fingerprint `34541c009fc3`
+- Fingerprint `d90d35156a2c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -28,8 +28,8 @@
 | [AcmeFormElement](fixture-feature-lit-base-class-acmeformelement.md) | `@fixture/feature-lit-base-class` | 77.2 | 6 |
 | [Toast](fixture-feature-markdown-outliers-toast.md) | `@fixture/feature-markdown-outliers` | 77.5 | 10 |
 | [Dialog](acme-react-dialog.md) | `@acme/react` | 78.0 | 13 |
-| [Chip](fixture-feature-npm-peers-chip.md) | `@fixture/feature-npm-peers` | 78.9 | 6 |
 | [Button](fixture-feature-react-composition-button.md) | `@fixture/feature-react-composition` | 79.2 | 7 |
+| [Chip](fixture-feature-npm-peers-chip.md) | `@fixture/feature-npm-peers` | 79.3 | 6 |
 | [Banner](fixture-feature-rhodist-ignore-banner.md) | `@fixture/feature-rhodist-ignore` | 83.5 | 4 |
 | [ChipGroup](fixture-feature-vue-indirection-chipgroup.md) | `@fixture/feature-vue-indirection` | 83.5 | 7 |
 | [Banner](fixture-feature-markdown-outliers-banner.md) | `@fixture/feature-markdown-outliers` | 83.6 | 8 |

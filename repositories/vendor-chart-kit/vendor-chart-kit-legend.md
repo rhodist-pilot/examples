@@ -40,9 +40,9 @@ similar:
   - tusen-ai/naive-ui#src/typography/src/ol.tsx:Ol
   - tusen-ai/naive-ui#src/typography/src/ul.tsx:Ul
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 31cfef6a5179
+fingerprint: 8a5bbddc39a3
 ---
 
 # Legend
@@ -169,6 +169,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `dist/index.js`
 - Read on 2026-12-02
-- Fingerprint `31cfef6a5179`
+- Fingerprint `8a5bbddc39a3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

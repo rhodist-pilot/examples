@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.81
+score: 76.94
 dimensions:
   accessibility: 0.75
   api-design: 0.9
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7625
   i18n: 0
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/input/InputAddon.tsx:InputAddon
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogOverlay.tsx:AlertDialog.Overlay
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9487c68bd5fe
+fingerprint: fc632fe5dbff
 ---
 
 # BadgeItem
 
-[← all components](../../README.md) · 75.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 9487c68bd5fe
 radar-beta
   title BadgeItem
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["BadgeItem"]{0.750, 1.000, 0.900, 0.762, 0.740, 0.167, 1.000, 0.635, 0.000, 0.400, 0.750, 1.000, 1.000}
+  curve c["BadgeItem"]{0.750, 1.000, 0.900, 0.762, 0.740, 0.167, 1.000, 0.792, 0.000, 0.400, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -122,7 +122,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Badge](spark-ui-components-badge.md) | 73.1 |
+| [Badge](spark-ui-components-badge.md) | 74.5 |
 
 ## How it compares
 
@@ -133,12 +133,12 @@ quadrantChart
     y-axis Low quality --> High quality
     BadgeItem: [0.93, 0.50] radius: 8, color: #1a7f37
     Avatar.OnlineBadge: [0.82, 0.60]
-    Badge +1 tied: [0.23, 0.37]
-    InputAddon: [0.22, 0.48]
-    AlertDialog.Overlay +15 tied: [0.21, 0.43]
-    SegmentedGauge.Segment: [0.16, 0.67]
-    WaFormatBytes: [0.15, 0.45]
-    Spinner: [0.11, 0.29]
+    Badge +1 tied: [0.23, 0.38]
+    InputAddon: [0.22, 0.49]
+    AlertDialog.Overlay +15 tied: [0.21, 0.44]
+    SegmentedGauge.Segment: [0.16, 0.66]
+    WaFormatBytes: [0.15, 0.32]
+    Spinner: [0.11, 0.31]
     ScrollAreaCorner: [0.08, 0.10]
 ```
 
@@ -179,6 +179,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/badge/BadgeItem.tsx`
 - Read on 2026-12-02
-- Fingerprint `9487c68bd5fe`
+- Fingerprint `fc632fe5dbff`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

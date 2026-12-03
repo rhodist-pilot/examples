@@ -127,13 +127,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ComponentItem: [0.93, 0.50] radius: 8, color: #1a7f37
     ConfiguredRebrandedButton: [0.82, 0.55]
-    WaFormatBytes: [0.44, 0.63]
+    WaFormatBytes: [0.44, 0.56]
     Chip: [0.41, 0.90]
     ChipDashed: [0.36, 0.85]
     RepeatOnLongPress: [0.19, 0.59]
     Badge: [0.16, 0.78]
     RatingSimpleLarge: [0.13, 0.85]
-    WaFormatNumber: [0.08, 0.69]
+    WaFormatNumber: [0.08, 0.63]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

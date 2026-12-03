@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.37
+score: 78.46
 dimensions:
   accessibility: 1
   api-design: 0.875
   code-quality: 0.75
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7125
   i18n: 1
   performance: 0.1667
@@ -44,14 +44,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/tabs/Tabs.tsx:Tabs
   - leboncoin/spark-web#packages/components/src/form-field/FormField.tsx:FormField
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bb500cb82f75
+fingerprint: 0499c7faabbb
 ---
 
 # Progress
 
-[← all components](../../README.md) · 77.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 78.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: bb500cb82f75
 radar-beta
   title Progress
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Progress"]{1.000, 1.000, 0.875, 0.713, 0.538, 0.167, 0.750, 0.635, 1.000, 0.400, 0.750, 1.000, 1.000}
+  curve c["Progress"]{1.000, 1.000, 0.875, 0.713, 0.538, 0.167, 0.750, 0.792, 1.000, 0.400, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -151,7 +151,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [FileUpload.AcceptedFile](spark-ui-components-fileupload-acceptedfile.md) | 78.9 |
+| [FileUpload.AcceptedFile](spark-ui-components-fileupload-acceptedfile.md) | 80.0 |
 
 ## How it compares
 
@@ -161,14 +161,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Progress: [0.93, 0.50] radius: 8, color: #1a7f37
-    Meter: [0.82, 0.67]
-    CircularMeter: [0.80, 0.75]
+    Meter: [0.82, 0.68]
+    CircularMeter: [0.80, 0.76]
     InputGroup: [0.54, 0.10]
-    Tabs: [0.33, 0.71]
-    FormField: [0.25, 0.74]
-    Divider: [0.19, 0.84]
+    Tabs: [0.33, 0.72]
+    FormField: [0.25, 0.76]
+    Divider: [0.19, 0.86]
     Chip: [0.10, 0.32]
-    Card: [0.08, 0.75]
+    Card: [0.08, 0.77]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -214,6 +214,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/progress/Progress.tsx`
 - Read on 2026-12-02
-- Fingerprint `bb500cb82f75`
+- Fingerprint `0499c7faabbb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

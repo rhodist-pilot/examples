@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 46.94
+score: 49.87
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 0.9603
   composition: 0
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.1
   i18n: 0.381
   performance: 0.4286
@@ -46,14 +46,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/listbox/listbox-with-pure-tailwind.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-open-on-focus.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: af67e0d78039
+fingerprint: c84c29c441e7
 ---
 
 # BackgroundColorPreview
 
-[← all components](../../README.md) · 46.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 49.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +63,7 @@ fingerprint: af67e0d78039
 radar-beta
   title BackgroundColorPreview
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["BackgroundColorPreview"]{1.000, 0.500, 0.100, 0.000, 0.429, 0.960, 0.297, 0.381, 0.000, 0.000, 1.000}
+  curve c["BackgroundColorPreview"]{1.000, 0.500, 0.100, 0.000, 0.429, 0.960, 0.649, 0.381, 0.000, 0.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 3 | 38%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -156,7 +156,7 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [CssVariableValue](spark-cssvariablevalue.md) | — | 41.8 |
+| [CssVariableValue](spark-cssvariablevalue.md) | — | 44.7 |
 
 ## How it compares
 
@@ -168,11 +168,11 @@ quadrantChart
     BackgroundColorPreview: [0.93, 0.50] radius: 8, color: #1a7f37
     TextColorPreview: [0.82, 0.50]
     OutlineColorPreview: [0.73, 0.52]
-    Home · playground-react +1 tied: [0.39, 0.51]
-    Home · playground-react +1 tied: [0.27, 0.48]
-    Home · playground-react: [0.26, 0.48]
-    Page · repo/ssr-testing: [0.17, 0.71]
-    TooltipDemoSkipDelay: [0.12, 0.63]
+    Home · playground-react +1 tied: [0.39, 0.39]
+    Home · playground-react +1 tied: [0.27, 0.36]
+    Home · playground-react: [0.26, 0.36]
+    Page · repo/ssr-testing: [0.17, 0.59]
+    TooltipDemoSkipDelay: [0.12, 0.59]
     BitsConfigTest: [0.08, 0.90]
 ```
 
@@ -227,6 +227,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `documentation/helpers/TokenPreview/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `af67e0d78039`
+- Fingerprint `c84c29c441e7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

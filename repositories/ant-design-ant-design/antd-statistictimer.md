@@ -39,9 +39,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/statistic/countdown.component.ts:NzCountdown
   - tusen-ai/naive-ui#src/countdown/src/Countdown.tsx:Countdown
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0968a5ce7ccc
+fingerprint: 7f6f76414051
 ---
 
 # StatisticTimer
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -145,9 +145,9 @@ quadrantChart
     NzColorBlock: [0.28, 0.35]
     NzCountdown: [0.27, 0.32]
     Countdown · naive-ui: [0.09, 0.10]
-    Menu.Separator: [0.09, 0.39]
+    Menu.Separator: [0.09, 0.42]
     FocusSentinel · headlessui/vue: [0.08, 0.26]
-    CheckboxLabel: [0.08, 0.36]
+    CheckboxLabel: [0.08, 0.38]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/statistic/Timer.tsx`
 - Read on 2026-12-02
-- Fingerprint `0968a5ce7ccc`
+- Fingerprint `7f6f76414051`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

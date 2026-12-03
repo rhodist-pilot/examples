@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/menu/MenuLinkItem.tsx:Menu.LinkItem
   - NG-ZORRO/ng-zorro-antd#components/upload/upload-btn.component.ts:NzUploadBtn
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f18b516ac18c
+fingerprint: 12978cf204cb
 ---
 
 # GithubButton
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -133,13 +133,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     GithubButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzAnchorLink: [0.82, 0.70]
+    NzAnchorLink: [0.82, 0.69]
     FooterItem: [0.67, 0.49]
     NzStatisticContentValue: [0.24, 0.51]
     Menu.LinkItem: [0.18, 0.90]
-    NzUploadBtn: [0.16, 0.31]
-    SlideOver: [0.11, 0.33]
-    UploadFile: [0.10, 0.16]
+    NzUploadBtn: [0.16, 0.33]
+    SlideOver: [0.11, 0.26]
+    UploadFile: [0.10, 0.19]
     InternalMenu: [0.08, 0.52]
 ```
 
@@ -193,6 +193,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `scripts/site/doc/app/header/github-button.component.ts`
 - Read on 2026-12-02
-- Fingerprint `f18b516ac18c`
+- Fingerprint `12978cf204cb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

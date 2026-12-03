@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/checkbox-demo.svelte:CheckboxDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/label-demo.svelte:LabelDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 5531a1120994
+fingerprint: d87f35bc4674
 ---
 
 # BitsConfigDirInheritTest
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -140,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     BitsConfigDirInheritTest: [0.93, 0.50] radius: 8, color: #1a7f37
-    SwitchDemo: [0.82, 0.28]
-    ToggleDemo: [0.79, 0.26]
-    TooltipDemoCustomAnchor: [0.77, 0.26]
-    CheckboxDemo +1 tied: [0.52, 0.26]
-    DateTimePicker: [0.31, 0.41]
+    SwitchDemo: [0.82, 0.31]
+    ToggleDemo: [0.79, 0.30]
+    TooltipDemoCustomAnchor: [0.77, 0.30]
+    CheckboxDemo +1 tied: [0.52, 0.30]
+    DateTimePicker: [0.31, 0.43]
     Shell: [0.14, 0.10]
     Home · playground-react: [0.08, 0.10]
-    BorderIllustrationView +2 tied: [0.08, 0.82]
+    BorderIllustrationView +2 tied: [0.08, 0.78]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -198,6 +198,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `tests/src/tests/utilities/bits-config/bits-config-dir-inherit-test.svelte`
 - Read on 2026-12-02
-- Fingerprint `5531a1120994`
+- Fingerprint `d87f35bc4674`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

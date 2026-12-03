@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 67.92
+score: 69.06
 dimensions:
   accessibility: 0.75
   api-design: 0.4
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -44,14 +44,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/file-upload/FileUploadRejectedFileDeleteTrigger.tsx:FileUpload.RejectedFileDeleteTrigger
   - ant-design/ant-design#components/steps/index.tsx:Steps
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7114bcda273f
+fingerprint: ad0b91f6a6fd
 ---
 
 # ScrollingList.PrevButton
 
-[← all components](../../README.md) · 67.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 69.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: 7114bcda273f
 radar-beta
   title ScrollingList.PrevButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["ScrollingList.PrevButton"]{0.750, 1.000, 0.400, 0.563, 0.538, 0.167, 0.917, 0.635, 0.500, 0.750, 1.000, 1.000}
+  curve c["ScrollingList.PrevButton"]{0.750, 1.000, 0.400, 0.563, 0.538, 0.167, 0.917, 0.792, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -129,8 +129,8 @@ IconButton               aria-label="(dynamic)"  ·  aria-controls="scrolling-li
 | Component | From | Score |
 | :--- | :--- | ---: |
 | [ArrowVerticalLeft](spark-ui-icons-arrowverticalleft.md) | `@spark-ui/icons/ArrowVerticalLeft` | 61.9 |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
-| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 69.2 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
+| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 70.3 |
 
 ## Measures the same as
 
@@ -149,12 +149,12 @@ quadrantChart
     y-axis Low quality --> High quality
     ScrollingList.PrevButton +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     ActionButton: [0.82, 0.10]
-    FileUpload.ItemDeleteTrigger +1 tied: [0.63, 0.77]
-    Steps: [0.19, 0.39]
-    Icon · ant-design/icons +1 tied: [0.18, 0.27]
-    PickerButton: [0.14, 0.57]
+    FileUpload.ItemDeleteTrigger +1 tied: [0.63, 0.74]
+    Steps: [0.19, 0.37]
+    Icon · ant-design/icons +1 tied: [0.18, 0.25]
+    PickerButton: [0.14, 0.52]
     PanelPresets: [0.13, 0.13]
-    NzSelectClear: [0.09, 0.47]
+    NzSelectClear: [0.09, 0.44]
     Carousel.NextButton +1 tied: [0.08, 0.55]
 ```
 
@@ -203,6 +203,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/scrolling-list/ScrollingListPrevButton.tsx`
 - Read on 2026-12-02
-- Fingerprint `7114bcda273f`
+- Fingerprint `ad0b91f6a6fd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

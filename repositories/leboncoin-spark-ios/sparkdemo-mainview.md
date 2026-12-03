@@ -39,9 +39,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/raycast/sub-item.svelte:SubItem
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Elevation/DropShadow/DropShadowView.swift:DropShadowView
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 80e286dda0da
+fingerprint: d8919ac759e8
 ---
 
 # MainView
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -136,12 +136,12 @@ quadrantChart
     MainView: [0.93, 0.50] radius: 8, color: #1a7f37
     AdaptativeStackIllustrationView: [0.82, 0.72]
     FeatureTogglesView: [0.70, 0.66]
-    Page: [0.46, 0.25]
+    Page: [0.46, 0.14]
     SubItem: [0.37, 0.29]
     DropShadowView: [0.35, 0.66]
     BorderView: [0.33, 0.66]
     TextFieldAddon: [0.17, 0.90]
-    Combobox.SelectedItems: [0.08, 0.48]
+    Combobox.SelectedItems: [0.08, 0.51]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -191,6 +191,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Main/MainView.swift`
 - Read on 2026-12-02
-- Fingerprint `80e286dda0da`
+- Fingerprint `d8919ac759e8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

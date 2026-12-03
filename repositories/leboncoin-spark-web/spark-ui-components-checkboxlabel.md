@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 74.14
+score: 75.46
 dimensions:
   accessibility: null
   api-design: 0.6
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: null
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dialog/DialogPortal.tsx:Dialog.Portal
   - leboncoin/spark-web#packages/components/src/drawer/DrawerPortal.tsx:Drawer.Portal
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: af38ca9196ba
+fingerprint: dc877824c9cf
 ---
 
 # CheckboxLabel
 
-[← all components](../../README.md) · 74.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: af38ca9196ba
 radar-beta
   title CheckboxLabel
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["CheckboxLabel"]{1.000, 0.600, 0.813, 0.740, 0.167, 1.000, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["CheckboxLabel"]{1.000, 0.600, 0.813, 0.740, 0.167, 1.000, 0.792, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -116,7 +116,7 @@ Label
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Label](spark-ui-components-label.md) | `../label` | 73.4 |
+| [Label](spark-ui-components-label.md) | `../label` | 74.7 |
 
 ## How it compares
 
@@ -127,13 +127,13 @@ quadrantChart
     y-axis Low quality --> High quality
     CheckboxLabel: [0.93, 0.50] radius: 8, color: #1a7f37
     Menu.Separator: [0.82, 0.54]
-    PurePanel: [0.62, 0.57]
-    AlertDialog.Portal +4 tied: [0.27, 0.31]
-    AnchorAdapter: [0.22, 0.38]
-    Progress.Track: [0.18, 0.30]
+    PurePanel: [0.62, 0.54]
+    AlertDialog.Portal +4 tied: [0.27, 0.33]
+    AnchorAdapter: [0.22, 0.36]
+    Progress.Track: [0.18, 0.31]
     Carousel.NextButton +1 tied: [0.14, 0.39]
     ImageIcon: [0.08, 0.10]
-    TsConfigProvider: [0.08, 0.25]
+    TsConfigProvider: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -178,6 +178,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/checkbox/CheckboxLabel.tsx`
 - Read on 2026-12-02
-- Fingerprint `af38ca9196ba`
+- Fingerprint `dc877824c9cf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

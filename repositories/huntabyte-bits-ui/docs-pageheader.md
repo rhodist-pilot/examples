@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Divider.tsx:A11yDivider
   - leboncoin/spark-web#e2e/a11y/pages/Chip.tsx:A11yChip
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 268da58c5c58
+fingerprint: ec24f5fa759d
 ---
 
 # PageHeader
@@ -142,10 +142,10 @@ quadrantChart
     PageHeader: [0.93, 0.50] radius: 8, color: #1a7f37
     Card.Type: [0.82, 0.90]
     ScrollArea: [0.53, 0.52]
-    A11yToast: [0.32, 0.48]
-    A11yDivider: [0.29, 0.45]
-    A11yChip: [0.28, 0.42]
-    NzCardTab: [0.16, 0.78]
+    A11yToast: [0.32, 0.53]
+    A11yDivider: [0.29, 0.49]
+    A11yChip: [0.28, 0.47]
+    NzCardTab: [0.16, 0.77]
     PopoverContent: [0.11, 0.49]
     PropsBindableBadge +1 tied: [0.08, 0.45]
 ```
@@ -196,6 +196,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/page-header/page-header.svelte`
 - Read on 2026-12-02
-- Fingerprint `268da58c5c58`
+- Fingerprint `ec24f5fa759d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -48,9 +48,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/focus-trap/focus-trap.vue:FocusTrap
   - NG-ZORRO/ng-zorro-antd#components/table/src/addon/selection.component.ts:NzTableSelection
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7a4c2206c7c7
+fingerprint: ea0fb6943489
 ---
 
 # NzCronExpressionPreview
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 3 | 57% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -157,14 +157,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzCronExpressionPreview: [0.93, 0.50] radius: 8, color: #1a7f37
-    FixedWidgets: [0.82, 0.68]
-    Popover: [0.24, 0.31]
-    Home · playground-vue: [0.24, 0.31]
-    FocusTrap: [0.22, 0.41]
-    NzTableSelection: [0.17, 0.54]
+    FixedWidgets: [0.82, 0.65]
+    Popover: [0.24, 0.27]
+    Home · playground-vue: [0.24, 0.25]
+    FocusTrap: [0.22, 0.34]
+    NzTableSelection: [0.17, 0.53]
     ComboboxCountries +2 tied: [0.09, 0.10]
-    SidebarNavItems: [0.08, 0.41]
-    NzTableFilter: [0.08, 0.57]
+    SidebarNavItems: [0.08, 0.43]
+    NzTableFilter: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -221,6 +221,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/cron-expression/cron-expression-preview.component.ts`
 - Read on 2026-12-02
-- Fingerprint `7a4c2206c7c7`
+- Fingerprint `ea0fb6943489`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

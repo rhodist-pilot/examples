@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/toc/toc.svelte:Toc
   - huntabyte/bits-ui#docs/src/lib/components/demos/toolbar-demo.svelte:ToolbarDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 21a41f25cbf2
+fingerprint: 0afc2dd96ddc
 ---
 
 # MeterDemoCustom
@@ -203,6 +203,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/meter-demo-custom.svelte`
 - Read on 2026-12-02
-- Fingerprint `21a41f25cbf2`
+- Fingerprint `0afc2dd96ddc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

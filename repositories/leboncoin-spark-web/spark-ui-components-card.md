@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.98
+score: 83.24
 dimensions:
   accessibility: null
   api-design: 0.75
   code-quality: 0.9106
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/link-box/LinkBox.tsx:LinkBox
   - leboncoin/spark-web#packages/components/src/card/Content.tsx:Card.Content
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 5c6a9c377ee8
+fingerprint: 0e2e9d3b8854
 ---
 
 # Card
 
-[← all components](../../README.md) · 82.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 83.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 5c6a9c377ee8
 radar-beta
   title Card
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Card"]{1.000, 0.750, 0.813, 0.740, 0.167, 0.911, 0.635, 1.000, 1.000, 0.750, 1.000, 1.000}
+  curve c["Card"]{1.000, 0.750, 0.813, 0.740, 0.167, 0.911, 0.792, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 91% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -186,6 +186,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/card/Card.tsx`
 - Read on 2026-12-02
-- Fingerprint `5c6a9c377ee8`
+- Fingerprint `0e2e9d3b8854`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

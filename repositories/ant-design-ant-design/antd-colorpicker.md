@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxContext.tsx:ComboboxProvider
   - mui/base-ui#collapsible/root/CollapsibleRoot.mjs:CollapsibleRoot
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: fff184722a03
+fingerprint: 9513094ea8b4
 ---
 
 # ColorPicker
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 5 of 5 | 97% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 80% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -134,7 +134,7 @@ quadrantChart
     Cascader: [0.82, 0.31]
     Mentions: [0.65, 0.10]
     Dropdown: [0.45, 0.39]
-    ComboboxProvider: [0.24, 0.49]
+    ComboboxProvider: [0.24, 0.54]
     CollapsibleRoot: [0.21, 0.33]
     SliderRoot: [0.18, 0.22]
     ColorPicker · rc-component/color-picker: [0.14, 0.24]
@@ -196,6 +196,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/color-picker/ColorPicker.tsx`
 - Read on 2026-12-02
-- Fingerprint `fff184722a03`
+- Fingerprint `9513094ea8b4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

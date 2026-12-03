@@ -43,9 +43,9 @@ similar:
   - acme/design-system#feature-markdown-outliers/src/Banner/Banner.tsx:Banner
   - acme/design-system#feature-markdown-outliers/src/Toast/Toast.tsx:Toast
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 5d6ab8fe0222
+fingerprint: 08fa4ac0e86a
 ---
 
 # Banner
@@ -138,13 +138,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Banner · vendor/ui-kit: [0.93, 0.50] radius: 8, color: #1a7f37
     Banner · fixture/feature-rhodist-ignore: [0.82, 0.88]
-    Chip · fixture/feature-npm-peers: [0.74, 0.79]
+    Chip · fixture/feature-npm-peers: [0.74, 0.80]
     Tag · fixture/feature-unshipped-demo: [0.70, 0.75]
     Banner · fixture/feature-markdown-outliers: [0.59, 0.88]
     Toast · fixture/feature-markdown-outliers: [0.46, 0.77]
     Toast · fixture/feature-vue-imported-props: [0.37, 0.90]
-    ConditionalPortal: [0.09, 0.48]
-    ProgressTracker.StepLabel: [0.08, 0.79]
+    ConditionalPortal: [0.09, 0.41]
+    ProgressTracker.StepLabel: [0.08, 0.82]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -199,6 +199,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `src/Banner.tsx`
 - Read on 2026-12-02
-- Fingerprint `5d6ab8fe0222`
+- Fingerprint `08fa4ac0e86a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

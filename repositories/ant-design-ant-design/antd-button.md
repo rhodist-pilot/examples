@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-close.component.ts:NzModalClose
   - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: fb9b8d0de60a
+fingerprint: 59123193b511
 ---
 
 # Button
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 91% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 68%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -165,14 +165,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Button · antd: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputGroup.ClearButton: [0.82, 0.47]
-    Combobox.ClearButton: [0.77, 0.41]
+    InputGroup.ClearButton: [0.82, 0.49]
+    Combobox.ClearButton: [0.77, 0.44]
     Button · playground-react: [0.38, 0.10]
     NzModalClose: [0.22, 0.49]
-    CopyCodeButton: [0.21, 0.19]
-    AddButton: [0.14, 0.18]
-    IconButton: [0.12, 0.29]
-    Button · playground-vue: [0.08, 0.28]
+    CopyCodeButton: [0.21, 0.22]
+    AddButton: [0.14, 0.21]
+    IconButton: [0.12, 0.33]
+    Button · playground-vue: [0.08, 0.25]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -228,6 +228,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/button/Button.tsx`
 - Read on 2026-12-02
-- Fingerprint `fb9b8d0de60a`
+- Fingerprint `59123193b511`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

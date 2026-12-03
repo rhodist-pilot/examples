@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogPortal.tsx:AlertDialog.Portal
   - leboncoin/spark-web#packages/components/src/dialog/DialogPortal.tsx:Dialog.Portal
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 309c363aa819
+fingerprint: 237e01171bef
 ---
 
 # PurePanel
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 84% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -127,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PurePanel · antd: [0.93, 0.50] radius: 8, color: #1a7f37
-    Image.PreviewGroup: [0.82, 0.21]
-    PurePanel · antd: [0.75, 0.24]
-    Menu.Divider: [0.65, 0.57]
-    AlertDialog.Portal +4 tied: [0.30, 0.13]
+    Image.PreviewGroup: [0.82, 0.14]
+    PurePanel · antd: [0.75, 0.18]
+    Menu.Divider: [0.65, 0.58]
+    AlertDialog.Portal +4 tied: [0.30, 0.14]
     Progress.Track: [0.23, 0.10]
-    Slider: [0.17, 0.55]
-    Listy: [0.12, 0.36]
-    ConfirmDialogWrapper: [0.08, 0.76]
+    Slider: [0.17, 0.56]
+    Listy: [0.12, 0.32]
+    ConfirmDialogWrapper: [0.08, 0.82]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -184,6 +184,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/modal/PurePanel.tsx`
 - Read on 2026-12-02
-- Fingerprint `309c363aa819`
+- Fingerprint `237e01171bef`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

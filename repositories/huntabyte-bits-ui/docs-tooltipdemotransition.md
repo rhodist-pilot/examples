@@ -41,9 +41,9 @@ similar:
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-nested-test.svelte:ContextMenuNestedTest
   - sveltejs/kit#tests/src/tests/dialog/dialog-open-on-mount-test.svelte:DialogOpenOnMountTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3d8ff86c708f
+fingerprint: 617563761fd5
 ---
 
 # TooltipDemoTransition
@@ -185,6 +185,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/tooltip-demo-transition.svelte`
 - Read on 2026-12-02
-- Fingerprint `3d8ff86c708f`
+- Fingerprint `617563761fd5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

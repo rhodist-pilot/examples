@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 46.03
+score: 42.42
 dimensions:
   accessibility: 0.8125
   api-design: 0.5833
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0
   i18n: 0
   performance: 0.8571
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 0.1778
   versioning: null
-findings: 20
+findings: 21
 failing:
   - border-tokens
   - changelog
@@ -34,6 +34,7 @@ failing:
   - input-defaults
   - input-documentation
   - labels-from-page
+  - no-known-vulnerabilities
   - null-tolerance
   - spacing-tokens
   - state-coverage
@@ -50,14 +51,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/components/button.tsx:Button
   - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e181fa6260e2
+fingerprint: 3ffbd7efd3c5
 ---
 
 # RovingFocusToggle
 
-[← all components](../../README.md) · 46.0 · react · rhodist-pilot/primitives
+[← all components](../../README.md) · 42.4 · react · rhodist-pilot/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -67,7 +68,7 @@ fingerprint: e181fa6260e2
 radar-beta
   title RovingFocusToggle
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["RovingFocusToggle"]{0.813, 0.178, 0.583, 0.000, 0.000, 0.857, 0.917, 1.000, 0.000, 0.000, 0.375, 1.000}
+  curve c["RovingFocusToggle"]{0.813, 0.178, 0.583, 0.000, 0.000, 0.857, 0.917, 0.500, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -82,7 +83,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,6 +105,7 @@ radar-beta
 | Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: defaultValue. |
 | Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -144,7 +146,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Page](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md) | 44.5 |
+| [Page](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md) | 40.7 |
 
 ## How it compares
 
@@ -154,12 +156,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RovingFocusToggle: [0.93, 0.50] radius: 8, color: #1a7f37
-    Button · repo/ssr-testing: [0.82, 0.55]
-    SliderHandleUIControlDeprecated: [0.53, 0.75]
-    ProgressTrackerAccessibilityUIControl: [0.47, 0.85]
+    Button · repo/ssr-testing: [0.82, 0.54]
+    SliderHandleUIControlDeprecated: [0.53, 0.76]
+    ProgressTrackerAccessibilityUIControl: [0.47, 0.86]
     Button · playground-react: [0.21, 0.63]
-    CopyCodeButton: [0.20, 0.70]
-    AddButton: [0.18, 0.70]
+    CopyCodeButton: [0.20, 0.72]
+    AddButton: [0.18, 0.72]
     ButtonGroup: [0.15, 0.45]
     Button · fixture/feature-react-composition: [0.08, 0.90]
 ```
@@ -211,6 +213,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `apps/ssr-testing/app/roving-focus-group/roving-focus.client.tsx`
 - Read on 2026-12-02
-- Fingerprint `e181fa6260e2`
+- Fingerprint `3ffbd7efd3c5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

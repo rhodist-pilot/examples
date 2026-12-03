@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 62.24
+score: 58.42
 dimensions:
   accessibility: null
   api-design: 1
   code-quality: 1
   composition: 0.375
-  dependencies: 0.8639
+  dependencies: 0.432
   documentation: 0
   i18n: 1
   performance: 0
@@ -21,13 +21,14 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 11
+findings: 12
 failing:
   - changelog
   - component-description
   - composed-content
   - edge-case-coverage
   - few-runtime-dependencies
+  - no-known-vulnerabilities
   - small-dependency-tree
   - ssr-compatibility
   - state-coverage
@@ -41,14 +42,14 @@ similar:
   - tusen-ai/naive-ui#src/dropdown/src/DropdownDivider.tsx:DropdownDivider
   - leboncoin/spark-web#packages/components/src/input-otp/InputOTPSeparator.tsx:InputOTP.Separator
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 24736c583b2c
+fingerprint: 65b3c09f4123
 ---
 
 # KeyCaster
 
-[← all components](../../README.md) · 62.2 · vue · tailwindlabs/headlessui
+[← all components](../../README.md) · 58.4 · vue · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +59,7 @@ fingerprint: 24736c583b2c
 radar-beta
   title KeyCaster
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["KeyCaster"]{1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.864, 1.000, 0.375, 1.000}
+  curve c["KeyCaster"]{1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.432, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 86% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -91,6 +92,7 @@ radar-beta
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 10 runtime dependencies against a threshold of 3. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: postcss 8.5.3 (high, GHSA-6g55-p6wh-862q, fixed in 8.5.12); postcss 8.5.3 (high, GHSA-r28c-9q8g-f849, fixed in 8.5.18); postcss 8.5.3 (moderate, GHSA-fxqj-rqcc-2cmp, fixed in 8.5.23); and 1 more. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -122,9 +124,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [LayoutChrome](playground-react-layoutchrome.md) | 47.5 |
-| [App](playground-vue-app.md) | 55.1 |
-| [Layout](playground-vue-layout.md) | 59.5 |
+| [LayoutChrome](playground-react-layoutchrome.md) | 44.5 |
+| [App](playground-vue-app.md) | 51.0 |
+| [Layout](playground-vue-layout.md) | 55.7 |
 
 ## How it compares
 
@@ -134,14 +136,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     KeyCaster: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuDivider: [0.82, 0.59]
-    DropdownRenderOption: [0.74, 0.41]
+    MenuDivider: [0.82, 0.64]
+    DropdownRenderOption: [0.74, 0.48]
     Separator: [0.45, 0.90]
-    DropdownDivider: [0.44, 0.58]
-    InputOTP.Separator: [0.24, 0.75]
-    A +3 tied: [0.15, 0.61]
-    Col: [0.11, 0.53]
-    Wave: [0.08, 0.60]
+    DropdownDivider: [0.44, 0.63]
+    InputOTP.Separator: [0.24, 0.79]
+    A +3 tied: [0.15, 0.65]
+    Col: [0.11, 0.58]
+    Wave: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +196,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/vue/src/KeyCaster.vue`
 - Read on 2026-12-02
-- Fingerprint `24736c583b2c`
+- Fingerprint `65b3c09f4123`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

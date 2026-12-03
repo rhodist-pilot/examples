@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.51
+score: 76.68
 dimensions:
   accessibility: 1
   api-design: 0.8333
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxDisclosure.tsx:Combobox.Disclosure
   - leboncoin/spark-web#packages/components/src/tabs/Tabs.tsx:Tabs
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 4d46a79e398b
+fingerprint: 3154a382038a
 ---
 
 # Breadcrumb
 
-[← all components](../../README.md) · 75.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 4d46a79e398b
 radar-beta
   title Breadcrumb
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Breadcrumb"]{1.000, 1.000, 0.833, 0.563, 0.700, 0.167, 0.917, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["Breadcrumb"]{1.000, 1.000, 0.833, 0.563, 0.700, 0.167, 0.917, 0.792, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -127,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Breadcrumb · spark-ui/components: [0.93, 0.50] radius: 8, color: #1a7f37
-    Breadcrumb · naive-ui: [0.82, 0.33]
-    Label: [0.60, 0.35]
+    Breadcrumb · naive-ui: [0.82, 0.25]
+    Label: [0.60, 0.36]
     Popover.CloseButton: [0.29, 0.50]
     Combobox.Disclosure: [0.17, 0.54]
     Tabs · spark-ui/components: [0.14, 0.90]
-    Breadcrumb.Item: [0.12, 0.35]
-    Breadcrumb.Link: [0.11, 0.45]
-    AlertDialog.Overlay +14 tied: [0.08, 0.33]
+    Breadcrumb.Item: [0.12, 0.36]
+    Breadcrumb.Link: [0.11, 0.46]
+    AlertDialog.Overlay +14 tied: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -178,6 +178,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/breadcrumb/Breadcrumb.tsx`
 - Read on 2026-12-02
-- Fingerprint `4d46a79e398b`
+- Fingerprint `3154a382038a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

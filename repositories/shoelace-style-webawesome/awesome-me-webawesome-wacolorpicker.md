@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 70.03
+score: 66.53
 dimensions:
   accessibility: 0.76
   api-design: 0.8582
   code-quality: 0.5958
   composition: 0.625
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: 0
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8308
   token-compliance: 1
   versioning: 1
-findings: 19
+findings: 20
 failing:
   - changelog
   - component-description
@@ -33,6 +33,7 @@ failing:
   - labels-from-page
   - loading-state-handling
   - locale-aware-formatting
+  - no-known-vulnerabilities
   - semantic-elements
   - simple-functions
   - small-files
@@ -49,14 +50,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/switch/switch.ts:WaSwitch
   - shoelace-style/webawesome#packages/webawesome/src/components/popover/popover.ts:WaPopover
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: eef009868000
+fingerprint: 08e4247f81d7
 ---
 
 # WaColorPicker
 
-[← all components](../../README.md) · 70.0 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 66.5 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -66,7 +67,7 @@ fingerprint: eef009868000
 radar-beta
   title WaColorPicker
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaColorPicker"]{0.760, 1.000, 0.858, 0.286, 0.831, 0.167, 0.596, 1.000, 0.000, 0.500, 0.625, 1.000, 1.000}
+  curve c["WaColorPicker"]{0.760, 1.000, 0.858, 0.286, 0.831, 0.167, 0.596, 0.500, 0.000, 0.500, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -81,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 60%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -99,6 +100,7 @@ radar-beta
 | Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Locale-aware formatting | Internationalization | 0% | Dates, numbers and currency are formatted for the reader's locale. | Use locale-aware formatting APIs for dates, numbers and currency. A hardcoded format is correct in one locale and wrong in hundreds. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 1126 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
@@ -156,7 +158,7 @@ quadrantChart
     WaPopover: [0.31, 0.57]
     WaKnownDate: [0.20, 0.90]
     WaRating: [0.12, 0.67]
-    WaToastItem: [0.08, 0.75]
+    WaToastItem: [0.08, 0.74]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -212,6 +214,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/color-picker/color-picker.ts`
 - Read on 2026-12-02
-- Fingerprint `eef009868000`
+- Fingerprint `08e4247f81d7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

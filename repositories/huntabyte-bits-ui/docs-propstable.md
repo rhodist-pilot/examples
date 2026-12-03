@@ -47,9 +47,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/combobox-demo.svelte:ComboboxDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/combobox-demo-auto-scroll-delay.svelte:ComboboxDemoAutoScrollDelay
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bfaccd0cc71a
+fingerprint: f666688a8c06
 ---
 
 # PropsTable
@@ -159,10 +159,10 @@ Table.Root                          when propData.length is true
 | [PropsRequiredBadge](docs-propsrequiredbadge.md) | `./props-required-badge.svelte` | 51.9 |
 | [PropsTypeContent](docs-propstypecontent.md) | `./props-type-content.svelte` | 65.1 |
 | [PropsTypeContentMobile](docs-propstypecontentmobile.md) | `./props-type-content-mobile.svelte` | 56.3 |
-| [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) | `#lib/components/ui/table/index.js` | 72.0 |
-| [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) | `#lib/components/ui/table/index.js` | 71.7 |
+| [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) | `#lib/components/ui/table/index.js` | 73.2 |
+| [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) | `#lib/components/ui/table/index.js` | 73.0 |
 | Table.Head | `#lib/components/ui/table/index.js` | _not audited_ |
-| [Table.Header](../leboncoin-spark-web/spark-ui-components-table-header.md) | `#lib/components/ui/table/index.js` | 74.7 |
+| [Table.Header](../leboncoin-spark-web/spark-ui-components-table-header.md) | `#lib/components/ui/table/index.js` | 76.0 |
 | Table.Root | `#lib/components/ui/table/index.js` | _not audited_ |
 | Table.Row | `#lib/components/ui/table/index.js` | _not audited_ |
 
@@ -246,6 +246,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/api-ref/props/props-table.svelte`
 - Read on 2026-12-02
-- Fingerprint `bfaccd0cc71a`
+- Fingerprint `f666688a8c06`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

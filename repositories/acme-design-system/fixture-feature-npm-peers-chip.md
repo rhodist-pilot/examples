@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.2.0
-score: 78.87
+score: 79.25
 dimensions:
   accessibility: 1
   api-design: 0.75
   code-quality: 1
   composition: 1
-  dependencies: 0.875
+  dependencies: 0.9286
   documentation: 0.9375
   i18n: 0.5
   performance: 1
@@ -36,14 +36,14 @@ similar:
   - ant-design/ant-design#components/button/IconWrapper.tsx:IconWrapper
   - leboncoin/spark-web#packages/components/src/progress-tracker/ProgressTrackerStepLabel.tsx:ProgressTracker.StepLabel
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: dce9caaa35fe
+fingerprint: ee88a2786065
 ---
 
 # Chip
 
-[← all components](../../README.md) · 78.9 · react · acme/design-system
+[← all components](../../README.md) · 79.3 · react · acme/design-system
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -53,7 +53,7 @@ fingerprint: dce9caaa35fe
 radar-beta
   title Chip
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Chip"]{1.000, 1.000, 0.750, 0.938, 0.000, 1.000, 1.000, 0.875, 0.500, 0.500, 1.000, 1.000}
+  curve c["Chip"]{1.000, 1.000, 0.750, 0.938, 0.000, 1.000, 1.000, 0.929, 0.500, 0.500, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,7 +68,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 88% |
+| Dependencies | 0.07 | 70% | 3 of 4 · 1 could not be checked | 93% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -121,13 +121,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Chip · fixture/feature-npm-peers: [0.93, 0.50] radius: 8, color: #1a7f37
-    Tag: [0.82, 0.44]
-    Chip · fixture/feature-vue-indirection: [0.50, 0.74]
-    Table.BulkBarSelectedCount: [0.47, 0.48]
-    IconWrapper: [0.31, 0.48]
-    ProgressTracker.StepLabel: [0.27, 0.50]
-    Badge · fixture/feature-react-wrapper: [0.14, 0.68]
-    Banner · fixture/feature-markdown-outliers: [0.10, 0.62]
+    Tag: [0.82, 0.43]
+    Chip · fixture/feature-vue-indirection: [0.50, 0.72]
+    Table.BulkBarSelectedCount: [0.47, 0.51]
+    IconWrapper: [0.31, 0.47]
+    ProgressTracker.StepLabel: [0.27, 0.52]
+    Badge · fixture/feature-react-wrapper: [0.14, 0.66]
+    Banner · fixture/feature-markdown-outliers: [0.10, 0.61]
     Banner · vendor/ui-kit: [0.08, 0.10]
 ```
 
@@ -181,6 +181,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-npm-peers/src/Chip/Chip.tsx`
 - Read on 2026-12-02
-- Fingerprint `dce9caaa35fe`
+- Fingerprint `ee88a2786065`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

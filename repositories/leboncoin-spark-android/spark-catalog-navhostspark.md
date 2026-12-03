@@ -135,7 +135,7 @@ quadrantChart
     MainButton · spark-catalog +1 tied: [0.38, 0.49]
     MainButton · spark-catalog +1 tied: [0.31, 0.50]
     ChipOutlined +1 tied: [0.28, 0.90]
-    MyCustomElement: [0.22, 0.36]
+    MyCustomElement: [0.22, 0.29]
     Spacer: [0.16, 0.55]
     AvatarFallback +8 tied: [0.08, 0.49]
     CollapsibleTrigger +4 tied: [0.08, 0.48]

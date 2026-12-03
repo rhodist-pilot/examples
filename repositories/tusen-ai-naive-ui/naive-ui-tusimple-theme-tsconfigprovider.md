@@ -42,9 +42,9 @@ similar:
   - tusen-ai/naive-ui#src/form/src/FormItemGridItem.ts:FormItemGridItem
   - tusen-ai/naive-ui#src/form/src/FormItemRow.ts:FormItemRow
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 22d6ee52e851
+fingerprint: 8a3017a4ddf2
 ---
 
 # TsConfigProvider
@@ -188,6 +188,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `themes/tusimple/src/TsConfigProvider.tsx`
 - Read on 2026-12-02
-- Fingerprint `22d6ee52e851`
+- Fingerprint `8a3017a4ddf2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

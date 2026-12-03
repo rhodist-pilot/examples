@@ -43,9 +43,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/checkbox/checkbox.tsx:Checkbox
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/disclosure/disclosure.tsx:Disclosure
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bdfd691d9581
+fingerprint: 90f5fd9748ef
 ---
 
 # Listbox
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 58%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 71% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -161,9 +161,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Home](playground-react-page-examples-listbox-listbox-with-pure-tailwind-ba307042-home.md) | 47.4 |
-| [Home](playground-react-playgrounds-react-page-examples-listbox-listbox-overlaps-home.md) | 47.4 |
-| [App](playground-react-playgrounds-react-page-examples-combinations-form-app.md) | 49.9 |
+| [Home](playground-react-page-examples-listbox-listbox-with-pure-tailwind-ba307042-home.md) | 44.7 |
+| [Home](playground-react-playgrounds-react-page-examples-listbox-listbox-overlaps-home.md) | 44.7 |
+| [App](playground-react-playgrounds-react-page-examples-combinations-form-app.md) | 47.2 |
 
 ## How it compares
 
@@ -236,6 +236,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/components/listbox/listbox.tsx`
 - Read on 2026-12-02
-- Fingerprint `bdfd691d9581`
+- Fingerprint `90f5fd9748ef`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

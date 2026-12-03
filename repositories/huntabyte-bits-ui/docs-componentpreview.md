@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/raycast/item.svelte:Item
   - ant-design/ant-design#components/form/ErrorList.tsx:Form.ErrorList
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 879a0fbf29da
+fingerprint: e6b75ecf55b1
 ---
 
 # ComponentPreview
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/component-preview.svelte`
 - Read on 2026-12-02
-- Fingerprint `879a0fbf29da`
+- Fingerprint `e6b75ecf55b1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

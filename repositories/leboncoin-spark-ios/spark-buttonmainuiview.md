@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerIndicatorUIControl.swift:ProgressTrackerIndicatorUIControl
   - react-component/tabs#es/TabNavList/AddButton.js:AddButton
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6941ef4934fa
+fingerprint: 41759f60965c
 ---
 
 # ButtonMainUIView
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 42%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 99% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -144,8 +144,8 @@ quadrantChart
     ProgressTrackerIndicatorUIControl: [0.35, 0.40]
     AddButton: [0.20, 0.31]
     ProgressTrackerUIControl: [0.13, 0.90]
-    Button · playground-vue: [0.12, 0.46]
-    Button · playground-react: [0.08, 0.18]
+    Button · playground-vue: [0.12, 0.38]
+    Button · playground-react: [0.08, 0.11]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -204,6 +204,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Button/Sources/Core/View/Deprecated/UIKit/Main/ButtonMainUIView.swift`
 - Read on 2026-12-02
-- Fingerprint `6941ef4934fa`
+- Fingerprint `41759f60965c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

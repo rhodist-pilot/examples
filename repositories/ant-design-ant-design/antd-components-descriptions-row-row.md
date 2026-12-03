@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/internal/TableHeaderRowRenderer.tsx:TableHeaderRowRenderer
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/segmentedcontrol/SegmentedControl.kt:SegmentedControlImpl
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9b68054a7293
+fingerprint: 38111093584f
 ---
 
 # Row
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 84% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -130,13 +130,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Row: [0.93, 0.50] radius: 8, color: #1a7f37
-    Item: [0.82, 0.24]
-    SparkTenantTheme · spark-catalog: [0.60, 0.27]
-    FloatingLayer: [0.37, 0.41]
+    Item: [0.82, 0.22]
+    SparkTenantTheme · spark-catalog: [0.60, 0.25]
+    FloatingLayer: [0.37, 0.40]
     TableHeaderRowRenderer: [0.37, 0.10]
     SegmentedControlImpl: [0.33, 0.47]
-    EmphasizeDim1 +7 tied: [0.16, 0.33]
-    SubItem: [0.09, 0.24]
+    EmphasizeDim1 +7 tied: [0.16, 0.32]
+    SubItem: [0.09, 0.22]
     ForcePortalRoot: [0.08, 0.38]
 ```
 
@@ -180,6 +180,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/descriptions/Row.tsx`
 - Read on 2026-12-02
-- Fingerprint `9b68054a7293`
+- Fingerprint `38111093584f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

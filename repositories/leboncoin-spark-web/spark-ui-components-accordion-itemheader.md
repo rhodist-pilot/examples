@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.68
+score: 78.93
 dimensions:
   accessibility: null
   api-design: 0.9167
   code-quality: 1
   composition: 0.375
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogAction.tsx:AlertDialog.Action
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogCancel.tsx:AlertDialog.Cancel
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 94179746e3a3
+fingerprint: c9c152205d56
 ---
 
 # Accordion.ItemHeader
 
-[← all components](../../README.md) · 77.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 78.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 94179746e3a3
 radar-beta
   title Accordion.ItemHeader
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Accordion.ItemHeader"]{1.000, 0.917, 0.563, 0.740, 0.167, 1.000, 0.635, 1.000, 0.500, 0.375, 1.000, 1.000}
+  curve c["Accordion.ItemHeader"]{1.000, 0.917, 0.563, 0.740, 0.167, 1.000, 0.792, 1.000, 0.500, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -123,7 +123,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yAccordion](spark-a11yaccordion.md) | 57.0 |
+| [A11yAccordion](spark-a11yaccordion.md) | 59.7 |
 
 ## How it compares
 
@@ -134,9 +134,9 @@ quadrantChart
     y-axis Low quality --> High quality
     Accordion.ItemHeader: [0.93, 0.50] radius: 8, color: #1a7f37
     Accordion.ItemTrigger: [0.82, 0.53]
-    Accordion.Item +12 tied: [0.37, 0.60]
+    Accordion.Item +12 tied: [0.37, 0.61]
     Popover.Anchor +1 tied: [0.36, 0.30]
-    Popover.Content: [0.29, 0.47]
+    Popover.Content: [0.29, 0.46]
     Menu.CheckboxItem +1 tied: [0.28, 0.77]
     Combobox.Popover: [0.19, 0.33]
     AlertDialog.Description +3 tied: [0.19, 0.10]
@@ -173,6 +173,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/accordion/AccordionItemHeader.tsx`
 - Read on 2026-12-02
-- Fingerprint `94179746e3a3`
+- Fingerprint `c9c152205d56`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menubar/components/menubar-menu.svelte:MenubarMenu
   - storybookjs/storybook#svelte/HOC.svelte:HOC
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 17d4ce1c6c86
+fingerprint: 7286d4e32028
 ---
 
 # Img
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/markdown/img.svelte`
 - Read on 2026-12-02
-- Fingerprint `17d4ce1c6c86`
+- Fingerprint `7286d4e32028`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

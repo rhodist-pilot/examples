@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 47.85
+score: 50.78
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 0.9603
   composition: 0
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.1
   i18n: 0.5714
   performance: 0.4286
@@ -46,14 +46,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-skip-delay.svelte:TooltipDemoSkipDelay
   - tailwindlabs/headlessui#playgrounds/react/page-examples/listbox/listbox-overlaps.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a6969e9e91d4
+fingerprint: 80d15be7e36b
 ---
 
 # OutlineColorPreview
 
-[← all components](../../README.md) · 47.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 50.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +63,7 @@ fingerprint: a6969e9e91d4
 radar-beta
   title OutlineColorPreview
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["OutlineColorPreview"]{1.000, 0.500, 0.100, 0.000, 0.429, 0.960, 0.297, 0.571, 0.000, 0.000, 1.000}
+  curve c["OutlineColorPreview"]{1.000, 0.500, 0.100, 0.000, 0.429, 0.960, 0.649, 0.571, 0.000, 0.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 3 | 57% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -133,7 +133,7 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [CssVariableValue](spark-cssvariablevalue.md) | — | 41.8 |
+| [CssVariableValue](spark-cssvariablevalue.md) | — | 44.7 |
 
 ## How it compares
 
@@ -145,11 +145,11 @@ quadrantChart
     OutlineColorPreview: [0.93, 0.50] radius: 8, color: #1a7f37
     TextColorPreview: [0.82, 0.49]
     BackgroundColorPreview: [0.39, 0.49]
-    CalendarDemoPresets: [0.17, 0.59]
-    TooltipDemoSkipDelay: [0.14, 0.59]
-    Home · playground-react +1 tied: [0.12, 0.49]
-    ProgressDemo: [0.11, 0.64]
-    CustomPortalContainer: [0.08, 0.64]
+    CalendarDemoPresets: [0.17, 0.55]
+    TooltipDemoSkipDelay: [0.14, 0.55]
+    Home · playground-react +1 tied: [0.12, 0.40]
+    ProgressDemo: [0.11, 0.61]
+    CustomPortalContainer: [0.08, 0.54]
     AdaptativeStackIllustrationView: [0.08, 0.90]
 ```
 
@@ -203,6 +203,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `documentation/helpers/TokenPreview/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `a6969e9e91d4`
+- Fingerprint `80d15be7e36b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - react-component/util#es/PortalWrapper.js:PortalWrapper
   - sveltejs/svelte#src/internal/client/render.js:Render
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f5ff7d64f93a
+fingerprint: 7b0ab4e943e9
 ---
 
 # AppCss
@@ -181,6 +181,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/code-renders/app-css.svelte`
 - Read on 2026-12-02
-- Fingerprint `f5ff7d64f93a`
+- Fingerprint `7b0ab4e943e9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

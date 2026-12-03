@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/affix/index.tsx:Affix
   - ant-design/ant-design#components/button/ButtonGroup.tsx:Button.Group
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: afd77ecfb20d
+fingerprint: 4c4b3c0db656
 ---
 
 # BackTop
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 68% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -136,7 +136,7 @@ quadrantChart
     Affix: [0.31, 0.53]
     Button.Group: [0.16, 0.57]
     NotificationProvider: [0.15, 0.28]
-    LinkBox.Raised: [0.15, 0.56]
+    LinkBox.Raised: [0.15, 0.60]
     ScrollNumber: [0.08, 0.61]
 ```
 
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/float-button/BackTop.tsx`
 - Read on 2026-12-02
-- Fingerprint `afd77ecfb20d`
+- Fingerprint `4c4b3c0db656`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

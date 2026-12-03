@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 57.48
+score: 53.05
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 1
   composition: 0.375
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0
   i18n: 0
   performance: 0.8571
@@ -21,13 +21,14 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 11
+findings: 12
 failing:
   - changelog
   - component-description
   - composed-content
   - edge-case-coverage
   - element-access
+  - no-known-vulnerabilities
   - state-coverage
   - style-overrides
   - test-existence
@@ -41,14 +42,14 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/radio-group/page.tsx:Page
   - rhodist-pilot/primitives#apps/ssr-testing/app/dialog/page.tsx:Page
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 4c3a2c7ad454
+fingerprint: 904752ce0ddc
 ---
 
 # Page
 
-[← all components](../../README.md) · 57.5 · react · rhodist-pilot/primitives
+[← all components](../../README.md) · 53.0 · react · rhodist-pilot/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +59,7 @@ fingerprint: 4c3a2c7ad454
 radar-beta
   title Page
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["Page"]{1.000, 0.500, 0.000, 0.000, 0.857, 1.000, 1.000, 0.000, 0.375, 1.000}
+  curve c["Page"]{1.000, 0.500, 0.000, 0.000, 0.857, 1.000, 0.500, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -91,6 +92,7 @@ radar-beta
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -217,6 +219,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `apps/ssr-testing/app/context-menu/page.tsx`
 - Read on 2026-12-02
-- Fingerprint `4c3a2c7ad454`
+- Fingerprint `904752ce0ddc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

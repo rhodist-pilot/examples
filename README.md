@@ -2,7 +2,7 @@
 components: 8159
 pages: 8140
 repositories: 88
-score: 63.67
+score: 63.63
 withFindings: 8158
 dimensions:
   accessibility:
@@ -14,19 +14,19 @@ dimensions:
     below: 5008
     scored: 8159
   code-quality:
-    mean: 0.9548
-    below: 262
+    mean: 0.9549
+    below: 261
     scored: 8159
   composition:
     mean: 0.7408
     below: 2584
     scored: 8159
   dependencies:
-    mean: 0.9774
-    below: 385
+    mean: 0.9727
+    below: 317
     scored: 8159
   documentation:
-    mean: 0.1833
+    mean: 0.1834
     below: 7895
     scored: 8159
   i18n:
@@ -38,7 +38,7 @@ dimensions:
     below: 2091
     scored: 8159
   resilience:
-    mean: 0.2015
+    mean: 0.2014
     below: 4459
     scored: 5768
   security:
@@ -87,19 +87,19 @@ withheldFromComparison: 0
 folded: 0
 contract: 0.1.0
 rhodist: source-10e23495b988
-rose: 713
-fell: 5602
+rose: 389
+fell: 231
 added: 0
 removed: 0
 ---
 
 # Component audit
 
-8159 components, with an average score of 63.7. 8158 have at least one finding. Scored against contract 0.1.0 on 2026-12-02.
+8159 components, with an average score of 63.6. 8158 have at least one finding. Scored against contract 0.1.0 on 2026-12-03.
 
 ## Since the last report
 
-8140 components are in both reports: 713 scored higher and 5602 lower. 19 more are other versions or copies of components counted here, and are not compared on their own. The average score went from 64.5 to 63.7.
+8140 components are in both reports: 389 scored higher and 231 lower. 19 more are other versions or copies of components counted here, and are not compared on their own. The average score went from 63.7 to 63.6.
 
 For which components changed and why, see [progress since the last report](progress.md).
 
@@ -112,8 +112,8 @@ The pairs of components that are most alike, closest first. A smaller distance m
 | Component | Score | Closest to | Score | Distance |
 | :--- | ---: | :--- | ---: | ---: |
 | [Button](repositories/acme-design-system/fixture-calibration-lit-button.md) (acme/design-system) | 95.1 | [Button](repositories/acme-design-system/fixture-calibration-webcomponents-button.md) (acme/design-system) | 95.8 | 0.00 |
-| [ClearPressResponder](repositories/adobe-react-spectrum/react-aria-interactions-clearpressresponder.md) (adobe/react-spectrum) | 67.3 | [FormFieldProvider](repositories/leboncoin-spark-web/spark-ui-components-formfieldprovider.md) (leboncoin/spark-web) | 78.3 | 0.00 |
-| [ClearPressResponder](repositories/adobe-react-spectrum/react-aria-interactions-clearpressresponder.md) (adobe/react-spectrum) | 67.3 | [RadioGroupProvider](repositories/leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) (leboncoin/spark-web) | 78.9 | 0.00 |
+| [ClearPressResponder](repositories/adobe-react-spectrum/react-aria-interactions-clearpressresponder.md) (adobe/react-spectrum) | 67.3 | [FormFieldProvider](repositories/leboncoin-spark-web/spark-ui-components-formfieldprovider.md) (leboncoin/spark-web) | 79.6 | 0.00 |
+| [ClearPressResponder](repositories/adobe-react-spectrum/react-aria-interactions-clearpressresponder.md) (adobe/react-spectrum) | 67.3 | [RadioGroupProvider](repositories/leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) (leboncoin/spark-web) | 80.2 | 0.00 |
 | [DirectiveTestHost](repositories/angular-angular/angular-core-directivetesthost.md) (angular/angular) | 56.7 | [Src](repositories/sveltejs-language-tools/svelte-check-src.md) (sveltejs/language-tools) | 56.6 | 0.00 |
 | [CdkFooterRow](repositories/angular-components/angular-cdk-cdkfooterrow.md) (angular/components) | 63.3 | [CdkHeaderRow](repositories/angular-components/angular-cdk-cdkheaderrow.md) (angular/components) | 63.3 | 0.00 |
 | [CdkFooterRow](repositories/angular-components/angular-cdk-cdkfooterrow.md) (angular/components) | 63.3 | [CdkRow](repositories/angular-components/angular-cdk-cdkrow.md) (angular/components) | 63.3 | 0.00 |
@@ -147,15 +147,15 @@ Components that other components are built on. Fixing one of these improves ever
 
 | Component | Score | Components built on it | Findings |
 | :--- | ---: | ---: | ---: |
-| [Icon](repositories/leboncoin-spark-web/spark-ui-components-icon.md) | 75.6 | 32 | 11 |
-| [Popover.Trigger](repositories/leboncoin-spark-web/spark-ui-components-popover-trigger.md) | 74.6 | 30 | 11 |
-| [Popover.Content](repositories/leboncoin-spark-web/spark-ui-components-popover-content.md) | 77.2 | 29 | 11 |
-| [Dialog.Portal](repositories/leboncoin-spark-web/spark-ui-components-dialog-portal.md) | 65.5 | 24 | 13 |
-| [Select.Trigger](repositories/leboncoin-spark-web/spark-ui-components-select-trigger.md) | 74.7 | 24 | 11 |
-| [Dialog.Content](repositories/leboncoin-spark-web/spark-ui-components-dialog-content.md) | 80.4 | 24 | 11 |
-| [Popover.Portal](repositories/leboncoin-spark-web/spark-ui-components-popover-portal.md) | 70.5 | 23 | 11 |
-| [Select.Item](repositories/leboncoin-spark-web/spark-ui-components-select-item.md) | 78.0 | 22 | 10 |
-| [Dialog.Trigger](repositories/leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | 79.1 | 22 | 11 |
+| [Icon](repositories/leboncoin-spark-web/spark-ui-components-icon.md) | 76.9 | 32 | 11 |
+| [Popover.Trigger](repositories/leboncoin-spark-web/spark-ui-components-popover-trigger.md) | 75.8 | 30 | 11 |
+| [Popover.Content](repositories/leboncoin-spark-web/spark-ui-components-popover-content.md) | 78.3 | 29 | 11 |
+| [Dialog.Portal](repositories/leboncoin-spark-web/spark-ui-components-dialog-portal.md) | 66.8 | 24 | 13 |
+| [Select.Trigger](repositories/leboncoin-spark-web/spark-ui-components-select-trigger.md) | 75.9 | 24 | 11 |
+| [Dialog.Content](repositories/leboncoin-spark-web/spark-ui-components-dialog-content.md) | 81.6 | 24 | 11 |
+| [Popover.Portal](repositories/leboncoin-spark-web/spark-ui-components-popover-portal.md) | 71.7 | 23 | 11 |
+| [Select.Item](repositories/leboncoin-spark-web/spark-ui-components-select-item.md) | 79.2 | 22 | 10 |
+| [Dialog.Trigger](repositories/leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | 80.3 | 22 | 11 |
 | [BaseSparkButton](repositories/leboncoin-spark-android/spark-basesparkbutton.md) | 74.2 | 19 | 13 |
 
 > [!NOTE]
@@ -169,7 +169,7 @@ The findings on the most components. A finding on one component is one fix. The 
 | Finding | Dimension | Components |
 | :--- | :--- | ---: |
 | Component description | Documentation | 7879 of 8159 |
-| Usage examples | Documentation | 7748 of 8159 |
+| Usage examples | Documentation | 7747 of 8159 |
 | Edge-case tests | Testing | 7743 of 8159 |
 | Tests exist | Testing | 6351 of 8159 |
 | Changelog | Documentation | 6020 of 8159 |
@@ -196,9 +196,9 @@ Each dimension's average score across the components it applies to. A component 
 | Accessibility | 71% | 3430 | 4595 |
 | Composition & Integration | 74% | 2584 | 8159 |
 | Versioning & Stability | 89% | 264 | 1587 |
-| Code Quality | 95% | 262 | 8159 |
+| Code Quality | 95% | 261 | 8159 |
 | Design Token Compliance | 97% | 315 | 8159 |
-| Dependencies | 98% | 385 | 8159 |
+| Dependencies | 97% | 317 | 8159 |
 | Security | 99% | 327 | 8159 |
 
 ## What this audit could not see
@@ -207,7 +207,6 @@ Every number in this report depends on what the audit could read. If it missed c
 
 - 5 installed packages ship components in a format Rhodist cannot read yet, so none of their components are in this audit. They are listed below.
 - 3638 components are not audited because the package they are in does not ship them: usually demos, examples and tests. Where they are is listed below.
-- 7664 components were last read by an older version of Rhodist. They are still scored, and the next audit reads them again.
 - 19 components are in use at more than one version. Each has one page, which describes the source or the newest version and lists the 19 others with their scores. Versions of one component are not compared with each other.
 
 ### What was run, and what was not
@@ -217,7 +216,7 @@ Besides reading each component's source code, the audit takes these steps. When 
 | Step | Not done for | Why |
 | :--- | ---: | :--- |
 | Read what the component renders | 84 components | Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. |
-| Find where attributes set on it go | 1160 components | Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. |
+| Find where attributes set on it go | 1159 components | Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. |
 | Read the code its authors wrote | — | Done for every component that needed it. |
 | Lint against the contract's rules | — | Done for every component that needed it. |
 | Check imports against the contract's rules | — | Done for every component that needed it. |
@@ -226,7 +225,7 @@ Besides reading each component's source code, the audit takes these steps. When 
 | Read the installed dependencies | — | Done for every component that needed it. |
 | Read everything its dependencies bring in | 5848 components | Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. |
 | Check peer dependency versions | 5111 components | A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. |
-| Look up security advisories | 472 components | Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. |
+| Look up security advisories | 5074 components | Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. |
 | Look up the newest published versions | 7175 components | The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. |
 
 ### Installed packages Rhodist cannot read yet
@@ -260,10 +259,10 @@ Who changed the contract, when, and why: [contract history](contract-history.md)
 **Checks that may not fit this organization**: when 90% or more of the components a check applies to fail it, the check is more likely wrong for this organization than all of those components are. Compare these with how your teams work. If one does not fit, lower its weight, change its dimension's threshold, or turn it off in the contract.
 
 - Component description (`component-description`, Documentation): 7879 of 8159
-- Usage examples (`usage-examples`, Documentation): 7748 of 8159
+- Usage examples (`usage-examples`, Documentation): 7747 of 8159
 - Edge-case tests (`edge-case-coverage`, Testing): 7743 of 8159
 - Input documentation (`input-documentation`, Documentation): 5369 of 5821
-- Labels from the page (`labels-from-page`, Accessibility): 3113 of 3231
+- Labels from the page (`labels-from-page`, Accessibility): 3113 of 3232
 - Error containment (`error-containment`, Resilience & Error Handling): 658 of 720
 - Pluralization (`pluralization`, Internationalization): 407 of 415
 - Empty state (`empty-state-handling`, Resilience & Error Handling): 381 of 421
@@ -303,7 +302,7 @@ All 8159 components have a page, listed by repository.
 | [justin-chu/react-fast-marquee](repositories/justin-chu-react-fast-marquee/README.md) | 1 | 66.1 | 1 |
 | [leboncoin/spark-android](repositories/leboncoin-spark-android/README.md) | 495 | 69.9 | 495 |
 | [leboncoin/spark-ios](repositories/leboncoin-spark-ios/README.md) | 223 | 74.6 | 223 |
-| [leboncoin/spark-web](repositories/leboncoin-spark-web/README.md) | 582 | 67.7 | 582 |
+| [leboncoin/spark-web](repositories/leboncoin-spark-web/README.md) | 582 | 68.8 | 582 |
 | [mui/base-ui](repositories/mui-base-ui/README.md) | 213 | 64.3 | 213 |
 | [nanxiaobei/antd-img-crop](repositories/nanxiaobei-antd-img-crop/README.md) | 1 | 56.1 | 1 |
 | [NG-ZORRO/ng-zorro-antd](repositories/ng-zorro-ng-zorro-antd/README.md) | 260 | 70.2 | 260 |
@@ -317,20 +316,20 @@ All 8159 components have a page, listed by repository.
 | [react-component/dropdown](repositories/react-component-dropdown/README.md) | 2 | 64.5 | 2 |
 | [react-component/field-form](repositories/react-component-field-form/README.md) | 1 | 70.4 | 1 |
 | [react-component/input](repositories/react-component-input/README.md) | 4 | 65.8 | 4 |
-| [react-component/input-number](repositories/react-component-input-number/README.md) | 1 | 68.8 | 1 |
+| [react-component/input-number](repositories/react-component-input-number/README.md) | 1 | 68.9 | 1 |
 | [react-component/listy](repositories/react-component-listy/README.md) | 4 | 60.6 | 4 |
 | [react-component/mentions](repositories/react-component-mentions/README.md) | 1 | 60.6 | 1 |
 | [react-component/menu](repositories/react-component-menu/README.md) | 5 | 65.2 | 5 |
 | [react-component/notification](repositories/react-component-notification/README.md) | 3 | 65.3 | 3 |
 | [react-component/progress](repositories/react-component-progress/README.md) | 1 | 61.8 | 1 |
 | [react-component/qrcode](repositories/react-component-qrcode/README.md) | 2 | 65.1 | 2 |
-| [react-component/rate](repositories/react-component-rate/README.md) | 2 | 63.5 | 2 |
+| [react-component/rate](repositories/react-component-rate/README.md) | 2 | 64.7 | 2 |
 | [react-component/resize-observer](repositories/react-component-resize-observer/README.md) | 2 | 58.6 | 2 |
 | [react-component/segmented](repositories/react-component-segmented/README.md) | 1 | 68.3 | 1 |
 | [react-component/select](repositories/react-component-select/README.md) | 9 | 61.2 | 9 |
 | [react-component/slider](repositories/react-component-slider/README.md) | 3 | 59.6 | 3 |
 | [react-component/steps](repositories/react-component-steps/README.md) | 1 | 63.7 | 1 |
-| [react-component/switch](repositories/react-component-switch/README.md) | 1 | 72.5 | 1 |
+| [react-component/switch](repositories/react-component-switch/README.md) | 1 | 73.7 | 1 |
 | [react-component/table](repositories/react-component-table/README.md) | 6 | 57.0 | 6 |
 | [react-component/tabs](repositories/react-component-tabs/README.md) | 6 | 63.0 | 6 |
 | [react-component/tooltip](repositories/react-component-tooltip/README.md) | 1 | 69.1 | 1 |
@@ -343,14 +342,14 @@ All 8159 components have a page, listed by repository.
 | [react-component/virtual-list](repositories/react-component-virtual-list/README.md) | 4 | 62.7 | 4 |
 | [react-grid-layout/react-draggable](repositories/react-grid-layout-react-draggable/README.md) | 1 | 50.5 | 1 |
 | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 33.4 | 1 |
-| [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 59 | 53.9 | 59 |
-| [shoelace-style/webawesome](repositories/shoelace-style-webawesome/README.md) | 83 | 76.4 | 83 |
+| [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 59 | 49.7 | 59 |
+| [shoelace-style/webawesome](repositories/shoelace-style-webawesome/README.md) | 83 | 72.5 | 83 |
 | [storybookjs/storybook](repositories/storybookjs-storybook/README.md) | 5 | 55.1 | 5 |
 | [svecosystem/mode-watcher](repositories/svecosystem-mode-watcher/README.md) | 3 | 65.5 | 3 |
 | [sveltejs/kit](repositories/sveltejs-kit/README.md) | 165 | 70.6 | 165 |
 | [sveltejs/language-tools](repositories/sveltejs-language-tools/README.md) | 1 | 56.6 | 1 |
 | [sveltejs/svelte](repositories/sveltejs-svelte/README.md) | 11 | 53.2 | 11 |
-| [tailwindlabs/headlessui](repositories/tailwindlabs-headlessui/README.md) | 185 | 64.5 | 185 |
+| [tailwindlabs/headlessui](repositories/tailwindlabs-headlessui/README.md) | 185 | 63.0 | 185 |
 | [tailwindlabs/heroicons](repositories/tailwindlabs-heroicons/README.md) | 460 | 71.9 | 460 |
 | [theKashey/react-remove-scroll](repositories/thekashey-react-remove-scroll/README.md) | 4 | 74.6 | 4 |
 | [timolins/react-hot-toast](repositories/timolins-react-hot-toast/README.md) | 3 | 57.5 | 3 |
@@ -358,7 +357,7 @@ All 8159 components have a page, listed by repository.
 | [umijs/dumi](repositories/umijs-dumi/README.md) | 2 | 60.4 | 2 |
 | [vendor/chart-kit](repositories/vendor-chart-kit/README.md) | 2 | 67.4 | 2 |
 | [vendor/ui-kit](repositories/vendor-ui-kit/README.md) | 2 | 66.9 | 2 |
-| [vercel/next.js](repositories/vercel-next-js/README.md) | 24 | 53.4 | 24 |
+| [vercel/next.js](repositories/vercel-next-js/README.md) | 24 | 50.8 | 24 |
 | [vitejs/vite-plugin-vue](repositories/vitejs-vite-plugin-vue/README.md) | 2 | 55.6 | 2 |
 | [vuejs/router](repositories/vuejs-router/README.md) | 4 | 64.3 | 4 |
 | [vuejs/test-utils](repositories/vuejs-test-utils/README.md) | 3 | 57.5 | 3 |

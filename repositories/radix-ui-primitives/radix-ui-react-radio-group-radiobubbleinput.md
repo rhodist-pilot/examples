@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/one-time-password-field/src/one-time-password-field.tsx:OneTimePasswordFieldHiddenInput
   - radix-ui/primitives#packages/react/switch/src/switch.tsx:SwitchTrigger
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c2065f79cd3c
+fingerprint: e0986ab5bede
 ---
 
 # RadioBubbleInput
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 57%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -155,13 +155,13 @@ quadrantChart
     y-axis Low quality --> High quality
     RadioBubbleInput +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     MenuItem: [0.82, 0.43]
-    OneTimePasswordFieldHiddenInput: [0.69, 0.60]
-    SwitchTrigger: [0.37, 0.58]
-    LinkButton · repo/ssr-testing +1 tied: [0.33, 0.24]
+    OneTimePasswordFieldHiddenInput: [0.69, 0.59]
+    SwitchTrigger: [0.37, 0.57]
+    LinkButton · repo/ssr-testing +1 tied: [0.33, 0.16]
     FileUpload.ItemDeleteTrigger +1 tied: [0.20, 0.90]
-    SliderBubbleInput: [0.14, 0.66]
+    SliderBubbleInput: [0.14, 0.65]
     CloseButton: [0.10, 0.53]
-    AccordionTrigger: [0.08, 0.90]
+    AccordionTrigger: [0.08, 0.86]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -206,6 +206,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/react/radio-group/src/radio.tsx`
 - Read on 2026-12-02
-- Fingerprint `c2065f79cd3c`
+- Fingerprint `e0986ab5bede`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

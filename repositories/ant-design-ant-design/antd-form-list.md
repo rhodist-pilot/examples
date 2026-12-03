@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/skeleton/SkeletonItem.tsx:Skeleton.Rectangle
   - ant-design/ant-design#components/rate/index.tsx:Rate
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 92aeec5239ae
+fingerprint: 5805b0b5a01b
 ---
 
 # Form.List
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -133,12 +133,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Form.List: [0.93, 0.50] radius: 8, color: #1a7f37
-    Table.Body: [0.82, 0.50]
+    Table.Body: [0.82, 0.55]
     NzResizeHandles: [0.59, 0.43]
-    Skeleton.Circle: [0.20, 0.69]
-    Skeleton.Rectangle: [0.19, 0.61]
+    Skeleton.Circle: [0.20, 0.74]
+    Skeleton.Rectangle: [0.19, 0.66]
     Rate: [0.16, 0.30]
-    Slider.Value: [0.16, 0.61]
+    Slider.Value: [0.16, 0.66]
     Form.ErrorList: [0.10, 0.53]
     StatusProvider: [0.08, 0.10]
 ```
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/form/FormList.tsx`
 - Read on 2026-12-02
-- Fingerprint `92aeec5239ae`
+- Fingerprint `5805b0b5a01b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

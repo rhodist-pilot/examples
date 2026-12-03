@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.59
+score: 82.99
 dimensions:
   accessibility: null
   api-design: 0.8
   code-quality: 1
   composition: 0.625
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: null
   performance: 0.1667
@@ -39,14 +39,14 @@ similar:
   - vercel/next.js#dist/esm/client/components/error-boundary.js:ErrorBoundaryHandler
   - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/frozen.tsx:Frozen
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3d8309942363
+fingerprint: 1b95f6e327ea
 ---
 
 # FileUpload.Context
 
-[← all components](../../README.md) · 81.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 83.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: 3d8309942363
 radar-beta
   title FileUpload.Context
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["FileUpload.Context"]{1.000, 0.800, 0.813, 0.780, 0.167, 1.000, 0.635, 0.625, 1.000, 1.000}
+  curve c["FileUpload.Context"]{1.000, 0.800, 0.813, 0.780, 0.167, 1.000, 0.792, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -126,7 +126,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yFileUpload](spark-a11yfileupload.md) | 51.5 |
+| [A11yFileUpload](spark-a11yfileupload.md) | 54.6 |
 
 ## Measures the same as
 
@@ -144,13 +144,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FileUpload.Context +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Providers: [0.82, 0.16]
+    Providers: [0.82, 0.10]
     ErrorBoundaryHandler · next +1 tied: [0.79, 0.10]
     Frozen: [0.64, 0.22]
-    Carousel.PagePicker: [0.36, 0.31]
-    AnimatedButtons +1 tied: [0.15, 0.31]
-    FormFieldDynamicUIView: [0.14, 0.55]
-    CommandWrapper: [0.11, 0.31]
+    Carousel.PagePicker: [0.36, 0.32]
+    AnimatedButtons +1 tied: [0.15, 0.33]
+    FormFieldDynamicUIView: [0.14, 0.53]
+    CommandWrapper: [0.11, 0.30]
     Transform: [0.08, 0.21]
 ```
 
@@ -203,6 +203,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/file-upload/FileUploadContext.tsx`
 - Read on 2026-12-02
-- Fingerprint `3d8309942363`
+- Fingerprint `1b95f6e327ea`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

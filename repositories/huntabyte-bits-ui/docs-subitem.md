@@ -44,9 +44,9 @@ similar:
   - adobe/react-spectrum#src/PressResponder.tsx:ClearPressResponder
   - leboncoin/spark-web#packages/components/src/form-field/FormFieldProvider.tsx:FormFieldProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 323c58bed1c9
+fingerprint: 05e73cd64cd7
 ---
 
 # SubItem
@@ -146,7 +146,7 @@ quadrantChart
     Item: [0.82, 0.53]
     LocaleProvider: [0.68, 0.72]
     MotionWrapper: [0.59, 0.87]
-    ClearPressResponder +2 tied: [0.55, 0.84]
+    ClearPressResponder +2 tied: [0.55, 0.86]
     DirectionProvider +1 tied: [0.46, 0.71]
     SizeContextProvider: [0.42, 0.90]
     DisabledContextProvider: [0.42, 0.90]
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/examples/command/raycast/sub-item.svelte`
 - Read on 2026-12-02
-- Fingerprint `323c58bed1c9`
+- Fingerprint `05e73cd64cd7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

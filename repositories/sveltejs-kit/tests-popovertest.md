@@ -44,9 +44,9 @@ similar:
   - sveltejs/kit#tests/src/tests/link-preview/link-preview-test.svelte:LinkPreviewTest
   - sveltejs/kit#tests/src/tests/link-preview/link-preview-force-mount-test.svelte:LinkPreviewForceMountTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 71a01d6349af
+fingerprint: 7826ff9d1be8
 ---
 
 # PopoverTest
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -139,13 +139,13 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Popover.Arrow](../leboncoin-spark-web/spark-ui-components-popover-arrow.md) | `bits-ui` | 73.4 |
+| [Popover.Arrow](../leboncoin-spark-web/spark-ui-components-popover-arrow.md) | `bits-ui` | 74.7 |
 | Popover.Close | `bits-ui` | _not audited_ |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 77.2 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
 | Popover.Overlay | `bits-ui` | _not audited_ |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 70.5 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 74.6 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -219,6 +219,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `tests/src/tests/popover/popover-test.svelte`
 - Read on 2026-12-02
-- Fingerprint `71a01d6349af`
+- Fingerprint `7826ff9d1be8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

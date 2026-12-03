@@ -44,9 +44,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerAccessibilityUIControl.swift:ProgressTrackerAccessibilityUIControl
   - tailwindlabs/headlessui#playgrounds/vue/src/components/Button.vue:Button
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: dd065c475389
+fingerprint: 5db3d0bf10c1
 ---
 
 # CopyCodeButton
@@ -139,14 +139,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CopyCodeButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    Button · playground-react: [0.82, 0.38]
+    Button · playground-react: [0.82, 0.32]
     Button · docs: [0.73, 0.56]
     AddButton: [0.65, 0.49]
     ProgressTrackerAccessibilityUIControl: [0.30, 0.76]
-    Button · playground-vue: [0.30, 0.62]
+    Button · playground-vue: [0.30, 0.54]
     NzModalClose: [0.22, 0.90]
     DialogClose +1 tied: [0.17, 0.69]
-    Page: [0.08, 0.42]
+    Page: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/copy-code-button.svelte`
 - Read on 2026-12-02
-- Fingerprint `dd065c475389`
+- Fingerprint `5db3d0bf10c1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

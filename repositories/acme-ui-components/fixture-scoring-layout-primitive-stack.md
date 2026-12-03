@@ -32,9 +32,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demo-container.svelte:DemoContainer
   - leboncoin/spark-android#catalog/src/main/kotlin/com/adevinta/spark/catalog/BenchmarkActivity.kt:ScenarioShowcase
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 25548d079569
+fingerprint: 376f3ed5c1e3
 ---
 
 # Stack
@@ -109,13 +109,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Stack: [0.93, 0.50] radius: 8, color: #1a7f37
     CatalogTabBar: [0.82, 0.21]
-    ScrollingList.Controls: [0.75, 0.47]
+    ScrollingList.Controls: [0.75, 0.48]
     SparkBadgedBox: [0.53, 0.48]
     DemoContainer: [0.49, 0.32]
     ScenarioShowcase: [0.34, 0.10]
     Space.Addon: [0.25, 0.41]
-    Carousel.Controls: [0.14, 0.45]
-    Carousel.Slides: [0.08, 0.43]
+    Carousel.Controls: [0.14, 0.46]
+    Carousel.Slides: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -171,6 +171,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `scoring-layout-primitive/src/Stack.tsx`
 - Read on 2026-12-02
-- Fingerprint `25548d079569`
+- Fingerprint `376f3ed5c1e3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

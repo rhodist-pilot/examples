@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 59.63
+score: 62.52
 dimensions:
   accessibility: 1
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: null
   performance: 0.4286
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Chip.tsx:A11yChip
   - leboncoin/spark-web#e2e/a11y/pages/Divider.tsx:A11yDivider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b565155704e4
+fingerprint: d2180df21b9c
 ---
 
 # A11yRating
 
-[← all components](../../README.md) · 59.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 62.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: b565155704e4
 radar-beta
   title A11yRating
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
-  curve c["A11yRating"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.375, 1.000}
+  curve c["A11yRating"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -119,7 +119,7 @@ section
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Rating](spark-ui-components-rating.md) | `@spark-ui/components/rating` | 73.9 |
+| [Rating](spark-ui-components-rating.md) | `@spark-ui/components/rating` | 75.0 |
 
 ## How it compares
 
@@ -131,12 +131,12 @@ quadrantChart
     A11yRating: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yRatingDisplay: [0.82, 0.50]
     A11yStepper: [0.27, 0.50]
-    A11yPagination: [0.21, 0.39]
+    A11yPagination: [0.21, 0.38]
     A11yChip: [0.18, 0.10]
     A11yDivider: [0.17, 0.17]
-    A11yToast: [0.12, 0.28]
-    A11ySwitch: [0.09, 0.39]
-    A11yBreadcrumb: [0.08, 0.39]
+    A11yToast: [0.12, 0.29]
+    A11ySwitch: [0.09, 0.38]
+    A11yBreadcrumb: [0.08, 0.38]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/Rating.tsx`
 - Read on 2026-12-02
-- Fingerprint `b565155704e4`
+- Fingerprint `d2180df21b9c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.18
+score: 80.31
 dimensions:
   accessibility: 1
   api-design: 0.75
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/circular-meter/CircularMeterContent.tsx:CircularMeter.Content
   - ant-design/ant-design#components/space/Addon.tsx:Space.Addon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: d7a1b8782715
+fingerprint: 7ce6da841036
 ---
 
 # Carousel.Slide
 
-[← all components](../../README.md) · 79.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: d7a1b8782715
 radar-beta
   title Carousel.Slide
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Carousel.Slide"]{1.000, 1.000, 0.750, 0.563, 0.700, 0.167, 1.000, 0.635, 1.000, 0.400, 1.000, 1.000, 1.000}
+  curve c["Carousel.Slide"]{1.000, 1.000, 0.750, 0.563, 0.700, 0.167, 1.000, 0.792, 1.000, 0.400, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -121,8 +121,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [OneSlidePerMove](spark-oneslidepermove.md) | 64.8 |
-| [TwoSlidesPerPage](spark-twoslidesperpage.md) | 64.8 |
+| [OneSlidePerMove](spark-oneslidepermove.md) | 67.5 |
+| [TwoSlidesPerPage](spark-twoslidesperpage.md) | 67.5 |
 
 ## How it compares
 
@@ -132,13 +132,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Carousel.Slide: [0.93, 0.50] radius: 8, color: #1a7f37
-    Avatar.Placeholder: [0.82, 0.37]
+    Avatar.Placeholder: [0.82, 0.38]
     Carousel.Controls: [0.45, 0.52]
-    Carousel.Slides: [0.37, 0.47]
-    CircularMeter.Content: [0.30, 0.20]
-    Space.Addon: [0.29, 0.36]
-    Skeleton.Node: [0.12, 0.45]
-    NIconWrapper: [0.10, 0.18]
+    Carousel.Slides: [0.37, 0.48]
+    CircularMeter.Content: [0.30, 0.23]
+    Space.Addon: [0.29, 0.34]
+    Skeleton.Node: [0.12, 0.42]
+    NIconWrapper: [0.10, 0.17]
     Timeline: [0.08, 0.10]
 ```
 
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/carousel/CarouselSlide.tsx`
 - Read on 2026-12-02
-- Fingerprint `d7a1b8782715`
+- Fingerprint `7ce6da841036`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

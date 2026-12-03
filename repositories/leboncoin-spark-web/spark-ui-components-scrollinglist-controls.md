@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 82.63
+score: 83.89
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.6875
   i18n: 1
   performance: 0.1667
@@ -39,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/carousel/CarouselViewport.tsx:Carousel.Viewport
   - leboncoin/spark-web#packages/components/src/icon/Icon.tsx:Icon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: cd291c1ddab7
+fingerprint: 16d765cf8c36
 ---
 
 # ScrollingList.Controls
 
-[← all components](../../README.md) · 82.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 83.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: cd291c1ddab7
 radar-beta
   title ScrollingList.Controls
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["ScrollingList.Controls"]{1.000, 0.833, 0.688, 0.700, 0.167, 1.000, 0.635, 1.000, 1.000, 1.000, 1.000, 1.000}
+  curve c["ScrollingList.Controls"]{1.000, 0.833, 0.688, 0.700, 0.167, 1.000, 0.792, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -122,13 +122,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ScrollingList.Controls: [0.93, 0.50] radius: 8, color: #1a7f37
     Carousel.Controls: [0.82, 0.46]
-    CircularMeter.Content: [0.29, 0.32]
-    AnimatedButtons +1 tied: [0.26, 0.30]
+    CircularMeter.Content: [0.29, 0.33]
+    AnimatedButtons +1 tied: [0.26, 0.32]
     Icon: [0.14, 0.40]
     CommandWrapper: [0.13, 0.29]
     Steps: [0.12, 0.10]
-    Skeleton.Node: [0.09, 0.43]
-    Space.Addon: [0.08, 0.39]
+    Skeleton.Node: [0.09, 0.41]
+    Space.Addon: [0.08, 0.38]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -182,6 +182,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/scrolling-list/ScrollingListControls.tsx`
 - Read on 2026-12-02
-- Fingerprint `cd291c1ddab7`
+- Fingerprint `16d765cf8c36`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

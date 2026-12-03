@@ -38,9 +38,9 @@ similar:
   - acme/design-system#calibration-vue/src/Button/Button.vue:Button
   - acme/design-system#calibration-compose/acme-button/src/main/kotlin/com/acme/design/Button.kt:Button
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 46eff0e9a38b
+fingerprint: 926306eee224
 ---
 
 # Button
@@ -196,6 +196,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `calibration-uikit/Sources/AcmeButtonUIKit/Button.swift`
 - Read on 2026-12-02
-- Fingerprint `46eff0e9a38b`
+- Fingerprint `926306eee224`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

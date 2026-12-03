@@ -36,9 +36,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/SegmentedControl/Sources/Core/View/Internal/SparkSegmentedControlItemRenderer.swift:SparkSegmentedControlItemRenderer
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/image/AvatarAddonScope.kt:OnlineIndicator
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3fc452e8d8c4
+fingerprint: d151f14892ee
 ---
 
 # ProgressBarContentViewDeprecated
@@ -68,7 +68,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -131,13 +131,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ProgressBarContentViewDeprecated: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkSegmentedControlItemAccessibilityRenderer +1 tied: [0.82, 0.38]
-    PopoverViewDeprecated: [0.81, 0.24]
-    SparkSegmentedControlItemRenderer: [0.73, 0.37]
-    OnlineIndicator: [0.21, 0.48]
-    PopperContent: [0.17, 0.30]
+    SparkSegmentedControlItemAccessibilityRenderer +1 tied: [0.82, 0.39]
+    PopoverViewDeprecated: [0.81, 0.26]
+    SparkSegmentedControlItemRenderer: [0.73, 0.39]
+    OnlineIndicator: [0.21, 0.49]
+    PopperContent: [0.17, 0.32]
     Home · playground-react +2 tied: [0.14, 0.11]
-    PurePanel: [0.09, 0.39]
+    PurePanel: [0.09, 0.40]
     Home · playground-react: [0.08, 0.10]
 ```
 
@@ -191,6 +191,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarContentViewDeprecated.swift`
 - Read on 2026-12-02
-- Fingerprint `3fc452e8d8c4`
+- Fingerprint `d151f14892ee`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

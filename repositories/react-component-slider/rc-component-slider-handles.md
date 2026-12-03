@@ -43,9 +43,9 @@ similar:
   - react-component/slider#es/Handles/Handle.js:Handle
   - react-component/listy#es/RawList/index.js:RawListWithRef
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 03474bb7fd04
+fingerprint: 245eac56753f
 ---
 
 # Handles
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 3%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -116,6 +116,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -150,14 +151,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Handles: [0.93, 0.50] radius: 8, color: #1a7f37
-    ForwardBubbleList: [0.82, 0.35]
+    ForwardBubbleList: [0.82, 0.36]
     ScrollBar: [0.47, 0.10]
-    Notifications: [0.34, 0.33]
-    Handle: [0.32, 0.18]
+    Notifications: [0.34, 0.34]
+    Handle: [0.32, 0.19]
     RawListWithRef: [0.19, 0.39]
-    ThoughtChain: [0.17, 0.22]
-    FixedHolder: [0.09, 0.29]
-    ResponseBodyLine: [0.08, 0.31]
+    ThoughtChain: [0.17, 0.23]
+    FixedHolder: [0.09, 0.30]
+    ResponseBodyLine: [0.08, 0.32]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -216,6 +217,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `es/Handles/index.js`
 - Read on 2026-12-02
-- Fingerprint `03474bb7fd04`
+- Fingerprint `245eac56753f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

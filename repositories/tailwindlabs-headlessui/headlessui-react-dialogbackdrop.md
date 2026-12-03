@@ -40,9 +40,9 @@ similar:
   - radix-ui/primitives#packages/react/tooltip/src/tooltip.tsx:TooltipContent
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverAnchor
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6ebe58d73f62
+fingerprint: d960f314d225
 ---
 
 # DialogBackdrop
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -129,7 +129,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Home](playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) | 47.4 |
+| [Home](playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) | 44.5 |
 
 ## How it compares
 
@@ -176,6 +176,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/components/dialog/dialog.tsx`
 - Read on 2026-12-02
-- Fingerprint `6ebe58d73f62`
+- Fingerprint `d960f314d225`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

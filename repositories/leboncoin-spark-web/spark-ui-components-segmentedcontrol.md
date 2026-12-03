@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.73
+score: 80.82
 dimensions:
   accessibility: 0.75
   api-design: 0.8571
   code-quality: 0.9042
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7708
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialog.tsx:AlertDialog
   - leboncoin/spark-web#e2e/components/form/fields/InputField.tsx:InputField
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e1ff1e4d1266
+fingerprint: 7d39cec1ed48
 ---
 
 # SegmentedControl
 
-[← all components](../../README.md) · 79.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: e1ff1e4d1266
 radar-beta
   title SegmentedControl
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SegmentedControl"]{0.750, 1.000, 0.857, 0.771, 0.800, 0.167, 0.904, 0.635, 1.000, 0.667, 0.750, 1.000, 1.000}
+  curve c["SegmentedControl"]{0.750, 1.000, 0.857, 0.771, 0.800, 0.167, 0.904, 0.792, 1.000, 0.667, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -131,11 +131,11 @@ quadrantChart
     Slider: [0.82, 0.52]
     RadioGroup · spark-ui/components: [0.47, 0.52]
     ToggleGroup: [0.36, 0.50]
-    AlertDialog: [0.18, 0.47]
+    AlertDialog: [0.18, 0.48]
     InputField: [0.15, 0.10]
     CheckboxGroup: [0.13, 0.44]
     Stepper: [0.09, 0.50]
-    InputGroup: [0.08, 0.38]
+    InputGroup: [0.08, 0.37]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/segmented-control/SegmentedControl.tsx`
 - Read on 2026-12-02
-- Fingerprint `e1ff1e4d1266`
+- Fingerprint `7d39cec1ed48`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

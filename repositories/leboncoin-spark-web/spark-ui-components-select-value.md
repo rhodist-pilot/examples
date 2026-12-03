@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 72.35
+score: 73.48
 dimensions:
   accessibility: 0.6667
   api-design: 0.8333
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.625
   i18n: 0
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxItemText.tsx:Combobox.ItemText
   - leboncoin/spark-web#packages/components/src/select/SelectTrigger.tsx:Select.Trigger
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7cdc6681c040
+fingerprint: 0d385ca56572
 ---
 
 # Select.Value
 
-[← all components](../../README.md) · 72.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 73.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 7cdc6681c040
 radar-beta
   title Select.Value
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Select.Value"]{0.667, 1.000, 0.833, 0.625, 0.700, 0.167, 1.000, 0.635, 0.000, 0.250, 1.000, 1.000, 1.000}
+  curve c["Select.Value"]{0.667, 1.000, 0.833, 0.625, 0.700, 0.167, 1.000, 0.792, 0.000, 0.250, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -123,14 +123,14 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11ySelect](spark-a11yselect.md) | 52.9 |
+| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-select-page-page.md) | 53.0 |
 | [SelectDemo](../huntabyte-bits-ui/docs-selectdemo.md) | 54.1 |
 | [SelectDemoAutoScrollDelay](../huntabyte-bits-ui/docs-selectdemoautoscrolldelay.md) | 54.1 |
 | [SelectDemoCustomValue](../huntabyte-bits-ui/docs-selectdemocustomvalue.md) | 54.1 |
 | [SelectDemoMultiple](../huntabyte-bits-ui/docs-selectdemomultiple.md) | 54.1 |
 | [SelectDemoTransition](../huntabyte-bits-ui/docs-selectdemotransition.md) | 54.1 |
 | [SelectDemoCustom](../huntabyte-bits-ui/docs-selectdemocustom.md) | 54.6 |
-| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-select-page-page.md) | 57.5 |
+| [A11ySelect](spark-a11yselect.md) | 55.6 |
 | [SelectValueChildrenMultiTest](../sveltejs-kit/tests-selectvaluechildrenmultitest.md) | 70.7 |
 | [SelectValueChildTest](../sveltejs-kit/tests-selectvaluechildtest.md) | 70.7 |
 | [SelectValueLabelPersistSingleTest](../sveltejs-kit/tests-selectvaluelabelpersistsingletest.md) | 71.7 |
@@ -144,11 +144,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Select.Value: [0.93, 0.50] radius: 8, color: #1a7f37
-    Dropdown.Value: [0.82, 0.71]
-    Combobox.ItemIndicator +1 tied: [0.61, 0.44]
+    Dropdown.Value: [0.82, 0.72]
+    Combobox.ItemIndicator +1 tied: [0.61, 0.46]
     Combobox.ItemText: [0.27, 0.90]
     Select.Trigger: [0.25, 0.76]
-    Breadcrumb.Separator: [0.22, 0.76]
+    Breadcrumb.Separator: [0.22, 0.75]
     Combobox.Empty: [0.13, 0.90]
     Dropdown.ItemText: [0.09, 0.70]
     Combobox.Label +1 tied: [0.08, 0.87]
@@ -201,6 +201,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/select/SelectValue.tsx`
 - Read on 2026-12-02
-- Fingerprint `7cdc6681c040`
+- Fingerprint `0d385ca56572`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

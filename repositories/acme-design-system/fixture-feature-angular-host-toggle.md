@@ -35,9 +35,9 @@ similar:
   - acme/design-system#src/Switch/Switch.tsx:Switch
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/toggles/SwitchExamples.kt:SwitchPair
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 528f9e1e3305
+fingerprint: 4232650f699d
 ---
 
 # Toggle
@@ -181,6 +181,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-angular-host/src/toggle/toggle.component.ts`
 - Read on 2026-12-02
-- Fingerprint `528f9e1e3305`
+- Fingerprint `4232650f699d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

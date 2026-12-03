@@ -46,9 +46,9 @@ similar:
   - ant-design/ant-design#components/drawer/DrawerPanel.tsx:DrawerPanel
   - ant-design/ant-design#components/list/Item.tsx:Meta
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 13d188688cc6
+fingerprint: 1d4b2e9fe9c8
 ---
 
 # Transfer.List
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 91% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 64%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 40%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -222,6 +222,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/transfer/Section.tsx`
 - Read on 2026-12-02
-- Fingerprint `13d188688cc6`
+- Fingerprint `1d4b2e9fe9c8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

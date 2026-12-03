@@ -47,9 +47,9 @@ similar:
   - sveltejs/kit#tests/src/tests/accordion/accordion-single-test-controlled.svelte:AccordionSingleTestControlled
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/component-examples/nested/hidden.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0b40b583817d
+fingerprint: a7355da4e241
 ---
 
 # ThemeSwitcher
@@ -140,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ThemeSwitcher: [0.93, 0.50] radius: 8, color: #1a7f37
-    ConditionalPortal: [0.82, 0.42]
-    CalendarDemoPresets: [0.74, 0.10]
+    ConditionalPortal: [0.82, 0.32]
+    CalendarDemoPresets: [0.74, 0.19]
     Home · playground-react: [0.61, 0.10]
-    AccordionSingleTestControlled: [0.31, 0.78]
-    Home · playground-react +1 tied: [0.25, 0.16]
-    RatingGroupDemoNoHover +1 tied: [0.23, 0.10]
-    PropCopy: [0.16, 0.53]
-    MeterDemo: [0.08, 0.27]
+    AccordionSingleTestControlled: [0.31, 0.72]
+    Home · playground-react +1 tied: [0.25, 0.14]
+    RatingGroupDemoNoHover +1 tied: [0.23, 0.19]
+    PropCopy: [0.16, 0.52]
+    MeterDemo: [0.08, 0.32]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/examples/command/theme-switcher.svelte`
 - Read on 2026-12-02
-- Fingerprint `0b40b583817d`
+- Fingerprint `a7355da4e241`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

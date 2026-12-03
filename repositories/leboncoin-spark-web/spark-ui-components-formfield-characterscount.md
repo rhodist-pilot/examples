@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.92
+score: 80.05
 dimensions:
   accessibility: 1
   api-design: 0.875
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7625
   i18n: 0.5
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/radio-group/Radio.tsx:RadioGroup.Radio
   - leboncoin/spark-web#packages/components/src/checkbox/Checkbox.tsx:Checkbox
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 938ab09b0860
+fingerprint: 8dad4acd9179
 ---
 
 # FormField.CharactersCount
 
-[← all components](../../README.md) · 78.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 938ab09b0860
 radar-beta
   title FormField.CharactersCount
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["FormField.CharactersCount"]{1.000, 1.000, 0.875, 0.762, 0.700, 0.167, 1.000, 0.635, 0.500, 0.250, 0.750, 1.000, 1.000}
+  curve c["FormField.CharactersCount"]{1.000, 1.000, 0.875, 0.762, 0.700, 0.167, 1.000, 0.792, 0.500, 0.250, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -115,7 +115,7 @@ span                 text from computed
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [FormFieldMessage](spark-ui-components-formfieldmessage.md) | `./FormFieldMessage` | 73.4 |
+| [FormFieldMessage](spark-ui-components-formfieldmessage.md) | `./FormFieldMessage` | 74.7 |
 
 ## How it compares
 
@@ -125,14 +125,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FormField.CharactersCount: [0.93, 0.50] radius: 8, color: #1a7f37
-    SegmentedControl.Indicator: [0.82, 0.44]
+    SegmentedControl.Indicator: [0.82, 0.45]
     SegmentedGauge.Label: [0.60, 0.48]
-    FormFieldMessage: [0.51, 0.35]
-    RadioGroup.Radio: [0.47, 0.40]
-    Checkbox: [0.44, 0.30]
+    FormFieldMessage: [0.51, 0.37]
+    RadioGroup.Radio: [0.47, 0.41]
+    Checkbox: [0.44, 0.32]
     SlotMachineNumber: [0.40, 0.10]
-    PriceTag: [0.39, 0.30]
-    Combobox.ItemText: [0.08, 0.42]
+    PriceTag: [0.39, 0.28]
+    Combobox.ItemText: [0.08, 0.43]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/form-field/FormFieldCharactersCount.tsx`
 - Read on 2026-12-02
-- Fingerprint `938ab09b0860`
+- Fingerprint `8dad4acd9179`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

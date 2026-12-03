@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 73.02
+score: 69.17
 dimensions:
   accessibility: 0.875
   api-design: 1
   code-quality: 0.9167
   composition: 0.625
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.3077
   token-compliance: 1
   versioning: 1
-findings: 16
+findings: 17
 failing:
   - accessibility-tests
   - changelog
@@ -31,6 +31,7 @@ failing:
   - import-hygiene
   - interaction-tests
   - labels-from-page
+  - no-known-vulnerabilities
   - semantic-elements
   - ssr-compatibility
   - state-coverage
@@ -46,14 +47,14 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-close.component.ts:NzModalClose
   - leboncoin/spark-ios#Modules/Components/TextInput/Sources/Core/TextField/Addons/View/UIKit/TextFieldAddonsUIView.swift:TextFieldAddonsUIView
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9390f5db83b0
+fingerprint: 5559b4a2d395
 ---
 
 # WaAnimatedImage
 
-[← all components](../../README.md) · 73.0 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 69.2 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -63,7 +64,7 @@ fingerprint: 9390f5db83b0
 radar-beta
   title WaAnimatedImage
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["WaAnimatedImage"]{0.875, 1.000, 1.000, 0.286, 0.308, 0.167, 0.917, 1.000, 0.625, 1.000, 0.870}
+  curve c["WaAnimatedImage"]{0.875, 1.000, 1.000, 0.286, 0.308, 0.167, 0.917, 0.500, 0.625, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -78,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -98,6 +99,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
 | Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -155,14 +157,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaAnimatedImage: [0.93, 0.50] radius: 8, color: #1a7f37
-    Button · playground-vue: [0.82, 0.28]
-    PasswordToggleFieldToggle: [0.69, 0.43]
-    UpNavigationIcon: [0.66, 0.79]
+    Button · playground-vue: [0.82, 0.36]
+    PasswordToggleFieldToggle: [0.69, 0.57]
+    UpNavigationIcon: [0.66, 0.83]
     NzModalClose: [0.61, 0.90]
-    TextFieldAddonsUIView: [0.20, 0.47]
-    SparkUICheckbox: [0.18, 0.63]
-    WaTabPanel: [0.14, 0.79]
-    WaComparison: [0.08, 0.71]
+    TextFieldAddonsUIView: [0.20, 0.61]
+    SparkUICheckbox: [0.18, 0.72]
+    WaTabPanel: [0.14, 0.71]
+    WaComparison: [0.08, 0.65]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -220,6 +222,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/animated-image/animated-image.ts`
 - Read on 2026-12-02
-- Fingerprint `9390f5db83b0`
+- Fingerprint `5559b4a2d395`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

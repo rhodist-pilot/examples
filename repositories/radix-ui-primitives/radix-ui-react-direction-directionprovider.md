@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/form-field/FormFieldProvider.tsx:FormFieldProvider
   - leboncoin/spark-web#packages/components/src/radio-group/RadioGroupProvider.tsx:RadioGroupProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 995484f6b04c
+fingerprint: 1e81b8a3bc6b
 ---
 
 # DirectionProvider
@@ -138,12 +138,12 @@ quadrantChart
     y-axis Low quality --> High quality
     DirectionProvider +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     SizeContextProvider: [0.82, 0.90]
-    ClearPressResponder +2 tied: [0.60, 0.81]
+    ClearPressResponder +2 tied: [0.60, 0.84]
     MotionWrapper: [0.48, 0.86]
     DisabledContextProvider: [0.46, 0.90]
     LocaleProvider: [0.43, 0.64]
-    Combobox.LeadingIcon +7 tied: [0.12, 0.60]
-    IdProvider +2 tied: [0.10, 0.41]
+    Combobox.LeadingIcon +7 tied: [0.12, 0.63]
+    IdProvider +2 tied: [0.10, 0.38]
     MainTreeProvider: [0.08, 0.76]
 ```
 
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/react/direction/src/direction.tsx`
 - Read on 2026-12-02
-- Fingerprint `995484f6b04c`
+- Fingerprint `1e81b8a3bc6b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

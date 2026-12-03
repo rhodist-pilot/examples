@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 74.15
+score: 75.41
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 1
   composition: 0.625
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/open-closed.tsx:OpenClosedProvider
   - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/open-closed.tsx:ResetOpenClosedProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3d5806d5c3ee
+fingerprint: d85438fca673
 ---
 
 # DropdownItemProvider
 
-[← all components](../../README.md) · 74.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 3d5806d5c3ee
 radar-beta
   title DropdownItemProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["DropdownItemProvider"]{1.000, 0.500, 0.563, 0.700, 0.167, 1.000, 0.635, 1.000, 0.667, 0.625, 1.000, 1.000}
+  curve c["DropdownItemProvider"]{1.000, 0.500, 0.563, 0.700, 0.167, 1.000, 0.792, 1.000, 0.667, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -137,7 +137,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Dropdown.Item](spark-ui-components-dropdown-item.md) | 74.7 |
+| [Dropdown.Item](spark-ui-components-dropdown-item.md) | 75.9 |
 
 ## Measures the same as
 
@@ -156,13 +156,13 @@ quadrantChart
     y-axis Low quality --> High quality
     DropdownItemProvider +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     CloseProvider +1 tied: [0.82, 0.10]
-    OpenClosedProvider +1 tied: [0.40, 0.34]
-    IdProvider +2 tied: [0.28, 0.17]
-    MainTreeProvider: [0.27, 0.47]
-    Combobox.LeadingIcon +7 tied: [0.26, 0.34]
-    ClearPressResponder +2 tied: [0.11, 0.52]
-    DirectionProvider +1 tied: [0.09, 0.36]
-    SizeContextProvider: [0.08, 0.59]
+    OpenClosedProvider +1 tied: [0.40, 0.32]
+    IdProvider +2 tied: [0.28, 0.14]
+    MainTreeProvider: [0.27, 0.44]
+    Combobox.LeadingIcon +7 tied: [0.26, 0.35]
+    ClearPressResponder +2 tied: [0.11, 0.51]
+    DirectionProvider +1 tied: [0.09, 0.34]
+    SizeContextProvider: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -202,6 +202,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/dropdown/DropdownItemContext.tsx`
 - Read on 2026-12-02
-- Fingerprint `3d5806d5c3ee`
+- Fingerprint `d85438fca673`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

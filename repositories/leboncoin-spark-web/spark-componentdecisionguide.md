@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 52.58
+score: 55.12
 dimensions:
   accessibility: 0.9444
   api-design: 0.75
   code-quality: 0.7667
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.0714
   i18n: 0.2286
   performance: 0.4286
@@ -50,14 +50,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/popover/popover.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-open-on-focus.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f728ee604ba6
+fingerprint: 9f576f044ca7
 ---
 
 # ComponentDecisionGuide
 
-[← all components](../../README.md) · 52.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 55.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -67,7 +67,7 @@ fingerprint: f728ee604ba6
 radar-beta
   title ComponentDecisionGuide
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ComponentDecisionGuide"]{0.944, 1.000, 0.750, 0.071, 0.000, 0.429, 0.767, 0.297, 0.229, 0.000, 0.375, 0.870}
+  curve c["ComponentDecisionGuide"]{0.944, 1.000, 0.750, 0.071, 0.000, 0.429, 0.767, 0.649, 0.229, 0.000, 0.375, 0.870}
   max 1
   min 0
   showLegend false
@@ -82,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 77% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 23%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -170,14 +170,14 @@ div                                       text from computed
 | :--- | :--- | ---: |
 | [ArrowLeft](spark-ui-icons-arrowleft.md) | `@spark-ui/icons` | 61.9 |
 | Breadcrumb | `@spark-ui/components/breadcrumb` | _not audited_ |
-| [Breadcrumb.CurrentPage](spark-ui-components-breadcrumb-currentpage.md) | `@spark-ui/components/breadcrumb` | 75.9 |
+| [Breadcrumb.CurrentPage](spark-ui-components-breadcrumb-currentpage.md) | `@spark-ui/components/breadcrumb` | 77.0 |
 | Breadcrumb.Item | `@spark-ui/components/breadcrumb` | _not audited_ |
-| [Breadcrumb.Link](spark-ui-components-breadcrumb-link.md) | `@spark-ui/components/breadcrumb` | 74.7 |
+| [Breadcrumb.Link](spark-ui-components-breadcrumb-link.md) | `@spark-ui/components/breadcrumb` | 76.1 |
 | Breadcrumb.Separator | `@spark-ui/components/breadcrumb` | _not audited_ |
 | Button | `@spark-ui/components/button` | _not audited_ |
 | Card | `@spark-ui/components/card` | _not audited_ |
-| [Card.Content](spark-ui-components-card-content.md) | `@spark-ui/components/card` | 79.0 |
-| [ComponentDecisionTree](spark-componentdecisiontree.md) | `.` | 35.4 |
+| [Card.Content](spark-ui-components-card-content.md) | `@spark-ui/components/card` | 80.2 |
+| [ComponentDecisionTree](spark-componentdecisiontree.md) | `.` | 38.4 |
 | [Fragment](../sveltejs-svelte/svelte-fragment.md) | `react` | 53.2 |
 | Icon | `@spark-ui/components/icon` | _not audited_ |
 | TextLink | `@spark-ui/components/text-link` | _not audited_ |
@@ -193,14 +193,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComponentDecisionGuide: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComponentGuide: [0.82, 0.45]
-    Example: [0.70, 0.49]
-    App · playground-react: [0.56, 0.34]
-    Home · playground-react: [0.40, 0.45]
+    ComponentGuide: [0.82, 0.47]
+    Example: [0.70, 0.32]
+    App · playground-react: [0.56, 0.24]
+    Home · playground-react: [0.40, 0.30]
     Home · playground-react +1 tied: [0.13, 0.10]
     Home · playground-react: [0.12, 0.10]
-    Home · playground-react: [0.11, 0.47]
-    Home · playground-react +1 tied: [0.08, 0.20]
+    Home · playground-react: [0.11, 0.31]
+    Home · playground-react +1 tied: [0.08, 0.15]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -255,6 +255,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `documentation/helpers/ComponentDecisionTree/ComponentDecisionGuide.tsx`
 - Read on 2026-12-02
-- Fingerprint `f728ee604ba6`
+- Fingerprint `9f576f044ca7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

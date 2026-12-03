@@ -115,14 +115,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ChipDashed: [0.93, 0.50] radius: 8, color: #1a7f37
-    NavHostSpark: [0.82, 0.21]
+    NavHostSpark: [0.82, 0.24]
     ChipOutlined +1 tied: [0.77, 0.50]
-    MainButton · spark-catalog +1 tied: [0.51, 0.20]
+    MainButton · spark-catalog +1 tied: [0.51, 0.23]
     MyCustomElement: [0.28, 0.10]
-    Spacer: [0.27, 0.24]
-    MainButton · spark-catalog +1 tied: [0.23, 0.21]
+    Spacer: [0.27, 0.27]
+    MainButton · spark-catalog +1 tied: [0.23, 0.24]
     Badge: [0.10, 0.44]
-    AcmeFormElement: [0.08, 0.35]
+    AcmeFormElement: [0.08, 0.36]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

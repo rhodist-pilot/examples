@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Button/Sources/Core/View/SwiftUI/SparkButtonImage.swift:SparkButtonImage
   - ant-design/ant-design#components/tooltip/UniqueProvider/MotionContent.tsx:MotionContent
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 1c295e6779e7
+fingerprint: c91f4bdaf7de
 ---
 
 # Menu.SubMenu
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -138,8 +138,8 @@ quadrantChart
     SparkButtonImage: [0.12, 0.67]
     MotionContent: [0.11, 0.10]
     FormItemInput: [0.10, 0.47]
-    DialogProvider +1 tied: [0.10, 0.49]
-    ClearPressResponder +2 tied: [0.08, 0.51]
+    DialogProvider +1 tied: [0.10, 0.52]
+    ClearPressResponder +2 tied: [0.08, 0.52]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -182,6 +182,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/menu/SubMenu.tsx`
 - Read on 2026-12-02
-- Fingerprint `1c295e6779e7`
+- Fingerprint `c91f4bdaf7de`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

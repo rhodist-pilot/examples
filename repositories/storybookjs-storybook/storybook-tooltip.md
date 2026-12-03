@@ -47,9 +47,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/dialog/DialogCloseButton.tsx:Dialog.CloseButton
   - leboncoin/spark-web#packages/components/src/drawer/DrawerCloseButton.tsx:Drawer.CloseButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 32a5cc5566bf
+fingerprint: 8e8fa3fcbb3f
 ---
 
 # Tooltip
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 50%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 64% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -160,6 +160,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -189,13 +190,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Tooltip: [0.93, 0.50] radius: 8, color: #1a7f37
-    Meter.Label +1 tied: [0.82, 0.78]
-    CircularMeter.Label: [0.69, 0.78]
+    Meter.Label +1 tied: [0.82, 0.79]
+    CircularMeter.Label: [0.69, 0.79]
     Dialog.CloseButton +1 tied: [0.61, 0.90]
     Dropdown.Popover: [0.58, 0.87]
     Slider.Thumb: [0.40, 0.84]
     EdgeText: [0.33, 0.54]
-    DndContext: [0.19, 0.53]
+    DndContext: [0.19, 0.52]
     AlertDialogProvider: [0.08, 0.85]
 ```
 
@@ -245,6 +246,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `dist/_browser-chunks/WithTooltip-7X4HQR7L.js`
 - Read on 2026-12-02
-- Fingerprint `32a5cc5566bf`
+- Fingerprint `8e8fa3fcbb3f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

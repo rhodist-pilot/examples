@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.94
+score: 79.27
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.75
   i18n: 1
   performance: 0.1667
@@ -39,14 +39,14 @@ similar:
   - tusen-ai/naive-ui#src/menu/src/MenuDivider.tsx:MenuDivider
   - coderhaoxin/react-flatpickr#lib/index.js:DateTimePicker
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b9cbc5cf6f8f
+fingerprint: 74d252b77e8a
 ---
 
 # InputOTP.Group
 
-[← all components](../../README.md) · 77.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 79.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: b9cbc5cf6f8f
 radar-beta
   title InputOTP.Group
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["InputOTP.Group"]{1.000, 0.500, 0.750, 0.740, 0.167, 1.000, 0.635, 1.000, 0.750, 1.000, 1.000}
+  curve c["InputOTP.Group"]{1.000, 0.500, 0.750, 0.740, 0.167, 1.000, 0.792, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -119,7 +119,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yInputOTP](spark-a11yinputotp.md) | 57.0 |
+| [A11yInputOTP](spark-a11yinputotp.md) | 59.7 |
 
 ## How it compares
 
@@ -131,12 +131,12 @@ quadrantChart
     InputOTP.Group: [0.93, 0.50] radius: 8, color: #1a7f37
     InputOTP.Separator: [0.82, 0.48]
     Steps: [0.39, 0.10]
-    KeyCaster: [0.38, 0.22]
-    MenuDivider: [0.28, 0.32]
-    DateTimePicker: [0.27, 0.27]
-    DropdownRenderOption: [0.25, 0.13]
+    KeyCaster: [0.38, 0.15]
+    MenuDivider: [0.28, 0.30]
+    DateTimePicker: [0.27, 0.26]
+    DropdownRenderOption: [0.25, 0.12]
     AlertDescription: [0.12, 0.10]
-    Separator: [0.08, 0.63]
+    Separator: [0.08, 0.60]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -190,6 +190,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/input-otp/InputOTPGroup.tsx`
 - Read on 2026-12-02
-- Fingerprint `b9cbc5cf6f8f`
+- Fingerprint `74d252b77e8a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 65.53
+score: 66.85
 dimensions:
   accessibility: null
   api-design: 0.25
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/input/InputTrailingIcon.tsx:InputGroup.TrailingIcon
   - leboncoin/spark-web#packages/components/src/progress/ProgressTrack.tsx:Progress.Track
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f5789b56db75
+fingerprint: 801a24ca100d
 ---
 
 # Dialog.Portal
 
-[← all components](../../README.md) · 65.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 66.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: f5789b56db75
 radar-beta
   title Dialog.Portal
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Dialog.Portal"]{1.000, 0.250, 0.563, 0.700, 0.167, 0.917, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["Dialog.Portal"]{1.000, 0.250, 0.563, 0.700, 0.167, 0.917, 0.792, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -138,16 +138,16 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yDialog](spark-a11ydialog.md) | 52.9 |
+| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-dialog-page-page.md) | 53.0 |
 | [DialogDemoCustom](../huntabyte-bits-ui/docs-dialogdemocustom.md) | 54.2 |
-| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-dialog-page-page.md) | 57.5 |
+| [A11yDialog](spark-a11ydialog.md) | 55.6 |
 | [CommandDemoDialog](../huntabyte-bits-ui/docs-commanddemodialog.md) | 57.5 |
 | [DialogDemoNested](../huntabyte-bits-ui/docs-dialogdemonested.md) | 57.5 |
 | [DialogDemo](../huntabyte-bits-ui/docs-dialogdemo.md) | 58.7 |
 | [Search](../huntabyte-bits-ui/docs-docs-src-lib-components-search-search.md) | 60.3 |
-| [DialogForm](spark-dialogform.md) | 60.8 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
-| [DropdownWithinDialog](spark-dropdownwithindialog.md) | 61.2 |
+| [DialogForm](spark-dialogform.md) | 63.5 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.8 |
+| [DropdownWithinDialog](spark-dropdownwithindialog.md) | 63.9 |
 | [DialogAlertDialogNestedTest](../sveltejs-kit/tests-dialogalertdialognestedtest.md) | 70.2 |
 | [DialogIntegrationTest](../sveltejs-kit/tests-dialogintegrationtest.md) | 70.2 |
 | [DialogNestedTest](../sveltejs-kit/tests-dialognestedtest.md) | 70.2 |
@@ -183,13 +183,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Dialog.Portal +4 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     Progress.Track: [0.82, 0.50]
-    Menu.Separator: [0.46, 0.85]
+    Menu.Separator: [0.46, 0.90]
     PurePanel: [0.38, 0.90]
-    CheckboxLabel: [0.35, 0.79]
-    Carousel.NextButton +1 tied: [0.14, 0.63]
-    ImageIcon: [0.11, 0.21]
-    TsConfigProvider: [0.08, 0.43]
-    ToastPositioner: [0.08, 0.36]
+    CheckboxLabel: [0.35, 0.83]
+    Carousel.NextButton +1 tied: [0.14, 0.64]
+    ImageIcon: [0.11, 0.12]
+    TsConfigProvider: [0.08, 0.37]
+    ToastPositioner: [0.08, 0.29]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -233,6 +233,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/dialog/DialogPortal.tsx`
 - Read on 2026-12-02
-- Fingerprint `f5789b56db75`
+- Fingerprint `801a24ca100d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

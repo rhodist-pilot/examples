@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 73.58
+score: 74.87
 dimensions:
   accessibility: null
   api-design: 0.5714
   code-quality: 0.9042
   composition: 0.625
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -43,14 +43,14 @@ similar:
   - mui/base-ui#checkbox-group/CheckboxGroup.mjs:CheckboxGroup
   - mui/base-ui#toggle-group/ToggleGroup.mjs:ToggleGroup
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 01b0fadf7bb6
+fingerprint: c10c0cf2ae14
 ---
 
 # SelectProvider
 
-[← all components](../../README.md) · 73.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 74.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 01b0fadf7bb6
 radar-beta
   title SelectProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["SelectProvider"]{1.000, 0.571, 0.563, 0.769, 0.167, 0.904, 0.635, 1.000, 0.667, 0.625, 1.000, 1.000}
+  curve c["SelectProvider"]{1.000, 0.571, 0.563, 0.769, 0.167, 0.904, 0.792, 1.000, 0.667, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -140,7 +140,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Select](spark-ui-components-select.md) | 69.5 |
+| [Select](spark-ui-components-select.md) | 70.8 |
 
 ## How it compares
 
@@ -152,11 +152,11 @@ quadrantChart
     SelectProvider: [0.93, 0.50] radius: 8, color: #1a7f37
     DropdownProvider: [0.82, 0.50]
     ComboboxProvider: [0.71, 0.43]
-    AccordionRoot: [0.14, 0.26]
-    CheckboxGroup: [0.13, 0.27]
+    AccordionRoot: [0.14, 0.24]
+    CheckboxGroup: [0.13, 0.25]
     ToggleGroup: [0.13, 0.10]
-    MenuRadioGroupPlain: [0.13, 0.27]
-    TabsRoot: [0.09, 0.18]
+    MenuRadioGroupPlain: [0.13, 0.25]
+    TabsRoot: [0.09, 0.17]
     ComboboxItemProvider +1 tied: [0.08, 0.53]
 ```
 
@@ -201,6 +201,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/select/SelectContext.tsx`
 - Read on 2026-12-02
-- Fingerprint `01b0fadf7bb6`
+- Fingerprint `c10c0cf2ae14`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -41,9 +41,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/rsc/page.tsx:Page
   - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo.svelte:MeterDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 5b6f7218ae54
+fingerprint: 8e1cb47fb3bc
 ---
 
 # SeparatorDemo
@@ -140,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SeparatorDemo: [0.93, 0.50] radius: 8, color: #1a7f37
-    CollapsibleHiddenUntilFoundDemo: [0.82, 0.42]
-    RatingGroupDemoNoHover +1 tied: [0.39, 0.10]
-    Page · repo/ssr-testing: [0.34, 0.53]
+    CollapsibleHiddenUntilFoundDemo: [0.82, 0.44]
+    RatingGroupDemoNoHover +1 tied: [0.39, 0.18]
+    Page · repo/ssr-testing: [0.34, 0.20]
     MeterDemo: [0.25, 0.50]
-    AvatarDemoLinkPreview +1 tied: [0.16, 0.42]
-    ProgressDemo: [0.13, 0.42]
-    TabsDemo: [0.12, 0.42]
-    Page · repo/ssr-testing: [0.08, 0.41]
+    AvatarDemoLinkPreview +1 tied: [0.16, 0.44]
+    ProgressDemo: [0.13, 0.44]
+    TabsDemo: [0.12, 0.44]
+    Page · repo/ssr-testing: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -201,6 +201,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/separator-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `5b6f7218ae54`
+- Fingerprint `8e1cb47fb3bc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 80.1
+score: 76.6
 dimensions:
   accessibility: 0.9167
   api-design: 0.7607
   code-quality: 0.8642
   composition: 0.7
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: 1
   performance: 0.1667
@@ -21,13 +21,14 @@ dimensions:
   testing: 0.8615
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 15
 failing:
   - changelog
   - component-description
   - few-inputs
   - few-runtime-dependencies
   - import-hygiene
+  - no-known-vulnerabilities
   - no-raw-markup
   - semantic-elements
   - ssr-compatibility
@@ -44,14 +45,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/textarea/textarea.ts:WaTextarea
   - shoelace-style/webawesome#packages/webawesome/src/components/otp-input/otp-input.ts:WaOtpInput
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 5775b4d34657
+fingerprint: dbff65d75b0b
 ---
 
 # WaKnownDate
 
-[← all components](../../README.md) · 80.1 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 76.6 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -61,7 +62,7 @@ fingerprint: 5775b4d34657
 radar-beta
   title WaKnownDate
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaKnownDate"]{0.917, 1.000, 0.761, 0.286, 0.862, 0.167, 0.864, 1.000, 1.000, 1.000, 0.700, 1.000, 0.826}
+  curve c["WaKnownDate"]{0.917, 1.000, 0.761, 0.286, 0.862, 0.167, 0.864, 0.500, 1.000, 1.000, 0.700, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -76,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 86% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 70% |
@@ -90,6 +91,7 @@ radar-beta
 | Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -209,6 +211,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/known-date/known-date.ts`
 - Read on 2026-12-02
-- Fingerprint `5775b4d34657`
+- Fingerprint `dbff65d75b0b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

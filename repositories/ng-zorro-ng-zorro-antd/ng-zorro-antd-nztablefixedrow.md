@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/td.svelte:Td
   - NG-ZORRO/ng-zorro-antd#components/list/list-item-cell.ts:NzListItemAction
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: efd3730e6d6a
+fingerprint: 757c2ff04f7b
 ---
 
 # NzTableFixedRow
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -134,7 +134,7 @@ quadrantChart
     NzListItemAction: [0.39, 0.52]
     ScrollAreaScrollbarShared: [0.32, 0.15]
     Marquee: [0.21, 0.22]
-    WaMarkdown: [0.12, 0.63]
+    WaMarkdown: [0.12, 0.51]
     NzListItemExtra: [0.08, 0.52]
 ```
 
@@ -175,6 +175,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/table/src/table/table-fixed-row.component.ts`
 - Read on 2026-12-02
-- Fingerprint `efd3730e6d6a`
+- Fingerprint `757c2ff04f7b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

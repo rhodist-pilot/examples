@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/pagination/pagination-default.component.ts:NzPaginationDefault
   - NG-ZORRO/ng-zorro-antd#components/table/src/table/table.component.ts:NzTable
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b189ab682b60
+fingerprint: 2340ed899a5d
 ---
 
 # NzPagination
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 38%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -218,6 +218,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/pagination/pagination.component.ts`
 - Read on 2026-12-02
-- Fingerprint `b189ab682b60`
+- Fingerprint `2340ed899a5d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

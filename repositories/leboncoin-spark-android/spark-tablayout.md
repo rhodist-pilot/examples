@@ -135,7 +135,7 @@ quadrantChart
     CardHeading: [0.20, 0.35]
     CommandWrapper: [0.09, 0.42]
     SparkHStack +3 tied: [0.08, 0.44]
-    AnimatedButtons +1 tied: [0.08, 0.42]
+    AnimatedButtons +1 tied: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

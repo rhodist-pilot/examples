@@ -42,9 +42,9 @@ similar:
   - framer/motion#dist/es/components/Reorder/Group.mjs:Group
   - framer/motion#dist/es/components/Reorder/Item.mjs:Item
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: cc99f9b7b49b
+fingerprint: 250321d2c6b8
 ---
 
 # FloatingProvider
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -165,14 +165,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FloatingProvider: [0.93, 0.50] radius: 8, color: #1a7f37
-    AntdProvider +1 tied: [0.82, 0.58]
-    Typography.Text: [0.60, 0.77]
-    Group: [0.52, 0.56]
-    Item: [0.46, 0.55]
-    Row: [0.38, 0.89]
+    AntdProvider +1 tied: [0.82, 0.60]
+    Typography.Text: [0.60, 0.74]
+    Group: [0.52, 0.55]
+    Item: [0.46, 0.54]
+    Row: [0.38, 0.85]
     Menu.Group +3 tied: [0.11, 0.90]
-    IdProvider +2 tied: [0.10, 0.34]
-    MainTreeProvider: [0.08, 0.72]
+    IdProvider +2 tied: [0.10, 0.33]
+    MainTreeProvider: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -215,6 +215,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/internal/floating.tsx`
 - Read on 2026-12-02
-- Fingerprint `cc99f9b7b49b`
+- Fingerprint `250321d2c6b8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

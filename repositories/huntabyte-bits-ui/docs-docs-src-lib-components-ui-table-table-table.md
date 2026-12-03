@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/circular-meter/CircularMeterContent.tsx:CircularMeter.Content
   - NG-ZORRO/ng-zorro-antd#components/list/list-item-meta-cell.ts:NzListItemMetaDescription
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: "9321e1693029"
+fingerprint: 959a8d777296
 ---
 
 # Table
@@ -144,8 +144,8 @@ quadrantChart
     AlertDescription: [0.82, 0.50]
     Steps: [0.61, 0.50]
     CircularMeter.Content: [0.36, 0.77]
-    NzListItemMetaDescription: [0.30, 0.85]
-    NzDropdownMenu: [0.26, 0.85]
+    NzListItemMetaDescription: [0.30, 0.83]
+    NzDropdownMenu: [0.26, 0.83]
     InputGroupLabel: [0.18, 0.59]
     InputOTP.Group: [0.12, 0.90]
     InputOTP.Separator: [0.08, 0.88]
@@ -204,6 +204,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/ui/table/table.svelte`
 - Read on 2026-12-02
-- Fingerprint `9321e1693029`
+- Fingerprint `959a8d777296`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

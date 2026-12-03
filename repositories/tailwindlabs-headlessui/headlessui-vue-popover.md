@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/textarea/TextareaGroup.tsx:TextareaGroup
   - ant-design/compatible#es/form/Form.js:Form
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 4ddd76da16b6
+fingerprint: 4899d8a42fe2
 ---
 
 # Popover
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 59%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 25%, below threshold |
@@ -142,7 +142,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Popover](playground-vue-popover.md) | 60.6 |
+| [Popover](playground-vue-popover.md) | 57.5 |
 
 ## How it compares
 
@@ -153,9 +153,9 @@ quadrantChart
     y-axis Low quality --> High quality
     Popover: [0.93, 0.50] radius: 8, color: #1a7f37
     PopoverGroup: [0.82, 0.59]
-    LinkBox: [0.76, 0.50]
-    Root: [0.75, 0.71]
-    TextareaGroup: [0.73, 0.48]
+    LinkBox: [0.76, 0.54]
+    Root: [0.75, 0.76]
+    TextareaGroup: [0.73, 0.53]
     Form: [0.32, 0.10]
     NzLayout: [0.19, 0.48]
     PopoverButton: [0.11, 0.59]
@@ -210,6 +210,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-vue/src/components/popover/popover.ts`
 - Read on 2026-12-02
-- Fingerprint `4ddd76da16b6`
+- Fingerprint `4899d8a42fe2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/toolbar/components/toolbar-link.svelte:ToolbarLink
   - huntabyte/bits-ui#docs/src/lib/components/ui/scroll-area.svelte:ScrollArea
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e16a152f1d19
+fingerprint: f1c11ec18fa7
 ---
 
 # MobileLink
@@ -142,12 +142,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MobileLink: [0.93, 0.50] radius: 8, color: #1a7f37
-    A: [0.82, 0.53]
-    Button · docs: [0.18, 0.60]
-    Steps: [0.14, 0.59]
+    A: [0.82, 0.52]
+    Button · docs: [0.18, 0.59]
+    Steps: [0.14, 0.58]
     ToolbarLink: [0.12, 0.57]
-    ScrollArea: [0.10, 0.26]
-    RouterLink · vue-router: [0.09, 0.60]
+    ScrollArea: [0.10, 0.28]
+    RouterLink · vue-router: [0.09, 0.59]
     CopyCodeButton: [0.09, 0.49]
     ScrollingList.SkipButton: [0.08, 0.90]
 ```
@@ -202,6 +202,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/navigation/mobile-link.svelte`
 - Read on 2026-12-02
-- Fingerprint `e16a152f1d19`
+- Fingerprint `f1c11ec18fa7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

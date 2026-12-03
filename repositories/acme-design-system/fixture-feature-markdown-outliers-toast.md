@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/config-provider/SizeContext.tsx:SizeContextProvider
   - ant-design/ant-design#components/config-provider/MotionWrapper.tsx:MotionWrapper
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 48c3b2482884
+fingerprint: 044729b23175
 ---
 
 # Toast
@@ -124,13 +124,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Toast: [0.93, 0.50] radius: 8, color: #1a7f37
-    ClearPressResponder +2 tied: [0.82, 0.38]
+    ClearPressResponder +2 tied: [0.82, 0.41]
     SizeContextProvider: [0.65, 0.50]
     MotionWrapper: [0.65, 0.44]
     DisabledContextProvider: [0.64, 0.50]
-    DirectionProvider +1 tied: [0.62, 0.11]
-    AnimatedButtons +1 tied: [0.39, 0.10]
-    Avatar.OnlineBadge: [0.28, 0.59]
+    DirectionProvider +1 tied: [0.62, 0.10]
+    AnimatedButtons +1 tied: [0.39, 0.19]
+    Avatar.OnlineBadge: [0.28, 0.65]
     PortalConsumer: [0.08, 0.12]
 ```
 
@@ -170,6 +170,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-markdown-outliers/src/Toast/Toast.tsx`
 - Read on 2026-12-02
-- Fingerprint `48c3b2482884`
+- Fingerprint `044729b23175`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.27
+score: 79.6
 dimensions:
   accessibility: null
   api-design: 0.8
   code-quality: 1
   composition: 0.625
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - radix-ui/primitives#packages/react/direction/src/direction.tsx:DirectionProvider
   - radix-ui/primitives#packages/react/focus-scope/src/focus-scope.tsx:FocusScopeBranchProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 635d82dee18a
+fingerprint: 54fea7870ed1
 ---
 
 # FormFieldProvider
 
-[← all components](../../README.md) · 78.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 79.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 635d82dee18a
 radar-beta
   title FormFieldProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["FormFieldProvider"]{1.000, 0.800, 0.563, 0.700, 0.167, 1.000, 0.635, 1.000, 0.625, 1.000, 1.000}
+  curve c["FormFieldProvider"]{1.000, 0.800, 0.563, 0.700, 0.167, 1.000, 0.792, 1.000, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -125,7 +125,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [FormField](spark-ui-components-formfield.md) | 81.7 |
+| [FormField](spark-ui-components-formfield.md) | 83.0 |
 
 ## Measures the same as
 
@@ -144,14 +144,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FormFieldProvider +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    MotionWrapper: [0.82, 0.45]
+    MotionWrapper: [0.82, 0.43]
     DirectionProvider +1 tied: [0.78, 0.27]
-    SizeContextProvider: [0.75, 0.48]
-    DisabledContextProvider: [0.73, 0.48]
+    SizeContextProvider: [0.75, 0.46]
+    DisabledContextProvider: [0.73, 0.46]
     LocaleProvider: [0.34, 0.28]
-    Combobox.LeadingIcon +7 tied: [0.16, 0.25]
+    Combobox.LeadingIcon +7 tied: [0.16, 0.28]
     IdProvider +2 tied: [0.11, 0.10]
-    MainTreeProvider: [0.08, 0.37]
+    MainTreeProvider: [0.08, 0.36]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/form-field/FormFieldProvider.tsx`
 - Read on 2026-12-02
-- Fingerprint `635d82dee18a`
+- Fingerprint `54fea7870ed1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

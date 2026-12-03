@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/light-switch.svelte:LightSwitch
   - huntabyte/bits-ui#docs/src/lib/components/demos/link-preview-demo-transition.svelte:LinkPreviewDemoTransition
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0ceed2def3fc
+fingerprint: 211a3d739b66
 ---
 
 # AvatarDemo
@@ -118,7 +118,7 @@ Avatar.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Avatar.Fallback | `bits-ui` | _not audited_ |
-| [Avatar.Image](../leboncoin-spark-web/spark-ui-components-avatar-image.md) | `bits-ui` | 79.0 |
+| [Avatar.Image](../leboncoin-spark-web/spark-ui-components-avatar-image.md) | `bits-ui` | 80.2 |
 | Avatar.Root | `bits-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -184,6 +184,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/avatar-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `0ceed2def3fc`
+- Fingerprint `211a3d739b66`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

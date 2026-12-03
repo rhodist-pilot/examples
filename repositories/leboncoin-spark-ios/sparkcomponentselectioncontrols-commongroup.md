@@ -36,9 +36,9 @@ similar:
   - radix-ui/primitives#packages/react/toggle-group/src/toggle-group.tsx:ToggleGroupItem
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/popover/popover.tsx:PopoverGroup
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 011217742afe
+fingerprint: 06279637b305
 ---
 
 # CommonGroup
@@ -68,7 +68,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -130,13 +130,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CommonGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    SwitchGroup: [0.82, 0.37]
-    Legend: [0.81, 0.26]
-    MenuSection: [0.76, 0.43]
-    ToggleGroupItem: [0.51, 0.32]
-    PopoverGroup: [0.22, 0.38]
-    Table.Header: [0.16, 0.37]
-    AlertDialogPortal +3 tied: [0.13, 0.27]
+    SwitchGroup: [0.82, 0.36]
+    Legend: [0.81, 0.24]
+    MenuSection: [0.76, 0.42]
+    ToggleGroupItem: [0.51, 0.30]
+    PopoverGroup: [0.22, 0.37]
+    Table.Header: [0.16, 0.39]
+    AlertDialogPortal +3 tied: [0.13, 0.25]
     CarouselImplementation +3 tied: [0.08, 0.10]
 ```
 
@@ -180,6 +180,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/SelectionControls/Sources/Core/Common/View/SwiftUI/CommonGroup.swift`
 - Read on 2026-12-02
-- Fingerprint `011217742afe`
+- Fingerprint `06279637b305`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

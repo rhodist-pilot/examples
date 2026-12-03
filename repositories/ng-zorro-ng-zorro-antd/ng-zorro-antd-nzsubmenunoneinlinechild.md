@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/collapse/collapse.component.ts:NzCollapse
   - NG-ZORRO/ng-zorro-antd#components/float-button/float-button-group.component.ts:NzFloatButtonGroup
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 42b8c8ef706e
+fingerprint: aa6fe2912963
 ---
 
 # NzSubmenuNoneInlineChild
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -133,12 +133,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzSubmenuNoneInlineChild: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSubmenuInlineChild: [0.82, 0.10]
-    WaTabPanel: [0.43, 0.78]
+    WaTabPanel: [0.43, 0.42]
     NzSpaceCompact: [0.37, 0.46]
     NzCollapse: [0.28, 0.52]
     NzFloatButtonGroup: [0.25, 0.26]
     NzRibbon: [0.21, 0.42]
-    WaRelativeTime: [0.20, 0.49]
+    WaRelativeTime: [0.20, 0.11]
     Layout.Content +2 tied: [0.08, 0.88]
 ```
 
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/menu/submenu-non-inline-child.component.ts`
 - Read on 2026-12-02
-- Fingerprint `42b8c8ef706e`
+- Fingerprint `aa6fe2912963`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/OtherView.swift:OtherView
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-scroll-container-test.svelte:TooltipScrollContainerTest
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 800c90ffefa3
+fingerprint: d9e534847dbf
 ---
 
 # ComponentConfigurationView
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 43%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -155,12 +155,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComponentConfigurationView: [0.93, 0.50] radius: 8, color: #1a7f37
-    CodeSyntaxView: [0.82, 0.52]
-    IconographyView: [0.74, 0.55]
-    A11yVisuallyHidden: [0.73, 0.29]
-    OtherView: [0.60, 0.39]
+    CodeSyntaxView: [0.82, 0.51]
+    IconographyView: [0.74, 0.54]
+    A11yVisuallyHidden: [0.73, 0.36]
+    OtherView: [0.60, 0.40]
     TooltipScrollContainerTest: [0.14, 0.54]
-    FeatureTogglesView: [0.12, 0.55]
+    FeatureTogglesView: [0.12, 0.54]
     Page · repo/ssr-testing: [0.10, 0.10]
     SparkSegmentedControlItemRenderer: [0.08, 0.50]
 ```
@@ -218,6 +218,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Demo/Sources/Core/Scene/Components/Common/Configuration/View/ComponentConfigurationView.swift`
 - Read on 2026-12-02
-- Fingerprint `800c90ffefa3`
+- Fingerprint `d9e534847dbf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

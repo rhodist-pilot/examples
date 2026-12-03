@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/css-vars/css-vars-details-mobile.svelte:CssVarsDetailsMobile
   - huntabyte/bits-ui#docs/src/lib/components/demos/toolbar-demo.svelte:ToolbarDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 291803e08f98
+fingerprint: 9728a348b02a
 ---
 
 # DataAttrsValueContentMobile
@@ -140,7 +140,7 @@ Popover.Root
 | Code | `#lib/components/markdown/code.svelte` | _not audited_ |
 | [Info](../haruaki07-phosphor-svelte/i/phosphor-svelte-info.md) | `phosphor-svelte/lib/Info` | 57.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 74.6 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
 | PopoverContent | `#lib/components/ui/popover/popover-content.svelte` | _not audited_ |
 | ScrollArea | `#lib/components/ui/scroll-area.svelte` | _not audited_ |
 | Separator.Root | `bits-ui` | _not audited_ |
@@ -223,6 +223,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/api-ref/data-attrs/data-attrs-value-content-mobile.svelte`
 - Read on 2026-12-02
-- Fingerprint `291803e08f98`
+- Fingerprint `9728a348b02a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

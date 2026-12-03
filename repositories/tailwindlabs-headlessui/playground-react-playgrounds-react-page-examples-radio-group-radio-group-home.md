@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 52.12
+score: 49.44
 dimensions:
   accessibility: 0.9231
   api-design: 0.5
   code-quality: 1
   composition: 0.375
-  dependencies: 0.7417
+  dependencies: 0.3708
   documentation: 0
   i18n: 0.16
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 17
+findings: 18
 failing:
   - changelog
   - component-description
@@ -32,6 +32,7 @@ failing:
   - error-containment
   - few-runtime-dependencies
   - keyboard-operability
+  - no-known-vulnerabilities
   - pluralization
   - small-dependency-tree
   - state-coverage
@@ -47,14 +48,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-open-on-focus.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-with-pure-tailwind.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b325ba6f338c
+fingerprint: 8bdfb0a4ddc1
 ---
 
 # Home
 
-[← all components](../../README.md) · 52.1 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 49.4 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +65,7 @@ fingerprint: b325ba6f338c
 radar-beta
   title Home
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Home"]{0.923, 1.000, 0.500, 0.000, 0.000, 0.000, 1.000, 0.742, 0.160, 0.000, 0.375, 1.000}
+  curve c["Home"]{0.923, 1.000, 0.500, 0.000, 0.000, 0.000, 1.000, 0.371, 0.160, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 16%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,6 +101,7 @@ radar-beta
 | Empty state | Resilience & Error Handling | 0% | The component shows something meaningful when it has no data. | Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 15 runtime dependencies against a threshold of 3. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.2 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.2 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.2 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 40 more. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
@@ -157,13 +159,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Home · playground-react: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioGroup: [0.82, 0.90]
-    Home · playground-react: [0.78, 0.31]
-    Home · playground-react: [0.56, 0.24]
-    Home · playground-react +1 tied: [0.55, 0.24]
+    Home · playground-react: [0.78, 0.29]
+    Home · playground-react: [0.56, 0.23]
+    Home · playground-react +1 tied: [0.55, 0.23]
     Example: [0.46, 0.51]
-    Home · playground-react +1 tied: [0.37, 0.31]
-    App · playground-react: [0.29, 0.41]
-    AppearExample: [0.08, 0.31]
+    Home · playground-react +1 tied: [0.37, 0.30]
+    App · playground-react: [0.29, 0.40]
+    AppearExample: [0.08, 0.29]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -217,6 +219,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/react/page-examples/radio-group/radio-group.tsx`
 - Read on 2026-12-02
-- Fingerprint `b325ba6f338c`
+- Fingerprint `8bdfb0a4ddc1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

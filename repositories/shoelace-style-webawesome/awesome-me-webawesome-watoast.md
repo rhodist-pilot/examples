@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 76.24
+score: 72.02
 dimensions:
   accessibility: null
   api-design: 1
   code-quality: 0.9167
   composition: 0.625
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 15
 failing:
   - changelog
   - component-description
@@ -31,6 +31,7 @@ failing:
   - import-hygiene
   - loading-state-handling
   - no-direct-markup
+  - no-known-vulnerabilities
   - ssr-compatibility
   - state-coverage
   - tree-shakability
@@ -44,14 +45,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/callout/callout.ts:WaCallout
   - shoelace-style/webawesome#packages/webawesome/src/components/button-group/button-group.ts:WaButtonGroup
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 504495edfe02
+fingerprint: 3437544e8cbc
 ---
 
 # WaToast
 
-[← all components](../../README.md) · 76.2 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 72.0 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -61,7 +62,7 @@ fingerprint: 504495edfe02
 radar-beta
   title WaToast
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["WaToast"]{1.000, 1.000, 0.286, 0.700, 0.167, 0.917, 1.000, 0.500, 0.625, 1.000, 0.870}
+  curve c["WaToast"]{1.000, 1.000, 0.286, 0.700, 0.167, 0.917, 0.500, 0.500, 0.625, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -76,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -96,6 +97,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Markup written around the framework | Security | 0% | The component writes content through its framework, never straight into the render tree. | Write content through the framework rather than around it. Markup assigned straight into the render tree — an innerHTML write, a web view handed an HTML string — bypasses the framework's own injection safeguards. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -142,12 +144,12 @@ quadrantChart
     WaToast: [0.93, 0.50] radius: 8, color: #1a7f37
     FloatingOverlay · floating-ui/react +1 tied: [0.82, 0.10]
     WaSkeleton: [0.70, 0.49]
-    WaCallout: [0.55, 0.51]
-    WaButtonGroup: [0.39, 0.57]
-    WaMarkdown: [0.39, 0.46]
-    Panel: [0.17, 0.15]
-    NzDropdownMenu: [0.17, 0.47]
-    ScrollingList.Controls: [0.08, 0.64]
+    WaCallout: [0.55, 0.52]
+    WaButtonGroup: [0.39, 0.59]
+    WaMarkdown: [0.39, 0.45]
+    Panel: [0.17, 0.17]
+    NzDropdownMenu: [0.17, 0.59]
+    ScrollingList.Controls: [0.08, 0.85]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -201,6 +203,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/toast/toast.ts`
 - Read on 2026-12-02
-- Fingerprint `504495edfe02`
+- Fingerprint `3437544e8cbc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

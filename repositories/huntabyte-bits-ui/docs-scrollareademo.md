@@ -41,9 +41,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dialog/dialog-tooltip-test.svelte:DialogTooltipTest
   - huntabyte/bits-ui#docs/src/lib/components/toc/toc.svelte:Toc
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f3fff3aaca4c
+fingerprint: e848eac1eaac
 ---
 
 # ScrollAreaDemo
@@ -198,6 +198,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/scroll-area-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `f3fff3aaca4c`
+- Fingerprint `e848eac1eaac`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

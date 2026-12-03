@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/layout/content.component.ts:NzContent
   - NG-ZORRO/ng-zorro-antd#components/layout/footer.component.ts:NzFooter
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 51af8731ff92
+fingerprint: 0260c8d43422
 ---
 
 # TableCaption
@@ -138,12 +138,12 @@ quadrantChart
     TableCaption: [0.93, 0.50] radius: 8, color: #1a7f37
     NzAvatarGroup +10 tied: [0.82, 0.87]
     NzFormItem: [0.70, 0.75]
-    Progress.Track: [0.68, 0.68]
-    AlertDialog.Portal +4 tied: [0.58, 0.69]
+    Progress.Track: [0.68, 0.71]
+    AlertDialog.Portal +4 tied: [0.58, 0.72]
     PurePanel · antd: [0.25, 0.90]
-    Menu.Separator: [0.18, 0.88]
-    CheckboxLabel: [0.08, 0.84]
-    Carousel.NextButton +1 tied: [0.08, 0.75]
+    Menu.Separator: [0.18, 0.90]
+    CheckboxLabel: [0.08, 0.87]
+    Carousel.NextButton +1 tied: [0.08, 0.77]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -182,6 +182,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/ui/table/table-caption.svelte`
 - Read on 2026-12-02
-- Fingerprint `51af8731ff92`
+- Fingerprint `0260c8d43422`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

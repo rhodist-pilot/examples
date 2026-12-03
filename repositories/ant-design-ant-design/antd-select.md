@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/segmented/index.tsx:Segmented
   - ant-design/ant-design#components/auto-complete/AutoComplete.tsx:RefAutoComplete
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b999ebc79a79
+fingerprint: 6e01d86ac800
 ---
 
 # Select
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 69%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 18%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -211,6 +211,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/select/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `b999ebc79a79`
+- Fingerprint `6e01d86ac800`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

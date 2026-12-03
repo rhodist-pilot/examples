@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 49.81
+score: 52.92
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 0.75
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Breadcrumb.tsx:A11yBreadcrumb
   - leboncoin/spark-web#e2e/a11y/pages/Switch.tsx:A11ySwitch
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7b45dffff132
+fingerprint: e35eb1647ab6
 ---
 
 # A11yChip
 
-[← all components](../../README.md) · 49.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 52.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 7b45dffff132
 radar-beta
   title A11yChip
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["A11yChip"]{1.000, 0.500, 0.300, 0.000, 0.429, 0.750, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yChip"]{1.000, 0.500, 0.300, 0.000, 0.429, 0.750, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -128,8 +128,8 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Chip | `@spark-ui/components/chip` | _not audited_ |
-| [Chip.ClearButton](spark-ui-components-chip-clearbutton.md) | `@spark-ui/components/chip` | 70.3 |
-| [Chip.Content](spark-ui-components-chip-content.md) | `@spark-ui/components/chip` | 73.3 |
+| [Chip.ClearButton](spark-ui-components-chip-clearbutton.md) | `@spark-ui/components/chip` | 71.4 |
+| [Chip.Content](spark-ui-components-chip-content.md) | `@spark-ui/components/chip` | 74.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -142,13 +142,13 @@ quadrantChart
     y-axis Low quality --> High quality
     A11yChip: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yDivider: [0.82, 0.57]
-    A11yToast: [0.64, 0.68]
+    A11yToast: [0.64, 0.69]
     A11yKbd: [0.25, 0.57]
-    A11yBreadcrumb: [0.24, 0.79]
-    A11ySwitch: [0.20, 0.79]
+    A11yBreadcrumb: [0.24, 0.78]
+    A11ySwitch: [0.20, 0.78]
     A11yTag: [0.18, 0.57]
     A11yRatingDisplay: [0.09, 0.90]
-    A11yAvatar: [0.08, 0.65]
+    A11yAvatar: [0.08, 0.66]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -201,6 +201,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/Chip.tsx`
 - Read on 2026-12-02
-- Fingerprint `7b45dffff132`
+- Fingerprint `e35eb1647ab6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

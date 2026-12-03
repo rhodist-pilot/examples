@@ -42,9 +42,9 @@ similar:
   - radix-ui/primitives#packages/react/tooltip/src/tooltip.tsx:TooltipPortal
   - ant-design/antd-style#es/factories/createThemeProvider/AntdProvider.js:AntdProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: d687db2c6d2b
+fingerprint: d35e2e02b3d3
 ---
 
 # RadioGroupItemProvider
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 82% |
 | Performance | 0.05 | 60% | 1 of 2 | 57%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -140,7 +140,7 @@ quadrantChart
     HoverCardPortal +1 tied: [0.82, 0.10]
     TooltipProvider: [0.81, 0.35]
     TooltipPortal: [0.59, 0.35]
-    AntdProvider +1 tied: [0.24, 0.45]
+    AntdProvider +1 tied: [0.24, 0.47]
     SwitchGroup: [0.17, 0.62]
     PopoverPortal: [0.15, 0.41]
     CommonGroup: [0.13, 0.84]
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/react/radio-group/src/radio-group.tsx`
 - Read on 2026-12-02
-- Fingerprint `d687db2c6d2b`
+- Fingerprint `d35e2e02b3d3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

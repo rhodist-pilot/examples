@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/icons/src/icons/AddFill.tsx:AddFill
   - leboncoin/spark-web#packages/icons/src/icons/AddImageFill.tsx:AddImageFill
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 78b4f7bef0db
+fingerprint: 5081ba909beb
 ---
 
 # ArrowVerticalLeft
@@ -122,9 +122,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ScrollingList.PrevButton](spark-ui-components-scrollinglist-prevbutton.md) | 67.9 |
-| [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) | 69.2 |
-| [Tabs.List](spark-ui-components-tabs-list.md) | 79.9 |
+| [ScrollingList.PrevButton](spark-ui-components-scrollinglist-prevbutton.md) | 69.1 |
+| [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) | 70.4 |
+| [Tabs.List](spark-ui-components-tabs-list.md) | 81.0 |
 
 ## Measures the same as
 
@@ -165,6 +165,6 @@ quadrantChart
 
 - Source: `packages/icons/src/icons/ArrowVerticalLeft.tsx`
 - Read on 2026-12-02
-- Fingerprint `78b4f7bef0db`
+- Fingerprint `5081ba909beb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

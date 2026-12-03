@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 73.93
+score: 75.02
 dimensions:
   accessibility: 0.8125
   api-design: 0.75
   code-quality: 0.8042
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: 0.2
   performance: 0.1667
@@ -49,14 +49,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/switch/SwitchInput.tsx:SwitchInput
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/toggles/SwitchConfigurator.kt:ConfiguredSwitch
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 046df67bae9a
+fingerprint: f73d5b8d1f03
 ---
 
 # Rating
 
-[← all components](../../README.md) · 73.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -66,7 +66,7 @@ fingerprint: 046df67bae9a
 radar-beta
   title Rating
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Rating"]{0.813, 1.000, 0.750, 0.813, 0.800, 0.167, 0.804, 0.635, 0.200, 0.250, 0.750, 1.000, 1.000}
+  curve c["Rating"]{0.813, 1.000, 0.750, 0.813, 0.800, 0.167, 0.804, 0.792, 0.200, 0.250, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 80% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 20%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -139,7 +139,7 @@ div               text from computed  ·  role="radiogroup"  ·  aria-label="(dy
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [RatingStar](spark-ui-components-ratingstar.md) | `./RatingStar` | 75.3 |
+| [RatingStar](spark-ui-components-ratingstar.md) | `./RatingStar` | 76.4 |
 
 ## What is built on it
 
@@ -147,7 +147,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yRating](spark-a11yrating.md) | 59.6 |
+| [A11yRating](spark-a11yrating.md) | 62.5 |
 
 ## How it compares
 
@@ -157,14 +157,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Rating: [0.93, 0.50] radius: 8, color: #1a7f37
-    SegmentedControl: [0.82, 0.59]
-    Combobox.Input: [0.74, 0.56]
+    SegmentedControl: [0.82, 0.60]
+    Combobox.Input: [0.74, 0.57]
     InputField: [0.62, 0.10]
-    SwitchInput: [0.38, 0.61]
-    ConfiguredSwitch: [0.18, 0.43]
-    ButtonToggle: [0.13, 0.46]
-    ColorInput: [0.10, 0.24]
-    NzTableSelection: [0.08, 0.41]
+    SwitchInput: [0.38, 0.62]
+    ConfiguredSwitch: [0.18, 0.40]
+    ButtonToggle: [0.13, 0.44]
+    ColorInput: [0.10, 0.20]
+    NzTableSelection: [0.08, 0.39]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -219,6 +219,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/rating/Rating.tsx`
 - Read on 2026-12-02
-- Fingerprint `046df67bae9a`
+- Fingerprint `f73d5b8d1f03`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

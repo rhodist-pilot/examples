@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 51.5
+score: 54.61
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Divider.tsx:A11yDivider
   - leboncoin/spark-web#e2e/a11y/pages/Chip.tsx:A11yChip
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b41a08d75876
+fingerprint: 286824eaaf5b
 ---
 
 # A11yKbd
 
-[← all components](../../README.md) · 51.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 54.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: b41a08d75876
 radar-beta
   title A11yKbd
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["A11yKbd"]{1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yKbd"]{1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -124,7 +124,7 @@ section
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Kbd](spark-ui-components-kbd.md) | `@spark-ui/components/kbd` | 69.0 |
+| [Kbd](spark-ui-components-kbd.md) | `@spark-ui/components/kbd` | 70.3 |
 
 ## How it compares
 
@@ -136,12 +136,12 @@ quadrantChart
     A11yKbd: [0.93, 0.50] radius: 8, color: #1a7f37
     A11ySwitch: [0.82, 0.90]
     A11yTag: [0.72, 0.50]
-    A11yBadge: [0.28, 0.60]
+    A11yBadge: [0.28, 0.58]
     A11yDivider: [0.26, 0.50]
-    A11yChip: [0.26, 0.38]
+    A11yChip: [0.26, 0.37]
     A11yCheckbox: [0.23, 0.50]
-    A11yToast: [0.20, 0.70]
-    A11ySpinner: [0.08, 0.70]
+    A11yToast: [0.20, 0.73]
+    A11ySpinner: [0.08, 0.73]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -199,6 +199,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/Kbd.tsx`
 - Read on 2026-12-02
-- Fingerprint `b41a08d75876`
+- Fingerprint `286824eaaf5b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

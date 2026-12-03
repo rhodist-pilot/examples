@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/card/card-tab.component.ts:NzCardTab
   - huntabyte/bits-ui#docs/src/lib/components/ui/popover/popover-content.svelte:PopoverContent
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 81a6772aba0f
+fingerprint: 2c6b455246dc
 ---
 
 # Th
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/markdown/th.svelte`
 - Read on 2026-12-02
-- Fingerprint `81a6772aba0f`
+- Fingerprint `2c6b455246dc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

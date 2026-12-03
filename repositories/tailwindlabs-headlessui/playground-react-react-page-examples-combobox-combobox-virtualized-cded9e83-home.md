@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 51.58
+score: 48.76
 dimensions:
   accessibility: 0.7222
   api-design: 0.5
   code-quality: 0.95
   composition: 0.3
-  dependencies: 0.7417
+  dependencies: 0.3708
   documentation: 0
   i18n: 0.3333
   performance: 0
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 16
+findings: 17
 failing:
   - changelog
   - component-description
@@ -32,6 +32,7 @@ failing:
   - focus-management
   - form-integration
   - labels-from-page
+  - no-known-vulnerabilities
   - small-dependency-tree
   - state-coverage
   - style-overrides
@@ -46,14 +47,14 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/portal/conditional-portal.tsx:ConditionalPortal
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/component-examples/peek-a-boo.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e700c5dad027
+fingerprint: 437065fa4a50
 ---
 
 # Home
 
-[← all components](../../README.md) · 51.6 · react · tailwindlabs/headlessui
+[← all components](../../README.md) · 48.8 · react · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +64,7 @@ fingerprint: e700c5dad027
 radar-beta
   title Home
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["Home"]{0.722, 1.000, 0.500, 0.000, 0.000, 0.000, 0.950, 0.742, 0.333, 0.300, 1.000}
+  curve c["Home"]{0.722, 1.000, 0.500, 0.000, 0.000, 0.000, 0.950, 0.371, 0.333, 0.300, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 33%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -100,6 +101,7 @@ radar-beta
 | Focus management | Accessibility | 0% | A component that shows and hides content moves focus into it when it opens, keeps focus inside while it is open, and returns focus when it closes. | Move focus into the overlay when it opens, contain focus while it is open, and return focus to the triggering element when it closes. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.2 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.2 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.2 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 40 more. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -161,13 +163,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Home · playground-react: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxVirtualized: [0.82, 0.77]
-    Page · repo/ssr-testing: [0.36, 0.77]
-    AppearExample: [0.19, 0.34]
+    Page · repo/ssr-testing: [0.36, 0.73]
+    AppearExample: [0.19, 0.32]
     ConditionalPortal: [0.13, 0.90]
-    Home · playground-react: [0.13, 0.59]
-    CustomPortalContainer: [0.09, 0.72]
+    Home · playground-react: [0.13, 0.60]
+    CustomPortalContainer: [0.09, 0.68]
     Home · playground-react: [0.08, 0.46]
-    Home · playground-react: [0.08, 0.34]
+    Home · playground-react: [0.08, 0.32]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -223,6 +225,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/react/page-examples/combobox/combobox-virtualized.tsx`
 - Read on 2026-12-02
-- Fingerprint `e700c5dad027`
+- Fingerprint `437065fa4a50`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

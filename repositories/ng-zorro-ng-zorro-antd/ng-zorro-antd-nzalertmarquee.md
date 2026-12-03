@@ -39,9 +39,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/avatar/avatar-group.component.ts:NzAvatarGroup
   - NG-ZORRO/ng-zorro-antd#components/breadcrumb/breadcrumb-separator.component.ts:NzBreadCrumbSeparator
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0e91edaaec00
+fingerprint: a64cb9550a7f
 ---
 
 # NzAlertMarquee
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -127,12 +127,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzAlertMarquee: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaTabPanel: [0.82, 0.40]
+    WaTabPanel: [0.82, 0.30]
     Typography.Link: [0.26, 0.28]
     Typography.Paragraph: [0.21, 0.48]
     NzAvatarGroup +10 tied: [0.19, 0.30]
     NzFormItem: [0.17, 0.13]
-    Combobox.Portal +2 tied: [0.11, 0.17]
+    Combobox.Portal +2 tied: [0.11, 0.20]
     FocusableProvider: [0.08, 0.10]
     PressResponder: [0.08, 0.18]
 ```
@@ -178,6 +178,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/alert/alert-marquee.component.ts`
 - Read on 2026-12-02
-- Fingerprint `0e91edaaec00`
+- Fingerprint `a64cb9550a7f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

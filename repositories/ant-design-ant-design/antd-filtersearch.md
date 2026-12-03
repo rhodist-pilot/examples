@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/color-picker/components/ColorPresets.tsx:ColorPresets
   - ant-design/ant-design#components/color-picker/components/ColorAlphaInput.tsx:ColorAlphaInput
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f5c18a9a8eab
+fingerprint: e8eb32fcccb6
 ---
 
 # FilterSearch
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -135,13 +135,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FilterSearch: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorHsbInput +1 tied: [0.82, 0.55]
-    ColorInput: [0.48, 0.42]
-    ColorPresets: [0.38, 0.39]
-    ColorAlphaInput +1 tied: [0.36, 0.55]
-    CalendarHeader: [0.30, 0.67]
-    SingleContent: [0.12, 0.33]
-    PanelPicker: [0.10, 0.43]
+    ColorHsbInput +1 tied: [0.82, 0.54]
+    ColorInput: [0.48, 0.44]
+    ColorPresets: [0.38, 0.41]
+    ColorAlphaInput +1 tied: [0.36, 0.54]
+    CalendarHeader: [0.30, 0.64]
+    SingleContent: [0.12, 0.36]
+    PanelPicker: [0.10, 0.44]
     Home · playground-react +1 tied: [0.08, 0.10]
 ```
 
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/table/hooks/useFilter/FilterSearch.tsx`
 - Read on 2026-12-02
-- Fingerprint `f5c18a9a8eab`
+- Fingerprint `e8eb32fcccb6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

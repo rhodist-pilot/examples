@@ -43,9 +43,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combinations/tabs-in-dialog.vue:TabsInDialog
   - sveltejs/kit#tests/src/tests/collapsible/collapsible-replacement-test.svelte:CollapsibleReplacementTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: d0ec6eeebfd5
+fingerprint: 0ee114d0d323
 ---
 
 # RegistrationLifecycleTest
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -151,13 +151,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RegistrationLifecycleTest: [0.93, 0.50] radius: 8, color: #1a7f37
-    TooltipTriggerDetachTest: [0.82, 0.46]
-    DialogShadowRootTest: [0.40, 0.54]
-    TooltipTriggerTeardownTest: [0.35, 0.46]
+    TooltipTriggerDetachTest: [0.82, 0.47]
+    DialogShadowRootTest: [0.40, 0.53]
+    TooltipTriggerTeardownTest: [0.35, 0.47]
     TabsInDialog: [0.32, 0.10]
-    CollapsibleReplacementTest: [0.27, 0.38]
-    Page · repo/ssr-testing: [0.22, 0.11]
-    CopyCodeButton: [0.09, 0.21]
+    CollapsibleReplacementTest: [0.27, 0.40]
+    Page · repo/ssr-testing: [0.22, 0.10]
+    CopyCodeButton: [0.09, 0.25]
     ProgressTrackerAccessibilityUIControl: [0.08, 0.51]
 ```
 
@@ -216,6 +216,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `tests/src/tests/dismissible-layer/registration-lifecycle-test.svelte`
 - Read on 2026-12-02
-- Fingerprint `d0ec6eeebfd5`
+- Fingerprint `0ee114d0d323`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

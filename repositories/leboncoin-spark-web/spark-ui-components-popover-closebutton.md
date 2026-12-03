@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.51
+score: 76.68
 dimensions:
   accessibility: 1
   api-design: 0.8333
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/chip/ChipTrailingIcon.tsx:Chip.TrailingIcon
   - leboncoin/spark-web#packages/components/src/dialog/DialogOverlay.tsx:Dialog.Overlay
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0e64ebaff477
+fingerprint: 8e414e42e511
 ---
 
 # Popover.CloseButton
 
-[← all components](../../README.md) · 75.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 0e64ebaff477
 radar-beta
   title Popover.CloseButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Popover.CloseButton"]{1.000, 1.000, 0.833, 0.563, 0.700, 0.167, 0.917, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["Popover.CloseButton"]{1.000, 1.000, 0.833, 0.563, 0.700, 0.167, 0.917, 0.792, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -130,8 +130,8 @@ RadixPopover.Close
 | Component | From | Score |
 | :--- | :--- | ---: |
 | CloseSVG | `@spark-ui/icons/Close` | _not audited_ |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
-| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 69.2 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
+| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 70.3 |
 | RadixPopover.Close | `radix-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -142,7 +142,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yPopover](spark-a11ypopover.md) | 52.9 |
+| [A11yPopover](spark-a11ypopover.md) | 55.6 |
 
 ## How it compares
 
@@ -152,13 +152,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Popover.CloseButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Overlay +14 tied: [0.82, 0.34]
+    AlertDialog.Overlay +14 tied: [0.82, 0.35]
     InputAddon: [0.78, 0.48]
-    Badge +1 tied: [0.50, 0.22]
-    Slot: [0.37, 0.40]
+    Badge +1 tied: [0.50, 0.23]
+    Slot: [0.37, 0.42]
     Menu.CheckboxItem +1 tied: [0.25, 0.90]
-    TextareaGroup.ClearButton: [0.21, 0.31]
-    Popover.Content: [0.14, 0.61]
+    TextareaGroup.ClearButton: [0.21, 0.33]
+    Popover.Content: [0.14, 0.60]
     Combobox.Disclosure: [0.08, 0.53]
 ```
 
@@ -190,6 +190,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/popover/PopoverCloseButton.tsx`
 - Read on 2026-12-02
-- Fingerprint `0e64ebaff477`
+- Fingerprint `8e414e42e511`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

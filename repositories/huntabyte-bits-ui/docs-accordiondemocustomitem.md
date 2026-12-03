@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/progress-demo-custom.svelte:ProgressDemoCustom
   - huntabyte/bits-ui#docs/src/lib/components/toc/toc.svelte:Toc
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: d0bfda9462da
+fingerprint: 511688b77040
 ---
 
 # AccordionDemoCustomItem
@@ -126,7 +126,7 @@ Accordion.Item
 | :--- | :--- | ---: |
 | Accordion.Content | `bits-ui` | _not audited_ |
 | Accordion.Header | `bits-ui` | _not audited_ |
-| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 78.2 |
+| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 79.5 |
 | Accordion.Trigger | `bits-ui` | _not audited_ |
 | [CaretDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretdown.md) | `phosphor-svelte/lib/CaretDown` | 57.5 |
 
@@ -200,6 +200,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/accordion-demo-custom-item.svelte`
 - Read on 2026-12-02
-- Fingerprint `d0bfda9462da`
+- Fingerprint `511688b77040`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

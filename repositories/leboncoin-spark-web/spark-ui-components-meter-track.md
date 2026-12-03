@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 65.53
+score: 66.85
 dimensions:
   accessibility: null
   api-design: 0.25
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/drawer/DrawerPortal.tsx:Drawer.Portal
   - leboncoin/spark-web#packages/components/src/input/InputLeadingIcon.tsx:InputGroup.LeadingIcon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: d66df8b8bb84
+fingerprint: beaa45800fe6
 ---
 
 # Meter.Track
 
-[← all components](../../README.md) · 65.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 66.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: d66df8b8bb84
 radar-beta
   title Meter.Track
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Meter.Track"]{1.000, 0.250, 0.563, 0.700, 0.167, 0.917, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["Meter.Track"]{1.000, 0.250, 0.563, 0.700, 0.167, 0.917, 0.792, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -132,7 +132,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yMeter](spark-a11ymeter.md) | 57.0 |
+| [A11yMeter](spark-a11ymeter.md) | 59.7 |
 
 ## How it compares
 
@@ -145,11 +145,11 @@ quadrantChart
     Progress.Track: [0.82, 0.50]
     AlertDialog.Portal +4 tied: [0.74, 0.52]
     PurePanel: [0.48, 0.90]
-    Menu.Separator: [0.42, 0.85]
-    Carousel.NextButton +1 tied: [0.33, 0.63]
-    CheckboxLabel: [0.32, 0.79]
-    RadioButton: [0.11, 0.72]
-    ComboboxPortal +5 tied: [0.08, 0.60]
+    Menu.Separator: [0.42, 0.90]
+    Carousel.NextButton +1 tied: [0.33, 0.64]
+    CheckboxLabel: [0.32, 0.83]
+    RadioButton: [0.11, 0.69]
+    ComboboxPortal +5 tied: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/meter/MeterTrack.tsx`
 - Read on 2026-12-02
-- Fingerprint `d66df8b8bb84`
+- Fingerprint `beaa45800fe6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

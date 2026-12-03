@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 72.58
+score: 73.9
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 0.375
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/drawer/DrawerDescription.tsx:Drawer.Description
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogOverlay.tsx:AlertDialog.Overlay
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 525c45ce35bb
+fingerprint: 28ed5b629e04
 ---
 
 # TextareaGroup.ClearButton
 
-[← all components](../../README.md) · 72.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 73.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 525c45ce35bb
 radar-beta
   title TextareaGroup.ClearButton
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["TextareaGroup.ClearButton"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.635, 0.000, 0.375, 1.000, 1.000}
+  curve c["TextareaGroup.ClearButton"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.792, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -126,7 +126,7 @@ InputGroup.ClearButton
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [InputGroup.ClearButton](spark-ui-components-inputgroup-clearbutton.md) | `../input` | 80.5 |
+| [InputGroup.ClearButton](spark-ui-components-inputgroup-clearbutton.md) | `../input` | 81.6 |
 
 ## How it compares
 
@@ -136,13 +136,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TextareaGroup.ClearButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Description +3 tied: [0.82, 0.45]
+    AlertDialog.Description +3 tied: [0.82, 0.46]
     AlertDialog.Overlay +14 tied: [0.41, 0.52]
-    InputAddon: [0.40, 0.63]
-    Badge +1 tied: [0.31, 0.42]
-    Slot: [0.27, 0.57]
-    Popover.CloseButton: [0.27, 0.65]
-    Accordion.Item +12 tied: [0.09, 0.84]
+    InputAddon: [0.40, 0.61]
+    Badge +1 tied: [0.31, 0.44]
+    Slot: [0.27, 0.56]
+    Popover.CloseButton: [0.27, 0.62]
+    Accordion.Item +12 tied: [0.09, 0.79]
     MenuItem: [0.08, 0.10]
 ```
 
@@ -173,6 +173,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/textarea/TextareaClearButton.tsx`
 - Read on 2026-12-02
-- Fingerprint `525c45ce35bb`
+- Fingerprint `28ed5b629e04`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

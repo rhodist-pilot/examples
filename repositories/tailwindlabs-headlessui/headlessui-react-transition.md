@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/radio-group/src/radio-group.tsx:RadioGroupItem
   - ant-design/compatible#es/form/Form.js:Form
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2aa3504cca1c
+fingerprint: e83f67ea0f5c
 ---
 
 # Transition
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 70%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -151,18 +151,18 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [AppearExample](playground-react-appearexample.md) | 47.4 |
-| [Home](playground-react-playgrounds-react-page-examples-menu-menu-with-transition-home.md) | 48.1 |
-| [Home](playground-react-page-examples-dialog-scrollable-page-with-dialog-eef25832-home.md) | 48.2 |
-| [Home](playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 49.3 |
-| [Home](playground-react-page-examples-menu-menu-with-transition-and-popper-c899d54f-home.md) | 49.8 |
-| [Home](playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) | 49.8 |
-| [Home](playground-react-playgrounds-react-page-examples-popover-popover-home.md) | 51.7 |
-| [Home](playground-react-page-examples-transitions-component-examples-modal-1ea94244-home.md) | 51.9 |
-| [Home](playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) | 54.1 |
-| [App](playground-react-transitions-full-page-examples-layout-with-sidebar-07624f9d-app.md) | 54.5 |
-| [Home](playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md) | 55.5 |
-| [Home](playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) | 55.5 |
+| [AppearExample](playground-react-appearexample.md) | 44.5 |
+| [Home](playground-react-playgrounds-react-page-examples-menu-menu-with-transition-home.md) | 44.8 |
+| [Home](playground-react-page-examples-dialog-scrollable-page-with-dialog-eef25832-home.md) | 45.5 |
+| [Home](playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 46.4 |
+| [Home](playground-react-page-examples-menu-menu-with-transition-and-popper-c899d54f-home.md) | 46.5 |
+| [Home](playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) | 46.5 |
+| [Home](playground-react-playgrounds-react-page-examples-popover-popover-home.md) | 49.0 |
+| [Home](playground-react-page-examples-transitions-component-examples-modal-1ea94244-home.md) | 49.2 |
+| [Home](playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) | 51.2 |
+| [App](playground-react-transitions-full-page-examples-layout-with-sidebar-07624f9d-app.md) | 51.7 |
+| [Home](playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md) | 52.7 |
+| [Home](playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) | 52.7 |
 
 ## How it compares
 
@@ -234,6 +234,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/components/transition/transition.tsx`
 - Read on 2026-12-02
-- Fingerprint `2aa3504cca1c`
+- Fingerprint `e83f67ea0f5c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

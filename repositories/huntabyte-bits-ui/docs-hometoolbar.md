@@ -41,9 +41,9 @@ similar:
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-popover-test.svelte:TooltipPopoverTest
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-nested-test.svelte:ContextMenuNestedTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: ae991fda4ad5
+fingerprint: 824922755c5e
 ---
 
 # HomeToolbar
@@ -197,6 +197,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/homepage/home-toolbar.svelte`
 - Read on 2026-12-02
-- Fingerprint `ae991fda4ad5`
+- Fingerprint `824922755c5e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

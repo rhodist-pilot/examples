@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/modal/components/NormalOkBtn.tsx:NormalOkBtn
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListSkipButton.tsx:ScrollingList.SkipButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2ea4e3eb1853
+fingerprint: bfd0055cb8f0
 ---
 
 # ActionButton
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -140,10 +140,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ActionButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    Table.BulkBarClearButton +1 tied: [0.82, 0.58]
+    Table.BulkBarClearButton +1 tied: [0.82, 0.61]
     NormalCancelBtn +1 tied: [0.50, 0.10]
-    ScrollingList.SkipButton: [0.48, 0.52]
-    ToastTrigger: [0.38, 0.52]
+    ScrollingList.SkipButton: [0.48, 0.56]
+    ToastTrigger: [0.38, 0.55]
     LocaleProvider: [0.25, 0.43]
     EllipsisTooltip: [0.20, 0.33]
     DisabledContextProvider: [0.17, 0.68]
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/_util/ActionButton.tsx`
 - Read on 2026-12-02
-- Fingerprint `2ea4e3eb1853`
+- Fingerprint `bfd0055cb8f0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

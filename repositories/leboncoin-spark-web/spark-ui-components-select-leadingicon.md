@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 69.17
+score: 70.43
 dimensions:
   accessibility: null
   api-design: 0.4
   code-quality: 1
   composition: 0.625
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownItemsGroupContext.tsx:DropdownGroupProvider
   - leboncoin/spark-web#packages/components/src/select/SelectItemsGroupContext.tsx:SelectGroupProvider
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e0104190f4dd
+fingerprint: 8778020a0402
 ---
 
 # Select.LeadingIcon
 
-[← all components](../../README.md) · 69.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 70.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: e0104190f4dd
 radar-beta
   title Select.LeadingIcon
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Select.LeadingIcon"]{1.000, 0.400, 0.563, 0.700, 0.167, 1.000, 0.635, 1.000, 0.000, 0.625, 1.000, 1.000}
+  curve c["Select.LeadingIcon"]{1.000, 0.400, 0.563, 0.700, 0.167, 1.000, 0.792, 1.000, 0.000, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -119,7 +119,7 @@ Icon         text from prop
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
 
 ## What is built on it
 
@@ -127,7 +127,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11ySelect](spark-a11yselect.md) | 52.9 |
+| [A11ySelect](spark-a11yselect.md) | 55.6 |
 
 ## Measures the same as
 
@@ -150,14 +150,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Select.LeadingIcon +7 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    IdProvider +2 tied: [0.82, 0.16]
-    MainTreeProvider: [0.76, 0.69]
-    ClearPressResponder +2 tied: [0.29, 0.77]
-    MotionWrapper: [0.23, 0.84]
-    DirectionProvider +1 tied: [0.22, 0.49]
-    SizeContextProvider: [0.21, 0.90]
-    DisabledContextProvider: [0.21, 0.90]
-    Combobox.Portal +2 tied: [0.08, 0.57]
+    IdProvider +2 tied: [0.82, 0.10]
+    MainTreeProvider: [0.76, 0.62]
+    ClearPressResponder +2 tied: [0.29, 0.73]
+    MotionWrapper: [0.23, 0.75]
+    DirectionProvider +1 tied: [0.22, 0.44]
+    SizeContextProvider: [0.21, 0.81]
+    DisabledContextProvider: [0.21, 0.81]
+    Combobox.Portal +2 tied: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -199,6 +199,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/select/SelectLeadingIcon.tsx`
 - Read on 2026-12-02
-- Fingerprint `e0104190f4dd`
+- Fingerprint `8778020a0402`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

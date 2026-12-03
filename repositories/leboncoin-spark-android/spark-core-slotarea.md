@@ -126,13 +126,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SlotArea: [0.93, 0.50] radius: 8, color: #1a7f37
     Carousel.Slides: [0.82, 0.88]
-    AnimatedButtons +1 tied: [0.76, 0.67]
-    CommandWrapper: [0.69, 0.66]
+    AnimatedButtons +1 tied: [0.76, 0.70]
+    CommandWrapper: [0.69, 0.65]
     NavigationBarItemLayout: [0.66, 0.61]
-    ErrorBoundaryHandler · next +1 tied: [0.26, 0.35]
-    Providers: [0.16, 0.44]
+    ErrorBoundaryHandler · next +1 tied: [0.26, 0.37]
+    Providers: [0.16, 0.36]
     FileUpload.Context +1 tied: [0.14, 0.90]
-    Skeleton.Node: [0.08, 0.86]
+    Skeleton.Node: [0.08, 0.84]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

@@ -142,7 +142,7 @@ quadrantChart
     DismissibleNavigationDrawer: [0.29, 0.85]
     SparkBadgedBox: [0.25, 0.90]
     BackLayerTransition: [0.23, 0.47]
-    Carousel.Slides: [0.15, 0.82]
+    Carousel.Slides: [0.15, 0.84]
     NavigationBarItemLayout: [0.10, 0.62]
     LabelledDivider: [0.10, 0.85]
     SlotArea: [0.08, 0.54]

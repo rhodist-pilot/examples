@@ -39,9 +39,9 @@ similar:
   - radix-ui/primitives#packages/react/accordion/src/accordion.tsx:Accordion
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialog
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: da11a99aaf11
+fingerprint: e4eb6d0e2aed
 ---
 
 # Portal
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 99% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -130,8 +130,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Index](playground-react-index.md) | 46.8 |
-| [Home](playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 49.3 |
+| [Index](playground-react-index.md) | 43.7 |
+| [Home](playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 46.4 |
 | [PopoverPanel](headlessui-react-popoverpanel.md) | 68.2 |
 | [ComboboxOptions](headlessui-react-comboboxoptions.md) | 73.5 |
 | [MenuItems](headlessui-react-menuitems.md) | 75.2 |
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/components/portal/portal.tsx`
 - Read on 2026-12-02
-- Fingerprint `da11a99aaf11`
+- Fingerprint `e4eb6d0e2aed`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 74.53
+score: 70.26
 dimensions:
   accessibility: null
   api-design: 0.7357
   code-quality: 0.8792
   composition: 0.75
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7692
   token-compliance: 1
   versioning: null
-findings: 15
+findings: 16
 failing:
   - changelog
   - component-description
@@ -32,6 +32,7 @@ failing:
   - import-hygiene
   - input-naming
   - loading-state-handling
+  - no-known-vulnerabilities
   - no-raw-markup
   - state-coverage
   - tree-shakability
@@ -45,14 +46,14 @@ similar:
   - tusen-ai/naive-ui#src/code/src/Code.tsx:Code
   - NG-ZORRO/ng-zorro-antd#components/table/src/addon/filter-trigger.component.ts:NzFilterTrigger
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6d0cf335f5ae
+fingerprint: e398bfd7ba9b
 ---
 
 # WaNumberTicker
 
-[← all components](../../README.md) · 74.5 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 70.3 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -62,7 +63,7 @@ fingerprint: 6d0cf335f5ae
 radar-beta
   title WaNumberTicker
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["WaNumberTicker"]{1.000, 0.736, 0.286, 0.769, 0.167, 0.879, 1.000, 1.000, 0.750, 0.750, 0.826}
+  curve c["WaNumberTicker"]{1.000, 0.736, 0.286, 0.769, 0.167, 0.879, 0.500, 1.000, 0.750, 0.750, 0.826}
   max 1
   min 0
   showLegend false
@@ -77,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 2 of 2 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -97,6 +98,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: valueFormatter (event). |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -132,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaNumberTicker: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaFormatNumber: [0.82, 0.63]
-    WaCounter: [0.57, 0.52]
-    WaQrCode: [0.52, 0.59]
-    Code: [0.41, 0.13]
+    WaFormatNumber: [0.82, 0.74]
+    WaCounter: [0.57, 0.54]
+    WaQrCode: [0.52, 0.69]
+    Code: [0.41, 0.15]
     NzFilterTrigger: [0.32, 0.10]
     WaFormatBytes: [0.21, 0.48]
-    WaFormatDate: [0.09, 0.55]
-    WaStepper: [0.08, 0.67]
+    WaFormatDate: [0.09, 0.60]
+    WaStepper: [0.08, 0.79]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,6 +199,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/number-ticker/number-ticker.ts`
 - Read on 2026-12-02
-- Fingerprint `6d0cf335f5ae`
+- Fingerprint `e398bfd7ba9b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.17
+score: 82.43
 dimensions:
   accessibility: null
   api-design: 0.8
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.6875
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/radio-group/RadioLabel.tsx:RadioLabel
   - leboncoin/spark-web#packages/components/src/switch/SwitchLabel.tsx:SwitchLabel
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0211f890a8e7
+fingerprint: 2b695e980450
 ---
 
 # Collapsible.Trigger
 
-[← all components](../../README.md) · 81.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 82.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 0211f890a8e7
 radar-beta
   title Collapsible.Trigger
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Collapsible.Trigger"]{1.000, 0.800, 0.688, 0.740, 0.167, 0.917, 0.635, 1.000, 1.000, 0.750, 1.000, 1.000}
+  curve c["Collapsible.Trigger"]{1.000, 0.800, 0.688, 0.740, 0.167, 0.917, 0.792, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -116,7 +116,7 @@ Collapsible.Trigger  text from prop
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Collapsible.Trigger](spark-ui-components-collapsible-trigger.md) | `@base-ui/react/collapsible` | 81.2 |
+| [Collapsible.Trigger](spark-ui-components-collapsible-trigger.md) | `@base-ui/react/collapsible` | 82.4 |
 
 ## What is built on it
 
@@ -124,17 +124,17 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yCollapsible](spark-a11ycollapsible.md) | 57.0 |
-| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-collapsible-page-page.md) | 57.5 |
+| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-collapsible-page-page.md) | 53.0 |
 | [CollapsibleDemo](../huntabyte-bits-ui/docs-collapsibledemo.md) | 57.5 |
 | [CollapsibleDemoTransitions](../huntabyte-bits-ui/docs-collapsibledemotransitions.md) | 57.5 |
 | [CollapsibleHiddenUntilFoundDemo](../huntabyte-bits-ui/docs-collapsiblehiddenuntilfounddemo.md) | 57.5 |
+| [A11yCollapsible](spark-a11ycollapsible.md) | 59.7 |
 | [DemoCodeTabs](../huntabyte-bits-ui/docs-democodetabs.md) | 66.5 |
 | [CollapsibleMountAnimationTest](../sveltejs-kit/tests-collapsiblemountanimationtest.md) | 67.2 |
 | [CollapsibleForceMountTest](../sveltejs-kit/tests-collapsibleforcemounttest.md) | 72.4 |
 | [CollapsibleHiddenUntilFoundTest](../sveltejs-kit/tests-collapsiblehiddenuntilfoundtest.md) | 72.4 |
 | [CollapsibleTest](../sveltejs-kit/tests-collapsibletest.md) | 72.4 |
-| [Collapsible.Trigger](spark-ui-components-collapsible-trigger.md) | 81.2 |
+| [Collapsible.Trigger](spark-ui-components-collapsible-trigger.md) | 82.4 |
 
 ## Measures the same as
 
@@ -155,11 +155,11 @@ quadrantChart
     LinkBox.Link: [0.82, 0.20]
     Tag: [0.51, 0.12]
     RadioLabel +1 tied: [0.46, 0.15]
-    Avatar.Image: [0.43, 0.38]
+    Avatar.Image: [0.43, 0.37]
     CheckboxLabel: [0.16, 0.10]
-    Menu.Separator: [0.11, 0.20]
+    Menu.Separator: [0.11, 0.21]
     Card.Content: [0.08, 0.37]
-    Avatar.User: [0.08, 0.46]
+    Avatar.User: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -205,6 +205,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/collapsible/Trigger.tsx`
 - Read on 2026-12-02
-- Fingerprint `0211f890a8e7`
+- Fingerprint `2b695e980450`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 81.64
+score: 78
 dimensions:
   accessibility: 0.8636
   api-design: 1
   code-quality: 0.8917
   composition: 0.8
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.2857
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 13
 failing:
   - changelog
   - component-description
@@ -29,6 +29,7 @@ failing:
   - few-runtime-dependencies
   - form-integration
   - import-hygiene
+  - no-known-vulnerabilities
   - semantic-elements
   - state-coverage
   - tree-shakability
@@ -42,14 +43,14 @@ similar:
   - tusen-ai/naive-ui#src/radio/src/Radio.tsx:Radio
   - tusen-ai/naive-ui#src/radio/src/RadioButton.tsx:RadioButton
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: d54d390c2442
+fingerprint: b8f1337f465b
 ---
 
 # WaRadio
 
-[← all components](../../README.md) · 81.6 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 78.0 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -59,7 +60,7 @@ fingerprint: d54d390c2442
 radar-beta
   title WaRadio
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["WaRadio"]{0.864, 1.000, 1.000, 0.286, 0.800, 0.167, 0.892, 1.000, 1.000, 0.800, 1.000, 1.000}
+  curve c["WaRadio"]{0.864, 1.000, 1.000, 0.286, 0.800, 0.167, 0.892, 0.500, 1.000, 0.800, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -91,6 +92,7 @@ radar-beta
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -144,14 +146,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaRadio: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaDropdownItem: [0.82, 0.37]
-    NzSegmentedItem: [0.50, 0.12]
-    NzRibbon: [0.41, 0.35]
+    WaDropdownItem: [0.82, 0.33]
+    NzSegmentedItem: [0.50, 0.13]
+    NzRibbon: [0.41, 0.42]
     Radio: [0.39, 0.10]
-    RadioButton: [0.22, 0.13]
-    NzCollapsePanel: [0.11, 0.19]
-    WaDivider: [0.09, 0.56]
-    SegmentedControl.Item: [0.08, 0.46]
+    RadioButton: [0.22, 0.14]
+    NzCollapsePanel: [0.11, 0.21]
+    WaDivider: [0.09, 0.57]
+    SegmentedControl.Item: [0.08, 0.61]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -208,6 +210,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/radio/radio.ts`
 - Read on 2026-12-02
-- Fingerprint `d54d390c2442`
+- Fingerprint `b8f1337f465b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - angular/angular#fesm2022/testing.mjs:RootCmp
   - tusen-ai/naive-ui#src/anchor/src/AnchorAdapter.tsx:AnchorAdapter
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e835f00f11be
+fingerprint: bb5f5e3de378
 ---
 
 # NzTreeNodeCheckbox
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 63% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/tree-view/checkbox.ts`
 - Read on 2026-12-02
-- Fingerprint `e835f00f11be`
+- Fingerprint `bb5f5e3de378`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

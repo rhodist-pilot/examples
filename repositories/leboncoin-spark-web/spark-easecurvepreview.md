@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 54.96
+score: 57.88
 dimensions:
   accessibility: null
   api-design: 0.8
   code-quality: 0.8875
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.0714
   i18n: 0
   performance: 0.4286
@@ -44,14 +44,14 @@ similar:
   - ant-design/ant-design#components/popover/PurePanel.tsx:RawPurePanel
   - huntabyte/bits-ui#docs/src/lib/components/open-in-stackblitz.svelte:OpenInStackblitz
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 060cdf655f38
+fingerprint: 19a1bc860554
 ---
 
 # EaseCurvePreview
 
-[← all components](../../README.md) · 55.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 57.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: 060cdf655f38
 radar-beta
   title EaseCurvePreview
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["EaseCurvePreview"]{1.000, 0.800, 0.071, 0.000, 0.429, 0.887, 0.297, 0.000, 1.000, 0.375, 1.000}
+  curve c["EaseCurvePreview"]{1.000, 0.800, 0.071, 0.000, 0.429, 0.887, 0.649, 0.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -166,14 +166,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     EaseCurvePreview: [0.93, 0.50] radius: 8, color: #1a7f37
-    TabBackgroundLineDeprecated: [0.82, 0.75]
-    Clipboard +1 tied: [0.60, 0.60]
-    RawPurePanel: [0.41, 0.73]
-    OpenInStackblitz: [0.14, 0.63]
-    ProgressTrackerIndicatorView: [0.11, 0.56]
+    TabBackgroundLineDeprecated: [0.82, 0.73]
+    Clipboard +1 tied: [0.60, 0.56]
+    RawPurePanel: [0.41, 0.71]
+    OpenInStackblitz: [0.14, 0.60]
+    ProgressTrackerIndicatorView: [0.11, 0.52]
     TabApportionsSizeViewDeprecated +1 tied: [0.09, 0.90]
-    Page · repo/ssr-testing: [0.09, 0.35]
-    RatingDisplayStar: [0.08, 0.80]
+    Page · repo/ssr-testing: [0.09, 0.21]
+    RatingDisplayStar: [0.08, 0.81]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -228,6 +228,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `documentation/styling/EaseCurvePreview.tsx`
 - Read on 2026-12-02
-- Fingerprint `060cdf655f38`
+- Fingerprint `19a1bc860554`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

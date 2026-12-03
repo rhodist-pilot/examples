@@ -42,9 +42,9 @@ similar:
   - ant-design/ant-design#components/empty/index.tsx:Empty
   - ant-design/ant-design#components/space/Item.tsx:Item
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 60a4c2d4f9cb
+fingerprint: f8a7658f8eba
 ---
 
 # Overlay
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -130,12 +130,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Overlay: [0.93, 0.50] radius: 8, color: #1a7f37
-    Card.Meta: [0.82, 0.60]
-    PurePanel · antd: [0.73, 0.31]
-    Carousel.Slides: [0.59, 0.69]
+    Card.Meta: [0.82, 0.61]
+    PurePanel · antd: [0.73, 0.28]
+    Carousel.Slides: [0.59, 0.76]
     Empty: [0.29, 0.46]
-    Item: [0.23, 0.53]
-    Avatar.Placeholder: [0.17, 0.59]
+    Item: [0.23, 0.54]
+    Avatar.Placeholder: [0.17, 0.65]
     PurePanel · antd: [0.16, 0.47]
     Table.Grid: [0.08, 0.10]
 ```
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/popover/PurePanel.tsx`
 - Read on 2026-12-02
-- Fingerprint `60a4c2d4f9cb`
+- Fingerprint `f8a7658f8eba`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

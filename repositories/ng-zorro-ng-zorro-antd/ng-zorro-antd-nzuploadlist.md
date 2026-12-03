@@ -49,9 +49,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/dialog/slide-over.vue:SlideOver
   - codesandbox/sandpack#dist/index.mjs:SandpackPreview
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9fb2546a6349
+fingerprint: fba79d4b37f9
 ---
 
 # NzUploadList
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 45%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -195,14 +195,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzUploadList: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTableFilter: [0.82, 0.44]
+    NzTableFilter: [0.82, 0.43]
     ComponentDecisionGuide: [0.80, 0.12]
     NzCheckListContent: [0.60, 0.47]
-    SlideOver: [0.13, 0.32]
-    SandpackPreview · codesandbox/sandpack-react +1 tied: [0.11, 0.18]
-    NzCronExpressionPreview: [0.09, 0.39]
+    SlideOver: [0.13, 0.22]
+    SandpackPreview · codesandbox/sandpack-react +1 tied: [0.11, 0.13]
+    NzCronExpressionPreview: [0.09, 0.38]
     ComponentGuide: [0.09, 0.10]
-    ThemeEditor: [0.08, 0.29]
+    ThemeEditor: [0.08, 0.26]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -257,6 +257,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/upload/upload-list.component.ts`
 - Read on 2026-12-02
-- Fingerprint `9fb2546a6349`
+- Fingerprint `fba79d4b37f9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

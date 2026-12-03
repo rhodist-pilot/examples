@@ -35,9 +35,9 @@ similar:
   - radix-ui/primitives#packages/react/radio-group/src/radio.tsx:RadioTrigger
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/toggles/SwitchConfigurator.kt:ConfiguredSwitch
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bbe37f950d86
+fingerprint: 521083aa758c
 ---
 
 # Toggle
@@ -181,6 +181,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-webcomponents-host/src/Toggle/Toggle.ts`
 - Read on 2026-12-02
-- Fingerprint `bbe37f950d86`
+- Fingerprint `521083aa758c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

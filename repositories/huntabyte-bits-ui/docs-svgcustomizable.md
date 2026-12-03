@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/result/noFound.tsx:NoFound
   - ant-design/ant-design#components/result/serverError.tsx:ServerError
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 5fc85c9e0747
+fingerprint: a638800450a2
 ---
 
 # SvgCustomizable
@@ -394,6 +394,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/homepage/svg-customizable.svelte`
 - Read on 2026-12-02
-- Fingerprint `5fc85c9e0747`
+- Fingerprint `a638800450a2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

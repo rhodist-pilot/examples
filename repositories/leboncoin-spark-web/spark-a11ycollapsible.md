@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 56.95
+score: 59.71
 dimensions:
   accessibility: 1
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/ProgressTracker.tsx:A11yProgressTracker
   - leboncoin/spark-web#e2e/a11y/pages/CircularMeter.tsx:A11yCircularMeter
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 831c61f3f898
+fingerprint: c03521fb23c2
 ---
 
 # A11yCollapsible
 
-[← all components](../../README.md) · 57.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 59.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 831c61f3f898
 radar-beta
   title A11yCollapsible
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11yCollapsible"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yCollapsible"]{1.000, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -155,8 +155,8 @@ section
 | :--- | :--- | ---: |
 | Close | `@spark-ui/icons/Close` | _not audited_ |
 | Collapsible | `@spark-ui/components/collapsible` | _not audited_ |
-| [Collapsible.Content](spark-ui-components-collapsible-content.md) | `@spark-ui/components/collapsible` | 81.2 |
-| [Collapsible.Trigger](spark-ui-components-collapsible-trigger.md) | `@spark-ui/components/collapsible` | 81.2 |
+| [Collapsible.Content](spark-ui-components-collapsible-content.md) | `@spark-ui/components/collapsible` | 82.4 |
+| [Collapsible.Trigger](spark-ui-components-collapsible-trigger.md) | `@spark-ui/components/collapsible` | 82.4 |
 | Icon | `@spark-ui/components/icon` | _not audited_ |
 | IconButton | `@spark-ui/components/icon-button` | _not audited_ |
 | [MapExpand](spark-ui-icons-mapexpand.md) | `@spark-ui/icons/MapExpand` | 61.9 |
@@ -178,7 +178,7 @@ quadrantChart
     A11yCircularMeter: [0.22, 0.50]
     A11yTabs: [0.22, 0.10]
     A11yMeter: [0.14, 0.50]
-    A11yPopover: [0.08, 0.20]
+    A11yPopover: [0.08, 0.18]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -237,6 +237,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/Collapsible.tsx`
 - Read on 2026-12-02
-- Fingerprint `831c61f3f898`
+- Fingerprint `c03521fb23c2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

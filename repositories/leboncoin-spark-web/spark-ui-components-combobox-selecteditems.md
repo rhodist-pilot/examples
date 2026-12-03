@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 66.8
+score: 68.06
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.75
   i18n: 0
   performance: 0.1667
@@ -44,14 +44,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-ticks.svelte:SliderDemoTicks
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/AdaptativeStack/Illustration/AdaptativeStackIllustrationView.swift:AdaptativeStackIllustrationView
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: cb6d8949cffe
+fingerprint: 049639c3b2a5
 ---
 
 # Combobox.SelectedItems
 
-[← all components](../../README.md) · 66.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 68.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: cb6d8949cffe
 radar-beta
   title Combobox.SelectedItems
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Combobox.SelectedItems"]{1.000, 0.500, 0.750, 0.740, 0.167, 0.917, 0.635, 0.000, 0.000, 0.375, 1.000, 1.000}
+  curve c["Combobox.SelectedItems"]{1.000, 0.500, 0.750, 0.740, 0.167, 0.917, 0.792, 0.000, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -141,7 +141,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yCombobox](spark-a11ycombobox.md) | 57.0 |
+| [A11yCombobox](spark-a11ycombobox.md) | 59.7 |
 
 ## How it compares
 
@@ -151,14 +151,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Combobox.SelectedItems: [0.93, 0.50] radius: 8, color: #1a7f37
-    SliderDemoMultiple +3 tied: [0.82, 0.22]
-    AdaptativeStackIllustrationView: [0.75, 0.71]
-    Home · playground-react +2 tied: [0.34, 0.12]
-    Page · repo/ssr-testing: [0.33, 0.29]
-    PurePanel: [0.22, 0.62]
+    SliderDemoMultiple +3 tied: [0.82, 0.25]
+    AdaptativeStackIllustrationView: [0.75, 0.64]
+    Home · playground-react +2 tied: [0.34, 0.11]
+    Page · repo/ssr-testing: [0.33, 0.23]
+    PurePanel: [0.22, 0.57]
     Home · playground-react: [0.20, 0.10]
-    Page · repo/ssr-testing: [0.12, 0.28]
-    NzMessageContainer: [0.08, 0.49]
+    Page · repo/ssr-testing: [0.12, 0.22]
+    NzMessageContainer: [0.08, 0.47]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -209,6 +209,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/combobox/ComboboxSelectedItems.tsx`
 - Read on 2026-12-02
-- Fingerprint `cb6d8949cffe`
+- Fingerprint `049639c3b2a5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

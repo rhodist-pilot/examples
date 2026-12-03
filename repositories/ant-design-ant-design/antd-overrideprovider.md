@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/link-box/LinkBoxRaised.tsx:LinkBox.Raised
   - tusen-ai/naive-ui#src/collapse/src/CollapseItemContent.tsx:CollapseItemContent
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c15422fb17c5
+fingerprint: 6ea94e7d8144
 ---
 
 # OverrideProvider
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 5 of 5 | 94% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -141,7 +141,7 @@ quadrantChart
     Dropdown.Button: [0.82, 0.59]
     Breadcrumb.Item: [0.74, 0.57]
     BackTop: [0.69, 0.51]
-    LinkBox.Raised: [0.17, 0.57]
+    LinkBox.Raised: [0.17, 0.62]
     CollapseItemContent: [0.14, 0.26]
     LoadingBarProvider: [0.11, 0.10]
     TabsButton: [0.10, 0.14]
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/menu/OverrideContext.tsx`
 - Read on 2026-12-02
-- Fingerprint `c15422fb17c5`
+- Fingerprint `6ea94e7d8144`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

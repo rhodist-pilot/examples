@@ -44,9 +44,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/appbar/TopAppBar.kt:TopAppBarLayout
   - ant-design/ant-design#components/drawer/DrawerPanel.tsx:DrawerPanel
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 76f3e8b09be4
+fingerprint: a388c6403f1a
 ---
 
 # InfiniteScroll
@@ -148,14 +148,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     InfiniteScroll: [0.93, 0.50] radius: 8, color: #1a7f37
-    Spin: [0.82, 0.90]
-    Carousel: [0.44, 0.86]
-    Watermark · antd: [0.33, 0.74]
-    TopAppBarLayout: [0.18, 0.85]
-    DrawerPanel: [0.15, 0.70]
-    Circle: [0.13, 0.82]
+    Spin: [0.82, 0.88]
+    Carousel: [0.44, 0.85]
+    Watermark · antd: [0.33, 0.73]
+    TopAppBarLayout: [0.18, 0.83]
+    DrawerPanel: [0.15, 0.69]
+    Circle: [0.13, 0.80]
     Carousel.Slide: [0.09, 0.90]
-    Empty: [0.08, 0.76]
+    Empty: [0.08, 0.75]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -214,6 +214,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `src/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `76f3e8b09be4`
+- Fingerprint `a388c6403f1a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

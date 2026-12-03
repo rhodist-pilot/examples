@@ -46,9 +46,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownItem.tsx:Dropdown.Item
   - radix-ui/primitives#packages/react/announce/src/announce.tsx:Announce
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3bc82b5cd83c
+fingerprint: a9fc0d512af0
 ---
 
 # FloatButtonGroup
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 68% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 43%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -155,13 +155,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FloatButtonGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    PurePanel · antd: [0.82, 0.60]
-    AccordionItem: [0.46, 0.39]
-    Combobox.Item +1 tied: [0.21, 0.74]
-    Announce: [0.18, 0.81]
-    DrawerViewport: [0.16, 0.25]
-    Popover: [0.15, 0.70]
-    Avatar.Group: [0.12, 0.67]
+    PurePanel · antd: [0.82, 0.59]
+    AccordionItem: [0.46, 0.40]
+    Combobox.Item +1 tied: [0.21, 0.76]
+    Announce: [0.18, 0.77]
+    DrawerViewport: [0.16, 0.28]
+    Popover: [0.15, 0.68]
+    Avatar.Group: [0.12, 0.65]
     ToastProvider: [0.08, 0.90]
 ```
 
@@ -219,6 +219,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/float-button/FloatButtonGroup.tsx`
 - Read on 2026-12-02
-- Fingerprint `3bc82b5cd83c`
+- Fingerprint `a9fc0d512af0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

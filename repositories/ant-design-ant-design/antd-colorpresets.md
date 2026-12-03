@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/homepage/home-slider.svelte:HomeSlider
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-multiple.svelte:SliderDemoMultiple
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 152fe63643e9
+fingerprint: b4441bafd4fb
 ---
 
 # ColorPresets
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -151,9 +151,9 @@ quadrantChart
     HomeSlider: [0.61, 0.59]
     SliderDemoMultiple +3 tied: [0.28, 0.48]
     DotsIndicatorDot: [0.22, 0.90]
-    Combobox.SelectedItems: [0.13, 0.70]
+    Combobox.SelectedItems: [0.13, 0.73]
     RawPurePanel: [0.11, 0.77]
-    Home · playground-react +2 tied: [0.08, 0.40]
+    Home · playground-react +2 tied: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -199,6 +199,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/color-picker/components/ColorPresets.tsx`
 - Read on 2026-12-02
-- Fingerprint `152fe63643e9`
+- Fingerprint `b4441bafd4fb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/card/card-meta.component.ts:NzCardMeta
   - NG-ZORRO/ng-zorro-antd#components/select/option-item-group.component.ts:NzOptionItemGroup
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6361cb0ecaad
+fingerprint: 0844f21b95b2
 ---
 
 # Typography.Text
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -142,7 +142,7 @@ quadrantChart
     NzCardMeta: [0.30, 0.52]
     NzOptionItemGroup: [0.14, 0.58]
     NzTabAddButton +1 tied: [0.11, 0.71]
-    Menu.Group +3 tied: [0.11, 0.70]
+    Menu.Group +3 tied: [0.11, 0.77]
     NzTableTitleFooter: [0.08, 0.52]
 ```
 
@@ -191,6 +191,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/typography/Text.tsx`
 - Read on 2026-12-02
-- Fingerprint `6361cb0ecaad`
+- Fingerprint `0844f21b95b2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

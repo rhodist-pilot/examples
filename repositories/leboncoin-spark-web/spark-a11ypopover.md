@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 52.92
+score: 55.59
 dimensions:
   accessibility: 0.75
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Input.tsx:A11yInput
   - leboncoin/spark-web#e2e/a11y/pages/Progress.tsx:A11yProgress
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: be1a3b61ed06
+fingerprint: d0009e13f2c2
 ---
 
 # A11yPopover
 
-[← all components](../../README.md) · 52.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 55.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: be1a3b61ed06
 radar-beta
   title A11yPopover
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11yPopover"]{0.750, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yPopover"]{0.750, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -157,12 +157,12 @@ section
 | :--- | :--- | ---: |
 | Button | `@spark-ui/components/button` | _not audited_ |
 | Popover | `@spark-ui/components/popover` | _not audited_ |
-| [Popover.Arrow](spark-ui-components-popover-arrow.md) | `@spark-ui/components/popover` | 73.4 |
-| [Popover.CloseButton](spark-ui-components-popover-closebutton.md) | `@spark-ui/components/popover` | 75.5 |
-| [Popover.Content](spark-ui-components-popover-content.md) | `@spark-ui/components/popover` | 77.2 |
-| [Popover.Header](spark-ui-components-popover-header.md) | `@spark-ui/components/popover` | 75.5 |
-| [Popover.Portal](spark-ui-components-popover-portal.md) | `@spark-ui/components/popover` | 70.5 |
-| [Popover.Trigger](spark-ui-components-popover-trigger.md) | `@spark-ui/components/popover` | 74.6 |
+| [Popover.Arrow](spark-ui-components-popover-arrow.md) | `@spark-ui/components/popover` | 74.7 |
+| [Popover.CloseButton](spark-ui-components-popover-closebutton.md) | `@spark-ui/components/popover` | 76.7 |
+| [Popover.Content](spark-ui-components-popover-content.md) | `@spark-ui/components/popover` | 78.3 |
+| [Popover.Header](spark-ui-components-popover-header.md) | `@spark-ui/components/popover` | 76.7 |
+| [Popover.Portal](spark-ui-components-popover-portal.md) | `@spark-ui/components/popover` | 71.7 |
+| [Popover.Trigger](spark-ui-components-popover-trigger.md) | `@spark-ui/components/popover` | 75.8 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -179,7 +179,7 @@ quadrantChart
     A11ySelect: [0.21, 0.50]
     A11yInput: [0.20, 0.50]
     A11yProgress: [0.14, 0.90]
-    A11yFileUpload: [0.13, 0.36]
+    A11yFileUpload: [0.13, 0.40]
     A11yAlertDialog: [0.11, 0.10]
     A11yButton: [0.08, 0.10]
 ```
@@ -237,6 +237,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/Popover.tsx`
 - Read on 2026-12-02
-- Fingerprint `be1a3b61ed06`
+- Fingerprint `d0009e13f2c2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

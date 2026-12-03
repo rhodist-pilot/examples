@@ -40,9 +40,9 @@ similar:
   - wobsoriano/svelte-sonner#dist/icons/CloseIcon.svelte:CloseIcon
   - wobsoriano/svelte-sonner#dist/icons/WarningIcon.svelte:WarningIcon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 63958d689a84
+fingerprint: 6a0585b53212
 ---
 
 # Stackblitz
@@ -158,6 +158,6 @@ quadrantChart
 
 - Source: `docs/src/lib/components/icons/stackblitz.svelte`
 - Read on 2026-12-02
-- Fingerprint `63958d689a84`
+- Fingerprint `6a0585b53212`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

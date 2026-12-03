@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/menu/MenuItem.tsx:Menu.Item
   - ant-design/ant-design#components/menu/SubMenu.tsx:Menu.SubMenu
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c0bc9f25e202
+fingerprint: e2a42a599ac9
 ---
 
 # ConfirmOkBtn
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -145,7 +145,7 @@ quadrantChart
     Menu.Item: [0.10, 0.71]
     Menu.SubMenu: [0.10, 0.74]
     MotionContent: [0.10, 0.37]
-    DialogProvider +1 tied: [0.09, 0.74]
+    DialogProvider +1 tied: [0.09, 0.76]
     SparkButtonImage: [0.08, 0.90]
 ```
 
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/modal/components/ConfirmOkBtn.tsx`
 - Read on 2026-12-02
-- Fingerprint `c0bc9f25e202`
+- Fingerprint `e2a42a599ac9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-vertical.svelte:SliderDemoVertical
   - huntabyte/bits-ui#docs/src/lib/components/icons/switch-off.svelte:SwitchOff
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 4ee740ce2829
+fingerprint: a60f2429eac9
 ---
 
 # ProgressDemo
@@ -138,7 +138,7 @@ quadrantChart
     InputOTPSlot: [0.53, 0.86]
     SliderDemo +1 tied: [0.47, 0.58]
     SwitchOff +1 tied: [0.45, 0.59]
-    CustomPortalContainer: [0.32, 0.50]
+    CustomPortalContainer: [0.32, 0.40]
     CalendarDemoPresets: [0.10, 0.42]
     DataAttrsValueContent +1 tied: [0.08, 0.68]
     FilterExample: [0.08, 0.10]
@@ -196,6 +196,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/progress-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `4ee740ce2829`
+- Fingerprint `a60f2429eac9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

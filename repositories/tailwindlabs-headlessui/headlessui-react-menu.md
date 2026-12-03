@@ -41,9 +41,9 @@ similar:
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialog
   - NG-ZORRO/ng-zorro-antd#components/tree-view/tree-view.ts:NzTreeView
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 353cab1be793
+fingerprint: 22446d259ff5
 ---
 
 # Menu
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -151,14 +151,14 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Home](playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) | 47.2 |
-| [App](playground-react-playgrounds-react-page-examples-dialog-sibling-dialogs-app.md) | 47.4 |
-| [ExampleMenu](playground-react-examplemenu.md) | 48.1 |
-| [Home](playground-react-playgrounds-react-page-examples-menu-menu-with-transition-home.md) | 48.1 |
-| [Home](playground-react-playgrounds-react-page-examples-menu-menu-with-floating-ui-home.md) | 48.3 |
-| [Home](playground-react-playgrounds-react-page-examples-menu-menu-with-popper-home.md) | 48.3 |
-| [Home](playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 49.3 |
-| [Home](playground-react-page-examples-menu-menu-with-transition-and-popper-c899d54f-home.md) | 49.8 |
+| [Home](playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) | 44.0 |
+| [App](playground-react-playgrounds-react-page-examples-dialog-sibling-dialogs-app.md) | 44.5 |
+| [ExampleMenu](playground-react-examplemenu.md) | 44.8 |
+| [Home](playground-react-playgrounds-react-page-examples-menu-menu-with-transition-home.md) | 44.8 |
+| [Home](playground-react-playgrounds-react-page-examples-menu-menu-with-floating-ui-home.md) | 45.1 |
+| [Home](playground-react-playgrounds-react-page-examples-menu-menu-with-popper-home.md) | 45.1 |
+| [Home](playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 46.4 |
+| [Home](playground-react-page-examples-menu-menu-with-transition-and-popper-c899d54f-home.md) | 46.5 |
 
 ## How it compares
 
@@ -222,6 +222,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/components/menu/menu.tsx`
 - Read on 2026-12-02
-- Fingerprint `353cab1be793`
+- Fingerprint `22446d259ff5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

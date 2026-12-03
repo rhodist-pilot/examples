@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/heroicons#solid/esm/ChartPieIcon.js:ChartPieIcon
   - tailwindlabs/heroicons#solid/esm/ChatAlt2Icon.js:ChatAlt2Icon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 89e1152003cc
+fingerprint: 2b92d5f20936
 ---
 
 # ChartPieIcon
@@ -159,6 +159,6 @@ quadrantChart
 
 - Source: `outline/esm/ChartPieIcon.js`
 - Read on 2026-12-02
-- Fingerprint `89e1152003cc`
+- Fingerprint `2b92d5f20936`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

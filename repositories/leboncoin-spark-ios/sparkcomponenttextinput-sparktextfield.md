@@ -38,9 +38,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/NavigationRail.kt:SparkNavigationRail
   - ant-design/ant-design#components/form/FormItemInput.tsx:FormItemInput
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 84afce2944a1
+fingerprint: ea315016052e
 ---
 
 # SparkTextField
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 97% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 43%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -129,7 +129,7 @@ quadrantChart
     SparkNavigationRail: [0.41, 0.51]
     FormItemInput: [0.40, 0.56]
     SparkTab: [0.38, 0.73]
-    CheckboxInput: [0.33, 0.59]
+    CheckboxInput: [0.33, 0.62]
     CollapsePanel: [0.08, 0.62]
 ```
 
@@ -180,6 +180,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/TextInput/Sources/Core/TextField/View/SwiftUI/SparkTextField.swift`
 - Read on 2026-12-02
-- Fingerprint `84afce2944a1`
+- Fingerprint `ea315016052e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

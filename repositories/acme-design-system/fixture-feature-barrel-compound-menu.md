@@ -39,9 +39,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/carousel/CarouselViewport.tsx:Carousel.Viewport
   - ant-design/ant-design#components/skeleton/Node.tsx:Skeleton.Node
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 2e756f4993ca
+fingerprint: 1f22434ae6d0
 ---
 
 # Menu
@@ -123,14 +123,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Menu: [0.93, 0.50] radius: 8, color: #1a7f37
-    Providers: [0.82, 0.19]
-    Transform: [0.62, 0.28]
-    AnimatedButtons +1 tied: [0.45, 0.43]
+    Providers: [0.82, 0.10]
+    Transform: [0.62, 0.29]
+    AnimatedButtons +1 tied: [0.45, 0.49]
     Skeleton.Node: [0.29, 0.64]
-    ErrorBoundaryHandler · next +1 tied: [0.26, 0.10]
+    ErrorBoundaryHandler · next +1 tied: [0.26, 0.11]
     CommandWrapper: [0.17, 0.43]
-    DotsIndicatorDot: [0.14, 0.64]
-    ComboboxItemProvider +1 tied: [0.08, 0.57]
+    DotsIndicatorDot: [0.14, 0.63]
+    ComboboxItemProvider +1 tied: [0.08, 0.60]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-barrel-compound/src/Menu/Menu.tsx`
 - Read on 2026-12-02
-- Fingerprint `2e756f4993ca`
+- Fingerprint `1f22434ae6d0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

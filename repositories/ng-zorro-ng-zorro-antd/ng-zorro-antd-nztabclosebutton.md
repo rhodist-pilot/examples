@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/skeleton/SkeletonItem.tsx:Skeleton.Rectangle
   - leboncoin/spark-web#packages/components/src/skeleton/SkeletonItem.tsx:Skeleton.Circle
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 90934c2c0f2d
+fingerprint: 9e5b360cff43
 ---
 
 # NzTabCloseButton
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -150,8 +150,8 @@ quadrantChart
     NzTabCloseButton +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     NzOptionItemGroup: [0.82, 0.43]
     NzTableTitleFooter: [0.77, 0.40]
-    Skeleton.Rectangle: [0.38, 0.39]
-    Skeleton.Circle: [0.37, 0.45]
+    Skeleton.Rectangle: [0.38, 0.43]
+    Skeleton.Circle: [0.37, 0.49]
     ComboboxPortal +5 tied: [0.12, 0.23]
     RadioButton: [0.10, 0.32]
     NzGraphDefs: [0.10, 0.39]
@@ -206,6 +206,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/tabs/tab-close-button.component.ts`
 - Read on 2026-12-02
-- Fingerprint `90934c2c0f2d`
+- Fingerprint `9e5b360cff43`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

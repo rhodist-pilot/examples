@@ -141,10 +141,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CatalogTab: [0.93, 0.50] radius: 8, color: #1a7f37
-    RovingFocusToggle: [0.82, 0.23]
+    RovingFocusToggle: [0.82, 0.16]
     SparkNavigationDrawerItem: [0.52, 0.90]
     LabeledCheckboxGroupVerticalExample: [0.29, 0.57]
-    Button: [0.25, 0.31]
+    Button: [0.25, 0.23]
     RadioButtonContentSideExample: [0.15, 0.49]
     IconButtonBellShakeScenario: [0.12, 0.55]
     Tab: [0.10, 0.61]

@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/css-vars/css-vars-table.svelte:CssVarsTable
   - huntabyte/bits-ui#docs/src/lib/components/demos/menubar-demo.svelte:MenubarDemo
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e496918a625e
+fingerprint: f02905f53eaa
 ---
 
 # DropdownMenuDemoNested
@@ -276,6 +276,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/dropdown-menu-demo-nested.svelte`
 - Read on 2026-12-02
-- Fingerprint `e496918a625e`
+- Fingerprint `f02905f53eaa`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -37,9 +37,9 @@ similar:
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuGroup
   - tusen-ai/naive-ui#src/avatar-group/src/AvatarGroup.tsx:AvatarGroup
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6bcd6ba267a3
+fingerprint: 042b22ade072
 ---
 
 # ChipGroup
@@ -120,7 +120,7 @@ quadrantChart
     ChipGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     ButtonGroup: [0.82, 0.19]
     FloatButtonGroup: [0.69, 0.13]
-    WaCarouselItem: [0.45, 0.39]
+    WaCarouselItem: [0.45, 0.32]
     MenuGroup: [0.29, 0.13]
     AvatarGroup: [0.11, 0.20]
     NMenuOptionGroup: [0.10, 0.10]
@@ -172,6 +172,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-vue-indirection/src/Chip/Chip.ts`
 - Read on 2026-12-02
-- Fingerprint `6bcd6ba267a3`
+- Fingerprint `042b22ade072`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

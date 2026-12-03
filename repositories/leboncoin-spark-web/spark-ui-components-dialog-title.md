@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 72.56
+score: 73.88
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/chip/ChipTrailingIcon.tsx:Chip.TrailingIcon
   - leboncoin/spark-web#packages/components/src/dialog/DialogOverlay.tsx:Dialog.Overlay
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 924bc0db2b1a
+fingerprint: 399f383e2b70
 ---
 
 # Dialog.Title
 
-[← all components](../../README.md) · 72.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 73.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 924bc0db2b1a
 radar-beta
   title Dialog.Title
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Dialog.Title"]{1.000, 0.833, 0.563, 0.700, 0.167, 0.917, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["Dialog.Title"]{1.000, 0.833, 0.563, 0.700, 0.167, 0.917, 0.792, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -136,19 +136,19 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Home](../tailwindlabs-headlessui/playground-react-page-examples-dialog-scrollable-page-with-dialog-eef25832-home.md) | 48.2 |
-| [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 49.3 |
-| [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) | 52.4 |
-| [A11yDialog](spark-a11ydialog.md) | 52.9 |
+| [Home](../tailwindlabs-headlessui/playground-react-page-examples-dialog-scrollable-page-with-dialog-eef25832-home.md) | 45.5 |
+| [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | 46.4 |
+| [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) | 49.8 |
+| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-dialog-page-page.md) | 53.0 |
 | [DialogDemoCustom](../huntabyte-bits-ui/docs-dialogdemocustom.md) | 54.2 |
-| [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-dialog-page-page.md) | 57.5 |
+| [A11yDialog](spark-a11ydialog.md) | 55.6 |
 | [CommandDemoDialog](../huntabyte-bits-ui/docs-commanddemodialog.md) | 57.5 |
 | [DialogDemoNested](../huntabyte-bits-ui/docs-dialogdemonested.md) | 57.5 |
 | [DialogDemo](../huntabyte-bits-ui/docs-dialogdemo.md) | 58.7 |
 | [Search](../huntabyte-bits-ui/docs-docs-src-lib-components-search-search.md) | 60.3 |
-| [DialogForm](spark-dialogform.md) | 60.8 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
-| [DropdownWithinDialog](spark-dropdownwithindialog.md) | 61.2 |
+| [DialogForm](spark-dialogform.md) | 63.5 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.8 |
+| [DropdownWithinDialog](spark-dropdownwithindialog.md) | 63.9 |
 | [DialogScrollbarGutterTest](../sveltejs-kit/tests-dialogscrollbarguttertest.md) | 70.2 |
 | [DialogSingleFocusableTest](../sveltejs-kit/tests-dialogsinglefocusabletest.md) | 70.2 |
 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) | 74.1 |
@@ -180,7 +180,7 @@ quadrantChart
     Badge +1 tied: [0.52, 0.41]
     Slot: [0.43, 0.59]
     AlertDialog.Description +3 tied: [0.21, 0.44]
-    Popover.CloseButton: [0.18, 0.68]
+    Popover.CloseButton: [0.18, 0.67]
     TextareaGroup.ClearButton: [0.10, 0.50]
     Accordion.Item +12 tied: [0.09, 0.90]
     Label: [0.08, 0.55]
@@ -213,6 +213,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/dialog/DialogTitle.tsx`
 - Read on 2026-12-02
-- Fingerprint `924bc0db2b1a`
+- Fingerprint `399f383e2b70`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

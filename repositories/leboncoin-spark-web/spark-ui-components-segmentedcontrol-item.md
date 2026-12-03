@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 80.13
+score: 81.22
 dimensions:
   accessibility: 0.9464
   api-design: 0.7857
   code-quality: 0.925
   composition: 0.6
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.7292
   i18n: 1
   performance: 0.1667
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/breadcrumb/BreadcrumbCurrentPage.tsx:Breadcrumb.CurrentPage
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/radio-group/radio-group.ts:RadioGroupOption
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 1e2a57ab84aa
+fingerprint: b10e08d71266
 ---
 
 # SegmentedControl.Item
 
-[← all components](../../README.md) · 80.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 81.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 1e2a57ab84aa
 radar-beta
   title SegmentedControl.Item
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SegmentedControl.Item"]{0.946, 1.000, 0.786, 0.729, 0.800, 0.167, 0.925, 0.635, 1.000, 0.500, 0.600, 1.000, 1.000}
+  curve c["SegmentedControl.Item"]{0.946, 1.000, 0.786, 0.729, 0.800, 0.167, 0.925, 0.792, 1.000, 0.500, 0.600, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 93% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -134,13 +134,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SegmentedControl.Item: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioTrigger: [0.82, 0.10]
-    IconButton: [0.57, 0.17]
-    Textarea: [0.42, 0.46]
-    Breadcrumb.CurrentPage: [0.39, 0.37]
-    RadioGroupOption: [0.24, 0.47]
+    IconButton: [0.57, 0.20]
+    Textarea: [0.42, 0.47]
+    Breadcrumb.CurrentPage: [0.39, 0.38]
+    RadioGroupOption: [0.24, 0.44]
     InputGroup.ClearButton: [0.16, 0.51]
     Combobox.ClearButton: [0.13, 0.41]
-    Chip.ClearButton: [0.08, 0.21]
+    Chip.ClearButton: [0.08, 0.23]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -193,6 +193,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/segmented-control/SegmentedControlItem.tsx`
 - Read on 2026-12-02
-- Fingerprint `1e2a57ab84aa`
+- Fingerprint `b10e08d71266`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

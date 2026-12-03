@@ -47,9 +47,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
   - radix-ui/primitives#packages/react/dialog/src/dialog.tsx:DialogClose
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 009c498c655d
+fingerprint: 203fa462b8eb
 ---
 
 # NzTextCopy
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 17%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -151,14 +151,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzTextCopy: [0.93, 0.50] radius: 8, color: #1a7f37
-    Toggle: [0.82, 0.90]
-    Button · playground-react: [0.58, 0.11]
-    NzModalClose: [0.31, 0.86]
-    CopyCodeButton: [0.27, 0.29]
-    DialogClose +1 tied: [0.23, 0.56]
-    AddButton: [0.22, 0.28]
+    Toggle: [0.82, 0.84]
+    Button · playground-react: [0.58, 0.10]
+    NzModalClose: [0.31, 0.81]
+    CopyCodeButton: [0.27, 0.32]
+    DialogClose +1 tied: [0.23, 0.55]
+    AddButton: [0.22, 0.31]
     Combobox.ClearButton: [0.12, 0.72]
-    Button · playground-vue: [0.08, 0.46]
+    Button · playground-vue: [0.08, 0.37]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -215,6 +215,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/typography/text-copy.component.ts`
 - Read on 2026-12-02
-- Fingerprint `009c498c655d`
+- Fingerprint `203fa462b8eb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

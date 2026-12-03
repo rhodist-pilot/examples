@@ -138,7 +138,7 @@ quadrantChart
     TabLayout: [0.71, 0.88]
     SparkHStack +3 tied: [0.44, 0.83]
     AllComponentsShowcase: [0.12, 0.48]
-    AnimatedButtons +1 tied: [0.11, 0.81]
+    AnimatedButtons +1 tied: [0.11, 0.83]
     CardHeading: [0.10, 0.74]
     Skeleton.Node: [0.08, 0.90]
     NavigationBarItemLayout: [0.08, 0.78]

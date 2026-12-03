@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 80.52
+score: 81.85
 dimensions:
   accessibility: null
   api-design: 0.8
   code-quality: 0.717
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/internal/TableRootWrapper.tsx:TableRootWrapper
   - leboncoin/spark-web#packages/components/src/select/Select.tsx:Select
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 247f9df00d42
+fingerprint: 6261b8b5bfed
 ---
 
 # Menu
 
-[← all components](../../README.md) · 80.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 81.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 247f9df00d42
 radar-beta
   title Menu
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Menu"]{1.000, 0.800, 0.813, 0.740, 0.167, 0.717, 0.635, 1.000, 1.000, 1.000, 1.000}
+  curve c["Menu"]{1.000, 0.800, 0.813, 0.740, 0.167, 0.717, 0.792, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 72% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -131,7 +131,7 @@ quadrantChart
     Carousel: [0.79, 0.26]
     TableRootWrapper: [0.54, 0.10]
     Select: [0.45, 0.23]
-    Popover: [0.40, 0.49]
+    Popover: [0.40, 0.48]
     ToastProvider: [0.25, 0.46]
     Pagination: [0.19, 0.30]
     Menu.Submenu: [0.08, 0.55]
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/menu/Menu.tsx`
 - Read on 2026-12-02
-- Fingerprint `247f9df00d42`
+- Fingerprint `6261b8b5bfed`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

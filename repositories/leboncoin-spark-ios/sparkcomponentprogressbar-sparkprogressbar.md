@@ -35,9 +35,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Divider/Sources/Core/View/SwiftUI/SparkDivider.swift:SparkDivider
   - leboncoin/spark-ios#Modules/Components/Divider/Sources/Core/View/Deprecated/DividerView.swift:DividerView
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 36b79f6e75b1
+fingerprint: f4062dbc4fa0
 ---
 
 # SparkProgressBar
@@ -67,7 +67,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -118,11 +118,11 @@ quadrantChart
     SparkProgressBarIndeterminate: [0.82, 0.50]
     ConfigurationItemView +1 tied: [0.56, 0.43]
     SparkDivider: [0.38, 0.33]
-    DividerView: [0.24, 0.30]
-    RatingDisplayView: [0.21, 0.54]
+    DividerView: [0.24, 0.31]
+    RatingDisplayView: [0.21, 0.53]
     CalendarSpreadPropsTest: [0.19, 0.32]
     Snackbar: [0.09, 0.10]
-    WaFormatBytes: [0.08, 0.18]
+    WaFormatBytes: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -174,6 +174,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/ProgressBar/Sources/Core/Single/View/SwiftUI/SparkProgressBar.swift`
 - Read on 2026-12-02
-- Fingerprint `36b79f6e75b1`
+- Fingerprint `f4062dbc4fa0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

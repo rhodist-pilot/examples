@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListSkipButton.tsx:ScrollingList.SkipButton
   - radix-ui/primitives#packages/react/one-time-password-field/src/one-time-password-field.tsx:OneTimePasswordFieldHiddenInput
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 40711d9e049d
+fingerprint: 706ba4f1d5e6
 ---
 
 # NgAntdColorBlock
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -142,7 +142,7 @@ quadrantChart
     NzSelectClear: [0.82, 0.54]
     NzColorBlock: [0.61, 0.86]
     Steps: [0.56, 0.44]
-    ScrollingList.SkipButton: [0.34, 0.79]
+    ScrollingList.SkipButton: [0.34, 0.85]
     OneTimePasswordFieldHiddenInput: [0.25, 0.45]
     ColorAlphaInput +1 tied: [0.23, 0.25]
     Equation: [0.10, 0.19]
@@ -194,6 +194,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/color-picker/src/ng-antd-color-block.component.ts`
 - Read on 2026-12-02
-- Fingerprint `40711d9e049d`
+- Fingerprint `706ba4f1d5e6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

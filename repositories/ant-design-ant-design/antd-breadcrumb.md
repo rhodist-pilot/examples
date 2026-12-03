@@ -47,9 +47,9 @@ similar:
   - ant-design/ant-design#components/tabs/index.tsx:Tabs
   - leboncoin/spark-web#packages/components/src/table/TableBody.tsx:Table.Body
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8c95834cc7b2
+fingerprint: 586fa4bb6710
 ---
 
 # Breadcrumb
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 74% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 19%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -147,7 +147,7 @@ quadrantChart
     Timeline: [0.52, 0.10]
     InputNumber: [0.41, 0.81]
     Tabs: [0.23, 0.62]
-    Table.Body: [0.19, 0.68]
+    Table.Body: [0.19, 0.75]
     Meta: [0.14, 0.59]
     Form.ErrorList: [0.11, 0.72]
     Breadcrumb.Item: [0.08, 0.82]
@@ -206,6 +206,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/breadcrumb/Breadcrumb.tsx`
 - Read on 2026-12-02
-- Fingerprint `8c95834cc7b2`
+- Fingerprint `586fa4bb6710`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

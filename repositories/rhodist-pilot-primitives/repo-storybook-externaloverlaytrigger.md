@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/carousel/CarouselPageIndicator.tsx:Carousel.PageIndicator
   - acme/design-system#feature-barrel-compound/src/Menu/MenuTrigger.tsx:MenuTrigger
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 000c455acefd
+fingerprint: 29ea161ed0bd
 ---
 
 # ExternalOverlayTrigger
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 25%, below threshold |
@@ -125,14 +125,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ExternalOverlayTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    Button · playground-vue: [0.82, 0.44]
-    ProgressTrackerAccessibilityUIControl: [0.72, 0.68]
-    SliderHandleUIControlDeprecated: [0.54, 0.37]
+    Button · playground-vue: [0.82, 0.33]
+    ProgressTrackerAccessibilityUIControl: [0.72, 0.67]
+    SliderHandleUIControlDeprecated: [0.54, 0.39]
     Carousel.PageIndicator: [0.54, 0.90]
     MenuTrigger: [0.47, 0.52]
-    Button · docs: [0.44, 0.34]
-    CopyCodeButton: [0.15, 0.24]
-    AddButton: [0.08, 0.23]
+    Button · docs: [0.44, 0.35]
+    CopyCodeButton: [0.15, 0.27]
+    AddButton: [0.08, 0.25]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -180,6 +180,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `apps/storybook/stories/external-overlay.tsx`
 - Read on 2026-12-02
-- Fingerprint `000c455acefd`
+- Fingerprint `29ea161ed0bd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -36,9 +36,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/rating-display/RatingDisplayStar.tsx:RatingDisplayStar
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/full-page-examples/full-page-transition.tsx:Shell
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: bf51a4a43c4d
+fingerprint: 461c19799c9c
 ---
 
 # TabEqualSizeViewDeprecated
@@ -68,7 +68,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -147,12 +147,12 @@ quadrantChart
     TabEqualSizeViewDeprecated +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     ProgressBarContentViewDeprecated: [0.82, 0.49]
     Page · repo/ssr-testing: [0.78, 0.10]
-    RatingDisplayStar: [0.53, 0.42]
-    Shell: [0.52, 0.15]
-    Home · playground-react: [0.41, 0.15]
-    Home · playground-react: [0.28, 0.12]
-    Home · playground-react +2 tied: [0.10, 0.16]
-    PurePanel: [0.08, 0.40]
+    RatingDisplayStar: [0.53, 0.45]
+    Shell: [0.52, 0.16]
+    Home · playground-react: [0.41, 0.16]
+    Home · playground-react: [0.28, 0.13]
+    Home · playground-react +2 tied: [0.10, 0.17]
+    PurePanel: [0.08, 0.41]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -205,6 +205,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Tab/Sources/Core/View/Deprecated/SwiftUI/TabEqualSizeViewDeprecated.swift`
 - Read on 2026-12-02
-- Fingerprint `bf51a4a43c4d`
+- Fingerprint `461c19799c9c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

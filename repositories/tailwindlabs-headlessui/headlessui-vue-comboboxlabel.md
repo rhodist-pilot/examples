@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/internal/hidden.ts:Hidden
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/popover/popover.ts:PopoverOverlay
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: "386642e57987"
+fingerprint: 913284b610e6
 ---
 
 # ComboboxLabel
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 53%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -138,12 +138,12 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [VirtualExample](playground-vue-virtualexample.md) | 49.0 |
-| [ComboboxCountries](playground-vue-comboboxcountries.md) | 54.0 |
-| [ComboboxOpenOnFocus](playground-vue-comboboxopenonfocus.md) | 54.0 |
-| [ComboboxWithPureTailwind](playground-vue-comboboxwithpuretailwind.md) | 54.0 |
-| [ComboboxVirtualWithEmptyStates](playground-vue-comboboxvirtualwithemptystates.md) | 56.8 |
-| [MultiSelect](playground-vue-playgrounds-vue-src-components-combobox-multi-select-multiselect.md) | 60.2 |
+| [VirtualExample](playground-vue-virtualexample.md) | 45.9 |
+| [ComboboxCountries](playground-vue-comboboxcountries.md) | 50.9 |
+| [ComboboxOpenOnFocus](playground-vue-comboboxopenonfocus.md) | 50.9 |
+| [ComboboxWithPureTailwind](playground-vue-comboboxwithpuretailwind.md) | 50.9 |
+| [ComboboxVirtualWithEmptyStates](playground-vue-comboboxvirtualwithemptystates.md) | 53.6 |
+| [MultiSelect](playground-vue-playgrounds-vue-src-components-combobox-multi-select-multiselect.md) | 57.0 |
 
 ## Measures the same as
 
@@ -215,6 +215,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-vue/src/components/combobox/combobox.ts`
 - Read on 2026-12-02
-- Fingerprint `386642e57987`
+- Fingerprint `913284b610e6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

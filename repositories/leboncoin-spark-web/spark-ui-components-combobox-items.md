@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 73.66
+score: 74.79
 dimensions:
   accessibility: 1
   api-design: 0.8333
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 0
   performance: 0.1667
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/select/SelectGroup.tsx:Select.Group
   - leboncoin/spark-web#packages/components/src/file-upload/FileUploadTrigger.tsx:FileUpload.Trigger
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0a2f8114bb85
+fingerprint: 63b7e9f6ee43
 ---
 
 # Combobox.Items
 
-[← all components](../../README.md) · 73.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 74.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 0a2f8114bb85
 radar-beta
   title Combobox.Items
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Combobox.Items"]{1.000, 1.000, 0.833, 0.563, 0.740, 0.167, 0.917, 0.635, 0.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Combobox.Items"]{1.000, 1.000, 0.833, 0.563, 0.740, 0.167, 0.917, 0.792, 0.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -125,7 +125,7 @@ ul          text from computed  ·  aria-busy="(dynamic)"
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Spinner](spark-ui-components-spinner.md) | `../spinner` | 68.3 |
+| [Spinner](spark-ui-components-spinner.md) | `../spinner` | 69.5 |
 
 ## What is built on it
 
@@ -133,8 +133,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yCombobox](spark-a11ycombobox.md) | 57.0 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
+| [A11yCombobox](spark-a11ycombobox.md) | 59.7 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.8 |
 
 ## How it compares
 
@@ -145,11 +145,11 @@ quadrantChart
     y-axis Low quality --> High quality
     Combobox.Items: [0.93, 0.50] radius: 8, color: #1a7f37
     Dropdown.Items: [0.82, 0.56]
-    Combobox.Group +2 tied: [0.32, 0.61]
+    Combobox.Group +2 tied: [0.32, 0.62]
     FileUpload.Trigger: [0.30, 0.90]
-    ScrollingList.Items: [0.22, 0.72]
+    ScrollingList.Items: [0.22, 0.71]
     FormField.Label +1 tied: [0.17, 0.78]
-    Ol · naive-ui +1 tied: [0.11, 0.28]
+    Ol · naive-ui +1 tied: [0.11, 0.22]
     Drawer.Body: [0.08, 0.56]
     Popover.CloseButton: [0.08, 0.60]
 ```
@@ -189,6 +189,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/combobox/ComboboxItems.tsx`
 - Read on 2026-12-02
-- Fingerprint `0a2f8114bb85`
+- Fingerprint `63b7e9f6ee43`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

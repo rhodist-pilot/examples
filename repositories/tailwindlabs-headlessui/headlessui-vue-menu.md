@@ -40,9 +40,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/internal/portal-force-root.ts:ForcePortalRoot
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/disclosure/disclosure.ts:Disclosure
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a6c162727959
+fingerprint: 60b8d6d9c10b
 ---
 
 # Menu
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -127,13 +127,13 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Dialog](playground-vue-dialog.md) | 53.7 |
-| [Menu](playground-vue-menu.md) | 58.6 |
-| [MenuWithTransition](playground-vue-menuwithtransition.md) | 58.6 |
-| [MultipleElements](playground-vue-playgrounds-vue-src-components-menu-multiple-elements-multipleelements.md) | 60.0 |
-| [MenuWithFloatingUi](playground-vue-menuwithfloatingui.md) | 63.9 |
-| [MenuWithPopper](playground-vue-menuwithpopper.md) | 63.9 |
-| [MenuWithTransitionAndPopper](playground-vue-menuwithtransitionandpopper.md) | 63.9 |
+| [Dialog](playground-vue-dialog.md) | 50.4 |
+| [Menu](playground-vue-menu.md) | 54.8 |
+| [MenuWithTransition](playground-vue-menuwithtransition.md) | 54.8 |
+| [MultipleElements](playground-vue-playgrounds-vue-src-components-menu-multiple-elements-multipleelements.md) | 56.8 |
+| [MenuWithFloatingUi](playground-vue-menuwithfloatingui.md) | 60.6 |
+| [MenuWithPopper](playground-vue-menuwithpopper.md) | 60.6 |
+| [MenuWithTransitionAndPopper](playground-vue-menuwithtransitionandpopper.md) | 60.6 |
 
 ## How it compares
 
@@ -207,6 +207,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-vue/src/components/menu/menu.ts`
 - Read on 2026-12-02
-- Fingerprint `a6c162727959`
+- Fingerprint `60b8d6d9c10b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

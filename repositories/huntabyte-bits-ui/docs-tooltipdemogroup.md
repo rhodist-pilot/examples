@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/dialog-demo-nested.svelte:DialogDemoNested
   - huntabyte/bits-ui#docs/src/lib/components/homepage/card-toggle.svelte:CardToggle
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3b8d69e4ff13
+fingerprint: e00e34350c59
 ---
 
 # TooltipDemoGroup
@@ -221,6 +221,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/tooltip-demo-group.svelte`
 - Read on 2026-12-02
-- Fingerprint `3b8d69e4ff13`
+- Fingerprint `e00e34350c59`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

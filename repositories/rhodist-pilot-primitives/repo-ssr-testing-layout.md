@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 38.74
+score: 34.58
 dimensions:
   accessibility: null
   api-design: 0.4
   code-quality: 0.9167
   composition: 0.625
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0
   i18n: 0.0526
   performance: 0.8571
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 0.24
   versioning: null
-findings: 16
+findings: 17
 failing:
   - changelog
   - component-description
@@ -29,6 +29,7 @@ failing:
   - element-access
   - import-hygiene
   - input-documentation
+  - no-known-vulnerabilities
   - required-input-defaults
   - spacing-tokens
   - state-coverage
@@ -46,14 +47,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/circular-meter/CircularMeterTrack.tsx:CircularMeter.Track
   - huntabyte/bits-ui#docs/src/lib/components/demos/avatar-demo-link-preview.svelte:AvatarDemoLinkPreview
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9b6a10221248
+fingerprint: 4df530e26631
 ---
 
 # Layout
 
-[← all components](../../README.md) · 38.7 · react · rhodist-pilot/primitives
+[← all components](../../README.md) · 34.6 · react · rhodist-pilot/primitives
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -63,7 +64,7 @@ fingerprint: 9b6a10221248
 radar-beta
   title Layout
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Layout"]{0.240, 0.400, 0.000, 0.000, 0.857, 0.917, 1.000, 0.053, 0.000, 0.625, 1.000}
+  curve c["Layout"]{0.240, 0.400, 0.000, 0.000, 0.857, 0.917, 0.500, 0.053, 0.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 5%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -96,6 +97,7 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'children', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -233,14 +235,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Layout: [0.93, 0.50] radius: 8, color: #1a7f37
-    RootLayout: [0.82, 0.67]
+    RootLayout: [0.82, 0.66]
     ContextMenuDemo: [0.53, 0.76]
     DropdownMenuDemo: [0.53, 0.76]
     CircularMeter.Track: [0.30, 0.90]
     AvatarDemoLinkPreview +1 tied: [0.23, 0.76]
     CollapsibleDemo: [0.13, 0.76]
     AccordionDemoCheckoutSteps: [0.09, 0.77]
-    Page · repo/ssr-testing: [0.08, 0.75]
+    Page · repo/ssr-testing: [0.08, 0.71]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -287,6 +289,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `apps/ssr-testing/app/layout.tsx`
 - Read on 2026-12-02
-- Fingerprint `9b6a10221248`
+- Fingerprint `4df530e26631`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

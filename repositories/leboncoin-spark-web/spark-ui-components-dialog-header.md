@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.45
+score: 76.71
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/drawer/DrawerHeader.tsx:Drawer.Header
   - leboncoin/spark-web#packages/components/src/popover/PopoverHeader.tsx:Popover.Header
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 514b4446f05e
+fingerprint: 669cff3a96b4
 ---
 
 # Dialog.Header
 
-[← all components](../../README.md) · 75.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 514b4446f05e
 radar-beta
   title Dialog.Header
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Dialog.Header"]{1.000, 0.833, 0.563, 0.700, 0.167, 1.000, 0.635, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Dialog.Header"]{1.000, 0.833, 0.563, 0.700, 0.167, 1.000, 0.792, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -121,10 +121,10 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yDialog](spark-a11ydialog.md) | 52.9 |
-| [DialogForm](spark-dialogform.md) | 60.8 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
-| [DropdownWithinDialog](spark-dropdownwithindialog.md) | 61.2 |
+| [A11yDialog](spark-a11ydialog.md) | 55.6 |
+| [DialogForm](spark-dialogform.md) | 63.5 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.8 |
+| [DropdownWithinDialog](spark-dropdownwithindialog.md) | 63.9 |
 
 ## Measures the same as
 
@@ -150,7 +150,7 @@ quadrantChart
     Combobox.Group +2 tied: [0.18, 0.51]
     FileUpload.Trigger: [0.17, 0.74]
     Drawer.Body: [0.17, 0.46]
-    Drawer.Footer: [0.15, 0.40]
+    Drawer.Footer: [0.15, 0.41]
     Combobox.Empty: [0.11, 0.53]
     AlertDialog.Body +1 tied: [0.08, 0.55]
 ```
@@ -201,6 +201,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/dialog/DialogHeader.tsx`
 - Read on 2026-12-02
-- Fingerprint `514b4446f05e`
+- Fingerprint `669cff3a96b4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

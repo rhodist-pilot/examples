@@ -36,9 +36,9 @@ similar:
   - tusen-ai/naive-ui#src/_internal/menu-mask/src/MenuMask.tsx:MenuMask
   - tusen-ai/naive-ui#src/_internal/select-menu/src/SelectGroupHeader.tsx:SelectGroupHeader
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: dc6b01034462
+fingerprint: d16483b21562
 ---
 
 # AcmeElement
@@ -116,13 +116,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     AcmeElement: [0.93, 0.50] radius: 8, color: #1a7f37
-    AcmeFormElement: [0.82, 0.56]
-    MyCustomElement: [0.81, 0.15]
-    RenderSorter: [0.43, 0.21]
-    MenuMask: [0.24, 0.23]
-    SelectGroupHeader +1 tied: [0.20, 0.10]
-    DropdownGroupHeader: [0.13, 0.30]
-    RenderFilter: [0.08, 0.30]
+    AcmeFormElement: [0.82, 0.55]
+    MyCustomElement: [0.81, 0.10]
+    RenderSorter: [0.43, 0.23]
+    MenuMask: [0.24, 0.25]
+    SelectGroupHeader +1 tied: [0.20, 0.13]
+    DropdownGroupHeader: [0.13, 0.32]
+    RenderFilter: [0.08, 0.31]
     MockList +3 tied: [0.08, 0.39]
 ```
 
@@ -161,6 +161,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-lit-base-class/src/internal/acme-element.ts`
 - Read on 2026-12-02
-- Fingerprint `dc6b01034462`
+- Fingerprint `d16483b21562`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

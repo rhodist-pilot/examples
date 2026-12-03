@@ -36,9 +36,9 @@ similar:
   - acme/design-system#calibration-uikit/Sources/AcmeButtonUIKit/Button.swift:Button
   - acme/design-system#src/Button/Button.tsx:Button
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 11cef78db2b0
+fingerprint: 6e16e650a36f
 ---
 
 # Button
@@ -183,6 +183,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `calibration-swiftui/Sources/AcmeButton/Button.swift`
 - Read on 2026-12-02
-- Fingerprint `11cef78db2b0`
+- Fingerprint `6e16e650a36f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

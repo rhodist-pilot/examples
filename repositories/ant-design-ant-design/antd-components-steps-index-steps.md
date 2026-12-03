@@ -44,9 +44,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/file-upload/FileUploadRejectedFileDeleteTrigger.tsx:FileUpload.RejectedFileDeleteTrigger
   - radix-ui/primitives#packages/react/one-time-password-field/src/one-time-password-field.tsx:OneTimePasswordFieldHiddenInput
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7874aca3febe
+fingerprint: 2eeacc69a37d
 ---
 
 # Steps
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 85% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 64%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -139,14 +139,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Steps: [0.93, 0.50] radius: 8, color: #1a7f37
-    PickerButton: [0.82, 0.68]
-    PanelPresets: [0.81, 0.22]
+    PickerButton: [0.82, 0.66]
+    PanelPresets: [0.81, 0.25]
     FileUpload.ItemDeleteTrigger +1 tied: [0.59, 0.90]
     OneTimePasswordFieldHiddenInput: [0.55, 0.51]
     ScrollingList.SkipButton: [0.22, 0.80]
-    AlertDialog.Portal +4 tied: [0.11, 0.54]
+    AlertDialog.Portal +4 tied: [0.11, 0.58]
     NzSelectClear: [0.09, 0.58]
-    Progress.Track: [0.08, 0.52]
+    Progress.Track: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/steps/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `7874aca3febe`
+- Fingerprint `2eeacc69a37d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

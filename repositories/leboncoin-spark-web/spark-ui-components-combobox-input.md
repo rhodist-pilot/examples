@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.04
+score: 79.14
 dimensions:
   accessibility: 1
   api-design: 0.8571
   code-quality: 0.8917
   composition: 0.6
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/select/SelectTrigger.tsx:Select.Trigger
   - leboncoin/spark-web#packages/components/src/form-field/FormFieldCharactersCount.tsx:FormField.CharactersCount
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a1c679b83cd3
+fingerprint: 91d58c4d3276
 ---
 
 # Combobox.Input
 
-[← all components](../../README.md) · 78.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 79.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: a1c679b83cd3
 radar-beta
   title Combobox.Input
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Combobox.Input"]{1.000, 1.000, 0.857, 0.563, 0.800, 0.167, 0.892, 0.635, 1.000, 0.167, 0.600, 1.000, 1.000}
+  curve c["Combobox.Input"]{1.000, 1.000, 0.857, 0.563, 0.800, 0.167, 0.892, 0.792, 1.000, 0.167, 0.600, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 17%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -140,7 +140,7 @@ Fragment
 | Component | From | Score |
 | :--- | :--- | ---: |
 | [Fragment](../sveltejs-svelte/svelte-fragment.md) | `react` | 53.2 |
-| [VisuallyHidden](spark-ui-components-visuallyhidden.md) | `../visually-hidden` | 61.2 |
+| [VisuallyHidden](spark-ui-components-visuallyhidden.md) | `../visually-hidden` | 62.6 |
 
 ## What is built on it
 
@@ -148,16 +148,16 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Home](../tailwindlabs-headlessui/playground-react-combobox-combobox-virtual-with-empty-states-460d9d65-home.md) | 44.5 |
-| [Home](../tailwindlabs-headlessui/playground-react-page-examples-combobox-combobox-with-pure-tailwind-7d0de562-home.md) | 45.7 |
-| [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-combobox-countries-home.md) | 45.7 |
-| [Home](../tailwindlabs-headlessui/playground-react-react-page-examples-combobox-combobox-open-on-focus-1c87aa2d-home.md) | 45.7 |
+| [Home](../tailwindlabs-headlessui/playground-react-combobox-combobox-virtual-with-empty-states-460d9d65-home.md) | 41.6 |
+| [Home](../tailwindlabs-headlessui/playground-react-page-examples-combobox-combobox-with-pure-tailwind-7d0de562-home.md) | 43.1 |
+| [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-combobox-countries-home.md) | 43.1 |
+| [Home](../tailwindlabs-headlessui/playground-react-react-page-examples-combobox-combobox-open-on-focus-1c87aa2d-home.md) | 43.1 |
 | [Combobox](../huntabyte-bits-ui/docs-combobox.md) | 52.8 |
 | [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md) | 54.1 |
 | [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) | 54.1 |
 | [ComboboxDemoTransition](../huntabyte-bits-ui/docs-comboboxdemotransition.md) | 54.1 |
-| [A11yCombobox](spark-a11ycombobox.md) | 57.0 |
-| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 61.2 |
+| [A11yCombobox](spark-a11ycombobox.md) | 59.7 |
+| [ComboboxWithinDialog](spark-comboboxwithindialog.md) | 63.8 |
 | [ComboboxPageScrollTest](../sveltejs-kit/tests-comboboxpagescrolltest.md) | 66.0 |
 | [SsrIdsTest](../huntabyte-bits-ui/bits-ui-ssridstest.md) | 66.2 |
 | [ComboboxForceMountTest](../sveltejs-kit/tests-comboboxforcemounttest.md) | 67.7 |
@@ -175,12 +175,12 @@ quadrantChart
     Combobox.Input: [0.93, 0.50] radius: 8, color: #1a7f37
     InputField: [0.82, 0.10]
     Dropdown.Trigger: [0.73, 0.51]
-    CustomStepper: [0.71, 0.42]
+    CustomStepper: [0.71, 0.40]
     Select.Trigger: [0.37, 0.46]
     FormField.CharactersCount: [0.24, 0.51]
     SegmentedControl: [0.23, 0.52]
     Slider: [0.13, 0.54]
-    NzSelectSearch: [0.08, 0.37]
+    NzSelectSearch: [0.08, 0.35]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -236,6 +236,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/combobox/ComboboxInput.tsx`
 - Read on 2026-12-02
-- Fingerprint `a1c679b83cd3`
+- Fingerprint `91d58c4d3276`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 48.84
+score: 51.51
 dimensions:
   accessibility: 0.5
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/AlertDialog.tsx:A11yAlertDialog
   - leboncoin/spark-web#e2e/a11y/pages/Tag.tsx:A11yTag
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8dd3154eab38
+fingerprint: 0c06634d74ad
 ---
 
 # A11yButton
 
-[← all components](../../README.md) · 48.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 51.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 8dd3154eab38
 radar-beta
   title A11yButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11yButton"]{0.500, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yButton"]{0.500, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -149,9 +149,9 @@ quadrantChart
     A11yBadge: [0.81, 0.70]
     A11yInput: [0.53, 0.70]
     A11yAlertDialog: [0.33, 0.50]
-    A11yTag: [0.12, 0.63]
-    A11yCheckbox: [0.10, 0.63]
-    A11yKbd: [0.09, 0.63]
+    A11yTag: [0.12, 0.65]
+    A11yCheckbox: [0.10, 0.65]
+    A11yKbd: [0.09, 0.65]
     A11ySwitch: [0.08, 0.90]
 ```
 
@@ -211,6 +211,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/Button.tsx`
 - Read on 2026-12-02
-- Fingerprint `8dd3154eab38`
+- Fingerprint `0c06634d74ad`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

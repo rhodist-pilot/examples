@@ -40,9 +40,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/listbox/multi-select.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/menu/menu.tsx:Home
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6ac7786363a7
+fingerprint: b55648ba28e9
 ---
 
 # Clipboard
@@ -130,14 +130,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Clipboard +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Home · playground-react: [0.82, 0.18]
-    Home · playground-react +2 tied: [0.81, 0.20]
-    Shell: [0.75, 0.18]
-    PurePanel: [0.71, 0.79]
-    Home · playground-react: [0.70, 0.11]
-    Page · repo/ssr-testing: [0.61, 0.39]
-    RawPurePanel: [0.44, 0.74]
-    RemoveScroll: [0.08, 0.90]
+    Home · playground-react: [0.82, 0.16]
+    Home · playground-react +2 tied: [0.81, 0.17]
+    Shell: [0.75, 0.16]
+    PurePanel: [0.71, 0.74]
+    Home · playground-react: [0.70, 0.10]
+    Page · repo/ssr-testing: [0.61, 0.31]
+    RawPurePanel: [0.44, 0.70]
+    RemoveScroll: [0.08, 0.83]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -189,6 +189,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/examples/command/raycast/icons/clipboard.svelte`
 - Read on 2026-12-02
-- Fingerprint `6ac7786363a7`
+- Fingerprint `b55648ba28e9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

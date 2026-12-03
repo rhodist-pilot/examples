@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.98
+score: 77.32
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 1
   composition: 0.375
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.75
   i18n: 1
   performance: 0.1667
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/menu/MenuGroup.tsx:Menu.Group
   - leboncoin/spark-web#packages/components/src/menu/MenuPortal.tsx:Menu.Portal
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3e4fcc325ac3
+fingerprint: 6281eabeda5e
 ---
 
 # RatingDisplayProvider
 
-[← all components](../../README.md) · 76.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +57,7 @@ fingerprint: 3e4fcc325ac3
 radar-beta
   title RatingDisplayProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["RatingDisplayProvider"]{1.000, 0.500, 0.750, 0.700, 0.167, 1.000, 0.635, 1.000, 0.375, 1.000, 1.000}
+  curve c["RatingDisplayProvider"]{1.000, 0.500, 0.750, 0.700, 0.167, 1.000, 0.792, 1.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -125,7 +125,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [RatingDisplay](spark-ui-components-ratingdisplay.md) | 80.0 |
+| [RatingDisplay](spark-ui-components-ratingdisplay.md) | 81.3 |
 
 ## Measures the same as
 
@@ -143,11 +143,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RatingDisplayProvider +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Item: [0.82, 0.33]
-    Group: [0.71, 0.34]
-    Menu.Group +3 tied: [0.27, 0.56]
+    Item: [0.82, 0.35]
+    Group: [0.71, 0.35]
+    Menu.Group +3 tied: [0.27, 0.54]
     Page · repo/ssr-testing: [0.13, 0.10]
-    ThemeSwitcher: [0.13, 0.15]
+    ThemeSwitcher: [0.13, 0.21]
     Page · repo/ssr-testing +1 tied: [0.10, 0.10]
     Page · repo/ssr-testing: [0.09, 0.10]
     Page · repo/ssr-testing +1 tied: [0.08, 0.10]
@@ -189,6 +189,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/rating-display/RatingDisplayContext.tsx`
 - Read on 2026-12-02
-- Fingerprint `3e4fcc325ac3`
+- Fingerprint `6281eabeda5e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/skeleton/Node.tsx:Skeleton.Node
   - leboncoin/spark-web#packages/components/src/carousel/CarouselPagePicker.tsx:Carousel.PagePicker
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f3b0205db24c
+fingerprint: a0d9a50d31dc
 ---
 
 # DemoContainer
@@ -147,14 +147,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DemoContainer: [0.93, 0.50] radius: 8, color: #1a7f37
-    ScrollingList.Controls: [0.82, 0.84]
-    Carousel.Slides: [0.39, 0.75]
+    ScrollingList.Controls: [0.82, 0.86]
+    Carousel.Slides: [0.39, 0.78]
     DemoCodeContainer: [0.20, 0.43]
     Skeleton.Node: [0.20, 0.74]
-    Carousel.PagePicker: [0.14, 0.57]
-    WaCallout: [0.13, 0.73]
+    Carousel.PagePicker: [0.14, 0.59]
+    WaCallout: [0.13, 0.64]
     Stack: [0.09, 0.90]
-    Icon: [0.08, 0.70]
+    Icon: [0.08, 0.73]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -212,6 +212,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demo-container.svelte`
 - Read on 2026-12-02
-- Fingerprint `f3b0205db24c`
+- Fingerprint `a0d9a50d31dc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

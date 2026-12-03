@@ -40,9 +40,9 @@ similar:
   - tusen-ai/naive-ui#src/_internal/icons/Add.tsx:Add
   - tusen-ai/naive-ui#src/_internal/icons/Backward.tsx:Backward
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: f8067ced104c
+fingerprint: 7a757e32c2e6
 ---
 
 # Github
@@ -169,6 +169,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/icons/github.svelte`
 - Read on 2026-12-02
-- Fingerprint `f8067ced104c`
+- Fingerprint `7a757e32c2e6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

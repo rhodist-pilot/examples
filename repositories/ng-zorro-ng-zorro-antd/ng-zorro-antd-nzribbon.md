@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/anchor/anchor-link.component.ts:NzAnchorLink
   - NG-ZORRO/ng-zorro-antd#components/card/card-meta.component.ts:NzCardMeta
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 7dfab492b317
+fingerprint: e4b3dc1f8393
 ---
 
 # NzRibbon
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -139,7 +139,7 @@ quadrantChart
     Typography.Text: [0.60, 0.47]
     NzAnchorLink: [0.59, 0.49]
     NzCardMeta: [0.40, 0.48]
-    WaTabPanel: [0.24, 0.65]
+    WaTabPanel: [0.24, 0.50]
     NzFormLabel: [0.23, 0.10]
     Typography.Paragraph: [0.08, 0.78]
 ```
@@ -185,6 +185,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/badge/ribbon.component.ts`
 - Read on 2026-12-02
-- Fingerprint `7dfab492b317`
+- Fingerprint `e4b3dc1f8393`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

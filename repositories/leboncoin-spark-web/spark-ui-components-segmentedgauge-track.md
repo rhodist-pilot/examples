@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.14
+score: 76.39
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownDivider.tsx:Dropdown.Divider
   - leboncoin/spark-web#packages/components/src/stepper/StepperInput.tsx:Stepper.Input
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a1657677f1fa
+fingerprint: 2112c7708d40
 ---
 
 # SegmentedGauge.Track
 
-[← all components](../../README.md) · 75.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: a1657677f1fa
 radar-beta
   title SegmentedGauge.Track
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["SegmentedGauge.Track"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.635, 1.000, 0.000, 0.750, 1.000, 1.000}
+  curve c["SegmentedGauge.Track"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.792, 1.000, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -125,14 +125,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SegmentedGauge.Track: [0.93, 0.50] radius: 8, color: #1a7f37
-    SegmentedGauge.Segment: [0.82, 0.71]
-    InputGroup.LeadingAddon +1 tied: [0.77, 0.46]
-    Dropdown.Divider: [0.57, 0.44]
-    Stepper.Input: [0.24, 0.37]
+    SegmentedGauge.Segment: [0.82, 0.65]
+    InputGroup.LeadingAddon +1 tied: [0.77, 0.47]
+    Dropdown.Divider: [0.57, 0.46]
+    Stepper.Input: [0.24, 0.41]
     Drawer.Body: [0.23, 0.49]
-    Popover.Anchor +1 tied: [0.13, 0.48]
+    Popover.Anchor +1 tied: [0.13, 0.49]
     KeyCaster: [0.10, 0.10]
-    Popover.Content: [0.08, 0.56]
+    Popover.Content: [0.08, 0.54]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -181,6 +181,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/segmented-gauge/SegmentedGaugeTrack.tsx`
 - Read on 2026-12-02
-- Fingerprint `a1657677f1fa`
+- Fingerprint `2112c7708d40`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

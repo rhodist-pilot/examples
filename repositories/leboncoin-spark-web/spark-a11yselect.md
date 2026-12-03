@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 52.92
+score: 55.59
 dimensions:
   accessibility: 0.75
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Drawer.tsx:A11yDrawer
   - leboncoin/spark-web#e2e/a11y/pages/Input.tsx:A11yInput
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 84c7b95930e5
+fingerprint: 0bf35d35a425
 ---
 
 # A11ySelect
 
-[← all components](../../README.md) · 52.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 55.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 84c7b95930e5
 radar-beta
   title A11ySelect
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11ySelect"]{0.750, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11ySelect"]{0.750, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -171,14 +171,14 @@ section
 | :--- | :--- | ---: |
 | [BookmarkFill](spark-ui-icons-bookmarkfill.md) | `@spark-ui/icons/BookmarkFill` | 61.9 |
 | Select | `@spark-ui/components/select` | _not audited_ |
-| [Select.Group](spark-ui-components-select-group.md) | `@spark-ui/components/select` | 75.5 |
-| [Select.Item](spark-ui-components-select-item.md) | `@spark-ui/components/select` | 78.0 |
-| [Select.Items](spark-ui-components-select-items.md) | `@spark-ui/components/select` | 74.7 |
+| [Select.Group](spark-ui-components-select-group.md) | `@spark-ui/components/select` | 76.7 |
+| [Select.Item](spark-ui-components-select-item.md) | `@spark-ui/components/select` | 79.2 |
+| [Select.Items](spark-ui-components-select-items.md) | `@spark-ui/components/select` | 75.8 |
 | Select.Label | `@spark-ui/components/select` | _not audited_ |
-| [Select.LeadingIcon](spark-ui-components-select-leadingicon.md) | `@spark-ui/components/select` | 69.2 |
-| [Select.Placeholder](spark-ui-components-select-placeholder.md) | `@spark-ui/components/select` | 78.0 |
-| [Select.Trigger](spark-ui-components-select-trigger.md) | `@spark-ui/components/select` | 74.7 |
-| [Select.Value](spark-ui-components-select-value.md) | `@spark-ui/components/select` | 72.3 |
+| [Select.LeadingIcon](spark-ui-components-select-leadingicon.md) | `@spark-ui/components/select` | 70.4 |
+| [Select.Placeholder](spark-ui-components-select-placeholder.md) | `@spark-ui/components/select` | 79.2 |
+| [Select.Trigger](spark-ui-components-select-trigger.md) | `@spark-ui/components/select` | 75.9 |
+| [Select.Value](spark-ui-components-select-value.md) | `@spark-ui/components/select` | 73.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -256,6 +256,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/Select.tsx`
 - Read on 2026-12-02
-- Fingerprint `84c7b95930e5`
+- Fingerprint `0bf35d35a425`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 53.55
+score: 56.83
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: null
   performance: 0.4286
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Kbd.tsx:A11yKbd
   - leboncoin/spark-web#e2e/a11y/pages/Breadcrumb.tsx:A11yBreadcrumb
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0ac5757d4aae
+fingerprint: 6771cc0869dc
 ---
 
 # A11yAvatar
 
-[← all components](../../README.md) · 53.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 56.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +59,7 @@ fingerprint: 0ac5757d4aae
 radar-beta
   title A11yAvatar
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["A11yAvatar"]{1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.375, 0.870}
+  curve c["A11yAvatar"]{1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.375, 0.870}
   max 1
   min 0
   showLegend false
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -129,11 +129,11 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Avatar | `@spark-ui/components/avatar` | _not audited_ |
-| [Avatar.Action](spark-ui-components-avatar-action.md) | `@spark-ui/components/avatar` | 76.7 |
-| [Avatar.Image](spark-ui-components-avatar-image.md) | `@spark-ui/components/avatar` | 79.0 |
-| [Avatar.OnlineBadge](spark-ui-components-avatar-onlinebadge.md) | `@spark-ui/components/avatar` | 79.6 |
-| [Avatar.Placeholder](spark-ui-components-avatar-placeholder.md) | `@spark-ui/components/avatar` | 75.2 |
-| [Avatar.User](spark-ui-components-avatar-user.md) | `@spark-ui/components/avatar` | 80.5 |
+| [Avatar.Action](spark-ui-components-avatar-action.md) | `@spark-ui/components/avatar` | 77.8 |
+| [Avatar.Image](spark-ui-components-avatar-image.md) | `@spark-ui/components/avatar` | 80.2 |
+| [Avatar.OnlineBadge](spark-ui-components-avatar-onlinebadge.md) | `@spark-ui/components/avatar` | 80.8 |
+| [Avatar.Placeholder](spark-ui-components-avatar-placeholder.md) | `@spark-ui/components/avatar` | 76.3 |
+| [Avatar.User](spark-ui-components-avatar-user.md) | `@spark-ui/components/avatar` | 81.6 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -146,11 +146,11 @@ quadrantChart
     y-axis Low quality --> High quality
     A11yAvatar: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yToast: [0.82, 0.55]
-    A11yChip: [0.78, 0.25]
-    A11yDivider: [0.75, 0.37]
-    A11yKbd: [0.24, 0.37]
-    A11yBreadcrumb: [0.17, 0.72]
-    A11ySwitch: [0.16, 0.72]
+    A11yChip: [0.78, 0.23]
+    A11yDivider: [0.75, 0.34]
+    A11yKbd: [0.24, 0.34]
+    A11yBreadcrumb: [0.17, 0.70]
+    A11ySwitch: [0.16, 0.70]
     A11yRatingDisplay: [0.14, 0.90]
     A11yIcon: [0.08, 0.55]
 ```
@@ -210,6 +210,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/Avatar.tsx`
 - Read on 2026-12-02
-- Fingerprint `0ac5757d4aae`
+- Fingerprint `6771cc0869dc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

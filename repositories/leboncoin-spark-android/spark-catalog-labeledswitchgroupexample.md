@@ -129,7 +129,7 @@ quadrantChart
     ToggleDemo: [0.31, 0.38]
     DismissableLayerBranch: [0.27, 0.65]
     DateTimePicker: [0.26, 0.52]
-    Home · playground-react +2 tied: [0.08, 0.25]
+    Home · playground-react +2 tied: [0.08, 0.18]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.

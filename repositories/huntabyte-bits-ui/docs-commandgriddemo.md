@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/command-demo.svelte:CommandDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/command-demo-dialog.svelte:CommandDemoDialog
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 3f3f94b8721f
+fingerprint: b968f56cdbb6
 ---
 
 # CommandGridDemo
@@ -224,6 +224,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/command-grid-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `3f3f94b8721f`
+- Fingerprint `b968f56cdbb6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

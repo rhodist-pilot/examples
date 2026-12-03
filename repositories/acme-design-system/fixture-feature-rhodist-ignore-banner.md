@@ -34,9 +34,9 @@ similar:
   - acme/design-system#feature-vue-jsx/src/Alert/Alert.tsx:Alert
   - leboncoin/spark-web#packages/components/src/avatar/AvatarOnlineBadge.tsx:Avatar.OnlineBadge
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: ed9a955a3dbf
+fingerprint: de4e446bd99d
 ---
 
 # Banner
@@ -119,9 +119,9 @@ quadrantChart
     Banner · fixture/feature-rhodist-ignore: [0.93, 0.50] radius: 8, color: #1a7f37
     Chip · fixture/feature-vue-indirection: [0.82, 0.59]
     Banner · vendor/ui-kit: [0.34, 0.10]
-    Spinner: [0.28, 0.20]
+    Spinner: [0.28, 0.23]
     Alert: [0.23, 0.57]
-    Avatar.OnlineBadge: [0.22, 0.42]
+    Avatar.OnlineBadge: [0.22, 0.45]
     NzModalClose: [0.14, 0.46]
     Toast: [0.10, 0.52]
     CollapsibleForceMountTest: [0.08, 0.28]
@@ -178,6 +178,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `feature-rhodist-ignore/src/Banner/Banner.vue`
 - Read on 2026-12-02
-- Fingerprint `ed9a955a3dbf`
+- Fingerprint `de4e446bd99d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

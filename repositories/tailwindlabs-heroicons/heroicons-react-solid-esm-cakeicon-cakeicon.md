@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/heroicons#outline/esm/AnnotationIcon.js:AnnotationIcon
   - tailwindlabs/heroicons#solid/esm/AnnotationIcon.js:AnnotationIcon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 393decb82242
+fingerprint: 762fce1fe4cb
 ---
 
 # CakeIcon
@@ -157,6 +157,6 @@ quadrantChart
 
 - Source: `solid/esm/CakeIcon.js`
 - Read on 2026-12-02
-- Fingerprint `393decb82242`
+- Fingerprint `762fce1fe4cb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

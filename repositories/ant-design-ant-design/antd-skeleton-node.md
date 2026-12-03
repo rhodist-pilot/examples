@@ -40,9 +40,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/primitive-merge/providers.tsx:Providers
   - radix-ui/primitives#packages/react/accessible-icon/src/accessible-icon.tsx:AccessibleIcon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e5c2e6f68071
+fingerprint: a989d3eab7f6
 ---
 
 # Skeleton.Node
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -126,14 +126,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Skeleton.Node: [0.93, 0.50] radius: 8, color: #1a7f37
-    AnimatedButtons +1 tied: [0.82, 0.31]
-    CommandWrapper: [0.71, 0.31]
+    AnimatedButtons +1 tied: [0.82, 0.39]
+    CommandWrapper: [0.71, 0.34]
     Providers: [0.36, 0.10]
     AccessibleIcon: [0.32, 0.48]
-    NavigationBarItemLayout: [0.21, 0.26]
-    Carousel.Controls: [0.20, 0.54]
-    Carousel.Slides: [0.17, 0.51]
-    Transform: [0.08, 0.18]
+    NavigationBarItemLayout: [0.21, 0.31]
+    Carousel.Controls: [0.20, 0.56]
+    Carousel.Slides: [0.17, 0.53]
+    Transform: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -186,6 +186,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/skeleton/Node.tsx`
 - Read on 2026-12-02
-- Fingerprint `e5c2e6f68071`
+- Fingerprint `a989d3eab7f6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

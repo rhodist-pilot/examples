@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/dialog/dialog.ts:DialogPanel
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/popover/popover.ts:PopoverGroup
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 6015e0e0a618
+fingerprint: 9fc781c5c766
 ---
 
 # PopoverOverlay
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 59%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -135,7 +135,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Popover](playground-vue-popover.md) | 60.6 |
+| [Popover](playground-vue-popover.md) | 57.5 |
 
 ## How it compares
 
@@ -151,7 +151,7 @@ quadrantChart
     DialogPanel: [0.35, 0.51]
     PopoverGroup: [0.19, 0.37]
     ComboboxLabel +1 tied: [0.11, 0.46]
-    Avatar.Image: [0.08, 0.42]
+    Avatar.Image: [0.08, 0.46]
     DialogBackdrop: [0.08, 0.54]
 ```
 
@@ -201,6 +201,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-vue/src/components/popover/popover.ts`
 - Read on 2026-12-02
-- Fingerprint `6015e0e0a618`
+- Fingerprint `9fc781c5c766`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

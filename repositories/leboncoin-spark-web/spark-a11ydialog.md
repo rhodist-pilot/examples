@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 52.92
+score: 55.59
 dimensions:
   accessibility: 0.75
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.3
   i18n: 0
   performance: 0.4286
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Drawer.tsx:A11yDrawer
   - leboncoin/spark-web#e2e/a11y/pages/Select.tsx:A11ySelect
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 4eeb8ed2ab38
+fingerprint: 9b222ca8876d
 ---
 
 # A11yDialog
 
-[← all components](../../README.md) · 52.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 55.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +60,7 @@ fingerprint: 4eeb8ed2ab38
 radar-beta
   title A11yDialog
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["A11yDialog"]{0.750, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.297, 0.000, 0.375, 1.000}
+  curve c["A11yDialog"]{0.750, 1.000, 0.500, 0.300, 0.000, 0.429, 0.917, 0.649, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -153,17 +153,17 @@ section
 | :--- | :--- | ---: |
 | Button | `@spark-ui/components/button` | _not audited_ |
 | Dialog | `@spark-ui/components/dialog` | _not audited_ |
-| [Dialog.Body](spark-ui-components-dialog-body.md) | `@spark-ui/components/dialog` | 76.6 |
-| [Dialog.CloseButton](spark-ui-components-dialog-closebutton.md) | `@spark-ui/components/dialog` | 79.4 |
-| [Dialog.Content](spark-ui-components-dialog-content.md) | `@spark-ui/components/dialog` | 80.4 |
-| [Dialog.Footer](spark-ui-components-dialog-footer.md) | `@spark-ui/components/dialog` | 75.5 |
-| [Dialog.Header](spark-ui-components-dialog-header.md) | `@spark-ui/components/dialog` | 75.5 |
-| [Dialog.Overlay](spark-ui-components-dialog-overlay.md) | `@spark-ui/components/dialog` | 72.6 |
-| [Dialog.Portal](spark-ui-components-dialog-portal.md) | `@spark-ui/components/dialog` | 65.5 |
-| [Dialog.Title](spark-ui-components-dialog-title.md) | `@spark-ui/components/dialog` | 72.6 |
-| [Dialog.Trigger](spark-ui-components-dialog-trigger.md) | `@spark-ui/components/dialog` | 79.1 |
+| [Dialog.Body](spark-ui-components-dialog-body.md) | `@spark-ui/components/dialog` | 77.9 |
+| [Dialog.CloseButton](spark-ui-components-dialog-closebutton.md) | `@spark-ui/components/dialog` | 80.6 |
+| [Dialog.Content](spark-ui-components-dialog-content.md) | `@spark-ui/components/dialog` | 81.6 |
+| [Dialog.Footer](spark-ui-components-dialog-footer.md) | `@spark-ui/components/dialog` | 76.7 |
+| [Dialog.Header](spark-ui-components-dialog-header.md) | `@spark-ui/components/dialog` | 76.7 |
+| [Dialog.Overlay](spark-ui-components-dialog-overlay.md) | `@spark-ui/components/dialog` | 73.9 |
+| [Dialog.Portal](spark-ui-components-dialog-portal.md) | `@spark-ui/components/dialog` | 66.8 |
+| [Dialog.Title](spark-ui-components-dialog-title.md) | `@spark-ui/components/dialog` | 73.9 |
+| [Dialog.Trigger](spark-ui-components-dialog-trigger.md) | `@spark-ui/components/dialog` | 80.3 |
 | FormField | `@spark-ui/components/form-field` | _not audited_ |
-| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 78.8 |
+| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.1 |
 | Input | `@spark-ui/components/input` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -182,7 +182,7 @@ quadrantChart
     A11yDrawer: [0.25, 0.50]
     A11ySelect: [0.22, 0.50]
     A11yPopover: [0.22, 0.50]
-    A11yTextarea: [0.17, 0.74]
+    A11yTextarea: [0.17, 0.75]
     A11yBadge: [0.08, 0.50]
 ```
 
@@ -242,6 +242,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/a11y/pages/Dialog.tsx`
 - Read on 2026-12-02
-- Fingerprint `4eeb8ed2ab38`
+- Fingerprint `9b222ca8876d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

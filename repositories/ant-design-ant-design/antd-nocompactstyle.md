@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/form/context.tsx:Form.Provider
   - framer/motion#dist/es/components/Reorder/Item.mjs:Item
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 70155142d534
+fingerprint: da6fbf4d6360
 ---
 
 # NoCompactStyle
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 14%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -135,7 +135,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NoCompactStyle: [0.93, 0.50] radius: 8, color: #1a7f37
-    AntdProvider +1 tied: [0.82, 0.44]
+    AntdProvider +1 tied: [0.82, 0.49]
     LocaleProvider: [0.71, 0.46]
     Form.Provider: [0.36, 0.68]
     Item: [0.31, 0.36]
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/space/Compact.tsx`
 - Read on 2026-12-02
-- Fingerprint `70155142d534`
+- Fingerprint `da6fbf4d6360`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

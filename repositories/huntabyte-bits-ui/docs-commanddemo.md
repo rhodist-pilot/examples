@@ -42,9 +42,9 @@ similar:
   - sveltejs/kit#tests/src/tests/command/command-test.svelte:CommandTest
   - sveltejs/kit#tests/src/tests/accordion/accordion-nested-test.svelte:AccordionNestedTest
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: aa93f5888ae2
+fingerprint: 6bd7b24d1b15
 ---
 
 # CommandDemo
@@ -234,6 +234,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `docs/src/lib/components/demos/command-demo.svelte`
 - Read on 2026-12-02
-- Fingerprint `aa93f5888ae2`
+- Fingerprint `6bd7b24d1b15`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

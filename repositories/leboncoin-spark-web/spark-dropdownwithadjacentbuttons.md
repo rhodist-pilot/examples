@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 61.74
+score: 64.41
 dimensions:
   accessibility: 0.75
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.2972
+  dependencies: 0.6486
   documentation: 0.1
   i18n: 0.2222
   performance: 0.4286
@@ -44,14 +44,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combinations/tabs-in-dialog.tsx:App
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/appear.tsx:AppearExample
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: fcfe6bc2d9ac
+fingerprint: de427670cf53
 ---
 
 # DropdownWithAdjacentButtons
 
-[← all components](../../README.md) · 61.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 64.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +61,7 @@ fingerprint: fcfe6bc2d9ac
 radar-beta
   title DropdownWithAdjacentButtons
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["DropdownWithAdjacentButtons"]{0.750, 1.000, 0.500, 0.100, 0.769, 0.429, 0.917, 0.297, 0.222, 0.375, 1.000}
+  curve c["DropdownWithAdjacentButtons"]{0.750, 1.000, 0.500, 0.100, 0.769, 0.429, 0.917, 0.649, 0.222, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 30%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 22%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -165,14 +165,14 @@ div                                  3 styles, 3 hardcoded
 | :--- | :--- | ---: |
 | Button | `@spark-ui/components/button` | _not audited_ |
 | Dropdown | `@spark-ui/components/dropdown` | _not audited_ |
-| [Dropdown.Item](spark-ui-components-dropdown-item.md) | `@spark-ui/components/dropdown` | 74.7 |
-| [Dropdown.Items](spark-ui-components-dropdown-items.md) | `@spark-ui/components/dropdown` | 74.7 |
-| [Dropdown.LeadingIcon](spark-ui-components-dropdown-leadingicon.md) | `@spark-ui/components/dropdown` | 69.2 |
-| [Dropdown.Popover](spark-ui-components-dropdown-popover.md) | `@spark-ui/components/dropdown` | 77.4 |
-| [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) | `@spark-ui/components/dropdown` | 78.8 |
-| [Dropdown.Value](spark-ui-components-dropdown-value.md) | `@spark-ui/components/dropdown` | 74.3 |
+| [Dropdown.Item](spark-ui-components-dropdown-item.md) | `@spark-ui/components/dropdown` | 75.9 |
+| [Dropdown.Items](spark-ui-components-dropdown-items.md) | `@spark-ui/components/dropdown` | 75.9 |
+| [Dropdown.LeadingIcon](spark-ui-components-dropdown-leadingicon.md) | `@spark-ui/components/dropdown` | 70.4 |
+| [Dropdown.Popover](spark-ui-components-dropdown-popover.md) | `@spark-ui/components/dropdown` | 78.6 |
+| [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) | `@spark-ui/components/dropdown` | 79.9 |
+| [Dropdown.Value](spark-ui-components-dropdown-value.md) | `@spark-ui/components/dropdown` | 75.6 |
 | FormField | `@spark-ui/components/form-field` | _not audited_ |
-| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 78.8 |
+| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -184,14 +184,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DropdownWithAdjacentButtons: [0.93, 0.50] radius: 8, color: #1a7f37
-    App · playground-react: [0.82, 0.17]
+    App · playground-react: [0.82, 0.15]
     DropdownWithinDialog: [0.51, 0.49]
     Home · playground-react: [0.39, 0.10]
-    App · playground-react: [0.37, 0.17]
-    AppearExample: [0.23, 0.17]
-    Home · playground-react: [0.22, 0.21]
+    App · playground-react: [0.37, 0.15]
+    AppearExample: [0.23, 0.15]
+    Home · playground-react: [0.22, 0.18]
     ComboboxWithinDialog: [0.13, 0.49]
-    App · playground-react: [0.08, 0.33]
+    App · playground-react: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -244,6 +244,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `e2e/components/dropdown-with-adjacent-buttons/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `fcfe6bc2d9ac`
+- Fingerprint `de427670cf53`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 0.0.0
-score: 59.59
+score: 56.13
 dimensions:
   accessibility: null
   api-design: 1
   code-quality: 1
   composition: 0.5
-  dependencies: 0.7417
+  dependencies: 0.3708
   documentation: 0
   i18n: null
   performance: 0
@@ -21,13 +21,14 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 11
+findings: 12
 failing:
   - changelog
   - component-description
   - edge-case-coverage
   - few-runtime-dependencies
   - input-documentation
+  - no-known-vulnerabilities
   - small-dependency-tree
   - ssr-compatibility
   - state-coverage
@@ -41,14 +42,14 @@ similar:
   - tusen-ai/naive-ui#src/dropdown/src/DropdownGroupHeader.tsx:DropdownGroupHeader
   - tusen-ai/naive-ui#src/_internal/menu-mask/src/MenuMask.tsx:MenuMask
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c21fb7a3f6c3
+fingerprint: 54097e7cb02f
 ---
 
 # MyCustomElement
 
-[← all components](../../README.md) · 59.6 · web-component · tailwindlabs/headlessui
+[← all components](../../README.md) · 56.1 · web-component · tailwindlabs/headlessui
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +59,7 @@ fingerprint: c21fb7a3f6c3
 radar-beta
   title MyCustomElement
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["MyCustomElement"]{1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.742, 0.500, 1.000}
+  curve c["MyCustomElement"]{1.000, 1.000, 0.000, 0.000, 0.000, 1.000, 0.371, 0.500, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 2 · 1 could not be checked | 74% |
+| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 2 · 1 could not be checked | 50% |
@@ -93,6 +94,7 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 15 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: shadow. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.2 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.2 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.2 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 40 more. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -125,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MyCustomElement: [0.93, 0.50] radius: 8, color: #1a7f37
-    AcmeElement: [0.82, 0.84]
+    AcmeElement: [0.82, 0.85]
     AcmeFormElement: [0.62, 0.90]
-    RenderSorter: [0.38, 0.56]
-    DropdownGroupHeader: [0.31, 0.65]
-    MenuMask: [0.26, 0.58]
-    SelectGroupHeader +1 tied: [0.24, 0.45]
-    MockList +3 tied: [0.11, 0.73]
-    RenderFilter: [0.08, 0.64]
+    RenderSorter: [0.38, 0.61]
+    DropdownGroupHeader: [0.31, 0.69]
+    MenuMask: [0.26, 0.63]
+    SelectGroupHeader +1 tied: [0.24, 0.53]
+    MockList +3 tied: [0.11, 0.76]
+    RenderFilter: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,6 +171,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `playgrounds/react/page-examples/dialog/dialog-with-shadow-children.tsx`
 - Read on 2026-12-02
-- Fingerprint `c21fb7a3f6c3`
+- Fingerprint `54097e7cb02f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

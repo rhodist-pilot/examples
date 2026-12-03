@@ -42,9 +42,9 @@ similar:
   - ant-design/ant-design#components/menu/SubMenu.tsx:Menu.SubMenu
   - ant-design/ant-design#components/menu/MenuItem.tsx:Menu.Item
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 90b9d106140e
+fingerprint: cca4ae67ea48
 ---
 
 # Tabs
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 67%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 80% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -132,12 +132,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Tabs: [0.93, 0.50] radius: 8, color: #1a7f37
     PurePanel: [0.82, 0.67]
-    LinkBox.Raised: [0.79, 0.58]
+    LinkBox.Raised: [0.79, 0.62]
     FormItemInput: [0.63, 0.55]
     Menu.SubMenu: [0.60, 0.58]
     Menu.Item: [0.57, 0.55]
     Focusable: [0.24, 0.41]
-    TableRootWrapper: [0.13, 0.34]
+    TableRootWrapper: [0.13, 0.37]
     NavigationRail: [0.08, 0.90]
 ```
 
@@ -187,6 +187,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/tabs/index.tsx`
 - Read on 2026-12-02
-- Fingerprint `90b9d106140e`
+- Fingerprint `cca4ae67ea48`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

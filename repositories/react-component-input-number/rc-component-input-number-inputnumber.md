@@ -5,8 +5,8 @@ repository: react-component/input-number
 origin: installed
 owner: tsjxyz@gmail.com
 ownerSource: manifest
-version: 1.8.0
-score: 68.83
+version: 1.8.1
+score: 68.88
 dimensions:
   accessibility: 0.94
   api-design: 0.5714
@@ -16,7 +16,7 @@ dimensions:
   documentation: 0.5
   i18n: 0.75
   performance: 0.6667
-  resilience: 0.8081
+  resilience: 0.8182
   security: 1
   testing: 0
   token-compliance: 1
@@ -44,14 +44,14 @@ similar:
   - ant-design/ant-design#components/radio/group.tsx:Group
   - react-component/mentions#es/Mentions.js:Mentions
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 9327af6b38fe
+fingerprint: b796b9033f4f
 ---
 
 # InputNumber
 
-[← all components](../../README.md) · 68.8 · react · react-component/input-number
+[← all components](../../README.md) · 68.9 · react · react-component/input-number
 
 **Author:** <tsjxyz@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -61,7 +61,7 @@ fingerprint: 9327af6b38fe
 radar-beta
   title InputNumber
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["InputNumber"]{0.940, 1.000, 0.571, 0.500, 0.000, 0.667, 0.697, 1.000, 0.750, 0.808, 0.600, 1.000}
+  curve c["InputNumber"]{0.940, 1.000, 0.571, 0.500, 0.000, 0.667, 0.697, 1.000, 0.750, 0.818, 0.600, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,9 +76,9 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 70%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 75% |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 81% |
+| Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 82% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
 | Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
@@ -96,11 +96,11 @@ radar-beta
 | Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 39 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: mode, prefixCls, className, style, classNames, styles, min, max, step, defaultValue, value, disabled, readOnly, upHandler, downHandler, keyboard, changeOnWheel, controls, prefix, suffix, allowClear, stringMode, parser, formatter, precision, decimalSeparator, onChange, onClear, onInput, onPressEnter, onStep, onMouseDown, onClick, onMouseUp, onMouseLeave, onMouseMove, onMouseEnter, onMouseOut, changeOnBlur. |
-| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 105 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
+| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 107 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: mode, prefixCls, className, style, classNames, styles, min, max, step, defaultValue, value, disabled, readOnly, upHandler, downHandler, keyboard, changeOnWheel, controls, prefix, suffix, allowClear, stringMode, parser, formatter, precision, decimalSeparator, onChange, onClear, onInput, onPressEnter, onStep, onMouseDown, onClick, onMouseUp, onMouseLeave, onMouseMove, onMouseEnter, onMouseOut, changeOnBlur. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Missing required inputs | Resilience & Error Handling | 42% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'className', 'style', 'min', 'max', 'disabled', 'readOnly', 'upHandler', 'downHandler', 'keyboard', 'prefix', 'suffix', 'allowClear', 'precision', 'onClick', 'onMouseUp', 'onMouseLeave', 'onMouseMove', 'onMouseEnter', 'onMouseOut', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
+| Missing required inputs | Resilience & Error Handling | 45% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'className', 'style', 'min', 'max', 'disabled', 'upHandler', 'downHandler', 'keyboard', 'prefix', 'suffix', 'allowClear', 'precision', 'onClick', 'onMouseUp', 'onMouseLeave', 'onMouseMove', 'onMouseEnter', 'onMouseOut', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Semantic elements | Accessibility | 50% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | File size | Code Quality | 68% | The component is small enough to read in one sitting. | The component is 492 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 
@@ -128,6 +128,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
+- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
 - **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
@@ -159,9 +160,9 @@ quadrantChart
     y-axis Low quality --> High quality
     InputNumber: [0.93, 0.50] radius: 8, color: #1a7f37
     Notification: [0.82, 0.55]
-    Switch: [0.71, 0.62]
+    Switch: [0.71, 0.65]
     SenderSwitch: [0.51, 0.23]
-    Group: [0.46, 0.45]
+    Group: [0.46, 0.44]
     Mentions: [0.43, 0.23]
     ThoughtChain.Item: [0.42, 0.10]
     ColorPicker · rc-component/color-picker: [0.26, 0.36]
@@ -224,6 +225,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `es/InputNumber.js`
 - Read on 2026-12-02
-- Fingerprint `9327af6b38fe`
+- Fingerprint `b796b9033f4f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

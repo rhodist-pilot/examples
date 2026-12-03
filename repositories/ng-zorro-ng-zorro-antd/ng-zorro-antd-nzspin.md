@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/empty/empty.component.ts:NzEmpty
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingList.tsx:ScrollingList
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: a95ea39a1bfe
+fingerprint: e12a271392b5
 ---
 
 # NzSpin
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -148,14 +148,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzSpin: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzSpace: [0.82, 0.32]
-    NzFormLabel: [0.43, 0.20]
-    NzAvatar: [0.33, 0.54]
-    NzEmpty: [0.33, 0.49]
+    NzSpace: [0.82, 0.34]
+    NzFormLabel: [0.43, 0.23]
+    NzAvatar: [0.33, 0.53]
+    NzEmpty: [0.33, 0.50]
     ScrollingList: [0.15, 0.90]
-    NzGraphNode: [0.14, 0.32]
+    NzGraphNode: [0.14, 0.34]
     Popover: [0.10, 0.88]
-    NzStatistic: [0.08, 0.36]
+    NzStatistic: [0.08, 0.38]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -214,6 +214,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `components/spin/spin.component.ts`
 - Read on 2026-12-02
-- Fingerprint `a95ea39a1bfe`
+- Fingerprint `e12a271392b5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/aspect-ratio-demo.svelte:AspectRatioDemo
   - mui/base-ui#field/root/FieldRoot.mjs:FieldRoot
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: d63c0ea9e13f
+fingerprint: 9efa49c2764d
 ---
 
 # Sparkline
@@ -175,6 +175,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `dist/index.js`
 - Read on 2026-12-02
-- Fingerprint `d63c0ea9e13f`
+- Fingerprint `9efa49c2764d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

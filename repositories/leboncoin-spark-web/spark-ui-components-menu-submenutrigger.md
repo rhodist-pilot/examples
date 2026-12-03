@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.64
+score: 80.9
 dimensions:
   accessibility: null
   api-design: 0.9167
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.6875
   i18n: 1
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/accordion/AccordionItemContent.tsx:Accordion.ItemContent
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogAction.tsx:AlertDialog.Action
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 35ace967a61d
+fingerprint: 77a0eb55c099
 ---
 
 # Menu.SubmenuTrigger
 
-[← all components](../../README.md) · 79.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 35ace967a61d
 radar-beta
   title Menu.SubmenuTrigger
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Menu.SubmenuTrigger"]{1.000, 0.917, 0.688, 0.740, 0.167, 0.917, 0.635, 1.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["Menu.SubmenuTrigger"]{1.000, 0.917, 0.688, 0.740, 0.167, 0.917, 0.792, 1.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -121,7 +121,7 @@ BaseMenu.SubmenuTrigger
 | :--- | :--- | ---: |
 | [ArrowVerticalRight](spark-ui-icons-arrowverticalright.md) | `@spark-ui/icons/ArrowVerticalRight` | 61.9 |
 | BaseMenu.SubmenuTrigger | `@base-ui/react/menu` | _not audited_ |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 75.6 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -131,7 +131,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yMenu](spark-a11ymenu.md) | 48.8 |
+| [A11yMenu](spark-a11ymenu.md) | 51.5 |
 
 ## How it compares
 
@@ -145,10 +145,10 @@ quadrantChart
     Accordion.Item +12 tied: [0.69, 0.48]
     Accordion.ItemTrigger: [0.57, 0.41]
     RadioIndicator: [0.35, 0.26]
-    InputAddon: [0.15, 0.23]
+    InputAddon: [0.15, 0.22]
     AlertDialog.Overlay +14 tied: [0.13, 0.10]
     Breadcrumb.Link: [0.10, 0.20]
-    Popover.CloseButton: [0.08, 0.25]
+    Popover.CloseButton: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -180,6 +180,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/menu/MenuSubmenuTrigger.tsx`
 - Read on 2026-12-02
-- Fingerprint `35ace967a61d`
+- Fingerprint `77a0eb55c099`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

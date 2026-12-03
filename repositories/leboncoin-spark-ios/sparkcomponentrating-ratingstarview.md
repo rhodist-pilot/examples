@@ -36,9 +36,9 @@ similar:
   - svecosystem/mode-watcher#dist/components/mode-watcher-lite.svelte:ModeWatcherLite
   - ant-design/ant-design#components/color-picker/components/PanelPicker/GradientColorBar.tsx:GradientColorBar
 contract: 0.1.0
-ir: 0.26.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 0809edf52cc9
+fingerprint: 03234b11e82e
 ---
 
 # RatingStarView
@@ -68,7 +68,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -137,14 +137,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RatingStarView: [0.93, 0.50] radius: 8, color: #1a7f37
-    AntdProvider +1 tied: [0.82, 0.33]
-    App: [0.41, 0.17]
-    ModeWatcherLite: [0.40, 0.29]
-    GradientColorBar: [0.33, 0.28]
+    AntdProvider +1 tied: [0.82, 0.34]
+    App: [0.41, 0.14]
+    ModeWatcherLite: [0.40, 0.30]
+    GradientColorBar: [0.33, 0.29]
     Item: [0.19, 0.32]
     PageLoader +1 tied: [0.18, 0.10]
-    Page · repo/ssr-testing: [0.10, 0.20]
-    CarouselImplementation +3 tied: [0.08, 0.23]
+    Page · repo/ssr-testing: [0.10, 0.16]
+    CarouselImplementation +3 tied: [0.08, 0.25]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -191,6 +191,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `Modules/Components/Rating/Sources/Core/Common/View/SwiftUI/RatingStarView.swift`
 - Read on 2026-12-02
-- Fingerprint `0809edf52cc9`
+- Fingerprint `03234b11e82e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

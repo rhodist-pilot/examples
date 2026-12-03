@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 82.46
+score: 83.8
 dimensions:
   accessibility: null
   api-design: 0.8
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: 1
   performance: 0.1667
@@ -39,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxPortal.tsx:Combobox.Portal
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownPortal.tsx:Dropdown.Portal
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: b9288b36f852
+fingerprint: 86a243cd881c
 ---
 
 # Menu.Submenu
 
-[← all components](../../README.md) · 82.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 83.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +56,7 @@ fingerprint: b9288b36f852
 radar-beta
   title Menu.Submenu
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Menu.Submenu"]{1.000, 0.800, 0.813, 0.740, 0.167, 0.917, 0.635, 1.000, 1.000, 1.000, 1.000}
+  curve c["Menu.Submenu"]{1.000, 0.800, 0.813, 0.740, 0.167, 0.917, 0.792, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -133,7 +133,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [A11yMenu](spark-a11ymenu.md) | 48.8 |
+| [A11yMenu](spark-a11ymenu.md) | 51.5 |
 
 ## How it compares
 
@@ -143,13 +143,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Menu.Submenu: [0.93, 0.50] radius: 8, color: #1a7f37
-    PressResponder: [0.82, 0.19]
+    PressResponder: [0.82, 0.18]
     FocusableProvider: [0.79, 0.10]
-    ToastProvider: [0.76, 0.40]
-    Combobox.Portal +2 tied: [0.63, 0.17]
-    MotionWrapper: [0.17, 0.33]
-    CircularMeter.Value +1 tied: [0.14, 0.15]
-    Meter.Value: [0.09, 0.27]
+    ToastProvider: [0.76, 0.41]
+    Combobox.Portal +2 tied: [0.63, 0.20]
+    MotionWrapper: [0.17, 0.31]
+    CircularMeter.Value +1 tied: [0.14, 0.17]
+    Meter.Value: [0.09, 0.29]
     ClearPressResponder +2 tied: [0.08, 0.29]
 ```
 
@@ -192,6 +192,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/menu/MenuSubmenu.tsx`
 - Read on 2026-12-02
-- Fingerprint `b9288b36f852`
+- Fingerprint `86a243cd881c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

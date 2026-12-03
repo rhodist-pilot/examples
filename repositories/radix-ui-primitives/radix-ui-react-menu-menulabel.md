@@ -44,9 +44,9 @@ similar:
   - tusen-ai/naive-ui#src/dropdown/src/DropdownRenderOption.tsx:DropdownRenderOption
   - tailwindlabs/headlessui#playgrounds/vue/src/KeyCaster.vue:KeyCaster
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: e898786ba6cd
+fingerprint: f94bec3fa1cd
 ---
 
 # MenuLabel
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -153,9 +153,9 @@ quadrantChart
     Separator: [0.82, 0.90]
     MenuDivider: [0.82, 0.67]
     DropdownRenderOption: [0.81, 0.53]
-    KeyCaster: [0.77, 0.60]
+    KeyCaster: [0.77, 0.55]
     DropdownDivider: [0.50, 0.66]
-    InputOTP.Separator: [0.19, 0.79]
+    InputOTP.Separator: [0.19, 0.81]
     PopperAnchor: [0.10, 0.64]
     Col: [0.08, 0.62]
 ```
@@ -210,6 +210,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/react/menu/src/menu.tsx`
 - Read on 2026-12-02
-- Fingerprint `e898786ba6cd`
+- Fingerprint `f94bec3fa1cd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

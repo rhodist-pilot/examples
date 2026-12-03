@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/TableBulkBar.tsx:Table.BulkBarSelectedCount
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Toast/ToastView.swift:ToastView
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 4fbcaad9f745
+fingerprint: 055e6fbd5d04
 ---
 
 # Tooltip
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 3 of 3 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 3 of 3 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -133,8 +133,8 @@ quadrantChart
     Tooltip: [0.93, 0.50] radius: 8, color: #1a7f37
     Badge · acme/react: [0.82, 0.10]
     CartBadge: [0.64, 0.38]
-    ProgressTracker.StepLabel: [0.48, 0.67]
-    Table.BulkBarSelectedCount: [0.20, 0.65]
+    ProgressTracker.StepLabel: [0.48, 0.69]
+    Table.BulkBarSelectedCount: [0.20, 0.68]
     ToastView: [0.15, 0.38]
     TextComposable · spark-catalog: [0.12, 0.43]
     Avatar: [0.09, 0.14]
@@ -195,6 +195,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `src/Tooltip/Tooltip.tsx`
 - Read on 2026-12-02
-- Fingerprint `4fbcaad9f745`
+- Fingerprint `055e6fbd5d04`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownItemsGroupContext.tsx:DropdownGroupProvider
   - leboncoin/spark-web#packages/components/src/select/SelectLeadingIcon.tsx:Select.LeadingIcon
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 8ad9c8776a0d
+fingerprint: cb326a6b159b
 ---
 
 # StableCollection
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -157,13 +157,13 @@ quadrantChart
     y-axis Low quality --> High quality
     StableCollection +7 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     IdProvider +2 tied: [0.82, 0.10]
-    MainTreeProvider: [0.76, 0.62]
-    ClearPressResponder +2 tied: [0.29, 0.69]
-    MotionWrapper: [0.23, 0.76]
-    DirectionProvider +1 tied: [0.22, 0.42]
-    SizeContextProvider: [0.21, 0.83]
-    DisabledContextProvider: [0.21, 0.83]
-    Combobox.Portal +2 tied: [0.08, 0.50]
+    MainTreeProvider: [0.76, 0.61]
+    ClearPressResponder +2 tied: [0.29, 0.71]
+    MotionWrapper: [0.23, 0.74]
+    DirectionProvider +1 tied: [0.22, 0.43]
+    SizeContextProvider: [0.21, 0.79]
+    DisabledContextProvider: [0.21, 0.79]
+    Combobox.Portal +2 tied: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -205,6 +205,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/@headlessui-react/src/utils/stable-collection.tsx`
 - Read on 2026-12-02
-- Fingerprint `8ad9c8776a0d`
+- Fingerprint `cb326a6b159b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

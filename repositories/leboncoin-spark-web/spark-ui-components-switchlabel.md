@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 74.94
+score: 76.26
 dimensions:
   accessibility: null
   api-design: 0.6667
   code-quality: 1
   composition: 0.75
-  dependencies: 0.6354
+  dependencies: 0.7917
   documentation: 0.8125
   i18n: null
   performance: 0.1667
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/collapsible/Trigger.tsx:Collapsible.Trigger
   - leboncoin/spark-web#packages/components/src/tag/Tag.tsx:Tag
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: 91635b4ebf19
+fingerprint: 2bff98df7ad3
 ---
 
 # SwitchLabel
 
-[← all components](../../README.md) · 74.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +58,7 @@ fingerprint: 91635b4ebf19
 radar-beta
   title SwitchLabel
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["SwitchLabel"]{1.000, 0.667, 0.813, 0.740, 0.167, 1.000, 0.635, 0.000, 0.750, 1.000, 1.000}
+  curve c["SwitchLabel"]{1.000, 0.667, 0.813, 0.740, 0.167, 1.000, 0.792, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 64%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -116,7 +116,7 @@ Label
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Label](spark-ui-components-label.md) | `../label` | 73.4 |
+| [Label](spark-ui-components-label.md) | `../label` | 74.7 |
 
 ## What is built on it
 
@@ -124,9 +124,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) | 58.6 |
-| [Form](../tailwindlabs-headlessui/playground-vue-form.md) | 60.0 |
-| [Tabs](../tailwindlabs-headlessui/playground-vue-tabs.md) | 61.6 |
+| [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) | 54.8 |
+| [Form](../tailwindlabs-headlessui/playground-vue-form.md) | 56.9 |
+| [Tabs](../tailwindlabs-headlessui/playground-vue-tabs.md) | 58.4 |
 
 ## Measures the same as
 
@@ -150,7 +150,7 @@ quadrantChart
     Avatar.Image: [0.52, 0.76]
     CheckboxLabel: [0.23, 0.45]
     Card.Content: [0.20, 0.76]
-    Avatar.User: [0.09, 0.85]
+    Avatar.User: [0.09, 0.84]
     Menu.Separator: [0.08, 0.57]
 ```
 
@@ -200,6 +200,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/components/src/switch/SwitchLabel.tsx`
 - Read on 2026-12-02
-- Fingerprint `91635b4ebf19`
+- Fingerprint `2bff98df7ad3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

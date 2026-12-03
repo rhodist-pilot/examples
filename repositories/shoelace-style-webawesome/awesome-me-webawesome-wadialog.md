@@ -6,13 +6,13 @@ origin: written
 owner: Web Awesome
 ownerSource: manifest
 version: 3.15.0
-score: 76.57
+score: 72.96
 dimensions:
   accessibility: 1
   api-design: 0.9028
   code-quality: 0.9167
   composition: 0.625
-  dependencies: 1
+  dependencies: 0.5
   documentation: 0.5
   i18n: 0
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 15
 failing:
   - changelog
   - edge-case-coverage
@@ -29,6 +29,7 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - loading-state-handling
+  - no-known-vulnerabilities
   - no-raw-markup
   - ssr-compatibility
   - state-coverage
@@ -44,14 +45,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/tab-panel/tab-panel.ts:WaTabPanel
   - NG-ZORRO/ng-zorro-antd#components/form/form-control.component.ts:NzFormControl
 contract: 0.1.0
-ir: 0.25.0
+ir: 0.27.0
 rhodist: source-10e23495b988
-fingerprint: c5239348fd6a
+fingerprint: b30a0d086580
 ---
 
 # WaDialog
 
-[← all components](../../README.md) · 76.6 · lit · shoelace-style/webawesome
+[← all components](../../README.md) · 73.0 · lit · shoelace-style/webawesome
 
 **Author:** `Web Awesome` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -61,7 +62,7 @@ fingerprint: c5239348fd6a
 radar-beta
   title WaDialog
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaDialog"]{1.000, 1.000, 0.903, 0.500, 0.700, 0.167, 0.917, 1.000, 0.000, 0.500, 0.625, 1.000, 0.826}
+  curve c["WaDialog"]{1.000, 1.000, 0.903, 0.500, 0.700, 0.167, 0.917, 0.500, 0.000, 0.500, 0.625, 1.000, 0.826}
   max 1
   min 0
   showLegend false
@@ -76,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -92,6 +93,7 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
+| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -153,13 +155,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaDialog: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaDrawer: [0.82, 0.50]
-    WaPopover: [0.22, 0.31]
-    WaToastItem: [0.18, 0.49]
-    WaTabPanel: [0.11, 0.61]
-    NzFormControl: [0.09, 0.18]
-    WaDropdown: [0.09, 0.43]
-    WaResizeObserver: [0.08, 0.41]
+    WaDrawer: [0.82, 0.51]
+    WaPopover: [0.22, 0.20]
+    WaToastItem: [0.18, 0.48]
+    WaTabPanel: [0.11, 0.67]
+    NzFormControl: [0.09, 0.22]
+    WaDropdown: [0.09, 0.38]
+    WaResizeObserver: [0.08, 0.33]
     NDialog: [0.08, 0.10]
 ```
 
@@ -219,6 +221,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 - Source: `packages/webawesome/src/components/dialog/dialog.ts`
 - Read on 2026-12-02
-- Fingerprint `c5239348fd6a`
+- Fingerprint `b30a0d086580`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.
