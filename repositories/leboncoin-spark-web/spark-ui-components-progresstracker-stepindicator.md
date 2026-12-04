@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 73.8
+score: 74.45
 dimensions:
   accessibility: 1
   api-design: 0.6
   code-quality: 0.9167
   composition: 0.625
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.8125
   i18n: 0
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 13
+findings: 12
 failing:
   - component-description
   - edge-case-coverage
@@ -30,7 +30,6 @@ failing:
   - import-hygiene
   - input-naming
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - style-overrides
   - translatable-text
@@ -43,14 +42,14 @@ similar:
   - acme/design-system#feature-react-wrapper/src/Badge/Badge.tsx:Badge
   - mui/base-ui#utils/FocusGuard.mjs:FocusGuard
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5eec772f10df
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d61c2d2840b3
 ---
 
 # ProgressTracker.StepIndicator
 
-[← all components](../../README.md) · 73.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 74.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +59,7 @@ fingerprint: 5eec772f10df
 radar-beta
   title ProgressTracker.StepIndicator
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["ProgressTracker.StepIndicator"]{1.000, 1.000, 0.600, 0.813, 0.740, 0.167, 0.917, 0.792, 0.000, 0.000, 0.625, 1.000, 1.000}
+  curve c["ProgressTracker.StepIndicator"]{1.000, 1.000, 0.600, 0.813, 0.740, 0.167, 0.917, 0.882, 0.000, 0.000, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -95,16 +94,17 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -135,13 +135,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ProgressTracker.StepIndicator: [0.93, 0.50] radius: 8, color: #1a7f37
-    ProgressTracker.StepLabel: [0.82, 0.66]
-    Table.BulkBarSelectedCount: [0.34, 0.64]
-    NavigationBarItemLayout: [0.13, 0.32]
-    Badge: [0.12, 0.79]
-    FocusGuard: [0.10, 0.50]
+    ProgressTracker.StepLabel: [0.82, 0.65]
+    Table.BulkBarSelectedCount: [0.35, 0.63]
+    NavigationBarItemLayout: [0.13, 0.26]
+    Badge: [0.12, 0.77]
+    FocusGuard: [0.10, 0.49]
     Indent: [0.10, 0.20]
-    IconWrapper: [0.08, 0.60]
+    IconWrapper: [0.09, 0.58]
     AnimatedHero: [0.08, 0.10]
 ```
 
@@ -171,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
 | 0.27 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
 | 0.27 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
-| 0.27 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
 | 0.27 | 1 | [Menu.SubMenu](../ant-design-ant-design/antd-menu-submenu.md) |
+| 0.27 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
 | 0.28 | 2 | [AnimatedButtons](spark-animatedbuttons.md), [Carousel.Viewport](spark-ui-components-carousel-viewport.md) |
 | 0.28 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
 | 0.28 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
@@ -189,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/progress-tracker/ProgressTrackerStepIndicator.tsx`
-- Read on 2026-12-02
-- Fingerprint `5eec772f10df`
+- Read on 2026-12-04
+- Fingerprint `d61c2d2840b3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

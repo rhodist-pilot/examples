@@ -47,9 +47,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/color-picker/color-picker.component.ts:NzColorPicker
   - NG-ZORRO/ng-zorro-antd#components/transfer/transfer.component.ts:NzTransfer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7eec5c1f4123
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5133abc11b87
 ---
 
 # NzDatePicker
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 70% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 38%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 70% |
@@ -119,12 +119,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 332893 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 47560 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 35% | The component delivers 184.1 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -178,11 +172,11 @@ quadrantChart
     y-axis Low quality --> High quality
     NzDatePicker: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTimePicker: [0.82, 0.33]
-    NzTreeSelect: [0.26, 0.10]
+    NzTreeSelect: [0.27, 0.10]
     NzInputNumber: [0.24, 0.49]
-    NzColorPicker: [0.19, 0.10]
-    NzTransfer: [0.15, 0.62]
-    NzDrawer: [0.13, 0.29]
+    NzColorPicker: [0.20, 0.10]
+    NzTransfer: [0.16, 0.62]
+    NzDrawer: [0.14, 0.29]
     NzSubMenu: [0.10, 0.60]
     NzSwitch: [0.08, 0.23]
 ```
@@ -197,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.39 | 1 | [NzTimePicker](ng-zorro-antd-nztimepicker.md) |
 | 0.50 | 1 | [NzTreeSelect](ng-zorro-antd-nztreeselect.md) |
-| 0.50 | 1 | [NzInputNumber](ng-zorro-antd-nzinputnumber.md) |
+| 0.51 | 1 | [NzInputNumber](ng-zorro-antd-nzinputnumber.md) |
 | 0.51 | 1 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) |
 | 0.52 | 1 | [NzTransfer](ng-zorro-antd-nztransfer.md) |
 | 0.53 | 1 | [NzDrawer](ng-zorro-antd-nzdrawer.md) |
@@ -215,8 +209,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.56 | 1 | [NzTransferList](ng-zorro-antd-nztransferlist.md) |
 | 0.56 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
 | 0.56 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
-| 0.56 | 1 | [NzPaginationItem](ng-zorro-antd-nzpaginationitem.md) |
 | 0.56 | 1 | [NzUpload](ng-zorro-antd-nzupload.md) |
+| 0.56 | 1 | [NzPaginationItem](ng-zorro-antd-nzpaginationitem.md) |
 | 0.56 | 1 | [NzInputWrapper](ng-zorro-antd-nzinputwrapper.md) |
 | 0.57 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.57 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
@@ -224,8 +218,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.57 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.57 | 1 | [NzCarousel](ng-zorro-antd-nzcarousel.md) |
 | 0.57 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
-| 0.57 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.57 | 1 | [NzMention](ng-zorro-antd-nzmention.md) |
+| 0.57 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.57 | 1 | [NzSelect](ng-zorro-antd-nzselect.md) |
 | 0.58 | 1 | [NzCollapsePanel](ng-zorro-antd-nzcollapsepanel.md) |
 | 0.58 | 1 | [WaRating](../shoelace-style-webawesome/awesome-me-webawesome-warating.md) |
@@ -239,7 +233,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/date-picker/date-picker.component.ts`
-- Read on 2026-12-02
-- Fingerprint `7eec5c1f4123`
+- Read on 2026-12-04
+- Fingerprint `5133abc11b87`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

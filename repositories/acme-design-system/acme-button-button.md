@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.2.0
-score: 93.6
+score: 94.14
 dimensions:
   accessibility: 1
   api-design: 0.8542
@@ -19,7 +19,7 @@ dimensions:
   resilience: 1
   security: 1
   testing: 0.8308
-  token-compliance: 0.9571
+  token-compliance: 1
   versioning: null
 findings: 4
 failing:
@@ -34,14 +34,14 @@ similar:
   - acme/design-system#calibration-views/acme-button-views/src/main/kotlin/com/acme/design/Button.kt:Button
   - acme/design-system#calibration-react/src/Button/Button.tsx:Button
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7c73406eb9f7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c3cee6a41681
 ---
 
 # Button
 
-[← all components](../../README.md) · 93.6 · compose · acme/design-system
+[← all components](../../README.md) · 94.1 · compose · acme/design-system
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -51,7 +51,7 @@ fingerprint: 7c73406eb9f7
 radar-beta
   title Button
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Button"]{1.000, 0.957, 0.854, 1.000, 0.831, 1.000, 0.975, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["Button"]{1.000, 1.000, 0.854, 1.000, 0.831, 1.000, 0.975, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -60,13 +60,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 8 of 8 | 100% |
-| Design Token Compliance | 0.12 | 60% | 6 of 6 | 96% |
+| Design Token Compliance | 0.12 | 60% | 6 of 6 | 100% |
 | API Design | 0.10 | 70% | 5 of 7 | 85% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -89,8 +89,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -119,14 +117,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Button · acme-button: [0.93, 0.50] radius: 8, color: #1a7f37
-    Button · AcmeButton: [0.82, 0.44]
-    BaseSparkButton: [0.43, 0.10]
-    Button · AcmeButtonUIKit: [0.35, 0.33]
-    Button · acme-button-views: [0.32, 0.49]
+    Button · AcmeButton: [0.82, 0.41]
+    BaseSparkButton: [0.42, 0.17]
+    Button · AcmeButtonUIKit: [0.34, 0.29]
+    Button · acme-button-views: [0.32, 0.47]
     Button · fixture/calibration-react: [0.31, 0.54]
-    Button · fixture/scoring-button-good: [0.10, 0.61]
-    Button · acme/react: [0.09, 0.48]
-    AcmeButton: [0.08, 0.11]
+    Button · fixture/scoring-button-good: [0.11, 0.63]
+    Button · acme/react: [0.09, 0.46]
+    AcmeButton: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -140,7 +138,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [Button · AcmeButton](acmebutton-button.md) |
 | 0.34 | 1 | [BaseSparkButton](../leboncoin-spark-android/spark-basesparkbutton.md) |
 | 0.35 | 1 | [Button · AcmeButtonUIKit](acmebuttonuikit-button.md) |
-| 0.36 | 1 | [Button · acme-button-views](acme-button-views-button.md) |
+| 0.35 | 1 | [Button · acme-button-views](acme-button-views-button.md) |
 | 0.36 | 1 | [Button · @fixture/calibration-react](fixture-calibration-react-button.md) |
 | 0.39 | 1 | [Button · @fixture/scoring-button-good](../acme-ui-components/fixture-scoring-button-good-button.md) |
 | 0.39 | 1 | [Button · @acme/react](acme-react-button.md) |
@@ -156,23 +154,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [Button · @fixture/calibration-svelte4](fixture-calibration-svelte4-button.md) |
 | 0.46 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
 | 0.47 | 1 | [SparkButtonGhost](../leboncoin-spark-android/spark-sparkbuttonghost.md) |
-| 0.47 | 1 | [SparkUIChip](../leboncoin-spark-ios/spark-sparkuichip.md) |
-| 0.47 | 1 | [SparkChip](../leboncoin-spark-android/spark-sparkchip.md) |
+| 0.48 | 1 | [SparkChip](../leboncoin-spark-android/spark-sparkchip.md) |
 | 0.48 | 1 | [Button · @fixture/feature-react-composition](fixture-feature-react-composition-button.md) |
 | 0.48 | 1 | [SparkTextLink](../leboncoin-spark-ios/sparkcomponenttextlink-sparktextlink.md) |
+| 0.48 | 1 | [SparkUIChip](../leboncoin-spark-ios/spark-sparkuichip.md) |
 | 0.48 | 2 | [HorizontalDivider](../leboncoin-spark-android/spark-horizontaldivider.md), [VerticalDivider](../leboncoin-spark-android/spark-verticaldivider.md) |
 | 0.48 | 1 | [RouteToRebrandedButton](../leboncoin-spark-android/spark-routetorebrandedbutton.md) |
+| 0.48 | 1 | [ChipUIView](../leboncoin-spark-ios/spark-chipuiview.md) |
 | 0.49 | 2 | [SparkButtonText](../leboncoin-spark-android/spark-sparkbuttontext.md), [SparkButtonUnderlined](../leboncoin-spark-android/spark-sparkbuttonunderlined.md) |
-| 0.49 | 1 | [ChipUIView](../leboncoin-spark-ios/spark-chipuiview.md) |
-| 0.49 | 1 | [ConfiguredIconButton](../leboncoin-spark-android/spark-catalog-configurediconbutton.md) |
-| 0.49 | 1 | [SparkButtonContrast](../leboncoin-spark-android/spark-sparkbuttoncontrast.md) |
 | 0.49 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
-| 0.49 | 1 | [TabUIView](../leboncoin-spark-ios/spark-tabuiview.md) |
+| 0.49 | 1 | [ConfiguredIconButton](../leboncoin-spark-android/spark-catalog-configurediconbutton.md) |
+| 0.49 | 1 | [TabItemUIView](../leboncoin-spark-ios/spark-tabitemuiview.md) |
+| 0.49 | 1 | [SparkButtonContrast](../leboncoin-spark-android/spark-sparkbuttoncontrast.md) |
 | 0.49 | 2 | [SparkButtonPrimary](../leboncoin-spark-android/spark-sparkbuttonprimary.md), [SparkButtonSecondary](../leboncoin-spark-android/spark-sparkbuttonsecondary.md) |
-| 0.49 | 1 | [SparkButtonAi](../leboncoin-spark-android/spark-sparkbuttonai.md) |
+| 0.49 | 1 | [SparkUITextLink](../leboncoin-spark-ios/spark-sparkuitextlink.md) |
 | 0.49 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
-| 0.49 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
-| 0.49 | 1 | [ConfiguredButton](../leboncoin-spark-android/spark-catalog-configuredbutton.md) |
+| 0.49 | 1 | [SparkButtonAi](../leboncoin-spark-android/spark-sparkbuttonai.md) |
+| 0.49 | 1 | [ChipDashed](../leboncoin-spark-android/spark-chipdashed.md) |
 
 > [!NOTE]
 >
@@ -181,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `calibration-compose/acme-button/src/main/kotlin/com/acme/design/Button.kt`
-- Read on 2026-12-02
-- Fingerprint `7c73406eb9f7`
+- Read on 2026-12-04
+- Fingerprint `c3cee6a41681`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

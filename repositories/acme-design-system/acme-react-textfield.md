@@ -41,11 +41,11 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Badge/Sources/Core/View/SparkBadge.swift:SparkBadge
   - acme/design-system#src/Checkbox/Checkbox.tsx:Checkbox
   - leboncoin/spark-ios#Modules/Components/Badge/Sources/Core/View/Deprecated/BadgeView.swift:BadgeView
-  - acme/design-system#feature-swiftui-module/Sources/AcmeTag/Tag.swift:Tag
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/textfields/SparkTextField.kt:Label
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 58609ddce841
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fa17b8b049f5
 ---
 
 # TextField
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 7 | 76% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 2 of 3 | 60% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -97,16 +97,10 @@ radar-beta
 | Token resolution safety | Design Token Compliance | 0% | Every token the component references renders something sensible if the token is missing. | 17 token references are resolved by name while the component runs and have nothing to fall back on. Give them a fallback value, or reference the token through something the build resolves, so a renamed token cannot silently render the wrong thing. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Spacing tokens | Design Token Compliance | 33% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 33% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
 | Semantic elements | Accessibility | 50% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Input defaults | API Design | 60% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -142,13 +136,13 @@ quadrantChart
     y-axis Low quality --> High quality
     TextField: [0.93, 0.50] radius: 8, color: #1a7f37
     Switch: [0.82, 0.10]
-    SparkBadge: [0.66, 0.27]
+    SparkBadge: [0.67, 0.43]
     Checkbox: [0.64, 0.28]
-    BadgeView: [0.30, 0.31]
-    Tag: [0.13, 0.30]
-    AcmeButton: [0.10, 0.39]
-    TagView: [0.09, 0.27]
-    FormFieldView: [0.08, 0.35]
+    BadgeView: [0.30, 0.49]
+    Label: [0.14, 0.23]
+    Tag: [0.12, 0.42]
+    TagView: [0.08, 0.47]
+    AcmeButton: [0.08, 0.44]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -163,28 +157,28 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [SparkBadge](../leboncoin-spark-ios/sparkcomponentbadge-sparkbadge.md) |
 | 0.44 | 1 | [Checkbox](acme-react-checkbox.md) |
 | 0.47 | 1 | [BadgeView](../leboncoin-spark-ios/sparkcomponentbadge-badgeview.md) |
+| 0.49 | 1 | [Label](../leboncoin-spark-android/spark-label.md) |
 | 0.49 | 1 | [Tag](acmetag-tag.md) |
-| 0.49 | 1 | [AcmeButton](../acme-ios/acmeui-acmebutton.md) |
 | 0.49 | 1 | [TagView](../leboncoin-spark-ios/sparkcomponenttag-tagview.md) |
+| 0.49 | 1 | [AcmeButton](../acme-ios/acmeui-acmebutton.md) |
 | 0.49 | 1 | [FormFieldView](../leboncoin-spark-ios/sparkcomponentformfield-formfieldview.md) |
 | 0.50 | 1 | [SparkTag](../leboncoin-spark-ios/sparkcomponenttag-sparktag.md) |
 | 0.50 | 1 | [CustomStepper](../leboncoin-spark-android/spark-catalog-customstepper.md) |
-| 0.50 | 1 | [TabPanel](acme-react-tabpanel.md) |
 | 0.50 | 1 | [Badge · AcmeKit](../acmekit/sources-badge.md) |
-| 0.50 | 1 | [SparkIconToggleButton](../leboncoin-spark-android/spark-sparkicontogglebutton.md) |
+| 0.50 | 1 | [TabPanel](acme-react-tabpanel.md) |
 | 0.50 | 1 | [Avatar](acme-react-avatar.md) |
+| 0.50 | 1 | [SparkIconToggleButton](../leboncoin-spark-android/spark-sparkicontogglebutton.md) |
 | 0.50 | 1 | [PromoBanner](../acme-storefront/acme-storefront-promobanner.md) |
 | 0.50 | 1 | [Tabs](acme-react-tabs.md) |
 | 0.50 | 1 | [SparkTextEditor](../leboncoin-spark-ios/sparkcomponenttextinput-sparktexteditor.md) |
-| 0.51 | 1 | [SparkRatingSmall](../leboncoin-spark-android/spark-sparkratingsmall.md) |
+| 0.50 | 1 | [SparkRatingSmall](../leboncoin-spark-android/spark-sparkratingsmall.md) |
 | 0.51 | 1 | [ColorItem](../leboncoin-spark-android/spark-core-coloritem.md) |
 | 0.51 | 1 | [StepperFormScaffold](../leboncoin-spark-android/spark-stepperformscaffold.md) |
 | 0.51 | 1 | [AvatarLetterState](../leboncoin-spark-android/spark-avatarletterstate.md) |
 | 0.51 | 2 | [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
-| 0.51 | 1 | [Button · @acme/react](acme-react-button.md) |
-| 0.51 | 1 | [TabList](acme-react-tablist.md) |
+| 0.51 | 1 | [Button](acme-react-button.md) |
 | 0.51 | 1 | [SparkRating](../leboncoin-spark-android/spark-sparkrating.md) |
-| 0.51 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
+| 0.51 | 1 | [TabList](acme-react-tablist.md) |
 | 0.51 | 1 | [ConfiguredIconToggleButton](../leboncoin-spark-android/spark-catalog-configuredicontogglebutton.md) |
 | 0.51 | 1 | [SparkSegmentedGauge](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-sparksegmentedgauge.md) |
 | 0.52 | 1 | [PlaceHolder](../leboncoin-spark-android/spark-placeholder.md) |
@@ -193,11 +187,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.52 | 1 | [CheckboxStates](../leboncoin-spark-android/spark-checkboxstates.md) |
 | 0.52 | 1 | [Field](fixture-feature-lit-base-class-field.md) |
 | 0.52 | 1 | [SparkSpinner](../leboncoin-spark-ios/sparkcomponentspinner-sparkspinner.md) |
-| 0.52 | 1 | [ShakePresetsExample](../leboncoin-spark-android/spark-catalog-shakepresetsexample.md) |
 | 0.52 | 1 | [Badge · @acme/react](acme-react-badge.md) |
+| 0.52 | 1 | [ShakePresetsExample](../leboncoin-spark-android/spark-catalog-shakepresetsexample.md) |
 | 0.52 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.52 | 1 | [Callout](fixture-feature-vue-scss-callout.md) |
-| 0.52 | 1 | [Button · AcmeButtonUIKit](acmebuttonuikit-button.md) |
+| 0.52 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
 
 > [!NOTE]
 >
@@ -206,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/TextField/TextField.tsx`
-- Read on 2026-12-02
-- Fingerprint `58609ddce841`
+- Read on 2026-12-04
+- Fingerprint `fa17b8b049f5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

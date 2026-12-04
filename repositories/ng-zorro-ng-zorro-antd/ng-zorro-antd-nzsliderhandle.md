@@ -46,9 +46,9 @@ similar:
   - tusen-ai/naive-ui#src/transfer/src/TransferListItem.tsx:TransferListItem
   - NG-ZORRO/ng-zorro-antd#components/form/form-control.component.ts:NzFormControl
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d415b5fd72fe
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 981fd71c1670
 ---
 
 # NzSliderHandle
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 15%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 69964 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 41% | Gzipped bundle is 11125 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -149,13 +143,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzSliderHandle: [0.93, 0.50] radius: 8, color: #1a7f37
     Drawer: [0.82, 0.78]
-    Row: [0.57, 0.90]
-    TransferListItem · naive-ui: [0.43, 0.48]
-    TransferListItem · naive-ui: [0.42, 0.35]
-    NzFormControl: [0.17, 0.47]
-    Badge: [0.11, 0.30]
-    NotificationProvider: [0.10, 0.34]
-    TransferList · naive-ui: [0.08, 0.34]
+    Row: [0.59, 0.90]
+    TransferListItem · naive-ui: [0.45, 0.59]
+    TransferListItem · naive-ui: [0.44, 0.46]
+    NzFormControl: [0.15, 0.47]
+    Badge: [0.10, 0.41]
+    NotificationProvider: [0.09, 0.45]
+    TransferList · naive-ui: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,7 +161,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.26 | 1 | [Drawer](../ant-design-ant-design/antd-drawer.md) |
-| 0.27 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
+| 0.26 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.27 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.27 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.28 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
@@ -175,32 +169,32 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.28 | 1 | [TransferList · naive-ui](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
 | 0.28 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
-| 0.29 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
+| 0.28 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.29 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
 | 0.29 | 1 | [NzTreeDropIndicator](ng-zorro-antd-nztreedropindicator.md) |
+| 0.29 | 1 | [Skeleton](../tusen-ai-naive-ui/naive-ui-skeleton.md) |
 | 0.29 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.29 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
-| 0.29 | 1 | [Skeleton](../tusen-ai-naive-ui/naive-ui-skeleton.md) |
 | 0.29 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.29 | 1 | [SliderTooltip](../ant-design-ant-design/antd-slidertooltip.md) |
-| 0.29 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.29 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
-| 0.30 | 1 | [TabPanel](../tailwindlabs-headlessui/headlessui-vue-tabpanel.md) |
-| 0.30 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
-| 0.30 | 1 | [NzSubmenuInlineChild](ng-zorro-antd-nzsubmenuinlinechild.md) |
+| 0.29 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
+| 0.29 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
+| 0.29 | 1 | [TabPanel](../tailwindlabs-headlessui/headlessui-vue-tabpanel.md) |
+| 0.29 | 1 | [NzSubmenuInlineChild](ng-zorro-antd-nzsubmenuinlinechild.md) |
 | 0.30 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.30 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
 | 0.30 | 1 | [Body](../tusen-ai-naive-ui/naive-ui-body.md) |
 | 0.30 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.30 | 1 | [PanelHeader](../tusen-ai-naive-ui/naive-ui-panelheader.md) |
-| 0.30 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
 | 0.30 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
+| 0.30 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
 | 0.30 | 1 | [TransferList · naive-ui](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlist-transferlist.md) |
 | 0.30 | 1 | [FormField](../radix-ui-primitives/radix-ui-react-form-formfield.md) |
 | 0.30 | 2 | [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md), [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) |
 | 0.30 | 1 | [ColorInputUnit](../tusen-ai-naive-ui/naive-ui-colorinputunit.md) |
+| 0.30 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
 | 0.31 | 1 | [NoCompactStyle](../ant-design-ant-design/antd-nocompactstyle.md) |
-| 0.31 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
 | 0.31 | 1 | [NzOptionItemGroup](ng-zorro-antd-nzoptionitemgroup.md) |
 | 0.31 | 1 | [NzSliderTrack](ng-zorro-antd-nzslidertrack.md) |
 | 0.31 | 1 | [QrCode](../tusen-ai-naive-ui/naive-ui-qrcode.md) |
@@ -213,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/slider/handle.component.ts`
-- Read on 2026-12-02
-- Fingerprint `d415b5fd72fe`
+- Read on 2026-12-04
+- Fingerprint `981fd71c1670`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

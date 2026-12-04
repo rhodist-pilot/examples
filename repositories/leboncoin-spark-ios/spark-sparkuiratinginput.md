@@ -35,9 +35,9 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/themes/ThemePicker.kt:ThemePicker
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/component/ComponentItem.kt:ComponentConfiguratorItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a75e2fe27a1e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fae79e4fc41e
 ---
 
 # SparkUIRatingInput
@@ -67,7 +67,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -80,7 +80,7 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
+| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -91,7 +91,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -111,14 +110,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkUIRatingInput: [0.93, 0.50] radius: 8, color: #1a7f37
-    FontScaleItem: [0.82, 0.30]
-    Horizontal: [0.53, 0.76]
+    FontScaleItem: [0.82, 0.27]
+    Horizontal: [0.53, 0.74]
     ExampleItem: [0.33, 0.10]
-    ThemePicker: [0.32, 0.24]
-    ComponentConfiguratorItem: [0.22, 0.32]
-    StepLabel: [0.17, 0.57]
-    ModeWatcherFull: [0.13, 0.18]
-    ButtonUISpinner +2 tied: [0.08, 0.79]
+    ThemePicker: [0.32, 0.21]
+    ComponentConfiguratorItem: [0.21, 0.28]
+    StepLabel: [0.18, 0.47]
+    ModeWatcherFull: [0.13, 0.24]
+    ButtonUISpinner +2 tied: [0.08, 0.72]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -137,20 +136,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [StepLabel](../leboncoin-spark-android/spark-steplabel.md) |
 | 0.22 | 1 | [ModeWatcherFull](../svecosystem-mode-watcher/mode-watcher-modewatcherfull.md) |
 | 0.23 | 3 | [ButtonUISpinner](spark-buttonuispinner.md), [IconButtonUIView](spark-iconbuttonuiview.md), [SegmentedGaugeSegmentMarkerUIView](spark-segmentedgaugesegmentmarkeruiview.md) |
-| 0.23 | 1 | [ChipDashed](../leboncoin-spark-android/spark-chipdashed.md) |
-| 0.23 | 1 | [Ai](../leboncoin-spark-android/spark-ai.md) |
 | 0.23 | 1 | [Vertical](../leboncoin-spark-android/spark-vertical.md) |
+| 0.23 | 1 | [Ai](../leboncoin-spark-android/spark-ai.md) |
 | 0.23 | 3 | [TagFilled](../leboncoin-spark-android/spark-tagfilled.md), [TagOutlined](../leboncoin-spark-android/spark-tagoutlined.md), [TagTinted](../leboncoin-spark-android/spark-tagtinted.md) |
 | 0.24 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
-| 0.24 | 1 | [MyCustomElement](../tailwindlabs-headlessui/playground-react-mycustomelement.md) |
 | 0.24 | 1 | [AcmeFormElement](../acme-design-system/fixture-feature-lit-base-class-acmeformelement.md) |
-| 0.24 | 2 | [SegmentedGauge](../leboncoin-spark-android/spark-segmentedgauge.md), [SegmentedGaugeShort](../leboncoin-spark-android/spark-segmentedgaugeshort.md) |
+| 0.24 | 1 | [MyCustomElement](../tailwindlabs-headlessui/playground-react-mycustomelement.md) |
 | 0.24 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
+| 0.24 | 2 | [SegmentedGauge](../leboncoin-spark-android/spark-segmentedgauge.md), [SegmentedGaugeShort](../leboncoin-spark-android/spark-segmentedgaugeshort.md) |
 | 0.24 | 1 | [NzImageGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimagegroup.md) |
 | 0.24 | 9 | [ComboboxEmpty](../mui-base-ui/base-ui-react-comboboxempty.md), [ComboboxStatus](../mui-base-ui/base-ui-react-comboboxstatus.md), [DialogViewport](../mui-base-ui/base-ui-react-dialogviewport.md), [MenuViewport](../mui-base-ui/base-ui-react-menuviewport.md), [MeterValue](../mui-base-ui/base-ui-react-metervalue.md), [PopoverViewport](../mui-base-ui/base-ui-react-popoverviewport.md) and 3 more |
-| 0.24 | 1 | [Spacer](../leboncoin-spark-android/spark-core-spacer.md) |
+| 0.24 | 1 | [RatingStarsUIStackView](spark-ratingstarsuistackview.md) |
 | 0.24 | 1 | [AcmeElement](../acme-design-system/fixture-feature-lit-base-class-acmeelement.md) |
-| 0.24 | 5 | [AccordionHeader](../mui-base-ui/base-ui-react-accordionheader.md), [ComboboxArrow](../mui-base-ui/base-ui-react-comboboxarrow.md), [ComboboxBackdrop](../mui-base-ui/base-ui-react-comboboxbackdrop.md), [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md), [ComboboxInputGroup](../mui-base-ui/base-ui-react-comboboxinputgroup.md) |
+| 0.24 | 6 | [AccordionHeader](../mui-base-ui/base-ui-react-accordionheader.md), [ComboboxArrow](../mui-base-ui/base-ui-react-comboboxarrow.md), [ComboboxBackdrop](../mui-base-ui/base-ui-react-comboboxbackdrop.md), [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md), [ComboboxInputGroup](../mui-base-ui/base-ui-react-comboboxinputgroup.md), [ComboboxLabel](../mui-base-ui/base-ui-react-comboboxlabel.md) |
 
 > [!NOTE]
 >
@@ -159,7 +157,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Rating/Sources/Core/Input/View/SparkUIRatingInput.swift`
-- Read on 2026-12-02
-- Fingerprint `a75e2fe27a1e`
+- Read on 2026-12-04
+- Fingerprint `fae79e4fc41e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

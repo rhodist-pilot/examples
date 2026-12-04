@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 50.92
+version: 5.1.0
+score: 48.94
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.5
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -46,14 +46,14 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Dims/DimItemView.swift:DimItemView
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/image/AvatarUser.kt:AvatarLetterState
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e9cec9d62974
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 47811044d79b
 ---
 
 # Item
 
-[← all components](../../README.md) · 50.9 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 48.9 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -63,7 +63,7 @@ fingerprint: e9cec9d62974
 radar-beta
   title Item
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Item"]{0.686, 0.500, 0.500, 0.000, 0.333, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000}
+  curve c["Item"]{0.686, 0.500, 0.500, 0.000, 0.000, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,9 +76,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 6 | 50%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 3 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,8 +99,8 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Shadow tokens | Design Token Compliance | 0% | Every shadow value that a design token could carry comes from one. | Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Shadow tokens | Design Token Compliance | 0% | Every shadow value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
@@ -113,7 +113,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,14 +143,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Item: [0.93, 0.50] radius: 8, color: #1a7f37
-    DropShadowItemView: [0.82, 0.72]
-    TypographyItemView: [0.26, 0.73]
-    LayoutSpacingItemView: [0.22, 0.73]
-    DimItemView: [0.22, 0.73]
+    DropShadowItemView: [0.82, 0.81]
+    TypographyItemView: [0.26, 0.77]
+    LayoutSpacingItemView: [0.22, 0.77]
+    DimItemView: [0.22, 0.77]
     AvatarLetterState: [0.15, 0.90]
-    ColorItemView: [0.11, 0.87]
-    TextContent · spark-catalog: [0.09, 0.40]
-    BorderItemView: [0.08, 0.73]
+    ColorItemView: [0.10, 0.82]
+    BorderItemView: [0.08, 0.77]
+    TextContent · spark-catalog: [0.08, 0.42]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -163,13 +162,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.19 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
-| 0.22 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
+| 0.21 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.22 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
 | 0.22 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
 | 0.22 | 1 | [AvatarLetterState](spark-avatarletterstate.md) |
 | 0.22 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
-| 0.22 | 1 | [TextContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-textcontent.md) |
 | 0.22 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
+| 0.22 | 1 | [TextContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-textcontent.md) |
 | 0.23 | 1 | [TextContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-textcontent.md) |
 | 0.23 | 1 | [CalendarDemoPresets](../huntabyte-bits-ui/docs-calendardemopresets.md) |
 | 0.24 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
@@ -179,22 +178,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [ShakePresetsExample](spark-catalog-shakepresetsexample.md) |
 | 0.25 | 3 | [PulseColorsExample](spark-catalog-pulsecolorsexample.md), [PulseShapesExample](spark-catalog-pulseshapesexample.md), [PulseTimingExample](spark-catalog-pulsetimingexample.md) |
 | 0.25 | 1 | [BasicPulseExample](spark-catalog-basicpulseexample.md) |
-| 0.25 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
 | 0.26 | 1 | [WipIllustration](spark-catalog-wipillustration.md) |
 | 0.26 | 1 | [EnergyRatingExample](spark-catalog-energyratingexample.md) |
 | 0.26 | 1 | [MultiRowExample](spark-catalog-multirowexample.md) |
 | 0.26 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
+| 0.26 | 1 | [Badge](../acmekit/sources-badge.md) |
 | 0.26 | 1 | [FilterExample](spark-catalog-filterexample.md) |
 | 0.26 | 2 | [LabeledCheckboxGroupHorizontalExample](spark-catalog-labeledcheckboxgrouphorizontalexample.md), [LabeledRadioButtonGroupHorizontalExample](spark-catalog-labeledradiobuttongrouphorizontalexample.md) |
-| 0.26 | 1 | [Badge](../acmekit/sources-badge.md) |
 | 0.26 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
 | 0.26 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
 | 0.26 | 1 | [SingleRowExample](spark-catalog-singlerowexample.md) |
 | 0.26 | 1 | [ShapeSample](spark-catalog-shapesample.md) |
 | 0.26 | 1 | [TooltipDemoDelayDuration](../huntabyte-bits-ui/docs-tooltipdemodelayduration.md) |
-| 0.27 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
+| 0.26 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
 | 0.27 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
-| 0.27 | 2 | [SliderDemoMultiple](../huntabyte-bits-ui/docs-sliderdemomultiple.md), [SliderDemoThumbLabels](../huntabyte-bits-ui/docs-sliderdemothumblabels.md) |
+| 0.27 | 3 | [SliderDemoMultiple](../huntabyte-bits-ui/docs-sliderdemomultiple.md), [SliderDemoThumbLabels](../huntabyte-bits-ui/docs-sliderdemothumblabels.md), [SliderDemoTickLabels](../huntabyte-bits-ui/docs-sliderdemoticklabels.md) |
 
 > [!NOTE]
 >
@@ -203,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/Layout.kt`
-- Read on 2026-12-02
-- Fingerprint `e9cec9d62974`
+- Read on 2026-12-04
+- Fingerprint `47811044d79b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

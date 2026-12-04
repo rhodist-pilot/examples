@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/card/CardMeta.tsx:Card.Meta
   - ant-design/ant-design#components/result/index.tsx:Result
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d90fb1f4ce0c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4620efd88578
 ---
 
 # Item
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,12 +130,12 @@ quadrantChart
     Item: [0.93, 0.50] radius: 8, color: #1a7f37
     Badge.Ribbon: [0.82, 0.51]
     Overlay: [0.52, 0.47]
-    Empty: [0.37, 0.43]
-    Card.Meta: [0.29, 0.57]
+    Empty: [0.37, 0.42]
+    Card.Meta: [0.29, 0.58]
     Result: [0.25, 0.50]
+    PurePanel · antd: [0.16, 0.26]
     Table.Grid: [0.16, 0.10]
-    PurePanel · antd: [0.16, 0.27]
-    Table.BulkBarSelectedCount: [0.08, 0.70]
+    Table.BulkBarSelectedCount: [0.08, 0.74]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -152,8 +151,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [Empty](antd-components-empty-index-empty.md) |
 | 0.23 | 1 | [Card.Meta](antd-card-meta.md) |
 | 0.23 | 1 | [Result](antd-result.md) |
-| 0.24 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
 | 0.24 | 1 | [PurePanel · antd](antd-components-message-purepanel-purepanel.md) |
+| 0.24 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
 | 0.26 | 1 | [Table.BulkBarSelectedCount](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectedcount.md) |
 | 0.26 | 1 | [Circle](antd-circle.md) |
 | 0.26 | 1 | [IconWrapper](antd-iconwrapper.md) |
@@ -168,22 +167,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
 | 0.29 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.29 | 1 | [Space.Addon](antd-space-addon.md) |
-| 0.29 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
 | 0.29 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
 | 0.29 | 1 | [Cell](antd-cell.md) |
+| 0.29 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
 | 0.29 | 1 | [TourPanel](antd-tourpanel.md) |
-| 0.30 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
-| 0.30 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.30 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
+| 0.30 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
+| 0.30 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.30 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.30 | 1 | [NavigationBarItemLayout](../leboncoin-spark-android/spark-catalog-navigationbaritemlayout.md) |
 | 0.30 | 2 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md), [Carousel.Viewport](../leboncoin-spark-web/spark-ui-components-carousel-viewport.md) |
 | 0.30 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.30 | 1 | [SparkBadgedBox](../leboncoin-spark-android/spark-sparkbadgedbox.md) |
 | 0.30 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
-| 0.31 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
-| 0.31 | 1 | [Indicator](antd-indicator.md) |
+| 0.30 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
 | 0.31 | 1 | [LabelledDivider](../leboncoin-spark-android/spark-labelleddivider.md) |
+| 0.31 | 1 | [Indicator](antd-indicator.md) |
 | 0.31 | 1 | [Combobox.Empty](../leboncoin-spark-web/spark-ui-components-combobox-empty.md) |
 
 > [!NOTE]
@@ -193,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/space/Item.tsx`
-- Read on 2026-12-02
-- Fingerprint `d90fb1f4ce0c`
+- Read on 2026-12-04
+- Fingerprint `4620efd88578`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

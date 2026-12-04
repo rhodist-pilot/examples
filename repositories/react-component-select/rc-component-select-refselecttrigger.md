@@ -40,9 +40,9 @@ similar:
   - react-component/table#es/FixedHolder/index.js:FixedHolder
   - react-component/dropdown#es/Dropdown.js:Dropdown
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 959cae96e68d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e8b9a4042d39
 ---
 
 # RefSelectTrigger
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 52%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 99% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -118,9 +118,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,7 +147,7 @@ quadrantChart
     RefSelectTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
     Tabs: [0.82, 0.52]
     Attachments: [0.79, 0.44]
-    Tooltip: [0.63, 0.61]
+    Tooltip: [0.64, 0.61]
     FixedHolder: [0.44, 0.35]
     Dropdown: [0.33, 0.60]
     Filler: [0.23, 0.38]
@@ -183,8 +181,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
 | 0.40 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
 | 0.40 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
-| 0.41 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.41 | 1 | [Cascader](../react-component-cascader/rc-component-cascader-cascader.md) |
+| 0.41 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.41 | 1 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) |
 | 0.41 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
 | 0.41 | 1 | [Dropdown.Popover](../leboncoin-spark-web/spark-ui-components-dropdown-popover.md) |
@@ -192,8 +190,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
 | 0.41 | 1 | [Composite](../floating-ui-floating-ui/floating-ui-react-composite.md) |
 | 0.41 | 2 | [MeterRoot](../mui-base-ui/base-ui-react-meterroot.md), [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) |
-| 0.41 | 1 | [SelectProvider](../leboncoin-spark-web/spark-ui-components-selectprovider.md) |
 | 0.41 | 2 | [NextScript · next](../vercel-next-js/next-nextscript.md), [NextScript · next](../vercel-next-js/next-nextscript.md) |
+| 0.41 | 1 | [SelectProvider](../leboncoin-spark-web/spark-ui-components-selectprovider.md) |
 | 0.41 | 1 | [CircularMeter.Label](../leboncoin-spark-web/spark-ui-components-circularmeter-label.md) |
 | 0.41 | 1 | [ComboboxProvider](../leboncoin-spark-web/spark-ui-components-comboboxprovider.md) |
 | 0.41 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
@@ -207,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/SelectTrigger.js`
-- Read on 2026-12-02
-- Fingerprint `959cae96e68d`
+- Read on 2026-12-04
+- Fingerprint `e8b9a4042d39`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

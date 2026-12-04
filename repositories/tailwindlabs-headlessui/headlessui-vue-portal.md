@@ -38,9 +38,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/description/description.ts:Description
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/label/label.ts:Label
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e94036c92566
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a9837287a923
 ---
 
 # Portal
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -99,7 +99,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,12 +134,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Portal +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    PortalGroup: [0.82, 0.46]
-    ForcePortalRoot: [0.71, 0.38]
-    Description: [0.62, 0.58]
-    Label: [0.52, 0.58]
+    PortalGroup: [0.82, 0.45]
+    ForcePortalRoot: [0.71, 0.37]
+    Description: [0.62, 0.59]
+    Label: [0.52, 0.59]
     DialogTitle: [0.46, 0.52]
-    DisclosurePanel: [0.34, 0.55]
+    DisclosurePanel: [0.35, 0.56]
     SwitchGroup: [0.31, 0.57]
     NModalProvider: [0.08, 0.10]
 ```
@@ -171,18 +170,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [MenuMask](../tusen-ai-naive-ui/naive-ui-menumask.md) |
 | 0.20 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
 | 0.20 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
-| 0.20 | 1 | [Hidden](headlessui-vue-hidden.md) |
 | 0.20 | 1 | [AcmeElement](../acme-design-system/fixture-feature-lit-base-class-acmeelement.md) |
-| 0.21 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
-| 0.21 | 1 | [NzSplitterPanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsplitterpanel.md) |
+| 0.20 | 1 | [Hidden](headlessui-vue-hidden.md) |
+| 0.20 | 1 | [NzSplitterPanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsplitterpanel.md) |
+| 0.20 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
 | 0.21 | 1 | [NInjectionExtractor](../tusen-ai-naive-ui/naive-ui-ninjectionextractor.md) |
 | 0.21 | 1 | [MyCustomElement](playground-react-mycustomelement.md) |
 | 0.21 | 1 | [DialogPanel](headlessui-vue-dialogpanel.md) |
 | 0.21 | 1 | [AcmeFormElement](../acme-design-system/fixture-feature-lit-base-class-acmeformelement.md) |
 | 0.21 | 3 | [ButtonUISpinner](../leboncoin-spark-ios/spark-buttonuispinner.md), [IconButtonUIView](../leboncoin-spark-ios/spark-iconbuttonuiview.md), [SegmentedGaugeSegmentMarkerUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentmarkeruiview.md) |
 | 0.21 | 3 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](../huntabyte-bits-ui/bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](../huntabyte-bits-ui/bits-ui-scrollareascrollbarscroll.md) |
-| 0.22 | 2 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](../huntabyte-bits-ui/bits-ui-scrollareascrollbary.md) |
 | 0.22 | 2 | [MemoChildren](../react-component-dialog/rc-component-dialog-memochildren.md), [PopupContent](../react-component-trigger/rc-component-trigger-popupcontent.md) |
+| 0.22 | 2 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](../huntabyte-bits-ui/bits-ui-scrollareascrollbary.md) |
 | 0.22 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.22 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
 
@@ -193,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/portal/portal.ts`
-- Read on 2026-12-02
-- Fingerprint `e94036c92566`
+- Read on 2026-12-04
+- Fingerprint `a9837287a923`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

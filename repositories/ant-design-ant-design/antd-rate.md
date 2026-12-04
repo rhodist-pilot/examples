@@ -45,9 +45,9 @@ similar:
   - tusen-ai/naive-ui#src/dropdown/src/DropdownGroup.tsx:DropdownGroup
   - NG-ZORRO/ng-zorro-antd#components/tree/tree-indent.component.ts:NzTreeIndent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f5c8fe0c1da7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a7f067cc7578
 ---
 
 # Rate
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -111,7 +111,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -139,8 +138,8 @@ quadrantChart
     Rate: [0.93, 0.50] radius: 8, color: #1a7f37
     NzResizeHandles: [0.82, 0.64]
     PurePanel · antd: [0.26, 0.54]
-    SelectionMenu: [0.15, 0.51]
-    DropdownGroup: [0.13, 0.38]
+    SelectionMenu: [0.15, 0.62]
+    DropdownGroup: [0.13, 0.48]
     NzTreeIndent: [0.10, 0.68]
     NzTableSorters: [0.09, 0.29]
     AccordionItem: [0.09, 0.72]
@@ -163,13 +162,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [NzTableSorters](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztablesorters.md) |
 | 0.22 | 1 | [AccordionItem](../radix-ui-primitives/radix-ui-react-accordion-accordionitem.md) |
 | 0.22 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
-| 0.22 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.22 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.22 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
+| 0.22 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.22 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
 | 0.22 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
-| 0.23 | 1 | [RadioButton](antd-radiobutton.md) |
-| 0.23 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
+| 0.22 | 1 | [RadioButton](antd-radiobutton.md) |
+| 0.22 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 | 0.23 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.23 | 1 | [AccordionTrigger](../radix-ui-primitives/radix-ui-react-accordion-accordiontrigger.md) |
 | 0.23 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
@@ -195,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/rate/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `f5c8fe0c1da7`
+- Read on 2026-12-04
+- Fingerprint `a7f067cc7578`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

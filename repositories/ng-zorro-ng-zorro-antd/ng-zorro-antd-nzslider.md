@@ -46,14 +46,14 @@ failing:
   - visual-regression-baseline
 similar:
   - NG-ZORRO/ng-zorro-antd#components/cron-expression/cron-expression.component.ts:NzCronExpression
-  - NG-ZORRO/ng-zorro-antd#components/slider/handle.component.ts:NzSliderHandle
   - NG-ZORRO/ng-zorro-antd#components/check-list/check-list.component.ts:NzCheckList
+  - NG-ZORRO/ng-zorro-antd#components/slider/handle.component.ts:NzSliderHandle
   - NG-ZORRO/ng-zorro-antd#components/space/space.component.ts:NzSpace
   - NG-ZORRO/ng-zorro-antd#components/float-button/float-button-top.component.ts:NzFloatButtonTop
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8d58e6326211
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8c756a216db8
 ---
 
 # NzSlider
@@ -83,7 +83,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 37%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 35%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -126,12 +126,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 104775 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -166,9 +160,9 @@ quadrantChart
     y-axis Low quality --> High quality
     NzSlider: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCronExpression: [0.82, 0.81]
+    NzCheckList: [0.48, 0.90]
     NzSliderHandle: [0.46, 0.86]
-    NzCheckList: [0.45, 0.90]
-    NzSpace: [0.42, 0.81]
+    NzSpace: [0.43, 0.81]
     NzFloatButtonTop: [0.36, 0.72]
     NzInputOtp: [0.28, 0.89]
     NzOptionItem: [0.11, 0.55]
@@ -184,8 +178,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.33 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
-| 0.35 | 1 | [NzSliderHandle](ng-zorro-antd-nzsliderhandle.md) |
 | 0.35 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
+| 0.35 | 1 | [NzSliderHandle](ng-zorro-antd-nzsliderhandle.md) |
 | 0.35 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.36 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.36 | 1 | [NzInputOtp](ng-zorro-antd-nzinputotp.md) |
@@ -195,14 +189,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
 | 0.38 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.39 | 1 | [NzUpload](ng-zorro-antd-nzupload.md) |
+| 0.39 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
 | 0.39 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
 | 0.39 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
-| 0.39 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
 | 0.39 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.39 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
 | 0.39 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
-| 0.40 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.40 | 1 | [NzCheckboxGroup](ng-zorro-antd-nzcheckboxgroup.md) |
+| 0.40 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.40 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
 | 0.40 | 1 | [NzAnchor](ng-zorro-antd-nzanchor.md) |
 | 0.40 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
@@ -211,23 +205,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.40 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
 | 0.40 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
-| 0.41 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
-| 0.41 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
-| 0.41 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
-| 0.41 | 1 | [NzPagination](ng-zorro-antd-nzpagination.md) |
+| 0.40 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.41 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
-| 0.41 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.41 | 1 | [Skeleton](../tusen-ai-naive-ui/naive-ui-skeleton.md) |
+| 0.41 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
+| 0.41 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
+| 0.41 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.41 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
+| 0.41 | 1 | [NzPagination](ng-zorro-antd-nzpagination.md) |
 | 0.41 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
-| 0.41 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.41 | 1 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) |
+| 0.41 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.41 | 1 | [NzSplitter](ng-zorro-antd-nzsplitter.md) |
 
 ## Where these numbers came from
 
 - Source: `components/slider/slider.component.ts`
-- Read on 2026-12-02
-- Fingerprint `8d58e6326211`
+- Read on 2026-12-04
+- Fingerprint `8c756a216db8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

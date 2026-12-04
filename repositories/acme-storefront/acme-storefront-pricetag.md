@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/skeleton/skeleton-element.component.ts:NzSkeletonElementImage
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Toast/ToastView.swift:ToastView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8248aa571496
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cafd124ad342
 ---
 
 # PriceTag
@@ -78,9 +78,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 3 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -95,7 +95,7 @@ radar-beta
 | :--- | :--- | ---: | :--- | :--- |
 | Accessibility tests | Testing | 0% | The component's tests assert that it is accessible. | Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. |
 | Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
+| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
@@ -103,20 +103,14 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: amount, compareAt. |
 | Locale-aware formatting | Internationalization | 0% | Dates, numbers and currency are formatted for the reader's locale. | Use locale-aware formatting APIs for dates, numbers and currency. A hardcoded format is correct in one locale and wrong in hundreds. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
-| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from one. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
+| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -155,14 +149,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PriceTag · acme/storefront: [0.93, 0.50] radius: 8, color: #1a7f37
-    CartBadge: [0.82, 0.72]
-    SectionHeader: [0.45, 0.69]
-    HelperText: [0.43, 0.63]
-    NzSkeletonElementImage: [0.29, 0.86]
-    ToastView: [0.20, 0.72]
+    CartBadge: [0.82, 0.74]
+    SectionHeader: [0.45, 0.76]
+    HelperText: [0.43, 0.76]
+    NzSkeletonElementImage: [0.30, 0.89]
+    ToastView: [0.18, 0.77]
     TextComposable · spark: [0.18, 0.90]
-    TextComposable · spark-catalog: [0.09, 0.76]
-    WordCount: [0.08, 0.77]
+    TextComposable · spark-catalog: [0.09, 0.75]
+    WordCount: [0.08, 0.84]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -189,23 +183,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
 | 0.28 | 1 | [SlotMachineNumber](../tusen-ai-naive-ui/naive-ui-slotmachinenumber.md) |
 | 0.29 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
-| 0.29 | 2 | [LinkSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-linkslottable.md), [LinkSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-linkslottable.md) |
 | 0.29 | 3 | [CardTexts · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-toggles-checkboxexamples-cec96b75-cardtexts.md), [CardTexts · spark-catalog](../leboncoin-spark-android/spark-catalog-examples-samples-toggles-radiobuttonexamples-dc630b69-cardtexts.md), [CardTexts · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-toggles-switchexamples-3c179788-cardtexts.md) |
 | 0.29 | 1 | [P](../tusen-ai-naive-ui/naive-ui-p.md) |
+| 0.29 | 2 | [LinkSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-linkslottable.md), [LinkSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-linkslottable.md) |
 | 0.29 | 1 | [Blockquote](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
 | 0.29 | 2 | [SliderRange](../radix-ui-primitives/radix-ui-react-slider-sliderrange.md), [SliderTrack](../radix-ui-primitives/radix-ui-react-slider-slidertrack.md) |
 | 0.30 | 1 | [NavProgressBar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-navprogressbar.md) |
 | 0.30 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.30 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
-| 0.30 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.30 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
+| 0.30 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.30 | 1 | [Avatar](../acme-design-system/acme-react-avatar.md) |
 | 0.30 | 2 | [CheckboxIndicator](../radix-ui-primitives/radix-ui-react-checkbox-checkboxindicator.md), [RadioIndicator](../radix-ui-primitives/radix-ui-react-radio-group-radioindicator.md) |
-| 0.30 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.30 | 1 | [NzBreadCrumbItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbitem.md) |
+| 0.30 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.30 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
-| 0.30 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
 | 0.31 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
+| 0.31 | 1 | [NzTreeDropIndicator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreedropindicator.md) |
 
 > [!NOTE]
 >
@@ -214,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/components/PriceTag.vue`
-- Read on 2026-12-02
-- Fingerprint `8248aa571496`
+- Read on 2026-12-04
+- Fingerprint `cafd124ad342`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

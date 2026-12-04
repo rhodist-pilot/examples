@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 61.34
+version: 5.1.0
+score: 59.12
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -41,14 +41,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo-single.svelte:AccordionDemoSingle
   - leboncoin/spark-ios#Modules/Components/SegmentedGauge/Sources/Core/View/SwiftUI/Subview/SegmentedGaugeMarkedSegmentView.swift:SegmentedGaugeMarkedSegmentView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cfe176b9be0b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b8fcc68eb3e9
 ---
 
 # NavigationTrackingSideEffect
 
-[← all components](../../README.md) · 61.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 59.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -58,7 +58,7 @@ fingerprint: cfe176b9be0b
 radar-beta
   title NavigationTrackingSideEffect
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["NavigationTrackingSideEffect"]{1.000, 0.750, 0.071, 0.000, 0.333, 1.000, 1.000, 0.375, 1.000}
+  curve c["NavigationTrackingSideEffect"]{1.000, 0.750, 0.071, 0.000, 0.000, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -118,7 +117,7 @@ TrackDisposableJank
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TrackDisposableJank](spark-catalog-trackdisposablejank.md) | — | 62.7 |
+| [TrackDisposableJank](spark-catalog-trackdisposablejank.md) | — | 60.6 |
 
 ## Measures the same as
 
@@ -137,13 +136,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NavigationTrackingSideEffect +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccordionDemoMultiple +2 tied: [0.82, 0.74]
-    ButtonDemo: [0.75, 0.39]
-    DropdownMenuDemoTransition: [0.42, 0.47]
-    DialogOpenOnMountTest +1 tied: [0.39, 0.59]
-    ToggleGroupDemo: [0.36, 0.47]
-    TooltipDemoTransition: [0.14, 0.47]
-    AspectRatioDemo: [0.09, 0.67]
+    AccordionDemoMultiple +2 tied: [0.82, 0.76]
+    ButtonDemo: [0.75, 0.48]
+    DropdownMenuDemoTransition: [0.42, 0.55]
+    DialogOpenOnMountTest +1 tied: [0.40, 0.64]
+    ToggleGroupDemo: [0.36, 0.55]
+    TooltipDemoTransition: [0.14, 0.55]
+    AspectRatioDemo: [0.10, 0.71]
     DefaultRenderEmpty: [0.08, 0.90]
 ```
 
@@ -165,11 +164,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.10 | 1 | [AspectRatioDemo](../huntabyte-bits-ui/docs-aspectratiodemo.md) |
 | 0.11 | 1 | [DefaultRenderEmpty](../ant-design-ant-design/antd-defaultrenderempty.md) |
 | 0.11 | 1 | [HomeToolbar](../huntabyte-bits-ui/docs-hometoolbar.md) |
-| 0.11 | 1 | [SwitchCardPreviewContent](spark-switchcardpreviewcontent.md) |
 | 0.11 | 1 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md) |
+| 0.11 | 1 | [SwitchCardPreviewContent](spark-switchcardpreviewcontent.md) |
 | 0.11 | 9 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 3 more |
 | 0.11 | 3 | [ColorSample](spark-catalog-colorsample.md), [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md), [Src](../sveltejs-language-tools/svelte-check-src.md) |
-| 0.12 | 1 | [DraggableCore](../react-grid-layout-react-draggable/react-draggable-draggablecore.md) |
+| 0.11 | 1 | [DraggableCore](../react-grid-layout-react-draggable/react-draggable-draggablecore.md) |
 | 0.12 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
 | 0.12 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.12 | 2 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](../huntabyte-bits-ui/bits-ui-scrollareascrollbary.md) |
@@ -183,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/navigation/NavHost.kt`
-- Read on 2026-12-02
-- Fingerprint `cfe176b9be0b`
+- Read on 2026-12-04
+- Fingerprint `b8fcc68eb3e9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

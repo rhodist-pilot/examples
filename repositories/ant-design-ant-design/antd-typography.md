@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/menu/menu.tsx:Menu
   - leboncoin/spark-web#packages/components/src/link-box/LinkBox.tsx:LinkBox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bd49dfdea846
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: faf0fdad257f
 ---
 
 # Typography
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,13 +127,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Typography: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioGroupItem: [0.82, 0.49]
-    Accordion: [0.63, 0.28]
+    Accordion: [0.63, 0.29]
     AlertDialog: [0.48, 0.38]
     Menu: [0.44, 0.57]
-    LinkBox: [0.22, 0.62]
-    Root: [0.20, 0.88]
-    Collapsible: [0.12, 0.43]
-    Table: [0.08, 0.90]
+    LinkBox: [0.23, 0.65]
+    Root: [0.20, 0.90]
+    Collapsible: [0.11, 0.43]
+    Table: [0.08, 0.89]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -148,7 +147,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.12 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
 | 0.13 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.14 | 1 | [AlertDialog](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialog.md) |
-| 0.15 | 1 | [Menu](../tailwindlabs-headlessui/headlessui-react-menu.md) |
+| 0.14 | 1 | [Menu](../tailwindlabs-headlessui/headlessui-react-menu.md) |
 | 0.16 | 1 | [LinkBox](../leboncoin-spark-web/spark-ui-components-linkbox.md) |
 | 0.16 | 1 | [Root](../leboncoin-spark-web/spark-ui-components-root.md) |
 | 0.17 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
@@ -171,7 +170,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/typography/Typography.tsx`
-- Read on 2026-12-02
-- Fingerprint `bd49dfdea846`
+- Read on 2026-12-04
+- Fingerprint `faf0fdad257f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

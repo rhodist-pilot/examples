@@ -41,9 +41,9 @@ similar:
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-nested-test.svelte:ContextMenuNestedTest
   - sveltejs/kit#tests/src/tests/dialog/dialog-open-on-mount-test.svelte:DialogOpenOnMountTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 617563761fd5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2db48f050633
 ---
 
 # TooltipDemoTransition
@@ -137,7 +137,7 @@ quadrantChart
     DialogOpenOnMountTest +1 tied: [0.63, 0.65]
     TooltipPopoverTest: [0.59, 0.90]
     DropdownMenuInitiallyOpenTest: [0.55, 0.90]
-    AccordionDemoMultiple +2 tied: [0.08, 0.82]
+    AccordionDemoMultiple +2 tied: [0.08, 0.81]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -184,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/tooltip-demo-transition.svelte`
-- Read on 2026-12-02
-- Fingerprint `617563761fd5`
+- Read on 2026-12-04
+- Fingerprint `2db48f050633`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

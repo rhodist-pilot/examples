@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 53.79
+score: 56.14
 dimensions:
   accessibility: null
   api-design: 0.6109
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 17
+  versioning: 1
+findings: 16
 failing:
   - changelog
   - component-description
@@ -32,7 +32,6 @@ failing:
   - input-defaults
   - input-documentation
   - locale-aware-formatting
-  - semver-compliance
   - simple-functions
   - small-files
   - ssr-compatibility
@@ -43,18 +42,18 @@ failing:
 similar:
   - tusen-ai/naive-ui#src/rate/src/Rate.tsx:Rate
   - tusen-ai/naive-ui#src/transfer/src/Transfer.tsx:Transfer
-  - tusen-ai/naive-ui#src/radio/src/RadioGroup.tsx:RadioGroup
   - tusen-ai/naive-ui#src/carousel/src/Carousel.tsx:Carousel
+  - tusen-ai/naive-ui#src/radio/src/RadioGroup.tsx:RadioGroup
   - tusen-ai/naive-ui#src/input-otp/src/InputOtp.tsx:InputOtp
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 82040f329727
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a6cd82804fde
 ---
 
 # Slider
 
-[← all components](../../README.md) · 53.8 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 56.1 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -64,7 +63,7 @@ fingerprint: 82040f329727
 radar-beta
   title Slider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Slider"]{1.000, 0.611, 0.143, 0.000, 0.500, 0.601, 1.000, 0.000, 0.750, 0.625, 0.333, 1.000}
+  curve c["Slider"]{1.000, 0.611, 0.143, 0.000, 0.500, 0.601, 1.000, 0.000, 0.750, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,11 +78,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 60%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
@@ -99,7 +98,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: to, defaultValue, marks, disabled, formatTooltip, keyboard, min, max, step, range, value, placement, showTooltip, tooltip, vertical, reverse, onUpdate:value, onUpdateValue, onDragstart, onDragend. |
 | Locale-aware formatting | Internationalization | 0% | Dates, numbers and currency are formatted for the reader's locale. | Use locale-aware formatting APIs for dates, numbers and currency. A hardcoded format is correct in one locale and wrong in hundreds. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump; slot 'thumb' was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 101 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -116,9 +114,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,10 +143,10 @@ quadrantChart
     Slider: [0.93, 0.50] radius: 8, color: #1a7f37
     Rate: [0.82, 0.82]
     Transfer · naive-ui: [0.64, 0.72]
-    RadioGroup: [0.61, 0.77]
-    Carousel: [0.60, 0.58]
-    InputOtp: [0.55, 0.67]
-    Transfer · naive-ui: [0.44, 0.80]
+    Carousel: [0.61, 0.59]
+    RadioGroup: [0.60, 0.77]
+    InputOtp: [0.56, 0.67]
+    Transfer · naive-ui: [0.43, 0.80]
     Tabs: [0.14, 0.50]
     Badge: [0.08, 0.90]
 ```
@@ -165,8 +161,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.31 | 1 | [Rate](naive-ui-rate.md) |
 | 0.32 | 1 | [Transfer · naive-ui](naive-ui-src-transfer-src-transfer-transfer.md) |
-| 0.33 | 1 | [RadioGroup](naive-ui-radiogroup.md) |
 | 0.33 | 1 | [Carousel](naive-ui-carousel.md) |
+| 0.33 | 1 | [RadioGroup](naive-ui-radiogroup.md) |
 | 0.33 | 1 | [InputOtp](naive-ui-inputotp.md) |
 | 0.33 | 1 | [Transfer · naive-ui](naive-ui-src-legacy-transfer-src-transfer-transfer.md) |
 | 0.35 | 1 | [Tabs](naive-ui-tabs.md) |
@@ -182,15 +178,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [ColorInput](naive-ui-colorinput.md) |
 | 0.39 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
 | 0.39 | 1 | [DynamicInput](naive-ui-dynamicinput.md) |
-| 0.39 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
 | 0.39 | 1 | [DynamicTags](naive-ui-dynamictags.md) |
+| 0.39 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
 | 0.39 | 1 | [CheckboxGroup](naive-ui-checkboxgroup.md) |
 | 0.39 | 1 | [Split](naive-ui-split.md) |
 | 0.39 | 1 | [PairPreset](naive-ui-pairpreset.md) |
 | 0.40 | 1 | [FormItem](naive-ui-formitem.md) |
+| 0.40 | 1 | [Progress](naive-ui-progress.md) |
 | 0.40 | 1 | [InputNumber](naive-ui-inputnumber.md) |
 | 0.40 | 1 | [InputPreset](naive-ui-inputpreset.md) |
-| 0.40 | 1 | [Progress](naive-ui-progress.md) |
 | 0.40 | 1 | [Steps](naive-ui-steps.md) |
 | 0.40 | 1 | [GridItem](naive-ui-griditem.md) |
 | 0.40 | 1 | [Collapse](naive-ui-collapse.md) |
@@ -200,14 +196,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [PopselectPanel](naive-ui-popselectpanel.md) |
 | 0.41 | 1 | [Grid](naive-ui-grid.md) |
 | 0.41 | 1 | [QrCode](naive-ui-qrcode.md) |
-| 0.42 | 1 | [ColorPickerTrigger](naive-ui-colorpickertrigger.md) |
 | 0.42 | 1 | [TreeSelect](naive-ui-treeselect.md) |
+| 0.42 | 1 | [ColorPickerTrigger](naive-ui-colorpickertrigger.md) |
 | 0.42 | 1 | [Empty](naive-ui-src-empty-src-empty-empty.md) |
 
 ## Where these numbers came from
 
 - Source: `src/slider/src/Slider.tsx`
-- Read on 2026-12-02
-- Fingerprint `82040f329727`
+- Read on 2026-12-04
+- Fingerprint `a6cd82804fde`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

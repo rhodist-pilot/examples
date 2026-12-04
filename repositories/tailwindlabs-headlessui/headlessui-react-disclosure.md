@@ -40,9 +40,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/menu/menu.tsx:Menu
   - radix-ui/primitives#packages/react/accordion/src/accordion.tsx:Accordion
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f985b58f8de5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6bc73749923a
 ---
 
 # Disclosure
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 85% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -111,7 +111,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -157,7 +156,7 @@ quadrantChart
     Menu: [0.35, 0.41]
     Accordion: [0.26, 0.13]
     RadioGroupItem: [0.12, 0.33]
-    Avatar: [0.10, 0.26]
+    Avatar: [0.11, 0.26]
     NzTreeView: [0.08, 0.42]
 ```
 
@@ -183,8 +182,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [Menubar](../radix-ui-primitives/radix-ui-react-menubar-menubar.md) |
 | 0.25 | 2 | [DialogContent](../radix-ui-primitives/radix-ui-react-dialog-dialogcontent.md), [PopoverContent](../radix-ui-primitives/radix-ui-react-popover-popovercontent.md) |
 | 0.26 | 1 | [DialogOverlay](../radix-ui-primitives/radix-ui-react-dialog-dialogoverlay.md) |
-| 0.26 | 1 | [RadioGroupOption](headlessui-react-radiogroupoption.md) |
 | 0.26 | 1 | [Popover · @radix-ui/react-popover](../radix-ui-primitives/radix-ui-react-popover-popover.md) |
+| 0.26 | 1 | [RadioGroupOption](headlessui-react-radiogroupoption.md) |
 | 0.26 | 1 | [TooltipContent](../radix-ui-primitives/radix-ui-react-tooltip-tooltipcontent.md) |
 | 0.26 | 1 | [Table](../ant-design-ant-design/antd-table.md) |
 | 0.26 | 1 | [Tooltip · @radix-ui/react-tooltip](../radix-ui-primitives/radix-ui-react-tooltip-tooltip.md) |
@@ -197,16 +196,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [DialogPanel](headlessui-react-dialogpanel.md) |
 | 0.27 | 1 | [Field](headlessui-react-field.md) |
 | 0.27 | 1 | [TooltipArrow](../radix-ui-primitives/radix-ui-react-tooltip-tooltiparrow.md) |
-| 0.27 | 1 | [Portal](headlessui-react-portal.md) |
 | 0.27 | 1 | [SliderThumb](../radix-ui-primitives/radix-ui-react-slider-sliderthumb.md) |
+| 0.27 | 1 | [Portal](headlessui-react-portal.md) |
 | 0.27 | 1 | [MenuContent](../radix-ui-primitives/radix-ui-react-menu-menucontent.md) |
 | 0.28 | 1 | [Fieldset](headlessui-react-fieldset.md) |
-| 0.28 | 1 | [MenuItem](headlessui-react-menuitem.md) |
 | 0.28 | 1 | [Tabs](../radix-ui-primitives/radix-ui-react-tabs-tabs.md) |
+| 0.28 | 1 | [MenuItem](headlessui-react-menuitem.md) |
 | 0.28 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
 | 0.28 | 1 | [PopoverGroup](headlessui-react-popovergroup.md) |
-| 0.28 | 1 | [RovingFocusGroup](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroup.md) |
 | 0.28 | 1 | [OneTimePasswordFieldInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
+| 0.28 | 1 | [RovingFocusGroup](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroup.md) |
 
 > [!NOTE]
 >
@@ -215,7 +214,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/disclosure/disclosure.tsx`
-- Read on 2026-12-02
-- Fingerprint `f985b58f8de5`
+- Read on 2026-12-04
+- Fingerprint `6bc73749923a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

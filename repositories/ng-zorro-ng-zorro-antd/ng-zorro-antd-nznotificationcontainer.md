@@ -44,9 +44,9 @@ similar:
   - tusen-ai/naive-ui#src/notification/src/NotificationContainer.tsx:NotificationContainer
   - tusen-ai/naive-ui#src/data-table/src/MainTable.tsx:MainTable
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4575bb0bfa88
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 457f816e9586
 ---
 
 # NzNotificationContainer
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 76731 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 24% | Gzipped bundle is 12948 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -161,12 +155,12 @@ quadrantChart
     NzNotificationContainer: [0.93, 0.50] radius: 8, color: #1a7f37
     NzMessageContainer: [0.82, 0.52]
     SliderDemoCustomSteps: [0.37, 0.10]
-    Message: [0.26, 0.13]
-    NotificationContainer: [0.22, 0.28]
-    MainTable: [0.20, 0.56]
+    Message: [0.26, 0.21]
+    NotificationContainer: [0.22, 0.37]
+    MainTable: [0.20, 0.65]
     ComboboxPageScrollTest: [0.18, 0.50]
-    CascaderSubmenu: [0.09, 0.28]
-    UploadFileList: [0.08, 0.60]
+    CascaderSubmenu: [0.10, 0.37]
+    UploadFileList: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -190,11 +184,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [DatePicker](../tusen-ai-naive-ui/naive-ui-datepicker.md) |
 | 0.21 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.21 | 4 | [SliderDemoMultiple](../huntabyte-bits-ui/docs-sliderdemomultiple.md), [SliderDemoThumbLabels](../huntabyte-bits-ui/docs-sliderdemothumblabels.md), [SliderDemoTickLabels](../huntabyte-bits-ui/docs-sliderdemoticklabels.md), [SliderDemoTicks](../huntabyte-bits-ui/docs-sliderdemoticks.md) |
-| 0.22 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
+| 0.21 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.22 | 1 | [DataTable](../tusen-ai-naive-ui/naive-ui-datatable.md) |
 | 0.22 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
-| 0.22 | 1 | [NzAutocompleteOptgroup](ng-zorro-antd-nzautocompleteoptgroup.md) |
 | 0.22 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
+| 0.22 | 1 | [NzAutocompleteOptgroup](ng-zorro-antd-nzautocompleteoptgroup.md) |
 | 0.22 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
 | 0.22 | 1 | [Stepper.Input](../leboncoin-spark-web/spark-ui-components-stepper-input.md) |
 | 0.22 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
@@ -202,10 +196,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
 | 0.22 | 1 | [Combobox.SelectedItems](../leboncoin-spark-web/spark-ui-components-combobox-selecteditems.md) |
 | 0.22 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
-| 0.23 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
+| 0.22 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
+| 0.23 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
 | 0.23 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.23 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
-| 0.23 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
 | 0.23 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.23 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
 | 0.23 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
@@ -218,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/notification/notification-container.component.ts`
-- Read on 2026-12-02
-- Fingerprint `4575bb0bfa88`
+- Read on 2026-12-04
+- Fingerprint `457f816e9586`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - react-component/listy#es/VirtualList/index.js:VirtualListWithRef
   - react-component/dialog#es/Dialog/Content/index.js:Content
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9408c0167541
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b4d09223fdd8
 ---
 
 # Attachments
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 94% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 45%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -110,7 +110,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
-| Dependency weight | Performance | 27% | The component delivers 274.9 KB of code from outside its repository, most of it from @ant-design/cssinjs, @ant-design/icons, @rc-component/util. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Dependency weight | Performance | 27% | The component delivers 275.0 KB of code from outside its repository, most of it from @ant-design/cssinjs, @ant-design/icons, @rc-component/util. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Bundle size | Performance | 27% | Raw bundle is 75394 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## Could not be checked
@@ -119,9 +119,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -152,8 +150,8 @@ quadrantChart
     Prompts: [0.58, 0.25]
     VirtualListWithRef: [0.29, 0.10]
     Content: [0.28, 0.15]
-    MotionTreeNode: [0.19, 0.34]
-    NumberFieldScrubArea: [0.16, 0.70]
+    MotionTreeNode: [0.20, 0.34]
+    NumberFieldScrubArea: [0.17, 0.70]
     MeterRoot +1 tied: [0.08, 0.89]
 ```
 
@@ -189,20 +187,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [ScrollAreaViewport](../mui-base-ui/base-ui-react-scrollareaviewport.md) |
 | 0.35 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
 | 0.35 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
-| 0.35 | 1 | [FixedHolder](../react-component-table/rc-component-table-fixedholder.md) |
 | 0.35 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
+| 0.35 | 1 | [FixedHolder](../react-component-table/rc-component-table-fixedholder.md) |
 | 0.35 | 1 | [Form](../mui-base-ui/base-ui-react-form.md) |
 | 0.35 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.35 | 1 | [Cascader](../react-component-cascader/rc-component-cascader-cascader.md) |
-| 0.35 | 1 | [Mermaid](ant-design-x-mermaid.md) |
 | 0.35 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
+| 0.35 | 1 | [Mermaid](ant-design-x-mermaid.md) |
 | 0.35 | 1 | [SelectValue](../mui-base-ui/base-ui-react-selectvalue.md) |
-| 0.35 | 1 | [Cell](../react-component-table/rc-component-table-cell.md) |
 | 0.35 | 1 | [Welcome](ant-design-x-welcome.md) |
+| 0.35 | 1 | [Cell](../react-component-table/rc-component-table-cell.md) |
 | 0.35 | 1 | [Menubar](../mui-base-ui/base-ui-react-menubar.md) |
 | 0.35 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
-| 0.35 | 2 | [Stepper.DecrementButton](../leboncoin-spark-web/spark-ui-components-stepper-decrementbutton.md), [Stepper.IncrementButton](../leboncoin-spark-web/spark-ui-components-stepper-incrementbutton.md) |
 | 0.35 | 1 | [Input](../react-component-select/rc-component-select-input.md) |
+| 0.35 | 2 | [Stepper.DecrementButton](../leboncoin-spark-web/spark-ui-components-stepper-decrementbutton.md), [Stepper.IncrementButton](../leboncoin-spark-web/spark-ui-components-stepper-incrementbutton.md) |
 
 > [!NOTE]
 >
@@ -211,7 +209,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/attachments/index.js`
-- Read on 2026-12-02
-- Fingerprint `9408c0167541`
+- Read on 2026-12-04
+- Fingerprint `b4d09223fdd8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

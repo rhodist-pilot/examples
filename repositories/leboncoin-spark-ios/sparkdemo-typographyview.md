@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 73.37
+score: 72.54
 dimensions:
   accessibility: 1
   api-design: 0.5
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.7077
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 10
 failing:
   - component-description
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Color/ColorView.swift:ColorView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/ThemeView.swift:ThemeView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 42714ed3ae50
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 819cb903c278
 ---
 
 # TypographyView
 
-[← all components](../../README.md) · 73.4 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 72.5 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,8 +56,8 @@ fingerprint: 42714ed3ae50
 ```mermaid
 radar-beta
   title TypographyView
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["TypographyView"]{1.000, 1.000, 0.500, 0.400, 0.708, 1.000, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
+  curve c["TypographyView"]{1.000, 1.000, 0.500, 0.400, 0.708, 1.000, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -65,19 +65,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 4 of 4 · 1 could not be checked | 100% |
+| Accessibility | 0.15 | 80% | 4 of 4 | 100% |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 5 | 40%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
+
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -93,13 +95,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 1 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -123,7 +118,7 @@ List
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TypographyItemView](sparkdemo-typographyitemview.md) | — | 65.1 |
+| [TypographyItemView](sparkdemo-typographyitemview.md) | — | 68.9 |
 
 ## How it compares
 
@@ -133,14 +128,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TypographyView: [0.93, 0.50] radius: 8, color: #1a7f37
-    FileUploadComponentsView: [0.82, 0.38]
-    BorderView: [0.74, 0.52]
-    FeatureTogglesView: [0.58, 0.52]
-    ColorView: [0.54, 0.30]
-    ThemeView: [0.36, 0.36]
-    DropShadowView: [0.22, 0.52]
+    FileUploadComponentsView: [0.82, 0.36]
+    BorderView: [0.74, 0.51]
+    FeatureTogglesView: [0.58, 0.51]
+    ColorView: [0.54, 0.27]
+    ThemeView: [0.36, 0.34]
+    DropShadowView: [0.22, 0.51]
     TocTree: [0.14, 0.10]
-    DimsView +2 tied: [0.08, 0.67]
+    DimsView +2 tied: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -190,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Demo/Sources/Core/Scene/Other/Theme/Typography/TypographyView.swift`
-- Read on 2026-12-02
-- Fingerprint `42714ed3ae50`
+- Read on 2026-12-04
+- Fingerprint `819cb903c278`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

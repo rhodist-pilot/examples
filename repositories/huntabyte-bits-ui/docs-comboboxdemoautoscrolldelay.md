@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-skip-delay.svelte:TooltipDemoSkipDelay
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo-transitions.svelte:AccordionDemoTransitions
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ab1dc7c540f5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8aa7c0272272
 ---
 
 # ComboboxDemoAutoScrollDelay
@@ -140,13 +140,13 @@ Combobox.Root
 | [CaretDoubleUp](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretdoubleup.md) | `phosphor-svelte/lib/CaretDoubleUp` | 57.5 |
 | [CaretUpDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretupdown.md) | `phosphor-svelte/lib/CaretUpDown` | 57.5 |
 | Combobox.Content | `bits-ui` | _not audited_ |
-| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `bits-ui` | 79.1 |
-| [Combobox.Item](../leboncoin-spark-web/spark-ui-components-combobox-item.md) | `bits-ui` | 76.5 |
-| [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md) | `bits-ui` | 72.3 |
+| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `bits-ui` | 79.8 |
+| [Combobox.Item](../leboncoin-spark-web/spark-ui-components-combobox-item.md) | `bits-ui` | 77.2 |
+| [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md) | `bits-ui` | 73.0 |
 | Combobox.Root | `bits-ui` | _not audited_ |
 | Combobox.ScrollDownButton | `bits-ui` | _not audited_ |
 | Combobox.ScrollUpButton | `bits-ui` | _not audited_ |
-| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `bits-ui` | 69.8 |
+| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `bits-ui` | 70.4 |
 | Combobox.Viewport | `bits-ui` | _not audited_ |
 | [OrangeSlice](../haruaki07-phosphor-svelte/o/phosphor-svelte-orangeslice.md) | `phosphor-svelte/lib/OrangeSlice` | 57.5 |
 
@@ -198,8 +198,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [CalendarDemoPresets](docs-calendardemopresets.md) |
 | 0.15 | 1 | [DatePickerDemo](docs-datepickerdemo.md) |
 | 0.15 | 1 | [Toc](docs-toc.md) |
-| 0.16 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.16 | 1 | [PropsTable](docs-propstable.md) |
+| 0.16 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.16 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
 | 0.16 | 1 | [AccordionDemoHorizontalCards](docs-accordiondemohorizontalcards.md) |
 | 0.16 | 2 | [DateFieldDemo](docs-datefielddemo.md), [TimeFieldDemo](docs-timefielddemo.md) |
@@ -213,7 +213,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 2 | [DateRangeFieldDemo](docs-daterangefielddemo.md), [TimeRangeFieldDemo](docs-timerangefielddemo.md) |
 | 0.18 | 1 | [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) |
 | 0.18 | 4 | [SelectDemo](docs-selectdemo.md), [SelectDemoAutoScrollDelay](docs-selectdemoautoscrolldelay.md), [SelectDemoCustomValue](docs-selectdemocustomvalue.md), [SelectDemoMultiple](docs-selectdemomultiple.md) |
-| 0.19 | 1 | [DataAttrsTable](docs-dataattrstable.md) |
+| 0.18 | 1 | [DataAttrsTable](docs-dataattrstable.md) |
 | 0.19 | 1 | [MenubarDemo](docs-menubardemo.md) |
 | 0.19 | 1 | [LinkPreviewDemoTransition](docs-linkpreviewdemotransition.md) |
 | 0.19 | 1 | [MobileNav](docs-mobilenav.md) |
@@ -227,7 +227,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/combobox-demo-auto-scroll-delay.svelte`
-- Read on 2026-12-02
-- Fingerprint `ab1dc7c540f5`
+- Read on 2026-12-04
+- Fingerprint `8aa7c0272272`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

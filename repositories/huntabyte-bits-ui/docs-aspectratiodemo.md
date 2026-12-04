@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/dropdown-menu-demo-transition.svelte:DropdownMenuDemoTransition
   - huntabyte/bits-ui#docs/src/lib/components/demos/button-demo.svelte:ButtonDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0cfffa980d12
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d77aeae73a7a
 ---
 
 # AspectRatioDemo
@@ -121,12 +121,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     AspectRatioDemo: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccordionDemoMultiple +2 tied: [0.82, 0.59]
+    AccordionDemoMultiple +2 tied: [0.82, 0.58]
     DropdownMenuDemoTransition: [0.77, 0.22]
     ButtonDemo: [0.71, 0.10]
     DialogOpenOnMountTest +1 tied: [0.70, 0.39]
     ToggleGroupDemo: [0.65, 0.22]
-    FileUploadPreviewPDFViewer +2 tied: [0.46, 0.84]
+    FileUploadPreviewPDFViewer +2 tied: [0.48, 0.77]
     TooltipDemoTransition: [0.26, 0.22]
     HomeToolbar: [0.08, 0.22]
 ```
@@ -169,7 +169,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/aspect-ratio-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `0cfffa980d12`
+- Read on 2026-12-04
+- Fingerprint `d77aeae73a7a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

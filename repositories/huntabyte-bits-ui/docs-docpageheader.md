@@ -42,12 +42,12 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/css-vars/css-vars-details-mobile.svelte:CssVarsDetailsMobile
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-controlled-trigger-id.svelte:TooltipDemoControlledTriggerId
   - leboncoin/spark-web#packages/components/src/table/internal/TableColumnHeader.tsx:TableColumnHeader
-  - huntabyte/bits-ui#docs/src/lib/components/api-ref/data-attrs/data-attrs-value-content-mobile.svelte:DataAttrsValueContentMobile
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-scroll-container-test.svelte:TooltipScrollContainerTest
+  - huntabyte/bits-ui#docs/src/lib/components/api-ref/data-attrs/data-attrs-value-content-mobile.svelte:DataAttrsValueContentMobile
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5a916bfe4987
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ccccab33461f
 ---
 
 # DocPageHeader
@@ -171,11 +171,11 @@ quadrantChart
     DocPageHeader: [0.93, 0.50] radius: 8, color: #1a7f37
     CssVarsDetailsMobile: [0.82, 0.59]
     TooltipDemoControlledTriggerId: [0.54, 0.52]
-    TableColumnHeader: [0.48, 0.38]
-    DataAttrsValueContentMobile: [0.21, 0.44]
+    TableColumnHeader: [0.48, 0.40]
     TooltipScrollContainerTest: [0.21, 0.90]
+    DataAttrsValueContentMobile: [0.21, 0.44]
     DialogTooltipTest: [0.12, 0.79]
-    DataAttrsValueContent +1 tied: [0.11, 0.62]
+    DataAttrsValueContent +1 tied: [0.12, 0.62]
     PropsTable: [0.08, 0.48]
 ```
 
@@ -190,8 +190,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) |
 | 0.26 | 1 | [TooltipDemoControlledTriggerId](docs-tooltipdemocontrolledtriggerid.md) |
 | 0.26 | 1 | [TableColumnHeader](../leboncoin-spark-web/spark-ui-components-tablecolumnheader.md) |
-| 0.27 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
 | 0.27 | 1 | [TooltipScrollContainerTest](../sveltejs-kit/tests-tooltipscrollcontainertest.md) |
+| 0.27 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
 | 0.28 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.28 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
 | 0.28 | 1 | [PropsTable](docs-propstable.md) |
@@ -199,8 +199,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.29 | 1 | [TooltipDemoTether](docs-tooltipdemotether.md) |
 | 0.29 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
-| 0.30 | 1 | [Toc](docs-toc.md) |
 | 0.30 | 1 | [DialogDemo](docs-dialogdemo.md) |
+| 0.30 | 1 | [Toc](docs-toc.md) |
 | 0.30 | 1 | [ToolbarDemo](docs-toolbardemo.md) |
 | 0.30 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
 | 0.30 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
@@ -212,8 +212,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [PopoverDemo](docs-popoverdemo.md) |
 | 0.31 | 1 | [PopoverDemoOverlay](docs-popoverdemooverlay.md) |
 | 0.31 | 1 | [PropCopy](docs-propcopy.md) |
-| 0.31 | 1 | [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) |
 | 0.31 | 1 | [InputOTP.Slot](../leboncoin-spark-web/spark-ui-components-inputotp-slot.md) |
+| 0.31 | 1 | [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) |
 | 0.31 | 1 | [CollapsibleHiddenUntilFoundTest](../sveltejs-kit/tests-collapsiblehiddenuntilfoundtest.md) |
 | 0.32 | 1 | [MeterDemo](docs-meterdemo.md) |
 | 0.32 | 1 | [AccordionDemo](docs-accordiondemo.md) |
@@ -231,7 +231,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/doc-page-header.svelte`
-- Read on 2026-12-02
-- Fingerprint `5a916bfe4987`
+- Read on 2026-12-04
+- Fingerprint `ccccab33461f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

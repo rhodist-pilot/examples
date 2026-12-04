@@ -45,9 +45,9 @@ similar:
   - ant-design/ant-design-icons#es/components/AntdIconLight.js:Icon
   - ant-design/x#es/think/Think.js:Think
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 62d0e70fca05
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8098a088e75c
 ---
 
 # ThoughtChain.Item
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 79% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -112,16 +112,14 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
-| Dependency weight | Performance | 31% | The component delivers 221.6 KB of code from outside its repository, most of it from @ant-design/cssinjs, @rc-component/util, @ant-design/cssinjs-utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Dependency weight | Performance | 31% | The component delivers 221.7 KB of code from outside its repository, most of it from @ant-design/cssinjs, @rc-component/util, @ant-design/cssinjs-utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -158,9 +156,9 @@ quadrantChart
     ThoughtChain.Item: [0.93, 0.50] radius: 8, color: #1a7f37
     PtgCircle: [0.82, 0.65]
     FixedHolder: [0.36, 0.59]
-    Icon · ant-design/icons +1 tied: [0.23, 0.65]
+    Icon · ant-design/icons +1 tied: [0.22, 0.65]
     Think: [0.16, 0.53]
-    ThoughtChain: [0.13, 0.56]
+    ThoughtChain: [0.12, 0.56]
     QRCode: [0.11, 0.90]
     ComboboxInput: [0.10, 0.68]
     GroupHeaderWithRef: [0.08, 0.61]
@@ -180,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [Think](ant-design-x-think.md) |
 | 0.28 | 1 | [ThoughtChain](ant-design-x-thoughtchain.md) |
 | 0.28 | 1 | [QRCode](../ant-design-ant-design/antd-qrcode.md) |
-| 0.29 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
+| 0.28 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
 | 0.29 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
 | 0.29 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
 | 0.29 | 1 | [Sources](ant-design-x-sources.md) |
@@ -196,10 +194,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [SelectPopup](../mui-base-ui/base-ui-react-selectpopup.md) |
 | 0.31 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
 | 0.32 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
-| 0.32 | 1 | [Prompts](ant-design-x-prompts.md) |
 | 0.32 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
-| 0.32 | 1 | [Notification](../react-component-notification/rc-component-notification-notification.md) |
+| 0.32 | 1 | [Prompts](ant-design-x-prompts.md) |
 | 0.32 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
+| 0.32 | 1 | [Notification](../react-component-notification/rc-component-notification-notification.md) |
 | 0.32 | 1 | [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) |
 | 0.32 | 1 | [Placeholder](ant-design-x-placeholder.md) |
 | 0.32 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
@@ -221,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/thought-chain/Item.js`
-- Read on 2026-12-02
-- Fingerprint `62d0e70fca05`
+- Read on 2026-12-04
+- Fingerprint `8098a088e75c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -39,9 +39,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/avatar/avatar-group.component.ts:NzAvatarGroup
   - NG-ZORRO/ng-zorro-antd#components/breadcrumb/breadcrumb-separator.component.ts:NzBreadCrumbSeparator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a64cb9550a7f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 59809ba41d41
 ---
 
 # NzAlertMarquee
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -93,12 +93,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,7 +126,7 @@ quadrantChart
     Typography.Paragraph: [0.21, 0.48]
     NzAvatarGroup +10 tied: [0.19, 0.30]
     NzFormItem: [0.17, 0.13]
-    Combobox.Portal +2 tied: [0.11, 0.20]
+    Combobox.Portal +2 tied: [0.11, 0.22]
     FocusableProvider: [0.08, 0.10]
     PressResponder: [0.08, 0.18]
 ```
@@ -153,22 +147,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
 | 0.19 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.19 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
-| 0.20 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
-| 0.20 | 4 | [Menu.Group](../leboncoin-spark-web/spark-ui-components-menu-group.md), [Menu.Portal](../leboncoin-spark-web/spark-ui-components-menu-portal.md), [Menu.Positioner](../leboncoin-spark-web/spark-ui-components-menu-positioner.md), [Menu.RadioGroup](../leboncoin-spark-web/spark-ui-components-menu-radiogroup.md) |
+| 0.19 | 4 | [Menu.Group](../leboncoin-spark-web/spark-ui-components-menu-group.md), [Menu.Portal](../leboncoin-spark-web/spark-ui-components-menu-portal.md), [Menu.Positioner](../leboncoin-spark-web/spark-ui-components-menu-positioner.md), [Menu.RadioGroup](../leboncoin-spark-web/spark-ui-components-menu-radiogroup.md) |
+| 0.19 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
 | 0.20 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
 | 0.20 | 1 | [Upload.Dragger](../ant-design-ant-design/antd-upload-dragger.md) |
 | 0.20 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
 | 0.20 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.20 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
-| 0.21 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
-| 0.21 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
+| 0.20 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
+| 0.20 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.21 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
 | 0.21 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
 | 0.21 | 1 | [TableCaption](../huntabyte-bits-ui/docs-tablecaption.md) |
-| 0.21 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.21 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
-| 0.21 | 1 | [NzTreeDropIndicator](ng-zorro-antd-nztreedropindicator.md) |
-| 0.21 | 1 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md) |
+| 0.21 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
+| 0.21 | 2 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md) |
 
 > [!NOTE]
 >
@@ -177,7 +170,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/alert/alert-marquee.component.ts`
-- Read on 2026-12-02
-- Fingerprint `a64cb9550a7f`
+- Read on 2026-12-04
+- Fingerprint `59809ba41d41`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -41,9 +41,9 @@ similar:
   - tusen-ai/naive-ui#src/form/src/FormItemRow.ts:FormItemRow
   - tusen-ai/naive-ui#src/tooltip/src/Tooltip.ts:Tooltip
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: baaf1e60249b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7e9b674e2692
 ---
 
 # RootCmp
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -112,9 +112,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -141,13 +139,13 @@ quadrantChart
     y-axis Low quality --> High quality
     RootCmp: [0.93, 0.50] radius: 8, color: #1a7f37
     NzListItemExtra: [0.82, 0.75]
-    FormItemCol +3 tied: [0.38, 0.63]
-    ImageIcon: [0.26, 0.19]
-    TsConfigProvider: [0.25, 0.45]
-    NzGraphDefs: [0.21, 0.90]
-    ToastPositioner: [0.17, 0.37]
-    RadioButton: [0.09, 0.80]
-    ComboboxPortal +5 tied: [0.08, 0.66]
+    FormItemCol +3 tied: [0.38, 0.73]
+    ImageIcon: [0.25, 0.19]
+    TsConfigProvider: [0.25, 0.55]
+    NzGraphDefs: [0.20, 0.90]
+    ToastPositioner: [0.16, 0.37]
+    FormLabel: [0.08, 0.74]
+    RadioButton: [0.08, 0.80]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -164,10 +162,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.13 | 1 | [NzGraphDefs](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphdefs.md) |
 | 0.13 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
+| 0.13 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
 | 0.13 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.13 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 | 0.13 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
-| 0.13 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
 | 0.13 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
 | 0.13 | 1 | [FormMessage](../radix-ui-primitives/radix-ui-react-form-formmessage.md) |
 | 0.13 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
@@ -177,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [ScrollAreaViewport](../mui-base-ui/base-ui-react-scrollareaviewport.md) |
 | 0.14 | 2 | [App · next](../vercel-next-js/next-app.md), [App · next](../vercel-next-js/next-app.md) |
 | 0.14 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.14 | 1 | [ThemeEditor](../tusen-ai-naive-ui/naive-ui-themeeditor.md) |
+| 0.15 | 1 | [ThemeEditor](../tusen-ai-naive-ui/naive-ui-themeeditor.md) |
 | 0.15 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.15 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
 | 0.15 | 1 | [NDialogEnvironment](../tusen-ai-naive-ui/naive-ui-ndialogenvironment.md) |
@@ -197,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `fesm2022/testing.mjs`
-- Read on 2026-12-02
-- Fingerprint `baaf1e60249b`
+- Read on 2026-12-04
+- Fingerprint `7e9b674e2692`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

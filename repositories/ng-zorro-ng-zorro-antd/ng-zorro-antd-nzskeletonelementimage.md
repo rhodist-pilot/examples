@@ -40,9 +40,9 @@ similar:
   - tusen-ai/naive-ui#src/log/src/LogLine.tsx:LogLine
   - NG-ZORRO/ng-zorro-antd#components/skeleton/skeleton-element.component.ts:NzSkeletonElementAvatar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 50a6bafde7da
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 73a35dc897ab
 ---
 
 # NzSkeletonElementImage
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -95,12 +95,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,14 +123,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzSkeletonElementImage: [0.93, 0.50] radius: 8, color: #1a7f37
-    WordCount: [0.82, 0.37]
-    NzHighlight: [0.58, 0.24]
-    NzSkeletonElementInput: [0.52, 0.53]
-    LogLine: [0.44, 0.36]
-    NzSkeletonElementAvatar +1 tied: [0.29, 0.53]
+    WordCount: [0.82, 0.42]
+    NzHighlight: [0.59, 0.20]
+    NzSkeletonElementInput: [0.53, 0.54]
+    LogLine: [0.45, 0.40]
+    NzSkeletonElementAvatar +1 tied: [0.31, 0.54]
     P · naive-ui: [0.23, 0.10]
-    Blockquote · naive-ui: [0.17, 0.40]
-    A11YLabel: [0.08, 0.67]
+    Blockquote · naive-ui: [0.17, 0.44]
+    Label +1 tied: [0.08, 0.54]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,11 +148,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 2 | [NzSkeletonElementAvatar](ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](ng-zorro-antd-nzskeletonelementbutton.md) |
 | 0.15 | 1 | [P · naive-ui](../tusen-ai-naive-ui/naive-ui-p.md) |
 | 0.15 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
-| 0.16 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.16 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.17 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.17 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
-| 0.17 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
+| 0.17 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.17 | 1 | [NzBreadCrumbItem](ng-zorro-antd-nzbreadcrumbitem.md) |
 | 0.18 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
 | 0.18 | 6 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote · docs](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P · docs](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
@@ -175,6 +168,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [PopperArrow](../radix-ui-primitives/radix-ui-react-popper-popperarrow.md) |
 | 0.21 | 1 | [NzTreeNodeBuiltinCheckbox](ng-zorro-antd-nztreenodebuiltincheckbox.md) |
 | 0.21 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
+| 0.21 | 1 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md) |
 
 > [!NOTE]
 >
@@ -183,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/skeleton/skeleton-element.component.ts`
-- Read on 2026-12-02
-- Fingerprint `50a6bafde7da`
+- Read on 2026-12-04
+- Fingerprint `73a35dc897ab`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

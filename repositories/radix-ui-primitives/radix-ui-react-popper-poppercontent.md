@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/toast/src/toast.tsx:ToastDescription
   - radix-ui/primitives#packages/react/toast/src/toast.tsx:ToastTitle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ea4607f93d80
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 97fc4a6ea0d2
 ---
 
 # PopperContent
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 54% | The component delivers 85.1 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, @floating-ui/react-dom. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -146,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PopperContent: [0.93, 0.50] radius: 8, color: #1a7f37
-    ScrollAreaViewport: [0.82, 0.34]
+    ScrollAreaViewport: [0.82, 0.33]
     PopperAnchor: [0.53, 0.50]
     NavigationMenuList: [0.33, 0.49]
-    ToastDescription +1 tied: [0.18, 0.39]
+    ToastDescription +1 tied: [0.18, 0.38]
     SelectLabel: [0.17, 0.53]
     ProgressBarContentViewDeprecated: [0.17, 0.90]
-    SelectViewport: [0.11, 0.63]
-    SelectSeparator: [0.08, 0.63]
+    SelectViewport: [0.11, 0.64]
+    SelectSeparator: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -184,12 +178,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [ContextMenuTrigger](radix-ui-react-context-menu-contextmenutrigger.md) |
 | 0.21 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 | 0.21 | 1 | [NavigationMenuSub](radix-ui-react-navigation-menu-navigationmenusub.md) |
-| 0.21 | 1 | [SliderBubbleInput](radix-ui-react-slider-sliderbubbleinput.md) |
 | 0.21 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
-| 0.22 | 1 | [AspectRatio](radix-ui-react-aspect-ratio-aspectratio.md) |
+| 0.21 | 1 | [SliderBubbleInput](radix-ui-react-slider-sliderbubbleinput.md) |
+| 0.21 | 1 | [AspectRatio](radix-ui-react-aspect-ratio-aspectratio.md) |
 | 0.22 | 1 | [InternalTable](../ant-design-ant-design/antd-internaltable.md) |
-| 0.22 | 1 | [TabsContent](radix-ui-react-tabs-tabscontent.md) |
 | 0.22 | 1 | [TextFieldViewInternal](../leboncoin-spark-ios/sparkcomponenttextinput-textfieldviewinternal.md) |
+| 0.22 | 1 | [TabsContent](radix-ui-react-tabs-tabscontent.md) |
 | 0.22 | 1 | [FocusTrap](../tailwindlabs-headlessui/headlessui-react-focustrap.md) |
 | 0.22 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
 | 0.23 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
@@ -200,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [ScrollAreaCorner](radix-ui-react-scroll-area-scrollareacorner.md) |
 | 0.23 | 1 | [ToastAction](radix-ui-react-toast-toastaction.md) |
 | 0.23 | 1 | [DatePicker](../tusen-ai-naive-ui/naive-ui-datepicker.md) |
-| 0.23 | 1 | [Separator](radix-ui-react-separator-separator.md) |
+| 0.23 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 
 > [!NOTE]
 >
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/popper/src/popper.tsx`
-- Read on 2026-12-02
-- Fingerprint `ea4607f93d80`
+- Read on 2026-12-04
+- Fingerprint `97fc4a6ea0d2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

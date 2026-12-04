@@ -39,14 +39,14 @@ failing:
   - visual-regression-baseline
 similar:
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-container.component.ts:NzModalContainer
-  - tailwindlabs/headlessui#playgrounds/vue/src/components/dialog/slide-over.vue:SlideOver
   - NG-ZORRO/ng-zorro-antd#components/pagination/pagination-item.component.ts:NzPaginationItem
+  - tailwindlabs/headlessui#playgrounds/vue/src/components/dialog/slide-over.vue:SlideOver
   - NG-ZORRO/ng-zorro-antd#components/popconfirm/popconfirm.ts:NzPopconfirm
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-footer.component.ts:NzModalFooter
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a8090bd38140
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 59293bebe7bc
 ---
 
 # NzModalConfirmContainer
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -111,12 +111,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 156351 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 27% | Gzipped bundle is 25164 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 28% | The component delivers 253.2 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -160,10 +154,10 @@ quadrantChart
     y-axis Low quality --> High quality
     NzModalConfirmContainer: [0.93, 0.50] radius: 8, color: #1a7f37
     NzModalContainer: [0.82, 0.42]
-    SlideOver: [0.25, 0.10]
     NzPaginationItem: [0.25, 0.45]
+    SlideOver: [0.25, 0.10]
     NzPopconfirm: [0.21, 0.33]
-    NzModalFooter: [0.13, 0.48]
+    NzModalFooter: [0.14, 0.48]
     NzModalClose: [0.13, 0.52]
     TooltipDemoControlledTriggerId: [0.13, 0.14]
     FocusTrap: [0.08, 0.11]
@@ -178,10 +172,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.36 | 1 | [NzModalContainer](ng-zorro-antd-nzmodalcontainer.md) |
-| 0.44 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
 | 0.44 | 1 | [NzPaginationItem](ng-zorro-antd-nzpaginationitem.md) |
+| 0.44 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
 | 0.45 | 1 | [NzPopconfirm](ng-zorro-antd-nzpopconfirm.md) |
-| 0.46 | 1 | [NzModalFooter](ng-zorro-antd-nzmodalfooter.md) |
+| 0.45 | 1 | [NzModalFooter](ng-zorro-antd-nzmodalfooter.md) |
 | 0.46 | 1 | [NzModalClose](ng-zorro-antd-nzmodalclose.md) |
 | 0.46 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
 | 0.46 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
@@ -193,15 +187,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.47 | 5 | [DateHeader](ng-zorro-antd-dateheader.md), [DecadeHeader](ng-zorro-antd-decadeheader.md), [MonthHeader](ng-zorro-antd-monthheader.md), [QuarterHeader](ng-zorro-antd-quarterheader.md), [YearHeader](ng-zorro-antd-yearheader.md) |
 | 0.47 | 1 | [Overlay](../ant-design-ant-design/antd-components-popconfirm-purepanel-overlay.md) |
 | 0.47 | 2 | [MenuWithFloatingUi](../tailwindlabs-headlessui/playground-vue-menuwithfloatingui.md), [MenuWithPopper](../tailwindlabs-headlessui/playground-vue-menuwithpopper.md) |
+| 0.47 | 1 | [Banner](../acme-design-system/fixture-feature-rhodist-ignore-banner.md) |
 | 0.47 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.47 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
-| 0.47 | 1 | [Banner](../acme-design-system/fixture-feature-rhodist-ignore-banner.md) |
 | 0.47 | 1 | [App](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) |
 | 0.48 | 1 | [Radio](../ant-design-ant-design/antd-radio.md) |
 | 0.48 | 1 | [Footer](ng-zorro-antd-footer.md) |
-| 0.48 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
-| 0.48 | 1 | [NzCollapsePanel](ng-zorro-antd-nzcollapsepanel.md) |
 | 0.48 | 1 | [NzPaginationSimple](ng-zorro-antd-nzpaginationsimple.md) |
+| 0.48 | 1 | [NzCollapsePanel](ng-zorro-antd-nzcollapsepanel.md) |
+| 0.48 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
 | 0.48 | 1 | [DialogTest](../sveltejs-kit/tests-dialogtest.md) |
 | 0.48 | 1 | [AlertDialogTest](../sveltejs-kit/tests-alertdialogtest.md) |
 | 0.48 | 1 | [CollapsibleHiddenUntilFoundTest](../sveltejs-kit/tests-collapsiblehiddenuntilfoundtest.md) |
@@ -217,7 +211,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/modal/modal-confirm-container.component.ts`
-- Read on 2026-12-02
-- Fingerprint `a8090bd38140`
+- Read on 2026-12-04
+- Fingerprint `59293bebe7bc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

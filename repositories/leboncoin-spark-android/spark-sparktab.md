@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 81.72
+version: 5.1.0
+score: 86.38
 dimensions:
   accessibility: 1
   api-design: 0.7458
@@ -15,15 +15,14 @@ dimensions:
   dependencies: 1
   documentation: 0.75
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.8923
-  token-compliance: 0.5
+  token-compliance: 1
   versioning: null
-findings: 9
+findings: 8
 failing:
-  - border-tokens
   - component-description
   - controlled-uncontrolled-support
   - few-runtime-dependencies
@@ -36,17 +35,17 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/Tab.kt:Tab
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/NavigationDrawerItem.kt:NavigationDrawerItem
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/NavigationRailItem.kt:NavigationRailItem
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/RadioButton.kt:Card
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/icons/IconButton.kt:OutlinedIconButton
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/RadioButton.kt:Card
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9e11fee8fa0f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0a7126ce0ce8
 ---
 
 # SparkTab
 
-[← all components](../../README.md) · 81.7 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 86.4 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -56,7 +55,7 @@ fingerprint: 9e11fee8fa0f
 radar-beta
   title SparkTab
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SparkTab"]{1.000, 0.500, 0.746, 0.750, 0.892, 0.333, 0.833, 1.000, 1.000, 1.000, 1.000}
+  curve c["SparkTab"]{1.000, 1.000, 0.746, 0.750, 0.892, 0.000, 0.833, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -65,13 +64,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 3 of 3 | 100% |
-| Design Token Compliance | 0.12 | 60% | 1 of 2 | 50%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 4 of 7 | 75% |
 | Documentation | 0.10 | 70% | 5 of 7 | 75% |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -84,7 +83,6 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Controlled and uncontrolled state | API Design | 0% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
@@ -100,7 +98,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,14 +130,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkTab: [0.93, 0.50] radius: 8, color: #1a7f37
-    Tab: [0.82, 0.77]
-    NavigationDrawerItem: [0.37, 0.44]
-    NavigationRailItem: [0.26, 0.76]
-    Card · spark: [0.15, 0.86]
-    OutlinedIconButton: [0.15, 0.72]
-    FilledIconButton +1 tied: [0.12, 0.69]
-    SparkButtonPrimary +1 tied: [0.08, 0.90]
-    SparkButtonAi: [0.08, 0.83]
+    Tab: [0.82, 0.71]
+    NavigationDrawerItem: [0.37, 0.56]
+    NavigationRailItem: [0.26, 0.69]
+    OutlinedIconButton: [0.15, 0.62]
+    Card · spark: [0.14, 0.90]
+    FilledIconButton +1 tied: [0.12, 0.55]
+    SparkButtonPrimary +1 tied: [0.08, 0.81]
+    SparkButtonAi: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,14 +151,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [Tab](spark-tab.md) |
 | 0.28 | 1 | [NavigationDrawerItem](spark-navigationdraweritem.md) |
 | 0.29 | 1 | [NavigationRailItem](spark-navigationrailitem.md) |
-| 0.30 | 1 | [Card · spark](spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-card.md) |
 | 0.30 | 1 | [OutlinedIconButton](spark-outlinediconbutton.md) |
+| 0.30 | 1 | [Card · spark](spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-card.md) |
 | 0.30 | 2 | [FilledIconButton](spark-fillediconbutton.md), [FilledTonalIconButton](spark-filledtonaliconbutton.md) |
 | 0.31 | 2 | [SparkButtonPrimary](spark-sparkbuttonprimary.md), [SparkButtonSecondary](spark-sparkbuttonsecondary.md) |
 | 0.31 | 1 | [SparkButtonAi](spark-sparkbuttonai.md) |
 | 0.32 | 1 | [SparkNavigationRailItem](spark-sparknavigationrailitem.md) |
-| 0.32 | 1 | [SparkNavigationDrawerItem](spark-sparknavigationdraweritem.md) |
 | 0.32 | 1 | [RadioButtonLabelled](spark-radiobuttonlabelled.md) |
+| 0.32 | 1 | [SparkNavigationDrawerItem](spark-sparknavigationdraweritem.md) |
 | 0.32 | 1 | [SparkChipSelectable](spark-sparkchipselectable.md) |
 | 0.33 | 1 | [IconButton](spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
 | 0.33 | 1 | [ConfiguredChip](spark-catalog-configuredchip.md) |
@@ -176,15 +173,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [Card · spark](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-card.md) |
 | 0.35 | 1 | [ButtonFilled](spark-buttonfilled.md) |
 | 0.35 | 1 | [SparkButtonDanger](spark-sparkbuttondanger.md) |
-| 0.35 | 2 | [ButtonContrast](spark-buttoncontrast.md), [ButtonGhost](spark-buttonghost.md) |
 | 0.35 | 2 | [SparkButtonText](spark-sparkbuttontext.md), [SparkButtonUnderlined](spark-sparkbuttonunderlined.md) |
+| 0.35 | 2 | [ButtonContrast](spark-buttoncontrast.md), [ButtonGhost](spark-buttonghost.md) |
 | 0.35 | 1 | [CheckboxLabelled](spark-checkboxlabelled.md) |
 | 0.36 | 1 | [SparkRadioButton](spark-sparkradiobutton.md) |
+| 0.37 | 1 | [ChipSelectable](spark-chipselectable.md) |
 | 0.37 | 1 | [SparkChip](spark-sparkchip.md) |
 | 0.37 | 2 | [Checkbox](spark-checkbox.md), [Standalone · spark](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
 | 0.37 | 1 | [SparkUserAvatar](spark-sparkuseravatar.md) |
 | 0.37 | 1 | [ButtonOutlined](spark-buttonoutlined.md) |
-| 0.37 | 1 | [ButtonTinted](spark-buttontinted.md) |
 
 > [!NOTE]
 >
@@ -193,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/tab/Tab.kt`
-- Read on 2026-12-02
-- Fingerprint `9e11fee8fa0f`
+- Read on 2026-12-04
+- Fingerprint `0a7126ce0ce8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

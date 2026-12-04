@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 51.65
+version: 5.1.0
+score: 52.3
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.1
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
-  token-compliance: 0.8636
+  token-compliance: 1
   versioning: null
-findings: 13
+findings: 12
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - element-access
   - few-runtime-dependencies
   - small-files
-  - spacing-tokens
   - state-coverage
   - style-overrides
   - test-existence
@@ -37,20 +36,20 @@ failing:
   - usage-examples
   - usage-guidance
 similar:
-  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:CounterComponentsExample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:CounterBasicExample
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:CounterComponentsExample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:ShakeRetriggerExample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:PulseColorsExample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:PulseShapesExample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9498e94606a7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b9c834ae9fa8
 ---
 
 # CounterFormattedExample
 
-[← all components](../../README.md) · 51.6 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 52.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -60,7 +59,7 @@ fingerprint: 9498e94606a7
 radar-beta
   title CounterFormattedExample
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["CounterFormattedExample"]{0.864, 0.500, 0.100, 0.000, 0.333, 0.899, 1.000, 0.000, 0.375, 1.000}
+  curve c["CounterFormattedExample"]{1.000, 0.500, 0.100, 0.000, 0.000, 0.899, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,13 +68,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 4 of 5 | 86% |
+| Design Token Compliance | 0.16 | 60% | 5 of 5 | 100% |
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,7 +99,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | File size | Code Quality | 40% | The component is small enough to read in one sitting. | The component is 663 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-| Spacing tokens | Design Token Compliance | 50% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 
 ## Could not be checked
 
@@ -108,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,8 +129,8 @@ Column                          2 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [AccessibleCounterText](spark-catalog-accessiblecountertext.md) | — | 60.4 |
-| [CounterControls](spark-catalog-countercontrols.md) | — | 62.4 |
+| [AccessibleCounterText](spark-catalog-accessiblecountertext.md) | — | 69.8 |
+| [CounterControls](spark-catalog-countercontrols.md) | — | 68.7 |
 
 ## How it compares
 
@@ -143,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CounterFormattedExample: [0.93, 0.50] radius: 8, color: #1a7f37
-    CounterComponentsExample: [0.82, 0.48]
     CounterBasicExample: [0.82, 0.50]
+    CounterComponentsExample: [0.82, 0.50]
     ShakeRetriggerExample: [0.66, 0.50]
-    PulseColorsExample +2 tied: [0.35, 0.48]
-    ShakePresetsExample: [0.35, 0.48]
+    PulseColorsExample +2 tied: [0.35, 0.50]
+    ShakePresetsExample: [0.35, 0.50]
     BasicPulseExample: [0.34, 0.50]
     ColorItemView: [0.09, 0.90]
-    ShakeErrorExample: [0.08, 0.47]
+    ShakeErrorExample: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -161,9 +158,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.07 | 1 | [CounterComponentsExample](spark-catalog-countercomponentsexample.md) |
 | 0.07 | 1 | [CounterBasicExample](spark-catalog-counterbasicexample.md) |
-| 0.09 | 1 | [ShakeRetriggerExample](spark-catalog-shakeretriggerexample.md) |
+| 0.07 | 1 | [CounterComponentsExample](spark-catalog-countercomponentsexample.md) |
+| 0.10 | 1 | [ShakeRetriggerExample](spark-catalog-shakeretriggerexample.md) |
 | 0.14 | 3 | [PulseColorsExample](spark-catalog-pulsecolorsexample.md), [PulseShapesExample](spark-catalog-pulseshapesexample.md), [PulseTimingExample](spark-catalog-pulsetimingexample.md) |
 | 0.14 | 1 | [ShakePresetsExample](spark-catalog-shakepresetsexample.md) |
 | 0.14 | 1 | [BasicPulseExample](spark-catalog-basicpulseexample.md) |
@@ -175,35 +172,32 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [EnergyRatingExample](spark-catalog-energyratingexample.md) |
 | 0.23 | 2 | [LabeledCheckboxGroupHorizontalExample](spark-catalog-labeledcheckboxgrouphorizontalexample.md), [LabeledRadioButtonGroupHorizontalExample](spark-catalog-labeledradiobuttongrouphorizontalexample.md) |
 | 0.23 | 1 | [MultiRowExample](spark-catalog-multirowexample.md) |
-| 0.23 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
 | 0.23 | 1 | [LabeledRadioButtonVerticalGroupExample](spark-catalog-labeledradiobuttonverticalgroupexample.md) |
+| 0.23 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
 | 0.23 | 1 | [FilterExample](spark-catalog-filterexample.md) |
 | 0.23 | 1 | [SingleRowExample](spark-catalog-singlerowexample.md) |
-| 0.24 | 1 | [RatingSimpleSample](spark-catalog-ratingsimplesample.md) |
 | 0.24 | 1 | [LabeledCheckboxGroupVerticalExample](spark-catalog-labeledcheckboxgroupverticalexample.md) |
+| 0.24 | 1 | [RatingSimpleSample](spark-catalog-ratingsimplesample.md) |
 | 0.24 | 1 | [PriceLevelExample](spark-catalog-pricelevelexample.md) |
 | 0.24 | 1 | [WipIllustration](spark-catalog-wipillustration.md) |
-| 0.25 | 1 | [RadioButtonCardWithoutToggleExample](spark-catalog-radiobuttoncardwithouttoggleexample.md) |
+| 0.25 | 1 | [Label](spark-label.md) |
+| 0.25 | 4 | [HorizontalRadioButtonCardGroupExample](spark-catalog-horizontalradiobuttoncardgroupexample.md), [RadioButtonCardWithoutToggleExample](spark-catalog-radiobuttoncardwithouttoggleexample.md), [SwitchCardListExample](spark-catalog-switchcardlistexample.md), [VerticalCheckboxCardGroupExample](spark-catalog-verticalcheckboxcardgroupexample.md) |
 | 0.25 | 1 | [AllComponentsShowcase](catalog-allcomponentsshowcase.md) |
-| 0.25 | 2 | [CustomColorsExample](spark-catalog-customcolorsexample.md), [ThreeSegmentTypesExample](spark-catalog-threesegmenttypesexample.md) |
 | 0.25 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
+| 0.25 | 2 | [CustomColorsExample](spark-catalog-customcolorsexample.md), [ThreeSegmentTypesExample](spark-catalog-threesegmenttypesexample.md) |
 | 0.25 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
 | 0.25 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.25 | 1 | [PreviewFileTexts](spark-previewfiletexts.md) |
 | 0.25 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
-| 0.26 | 1 | [SizesExample](spark-catalog-sizesexample.md) |
-| 0.26 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
-| 0.26 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
-| 0.26 | 1 | [AvatarLetterState](spark-avatarletterstate.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `9498e94606a7`
+- Read on 2026-12-04
+- Fingerprint `b9c834ae9fa8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

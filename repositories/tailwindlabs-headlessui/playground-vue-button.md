@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Slider/Sources/Core/Deprecated/Handle/View/SliderHandleUIControlDeprecated.swift:SliderHandleUIControlDeprecated
   - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7df4fe1b1d25
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b34c9a76c52d
 ---
 
 # Button
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 43%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -95,12 +95,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Dependency tree size | Dependencies | 59% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 79 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,7 +131,7 @@ quadrantChart
     SliderHandleUIControlDeprecated: [0.56, 0.54]
     CopyCodeButton: [0.42, 0.45]
     AddButton: [0.31, 0.44]
-    NzModalClose: [0.13, 0.90]
+    NzModalClose: [0.12, 0.90]
     ExternalOverlayTrigger: [0.08, 0.62]
 ```
 
@@ -157,36 +151,34 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
 | 0.22 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
 | 0.23 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
-| 0.23 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
-| 0.23 | 2 | [DialogClose](../radix-ui-primitives/radix-ui-react-dialog-dialogclose.md), [PopoverClose](../radix-ui-primitives/radix-ui-react-popover-popoverclose.md) |
+| 0.23 | 2 | [DialogClose](../radix-ui-primitives/radix-ui-react-dialog-dialogclose.md), [PopoverClose · @radix-ui/react-popover](../radix-ui-primitives/radix-ui-react-popover-popoverclose.md) |
 | 0.25 | 1 | [PasswordToggleFieldToggle](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldtoggle.md) |
 | 0.25 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
 | 0.25 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
-| 0.25 | 1 | [MicroAnimationContentUIView](../leboncoin-spark-ios/spark-microanimationcontentuiview.md) |
 | 0.25 | 1 | [Combobox.ClearButton](../leboncoin-spark-web/spark-ui-components-combobox-clearbutton.md) |
-| 0.26 | 1 | [MenuTrigger](../acme-design-system/fixture-feature-barrel-compound-menutrigger.md) |
+| 0.25 | 1 | [MicroAnimationContentUIView](../leboncoin-spark-ios/spark-microanimationcontentuiview.md) |
+| 0.26 | 1 | [MenuTrigger · @fixture/feature-barrel-compound](../acme-design-system/fixture-feature-barrel-compound-menutrigger.md) |
 | 0.26 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
-| 0.26 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
 | 0.26 | 1 | [Toggle](../radix-ui-primitives/radix-ui-react-toggle-toggle.md) |
-| 0.26 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
 | 0.26 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
 | 0.26 | 1 | [CarouselArrow](../tusen-ai-naive-ui/naive-ui-carouselarrow.md) |
 | 0.27 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
 | 0.27 | 1 | [Button · @fixture/feature-react-composition](../acme-design-system/fixture-feature-react-composition-button.md) |
-| 0.27 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
 | 0.27 | 1 | [CollapsibleTrigger](../radix-ui-primitives/radix-ui-react-collapsible-collapsibletrigger.md) |
-| 0.28 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
 | 0.28 | 2 | [MenubarTrigger](../huntabyte-bits-ui/bits-ui-menubartrigger.md), [SelectTrigger](../huntabyte-bits-ui/bits-ui-selecttrigger.md) |
 | 0.28 | 1 | [A](../huntabyte-bits-ui/docs-a.md) |
-| 0.28 | 1 | [SparkUICheckbox](../leboncoin-spark-ios/spark-sparkuicheckbox.md) |
+| 0.28 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
 | 0.29 | 1 | [MobileLink](../huntabyte-bits-ui/docs-mobilelink.md) |
 | 0.29 | 1 | [TooltipScrollContainerTest](../sveltejs-kit/tests-tooltipscrollcontainertest.md) |
-| 0.29 | 1 | [SparkUICard](../leboncoin-spark-ios/spark-sparkuicard.md) |
 | 0.29 | 1 | [TabItemViewDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabitemviewdeprecated.md) |
 | 0.29 | 1 | [CollapsibleReplacementTest](../sveltejs-kit/tests-collapsiblereplacementtest.md) |
 | 0.29 | 1 | [UpNavigationIcon](../leboncoin-spark-android/spark-upnavigationicon.md) |
 | 0.29 | 1 | [Button · antd](../ant-design-ant-design/antd-button.md) |
 | 0.29 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
+| 0.29 | 1 | [MenuTrigger · bits-ui](../huntabyte-bits-ui/bits-ui-menutrigger.md) |
+| 0.29 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
+| 0.29 | 2 | [AlertDialogAction](../huntabyte-bits-ui/bits-ui-alertdialogaction.md), [PopoverClose · bits-ui](../huntabyte-bits-ui/bits-ui-popoverclose.md) |
+| 0.29 | 2 | [DialogTrigger](../radix-ui-primitives/radix-ui-react-dialog-dialogtrigger.md), [PopoverTrigger](../radix-ui-primitives/radix-ui-react-popover-popovertrigger.md) |
 
 > [!NOTE]
 >
@@ -195,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/vue/src/components/Button.vue`
-- Read on 2026-12-02
-- Fingerprint `7df4fe1b1d25`
+- Read on 2026-12-04
+- Fingerprint `b34c9a76c52d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

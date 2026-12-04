@@ -47,9 +47,9 @@ similar:
   - radix-ui/primitives#packages/react/navigation-menu/src/navigation-menu.tsx:NavigationMenuIndicator
   - radix-ui/primitives#packages/react/navigation-menu/src/navigation-menu.tsx:NavigationMenuViewport
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5fd37b319a94
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 39a019e18580
 ---
 
 # ToastViewport
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 62%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,7 +99,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 12 runtime dependencies against a threshold of 3. |
 | Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: __scopeToast. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -117,12 +117,6 @@ radar-beta
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `packages/react/toast/src/toast.tsx:314` | `no-unused-expressions` | error | Expected expression to be used |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -160,7 +154,7 @@ quadrantChart
     NavigationMenuSub: [0.47, 0.65]
     NavigationMenuItem: [0.24, 0.65]
     SelectGroup: [0.15, 0.77]
-    NavigationMenuList: [0.13, 0.63]
+    NavigationMenuList: [0.14, 0.63]
     SelectContent: [0.08, 0.57]
 ```
 
@@ -188,8 +182,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [A11yRatingDisplay](../leboncoin-spark-web/spark-a11yratingdisplay.md) |
 | 0.30 | 1 | [PortalGroup](../tailwindlabs-headlessui/headlessui-react-portalgroup.md) |
 | 0.30 | 1 | [ToastProvider](radix-ui-react-toast-toastprovider.md) |
-| 0.30 | 1 | [ScrollAreaThumb](radix-ui-react-scroll-area-scrollareathumb.md) |
 | 0.30 | 1 | [A11yChip](../leboncoin-spark-web/spark-a11ychip.md) |
+| 0.30 | 1 | [ScrollAreaThumb](radix-ui-react-scroll-area-scrollareathumb.md) |
 | 0.30 | 1 | [A11yDivider](../leboncoin-spark-web/spark-a11ydivider.md) |
 | 0.31 | 1 | [Card](../tusen-ai-naive-ui/naive-ui-card.md) |
 | 0.31 | 1 | [SelectValue](radix-ui-react-select-selectvalue.md) |
@@ -216,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/toast/src/toast.tsx`
-- Read on 2026-12-02
-- Fingerprint `5fd37b319a94`
+- Read on 2026-12-04
+- Fingerprint `39a019e18580`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

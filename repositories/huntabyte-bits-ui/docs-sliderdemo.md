@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/InputOTP/Sources/Core/View/Internal/InputOTPSlot.swift:InputOTPSlot
   - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo.svelte:MeterDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cbffad2d656e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ad750b257f20
 ---
 
 # SliderDemo
@@ -124,7 +124,7 @@ div
 | :--- | :--- | ---: |
 | Slider.Range | `bits-ui` | _not audited_ |
 | Slider.Root | `bits-ui` | _not audited_ |
-| [Slider.Thumb](../leboncoin-spark-web/spark-ui-components-slider-thumb.md) | `bits-ui` | 76.5 |
+| [Slider.Thumb](../leboncoin-spark-web/spark-ui-components-slider-thumb.md) | `bits-ui` | 77.2 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -145,13 +145,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SliderDemo +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     SwitchOff +1 tied: [0.82, 0.51]
-    InputOTPSlot: [0.79, 0.67]
+    InputOTPSlot: [0.79, 0.66]
     MeterDemo: [0.63, 0.47]
     ProgressDemo: [0.40, 0.46]
     CustomPortalContainer: [0.32, 0.40]
     ContentView: [0.09, 0.90]
-    SwitchDemo: [0.08, 0.47]
     DataAttrsValueContent +1 tied: [0.08, 0.56]
+    SwitchDemo: [0.08, 0.47]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,11 +169,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.11 | 1 | [ProgressDemo](docs-progressdemo.md) |
 | 0.11 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.14 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
-| 0.14 | 1 | [SwitchDemo](docs-switchdemo.md) |
 | 0.14 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
+| 0.14 | 1 | [SwitchDemo](docs-switchdemo.md) |
 | 0.14 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
-| 0.14 | 1 | [CalendarDemoPresets](docs-calendardemopresets.md) |
 | 0.14 | 1 | [SparkUIDivider](../leboncoin-spark-ios/spark-sparkuidivider.md) |
+| 0.14 | 1 | [CalendarDemoPresets](docs-calendardemopresets.md) |
 | 0.14 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.14 | 1 | [ToggleDemo](docs-toggledemo.md) |
 | 0.14 | 1 | [EnergyRatingExample](../leboncoin-spark-android/spark-catalog-energyratingexample.md) |
@@ -203,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/slider-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `cbffad2d656e`
+- Read on 2026-12-04
+- Fingerprint `ad750b257f20`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

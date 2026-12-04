@@ -47,9 +47,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/pagination/pagination-simple.component.ts:NzPaginationSimple
   - mui/base-ui#toggle-group/ToggleGroup.mjs:ToggleGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "641590257169"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 033f06430f8e
 ---
 
 # NzSelectSearch
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 37%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -99,7 +99,7 @@ radar-beta
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzId, disabled, mirrorSync, showInput, focusTrigger, value, autofocus, onValueChange, onIsComposingChange. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.9 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,14 +145,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzSelectSearch: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputField: [0.82, 0.12]
-    RangeSlider: [0.45, 0.90]
-    NzSelectItem: [0.44, 0.49]
-    NzPaginationSimple: [0.39, 0.57]
+    InputField: [0.82, 0.13]
+    RangeSlider: [0.46, 0.90]
+    NzSelectItem: [0.45, 0.49]
+    NzPaginationSimple: [0.40, 0.57]
     ToggleGroup: [0.30, 0.37]
-    CustomStepper: [0.27, 0.58]
+    CustomStepper: [0.27, 0.54]
     TabsRoot: [0.24, 0.42]
-    MenuRadioGroupPlain: [0.08, 0.47]
+    Nudger: [0.08, 0.85]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,25 +163,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.38 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
+| 0.37 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
 | 0.39 | 1 | [RangeSlider](../leboncoin-spark-android/spark-rangeslider.md) |
 | 0.39 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.40 | 1 | [NzPaginationSimple](ng-zorro-antd-nzpaginationsimple.md) |
 | 0.40 | 1 | [ToggleGroup](../mui-base-ui/base-ui-react-togglegroup.md) |
 | 0.40 | 1 | [CustomStepper](../leboncoin-spark-android/spark-catalog-customstepper.md) |
-| 0.41 | 1 | [TabsRoot](../mui-base-ui/base-ui-react-tabsroot.md) |
-| 0.41 | 1 | [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) |
+| 0.40 | 1 | [TabsRoot](../mui-base-ui/base-ui-react-tabsroot.md) |
 | 0.41 | 1 | [Nudger](../leboncoin-spark-android/spark-nudger.md) |
-| 0.41 | 1 | [Transfer.Search](../ant-design-ant-design/antd-transfer-search.md) |
+| 0.41 | 1 | [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) |
 | 0.41 | 1 | [NgAntdColorBlock](ng-zorro-antd-ngantdcolorblock.md) |
+| 0.41 | 1 | [Transfer.Search](../ant-design-ant-design/antd-transfer-search.md) |
 | 0.42 | 1 | [Checkbox](../react-component-checkbox/rc-component-checkbox-checkbox.md) |
 | 0.42 | 1 | [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) |
+| 0.42 | 1 | [Slider](ng-zorro-antd-slider.md) |
 | 0.42 | 1 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) |
 | 0.42 | 1 | [NavigationMenuRoot](../mui-base-ui/base-ui-react-navigationmenuroot.md) |
-| 0.42 | 1 | [Slider](ng-zorro-antd-slider.md) |
+| 0.42 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.42 | 1 | [OTPFieldRoot](../mui-base-ui/base-ui-react-otpfieldroot.md) |
 | 0.42 | 2 | [ColorAlphaInput](../ant-design-ant-design/antd-coloralphainput.md), [ColorHexInput](../ant-design-ant-design/antd-colorhexinput.md) |
-| 0.42 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.42 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.42 | 1 | [AccordionItem](../mui-base-ui/base-ui-react-accordionitem.md) |
 | 0.42 | 1 | [NzCountdown](ng-zorro-antd-nzcountdown.md) |
@@ -197,23 +191,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) |
 | 0.43 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
 | 0.43 | 1 | [NzTableSelection](ng-zorro-antd-nztableselection.md) |
-| 0.43 | 1 | [NzCronExpressionInput](ng-zorro-antd-nzcronexpressioninput.md) |
 | 0.43 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
+| 0.43 | 1 | [NzCronExpressionInput](ng-zorro-antd-nzcronexpressioninput.md) |
 | 0.43 | 1 | [SliderRoot](../mui-base-ui/base-ui-react-sliderroot.md) |
 | 0.43 | 1 | [NzTreeNodeCheckbox](ng-zorro-antd-nztreenodecheckbox.md) |
-| 0.43 | 1 | [NzSelectClear](ng-zorro-antd-nzselectclear.md) |
 | 0.43 | 1 | [NzInputOtp](ng-zorro-antd-nzinputotp.md) |
+| 0.43 | 1 | [NzSelectClear](ng-zorro-antd-nzselectclear.md) |
 | 0.43 | 1 | [RadioRoot](../mui-base-ui/base-ui-react-radioroot.md) |
-| 0.43 | 4 | [IconToggleButtonContrast](../leboncoin-spark-android/spark-icontogglebuttoncontrast.md), [IconToggleButtonFilled](../leboncoin-spark-android/spark-icontogglebuttonfilled.md), [IconToggleButtonGhost](../leboncoin-spark-android/spark-icontogglebuttonghost.md), [IconToggleButtonOutlined](../leboncoin-spark-android/spark-icontogglebuttonoutlined.md) |
+| 0.43 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
+| 0.43 | 3 | [IconToggleButtonContrast](../leboncoin-spark-android/spark-icontogglebuttoncontrast.md), [IconToggleButtonFilled](../leboncoin-spark-android/spark-icontogglebuttonfilled.md), [IconToggleButtonGhost](../leboncoin-spark-android/spark-icontogglebuttonghost.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `components/select/select-search.component.ts`
-- Read on 2026-12-02
-- Fingerprint `641590257169`
+- Read on 2026-12-04
+- Fingerprint `033f06430f8e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,11 +40,11 @@ similar:
   - react-component/dialog#es/Dialog/Content/index.js:Content
   - react-component/tabs#es/Tabs.js:Tabs
   - react-component/listy#es/VirtualList/index.js:VirtualListWithRef
-  - mui/base-ui#meter/root/MeterRoot.mjs:MeterRoot
+  - react-component/tooltip#es/Tooltip.js:Tooltip
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6d3165145138
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ffb22f386dc4
 ---
 
 # Popup
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 52%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 81% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 18%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -124,9 +124,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -169,8 +167,8 @@ quadrantChart
     Content: [0.37, 0.42]
     Tabs: [0.18, 0.75]
     VirtualListWithRef: [0.10, 0.39]
-    MeterRoot +1 tied: [0.09, 0.90]
     Tooltip: [0.09, 0.85]
+    MeterRoot +1 tied: [0.09, 0.90]
     Toggle: [0.09, 0.66]
     FixedHolder: [0.08, 0.55]
 ```
@@ -187,8 +185,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [Content](../react-component-dialog/rc-component-dialog-content.md) |
 | 0.47 | 1 | [Tabs](../react-component-tabs/rc-component-tabs-tabs.md) |
 | 0.48 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
-| 0.48 | 2 | [MeterRoot](../mui-base-ui/base-ui-react-meterroot.md), [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) |
 | 0.48 | 1 | [Tooltip](../react-component-tooltip/rc-component-tooltip-tooltip.md) |
+| 0.48 | 2 | [MeterRoot](../mui-base-ui/base-ui-react-meterroot.md), [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) |
 | 0.48 | 1 | [Toggle](../mui-base-ui/base-ui-react-toggle.md) |
 | 0.48 | 1 | [FixedHolder](../react-component-table/rc-component-table-fixedholder.md) |
 | 0.48 | 1 | [BaseInput](../react-component-input/rc-component-input-baseinput.md) |
@@ -205,8 +203,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.50 | 1 | [PopoverPositioner](../mui-base-ui/base-ui-react-popoverpositioner.md) |
 | 0.50 | 1 | [Splitter](../ant-design-ant-design/antd-splitter.md) |
 | 0.50 | 1 | [ComboboxProvider](../leboncoin-spark-web/spark-ui-components-comboboxprovider.md) |
-| 0.50 | 1 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) |
 | 0.50 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
+| 0.50 | 1 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) |
 | 0.50 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
 | 0.50 | 1 | [DropdownProvider](../leboncoin-spark-web/spark-ui-components-dropdownprovider.md) |
 | 0.50 | 1 | [Welcome](../ant-design-x/ant-design-x-welcome.md) |
@@ -228,7 +226,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/Popup/index.js`
-- Read on 2026-12-02
-- Fingerprint `6d3165145138`
+- Read on 2026-12-04
+- Fingerprint `ffb22f386dc4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

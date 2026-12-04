@@ -44,9 +44,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-built-in-transition.tsx:Home
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-controlled-trigger-id.svelte:TooltipDemoControlledTriggerId
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ea02aa517db9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 91d80e168cd7
 ---
 
 # PopoverDemoOverlay
@@ -153,11 +153,11 @@ Popover.Root
 | :--- | :--- | ---: |
 | [ImageSquare](../haruaki07-phosphor-svelte/i/phosphor-svelte-imagesquare.md) | `phosphor-svelte/lib/ImageSquare` | 57.5 |
 | [LinkSimpleHorizontalBreak](../haruaki07-phosphor-svelte/l/phosphor-svelte-linksimplehorizontalbreak.md) | `phosphor-svelte/lib/LinkSimpleHorizontalBreak` | 57.5 |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.0 |
 | Popover.Overlay | `bits-ui` | _not audited_ |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 72.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 76.6 |
 | Separator.Root | `bits-ui` | _not audited_ |
 | Toggle.Root | `bits-ui` | _not audited_ |
 
@@ -203,8 +203,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [PopoverDemoHover](docs-popoverdemohover.md) |
 | 0.29 | 1 | [TooltipDemoTether](docs-tooltipdemotether.md) |
 | 0.30 | 1 | [DropdownWithinDialog](../leboncoin-spark-web/spark-dropdownwithindialog.md) |
-| 0.30 | 1 | [DocsPager](docs-docspager.md) |
 | 0.30 | 1 | [TabsDemo](docs-tabsdemo.md) |
+| 0.30 | 1 | [DocsPager](docs-docspager.md) |
 | 0.30 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
 | 0.30 | 1 | [SeparatorDemo](docs-separatordemo.md) |
 | 0.31 | 1 | [AccordionDemoCheckoutSteps](docs-accordiondemocheckoutsteps.md) |
@@ -221,8 +221,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [A11yAccordion](../leboncoin-spark-web/spark-a11yaccordion.md) |
 | 0.32 | 1 | [PropsTypeContentMobile](docs-propstypecontentmobile.md) |
 | 0.32 | 1 | [A11yCollapsible](../leboncoin-spark-web/spark-a11ycollapsible.md) |
-| 0.33 | 1 | [ContextMenuDemo](docs-contextmenudemo.md) |
-| 0.33 | 1 | [DropdownMenuDemo](docs-dropdownmenudemo.md) |
+| 0.32 | 1 | [ContextMenuDemo](docs-contextmenudemo.md) |
+| 0.32 | 1 | [DropdownMenuDemo](docs-dropdownmenudemo.md) |
 | 0.33 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) |
 | 0.33 | 1 | [ComboboxWithinDialog](../leboncoin-spark-web/spark-comboboxwithindialog.md) |
 | 0.33 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-page-page.md) |
@@ -235,7 +235,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/popover-demo-overlay.svelte`
-- Read on 2026-12-02
-- Fingerprint `ea02aa517db9`
+- Read on 2026-12-04
+- Fingerprint `91d80e168cd7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

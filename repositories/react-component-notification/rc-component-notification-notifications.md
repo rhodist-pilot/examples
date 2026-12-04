@@ -42,9 +42,9 @@ similar:
   - react-component/table#es/FixedHolder/index.js:FixedHolder
   - react-component/collapse#es/PanelContent.js:PanelContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ad91eedbb698
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c9c4e29f6da2
 ---
 
 # Notifications
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 94% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 48%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -124,9 +124,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -154,10 +152,10 @@ quadrantChart
     y-axis Low quality --> High quality
     Notifications: [0.93, 0.50] radius: 8, color: #1a7f37
     ForwardBubbleList: [0.82, 0.51]
-    FloatingPortalLite: [0.52, 0.56]
+    FloatingPortalLite: [0.51, 0.56]
     InternalPanel: [0.48, 0.90]
-    FixedHolder: [0.48, 0.48]
-    PanelContent: [0.45, 0.42]
+    FixedHolder: [0.47, 0.48]
+    PanelContent: [0.44, 0.42]
     PtgCircle: [0.42, 0.54]
     GroupHeaderWithRef: [0.14, 0.50]
     RawListWithRef: [0.08, 0.53]
@@ -189,8 +187,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
 | 0.32 | 1 | [Filler](../react-component-virtual-list/rc-component-virtual-list-filler.md) |
 | 0.33 | 1 | [Mermaid](../ant-design-x/ant-design-x-mermaid.md) |
-| 0.33 | 1 | [FloatingPortal](../mui-base-ui/base-ui-react-floatingportal.md) |
 | 0.33 | 1 | [Content · @rc-component/notification](rc-component-notification-content.md) |
+| 0.33 | 1 | [FloatingPortal](../mui-base-ui/base-ui-react-floatingportal.md) |
 | 0.33 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.33 | 1 | [ThoughtChain](../ant-design-x/ant-design-x-thoughtchain.md) |
 | 0.33 | 1 | [Think](../ant-design-x/ant-design-x-think.md) |
@@ -216,7 +214,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/Notifications.js`
-- Read on 2026-12-02
-- Fingerprint `ad91eedbb698`
+- Read on 2026-12-04
+- Fingerprint `c9c4e29f6da2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

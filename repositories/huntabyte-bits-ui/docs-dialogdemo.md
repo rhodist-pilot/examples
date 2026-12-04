@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/data-attrs/data-attrs-value-content-mobile.svelte:DataAttrsValueContentMobile
   - huntabyte/bits-ui#docs/src/lib/components/demos/popover-demo-hover.svelte:PopoverDemoHover
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1f6b50d1c230
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b3717bb0f3d8
 ---
 
 # DialogDemo
@@ -95,7 +95,7 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -143,14 +143,14 @@ Dialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Dialog.Close](../leboncoin-spark-web/spark-ui-components-dialog-close.md) | `bits-ui` | 80.3 |
-| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 81.6 |
-| [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md) | `bits-ui` | 72.5 |
-| [Dialog.Overlay](../leboncoin-spark-web/spark-ui-components-dialog-overlay.md) | `bits-ui` | 73.9 |
-| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 66.8 |
+| [Dialog.Close](../leboncoin-spark-web/spark-ui-components-dialog-close.md) | `bits-ui` | 81.1 |
+| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 82.3 |
+| [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md) | `bits-ui` | 73.3 |
+| [Dialog.Overlay](../leboncoin-spark-web/spark-ui-components-dialog-overlay.md) | `bits-ui` | 74.6 |
+| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 67.6 |
 | Dialog.Root | `bits-ui` | _not audited_ |
-| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `bits-ui` | 73.9 |
-| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `bits-ui` | 80.3 |
+| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `bits-ui` | 74.6 |
+| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `bits-ui` | 81.1 |
 | Label.Root | `bits-ui` | _not audited_ |
 | [LockKeyOpen](../haruaki07-phosphor-svelte/l/phosphor-svelte-lockkeyopen.md) | `phosphor-svelte/lib/LockKeyOpen` | 57.5 |
 | Separator.Root | `bits-ui` | _not audited_ |
@@ -167,11 +167,11 @@ quadrantChart
     y-axis Low quality --> High quality
     DialogDemo: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogDemoNested: [0.82, 0.46]
-    DialogTooltipTest: [0.69, 0.90]
+    DialogTooltipTest: [0.70, 0.90]
     TooltipDemoTether: [0.69, 0.49]
     DataAttrsValueContentMobile: [0.67, 0.54]
     PopoverDemoHover: [0.49, 0.62]
-    CssVarsDetailsMobile: [0.20, 0.70]
+    CssVarsDetailsMobile: [0.21, 0.70]
     AvatarDemoLinkPreview +1 tied: [0.08, 0.46]
     ToolbarDemo: [0.08, 0.46]
 ```
@@ -206,8 +206,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [PropsTable](docs-propstable.md) |
 | 0.23 | 1 | [MenubarMenuTest](../sveltejs-kit/tests-menubarmenutest.md) |
 | 0.23 | 1 | [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) |
-| 0.23 | 2 | [ComboboxDemo](docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](docs-comboboxdemoautoscrolldelay.md) |
 | 0.23 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
+| 0.23 | 2 | [ComboboxDemo](docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](docs-comboboxdemoautoscrolldelay.md) |
 | 0.23 | 1 | [TooltipDemoSkipDelay](docs-tooltipdemoskipdelay.md) |
 | 0.23 | 1 | [CollapsibleHiddenUntilFoundDemo](docs-collapsiblehiddenuntilfounddemo.md) |
 | 0.23 | 1 | [ThemeEditor](../ant-design-antd-token-previewer/antd-token-previewer-themeeditor.md) |
@@ -226,7 +226,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/dialog-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `1f6b50d1c230`
+- Read on 2026-12-04
+- Fingerprint `b3717bb0f3d8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

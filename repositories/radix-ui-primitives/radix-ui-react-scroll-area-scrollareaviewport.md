@@ -46,9 +46,9 @@ similar:
   - radix-ui/primitives#packages/react/select/src/select.tsx:SelectLabel
   - radix-ui/primitives#packages/react/select/src/select.tsx:SelectSeparator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6b5a8b2119c1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6f331c08b539
 ---
 
 # ScrollAreaViewport
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 73% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -124,12 +124,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | :--- | :--- |
 | `packages/react/scroll-area/src/scroll-area.tsx:338` | `no-unused-expressions` | error | Expected expression to be used |
 | `packages/react/scroll-area/src/scroll-area.tsx:340` | `no-unused-expressions` | error | Expected expression to be used |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -195,14 +189,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [PopoverViewDeprecated](../leboncoin-spark-ios/sparkcomponentpopover-popoverviewdeprecated.md) |
 | 0.22 | 2 | [SparkSegmentedControlItemAccessibilityRenderer](../leboncoin-spark-ios/sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemaccessibilityrenderer.md), [SparkTabItemAccessibilityRenderer](../leboncoin-spark-ios/sparkcomponenttab-sparktabitemaccessibilityrenderer.md) |
 | 0.22 | 1 | [ScrollAreaCorner](radix-ui-react-scroll-area-scrollareacorner.md) |
+| 0.22 | 1 | [AspectRatio](radix-ui-react-aspect-ratio-aspectratio.md) |
 | 0.23 | 1 | [NavigationMenuSub](radix-ui-react-navigation-menu-navigationmenusub.md) |
-| 0.23 | 1 | [AspectRatio](radix-ui-react-aspect-ratio-aspectratio.md) |
 | 0.23 | 1 | [TextFieldViewInternal](../leboncoin-spark-ios/sparkcomponenttextinput-textfieldviewinternal.md) |
 | 0.23 | 1 | [ContextMenuTrigger](radix-ui-react-context-menu-contextmenutrigger.md) |
 | 0.23 | 1 | [TabsContent](radix-ui-react-tabs-tabscontent.md) |
 | 0.23 | 1 | [SelectContent](radix-ui-react-select-selectcontent.md) |
-| 0.23 | 1 | [ScrollArea](radix-ui-react-scroll-area-scrollarea.md) |
 | 0.23 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
+| 0.23 | 1 | [ScrollArea](radix-ui-react-scroll-area-scrollarea.md) |
 | 0.23 | 1 | [SelectArrow](radix-ui-react-select-selectarrow.md) |
 | 0.24 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 | 0.24 | 1 | [ScrollAreaContent](radix-ui-react-scroll-area-scrollareacontent.md) |
@@ -221,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/scroll-area/src/scroll-area.tsx`
-- Read on 2026-12-02
-- Fingerprint `6b5a8b2119c1`
+- Read on 2026-12-04
+- Fingerprint `6f331c08b539`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

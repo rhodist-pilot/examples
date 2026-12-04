@@ -47,9 +47,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo.svelte:AccordionDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/combobox-demo.svelte:ComboboxDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 476be11cf170
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e652c95dc0aa
 ---
 
 # CssVarsTable
@@ -143,10 +143,10 @@ Table.Root                        when cssVars.length is true
 | :--- | :--- | ---: |
 | Code | `#lib/components/markdown/code.svelte` | _not audited_ |
 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) | `./css-vars-details-mobile.svelte` | 64.3 |
-| [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) | `#lib/components/ui/table/index.js` | 73.2 |
-| [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) | `#lib/components/ui/table/index.js` | 73.0 |
+| [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) | `#lib/components/ui/table/index.js` | 73.9 |
+| [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) | `#lib/components/ui/table/index.js` | 73.8 |
 | Table.Head | `#lib/components/ui/table/index.js` | _not audited_ |
-| [Table.Header](../leboncoin-spark-web/spark-ui-components-table-header.md) | `#lib/components/ui/table/index.js` | 76.0 |
+| [Table.Header](../leboncoin-spark-web/spark-ui-components-table-header.md) | `#lib/components/ui/table/index.js` | 76.8 |
 | Table.Root | `#lib/components/ui/table/index.js` | _not audited_ |
 | Table.Row | `#lib/components/ui/table/index.js` | _not audited_ |
 
@@ -192,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [AccordionSingleForceMountTest](../sveltejs-kit/tests-accordionsingleforcemounttest.md) |
 | 0.21 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.21 | 1 | [TooltipDemoSkipDelay](docs-tooltipdemoskipdelay.md) |
-| 0.21 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
+| 0.22 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
 | 0.22 | 1 | [DialogDemoNested](docs-dialogdemonested.md) |
 | 0.22 | 1 | [SliderInAccordionTest](../sveltejs-kit/tests-sliderinaccordiontest.md) |
 | 0.22 | 1 | [MenubarDemo](docs-menubardemo.md) |
@@ -210,10 +210,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [MenubarMenuTest](../sveltejs-kit/tests-menubarmenutest.md) |
 | 0.23 | 1 | [DialogBodyPointerTest](../sveltejs-kit/tests-dialogbodypointertest.md) |
 | 0.23 | 1 | [SelectViewportTest](../sveltejs-kit/tests-selectviewporttest.md) |
-| 0.23 | 1 | [AccordionNestedTest](../sveltejs-kit/tests-accordionnestedtest.md) |
 | 0.23 | 1 | [ComboboxDemoTransition](docs-comboboxdemotransition.md) |
+| 0.23 | 1 | [AccordionNestedTest](../sveltejs-kit/tests-accordionnestedtest.md) |
 | 0.23 | 1 | [DropdownMenuShadowTest](../sveltejs-kit/tests-dropdownmenushadowtest.md) |
-| 0.23 | 1 | [AccordionMountAnimationTest](../sveltejs-kit/tests-accordionmountanimationtest.md) |
+| 0.23 | 1 | [DateFieldDemo](docs-datefielddemo.md) |
 
 > [!NOTE]
 >
@@ -222,7 +222,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/api-ref/css-vars/css-vars-table.svelte`
-- Read on 2026-12-02
-- Fingerprint `476be11cf170`
+- Read on 2026-12-04
+- Fingerprint `e652c95dc0aa`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

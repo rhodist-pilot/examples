@@ -35,15 +35,15 @@ failing:
   - usage-examples
   - usage-guidance
 similar:
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/Switch.kt:SwitchCardPreviewContent
   - huntabyte/bits-ui#docs/src/lib/components/code-renders/app-css.svelte:AppCss
   - sveltejs/svelte#src/compiler/phases/3-transform/client/visitors/Fragment.js:Fragment
   - sveltejs/kit#tests/src/tests/utilities/is-using-keyboard/is-using-keyboard-test.svelte:IsUsingKeyboardTest
   - sveltejs/svelte#src/compiler/legacy.js:Legacy
+  - react-component/util#es/PortalWrapper.js:PortalWrapper
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: af393b599b3f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8224e92fb463
 ---
 
 # DefaultRenderEmpty
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 2 · 1 could not be checked | 50% |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,14 +125,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DefaultRenderEmpty: [0.93, 0.50] radius: 8, color: #1a7f37
-    SwitchCardPreviewContent: [0.82, 0.63]
-    AppCss +8 tied: [0.73, 0.22]
-    ColorSample +2 tied: [0.71, 0.26]
-    DraggableCore: [0.59, 0.10]
-    ScrollLock: [0.41, 0.33]
-    BadgeIntentPreview: [0.40, 0.64]
-    MockList +3 tied: [0.26, 0.45]
-    FileUploadPreviewPDFViewer +2 tied: [0.08, 0.51]
+    AppCss +8 tied: [0.82, 0.22]
+    ColorSample +2 tied: [0.80, 0.24]
+    SwitchCardPreviewContent: [0.77, 0.60]
+    DraggableCore: [0.67, 0.10]
+    ScrollLock: [0.45, 0.33]
+    BadgeIntentPreview: [0.44, 0.60]
+    MockList +3 tied: [0.29, 0.45]
+    FileUploadPreviewPDFViewer +2 tied: [0.08, 0.48]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -144,9 +143,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.03 | 1 | [SwitchCardPreviewContent](../leboncoin-spark-android/spark-switchcardpreviewcontent.md) |
 | 0.04 | 9 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 3 more |
 | 0.04 | 3 | [ColorSample](../leboncoin-spark-android/spark-catalog-colorsample.md), [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md), [Src](../sveltejs-language-tools/svelte-check-src.md) |
+| 0.04 | 1 | [SwitchCardPreviewContent](../leboncoin-spark-android/spark-switchcardpreviewcontent.md) |
 | 0.05 | 1 | [DraggableCore](../react-grid-layout-react-draggable/react-draggable-draggablecore.md) |
 | 0.07 | 1 | [ScrollLock](../huntabyte-bits-ui/bits-ui-scrolllock.md) |
 | 0.07 | 1 | [BadgeIntentPreview](../leboncoin-spark-android/spark-badgeintentpreview.md) |
@@ -171,7 +170,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/config-provider/defaultRenderEmpty.tsx`
-- Read on 2026-12-02
-- Fingerprint `af393b599b3f`
+- Read on 2026-12-04
+- Fingerprint `8224e92fb463`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

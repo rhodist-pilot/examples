@@ -47,11 +47,11 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/dialog/dialog.ts:WaDialog
   - shoelace-style/webawesome#packages/webawesome/src/components/toast-item/toast-item.ts:WaToastItem
   - shoelace-style/webawesome#packages/webawesome/src/components/drawer/drawer.ts:WaDrawer
-  - shoelace-style/webawesome#packages/webawesome/src/components/zoomable-frame/zoomable-frame.ts:WaZoomableFrame
+  - shoelace-style/webawesome#packages/webawesome/src/components/details/details.ts:WaDetails
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 875d1fa689ed
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c700c1fab136
 ---
 
 # WaLightbox
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 50%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 25%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -122,12 +122,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 214558 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 42273 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -193,8 +187,8 @@ quadrantChart
     WaDialog: [0.78, 0.66]
     WaToastItem: [0.55, 0.64]
     WaDrawer: [0.48, 0.66]
+    WaDetails: [0.33, 0.90]
     WaZoomableFrame: [0.33, 0.75]
-    WaDetails: [0.32, 0.90]
     WaCopyButton: [0.18, 0.48]
     WaPage: [0.08, 0.30]
 ```
@@ -211,14 +205,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [WaDialog](awesome-me-webawesome-wadialog.md) |
 | 0.49 | 1 | [WaToastItem](awesome-me-webawesome-watoastitem.md) |
 | 0.49 | 1 | [WaDrawer](awesome-me-webawesome-wadrawer.md) |
-| 0.51 | 1 | [WaZoomableFrame](awesome-me-webawesome-wazoomableframe.md) |
 | 0.51 | 1 | [WaDetails](awesome-me-webawesome-wadetails.md) |
+| 0.51 | 1 | [WaZoomableFrame](awesome-me-webawesome-wazoomableframe.md) |
 | 0.53 | 1 | [WaCopyButton](awesome-me-webawesome-wacopybutton.md) |
 | 0.54 | 1 | [WaPage](awesome-me-webawesome-wapage.md) |
 | 0.55 | 1 | [WaTabGroup](awesome-me-webawesome-watabgroup.md) |
 | 0.55 | 1 | [Dialog](../tailwindlabs-headlessui/playground-vue-dialog.md) |
-| 0.55 | 1 | [WaPopover](awesome-me-webawesome-wapopover.md) |
 | 0.55 | 1 | [WaOption](awesome-me-webawesome-waoption.md) |
+| 0.55 | 1 | [WaPopover](awesome-me-webawesome-wapopover.md) |
 | 0.55 | 1 | [NzCollapsePanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapsepanel.md) |
 | 0.56 | 1 | [WaComparison](awesome-me-webawesome-wacomparison.md) |
 | 0.56 | 1 | [NzInputWrapper](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzinputwrapper.md) |
@@ -242,16 +236,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.59 | 1 | [NzModalConfirmContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalconfirmcontainer.md) |
 | 0.59 | 1 | [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) |
 | 0.59 | 1 | [WaRating](awesome-me-webawesome-warating.md) |
-| 0.59 | 1 | [MenuWithTransitionAndPopper](../tailwindlabs-headlessui/playground-vue-menuwithtransitionandpopper.md) |
 | 0.59 | 1 | [NzInputNumber](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzinputnumber.md) |
+| 0.59 | 1 | [MenuWithTransitionAndPopper](../tailwindlabs-headlessui/playground-vue-menuwithtransitionandpopper.md) |
+| 0.59 | 1 | [NzTableFilter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztablefilter.md) |
 | 0.59 | 1 | [NzCodeBox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcodebox.md) |
 | 0.59 | 1 | [WaSplitPanel](awesome-me-webawesome-wasplitpanel.md) |
-| 0.59 | 1 | [NzTableFilter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztablefilter.md) |
 
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/lightbox/lightbox.ts`
-- Read on 2026-12-02
-- Fingerprint `875d1fa689ed`
+- Read on 2026-12-04
+- Fingerprint `c700c1fab136`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

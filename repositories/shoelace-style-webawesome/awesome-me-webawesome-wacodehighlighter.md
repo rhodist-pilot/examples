@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/tree/tree-node-checkbox.component.ts:NzTreeNodeBuiltinCheckbox
   - NG-ZORRO/ng-zorro-antd#components/table/src/addon/filter-trigger.component.ts:NzFilterTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b9121764fb5f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8f492f0aba6a
 ---
 
 # WaCodeHighlighter
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -114,12 +114,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 41670 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 40% | The component delivers 150.5 KB of code from outside its repository, most of it from microlighter, @floating-ui/core, @floating-ui/dom. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 1 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -147,13 +141,13 @@ quadrantChart
     y-axis Low quality --> High quality
     WaCodeHighlighter: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTreeNodeCheckbox: [0.82, 0.51]
-    NavBottom: [0.37, 0.34]
+    NavBottom: [0.38, 0.34]
     NzTreeNodeOption: [0.34, 0.54]
     NzTreeNodeBuiltinCheckbox: [0.33, 0.36]
     NzFilterTrigger: [0.13, 0.29]
-    RovingFocusGroupItem: [0.09, 0.10]
+    RovingFocusGroupItem: [0.10, 0.10]
     NavigationMenuTrigger: [0.09, 0.36]
-    Tab: [0.08, 0.28]
+    Tab: [0.08, 0.33]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -185,8 +179,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [Body](../tusen-ai-naive-ui/naive-ui-body.md) |
 | 0.42 | 1 | [AccordionContent](../radix-ui-primitives/radix-ui-react-accordion-accordioncontent.md) |
 | 0.43 | 1 | [WaScroller](awesome-me-webawesome-wascroller.md) |
-| 0.43 | 1 | [A11ySwitch](../leboncoin-spark-web/spark-a11yswitch.md) |
 | 0.43 | 1 | [NzBreadCrumbItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbitem.md) |
+| 0.43 | 1 | [A11ySwitch](../leboncoin-spark-web/spark-a11yswitch.md) |
 | 0.43 | 1 | [A11yProgress](../leboncoin-spark-web/spark-a11yprogress.md) |
 | 0.43 | 1 | [A11yStepper](../leboncoin-spark-web/spark-a11ystepper.md) |
 | 0.43 | 1 | [A11yTextLink](../leboncoin-spark-web/spark-a11ytextlink.md) |
@@ -194,15 +188,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [PageHeader](../huntabyte-bits-ui/docs-pageheader.md) |
 | 0.43 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.43 | 1 | [Marquee](../tusen-ai-naive-ui/naive-ui-marquee.md) |
-| 0.43 | 1 | [Loading](../tusen-ai-naive-ui/naive-ui-loading.md) |
 | 0.43 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
+| 0.43 | 1 | [Loading](../tusen-ai-naive-ui/naive-ui-loading.md) |
 | 0.43 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.43 | 2 | [SandpackCodeViewer · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackcodeviewer.md), [SandpackCodeViewer · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackcodeviewer.md) |
-| 0.43 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
 | 0.43 | 1 | [A11yKbd](../leboncoin-spark-web/spark-a11ykbd.md) |
+| 0.43 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
 | 0.43 | 1 | [NzCheckboxGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcheckboxgroup.md) |
 | 0.43 | 1 | [CascaderOption](../tusen-ai-naive-ui/naive-ui-cascaderoption.md) |
-| 0.43 | 1 | [CollapseTransition](../tusen-ai-naive-ui/naive-ui-collapsetransition.md) |
+| 0.43 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 
 > [!NOTE]
 >
@@ -211,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/code-highlighter/code-highlighter.ts`
-- Read on 2026-12-02
-- Fingerprint `b9121764fb5f`
+- Read on 2026-12-04
+- Fingerprint `8f492f0aba6a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

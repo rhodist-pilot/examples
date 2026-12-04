@@ -40,13 +40,13 @@ failing:
 similar:
   - sveltejs/kit#tests/src/tests/popover/popover-hide-when-detached-test.svelte:PopoverHideWhenDetachedTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-custom-anchor.svelte:TooltipDemoCustomAnchor
-  - react-component/listy#es/GroupHeader.js:GroupHeaderWithRef
   - sveltejs/kit#tests/src/tests/utilities/bits-config/bits-config-dir-inherit-test.svelte:BitsConfigDirInheritTest
-  - huntabyte/bits-ui#docs/src/lib/components/demos/toggle-demo.svelte:ToggleDemo
+  - react-component/listy#es/GroupHeader.js:GroupHeaderWithRef
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/TabGroupDefaults.kt:Indicator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 053cbe2dde5d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5cbba8acda5c
 ---
 
 # TourPanel
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 82% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 25%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -110,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -145,12 +144,12 @@ quadrantChart
     y-axis Low quality --> High quality
     TourPanel: [0.93, 0.50] radius: 8, color: #1a7f37
     PopoverHideWhenDetachedTest: [0.82, 0.63]
-    TooltipDemoCustomAnchor: [0.24, 0.10]
-    GroupHeaderWithRef: [0.18, 0.18]
+    TooltipDemoCustomAnchor: [0.25, 0.10]
     BitsConfigDirInheritTest: [0.18, 0.44]
+    GroupHeaderWithRef: [0.18, 0.18]
+    Indicator · spark +1 tied: [0.11, 0.72]
     ToggleDemo: [0.11, 0.10]
-    TailwindIndicator: [0.10, 0.12]
-    Indicator · spark +1 tied: [0.10, 0.74]
+    TailwindIndicator: [0.11, 0.12]
     Content: [0.08, 0.32]
 ```
 
@@ -164,23 +163,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.21 | 1 | [PopoverHideWhenDetachedTest](../sveltejs-kit/tests-popoverhidewhendetachedtest.md) |
 | 0.24 | 1 | [TooltipDemoCustomAnchor](../huntabyte-bits-ui/docs-tooltipdemocustomanchor.md) |
-| 0.24 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
 | 0.24 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
+| 0.24 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
+| 0.24 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.24 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
 | 0.24 | 1 | [TailwindIndicator](../huntabyte-bits-ui/docs-tailwindindicator.md) |
-| 0.24 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.24 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
 | 0.25 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
 | 0.25 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
 | 0.25 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
 | 0.25 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
 | 0.25 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
-| 0.25 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
 | 0.25 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) |
+| 0.25 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
 | 0.25 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.25 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.25 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
-| 0.26 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
+| 0.25 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.26 | 1 | [ComputedValue](../leboncoin-spark-web/spark-computedvalue.md) |
 | 0.26 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.26 | 1 | [InternalPanel](antd-internalpanel.md) |
@@ -189,16 +188,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
 | 0.26 | 1 | [Overlay · antd](antd-components-popover-purepanel-overlay.md) |
 | 0.26 | 1 | [RelativeLineHeight](../leboncoin-spark-web/spark-relativelineheight.md) |
-| 0.26 | 1 | [DropdownMenuScrollPaddingTest](../sveltejs-kit/tests-dropdownmenuscrollpaddingtest.md) |
 | 0.26 | 1 | [PurePanel](antd-components-message-purepanel-purepanel.md) |
 | 0.26 | 1 | [OpenInStackblitz](../huntabyte-bits-ui/docs-openinstackblitz.md) |
+| 0.26 | 1 | [DropdownMenuScrollPaddingTest](../sveltejs-kit/tests-dropdownmenuscrollpaddingtest.md) |
 | 0.26 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
 | 0.26 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
+| 0.26 | 1 | [ConfirmContent](antd-confirmcontent.md) |
 | 0.26 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.26 | 1 | [Overlay · @rc-component/dropdown](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.26 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.26 | 1 | [Line](antd-line.md) |
-| 0.26 | 1 | [ConfirmContent](antd-confirmcontent.md) |
 | 0.26 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
 
 > [!NOTE]
@@ -208,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tour/panelRender.tsx`
-- Read on 2026-12-02
-- Fingerprint `053cbe2dde5d`
+- Read on 2026-12-04
+- Fingerprint `5cbba8acda5c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -48,9 +48,9 @@ similar:
   - leboncoin/spark-web#documentation/helpers/TokenPreview/index.tsx:SpacingValue
   - react-component/select#es/OptionList.js:RefOptionList
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b4abbe6b92a9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: beee4b8c8c22
 ---
 
 # SandpackLayout
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 2 of 6 | 43%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 50% |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -162,9 +162,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -197,7 +195,7 @@ quadrantChart
     SandpackLayout · codesandbox/sandpack-react +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     CssVariableValue +2 tied: [0.82, 0.20]
     RefOptionList: [0.62, 0.74]
-    DateTimePicker: [0.33, 0.73]
+    DateTimePicker: [0.32, 0.73]
     DismissableLayerBranch: [0.32, 0.90]
     ExtraContent: [0.14, 0.57]
     RelativeLineHeight: [0.14, 0.23]
@@ -237,13 +235,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.22 | 2 | [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md), [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) |
 | 0.22 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
+| 0.22 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.22 | 2 | [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md), [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) |
 | 0.22 | 1 | [ProgressDemo](../huntabyte-bits-ui/docs-progressdemo.md) |
 | 0.22 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
-| 0.22 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
+| 0.22 | 1 | [TrackScrollJank](../leboncoin-spark-android/spark-catalog-trackscrolljank.md) |
 | 0.22 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.22 | 1 | [TooltipDemoCustomAnchor](../huntabyte-bits-ui/docs-tooltipdemocustomanchor.md) |
-| 0.22 | 1 | [TrackScrollJank](../leboncoin-spark-android/spark-catalog-trackscrolljank.md) |
 | 0.22 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
 | 0.22 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 
@@ -254,7 +252,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `dist/unstyled/index.mjs`
-- Read on 2026-12-02
-- Fingerprint `b4abbe6b92a9`
+- Read on 2026-12-04
+- Fingerprint `beee4b8c8c22`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

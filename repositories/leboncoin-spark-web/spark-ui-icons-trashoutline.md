@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/icons/src/icons/AddFill.tsx:AddFill
   - leboncoin/spark-web#packages/icons/src/icons/AddImageFill.tsx:AddImageFill
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a1285271195b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ada79f3ae83b
 ---
 
 # TrashOutline
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -162,7 +162,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `packages/icons/src/icons/TrashOutline.tsx`
-- Read on 2026-12-02
-- Fingerprint `a1285271195b`
+- Read on 2026-12-04
+- Fingerprint `ada79f3ae83b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

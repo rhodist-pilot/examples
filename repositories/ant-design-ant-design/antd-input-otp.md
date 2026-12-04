@@ -47,9 +47,9 @@ similar:
   - ant-design/ant-design#components/anchor/Anchor.tsx:Anchor
   - ant-design/ant-design#components/collapse/Collapse.tsx:Collapse
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9d809b3a41b8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 11e28cb648cf
 ---
 
 # Input.OTP
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 74% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 40%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 10%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -122,7 +122,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -156,13 +155,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Input.OTP: [0.93, 0.50] radius: 8, color: #1a7f37
     ColorSteppers: [0.82, 0.47]
-    CalendarHeader: [0.71, 0.58]
+    CalendarHeader: [0.73, 0.58]
     Dropdown: [0.58, 0.73]
     Anchor: [0.50, 0.61]
-    Collapse: [0.42, 0.90]
-    GradientColorSlider: [0.22, 0.38]
-    Affix: [0.09, 0.83]
+    Collapse: [0.43, 0.90]
+    GradientColorSlider: [0.20, 0.38]
     InputField: [0.08, 0.18]
+    Affix: [0.08, 0.83]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -179,29 +178,29 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.48 | 1 | [Anchor](antd-anchor.md) |
 | 0.48 | 1 | [Collapse](antd-collapse.md) |
 | 0.49 | 1 | [GradientColorSlider](antd-gradientcolorslider.md) |
-| 0.49 | 1 | [Affix](antd-affix.md) |
 | 0.49 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
-| 0.50 | 1 | [Group](antd-components-checkbox-group-group.md) |
+| 0.49 | 1 | [Affix](antd-affix.md) |
+| 0.49 | 1 | [Group](antd-components-checkbox-group-group.md) |
 | 0.50 | 1 | [RefAutoComplete](antd-refautocomplete.md) |
 | 0.50 | 1 | [ColorTrigger](antd-colortrigger.md) |
 | 0.50 | 1 | [ColorInput](antd-colorinput.md) |
 | 0.50 | 1 | [Masonry](antd-masonry.md) |
 | 0.50 | 1 | [NzBadgeSup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbadgesup.md) |
 | 0.50 | 1 | [ColorClear](antd-colorclear.md) |
-| 0.50 | 1 | [Switch](antd-switch.md) |
 | 0.50 | 1 | [TabGroup](../tailwindlabs-headlessui/headlessui-vue-tabgroup.md) |
+| 0.50 | 1 | [Switch](antd-switch.md) |
 | 0.50 | 1 | [NgAntdColorPicker](../ng-zorro-ng-zorro-antd/ng-zorro-antd-ngantdcolorpicker.md) |
-| 0.51 | 1 | [Drawer](antd-drawer.md) |
 | 0.51 | 1 | [TabsRoot](../mui-base-ui/base-ui-react-tabsroot.md) |
+| 0.51 | 1 | [Drawer](antd-drawer.md) |
 | 0.51 | 1 | [Watermark](antd-watermark.md) |
 | 0.51 | 1 | [Pagination](antd-pagination.md) |
 | 0.51 | 1 | [CheckboxGroup](../tusen-ai-naive-ui/naive-ui-checkboxgroup.md) |
-| 0.51 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
 | 0.51 | 1 | [ToggleGroup](../mui-base-ui/base-ui-react-togglegroup.md) |
+| 0.51 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
 | 0.51 | 1 | [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) |
 | 0.51 | 1 | [ColorPresets](antd-colorpresets.md) |
-| 0.51 | 1 | [Circular](../leboncoin-spark-android/spark-circular.md) |
 | 0.51 | 1 | [DropdownField](../leboncoin-spark-web/spark-dropdownfield.md) |
+| 0.51 | 1 | [Circular](../leboncoin-spark-android/spark-circular.md) |
 | 0.51 | 1 | [SingleColorSlider](antd-singlecolorslider.md) |
 | 0.51 | 1 | [Slider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-slider.md) |
 | 0.51 | 1 | [CollapsibleRoot](../mui-base-ui/base-ui-react-collapsibleroot.md) |
@@ -220,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/input/OTP/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `9d809b3a41b8`
+- Read on 2026-12-04
+- Fingerprint `11e28cb648cf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

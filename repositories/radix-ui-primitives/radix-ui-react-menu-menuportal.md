@@ -46,9 +46,9 @@ similar:
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverPortal
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/switch/switch.tsx:SwitchGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: da18ba70d0d7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b15312421384
 ---
 
 # MenuPortal
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -123,7 +123,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -165,7 +164,7 @@ quadrantChart
     TooltipProvider: [0.60, 0.74]
     PopoverPortal: [0.42, 0.78]
     SwitchGroup: [0.32, 0.90]
-    AntdProvider +1 tied: [0.21, 0.81]
+    AntdProvider +1 tied: [0.21, 0.82]
     MenuSub: [0.19, 0.50]
     Group: [0.14, 0.78]
     ToggleGroupItem: [0.08, 0.84]
@@ -184,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.10 | 1 | [TooltipProvider](radix-ui-react-tooltip-tooltipprovider.md) |
 | 0.12 | 1 | [PopoverPortal](radix-ui-react-popover-popoverportal.md) |
 | 0.13 | 1 | [SwitchGroup](../tailwindlabs-headlessui/headlessui-react-switchgroup.md) |
-| 0.15 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
+| 0.14 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
 | 0.15 | 1 | [MenuSub](radix-ui-react-menu-menusub.md) |
 | 0.15 | 1 | [Group](../framer-motion/framer-motion-group.md) |
 | 0.16 | 1 | [ToggleGroupItem](radix-ui-react-toggle-group-togglegroupitem.md) |
@@ -195,8 +194,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [Menu](radix-ui-react-menu-menu.md) |
 | 0.17 | 3 | [ContextMenu](radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](radix-ui-react-hover-card-hovercard.md) |
 | 0.17 | 1 | [NzTreeVirtualScrollView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreevirtualscrollview.md) |
-| 0.18 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-react-popovergroup.md) |
 | 0.18 | 1 | [Upload.Dragger](../ant-design-ant-design/antd-upload-dragger.md) |
+| 0.18 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-react-popovergroup.md) |
 | 0.18 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-hover-card-page-page.md) |
 | 0.18 | 1 | [MenuSection](../tailwindlabs-headlessui/headlessui-react-menusection.md) |
 | 0.18 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-popover-page-page.md) |
@@ -207,9 +206,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 4 | [Menu.Group](../leboncoin-spark-web/spark-ui-components-menu-group.md), [Menu.Portal](../leboncoin-spark-web/spark-ui-components-menu-portal.md), [Menu.Positioner](../leboncoin-spark-web/spark-ui-components-menu-positioner.md), [Menu.RadioGroup](../leboncoin-spark-web/spark-ui-components-menu-radiogroup.md) |
 | 0.19 | 1 | [FloatingProvider](../tailwindlabs-headlessui/headlessui-react-floatingprovider.md) |
 | 0.19 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-collapsible-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-toggle-group-page-page.md) |
-| 0.19 | 1 | [Tooltip](radix-ui-react-tooltip-tooltip.md) |
 | 0.19 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-checkbox-page-page.md) |
 | 0.19 | 1 | [RootLayout](../tailwindlabs-headlessui/playground-react-rootlayout.md) |
+| 0.19 | 1 | [Tooltip](radix-ui-react-tooltip-tooltip.md) |
 
 > [!NOTE]
 >
@@ -218,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/menu/src/menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `da18ba70d0d7`
+- Read on 2026-12-04
+- Fingerprint `b15312421384`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

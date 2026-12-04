@@ -42,9 +42,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/visually-hidden/page.tsx:Page
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/full-page-examples/full-page-transition.tsx:Shell
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 385f4bce3c6a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d8d7d17fa636
 ---
 
 # RawPurePanel
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,7 +146,7 @@ quadrantChart
     Home · playground-react: [0.73, 0.14]
     PurePanel: [0.71, 0.53]
     Page · repo/ssr-testing: [0.65, 0.24]
-    Shell: [0.65, 0.14]
+    Shell: [0.64, 0.14]
     Home · playground-react +2 tied: [0.49, 0.15]
     Home · playground-react: [0.30, 0.14]
     ToggleDemo: [0.08, 0.31]
@@ -164,7 +163,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.06 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
 | 0.07 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.07 | 1 | [PurePanel](antd-components-tooltip-purepanel-purepanel.md) |
-| 0.08 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
+| 0.07 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
 | 0.08 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.09 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.10 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) |
@@ -192,8 +191,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
 | 0.17 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 | 0.17 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-one-time-password-field-page-page.md) |
-| 0.17 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
 | 0.17 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-switch-switch-with-pure-tailwind-50fa8f3c-home.md) |
+| 0.17 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
 
 > [!NOTE]
 >
@@ -202,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/popover/PurePanel.tsx`
-- Read on 2026-12-02
-- Fingerprint `385f4bce3c6a`
+- Read on 2026-12-04
+- Fingerprint `d8d7d17fa636`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

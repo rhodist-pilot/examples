@@ -37,9 +37,9 @@ similar:
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialog
   - ant-design/compatible#es/form/Form.js:Form
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 25baae649604
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d97352576b41
 ---
 
 # Table
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -95,7 +95,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,11 +120,11 @@ quadrantChart
     Table: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioGroupItem: [0.82, 0.30]
     Accordion: [0.60, 0.20]
-    Menu · headlessui/react: [0.56, 0.34]
+    Menu · headlessui/react: [0.55, 0.34]
     AlertDialog: [0.43, 0.25]
-    Form: [0.38, 0.10]
-    TextareaGroup: [0.27, 0.35]
-    Transition: [0.17, 0.31]
+    Form: [0.37, 0.10]
+    TextareaGroup: [0.27, 0.37]
+    Transition: [0.16, 0.31]
     ContextMenuSub +2 tied: [0.08, 0.20]
 ```
 
@@ -168,9 +167,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 3 | [Checkbox](../radix-ui-primitives/radix-ui-react-checkbox-checkbox.md), [Radio](../radix-ui-primitives/radix-ui-react-radio-group-radio.md), [Switch](../radix-ui-primitives/radix-ui-react-switch-switch.md) |
 | 0.20 | 1 | [Toolbar](../radix-ui-primitives/radix-ui-react-toolbar-toolbar.md) |
 | 0.20 | 1 | [SwitchGroup](../tailwindlabs-headlessui/headlessui-react-switchgroup.md) |
-| 0.20 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
 | 0.20 | 1 | [Tabs](../radix-ui-primitives/radix-ui-react-tabs-tabs.md) |
-| 0.21 | 1 | [Popover](../radix-ui-primitives/radix-ui-react-popover-popover.md) |
+| 0.20 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
+| 0.20 | 1 | [Popover](../radix-ui-primitives/radix-ui-react-popover-popover.md) |
 
 > [!NOTE]
 >
@@ -179,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/table/Table.tsx`
-- Read on 2026-12-02
-- Fingerprint `25baae649604`
+- Read on 2026-12-04
+- Fingerprint `d97352576b41`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

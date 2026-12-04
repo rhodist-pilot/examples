@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 83.14
+score: 83.79
 dimensions:
   accessibility: 1
   api-design: 0.9167
   code-quality: 0.95
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.6875
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 10
+findings: 9
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - input-documentation
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownDivider.tsx:Dropdown.Divider
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogBody.tsx:AlertDialog.Body
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 254e83cb577a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ae4f9985a2bb
 ---
 
 # SegmentedGauge.Segment
 
-[← all components](../../README.md) · 83.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 83.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +56,7 @@ fingerprint: 254e83cb577a
 radar-beta
   title SegmentedGauge.Segment
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SegmentedGauge.Segment"]{1.000, 1.000, 0.917, 0.688, 0.740, 0.167, 0.950, 0.792, 1.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["SegmentedGauge.Segment"]{1.000, 1.000, 0.917, 0.688, 0.740, 0.167, 0.950, 0.882, 1.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -88,17 +87,18 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, disabled, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Input documentation | Documentation | 50% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: ref. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -122,13 +122,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SegmentedGauge.Segment: [0.93, 0.50] radius: 8, color: #1a7f37
-    SegmentedGauge.Track: [0.82, 0.32]
-    InputGroup.LeadingAddon +1 tied: [0.44, 0.30]
-    Dropdown.Divider: [0.33, 0.28]
-    AlertDialog.Body +1 tied: [0.23, 0.36]
-    Stepper.Input: [0.15, 0.22]
-    Drawer.Body: [0.14, 0.31]
-    Popover.Content: [0.11, 0.37]
+    SegmentedGauge.Track: [0.82, 0.31]
+    InputGroup.LeadingAddon +1 tied: [0.44, 0.27]
+    Dropdown.Divider: [0.33, 0.26]
+    AlertDialog.Body +1 tied: [0.23, 0.35]
+    Drawer.Body: [0.15, 0.29]
+    Stepper.Input: [0.15, 0.19]
+    Popover.Content: [0.11, 0.36]
     Wave: [0.08, 0.10]
 ```
 
@@ -144,8 +144,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 2 | [InputGroup.LeadingAddon](spark-ui-components-inputgroup-leadingaddon.md), [InputGroup.TrailingAddon](spark-ui-components-inputgroup-trailingaddon.md) |
 | 0.18 | 1 | [Dropdown.Divider](spark-ui-components-dropdown-divider.md) |
 | 0.20 | 2 | [AlertDialog.Body](spark-ui-components-alertdialog-body.md), [Dialog.Body](spark-ui-components-dialog-body.md) |
-| 0.21 | 1 | [Stepper.Input](spark-ui-components-stepper-input.md) |
 | 0.21 | 1 | [Drawer.Body](spark-ui-components-drawer-body.md) |
+| 0.21 | 1 | [Stepper.Input](spark-ui-components-stepper-input.md) |
 | 0.21 | 1 | [Popover.Content](spark-ui-components-popover-content.md) |
 | 0.22 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
 | 0.22 | 2 | [Popover.Anchor](spark-ui-components-popover-anchor.md), [Popover.Trigger](spark-ui-components-popover-trigger.md) |
@@ -154,8 +154,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [InputOTP.Group](spark-ui-components-inputotp-group.md) |
 | 0.22 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.22 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
-| 0.23 | 1 | [Combobox.Popover](spark-ui-components-combobox-popover.md) |
 | 0.23 | 2 | [Combobox.Label](spark-ui-components-combobox-label.md), [Dropdown.Label](spark-ui-components-dropdown-label.md) |
+| 0.23 | 1 | [Combobox.Popover](spark-ui-components-combobox-popover.md) |
 | 0.23 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.23 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
 | 0.23 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
@@ -169,9 +169,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [HomeSwitch](../huntabyte-bits-ui/docs-homeswitch.md) |
 | 0.24 | 1 | [CommandGroupItems](../huntabyte-bits-ui/bits-ui-commandgroupitems.md) |
 | 0.24 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
+| 0.24 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.24 | 1 | [InputAddon](spark-ui-components-inputaddon.md) |
 | 0.24 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
-| 0.24 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 
 > [!NOTE]
 >
@@ -180,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/segmented-gauge/SegmentedGaugeSegment.tsx`
-- Read on 2026-12-02
-- Fingerprint `254e83cb577a`
+- Read on 2026-12-04
+- Fingerprint `ae4f9985a2bb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

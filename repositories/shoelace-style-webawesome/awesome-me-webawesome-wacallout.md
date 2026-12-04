@@ -42,9 +42,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/skeleton/skeleton.ts:WaSkeleton
   - shoelace-style/webawesome#packages/webawesome/src/components/timeline-item/timeline-item.ts:WaTimelineItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 51795de277d6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3b0660003923
 ---
 
 # WaCallout
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -100,12 +100,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -130,13 +124,13 @@ quadrantChart
     y-axis Low quality --> High quality
     WaCallout: [0.93, 0.50] radius: 8, color: #1a7f37
     WaCard: [0.82, 0.43]
-    WaTag: [0.40, 0.50]
-    WaButtonGroup: [0.31, 0.59]
+    WaTag: [0.41, 0.50]
+    WaButtonGroup: [0.31, 0.58]
     WaSkeleton: [0.19, 0.47]
-    WaTimelineItem: [0.19, 0.60]
+    WaTimelineItem: [0.19, 0.59]
     WaToast: [0.18, 0.48]
-    ScrollingList.Controls: [0.14, 0.90]
-    NzDropdownMenu: [0.08, 0.59]
+    ScrollingList.Controls: [0.15, 0.90]
+    NzDropdownMenu: [0.08, 0.58]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -185,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/callout/callout.ts`
-- Read on 2026-12-02
-- Fingerprint `51795de277d6`
+- Read on 2026-12-04
+- Fingerprint `3b0660003923`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

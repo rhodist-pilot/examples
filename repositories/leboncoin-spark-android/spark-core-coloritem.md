@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 51.22
+version: 5.1.0
+score: 53.72
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,15 +15,14 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0
-  token-compliance: 0.52
+  token-compliance: 0.7553
   versioning: null
-findings: 16
+findings: 15
 failing:
-  - color-tokens
   - component-description
   - composed-content
   - edge-case-coverage
@@ -46,14 +45,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:PulseTimingExample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:BasicPulseExample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 99032d06baf7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 947b4d2d8d67
 ---
 
 # ColorItem
 
-[← all components](../../README.md) · 51.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 53.7 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -63,7 +62,7 @@ fingerprint: 99032d06baf7
 radar-beta
   title ColorItem
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ColorItem"]{0.520, 0.750, 0.375, 0.000, 0.333, 0.583, 1.000, 0.000, 1.000, 0.375, 1.000}
+  curve c["ColorItem"]{0.755, 0.750, 0.375, 0.000, 0.000, 0.583, 1.000, 0.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,13 +71,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 4 of 7 | 52%, below threshold |
+| Design Token Compliance | 0.16 | 60% | 5 of 7 | 76% |
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 58%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -91,7 +90,6 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
@@ -100,7 +98,7 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: color. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 36 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 1935 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
@@ -113,7 +111,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -143,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ColorItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    ShakePresetsExample: [0.82, 0.49]
-    PulseColorsExample +2 tied: [0.81, 0.49]
-    BasicPulseExample: [0.74, 0.51]
-    ShakeRetriggerExample: [0.38, 0.51]
-    CounterComponentsExample: [0.26, 0.49]
-    CounterFormattedExample: [0.20, 0.51]
+    ShakePresetsExample: [0.82, 0.47]
+    PulseColorsExample +2 tied: [0.81, 0.47]
+    BasicPulseExample: [0.75, 0.47]
+    ShakeRetriggerExample: [0.37, 0.47]
+    CounterComponentsExample: [0.26, 0.47]
+    CounterFormattedExample: [0.20, 0.47]
     ColorItemView: [0.19, 0.90]
-    CounterBasicExample: [0.08, 0.51]
+    CounterBasicExample: [0.08, 0.47]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -161,7 +158,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.16 | 1 | [ShakePresetsExample](spark-catalog-shakepresetsexample.md) |
+| 0.17 | 1 | [ShakePresetsExample](spark-catalog-shakepresetsexample.md) |
 | 0.17 | 3 | [PulseColorsExample](spark-catalog-pulsecolorsexample.md), [PulseShapesExample](spark-catalog-pulseshapesexample.md), [PulseTimingExample](spark-catalog-pulsetimingexample.md) |
 | 0.17 | 1 | [BasicPulseExample](spark-catalog-basicpulseexample.md) |
 | 0.20 | 1 | [ShakeRetriggerExample](spark-catalog-shakeretriggerexample.md) |
@@ -175,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
 | 0.23 | 1 | [AvatarLetterState](spark-avatarletterstate.md) |
 | 0.23 | 2 | [CardContent · spark-catalog](spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
-| 0.24 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
+| 0.23 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
 | 0.24 | 1 | [Item](spark-core-item.md) |
 | 0.25 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
 | 0.25 | 1 | [EnergyRatingExample](spark-catalog-energyratingexample.md) |
@@ -187,11 +184,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
 | 0.26 | 1 | [SingleRowExample](spark-catalog-singlerowexample.md) |
 | 0.26 | 1 | [PreviewFileTexts](spark-previewfiletexts.md) |
-| 0.26 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
 | 0.27 | 1 | [PriceLevelExample](spark-catalog-pricelevelexample.md) |
-| 0.27 | 1 | [RatingSimpleSample](spark-catalog-ratingsimplesample.md) |
 | 0.27 | 1 | [ShapeSample](spark-catalog-shapesample.md) |
+| 0.27 | 1 | [RatingSimpleSample](spark-catalog-ratingsimplesample.md) |
 | 0.27 | 1 | [ShakeErrorExample](spark-catalog-shakeerrorexample.md) |
+| 0.27 | 1 | [Label](spark-label.md) |
 | 0.27 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
 | 0.27 | 1 | [Badge](../acmekit/sources-badge.md) |
 | 0.27 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
@@ -204,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/Color.kt`
-- Read on 2026-12-02
-- Fingerprint `99032d06baf7`
+- Read on 2026-12-04
+- Fingerprint `947b4d2d8d67`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

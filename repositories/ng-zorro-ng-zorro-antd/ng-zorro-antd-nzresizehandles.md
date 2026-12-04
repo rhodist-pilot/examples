@@ -44,9 +44,9 @@ similar:
   - tusen-ai/naive-ui#themes/tusimple/src/TsConfigProvider.tsx:TsConfigProvider
   - tusen-ai/naive-ui#src/form/src/FormItemCol.ts:FormItemCol
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e643fcaea202
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 085952fde267
 ---
 
 # NzResizeHandles
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -104,12 +104,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -135,12 +129,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzResizeHandles: [0.93, 0.50] radius: 8, color: #1a7f37
     Rate: [0.82, 0.39]
-    PurePanel · antd: [0.25, 0.43]
-    NzTreeIndent: [0.20, 0.53]
-    TsConfigProvider: [0.14, 0.30]
-    FormItemCol +3 tied: [0.14, 0.42]
+    PurePanel · antd: [0.29, 0.43]
+    NzTreeIndent: [0.19, 0.53]
+    TsConfigProvider: [0.14, 0.37]
+    FormItemCol +3 tied: [0.14, 0.50]
     ImageIcon: [0.11, 0.10]
-    FilterButton: [0.10, 0.26]
+    FilterButton: [0.10, 0.33]
     ToastPositioner: [0.08, 0.23]
 ```
 
@@ -169,13 +163,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.18 | 1 | [NzTreeNodeIndents](ng-zorro-antd-nztreenodeindents.md) |
 | 0.19 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
-| 0.19 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.19 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
+| 0.19 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.19 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
 | 0.19 | 1 | [PurePanel · antd](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
 | 0.19 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
-| 0.19 | 1 | [RatingGroupDemoCustom](../huntabyte-bits-ui/docs-ratinggroupdemocustom.md) |
 | 0.19 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
+| 0.19 | 1 | [RatingGroupDemoCustom](../huntabyte-bits-ui/docs-ratinggroupdemocustom.md) |
 | 0.20 | 1 | [NzEmptySimple](ng-zorro-antd-nzemptysimple.md) |
 | 0.20 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
 | 0.20 | 2 | [DatePickerSpreadPropsTest](../sveltejs-kit/tests-datepickerspreadpropstest.md), [TimeFieldSpreadPropsTest](../sveltejs-kit/tests-timefieldspreadpropstest.md) |
@@ -189,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/resizable/resize-handles.component.ts`
-- Read on 2026-12-02
-- Fingerprint `e643fcaea202`
+- Read on 2026-12-04
+- Fingerprint `085952fde267`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

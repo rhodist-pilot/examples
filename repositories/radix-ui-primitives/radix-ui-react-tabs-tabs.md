@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/tree-view/tree-view.ts:NzTreeView
   - radix-ui/primitives#packages/react/checkbox/src/checkbox.tsx:Checkbox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b76cbf5370e3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c42c40387b82
 ---
 
 # Tabs
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 64% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -97,12 +97,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Runtime dependencies | Performance | 29% | The component depends on few packages at run time. | The component declares 8 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,8 +126,8 @@ quadrantChart
     SliderThumb: [0.82, 0.37]
     ScrollArea: [0.71, 0.23]
     Collapsible: [0.70, 0.51]
-    NzTreeView: [0.62, 0.61]
-    Checkbox +2 tied: [0.42, 0.10]
+    NzTreeView: [0.63, 0.61]
+    Checkbox +2 tied: [0.44, 0.10]
     RadioGroupItem: [0.18, 0.55]
     Accordion: [0.14, 0.41]
     Toast: [0.08, 0.20]
@@ -161,8 +155,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [AlertDialog](radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.20 | 3 | [ContextMenu](radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](radix-ui-react-hover-card-hovercard.md) |
 | 0.20 | 3 | [ContextMenuSub](radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](radix-ui-react-menubar-menubarsub.md) |
-| 0.20 | 1 | [PasswordToggleField](radix-ui-react-password-toggle-field-passwordtogglefield.md) |
 | 0.20 | 1 | [Table](../ant-design-ant-design/antd-table.md) |
+| 0.20 | 1 | [PasswordToggleField](radix-ui-react-password-toggle-field-passwordtogglefield.md) |
 | 0.20 | 1 | [Typography](../ant-design-ant-design/antd-typography.md) |
 | 0.20 | 1 | [TabsContent](radix-ui-react-tabs-tabscontent.md) |
 | 0.20 | 1 | [SliderBubbleInput](radix-ui-react-slider-sliderbubbleinput.md) |
@@ -177,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [NzTreeVirtualScrollView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreevirtualscrollview.md) |
 | 0.22 | 1 | [Portal](../tailwindlabs-headlessui/headlessui-react-portal.md) |
 | 0.23 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
-| 0.23 | 1 | [Dialog · @radix-ui/react-dialog](radix-ui-react-dialog-dialog.md) |
 | 0.23 | 1 | [NavigationMenu](radix-ui-react-navigation-menu-navigationmenu.md) |
+| 0.23 | 1 | [Dialog · @radix-ui/react-dialog](radix-ui-react-dialog-dialog.md) |
 | 0.23 | 1 | [Popover · @spark-ui/components](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.23 | 1 | [Popover · @radix-ui/react-popover](radix-ui-react-popover-popover.md) |
 
@@ -189,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/tabs/src/tabs.tsx`
-- Read on 2026-12-02
-- Fingerprint `b76cbf5370e3`
+- Read on 2026-12-04
+- Fingerprint `c42c40387b82`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

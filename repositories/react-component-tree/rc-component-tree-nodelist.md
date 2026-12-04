@@ -42,9 +42,9 @@ similar:
   - mui/base-ui#slider/thumb/SliderThumb.mjs:SliderThumb
   - react-component/listy#es/RawList/index.js:RawListWithRef
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9d81d0283ec1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cdd19f3c6fa1
 ---
 
 # NodeList
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 10%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -126,9 +126,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -146,7 +144,7 @@ Fragment
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [VirtualList](../tusen-ai-naive-ui/naive-ui-virtuallist.md) | `@rc-component/virtual-list` | 63.8 |
+| [VirtualList](../tusen-ai-naive-ui/naive-ui-virtuallist.md) | `@rc-component/virtual-list` | 66.3 |
 
 ## What is built on it
 
@@ -166,7 +164,7 @@ quadrantChart
     NodeList: [0.93, 0.50] radius: 8, color: #1a7f37
     Handles: [0.82, 0.69]
     ScrollBar: [0.52, 0.10]
-    FocusDetector: [0.47, 0.48]
+    FocusDetector: [0.47, 0.69]
     SliderThumb: [0.40, 0.54]
     RawListWithRef: [0.37, 0.53]
     FixedHolder: [0.31, 0.39]
@@ -226,7 +224,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/NodeList.js`
-- Read on 2026-12-02
-- Fingerprint `9d81d0283ec1`
+- Read on 2026-12-04
+- Fingerprint `cdd19f3c6fa1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

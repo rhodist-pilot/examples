@@ -42,9 +42,9 @@ similar:
   - tusen-ai/naive-ui#src/flex/src/Flex.tsx:Flex
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/props/props-bindable-badge.svelte:PropsBindableBadge
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 82d47ccde129
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7e6423571f83
 ---
 
 # FilterDropdownMenuWrapper
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,9 +126,9 @@ quadrantChart
     y-axis Low quality --> High quality
     FilterDropdownMenuWrapper: [0.93, 0.50] radius: 8, color: #1a7f37
     InternalBackdrop: [0.82, 0.55]
-    Element: [0.56, 0.62]
-    Spacer: [0.34, 0.66]
-    Flex: [0.16, 0.53]
+    Element: [0.56, 0.69]
+    Spacer: [0.34, 0.70]
+    Flex: [0.16, 0.60]
     PropsBindableBadge +1 tied: [0.15, 0.10]
     PopoverContent: [0.14, 0.18]
     LoadingButton: [0.12, 0.26]
@@ -161,14 +160,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [SparkUIProgressBarIndeterminate](../leboncoin-spark-ios/spark-sparkuiprogressbarindeterminate.md) |
 | 0.25 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
 | 0.25 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
-| 0.25 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
 | 0.25 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
+| 0.25 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
 | 0.26 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
 | 0.26 | 1 | [DropdownMenuDemoTransition](../huntabyte-bits-ui/docs-dropdownmenudemotransition.md) |
 | 0.26 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
+| 0.26 | 1 | [CircularProgressIndicator](../leboncoin-spark-android/spark-circularprogressindicator.md) |
 | 0.26 | 1 | [ToggleGroupDemo](../huntabyte-bits-ui/docs-togglegroupdemo.md) |
 | 0.26 | 1 | [AcmeElement](../acme-design-system/fixture-feature-lit-base-class-acmeelement.md) |
-| 0.26 | 2 | [MockList](../react-component-virtual-list/rc-component-virtual-list-mocklist.md), [NumberFieldDecrement](../mui-base-ui/base-ui-react-numberfielddecrement.md) |
+| 0.26 | 1 | [MockList](../react-component-virtual-list/rc-component-virtual-list-mocklist.md) |
 
 > [!NOTE]
 >
@@ -177,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/table/hooks/useFilter/FilterWrapper.tsx`
-- Read on 2026-12-02
-- Fingerprint `82d47ccde129`
+- Read on 2026-12-04
+- Fingerprint `7e6423571f83`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

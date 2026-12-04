@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 85.98
+version: 5.1.0
+score: 86.52
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.86
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 6
 failing:
   - component-description
@@ -36,14 +36,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tags/TagOutlined.kt:TagOutlined
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tags/TagTinted.kt:TagTinted
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dc3635b93ce7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: eb8964630d5a
 ---
 
 # Ai
 
-[← all components](../../README.md) · 86.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 86.5 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -52,8 +52,8 @@ fingerprint: dc3635b93ce7
 ```mermaid
 radar-beta
   title Ai
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["Ai"]{1.000, 0.833, 0.750, 0.860, 0.333, 0.833, 1.000, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
+  curve c["Ai"]{1.000, 0.833, 0.750, 0.860, 0.333, 0.833, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,14 +68,14 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-4 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -94,7 +94,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -108,7 +107,7 @@ BaseSparkTag  1 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [BaseSparkTag](spark-basesparktag.md) | — | 70.0 |
+| [BaseSparkTag](spark-basesparktag.md) | — | 84.3 |
 
 ## How it compares
 
@@ -118,14 +117,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Ai: [0.93, 0.50] radius: 8, color: #1a7f37
-    SegmentedGauge +1 tied: [0.82, 0.21]
-    TagFilled +2 tied: [0.75, 0.17]
+    SegmentedGauge +1 tied: [0.82, 0.57]
+    TagFilled +2 tied: [0.75, 0.47]
     SparkTag: [0.75, 0.10]
-    SparkNavigationRail: [0.53, 0.15]
-    PermanentDrawerSheet: [0.27, 0.50]
-    NavigationRail: [0.12, 0.54]
-    BadgedBox: [0.12, 0.52]
-    PermanentNavigationDrawer +1 tied: [0.08, 0.49]
+    SparkNavigationRail: [0.52, 0.24]
+    PermanentDrawerSheet: [0.27, 0.51]
+    NavigationRail: [0.12, 0.61]
+    BadgedBox: [0.12, 0.56]
+    PermanentNavigationDrawer +1 tied: [0.08, 0.39]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -149,14 +148,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [ElevatedCard](spark-elevatedcard.md) |
 | 0.19 | 1 | [Horizontal](spark-horizontal.md) |
 | 0.19 | 1 | [Card](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
-| 0.19 | 1 | [OutlinedCard](spark-outlinedcard.md) |
+| 0.20 | 1 | [OutlinedCard](spark-outlinedcard.md) |
 | 0.20 | 1 | [TabGroup](spark-tabgroup.md) |
 | 0.20 | 1 | [DismissibleNavigationDrawer](spark-dismissiblenavigationdrawer.md) |
 | 0.20 | 1 | [ModalNavigationDrawer](spark-modalnavigationdrawer.md) |
 | 0.21 | 1 | [Vertical](spark-vertical.md) |
 | 0.21 | 8 | [EmphasizeDim1](spark-core-emphasizedim1.md), [EmphasizeDim2](spark-core-emphasizedim2.md), [EmphasizeDim3](spark-core-emphasizedim3.md), [EmphasizeDim4](spark-core-emphasizedim4.md), [EmphasizeDim5](spark-core-emphasizedim5.md), [EmphasizeDisable](spark-core-emphasizedisable.md) and 2 more |
-| 0.21 | 1 | [NavigationBar](spark-navigationbar.md) |
 | 0.21 | 1 | [SparkTenantTheme](spark-catalog-sparktenanttheme.md) |
+| 0.21 | 1 | [NavigationBar](spark-navigationbar.md) |
 | 0.21 | 1 | [Illustration](spark-illustration.md) |
 | 0.21 | 1 | [SnackbarHost](spark-snackbarhost.md) |
 | 0.22 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
@@ -169,7 +168,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/tags/Tag.kt`
-- Read on 2026-12-02
-- Fingerprint `dc3635b93ce7`
+- Read on 2026-12-04
+- Fingerprint `eb8964630d5a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

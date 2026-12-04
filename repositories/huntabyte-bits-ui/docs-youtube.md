@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/vercel/icons/plus.svelte:Plus
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/linear/icons/assign-to.svelte:AssignTo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: db19f511b9c6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: db0ae04522a5
 ---
 
 # Youtube
@@ -170,7 +170,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/icons/youtube.svelte`
-- Read on 2026-12-02
-- Fingerprint `db19f511b9c6`
+- Read on 2026-12-04
+- Fingerprint `db0ae04522a5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

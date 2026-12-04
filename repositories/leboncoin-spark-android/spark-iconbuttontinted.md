@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 91.47
+version: 5.1.0
+score: 91.74
 dimensions:
   accessibility: 1
   api-design: 0.9821
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.8923
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 5
 failing:
   - composed-content
@@ -35,14 +35,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/iconbuttons/IconButtonGhost.kt:IconButtonGhost
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/buttons/ButtonContrast.kt:ButtonContrast
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b1a869d73bbe
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b4abdde3ede6
 ---
 
 # IconButtonTinted
 
-[← all components](../../README.md) · 91.5 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 91.7 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -51,8 +51,8 @@ fingerprint: b1a869d73bbe
 ```mermaid
 radar-beta
   title IconButtonTinted
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["IconButtonTinted"]{1.000, 1.000, 0.982, 0.813, 0.892, 0.333, 1.000, 1.000, 1.000, 0.750, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["IconButtonTinted"]{1.000, 1.000, 0.982, 0.813, 0.892, 0.333, 1.000, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -67,14 +67,14 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -92,7 +92,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -107,8 +106,8 @@ SparkIconButton             clickable  ·  disabled="(dynamic)"
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [RouteToRebrandedIconButton](spark-routetorebrandediconbutton.md) | — | 83.4 |
-| [SparkIconButton](spark-sparkiconbutton.md) | — | 72.4 |
+| [RouteToRebrandedIconButton](spark-routetorebrandediconbutton.md) | — | 81.6 |
+| [SparkIconButton](spark-sparkiconbutton.md) | — | 75.2 |
 
 ## What is built on it
 
@@ -116,7 +115,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ConfiguredIconButton](spark-catalog-configurediconbutton.md) | 63.3 |
+| [ConfiguredIconButton](spark-catalog-configurediconbutton.md) | 66.2 |
 
 ## Measures the same as
 
@@ -136,13 +135,13 @@ quadrantChart
     y-axis Low quality --> High quality
     IconButtonTinted +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     IconButtonContrast +1 tied: [0.82, 0.53]
-    ButtonContrast +1 tied: [0.26, 0.49]
-    ButtonFilled: [0.26, 0.57]
-    ButtonOutlined: [0.18, 0.10]
-    ButtonTinted: [0.17, 0.46]
-    SparkButtonContrast: [0.15, 0.54]
-    RouteToRebrandedIconButton: [0.11, 0.11]
-    Checkbox +1 tied: [0.08, 0.53]
+    ButtonContrast +1 tied: [0.27, 0.49]
+    ButtonFilled: [0.26, 0.56]
+    ButtonOutlined: [0.18, 0.18]
+    ButtonTinted: [0.17, 0.47]
+    SparkButtonContrast: [0.15, 0.45]
+    RouteToRebrandedIconButton: [0.11, 0.10]
+    Checkbox +1 tied: [0.08, 0.52]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -176,15 +175,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 2 | [RadioButton](spark-radiobutton.md), [Standalone · spark](spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-standalone.md) |
 | 0.32 | 1 | [SparkButtonDanger](spark-sparkbuttondanger.md) |
 | 0.32 | 1 | [CheckboxLabelled](spark-checkboxlabelled.md) |
-| 0.32 | 1 | [Tab](spark-tab.md) |
+| 0.32 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
 | 0.32 | 2 | [SparkButtonText](spark-sparkbuttontext.md), [SparkButtonUnderlined](spark-sparkbuttonunderlined.md) |
+| 0.32 | 1 | [Tab](spark-tab.md) |
 | 0.32 | 1 | [OutlinedIconButton](spark-outlinediconbutton.md) |
 | 0.32 | 1 | [Card](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-card.md) |
 | 0.32 | 1 | [SparkNavigationRailItem](spark-sparknavigationrailitem.md) |
 | 0.32 | 1 | [SparkCheckbox](spark-sparkcheckbox.md) |
 | 0.32 | 2 | [FilledIconButton](spark-fillediconbutton.md), [FilledTonalIconButton](spark-filledtonaliconbutton.md) |
-| 0.33 | 1 | [RouteToRebrandedButton](spark-routetorebrandedbutton.md) |
-| 0.33 | 1 | [SparkButton](spark-sparkbutton.md) |
 
 > [!NOTE]
 >
@@ -193,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/iconbuttons/IconButtonTinted.kt`
-- Read on 2026-12-02
-- Fingerprint `b1a869d73bbe`
+- Read on 2026-12-04
+- Fingerprint `b4abdde3ede6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

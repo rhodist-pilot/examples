@@ -42,9 +42,9 @@ similar:
   - react-component/tree#es/Indent.js:Indent
   - ant-design/ant-design#components/steps/ProgressIcon.tsx:ProgressIcon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1af8908758f1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b051e370e16e
 ---
 
 # Progress
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,13 +134,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Progress · antd: [0.93, 0.50] radius: 8, color: #1a7f37
     PriceTag: [0.82, 0.66]
-    ComboboxInternalDismissButton: [0.39, 0.74]
-    DirectionProbe: [0.39, 0.69]
-    Indent: [0.36, 0.33]
-    ProgressIcon: [0.26, 0.90]
-    FocusGuard: [0.22, 0.74]
-    NzSkeletonElementImage: [0.18, 0.76]
-    UIControlStateLabel: [0.08, 0.87]
+    ComboboxInternalDismissButton: [0.34, 0.74]
+    DirectionProbe: [0.34, 0.69]
+    Indent: [0.31, 0.33]
+    ProgressIcon: [0.19, 0.90]
+    FocusGuard: [0.15, 0.74]
+    NzSkeletonElementImage: [0.11, 0.76]
+    A11YLabel: [0.08, 0.74]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,12 +158,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [ProgressIcon](antd-progressicon.md) |
 | 0.25 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
 | 0.25 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
-| 0.26 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
 | 0.26 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.26 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.27 | 1 | [SingleNumber](antd-singlenumber.md) |
 | 0.27 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
 | 0.27 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
+| 0.28 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
 | 0.28 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
 | 0.28 | 1 | [WaSpinner](../shoelace-style-webawesome/awesome-me-webawesome-waspinner.md) |
 | 0.28 | 1 | [Sparkline](../vendor-chart-kit/vendor-chart-kit-sparkline.md) |
@@ -176,13 +175,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [ScrollAreaDemo](../huntabyte-bits-ui/docs-scrollareademo.md) |
 | 0.29 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.29 | 1 | [Progress · @radix-ui/react-progress](../radix-ui-primitives/radix-ui-react-progress-progress.md) |
-| 0.30 | 1 | [TextComposable · spark](../leboncoin-spark-android/spark-textcomposable.md) |
+| 0.29 | 1 | [TextComposable · spark](../leboncoin-spark-android/spark-textcomposable.md) |
 | 0.30 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
 | 0.30 | 6 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P · docs](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
 | 0.30 | 1 | [A11yRatingDisplay](../leboncoin-spark-web/spark-a11yratingdisplay.md) |
 | 0.30 | 1 | [CssVarsDetailsMobile](../huntabyte-bits-ui/docs-cssvarsdetailsmobile.md) |
-| 0.30 | 1 | [SlotMachine](../tusen-ai-naive-ui/naive-ui-slotmachine.md) |
 | 0.30 | 1 | [StarView](../leboncoin-spark-ios/sparkcomponentrating-starview.md) |
+| 0.30 | 1 | [SlotMachine](../tusen-ai-naive-ui/naive-ui-slotmachine.md) |
 | 0.30 | 1 | [P · naive-ui](../tusen-ai-naive-ui/naive-ui-p.md) |
 | 0.30 | 1 | [MeterDemoCustom](../huntabyte-bits-ui/docs-meterdemocustom.md) |
 
@@ -193,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/spin/Indicator/Progress.tsx`
-- Read on 2026-12-02
-- Fingerprint `1af8908758f1`
+- Read on 2026-12-04
+- Fingerprint `b051e370e16e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

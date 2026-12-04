@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/toggle-group/components/toggle-group-item.svelte:ToggleGroupItem
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/toolbar/components/toolbar-group-item.svelte:ToolbarGroupItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0933a48e4e20
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8051d6e74294
 ---
 
 # Toggle
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 63% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -101,12 +101,6 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
 | Input defaults | API Design | 63% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,7 +129,7 @@ quadrantChart
     TabsTrigger +2 tied: [0.32, 0.28]
     PaginationPage: [0.31, 0.28]
     AccordionTrigger +3 tied: [0.29, 0.36]
-    RadioGroupItem: [0.25, 0.19]
+    RadioGroupItem: [0.24, 0.19]
     AlertDialogCancel +6 tied: [0.20, 0.25]
     AlertDialogAction +1 tied: [0.08, 0.10]
 ```
@@ -180,7 +174,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/toggle/components/toggle.svelte`
-- Read on 2026-12-02
-- Fingerprint `0933a48e4e20`
+- Read on 2026-12-04
+- Fingerprint `8051d6e74294`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

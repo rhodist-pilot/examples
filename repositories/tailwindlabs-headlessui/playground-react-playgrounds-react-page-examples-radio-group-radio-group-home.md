@@ -48,9 +48,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-open-on-focus.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-with-pure-tailwind.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8bdfb0a4ddc1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 95e56de6413c
 ---
 
 # Home
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 16%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -111,12 +111,6 @@ radar-beta
 | Translatable text | Internationalization | 20% | Every piece of text the component shows can be translated. | Wrap the 3 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Dependency tree size | Dependencies | 23% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 123 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Keyboard operability | Accessibility | 67% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -218,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/react/page-examples/radio-group/radio-group.tsx`
-- Read on 2026-12-02
-- Fingerprint `8bdfb0a4ddc1`
+- Read on 2026-12-04
+- Fingerprint `95e56de6413c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

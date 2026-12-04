@@ -5,44 +5,45 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 89.69
+version: 5.1.0
+score: 89.87
 dimensions:
-  accessibility: null
-  api-design: 0.8542
-  code-quality: 0.8333
+  accessibility: 1
+  api-design: 0.7446
+  code-quality: 0.8083
   composition: 1
   dependencies: 1
-  documentation: 0.9375
+  documentation: 0.8991
   i18n: null
   performance: 0.3334
   resilience: 1
   security: 1
   testing: 0.8923
   token-compliance: 1
-  versioning: null
-findings: 5
+  versioning: 1
+findings: 6
 failing:
   - controlled-uncontrolled-support
   - few-runtime-dependencies
+  - input-naming
   - small-files
   - usage-guidance
   - visual-regression-baseline
 similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/Chip.kt:Chip
-  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/component/ComponentItem.kt:ComponentItem
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipOutlined.kt:ChipOutlined
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipTinted.kt:ChipTinted
-  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/buttons/RebrandedButtonsConfigurator.kt:ConfiguredRebrandedButton
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/RadioButton.kt:Card
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/Tab.kt:Tab
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/CheckBox.kt:Card
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipDashed.kt:ChipDashed
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3c561a1fe443
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2b08d3ca3993
 ---
 
 # ChipSelectable
 
-[← all components](../../README.md) · 89.7 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 89.9 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -51,8 +52,8 @@ fingerprint: 3c561a1fe443
 ```mermaid
 radar-beta
   title ChipSelectable
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ChipSelectable"]{1.000, 0.854, 0.938, 0.892, 0.333, 0.833, 1.000, 1.000, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["ChipSelectable"]{1.000, 1.000, 0.745, 0.899, 0.892, 0.333, 0.808, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -60,23 +61,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 13 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 6 of 7 | 85% |
-| Documentation | 0.10 | 70% | 6 of 7 | 94% |
+| Accessibility | 0.15 | 80% | 3 of 3 | 100% |
+| Design Token Compliance | 0.12 | 60% | 3 of 3 | 100% |
+| API Design | 0.10 | 70% | 5 of 7 | 74% |
+| Documentation | 0.10 | 70% | 6 of 7 | 90% |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 81% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
-| Composition & Integration | 0.05 | 50% | 2 of 2 · 1 could not be checked | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -87,25 +86,34 @@ radar-beta
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 1796 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
+| Input naming | API Design | 40% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: leadingIcon (slot), trailingIcon (slot), content (slot). |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Keyboard operability (Accessibility), Focus management (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
-> [!WARNING]
->
-> Rhodist could not work out what this component renders. Accessibility is left out of its score rather than scored, because every accessibility check looks at what the component renders.
+2 elements, nested 2 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+
+```text
+SparkChipSelectable  clickable  ·  selected="(dynamic)"  ·  disabled="(dynamic)"  ·  2 styles
+└─ ChipContent       2 styles
+```
+
+**Notes on these elements.** Each is a fact about that element, not a check's verdict on the component.
+
+- (!) **SparkChipSelectable** — Interactive, with no accessible name.
 
 ## What it is built on
 
-This component renders no other component.
+| Component | From | Score |
+| :--- | :--- | ---: |
+| [ChipContent](spark-chipcontent.md) | — | 74.6 |
+| [SparkChipSelectable](spark-sparkchipselectable.md) | — | 85.3 |
 
 ## What is built on it
 
@@ -113,8 +121,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ChipSelection](spark-catalog-chipselection.md) | 54.5 |
-| [ConfiguredChip](spark-catalog-configuredchip.md) | 66.4 |
+| [ChipSelection](spark-catalog-chipselection.md) | 58.9 |
+| [ConfiguredChip](spark-catalog-configuredchip.md) | 72.3 |
 
 ## How it compares
 
@@ -124,14 +132,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ChipSelectable: [0.93, 0.50] radius: 8, color: #1a7f37
-    Chip: [0.82, 0.53]
-    ComponentItem: [0.26, 0.10]
-    ChipOutlined +1 tied: [0.26, 0.48]
-    ConfiguredRebrandedButton: [0.23, 0.15]
-    ChipDashed: [0.14, 0.48]
-    FileUploadSingleButton: [0.13, 0.38]
-    FileUploadButton: [0.09, 0.31]
-    RatingFull: [0.08, 0.53]
+    Chip: [0.82, 0.52]
+    Card · spark: [0.41, 0.52]
+    Tab: [0.34, 0.47]
+    Card · spark: [0.21, 0.54]
+    ChipDashed: [0.17, 0.41]
+    SparkChipSelectable: [0.15, 0.40]
+    RadioButtonLabelled: [0.08, 0.40]
+    ConfiguredChip: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -142,49 +150,50 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.13 | 1 | [Chip](spark-chip.md) |
-| 0.29 | 1 | [ComponentItem](spark-catalog-componentitem.md) |
-| 0.29 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
-| 0.30 | 1 | [ConfiguredRebrandedButton](spark-catalog-configuredrebrandedbutton.md) |
-| 0.32 | 1 | [ChipDashed](spark-chipdashed.md) |
-| 0.33 | 1 | [FileUploadSingleButton](spark-fileuploadsinglebutton.md) |
-| 0.34 | 1 | [FileUploadButton](spark-fileuploadbutton.md) |
-| 0.34 | 1 | [RatingFull](spark-ratingfull.md) |
-| 0.35 | 1 | [Stepper](spark-stepper.md) |
-| 0.35 | 1 | [Circular](spark-circular.md) |
-| 0.35 | 1 | [CascaderSelectMenu](../tusen-ai-naive-ui/naive-ui-cascaderselectmenu.md) |
-| 0.35 | 1 | [Progressbar](spark-progressbar.md) |
-| 0.35 | 1 | [ConfiguredCard](spark-catalog-configuredcard.md) |
-| 0.35 | 1 | [StepperForm](spark-stepperform.md) |
-| 0.35 | 1 | [Badge](spark-badge.md) |
-| 0.35 | 1 | [NavHostSpark](spark-catalog-navhostspark.md) |
-| 0.35 | 1 | [RatingSimpleLarge](spark-ratingsimplelarge.md) |
-| 0.36 | 2 | [MainButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-supportbutton.md) |
-| 0.36 | 1 | [RepeatOnLongPress](spark-repeatonlongpress.md) |
-| 0.36 | 1 | [TabsTab](../mui-base-ui/base-ui-react-tabstab.md) |
-| 0.36 | 1 | [TabsPanel](../mui-base-ui/base-ui-react-tabspanel.md) |
-| 0.36 | 1 | [Snackbar](spark-snackbar.md) |
-| 0.36 | 1 | [ButtonGroup](spark-catalog-buttongroup.md) |
-| 0.36 | 1 | [NavigationRailItem](spark-navigationrailitem.md) |
-| 0.36 | 2 | [ProgressTrackerColumn](spark-progresstrackercolumn.md), [ProgressTrackerRow](spark-progresstrackerrow.md) |
-| 0.36 | 2 | [MainButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-supportbutton.md) |
-| 0.36 | 1 | [DialogOpenOnMountOpener](../sveltejs-kit/tests-dialogopenonmountopener.md) |
-| 0.36 | 1 | [ButtonSingleSelect](spark-buttonsingleselect.md) |
-| 0.36 | 1 | [RatingSimple](spark-ratingsimple.md) |
-| 0.36 | 1 | [Text](spark-core-text.md) |
-| 0.36 | 1 | [BadgeIntentPreview](spark-badgeintentpreview.md) |
-| 0.37 | 1 | [Content](spark-content.md) |
-| 0.37 | 1 | [ColorTrigger](../ant-design-ant-design/antd-colortrigger.md) |
-| 0.37 | 3 | [IconToggleButtonContrast](spark-icontogglebuttoncontrast.md), [IconToggleButtonFilled](spark-icontogglebuttonfilled.md), [IconToggleButtonGhost](spark-icontogglebuttonghost.md) |
+| 0.18 | 1 | [Chip](spark-chip.md) |
+| 0.28 | 1 | [Card · spark](spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-card.md) |
+| 0.30 | 1 | [Tab](spark-tab.md) |
+| 0.33 | 1 | [Card · spark](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-card.md) |
+| 0.34 | 1 | [ChipDashed](spark-chipdashed.md) |
+| 0.35 | 1 | [SparkChipSelectable](spark-sparkchipselectable.md) |
+| 0.36 | 1 | [RadioButtonLabelled](spark-radiobuttonlabelled.md) |
+| 0.36 | 1 | [ConfiguredChip](spark-catalog-configuredchip.md) |
+| 0.37 | 1 | [SparkTab](spark-sparktab.md) |
+| 0.37 | 1 | [SparkButtonContrast](spark-sparkbuttoncontrast.md) |
+| 0.37 | 1 | [IconButton](spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
+| 0.37 | 1 | [NavigationRailItem](spark-navigationrailitem.md) |
+| 0.38 | 1 | [SparkSelectionCard](spark-sparkselectioncard.md) |
+| 0.38 | 1 | [DropdownMenuItem](spark-dropdownmenuitem.md) |
+| 0.38 | 1 | [NavigationDrawerItem](spark-navigationdraweritem.md) |
+| 0.38 | 1 | [SparkNavigationDrawerItem](spark-sparknavigationdraweritem.md) |
+| 0.38 | 1 | [OutlinedIconButton](spark-outlinediconbutton.md) |
+| 0.38 | 1 | [ButtonFilled](spark-buttonfilled.md) |
+| 0.39 | 2 | [FilledIconButton](spark-fillediconbutton.md), [FilledTonalIconButton](spark-filledtonaliconbutton.md) |
+| 0.39 | 2 | [ButtonContrast](spark-buttoncontrast.md), [ButtonGhost](spark-buttonghost.md) |
+| 0.39 | 2 | [SparkButtonPrimary](spark-sparkbuttonprimary.md), [SparkButtonSecondary](spark-sparkbuttonsecondary.md) |
+| 0.39 | 1 | [SparkButtonAi](spark-sparkbuttonai.md) |
+| 0.39 | 1 | [SparkChip](spark-sparkchip.md) |
+| 0.39 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
+| 0.40 | 1 | [CheckboxLabelled](spark-checkboxlabelled.md) |
+| 0.40 | 2 | [RadioButton](spark-radiobutton.md), [Standalone](spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-standalone.md) |
+| 0.40 | 1 | [SparkNavigationRailItem](spark-sparknavigationrailitem.md) |
+| 0.40 | 1 | [SparkButtonGhost](spark-sparkbuttonghost.md) |
+| 0.40 | 1 | [SparkButtonTertiary](spark-sparkbuttontertiary.md) |
+| 0.40 | 1 | [ButtonOutlined](spark-buttonoutlined.md) |
+| 0.41 | 1 | [SparkButtonSuccess](spark-sparkbuttonsuccess.md) |
+| 0.41 | 1 | [ExtendedFloatingActionButton](spark-extendedfloatingactionbutton.md) |
+| 0.41 | 1 | [ButtonTinted](spark-buttontinted.md) |
+| 0.41 | 1 | [SparkButtonBoost](spark-sparkbuttonboost.md) |
+| 0.42 | 1 | [RouteToRebrandedButton](spark-routetorebrandedbutton.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/chips/Chip.kt`
-- Read on 2026-12-02
-- Fingerprint `3c561a1fe443`
+- Read on 2026-12-04
+- Fingerprint `2b08d3ca3993`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

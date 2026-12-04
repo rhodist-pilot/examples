@@ -44,9 +44,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combinations/tabs-in-dialog.tsx:App
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/appear.tsx:AppearExample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: de427670cf53
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 68b847bc71c9
 ---
 
 # DropdownWithAdjacentButtons
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 22%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -111,12 +111,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 19% | The component delivers 418.9 KB of code from outside its repository, most of it from downshift, @floating-ui/core, prop-types. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -165,14 +159,14 @@ div                                  3 styles, 3 hardcoded
 | :--- | :--- | ---: |
 | Button | `@spark-ui/components/button` | _not audited_ |
 | Dropdown | `@spark-ui/components/dropdown` | _not audited_ |
-| [Dropdown.Item](spark-ui-components-dropdown-item.md) | `@spark-ui/components/dropdown` | 75.9 |
-| [Dropdown.Items](spark-ui-components-dropdown-items.md) | `@spark-ui/components/dropdown` | 75.9 |
-| [Dropdown.LeadingIcon](spark-ui-components-dropdown-leadingicon.md) | `@spark-ui/components/dropdown` | 70.4 |
-| [Dropdown.Popover](spark-ui-components-dropdown-popover.md) | `@spark-ui/components/dropdown` | 78.6 |
-| [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) | `@spark-ui/components/dropdown` | 79.9 |
-| [Dropdown.Value](spark-ui-components-dropdown-value.md) | `@spark-ui/components/dropdown` | 75.6 |
+| [Dropdown.Item](spark-ui-components-dropdown-item.md) | `@spark-ui/components/dropdown` | 76.7 |
+| [Dropdown.Items](spark-ui-components-dropdown-items.md) | `@spark-ui/components/dropdown` | 76.7 |
+| [Dropdown.LeadingIcon](spark-ui-components-dropdown-leadingicon.md) | `@spark-ui/components/dropdown` | 71.2 |
+| [Dropdown.Popover](spark-ui-components-dropdown-popover.md) | `@spark-ui/components/dropdown` | 79.3 |
+| [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) | `@spark-ui/components/dropdown` | 80.5 |
+| [Dropdown.Value](spark-ui-components-dropdown-value.md) | `@spark-ui/components/dropdown` | 76.3 |
 | FormField | `@spark-ui/components/form-field` | _not audited_ |
-| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.1 |
+| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.8 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -213,8 +207,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) |
 | 0.27 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-react-page-examples-combobox-combobox-open-on-focus-1c87aa2d-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-combobox-with-pure-tailwind-7d0de562-home.md) |
 | 0.27 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-combobox-countries-home.md) |
-| 0.27 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-listbox-overlaps-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-listbox-listbox-with-pure-tailwind-ba307042-home.md) |
 | 0.27 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md) |
+| 0.27 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-listbox-overlaps-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-listbox-listbox-with-pure-tailwind-ba307042-home.md) |
 | 0.27 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
 | 0.27 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-select-page-page.md) |
 | 0.27 | 1 | [DropdownMenuMultipleTest](../sveltejs-kit/tests-dropdownmenumultipletest.md) |
@@ -243,7 +237,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/components/dropdown-with-adjacent-buttons/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `de427670cf53`
+- Read on 2026-12-04
+- Fingerprint `68b847bc71c9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

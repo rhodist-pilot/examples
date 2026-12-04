@@ -35,9 +35,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Indeterminate/View/UIKit/SparkUIProgressBarIndeterminate.swift:SparkUIProgressBarIndeterminate
   - NG-ZORRO/ng-zorro-antd#components/image/image-group.component.ts:NzImageGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d9b85341ce8c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b784f2fe94a6
 ---
 
 # TabList
@@ -67,7 +67,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -92,7 +92,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -114,12 +113,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TabList · fixture/feature-vue-compound: [0.93, 0.50] radius: 8, color: #1a7f37
-    TabList · headlessui/vue: [0.82, 0.36]
+    TabList · headlessui/vue: [0.82, 0.35]
     CarouselDots: [0.58, 0.13]
-    NzCardTab: [0.37, 0.28]
+    NzCardTab: [0.37, 0.27]
     SparkUIProgressBarIndeterminate: [0.25, 0.49]
-    NzImageGroup: [0.19, 0.31]
-    SparkUIProgressBar: [0.12, 0.47]
+    NzImageGroup: [0.20, 0.29]
+    SparkUIProgressBar: [0.13, 0.47]
     Loading: [0.10, 0.21]
     LoadingBarProvider: [0.08, 0.10]
 ```
@@ -162,7 +161,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `feature-vue-compound/src/Tabs/Tabs.ts`
-- Read on 2026-12-02
-- Fingerprint `d9b85341ce8c`
+- Read on 2026-12-04
+- Fingerprint `b784f2fe94a6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

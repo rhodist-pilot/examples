@@ -47,9 +47,9 @@ similar:
   - ant-design/ant-design#components/tree-select/index.tsx:TreeSelect
   - ant-design/ant-design#components/timeline/Timeline.tsx:Timeline
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c9bf5d958622
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 291769d7c4e5
 ---
 
 # Dropdown
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 65% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 69%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 20%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -116,7 +116,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -158,7 +157,7 @@ quadrantChart
     TreeSelect: [0.32, 0.65]
     Timeline: [0.14, 0.10]
     Tree: [0.13, 0.71]
-    List.Item: [0.10, 0.61]
+    List.Item: [0.09, 0.61]
     Watermark: [0.08, 0.50]
 ```
 
@@ -183,38 +182,38 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.41 | 1 | [InputNumber](antd-inputnumber.md) |
 | 0.41 | 1 | [BorderBeam](antd-borderbeam.md) |
-| 0.41 | 1 | [Tag](antd-tag.md) |
+| 0.42 | 1 | [Tag](antd-tag.md) |
 | 0.42 | 1 | [Masonry](antd-masonry.md) |
 | 0.42 | 1 | [RefAutoComplete](antd-refautocomplete.md) |
-| 0.42 | 1 | [FileUploadButton](../leboncoin-spark-android/spark-fileuploadbutton.md) |
 | 0.42 | 1 | [Badge](antd-badge.md) |
+| 0.42 | 1 | [FileUploadButton](../leboncoin-spark-android/spark-fileuploadbutton.md) |
 | 0.43 | 1 | [StatusProvider](antd-statusprovider.md) |
 | 0.43 | 1 | [Breadcrumb](antd-breadcrumb.md) |
 | 0.43 | 1 | [Form](antd-form.md) |
 | 0.43 | 1 | [NzBadge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbadge.md) |
-| 0.43 | 1 | [Carousel](antd-carousel.md) |
 | 0.43 | 1 | [Pagination](antd-pagination.md) |
+| 0.43 | 1 | [Carousel](antd-carousel.md) |
 | 0.43 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.43 | 1 | [Form.Item](antd-form-item.md) |
-| 0.44 | 1 | [Form.List](antd-form-list.md) |
+| 0.43 | 1 | [Form.List](antd-form-list.md) |
 | 0.44 | 1 | [Progress](antd-components-progress-progress-progress.md) |
 | 0.44 | 1 | [FloatButton](antd-floatbutton.md) |
+| 0.44 | 1 | [NzCheckList](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklist.md) |
+| 0.44 | 1 | [OverrideProvider](antd-overrideprovider.md) |
 | 0.44 | 1 | [Circular](../leboncoin-spark-android/spark-circular.md) |
 | 0.44 | 1 | [Card](antd-card.md) |
-| 0.44 | 1 | [OverrideProvider](antd-overrideprovider.md) |
-| 0.44 | 1 | [NzCheckList](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklist.md) |
 | 0.44 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
 | 0.44 | 1 | [NoFormStyle](antd-noformstyle.md) |
-| 0.44 | 1 | [Space](antd-space.md) |
-| 0.44 | 1 | [Spin](antd-spin.md) |
 | 0.44 | 1 | [Indicator](antd-indicator.md) |
+| 0.44 | 1 | [Spin](antd-spin.md) |
+| 0.44 | 1 | [Space](antd-space.md) |
 | 0.44 | 1 | [StepperForm](../leboncoin-spark-android/spark-stepperform.md) |
 | 0.44 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
 
 ## Where these numbers came from
 
 - Source: `components/dropdown/dropdown.tsx`
-- Read on 2026-12-02
-- Fingerprint `c9bf5d958622`
+- Read on 2026-12-04
+- Fingerprint `291769d7c4e5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

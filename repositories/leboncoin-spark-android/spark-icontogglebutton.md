@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 86.02
+version: 5.1.0
+score: 86.48
 dimensions:
   accessibility: 1
   api-design: 0.875
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.8923
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 8
 failing:
   - component-description
@@ -38,14 +38,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/Switch.kt:Card
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/Switch.kt:Standalone
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 983029e03f7d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b6830afb4472
 ---
 
 # IconToggleButton
 
-[← all components](../../README.md) · 86.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 86.5 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -54,8 +54,8 @@ fingerprint: 983029e03f7d
 ```mermaid
 radar-beta
   title IconToggleButton
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
-  curve c["IconToggleButton"]{1.000, 1.000, 0.875, 0.357, 0.892, 0.333, 1.000, 1.000, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["IconToggleButton"]{1.000, 1.000, 0.875, 0.357, 0.892, 0.333, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,14 +70,14 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -98,7 +98,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -125,13 +124,13 @@ quadrantChart
     y-axis Low quality --> High quality
     IconToggleButton: [0.93, 0.50] radius: 8, color: #1a7f37
     FilledIconToggleButton +1 tied: [0.82, 0.50]
-    OutlinedIconToggleButton: [0.81, 0.56]
-    Card · spark: [0.69, 0.90]
-    Standalone +1 tied: [0.66, 0.87]
-    IconToggleButtonContrast +4 tied: [0.61, 0.86]
-    SwitchLabelled: [0.41, 0.77]
-    SparkSwitch: [0.19, 0.28]
-    SparkRangeSlider: [0.08, 0.25]
+    OutlinedIconToggleButton: [0.81, 0.55]
+    Card · spark: [0.68, 0.90]
+    Standalone +1 tied: [0.65, 0.88]
+    IconToggleButtonContrast +4 tied: [0.62, 0.83]
+    SwitchLabelled: [0.40, 0.80]
+    SparkSwitch: [0.18, 0.17]
+    SparkRangeSlider: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -148,11 +147,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 2 | [Standalone](spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-standalone.md), [Switch](spark-switch.md) |
 | 0.18 | 5 | [IconToggleButtonContrast](spark-icontogglebuttoncontrast.md), [IconToggleButtonFilled](spark-icontogglebuttonfilled.md), [IconToggleButtonGhost](spark-icontogglebuttonghost.md), [IconToggleButtonOutlined](spark-icontogglebuttonoutlined.md), [IconToggleButtonTinted](spark-icontogglebuttontinted.md) |
 | 0.24 | 1 | [SwitchLabelled](spark-switchlabelled.md) |
-| 0.30 | 1 | [SparkSwitch](spark-sparkswitch.md) |
+| 0.31 | 1 | [SparkSwitch](spark-sparkswitch.md) |
 | 0.34 | 1 | [SparkRangeSlider](spark-sparkrangeslider.md) |
 | 0.34 | 1 | [TooltipBox](spark-tooltipbox.md) |
-| 0.34 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
 | 0.34 | 1 | [RangeSlider](spark-rangeslider.md) |
+| 0.34 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
 | 0.35 | 1 | [TextField](spark-textfield.md) |
 | 0.35 | 5 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](spark-sparkpermanentdrawersheet.md) |
 | 0.35 | 1 | [Vertical](spark-vertical.md) |
@@ -160,10 +159,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
 | 0.36 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.36 | 1 | [SparkTag](spark-sparktag.md) |
-| 0.36 | 1 | [OutlinedCard](spark-outlinedcard.md) |
-| 0.36 | 1 | [Card · spark](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
-| 0.36 | 1 | [ElevatedCard](spark-elevatedcard.md) |
 | 0.36 | 2 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](spark-sparkpermanentnavigationdrawer.md) |
+| 0.36 | 1 | [OutlinedCard](spark-outlinedcard.md) |
+| 0.36 | 1 | [ElevatedCard](spark-elevatedcard.md) |
+| 0.36 | 1 | [Card · spark](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
 | 0.36 | 1 | [Horizontal](spark-horizontal.md) |
 | 0.36 | 1 | [BadgedBox](spark-badgedbox.md) |
 | 0.36 | 1 | [NavigationRail](spark-navigationrail.md) |
@@ -176,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/icons/IconToggleButton.kt`
-- Read on 2026-12-02
-- Fingerprint `983029e03f7d`
+- Read on 2026-12-04
+- Fingerprint `b6830afb4472`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

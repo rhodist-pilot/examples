@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-tick-labels.svelte:SliderDemoTickLabels
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-ticks.svelte:SliderDemoTicks
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7ceaf372700d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 457156e07fb0
 ---
 
 # SliderDemoCustomSteps
@@ -131,12 +131,12 @@ quadrantChart
     SliderDemoCustomSteps: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxPageScrollTest: [0.82, 0.65]
     SliderDemoMultiple +3 tied: [0.77, 0.50]
-    ContextMenuRapidTest: [0.31, 0.64]
+    ContextMenuRapidTest: [0.31, 0.65]
     CheckboxDemo +1 tied: [0.11, 0.54]
     BorderIllustrationView +2 tied: [0.09, 0.90]
-    LabeledSwitchGroupExample: [0.09, 0.62]
-    SwitchDemo: [0.08, 0.55]
+    LabeledSwitchGroupExample: [0.09, 0.59]
     Loader: [0.08, 0.56]
+    SwitchDemo: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -153,14 +153,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 2 | [CheckboxDemo](docs-checkboxdemo.md), [LabelDemo](docs-labeldemo.md) |
 | 0.16 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.16 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
-| 0.16 | 1 | [SwitchDemo](docs-switchdemo.md) |
 | 0.16 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
+| 0.16 | 1 | [SwitchDemo](docs-switchdemo.md) |
 | 0.17 | 1 | [ToggleDemo](docs-toggledemo.md) |
 | 0.17 | 2 | [DateFieldDemo](docs-datefielddemo.md), [TimeFieldDemo](docs-timefielddemo.md) |
 | 0.17 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.17 | 1 | [ComboboxDemoTransition](docs-comboboxdemotransition.md) |
-| 0.17 | 1 | [DatePickerDemo](docs-datepickerdemo.md) |
 | 0.18 | 1 | [NzNotificationContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nznotificationcontainer.md) |
+| 0.18 | 1 | [DatePickerDemo](docs-datepickerdemo.md) |
 | 0.18 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.18 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.18 | 1 | [HomeSlider](docs-homeslider.md) |
@@ -183,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/slider-demo-custom-steps.svelte`
-- Read on 2026-12-02
-- Fingerprint `7ceaf372700d`
+- Read on 2026-12-04
+- Fingerprint `457156e07fb0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

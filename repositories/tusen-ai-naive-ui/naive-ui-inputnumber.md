@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 52.14
+score: 54.5
 dimensions:
   accessibility: null
   api-design: 0.6073
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 18
+  versioning: 1
+findings: 17
 failing:
   - changelog
   - component-description
@@ -33,7 +33,6 @@ failing:
   - input-defaults
   - input-documentation
   - locale-aware-formatting
-  - semver-compliance
   - simple-functions
   - small-files
   - ssr-compatibility
@@ -48,14 +47,14 @@ similar:
   - tusen-ai/naive-ui#src/mention/src/Mention.tsx:Mention
   - tusen-ai/naive-ui#src/tree-select/src/TreeSelect.tsx:TreeSelect
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9a986ff42b09
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6de98b784566
 ---
 
 # InputNumber
 
-[← all components](../../README.md) · 52.1 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 54.5 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -65,7 +64,7 @@ fingerprint: 9a986ff42b09
 radar-beta
   title InputNumber
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["InputNumber"]{1.000, 0.607, 0.143, 0.000, 0.500, 0.618, 1.000, 0.000, 0.700, 0.375, 0.333, 1.000}
+  curve c["InputNumber"]{1.000, 0.607, 0.143, 0.000, 0.500, 0.618, 1.000, 0.000, 0.700, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -80,11 +79,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 62%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 70% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
@@ -101,7 +100,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: autofocus, loading, placeholder, defaultValue, value, step, min, max, size, disabled, validator, bordered, showButton, buttonPlacement, inputProps, readonly, clearable, keyboard, updateValueOnInput, round, parse, format, precision, status, onUpdate:value, onUpdateValue, onFocus, onBlur, onClear, onChange. |
 | Locale-aware formatting | Internationalization | 0% | Dates, numbers and currency are formatted for the reader's locale. | Use locale-aware formatting APIs for dates, numbers and currency. A hardcoded format is correct in one locale and wrong in hundreds. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 89 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -127,9 +125,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -158,11 +154,11 @@ quadrantChart
     InputNumber: [0.93, 0.50] radius: 8, color: #1a7f37
     InputOtp: [0.82, 0.76]
     AutoComplete: [0.74, 0.69]
-    Transfer · naive-ui: [0.63, 0.90]
-    Mention: [0.52, 0.59]
-    TreeSelect: [0.47, 0.72]
-    DynamicInput: [0.21, 0.78]
-    TimePicker: [0.17, 0.66]
+    Transfer · naive-ui: [0.62, 0.90]
+    Mention: [0.52, 0.60]
+    TreeSelect: [0.48, 0.69]
+    DynamicInput: [0.20, 0.78]
+    TimePicker: [0.17, 0.67]
     TransferFilter · naive-ui: [0.08, 0.90]
 ```
 
@@ -209,8 +205,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.47 | 1 | [Pagination](naive-ui-pagination.md) |
 | 0.47 | 1 | [PopselectPanel](naive-ui-popselectpanel.md) |
 | 0.48 | 1 | [TransferListItem · naive-ui](naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
-| 0.48 | 1 | [Progress](naive-ui-progress.md) |
 | 0.48 | 1 | [ColorPicker](naive-ui-colorpicker.md) |
+| 0.48 | 1 | [Progress](naive-ui-progress.md) |
 | 0.48 | 1 | [QrCode](naive-ui-qrcode.md) |
 | 0.49 | 1 | [Spin](naive-ui-spin.md) |
 | 0.49 | 1 | [Watermark](naive-ui-watermark.md) |
@@ -218,7 +214,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/input-number/src/InputNumber.tsx`
-- Read on 2026-12-02
-- Fingerprint `9a986ff42b09`
+- Read on 2026-12-04
+- Fingerprint `6de98b784566`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

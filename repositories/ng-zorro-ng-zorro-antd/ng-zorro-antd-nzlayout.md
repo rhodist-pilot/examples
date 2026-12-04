@@ -40,9 +40,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/check-list/check-list-button.component.ts:NzCheckListButton
   - NG-ZORRO/ng-zorro-antd#components/layout/content.component.ts:NzContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5398e7db8580
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ab087fe8b230
 ---
 
 # NzLayout
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -105,12 +105,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 128300 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 19227 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -139,7 +133,7 @@ quadrantChart
     NzSpaceCompact: [0.82, 0.53]
     NzAvatarGroup +10 tied: [0.69, 0.52]
     NzFormItem: [0.60, 0.38]
-    Form: [0.39, 0.27]
+    Form: [0.38, 0.27]
     RadioGroupItem: [0.19, 0.48]
     Menu: [0.18, 0.51]
     Accordion: [0.14, 0.37]
@@ -158,7 +152,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 11 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 5 more |
 | 0.15 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
 | 0.16 | 1 | [Form](../ant-design-compatible/ant-design-compatible-form.md) |
-| 0.18 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
+| 0.17 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
 | 0.18 | 1 | [Menu](../tailwindlabs-headlessui/headlessui-react-menu.md) |
 | 0.18 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.18 | 1 | [TableCaption](../huntabyte-bits-ui/docs-tablecaption.md) |
@@ -166,16 +160,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.18 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
 | 0.18 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
-| 0.18 | 1 | [TextareaGroup](../leboncoin-spark-web/spark-ui-components-textareagroup.md) |
 | 0.18 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
+| 0.18 | 1 | [TextareaGroup](../leboncoin-spark-web/spark-ui-components-textareagroup.md) |
 | 0.18 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.19 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
 | 0.19 | 1 | [LinkBox](../leboncoin-spark-web/spark-ui-components-linkbox.md) |
 | 0.19 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
+| 0.19 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.19 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.19 | 1 | [Root](../leboncoin-spark-web/spark-ui-components-root.md) |
 | 0.19 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
-| 0.19 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 
 > [!NOTE]
 >
@@ -184,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/layout/layout.component.ts`
-- Read on 2026-12-02
-- Fingerprint `5398e7db8580`
+- Read on 2026-12-04
+- Fingerprint `ab087fe8b230`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

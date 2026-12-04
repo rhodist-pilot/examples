@@ -41,9 +41,9 @@ similar:
   - react-component/steps#es/StepIcon.js:StepIcon
   - mui/base-ui#utils/FloatingPortalLite.mjs:FloatingPortalLite
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9c3096a2b20b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9db671e73980
 ---
 
 # InternalPanel
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,11 +127,11 @@ quadrantChart
     InternalPanel: [0.93, 0.50] radius: 8, color: #1a7f37
     TabsIndicator: [0.82, 0.38]
     PanelContent: [0.73, 0.10]
-    GroupHeaderWithRef: [0.54, 0.16]
+    GroupHeaderWithRef: [0.55, 0.16]
     StepIcon: [0.52, 0.25]
     FloatingPortalLite: [0.31, 0.21]
-    Content: [0.29, 0.29]
-    Slider.MaxValue +1 tied: [0.10, 0.70]
+    Content: [0.30, 0.29]
+    Slider.MaxValue +1 tied: [0.10, 0.72]
     Flex: [0.08, 0.52]
 ```
 
@@ -153,8 +152,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.17 | 1 | [Flex](antd-flex.md) |
 | 0.17 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
-| 0.18 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
 | 0.18 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
+| 0.18 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
 | 0.18 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.18 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.18 | 1 | [LabelledDivider](../leboncoin-spark-android/spark-labelleddivider.md) |
@@ -162,21 +161,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [Switch](../leboncoin-spark-web/spark-ui-components-switch.md) |
 | 0.19 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.19 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
-| 0.20 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.20 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
+| 0.20 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.20 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
 | 0.21 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.21 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
-| 0.21 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
 | 0.21 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
+| 0.21 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
 | 0.21 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.21 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
-| 0.22 | 2 | [ToastDescription](../mui-base-ui/base-ui-react-toastdescription.md), [ToastTitle](../mui-base-ui/base-ui-react-toasttitle.md) |
-| 0.22 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
 | 0.22 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
+| 0.22 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
+| 0.22 | 2 | [ToastDescription](../mui-base-ui/base-ui-react-toastdescription.md), [ToastTitle](../mui-base-ui/base-ui-react-toasttitle.md) |
 | 0.22 | 1 | [SliderValue](../mui-base-ui/base-ui-react-slidervalue.md) |
 | 0.22 | 1 | [Placeholder](../ant-design-x/ant-design-x-placeholder.md) |
-| 0.22 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
+| 0.22 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
 
 > [!NOTE]
 >
@@ -185,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/splitter/Panel.tsx`
-- Read on 2026-12-02
-- Fingerprint `9c3096a2b20b`
+- Read on 2026-12-04
+- Fingerprint `9db671e73980`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

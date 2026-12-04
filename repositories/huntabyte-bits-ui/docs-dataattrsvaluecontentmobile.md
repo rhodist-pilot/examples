@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/css-vars/css-vars-details-mobile.svelte:CssVarsDetailsMobile
   - huntabyte/bits-ui#docs/src/lib/components/demos/toolbar-demo.svelte:ToolbarDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9728a348b02a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1ca5a791eb54
 ---
 
 # DataAttrsValueContentMobile
@@ -140,7 +140,7 @@ Popover.Root
 | Code | `#lib/components/markdown/code.svelte` | _not audited_ |
 | [Info](../haruaki07-phosphor-svelte/i/phosphor-svelte-info.md) | `phosphor-svelte/lib/Info` | 57.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 76.6 |
 | PopoverContent | `#lib/components/ui/popover/popover-content.svelte` | _not audited_ |
 | ScrollArea | `#lib/components/ui/scroll-area.svelte` | _not audited_ |
 | Separator.Root | `bits-ui` | _not audited_ |
@@ -168,7 +168,7 @@ quadrantChart
     TooltipDemoTether: [0.59, 0.44]
     CssVarsDetailsMobile: [0.58, 0.67]
     ToolbarDemo: [0.38, 0.41]
-    Toc: [0.36, 0.53]
+    Toc: [0.35, 0.53]
     MeterDemoCustom +1 tied: [0.10, 0.37]
     PopoverDemoHover: [0.08, 0.60]
 ```
@@ -192,15 +192,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [PropsTypeContentMobile](docs-propstypecontentmobile.md) |
 | 0.15 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
 | 0.15 | 1 | [AccordionDemo](docs-accordiondemo.md) |
-| 0.16 | 1 | [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) |
+| 0.15 | 1 | [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) |
 | 0.16 | 2 | [AvatarDemoLinkPreview](docs-avatardemolinkpreview.md), [LinkPreviewDemo](docs-linkpreviewdemo.md) |
 | 0.16 | 2 | [ComboboxDemo](docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](docs-comboboxdemoautoscrolldelay.md) |
 | 0.16 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
 | 0.16 | 3 | [RadioGroupDemo](docs-radiogroupdemo.md), [RadioGroupDemoDisabled](docs-radiogroupdemodisabled.md), [RadioGroupDemoReadonly](docs-radiogroupdemoreadonly.md) |
 | 0.16 | 1 | [DialogDemo](docs-dialogdemo.md) |
 | 0.17 | 1 | [ContextMenuDemoNested](docs-contextmenudemonested.md) |
-| 0.17 | 1 | [TooltipDemoDelayDuration](docs-tooltipdemodelayduration.md) |
 | 0.17 | 1 | [MeterDemo](docs-meterdemo.md) |
+| 0.17 | 1 | [TooltipDemoDelayDuration](docs-tooltipdemodelayduration.md) |
 | 0.17 | 1 | [PropsTable](docs-propstable.md) |
 | 0.17 | 1 | [TooltipDemoSkipDelay](docs-tooltipdemoskipdelay.md) |
 | 0.18 | 1 | [MenubarMenuTest](../sveltejs-kit/tests-menubarmenutest.md) |
@@ -222,7 +222,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/api-ref/data-attrs/data-attrs-value-content-mobile.svelte`
-- Read on 2026-12-02
-- Fingerprint `9728a348b02a`
+- Read on 2026-12-04
+- Fingerprint `1ca5a791eb54`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

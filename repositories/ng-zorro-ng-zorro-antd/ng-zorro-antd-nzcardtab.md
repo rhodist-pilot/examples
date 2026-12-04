@@ -39,9 +39,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/list/list-item-cell.ts:NzListItemAction
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/checkbox/components/checkbox-input.svelte:CheckboxInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6a4ca3ddbf5b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2783e82c4ab5
 ---
 
 # NzCardTab
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -94,12 +94,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 1 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -121,7 +115,7 @@ quadrantChart
     y-axis Low quality --> High quality
     NzCardTab: [0.93, 0.50] radius: 8, color: #1a7f37
     NzImageGroup: [0.82, 0.53]
-    NzOptionGroup: [0.40, 0.53]
+    NzOptionGroup: [0.39, 0.53]
     NzDescriptionsItem: [0.33, 0.48]
     NzListItemAction: [0.26, 0.41]
     CheckboxInput +5 tied: [0.12, 0.28]
@@ -151,8 +145,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
 | 0.14 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
 | 0.14 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
-| 0.14 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
 | 0.14 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
+| 0.14 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
 | 0.14 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
 | 0.15 | 1 | [Portal](../huntabyte-bits-ui/bits-ui-portal.md) |
 | 0.15 | 1 | [PopoverContent](../huntabyte-bits-ui/docs-popovercontent.md) |
@@ -166,7 +160,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/card/card-tab.component.ts`
-- Read on 2026-12-02
-- Fingerprint `6a4ca3ddbf5b`
+- Read on 2026-12-04
+- Fingerprint `2783e82c4ab5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

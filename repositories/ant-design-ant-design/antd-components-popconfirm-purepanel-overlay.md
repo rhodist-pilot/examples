@@ -40,14 +40,14 @@ failing:
   - usage-guidance
 similar:
   - ant-design/ant-design#components/back-top/index.tsx:BackTop
-  - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/appear.tsx:AppearExample
   - ant-design/ant-design#components/modal/ConfirmDialog.tsx:ConfirmContent
+  - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/appear.tsx:AppearExample
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-built-in-transition.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-virtual-with-empty-states.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d3b08e74a7e2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 095acf46e53e
 ---
 
 # Overlay
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 68% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 38%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 60% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -109,7 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -148,9 +147,9 @@ quadrantChart
     y-axis Low quality --> High quality
     Overlay: [0.93, 0.50] radius: 8, color: #1a7f37
     BackTop: [0.82, 0.41]
-    AppearExample: [0.72, 0.14]
-    ConfirmContent: [0.71, 0.62]
-    Home · playground-react: [0.46, 0.14]
+    ConfirmContent: [0.74, 0.62]
+    AppearExample: [0.73, 0.14]
+    Home · playground-react: [0.47, 0.14]
     Home · playground-react: [0.18, 0.10]
     TourPanel: [0.10, 0.55]
     ThoughtChain.Item: [0.10, 0.33]
@@ -166,8 +165,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.38 | 1 | [BackTop](antd-components-back-top-index-backtop.md) |
-| 0.39 | 1 | [AppearExample](../tailwindlabs-headlessui/playground-react-appearexample.md) |
 | 0.39 | 1 | [ConfirmContent](antd-confirmcontent.md) |
+| 0.39 | 1 | [AppearExample](../tailwindlabs-headlessui/playground-react-appearexample.md) |
 | 0.40 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) |
 | 0.40 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-combobox-combobox-virtual-with-empty-states-460d9d65-home.md) |
 | 0.41 | 1 | [TourPanel](antd-tourpanel.md) |
@@ -191,15 +190,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-dialog-sibling-dialogs-app.md) |
 | 0.43 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
 | 0.43 | 1 | [NzRateItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzrateitem.md) |
-| 0.43 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.43 | 1 | [CalendarHeader](antd-calendarheader.md) |
+| 0.43 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.43 | 1 | [NzNotification](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nznotification.md) |
 | 0.43 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
 | 0.43 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
 | 0.43 | 1 | [ColorPickerPanel](antd-colorpickerpanel.md) |
 | 0.43 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
-| 0.43 | 1 | [Checkbox](antd-checkbox.md) |
 | 0.43 | 1 | [DropdownMenuMultipleTest](../sveltejs-kit/tests-dropdownmenumultipletest.md) |
+| 0.43 | 1 | [Checkbox](antd-checkbox.md) |
 | 0.43 | 1 | [SeparatorDemo](../huntabyte-bits-ui/docs-separatordemo.md) |
 | 0.43 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-switch-switch-with-pure-tailwind-50fa8f3c-home.md) |
 | 0.44 | 1 | [PanelPicker](antd-panelpicker.md) |
@@ -211,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/popconfirm/PurePanel.tsx`
-- Read on 2026-12-02
-- Fingerprint `d3b08e74a7e2`
+- Read on 2026-12-04
+- Fingerprint `095acf46e53e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#e2e/components/carousel/index.tsx:CarouselImplementation
   - vercel/next.js#dist/esm/client/components/errors/graceful-degrade-boundary.js:GracefulDegradeBoundary
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bdfc099b1ea2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5876a4f31e7f
 ---
 
 # GradientColorBar
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -139,11 +138,11 @@ quadrantChart
     y-axis Low quality --> High quality
     GradientColorBar: [0.93, 0.50] radius: 8, color: #1a7f37
     ModeWatcherLite: [0.82, 0.52]
-    PageLoader +1 tied: [0.49, 0.10]
-    CarouselImplementation +3 tied: [0.45, 0.42]
-    TextareaGroup.LeadingIcon +2 tied: [0.41, 0.70]
-    Page · repo/ssr-testing +1 tied: [0.33, 0.22]
-    DumiDemo: [0.31, 0.23]
+    PageLoader +1 tied: [0.51, 0.10]
+    CarouselImplementation +3 tied: [0.46, 0.42]
+    TextareaGroup.LeadingIcon +2 tied: [0.42, 0.71]
+    Page · repo/ssr-testing +1 tied: [0.34, 0.22]
+    DumiDemo: [0.32, 0.23]
     Page · repo/ssr-testing +1 tied: [0.12, 0.22]
     Page · repo/ssr-testing: [0.08, 0.22]
 ```
@@ -165,7 +164,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.06 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-progress-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-switch-page-page.md) |
 | 0.07 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) |
 | 0.07 | 1 | [Form.Provider](antd-form-provider.md) |
-| 0.08 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-checkbox-page-page.md) |
+| 0.07 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-checkbox-page-page.md) |
 | 0.08 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-collapsible-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-toggle-group-page-page.md) |
 | 0.09 | 1 | [MultipleContent](../react-component-select/rc-component-select-multiplecontent.md) |
 | 0.09 | 1 | [MenuItem](../react-component-menu/rc-component-menu-menuitem.md) |
@@ -180,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/color-picker/components/PanelPicker/GradientColorBar.tsx`
-- Read on 2026-12-02
-- Fingerprint `bdfc099b1ea2`
+- Read on 2026-12-04
+- Fingerprint `5876a4f31e7f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

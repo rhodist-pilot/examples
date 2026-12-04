@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-web#documentation/helpers/ComponentDecisionTree/ComponentDecisionGuide.tsx:ComponentDecisionGuide
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/scrollable-page-with-dialog.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3db070492fdc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8e80c57111c4
 ---
 
 # FramerCommand
@@ -174,7 +174,7 @@ quadrantChart
     FramerCommand: [0.93, 0.50] radius: 8, color: #1a7f37
     Example: [0.82, 0.24]
     TooltipDemoControlledTriggerId: [0.48, 0.58]
-    AppearExample: [0.43, 0.10]
+    AppearExample: [0.42, 0.10]
     ComponentDecisionGuide: [0.34, 0.39]
     Home · playground-react: [0.31, 0.13]
     Home · playground-react: [0.24, 0.22]
@@ -232,7 +232,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/framer/framer-command.svelte`
-- Read on 2026-12-02
-- Fingerprint `3db070492fdc`
+- Read on 2026-12-04
+- Fingerprint `8e80c57111c4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

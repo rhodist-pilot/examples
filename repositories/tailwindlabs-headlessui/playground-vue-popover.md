@@ -45,9 +45,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-with-shadow-children.tsx:App
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/scrollable-dialog.tsx:Example
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3b249d9d31b2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f08383b8cb2c
 ---
 
 # Popover
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -113,12 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 42% | Raw bundle is 66303 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -185,7 +179,7 @@ quadrantChart
     y-axis Low quality --> High quality
     Popover: [0.93, 0.50] radius: 8, color: #1a7f37
     Home · playground-react: [0.82, 0.35]
-    DropdownMenuMultipleTest: [0.73, 0.90]
+    DropdownMenuMultipleTest: [0.74, 0.90]
     FocusTrap: [0.64, 0.56]
     App · playground-react: [0.53, 0.39]
     Example · playground-react: [0.43, 0.36]
@@ -232,7 +226,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Disclosure](playground-vue-disclosure.md) |
 | 0.30 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
 | 0.30 | 1 | [Home · playground-react](playground-react-page-examples-dialog-scrollable-page-with-dialog-eef25832-home.md) |
-| 0.31 | 1 | [PropCopy](../huntabyte-bits-ui/docs-propcopy.md) |
+| 0.30 | 1 | [PropCopy](../huntabyte-bits-ui/docs-propcopy.md) |
 | 0.31 | 1 | [MultipleElements](playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) |
 
 > [!NOTE]
@@ -242,7 +236,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/vue/src/components/popover/popover.vue`
-- Read on 2026-12-02
-- Fingerprint `3b249d9d31b2`
+- Read on 2026-12-04
+- Fingerprint `f08383b8cb2c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

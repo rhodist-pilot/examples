@@ -44,9 +44,9 @@ similar:
   - mui/base-ui#accordion/root/AccordionRoot.mjs:AccordionRoot
   - mui/base-ui#slider/root/SliderRoot.mjs:SliderRoot
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4f57c26adf95
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8e970270edfb
 ---
 
 # BaseSelect
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 52%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 72% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 74% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -113,7 +113,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Lint violations | Code Quality | 0% | Fix the 8 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
-| Dependency weight | Performance | 35% | The component delivers 183.7 KB of code from outside its repository, most of it from @rc-component/trigger, @rc-component/util, @rc-component/motion. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Dependency weight | Performance | 35% | The component delivers 184.5 KB of code from outside its repository, most of it from @rc-component/trigger, @rc-component/util, @rc-component/motion. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## What the linter found
 
@@ -136,9 +136,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -177,12 +175,12 @@ quadrantChart
     y-axis Low quality --> High quality
     BaseSelect: [0.93, 0.50] radius: 8, color: #1a7f37
     Input · rc-component/select: [0.82, 0.56]
-    Input · rc-component/input: [0.51, 0.90]
-    Cascader: [0.39, 0.86]
+    Input · rc-component/input: [0.52, 0.90]
+    Cascader: [0.40, 0.86]
     AccordionRoot: [0.38, 0.88]
     SliderRoot: [0.36, 0.75]
     Toggle: [0.30, 0.71]
-    SliderThumb: [0.23, 0.63]
+    SliderThumb: [0.24, 0.63]
     ToggleGroup: [0.08, 0.67]
 ```
 
@@ -224,14 +222,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.51 | 2 | [MeterRoot](../mui-base-ui/base-ui-react-meterroot.md), [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) |
 | 0.51 | 1 | [NavigationMenuPositioner](../mui-base-ui/base-ui-react-navigationmenupositioner.md) |
 | 0.51 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
-| 0.51 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.51 | 1 | [QRCode](../ant-design-ant-design/antd-qrcode.md) |
-| 0.51 | 1 | [FieldControl](../mui-base-ui/base-ui-react-fieldcontrol.md) |
+| 0.51 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.51 | 1 | [AccordionItem](../mui-base-ui/base-ui-react-accordionitem.md) |
+| 0.51 | 1 | [FieldControl](../mui-base-ui/base-ui-react-fieldcontrol.md) |
 | 0.51 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
 | 0.51 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
 | 0.51 | 1 | [RefSelectTrigger](rc-component-select-refselecttrigger.md) |
-| 0.51 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
+| 0.52 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
 | 0.52 | 1 | [Slider](../react-component-slider/rc-component-slider-slider.md) |
 
 > [!NOTE]
@@ -241,7 +239,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/BaseSelect/index.js`
-- Read on 2026-12-02
-- Fingerprint `4f57c26adf95`
+- Read on 2026-12-04
+- Fingerprint `8e970270edfb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

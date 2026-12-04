@@ -45,9 +45,9 @@ similar:
   - sveltejs/kit#tests/src/tests/accordion/accordion-multi-test.svelte:AccordionMultiTest
   - sveltejs/kit#tests/src/tests/accordion/accordion-single-test.svelte:AccordionSingleTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ec2136d6b070
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ae9e3bfbb40d
 ---
 
 # AccordionDemoCustom
@@ -138,7 +138,7 @@ quadrantChart
     CheckboxDemoCustom: [0.48, 0.50]
     SwitchDemoCustom: [0.42, 0.52]
     AccordionMultiTest +1 tied: [0.12, 0.90]
-    RangeCal +5 tied: [0.12, 0.25]
+    RangeCal +5 tied: [0.11, 0.25]
     DateRangeFieldSpreadPropsTest +2 tied: [0.10, 0.82]
     ScrollAreaThumb: [0.09, 0.68]
     DatePickerSpreadPropsTest +1 tied: [0.08, 0.85]
@@ -185,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/accordion-demo-custom.svelte`
-- Read on 2026-12-02
-- Fingerprint `ec2136d6b070`
+- Read on 2026-12-04
+- Fingerprint `ae9e3bfbb40d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

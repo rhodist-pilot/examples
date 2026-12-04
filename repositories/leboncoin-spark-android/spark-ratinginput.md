@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 79
+version: 5.1.0
+score: 79.63
 dimensions:
   accessibility: 0.5
   api-design: 0.9125
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.8923
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 9
 failing:
   - composed-content
@@ -39,14 +39,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/NavigationRailItem.kt:SparkNavigationRailItem
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/segmentedcontrol/SegmentedControl.kt:SegmentWrapper
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 451b48c83194
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ccffaa553dab
 ---
 
 # RatingInput
 
-[← all components](../../README.md) · 79.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 79.6 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -55,8 +55,8 @@ fingerprint: 451b48c83194
 ```mermaid
 radar-beta
   title RatingInput
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["RatingInput"]{0.500, 1.000, 0.912, 0.813, 0.892, 0.333, 0.970, 1.000, 0.000, 1.000, 0.750, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
+  curve c["RatingInput"]{0.500, 1.000, 0.912, 0.813, 0.892, 0.333, 0.970, 1.000, 0.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,14 +71,12 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 97% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
-
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -100,7 +98,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,8 +123,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [RatingInputSample](spark-catalog-ratinginputsample.md) | 45.6 |
-| [ConfiguredRating](spark-catalog-configuredrating.md) | 64.8 |
+| [RatingInputSample](spark-catalog-ratinginputsample.md) | 56.2 |
+| [ConfiguredRating](spark-catalog-configuredrating.md) | 63.0 |
 
 ## How it compares
 
@@ -137,13 +134,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     RatingInput: [0.93, 0.50] radius: 8, color: #1a7f37
-    ConfiguredRating: [0.82, 0.16]
-    ButtonToggle: [0.37, 0.32]
-    BackTop: [0.30, 0.10]
-    SparkNavigationRailItem: [0.29, 0.65]
-    SegmentWrapper: [0.20, 0.26]
-    RatingDisplay: [0.17, 0.30]
-    NavigationRailItem: [0.13, 0.72]
+    ConfiguredRating: [0.82, 0.12]
+    ButtonToggle: [0.37, 0.27]
+    BackTop: [0.29, 0.10]
+    SparkNavigationRailItem: [0.28, 0.59]
+    SegmentWrapper: [0.21, 0.33]
+    RatingDisplay: [0.17, 0.59]
+    NavigationRailItem: [0.12, 0.70]
     NgAntdColorBlock: [0.08, 0.20]
 ```
 
@@ -171,24 +168,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [IconButton · spark](spark-spark-components-stepper-internal-iconbutton-80c85e91-iconbutton.md) |
 | 0.40 | 1 | [SparkNudger](spark-sparknudger.md) |
 | 0.41 | 1 | [AnimatedCounterText](spark-animatedcountertext.md) |
-| 0.41 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
 | 0.41 | 1 | [PreviewFileClearButton](spark-previewfileclearbutton.md) |
+| 0.41 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
 | 0.41 | 1 | [ConfiguredChip](spark-catalog-configuredchip.md) |
 | 0.41 | 1 | [DotsIndicatorDot](../leboncoin-spark-ios/sparkcomponentdotsindicator-dotsindicatordot.md) |
 | 0.41 | 1 | [SingleExampleShowcase](catalog-singleexampleshowcase.md) |
-| 0.41 | 1 | [Tab](spark-tab.md) |
 | 0.41 | 1 | [DropdownEnum](spark-catalog-dropdownenum.md) |
+| 0.41 | 1 | [Tab](spark-tab.md) |
+| 0.41 | 1 | [IconButton · spark](spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
 | 0.41 | 1 | [RatingFull](spark-ratingfull.md) |
 | 0.41 | 1 | [OnlineIndicator](spark-onlineindicator.md) |
-| 0.41 | 1 | [IconButton · spark](spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
 | 0.41 | 1 | [AspectRatio](../radix-ui-primitives/radix-ui-react-aspect-ratio-aspectratio.md) |
 | 0.42 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
 | 0.42 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.42 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
-| 0.42 | 1 | [MessageProvider](../tusen-ai-naive-ui/naive-ui-messageprovider.md) |
 | 0.42 | 1 | [AllComponentsShowcase](catalog-allcomponentsshowcase.md) |
-| 0.42 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
+| 0.42 | 1 | [MessageProvider](../tusen-ai-naive-ui/naive-ui-messageprovider.md) |
 | 0.42 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
+| 0.42 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.42 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.42 | 1 | [NzRateItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzrateitem.md) |
 
@@ -199,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/rating/RatingInput.kt`
-- Read on 2026-12-02
-- Fingerprint `451b48c83194`
+- Read on 2026-12-04
+- Fingerprint `ccffaa553dab`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

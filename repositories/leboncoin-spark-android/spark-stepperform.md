@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 78
+version: 5.1.0
+score: 78.77
 dimensions:
   accessibility: null
   api-design: 0.85
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.8923
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 10
 failing:
   - component-description
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/stepper/Stepper.kt:NudgerForm
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/stepper/Stepper.kt:Input
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ef54b0da0587
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 71dee81791a2
 ---
 
 # StepperForm
 
-[← all components](../../README.md) · 78.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 78.8 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -56,8 +56,8 @@ fingerprint: ef54b0da0587
 ```mermaid
 radar-beta
   title StepperForm
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["StepperForm"]{1.000, 0.850, 0.500, 0.892, 0.333, 0.792, 1.000, 0.000, 1.000, 0.750, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["StepperForm"]{1.000, 0.850, 0.500, 0.892, 0.333, 0.792, 1.000, 0.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,14 +72,14 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,13 +120,13 @@ quadrantChart
     y-axis Low quality --> High quality
     StepperForm: [0.93, 0.50] radius: 8, color: #1a7f37
     Stepper: [0.82, 0.52]
-    Nudger: [0.49, 0.71]
+    Nudger: [0.50, 0.71]
     InputForm +1 tied: [0.46, 0.68]
     Input: [0.24, 0.72]
-    CustomStepper: [0.12, 0.32]
-    ChipOutlined +1 tied: [0.12, 0.83]
-    RangeSlider: [0.11, 0.78]
+    CustomStepper: [0.13, 0.23]
+    RangeSlider: [0.12, 0.78]
     IconToggleButtonContrast +4 tied: [0.08, 0.90]
+    Button: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -143,7 +142,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 2 | [InputForm](spark-inputform.md), [NudgerForm](spark-nudgerform.md) |
 | 0.28 | 1 | [Input](spark-input.md) |
 | 0.32 | 1 | [CustomStepper](spark-catalog-customstepper.md) |
-| 0.32 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
 | 0.33 | 1 | [RangeSlider](spark-rangeslider.md) |
 | 0.34 | 5 | [IconToggleButtonContrast](spark-icontogglebuttoncontrast.md), [IconToggleButtonFilled](spark-icontogglebuttonfilled.md), [IconToggleButtonGhost](spark-icontogglebuttonghost.md), [IconToggleButtonOutlined](spark-icontogglebuttonoutlined.md), [IconToggleButtonTinted](spark-icontogglebuttontinted.md) |
 | 0.34 | 1 | [Button](spark-com-adevinta-spark-components-fileupload-fileupload-49784061-button.md) |
@@ -151,25 +149,28 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [Slider](spark-slider.md) |
 | 0.35 | 1 | [RatingFull](spark-ratingfull.md) |
 | 0.35 | 1 | [CascaderSelectMenu](../tusen-ai-naive-ui/naive-ui-cascaderselectmenu.md) |
-| 0.35 | 1 | [ChipSelectable](spark-chipselectable.md) |
 | 0.35 | 1 | [Content](spark-content.md) |
 | 0.35 | 1 | [Circular](spark-circular.md) |
-| 0.36 | 1 | [Badge](spark-badge.md) |
+| 0.36 | 1 | [Badge · spark](spark-badge.md) |
 | 0.36 | 1 | [ButtonSingleSelect](spark-buttonsingleselect.md) |
-| 0.36 | 1 | [Text](spark-core-text.md) |
 | 0.36 | 1 | [FileUploadSingleButton](spark-fileuploadsinglebutton.md) |
+| 0.36 | 1 | [Text](spark-core-text.md) |
 | 0.37 | 2 | [Standalone](spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-standalone.md), [Switch](spark-switch.md) |
 | 0.37 | 1 | [MultilineTextField](spark-multilinetextfield.md) |
 | 0.37 | 1 | [TextField](spark-textfield.md) |
-| 0.37 | 1 | [ChipDashed](spark-chipdashed.md) |
-| 0.37 | 1 | [ConfiguredCard](spark-catalog-configuredcard.md) |
 | 0.37 | 1 | [Illustration](spark-illustration.md) |
+| 0.37 | 1 | [ConfiguredCard](spark-catalog-configuredcard.md) |
 | 0.37 | 1 | [NumberAnimation](../tusen-ai-naive-ui/naive-ui-numberanimation.md) |
 | 0.37 | 1 | [Highlight](../tusen-ai-naive-ui/naive-ui-highlight.md) |
-| 0.38 | 1 | [FieldControl](../mui-base-ui/base-ui-react-fieldcontrol.md) |
+| 0.37 | 1 | [FieldControl](../mui-base-ui/base-ui-react-fieldcontrol.md) |
 | 0.38 | 1 | [RatingSimple](spark-ratingsimple.md) |
 | 0.38 | 1 | [DescriptionsItem](../tusen-ai-naive-ui/naive-ui-descriptionsitem.md) |
-| 0.38 | 2 | [MultiChoiceComboBox](spark-multichoicecombobox.md), [SingleChoiceComboBox](spark-singlechoicecombobox.md) |
+| 0.38 | 1 | [SingleChoiceComboBox](spark-singlechoicecombobox.md) |
+| 0.38 | 1 | [Badge · naive-ui](../tusen-ai-naive-ui/naive-ui-badge.md) |
+| 0.38 | 1 | [RatingSimpleLarge](spark-ratingsimplelarge.md) |
+| 0.38 | 1 | [SparkTextField](spark-sparktextfield.md) |
+| 0.38 | 1 | [Vertical](spark-vertical.md) |
+| 0.38 | 1 | [Horizontal](spark-horizontal.md) |
 
 > [!NOTE]
 >
@@ -178,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/stepper/Stepper.kt`
-- Read on 2026-12-02
-- Fingerprint `ef54b0da0587`
+- Read on 2026-12-04
+- Fingerprint `71dee81791a2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

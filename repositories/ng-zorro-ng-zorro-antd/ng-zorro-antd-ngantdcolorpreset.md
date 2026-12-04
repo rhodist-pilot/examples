@@ -41,14 +41,14 @@ failing:
   - visual-regression-baseline
 similar:
   - NG-ZORRO/ng-zorro-antd#components/table/src/addon/sorters.component.ts:NzTableSorters
-  - NG-ZORRO/ng-zorro-antd#components/table/src/table/table-inner-default.component.ts:NzTableInnerDefault
   - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handles.component.ts:NzResizeHandles
+  - NG-ZORRO/ng-zorro-antd#components/table/src/table/table-inner-default.component.ts:NzTableInnerDefault
   - NG-ZORRO/ng-zorro-antd#components/graph/graph-minimap.component.ts:NzGraphMinimap
   - NG-ZORRO/ng-zorro-antd#components/empty/partial/simple.ts:NzEmptySimple
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 504f6a1cb2d9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 29f470d3ee03
 ---
 
 # NgAntdColorPreset
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -116,12 +116,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 49% | Raw bundle is 62054 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 6 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -155,12 +149,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NgAntdColorPreset: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTableSorters: [0.82, 0.31]
-    NzTableInnerDefault: [0.72, 0.52]
     NzResizeHandles: [0.71, 0.55]
+    NzTableInnerDefault: [0.70, 0.52]
     NzGraphMinimap: [0.30, 0.65]
     NzEmptySimple: [0.25, 0.50]
     NzEmptyDefault: [0.20, 0.50]
-    NzTreeIndent: [0.17, 0.58]
+    NzTreeIndent: [0.18, 0.58]
     Typography.Paragraph: [0.08, 0.90]
 ```
 
@@ -173,21 +167,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.27 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
-| 0.28 | 1 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) |
 | 0.28 | 1 | [NzResizeHandles](ng-zorro-antd-nzresizehandles.md) |
+| 0.28 | 1 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) |
 | 0.29 | 1 | [NzGraphMinimap](ng-zorro-antd-nzgraphminimap.md) |
 | 0.30 | 1 | [NzEmptySimple](ng-zorro-antd-nzemptysimple.md) |
 | 0.30 | 1 | [NzEmptyDefault](ng-zorro-antd-nzemptydefault.md) |
 | 0.30 | 1 | [NzTreeIndent](ng-zorro-antd-nztreeindent.md) |
 | 0.30 | 1 | [Typography.Paragraph](../ant-design-ant-design/antd-typography-paragraph.md) |
-| 0.31 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.31 | 1 | [Rate](../ant-design-ant-design/antd-rate.md) |
+| 0.30 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.31 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
+| 0.31 | 1 | [Rate](../ant-design-ant-design/antd-rate.md) |
 | 0.31 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 | 0.31 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-primitive-merge-page-page.md) |
 | 0.31 | 1 | [SliderInAccordionTest](../sveltejs-kit/tests-sliderinaccordiontest.md) |
-| 0.31 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.31 | 1 | [NzMessageContainer](ng-zorro-antd-nzmessagecontainer.md) |
+| 0.31 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.31 | 1 | [NzTreeVirtualScrollView](ng-zorro-antd-nztreevirtualscrollview.md) |
 | 0.31 | 1 | [NzTreeNodeIndents](ng-zorro-antd-nztreenodeindents.md) |
 | 0.31 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
@@ -197,8 +191,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [PurePanel](../ant-design-ant-design/antd-components-float-button-purepanel-purepanel.md) |
 | 0.31 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
 | 0.31 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
-| 0.31 | 4 | [Menu.Group](../leboncoin-spark-web/spark-ui-components-menu-group.md), [Menu.Portal](../leboncoin-spark-web/spark-ui-components-menu-portal.md), [Menu.Positioner](../leboncoin-spark-web/spark-ui-components-menu-positioner.md), [Menu.RadioGroup](../leboncoin-spark-web/spark-ui-components-menu-radiogroup.md) |
 | 0.31 | 1 | [NzSubmenuInlineChild](ng-zorro-antd-nzsubmenuinlinechild.md) |
+| 0.31 | 4 | [Menu.Group](../leboncoin-spark-web/spark-ui-components-menu-group.md), [Menu.Portal](../leboncoin-spark-web/spark-ui-components-menu-portal.md), [Menu.Positioner](../leboncoin-spark-web/spark-ui-components-menu-positioner.md), [Menu.RadioGroup](../leboncoin-spark-web/spark-ui-components-menu-radiogroup.md) |
 | 0.31 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.32 | 1 | [SelectViewportTest](../sveltejs-kit/tests-selectviewporttest.md) |
 | 0.32 | 1 | [Group](../framer-motion/framer-motion-group.md) |
@@ -212,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/color-picker/src/ng-antd-color-preset.component.ts`
-- Read on 2026-12-02
-- Fingerprint `504f6a1cb2d9`
+- Read on 2026-12-04
+- Fingerprint `29f470d3ee03`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

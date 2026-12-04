@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/command-grid-demo.svelte:CommandGridDemo
   - sveltejs/kit#tests/src/tests/dropdown-menu/dropdown-menu-scroll-padding-test.svelte:DropdownMenuScrollPaddingTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6e24303f0f25
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 34be49e5dc68
 ---
 
 # LinearCommand
@@ -176,8 +176,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) |
 | 0.21 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
 | 0.22 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
-| 0.22 | 1 | [ComboboxPageScrollTest](../sveltejs-kit/tests-comboboxpagescrolltest.md) |
 | 0.22 | 1 | [AccordionDemoHorizontalCards](docs-accordiondemohorizontalcards.md) |
+| 0.22 | 1 | [ComboboxPageScrollTest](../sveltejs-kit/tests-comboboxpagescrolltest.md) |
 | 0.22 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
 | 0.22 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.22 | 1 | [SliderInAccordionTest](../sveltejs-kit/tests-sliderinaccordiontest.md) |
@@ -189,8 +189,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
 | 0.23 | 2 | [Error · next](../vercel-next-js/next-error.md), [Error · next](../vercel-next-js/next-error.md) |
 | 0.23 | 1 | [DateRangePickerDemo](docs-daterangepickerdemo.md) |
-| 0.23 | 4 | [SliderDemoMultiple](docs-sliderdemomultiple.md), [SliderDemoThumbLabels](docs-sliderdemothumblabels.md), [SliderDemoTickLabels](docs-sliderdemoticklabels.md), [SliderDemoTicks](docs-sliderdemoticks.md) |
 | 0.23 | 1 | [MobileNav](docs-mobilenav.md) |
+| 0.23 | 4 | [SliderDemoMultiple](docs-sliderdemomultiple.md), [SliderDemoThumbLabels](docs-sliderdemothumblabels.md), [SliderDemoTickLabels](docs-sliderdemoticklabels.md), [SliderDemoTicks](docs-sliderdemoticks.md) |
 | 0.23 | 1 | [MenubarDemo](docs-menubardemo.md) |
 | 0.23 | 1 | [RadioGroupScrollLayoutTest](../sveltejs-kit/tests-radiogroupscrolllayouttest.md) |
 | 0.23 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
@@ -207,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/linear/linear-command.svelte`
-- Read on 2026-12-02
-- Fingerprint `6e24303f0f25`
+- Read on 2026-12-04
+- Fingerprint `34be49e5dc68`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

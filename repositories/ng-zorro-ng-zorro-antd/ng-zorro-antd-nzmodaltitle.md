@@ -36,13 +36,13 @@ failing:
 similar:
   - NG-ZORRO/ng-zorro-antd#components/tooltip/tooltip.ts:NzTooltip
   - tusen-ai/naive-ui#src/menu/src/MenuDivider.tsx:MenuDivider
-  - tusen-ai/naive-ui#src/dropdown/src/DropdownRenderOption.tsx:DropdownRenderOption
   - acme/design-system#feature-vue-compound/src/Tabs/Tabs.ts:Tabs
+  - tusen-ai/naive-ui#src/dropdown/src/DropdownRenderOption.tsx:DropdownRenderOption
   - tailwindlabs/headlessui#playgrounds/vue/src/KeyCaster.vue:KeyCaster
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cabde09aae2a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 694c6c32c531
 ---
 
 # NzModalTitle
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -96,12 +96,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -124,14 +118,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzModalTitle: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTooltip: [0.82, 0.44]
-    MenuDivider: [0.27, 0.30]
-    DropdownRenderOption: [0.25, 0.10]
-    Tabs: [0.24, 0.70]
-    KeyCaster: [0.22, 0.13]
-    InputOTP.Separator: [0.10, 0.50]
-    DropdownDivider: [0.10, 0.29]
-    Separator: [0.08, 0.63]
+    NzTooltip: [0.82, 0.43]
+    MenuDivider: [0.26, 0.34]
+    Tabs: [0.25, 0.72]
+    DropdownRenderOption: [0.24, 0.12]
+    KeyCaster: [0.22, 0.10]
+    InputOTP.Separator: [0.10, 0.52]
+    DropdownDivider: [0.09, 0.32]
+    Separator: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -144,8 +138,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.13 | 1 | [NzTooltip](ng-zorro-antd-nztooltip.md) |
 | 0.16 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
-| 0.16 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.16 | 1 | [Tabs](../acme-design-system/fixture-feature-vue-compound-tabs.md) |
+| 0.16 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.16 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.17 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 | 0.17 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
@@ -156,8 +150,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
 | 0.18 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.19 | 1 | [NzListItemMetaDescription](ng-zorro-antd-nzlistitemmetadescription.md) |
-| 0.19 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
 | 0.19 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
+| 0.19 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
 | 0.19 | 1 | [NzDropdownMenu](ng-zorro-antd-nzdropdownmenu.md) |
 | 0.19 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
 | 0.19 | 1 | [NzPopover](ng-zorro-antd-nzpopover.md) |
@@ -171,12 +165,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
 | 0.21 | 2 | [MenuLabel](../radix-ui-primitives/radix-ui-react-menu-menulabel.md), [ProgressIndicator](../radix-ui-primitives/radix-ui-react-progress-progressindicator.md) |
 | 0.21 | 1 | [WaSkeleton](../shoelace-style-webawesome/awesome-me-webawesome-waskeleton.md) |
-| 0.21 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.21 | 1 | [ToggleBar](../tusen-ai-naive-ui/naive-ui-togglebar.md) |
+| 0.21 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.21 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
 | 0.21 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
-| 0.21 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.21 | 1 | [DatePicker](../tusen-ai-naive-ui/naive-ui-datepicker.md) |
+| 0.21 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 
 > [!NOTE]
 >
@@ -185,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/modal/modal-title.component.ts`
-- Read on 2026-12-02
-- Fingerprint `cabde09aae2a`
+- Read on 2026-12-04
+- Fingerprint `694c6c32c531`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

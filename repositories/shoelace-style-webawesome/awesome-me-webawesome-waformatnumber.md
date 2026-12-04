@@ -42,9 +42,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/format-date/format-date.ts:WaFormatDate
   - shoelace-style/webawesome#packages/webawesome/src/components/relative-time/relative-time.ts:WaRelativeTime
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7aac50ece5a4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c7c1dd32fda5
 ---
 
 # WaFormatNumber
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 2 · 1 could not be checked | 100% |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -125,14 +124,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaFormatNumber: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaFormatBytes: [0.82, 0.38]
-    RatingSimple: [0.16, 0.90]
+    WaFormatBytes: [0.82, 0.39]
+    RatingSimple: [0.17, 0.90]
     RatingSimpleLarge: [0.12, 0.90]
     WaFormatDate: [0.10, 0.44]
     WaRelativeTime: [0.10, 0.45]
     AcmeFormElement: [0.09, 0.59]
     CalendarSpreadPropsTest: [0.08, 0.69]
-    DescriptionsItem: [0.08, 0.23]
+    Badge: [0.08, 0.78]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -150,9 +149,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [WaRelativeTime](awesome-me-webawesome-warelativetime.md) |
 | 0.26 | 1 | [AcmeFormElement](../acme-design-system/fixture-feature-lit-base-class-acmeformelement.md) |
 | 0.26 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
+| 0.26 | 1 | [Badge](../leboncoin-spark-android/spark-badge.md) |
 | 0.26 | 1 | [DescriptionsItem](../tusen-ai-naive-ui/naive-ui-descriptionsitem.md) |
 | 0.27 | 1 | [NumberAnimation](../tusen-ai-naive-ui/naive-ui-numberanimation.md) |
-| 0.27 | 1 | [Badge](../leboncoin-spark-android/spark-badge.md) |
 | 0.27 | 1 | [ComponentItem](../leboncoin-spark-android/spark-catalog-componentitem.md) |
 | 0.27 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
 | 0.27 | 1 | [AcmeElement](../acme-design-system/fixture-feature-lit-base-class-acmeelement.md) |
@@ -164,12 +163,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [WaAvatar](awesome-me-webawesome-waavatar.md) |
 | 0.28 | 2 | [Button](../mui-base-ui/base-ui-react-button.md), [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) |
 | 0.28 | 2 | [ComboboxTrigger](../mui-base-ui/base-ui-react-comboboxtrigger.md), [SelectTrigger](../mui-base-ui/base-ui-react-selecttrigger.md) |
-| 0.28 | 1 | [TransferList](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
 | 0.28 | 5 | [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md), [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md), [DialogClose](../mui-base-ui/base-ui-react-dialogclose.md), [FilterDropdownClear](../mui-base-ui/base-ui-react-filterdropdownclear.md), [PopoverClose](../mui-base-ui/base-ui-react-popoverclose.md) |
 | 0.28 | 1 | [AccordionTrigger](../mui-base-ui/base-ui-react-accordiontrigger.md) |
+| 0.28 | 1 | [TransferList](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
 | 0.28 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
 | 0.28 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
-| 0.29 | 4 | [DrawerSwipeArea](../mui-base-ui/base-ui-react-drawerswipearea.md), [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md), [ToastAction](../mui-base-ui/base-ui-react-toastaction.md), [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) |
+| 0.28 | 4 | [DrawerSwipeArea](../mui-base-ui/base-ui-react-drawerswipearea.md), [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md), [ToastAction](../mui-base-ui/base-ui-react-toastaction.md), [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) |
 | 0.29 | 1 | [Highlight](../tusen-ai-naive-ui/naive-ui-highlight.md) |
 
 > [!NOTE]
@@ -179,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/format-number/format-number.ts`
-- Read on 2026-12-02
-- Fingerprint `7aac50ece5a4`
+- Read on 2026-12-04
+- Fingerprint `c7c1dd32fda5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

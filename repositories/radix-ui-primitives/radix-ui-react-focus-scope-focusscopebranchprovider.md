@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/form-field/FormFieldProvider.tsx:FormFieldProvider
   - leboncoin/spark-web#packages/components/src/radio-group/RadioGroupProvider.tsx:RadioGroupProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a443c1df34d8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8de06c39d57e
 ---
 
 # FocusScopeBranchProvider
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 25%, below threshold |
@@ -99,12 +99,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Input documentation | Documentation | 50% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,11 +134,11 @@ quadrantChart
     y-axis Low quality --> High quality
     FocusScopeBranchProvider +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     SizeContextProvider: [0.82, 0.66]
-    ClearPressResponder +2 tied: [0.60, 0.59]
-    MotionWrapper: [0.48, 0.61]
-    DisabledContextProvider: [0.46, 0.66]
+    ClearPressResponder +2 tied: [0.61, 0.61]
+    MotionWrapper: [0.48, 0.62]
+    DisabledContextProvider: [0.47, 0.66]
     LocaleProvider: [0.43, 0.38]
-    Combobox.LeadingIcon +7 tied: [0.12, 0.38]
+    Combobox.LeadingIcon +7 tied: [0.12, 0.39]
     IdProvider +2 tied: [0.10, 0.10]
     MainTreeProvider: [0.08, 0.51]
 ```
@@ -161,9 +155,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.01 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
 | 0.04 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
 | 0.05 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
-| 0.06 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
+| 0.05 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
 | 0.06 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
-| 0.10 | 8 | [Combobox.LeadingIcon](../leboncoin-spark-web/spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](../leboncoin-spark-web/spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](../leboncoin-spark-web/spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](../leboncoin-spark-web/spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](../leboncoin-spark-web/spark-ui-components-select-leadingicon.md), [SelectGroupProvider](../leboncoin-spark-web/spark-ui-components-selectgroupprovider.md) and 2 more |
+| 0.09 | 8 | [Combobox.LeadingIcon](../leboncoin-spark-web/spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](../leboncoin-spark-web/spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](../leboncoin-spark-web/spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](../leboncoin-spark-web/spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](../leboncoin-spark-web/spark-ui-components-select-leadingicon.md), [SelectGroupProvider](../leboncoin-spark-web/spark-ui-components-selectgroupprovider.md) and 2 more |
 | 0.10 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
 | 0.10 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
 | 0.12 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
@@ -174,9 +168,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
 | 0.15 | 1 | [RootLayout](../tailwindlabs-headlessui/playground-react-rootlayout.md) |
 | 0.15 | 1 | [Menu.SubMenu](../ant-design-ant-design/antd-menu-submenu.md) |
-| 0.16 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
-| 0.16 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
+| 0.15 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
 | 0.16 | 2 | [CloseProvider](../tailwindlabs-headlessui/headlessui-react-closeprovider.md), [DisabledProvider](../tailwindlabs-headlessui/headlessui-react-disabledprovider.md) |
+| 0.16 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
 | 0.16 | 1 | [Menu.Item](../ant-design-ant-design/antd-menu-item.md) |
 | 0.16 | 1 | [MotionContent](../ant-design-ant-design/antd-motioncontent.md) |
 | 0.16 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
@@ -188,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/focus-scope/src/focus-scope.tsx`
-- Read on 2026-12-02
-- Fingerprint `a443c1df34d8`
+- Read on 2026-12-04
+- Fingerprint `8de06c39d57e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

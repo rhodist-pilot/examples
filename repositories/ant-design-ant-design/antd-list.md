@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/spin/index.tsx:Spin
   - ant-design/ant-design#components/space/index.tsx:Space
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c451471c02cd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d6c70c18d91e
 ---
 
 # List
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 48%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -128,7 +128,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -161,8 +160,8 @@ quadrantChart
     y-axis Low quality --> High quality
     List: [0.93, 0.50] radius: 8, color: #1a7f37
     InputNumber: [0.82, 0.62]
-    Badge: [0.70, 0.51]
-    Tree: [0.56, 0.62]
+    Badge: [0.71, 0.51]
+    Tree: [0.55, 0.62]
     Spin: [0.25, 0.82]
     Space: [0.20, 0.53]
     Timeline: [0.18, 0.10]
@@ -199,30 +198,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [Carousel](antd-carousel.md) |
 | 0.40 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
 | 0.40 | 1 | [Tag](antd-tag.md) |
-| 0.40 | 1 | [Layout.Sider](antd-layout-sider.md) |
 | 0.40 | 1 | [Form.Item](antd-form-item.md) |
-| 0.40 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
+| 0.40 | 1 | [Layout.Sider](antd-layout-sider.md) |
 | 0.40 | 1 | [InfiniteScroll](../ankeetmaini-react-infinite-scroll-component/react-infinite-scroll-component-infinitescroll.md) |
+| 0.40 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
 | 0.40 | 1 | [Badge.Ribbon](antd-badge-ribbon.md) |
 | 0.41 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.41 | 1 | [TreeSelect](antd-treeselect.md) |
 | 0.41 | 1 | [Cell](antd-cell.md) |
 | 0.41 | 1 | [Divider](antd-divider.md) |
 | 0.41 | 1 | [NzBadge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbadge.md) |
-| 0.42 | 1 | [List.Item](antd-list-item.md) |
+| 0.41 | 1 | [List.Item](antd-list-item.md) |
 | 0.42 | 1 | [Button.Group](antd-button-group.md) |
 | 0.42 | 1 | [Skeleton](antd-skeleton.md) |
 | 0.42 | 1 | [Card.Meta](antd-card-meta.md) |
-| 0.42 | 1 | [Table.BulkBar](../leboncoin-spark-web/spark-ui-components-table-bulkbar.md) |
 | 0.42 | 1 | [NoFormStyle](antd-noformstyle.md) |
+| 0.42 | 1 | [Table.BulkBar](../leboncoin-spark-web/spark-ui-components-table-bulkbar.md) |
 | 0.42 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
-| 0.42 | 1 | [Tabs](antd-tabs.md) |
+| 0.43 | 1 | [Tabs](antd-tabs.md) |
 | 0.43 | 1 | [Masonry](antd-masonry.md) |
 
 ## Where these numbers came from
 
 - Source: `components/list/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `c451471c02cd`
+- Read on 2026-12-04
+- Fingerprint `d6c70c18d91e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

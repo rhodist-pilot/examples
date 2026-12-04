@@ -43,9 +43,9 @@ similar:
   - ant-design/antd-token-previewer#es/ThemeEditor.js:ThemeEditor
   - codesandbox/sandpack#dist/index.mjs:SandpackPreview
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b01959a35466
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6418bef43fb9
 ---
 
 # App
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 82% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -101,12 +101,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 19 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -176,8 +170,8 @@ quadrantChart
     SlideOver: [0.56, 0.65]
     ThemeEditor: [0.41, 0.72]
     SandpackPreview · codesandbox/sandpack-react +1 tied: [0.40, 0.47]
+    UploadFile: [0.28, 0.63]
     NavBottom: [0.28, 0.90]
-    UploadFile: [0.27, 0.55]
     A11yTextarea: [0.15, 0.57]
     A11yPopover: [0.08, 0.47]
 ```
@@ -194,14 +188,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
 | 0.29 | 1 | [ThemeEditor](../ant-design-antd-token-previewer/antd-token-previewer-themeeditor.md) |
 | 0.29 | 2 | [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackpreview.md), [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackpreview.md) |
-| 0.30 | 1 | [NavBottom](ng-zorro-antd-navbottom.md) |
 | 0.30 | 1 | [UploadFile](../tusen-ai-naive-ui/naive-ui-uploadfile.md) |
+| 0.30 | 1 | [NavBottom](ng-zorro-antd-navbottom.md) |
 | 0.31 | 1 | [A11yTextarea](../leboncoin-spark-web/spark-a11ytextarea.md) |
 | 0.32 | 1 | [A11yPopover](../leboncoin-spark-web/spark-a11ypopover.md) |
 | 0.32 | 1 | [A11yButton](../leboncoin-spark-web/spark-a11ybutton.md) |
 | 0.32 | 1 | [A11yDrawer](../leboncoin-spark-web/spark-a11ydrawer.md) |
-| 0.32 | 1 | [A11yBadge](../leboncoin-spark-web/spark-a11ybadge.md) |
 | 0.32 | 1 | [GithubButton](ng-zorro-antd-githubbutton.md) |
+| 0.32 | 1 | [A11yBadge](../leboncoin-spark-web/spark-a11ybadge.md) |
 | 0.32 | 1 | [AccordionDemoCustomItem](../huntabyte-bits-ui/docs-accordiondemocustomitem.md) |
 | 0.33 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
 | 0.33 | 1 | [ToolbarDemo](../huntabyte-bits-ui/docs-toolbardemo.md) |
@@ -221,12 +215,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [Layout](../tailwindlabs-headlessui/playground-vue-layout.md) |
 | 0.34 | 1 | [Tab](../tusen-ai-naive-ui/naive-ui-tab.md) |
 | 0.34 | 1 | [TooltipDemoSkipDelay](../huntabyte-bits-ui/docs-tooltipdemoskipdelay.md) |
+| 0.34 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.34 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-combobox-combobox-virtual-with-empty-states-460d9d65-home.md) |
 | 0.34 | 1 | [Daterange](../tusen-ai-naive-ui/naive-ui-daterange.md) |
 | 0.34 | 1 | [Monthrange](../tusen-ai-naive-ui/naive-ui-monthrange.md) |
-| 0.34 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.34 | 1 | [Datetime](../tusen-ai-naive-ui/naive-ui-datetime.md) |
-| 0.34 | 1 | [A11yInput](../leboncoin-spark-web/spark-a11yinput.md) |
+| 0.34 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
 
 > [!NOTE]
 >
@@ -235,7 +229,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `scripts/site/doc/app/app.component.ts`
-- Read on 2026-12-02
-- Fingerprint `b01959a35466`
+- Read on 2026-12-04
+- Fingerprint `6418bef43fb9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

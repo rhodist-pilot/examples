@@ -40,9 +40,9 @@ similar:
   - mui/base-ui#menu/radio-group/MenuRadioGroup.mjs:MenuRadioGroupPlain
   - mui/base-ui#checkbox-group/CheckboxGroup.mjs:CheckboxGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0d1ead175199
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 98ae02c7fb5a
 ---
 
 # NavigationMenuRoot
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 73% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 83% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -130,9 +130,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -160,11 +158,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NavigationMenuRoot: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioGroup: [0.82, 0.12]
+    RadioGroup: [0.82, 0.15]
     TabsRoot: [0.74, 0.41]
-    ToggleGroup · base-ui/react: [0.70, 0.29]
+    ToggleGroup · base-ui/react: [0.70, 0.31]
     MenuRadioGroupPlain: [0.64, 0.52]
-    CheckboxGroup: [0.52, 0.52]
+    CheckboxGroup: [0.53, 0.52]
     AccordionRoot: [0.44, 0.51]
     SelectProvider: [0.27, 0.90]
     DropdownProvider: [0.08, 0.90]
@@ -189,8 +187,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [ComboboxProvider](../leboncoin-spark-web/spark-ui-components-comboboxprovider.md) |
 | 0.31 | 1 | [CollapsibleRoot](base-ui-react-collapsibleroot.md) |
 | 0.31 | 1 | [SliderRoot](base-ui-react-sliderroot.md) |
-| 0.32 | 1 | [MenuCheckboxItem](base-ui-react-menucheckboxitem.md) |
 | 0.32 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
+| 0.32 | 1 | [MenuCheckboxItem](base-ui-react-menucheckboxitem.md) |
 | 0.32 | 1 | [FieldControl](base-ui-react-fieldcontrol.md) |
 | 0.33 | 1 | [AccordionItem](base-ui-react-accordionitem.md) |
 | 0.35 | 1 | [ResponseGrid](../react-component-table/rc-component-table-responsegrid.md) |
@@ -200,8 +198,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [Placeholder](../react-component-tour/rc-component-tour-placeholder.md) |
 | 0.36 | 1 | [ProgressIndicator](../leboncoin-spark-web/spark-ui-components-progressindicator.md) |
 | 0.36 | 1 | [Toggle](base-ui-react-toggle.md) |
-| 0.36 | 1 | [Ellipsis](../tusen-ai-naive-ui/naive-ui-ellipsis.md) |
 | 0.36 | 1 | [SliderTooltip](../ant-design-ant-design/antd-slidertooltip.md) |
+| 0.36 | 1 | [Ellipsis](../tusen-ai-naive-ui/naive-ui-ellipsis.md) |
 | 0.36 | 1 | [Form](base-ui-react-form.md) |
 | 0.37 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 | 0.37 | 3 | [Slider.Control](../leboncoin-spark-web/spark-ui-components-slider-control.md), [Slider.Indicator](../leboncoin-spark-web/spark-ui-components-slider-indicator.md), [Slider.Track](../leboncoin-spark-web/spark-ui-components-slider-track.md) |
@@ -221,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `navigation-menu/root/NavigationMenuRoot.mjs`
-- Read on 2026-12-02
-- Fingerprint `0d1ead175199`
+- Read on 2026-12-04
+- Fingerprint `98ae02c7fb5a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

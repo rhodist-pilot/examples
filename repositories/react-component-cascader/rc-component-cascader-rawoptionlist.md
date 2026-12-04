@@ -39,12 +39,12 @@ similar:
   - react-component/tabs#es/TabNavList/ExtraContent.js:ExtraContent
   - react-component/dropdown#es/Overlay.js:Overlay
   - react-component/qrcode#es/QRCodeCanvas.js:QRCodeCanvas
-  - react-component/listy#es/GroupHeader.js:GroupHeaderWithRef
   - leboncoin/spark-ios#Modules/Components/DotsIndicator/Sources/Core/View/Internal/DotsIndicatorDot.swift:DotsIndicatorDot
+  - react-component/listy#es/GroupHeader.js:GroupHeaderWithRef
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bb2bb6ce6fd9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bf0d54a8fbc8
 ---
 
 # RawOptionList
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 75% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -127,9 +127,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -162,8 +160,8 @@ quadrantChart
     ExtraContent: [0.82, 0.38]
     Overlay: [0.74, 0.42]
     QRCodeCanvas: [0.53, 0.55]
+    DotsIndicatorDot: [0.48, 0.90]
     GroupHeaderWithRef: [0.48, 0.42]
-    DotsIndicatorDot: [0.47, 0.90]
     ErrorBoundaryHandler · next +1 tied: [0.17, 0.26]
     DismissableLayerBranch: [0.10, 0.74]
     Transform: [0.08, 0.48]
@@ -180,8 +178,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.18 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.19 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
+| 0.19 | 1 | [DotsIndicatorDot](../leboncoin-spark-ios/sparkcomponentdotsindicator-dotsindicatordot.md) |
 | 0.19 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
-| 0.20 | 1 | [DotsIndicatorDot](../leboncoin-spark-ios/sparkcomponentdotsindicator-dotsindicatordot.md) |
 | 0.22 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
 | 0.22 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
 | 0.22 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
@@ -191,11 +189,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.23 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
 | 0.23 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
-| 0.24 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
-| 0.24 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
+| 0.23 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
+| 0.23 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.24 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
-| 0.24 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
 | 0.24 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
+| 0.24 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
 | 0.24 | 1 | [ColorPickerSwatches](../tusen-ai-naive-ui/naive-ui-colorpickerswatches.md) |
 | 0.24 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
 | 0.24 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
@@ -207,8 +205,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [StickyScrollBar](../react-component-table/rc-component-table-stickyscrollbar.md) |
 | 0.25 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.25 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
-| 0.25 | 3 | [CssVariableValue](../leboncoin-spark-web/spark-cssvariablevalue.md), [CssVariableValueFirst](../leboncoin-spark-web/spark-cssvariablevaluefirst.md), [SpacingValue](../leboncoin-spark-web/spark-spacingvalue.md) |
 | 0.25 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
+| 0.25 | 3 | [CssVariableValue](../leboncoin-spark-web/spark-cssvariablevalue.md), [CssVariableValueFirst](../leboncoin-spark-web/spark-cssvariablevaluefirst.md), [SpacingValue](../leboncoin-spark-web/spark-spacingvalue.md) |
 | 0.25 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
 | 0.25 | 1 | [PanelContent](../react-component-collapse/rc-component-collapse-panelcontent.md) |
 
@@ -219,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/OptionList/List.js`
-- Read on 2026-12-02
-- Fingerprint `bb2bb6ce6fd9`
+- Read on 2026-12-04
+- Fingerprint `bf0d54a8fbc8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

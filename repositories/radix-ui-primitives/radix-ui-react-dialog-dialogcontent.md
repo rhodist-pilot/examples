@@ -41,12 +41,12 @@ similar:
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverContent
   - radix-ui/primitives#packages/react/dialog/src/dialog.tsx:DialogOverlay
   - radix-ui/primitives#packages/react/tooltip/src/tooltip.tsx:TooltipContent
+  - tailwindlabs/headlessui#packages/@headlessui-react/src/components/disclosure/disclosure.tsx:DisclosurePanel
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverAnchor
-  - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverArrow
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9b54cce4defa
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 966343772a93
 ---
 
 # DialogContent
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 84% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -103,12 +103,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | File size | Code Quality | 62% | The component is small enough to read in one sitting. | The component is 531 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -148,8 +142,8 @@ quadrantChart
     DialogContent +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogOverlay: [0.82, 0.63]
     TooltipContent: [0.77, 0.44]
+    DisclosurePanel: [0.71, 0.90]
     PopoverAnchor +1 tied: [0.71, 0.64]
-    DisclosurePanel: [0.70, 0.90]
     TooltipArrow: [0.52, 0.56]
     DialogBackdrop: [0.45, 0.86]
     DialogPanel: [0.41, 0.86]
@@ -167,8 +161,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.00 | 1 | [PopoverContent](radix-ui-react-popover-popovercontent.md) |
 | 0.05 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
 | 0.05 | 1 | [TooltipContent](radix-ui-react-tooltip-tooltipcontent.md) |
-| 0.06 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
 | 0.06 | 1 | [DisclosurePanel](../tailwindlabs-headlessui/headlessui-react-disclosurepanel.md) |
+| 0.06 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
 | 0.08 | 1 | [TooltipArrow](radix-ui-react-tooltip-tooltiparrow.md) |
 | 0.08 | 1 | [DialogBackdrop](../tailwindlabs-headlessui/headlessui-react-dialogbackdrop.md) |
 | 0.09 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-react-dialogpanel.md) |
@@ -177,16 +171,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 2 | [HoverCardContent](radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](radix-ui-react-menu-menuradiogroup.md) |
 | 0.13 | 1 | [Fieldset](../tailwindlabs-headlessui/headlessui-react-fieldset.md) |
 | 0.13 | 1 | [CollapsibleContent](radix-ui-react-collapsible-collapsiblecontent.md) |
-| 0.13 | 25 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) and 19 more |
+| 0.13 | 1 | [MenuItem](../tailwindlabs-headlessui/headlessui-react-menuitem.md) |
+| 0.13 | 24 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) and 18 more |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 25. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 24. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `packages/react/dialog/src/dialog.tsx`
-- Read on 2026-12-02
-- Fingerprint `9b54cce4defa`
+- Read on 2026-12-04
+- Fingerprint `966343772a93`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -38,13 +38,13 @@ failing:
 similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/avatar/components/avatar.svelte:Avatar
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menubar/components/menubar.svelte:Menubar
+  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/collapsible/components/collapsible.svelte:Collapsible
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-checkbox-group.svelte:MenuCheckboxGroup
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-radio-group.svelte:MenuRadioGroup
-  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/toolbar/components/toolbar-group.svelte:ToolbarGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 433f3011a6a2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a7cd1d6322ee
 ---
 
 # NavigationMenuSub
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 57% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -136,14 +130,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NavigationMenuSub: [0.93, 0.50] radius: 8, color: #1a7f37
-    Avatar: [0.82, 0.21]
-    Menubar: [0.81, 0.35]
-    MenuCheckboxGroup +1 tied: [0.73, 0.35]
-    ToolbarGroup: [0.73, 0.10]
-    Collapsible: [0.73, 0.61]
-    Accordion +1 tied: [0.35, 0.15]
-    Tabs: [0.14, 0.76]
-    ToggleGroup: [0.08, 0.40]
+    Avatar: [0.82, 0.29]
+    Menubar: [0.81, 0.40]
+    Collapsible: [0.73, 0.58]
+    MenuCheckboxGroup +2 tied: [0.73, 0.33]
+    Accordion: [0.35, 0.40]
+    CheckboxGroup: [0.35, 0.10]
+    Tabs: [0.14, 0.69]
+    ToggleGroup: [0.08, 0.43]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -156,14 +150,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.02 | 1 | [Avatar](bits-ui-avatar.md) |
 | 0.02 | 1 | [Menubar](bits-ui-menubar.md) |
-| 0.02 | 2 | [MenuCheckboxGroup](bits-ui-menucheckboxgroup.md), [MenuRadioGroup](bits-ui-menuradiogroup.md) |
-| 0.02 | 1 | [ToolbarGroup](bits-ui-toolbargroup.md) |
 | 0.02 | 1 | [Collapsible](bits-ui-collapsible.md) |
-| 0.05 | 2 | [Accordion](bits-ui-accordion.md), [CheckboxGroup](bits-ui-checkboxgroup.md) |
+| 0.02 | 3 | [MenuCheckboxGroup](bits-ui-menucheckboxgroup.md), [MenuRadioGroup](bits-ui-menuradiogroup.md), [ToolbarGroup](bits-ui-toolbargroup.md) |
+| 0.05 | 1 | [Accordion](bits-ui-accordion.md) |
+| 0.05 | 1 | [CheckboxGroup](bits-ui-checkboxgroup.md) |
 | 0.07 | 1 | [Tabs](bits-ui-tabs.md) |
 | 0.07 | 1 | [ToggleGroup](bits-ui-togglegroup.md) |
 | 0.08 | 1 | [Pagination](bits-ui-pagination.md) |
-| 0.11 | 1 | [MenuCheckboxItem](bits-ui-menucheckboxitem.md) |
+| 0.10 | 1 | [MenuCheckboxItem](bits-ui-menucheckboxitem.md) |
 | 0.11 | 1 | [RadioGroup](bits-ui-radiogroup.md) |
 | 0.12 | 3 | [MenuItem](bits-ui-menuitem.md), [Meter](bits-ui-meter.md), [Progress](bits-ui-progress.md) |
 | 0.12 | 1 | [ScrollArea](bits-ui-scrollarea.md) |
@@ -184,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/navigation-menu/components/navigation-menu-sub.svelte`
-- Read on 2026-12-02
-- Fingerprint `433f3011a6a2`
+- Read on 2026-12-04
+- Fingerprint `a7cd1d6322ee`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

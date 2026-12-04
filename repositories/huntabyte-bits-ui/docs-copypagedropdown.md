@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/toggle-group-demo.svelte:ToggleGroupDemo
   - haruaki07/phosphor-svelte#lib/IconContext.svelte:IconContext
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: aa8be46f919f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c943a3139094
 ---
 
 # CopyPageDropdown
@@ -185,8 +185,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [AspectRatioDemo](docs-aspectratiodemo.md) |
 | 0.19 | 1 | [AvatarDemo](docs-avatardemo.md) |
 | 0.19 | 1 | [PresenceLayer](bits-ui-presencelayer.md) |
-| 0.19 | 1 | [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) |
 | 0.19 | 1 | [PortalConsumer](bits-ui-portalconsumer.md) |
+| 0.19 | 1 | [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) |
 | 0.19 | 1 | [Blueprint](docs-blueprint.md) |
 
 > [!NOTE]
@@ -196,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/copy-page-dropdown.svelte`
-- Read on 2026-12-02
-- Fingerprint `aa8be46f919f`
+- Read on 2026-12-04
+- Fingerprint `c943a3139094`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

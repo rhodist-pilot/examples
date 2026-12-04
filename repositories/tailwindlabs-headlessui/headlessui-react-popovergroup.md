@@ -42,9 +42,9 @@ similar:
   - radix-ui/primitives#packages/react/toggle-group/src/toggle-group.tsx:ToggleGroupItem
   - radix-ui/primitives#packages/react/dialog/src/dialog.tsx:DialogPortal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 33b9dfc3bb21
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0a14cf36e8f1
 ---
 
 # PopoverGroup
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 53%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -128,7 +128,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -157,12 +156,12 @@ quadrantChart
     y-axis Low quality --> High quality
     PopoverGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     RovingFocusGroup: [0.82, 0.10]
-    MenuSection: [0.59, 0.55]
-    Legend: [0.55, 0.36]
+    MenuSection: [0.58, 0.55]
+    Legend: [0.54, 0.36]
     ToggleGroupItem: [0.52, 0.42]
-    DialogPortal: [0.23, 0.34]
+    DialogPortal: [0.24, 0.34]
     SwitchGroup: [0.21, 0.49]
-    CommonGroup: [0.14, 0.64]
+    CommonGroup: [0.14, 0.62]
     DialogBackdrop: [0.08, 0.52]
 ```
 
@@ -187,25 +186,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [TooltipArrow](../radix-ui-primitives/radix-ui-react-tooltip-tooltiparrow.md) |
 | 0.13 | 1 | [DisclosurePanel](headlessui-react-disclosurepanel.md) |
 | 0.13 | 1 | [DialogOverlay](../radix-ui-primitives/radix-ui-react-dialog-dialogoverlay.md) |
-| 0.13 | 1 | [Fieldset](headlessui-react-fieldset.md) |
 | 0.13 | 2 | [DialogContent](../radix-ui-primitives/radix-ui-react-dialog-dialogcontent.md), [PopoverContent](../radix-ui-primitives/radix-ui-react-popover-popovercontent.md) |
+| 0.13 | 1 | [Fieldset](headlessui-react-fieldset.md) |
 | 0.14 | 2 | [PopoverAnchor](../radix-ui-primitives/radix-ui-react-popover-popoveranchor.md), [PopoverArrow](../radix-ui-primitives/radix-ui-react-popover-popoverarrow.md) |
-| 0.14 | 1 | [MenuItem](headlessui-react-menuitem.md) |
 | 0.14 | 1 | [OneTimePasswordFieldInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
+| 0.14 | 1 | [MenuItem](headlessui-react-menuitem.md) |
 | 0.14 | 1 | [ToolbarToggleItem](../radix-ui-primitives/radix-ui-react-toolbar-toolbartoggleitem.md) |
 | 0.14 | 2 | [HoverCardContent](../radix-ui-primitives/radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](../radix-ui-primitives/radix-ui-react-menu-menuradiogroup.md) |
 | 0.14 | 1 | [CollapsibleContent](../radix-ui-primitives/radix-ui-react-collapsible-collapsiblecontent.md) |
-| 0.14 | 1 | [FieldRoot](../mui-base-ui/base-ui-react-fieldroot.md) |
-| 0.14 | 15 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 9 more |
+| 0.14 | 16 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 10 more |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 15. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 16. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/popover/popover.tsx`
-- Read on 2026-12-02
-- Fingerprint `33b9dfc3bb21`
+- Read on 2026-12-04
+- Fingerprint `0a14cf36e8f1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

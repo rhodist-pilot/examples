@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/splitter/splitter-panel.component.ts:NzSplitterPanel
   - ant-design/ant-design#components/input/Password.tsx:Input.Password
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5cb36d2bde07
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3c159a0a135f
 ---
 
 # RouterLink
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 58%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -116,9 +116,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,9 +147,9 @@ quadrantChart
     NzImageView: [0.37, 0.90]
     NzSplitterPanel: [0.24, 0.69]
     Input.Password: [0.20, 0.76]
-    Time: [0.12, 0.55]
+    Time: [0.12, 0.62]
     Highlight: [0.08, 0.55]
-    NotificationProvider: [0.08, 0.51]
+    NotificationProvider: [0.08, 0.59]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -171,35 +169,35 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [Highlight](../tusen-ai-naive-ui/naive-ui-highlight.md) |
 | 0.35 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.35 | 1 | [DisclosurePanel](../tailwindlabs-headlessui/headlessui-vue-disclosurepanel.md) |
-| 0.35 | 1 | [ComboboxOptions](../tailwindlabs-headlessui/headlessui-vue-comboboxoptions.md) |
 | 0.35 | 1 | [NzDescriptionsItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdescriptionsitem.md) |
+| 0.35 | 1 | [ComboboxOptions](../tailwindlabs-headlessui/headlessui-vue-comboboxoptions.md) |
 | 0.35 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.35 | 1 | [WebAwesomeFormAssociatedElement](../shoelace-style-webawesome/awesome-me-webawesome-webawesomeformassociatedelement.md) |
-| 0.35 | 1 | [NzAnchorLink](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzanchorlink.md) |
 | 0.35 | 1 | [FormControl](../radix-ui-primitives/radix-ui-react-form-formcontrol.md) |
+| 0.35 | 1 | [NzAnchorLink](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzanchorlink.md) |
 | 0.36 | 1 | [NzOptionGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptiongroup.md) |
 | 0.36 | 1 | [TabPanel](../tailwindlabs-headlessui/headlessui-vue-tabpanel.md) |
 | 0.36 | 1 | [Link](../tusen-ai-naive-ui/naive-ui-link.md) |
 | 0.36 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
-| 0.36 | 1 | [ListboxOptions](../tailwindlabs-headlessui/headlessui-vue-listboxoptions.md) |
 | 0.36 | 1 | [NzUploadBtn](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzuploadbtn.md) |
+| 0.36 | 1 | [ListboxOptions](../tailwindlabs-headlessui/headlessui-vue-listboxoptions.md) |
 | 0.36 | 1 | [NzListItemAction](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemaction.md) |
 | 0.36 | 1 | [Label](../tailwindlabs-headlessui/headlessui-vue-label.md) |
 | 0.36 | 2 | [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md), [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) |
 | 0.36 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.36 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
-| 0.36 | 1 | [TextFieldUIView](../leboncoin-spark-ios/spark-textfielduiview.md) |
 | 0.36 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.36 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.36 | 1 | [Code](../tusen-ai-naive-ui/naive-ui-code.md) |
 | 0.36 | 1 | [WebAwesomeElement](../shoelace-style-webawesome/awesome-me-webawesome-webawesomeelement.md) |
-| 0.37 | 2 | [RouterView · vue-router](vue-router-routerview.md), [RouterView · vue-router](vue-router-routerview.md) |
+| 0.36 | 2 | [RouterView · vue-router](vue-router-routerview.md), [RouterView · vue-router](vue-router-routerview.md) |
 | 0.37 | 1 | [LoadingBar](../tusen-ai-naive-ui/naive-ui-loadingbar.md) |
 | 0.37 | 1 | [NzFormLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformlabel.md) |
 | 0.37 | 1 | [PopoverOverlay](../tailwindlabs-headlessui/headlessui-vue-popoveroverlay.md) |
-| 0.37 | 1 | [Table](../tusen-ai-naive-ui/naive-ui-table.md) |
 | 0.37 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
+| 0.37 | 1 | [Table](../tusen-ai-naive-ui/naive-ui-table.md) |
 | 0.37 | 1 | [NzOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoption.md) |
+| 0.37 | 1 | [CarouselItem](../tusen-ai-naive-ui/naive-ui-carouselitem.md) |
 
 > [!NOTE]
 >
@@ -216,7 +214,7 @@ This page describes version 4.6.5 (installed). The organization also uses these 
 ## Where these numbers came from
 
 - Source: `dist/vue-router.mjs`
-- Read on 2026-12-02
-- Fingerprint `5cb36d2bde07`
+- Read on 2026-12-04
+- Fingerprint `3c159a0a135f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

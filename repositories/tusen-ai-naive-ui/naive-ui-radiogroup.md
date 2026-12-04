@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 61.27
+score: 63.74
 dimensions:
   accessibility: null
   api-design: 0.675
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 13
+  versioning: 1
+findings: 12
 failing:
   - changelog
   - component-description
@@ -31,7 +31,6 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - input-documentation
-  - semver-compliance
   - test-existence
   - typed-inputs
   - usage-examples
@@ -43,14 +42,14 @@ similar:
   - tusen-ai/naive-ui#src/color-picker/src/ColorInput.tsx:ColorInput
   - tusen-ai/naive-ui#src/date-picker/src/panel/panelHeader.tsx:PanelHeader
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0081620052fc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f261cd53f04b
 ---
 
 # RadioGroup
 
-[← all components](../../README.md) · 61.3 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 63.7 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -60,7 +59,7 @@ fingerprint: 0081620052fc
 radar-beta
   title RadioGroup
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["RadioGroup"]{1.000, 0.675, 0.143, 0.000, 0.500, 0.963, 1.000, 0.700, 0.750, 0.333, 1.000}
+  curve c["RadioGroup"]{1.000, 0.675, 0.143, 0.000, 0.500, 0.963, 1.000, 0.700, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,11 +74,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 70% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -96,7 +95,6 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: name, options, labelField, valueField, value, defaultValue, size, disabled, onUpdate:value, onUpdateValue. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -110,9 +108,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,7 +134,7 @@ quadrantChart
     InputPreset: [0.80, 0.70]
     TransferFilter: [0.38, 0.67]
     ColorInput: [0.33, 0.47]
-    PanelHeader: [0.22, 0.75]
+    PanelHeader: [0.23, 0.76]
     Rate: [0.19, 0.66]
     DynamicTags: [0.16, 0.14]
     Badge: [0.08, 0.90]
@@ -161,7 +157,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [DynamicTags](naive-ui-dynamictags.md) |
 | 0.28 | 1 | [Badge](naive-ui-badge.md) |
 | 0.28 | 1 | [Calendar](naive-ui-calendar.md) |
-| 0.28 | 1 | [Transfer · naive-ui](naive-ui-src-transfer-src-transfer-transfer.md) |
+| 0.29 | 1 | [Transfer · naive-ui](naive-ui-src-transfer-src-transfer-transfer.md) |
 | 0.29 | 1 | [Row](naive-ui-row.md) |
 | 0.29 | 1 | [Col](naive-ui-col.md) |
 | 0.30 | 1 | [ColorInputUnit](naive-ui-colorinputunit.md) |
@@ -176,9 +172,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [CheckboxGroup](naive-ui-checkboxgroup.md) |
 | 0.31 | 1 | [Wave](naive-ui-wave.md) |
 | 0.31 | 1 | [ToggleBar](naive-ui-togglebar.md) |
+| 0.31 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
 | 0.31 | 1 | [Empty](naive-ui-src-empty-src-empty-empty.md) |
 | 0.31 | 1 | [NIconWrapper](naive-ui-niconwrapper.md) |
-| 0.31 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
 | 0.31 | 1 | [RawOptionList](../react-component-cascader/rc-component-cascader-rawoptionlist.md) |
 | 0.31 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
 | 0.31 | 1 | [QrCode](naive-ui-qrcode.md) |
@@ -191,12 +187,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
 | 0.32 | 1 | [MenuDivider](naive-ui-menudivider.md) |
 | 0.32 | 1 | [InputGroupLabel](naive-ui-inputgrouplabel.md) |
-| 0.32 | 1 | [DropdownMenu](naive-ui-dropdownmenu.md) |
+| 0.32 | 1 | [Timeline](naive-ui-timeline.md) |
 
 ## Where these numbers came from
 
 - Source: `src/radio/src/RadioGroup.tsx`
-- Read on 2026-12-02
-- Fingerprint `0081620052fc`
+- Read on 2026-12-04
+- Fingerprint `f261cd53f04b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 73.09
+version: 5.1.0
+score: 76.72
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,15 +15,14 @@ dimensions:
   dependencies: 1
   documentation: 0.5
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.86
-  token-compliance: 0.4229
+  token-compliance: 0.7086
   versioning: null
-findings: 10
+findings: 9
 failing:
-  - color-tokens
   - component-description
   - few-runtime-dependencies
   - input-documentation
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/tabbar/CatalogTabBar.kt:CatalogTabBar
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/appbar/NavigationBar.kt:SparkNavigationBar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 85c66d48faf2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: "413987847834"
 ---
 
 # SparkBadge
 
-[← all components](../../README.md) · 73.1 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 76.7 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +56,7 @@ fingerprint: 85c66d48faf2
 radar-beta
   title SparkBadge
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["SparkBadge"]{0.423, 0.833, 0.500, 0.860, 0.333, 0.924, 1.000, 1.000, 1.000, 1.000}
+  curve c["SparkBadge"]{0.709, 0.833, 0.500, 0.860, 0.000, 0.924, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -66,13 +65,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 3 of 6 | 42%, below threshold |
+| Design Token Compliance | 0.16 | 60% | 4 of 6 | 71% |
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 4 of 7 | 50%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -85,12 +84,11 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: badgeStyle, modifier, intent, hasStroke, content. |
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: content (slot). |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Theme compatibility | Design Token Compliance | 50% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
@@ -102,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,14 +132,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkBadge: [0.93, 0.50] radius: 8, color: #1a7f37
-    BaseSparkTag: [0.82, 0.44]
-    SparkCard: [0.39, 0.37]
-    DragHandle: [0.36, 0.43]
+    BaseSparkTag: [0.82, 0.62]
+    SparkCard: [0.39, 0.55]
+    DragHandle: [0.36, 0.56]
     CatalogTabBar: [0.24, 0.10]
-    SparkNavigationBar: [0.19, 0.28]
-    SparkAvatarUser: [0.09, 0.70]
-    CardHeading: [0.08, 0.30]
-    Indicator: [0.08, 0.45]
+    SparkNavigationBar: [0.18, 0.50]
+    IconUIView: [0.10, 0.15]
+    CardHeading: [0.08, 0.47]
+    SparkAvatarUser: [0.08, 0.57]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -158,35 +155,35 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [DragHandle](spark-draghandle.md) |
 | 0.21 | 1 | [CatalogTabBar](spark-catalog-catalogtabbar.md) |
 | 0.21 | 1 | [SparkNavigationBar](spark-sparknavigationbar.md) |
-| 0.23 | 1 | [SparkAvatarUser](spark-sparkavataruser.md) |
+| 0.23 | 1 | [IconUIView](../leboncoin-spark-ios/spark-iconuiview.md) |
 | 0.23 | 1 | [CardHeading](spark-cardheading.md) |
-| 0.23 | 1 | [Indicator](spark-segmentedcontrol-segmentedcontroldefaults-ded196ab-indicator.md) |
+| 0.23 | 1 | [SparkAvatarUser](spark-sparkavataruser.md) |
+| 0.23 | 1 | [Indicator · spark](spark-segmentedcontrol-segmentedcontroldefaults-ded196ab-indicator.md) |
 | 0.24 | 1 | [ProgressBarContainerUIView](../leboncoin-spark-ios/spark-progressbarcontaineruiview.md) |
+| 0.24 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
 | 0.24 | 1 | [SparkSegmentedGauge](spark-sparksegmentedgauge.md) |
 | 0.24 | 2 | [Elevated](spark-elevated.md), [Flat](spark-flat.md) |
+| 0.24 | 1 | [SparkBadgedBox](spark-sparkbadgedbox.md) |
 | 0.24 | 1 | [SparkUISpinner](../leboncoin-spark-ios/spark-sparkuispinner.md) |
 | 0.24 | 1 | [SparkToggleLabelledContainer](spark-sparktogglelabelledcontainer.md) |
-| 0.24 | 1 | [SparkBadgedBox](spark-sparkbadgedbox.md) |
-| 0.25 | 1 | [Ai](spark-ai.md) |
+| 0.24 | 1 | [Ai](spark-ai.md) |
 | 0.25 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
+| 0.25 | 1 | [LabelledDivider](spark-labelleddivider.md) |
 | 0.25 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
 | 0.25 | 2 | [HorizontalDivider](spark-horizontaldivider.md), [VerticalDivider](spark-verticaldivider.md) |
-| 0.25 | 1 | [LabelledDivider](spark-labelleddivider.md) |
 | 0.25 | 2 | [HighlightElevated](spark-highlightelevated.md), [HighlightFlat](spark-highlightflat.md) |
 | 0.25 | 1 | [SparkTag](spark-sparktag.md) |
-| 0.25 | 1 | [Outlined](spark-outlined.md) |
 | 0.25 | 1 | [ElevatedCard](spark-elevatedcard.md) |
-| 0.26 | 1 | [Card](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
-| 0.26 | 1 | [OutlinedCard](spark-outlinedcard.md) |
+| 0.25 | 1 | [Card](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
+| 0.25 | 1 | [Outlined](spark-outlined.md) |
+| 0.25 | 1 | [OutlinedCard](spark-outlinedcard.md) |
 | 0.26 | 1 | [CompanyAvatarPlaceholder](spark-companyavatarplaceholder.md) |
+| 0.26 | 1 | [Indicator · spark](spark-com-adevinta-spark-components-gauge-segmentedgauge-1b7266ed-indicator.md) |
 | 0.26 | 1 | [SlotArea](spark-core-slotarea.md) |
+| 0.26 | 1 | [CheckboxControlUIView](../leboncoin-spark-ios/spark-checkboxcontroluiview.md) |
 | 0.26 | 1 | [SparkNavigationRail](spark-sparknavigationrail.md) |
 | 0.26 | 1 | [Cell](spark-cell.md) |
-| 0.26 | 1 | [CheckboxControlUIView](../leboncoin-spark-ios/spark-checkboxcontroluiview.md) |
 | 0.26 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
-| 0.27 | 1 | [PreviewWrapper](spark-core-previewwrapper.md) |
-| 0.27 | 1 | [HighlightOutlined](spark-highlightoutlined.md) |
-| 0.27 | 1 | [ProgressTrackerTrackUIView](../leboncoin-spark-ios/spark-progresstrackertrackuiview.md) |
 
 > [!NOTE]
 >
@@ -195,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/badge/Badge.kt`
-- Read on 2026-12-02
-- Fingerprint `85c66d48faf2`
+- Read on 2026-12-04
+- Fingerprint `413987847834`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

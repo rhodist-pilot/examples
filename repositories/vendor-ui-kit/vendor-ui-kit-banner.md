@@ -43,9 +43,9 @@ similar:
   - acme/design-system#feature-markdown-outliers/src/Banner/Banner.tsx:Banner
   - acme/design-system#feature-markdown-outliers/src/Toast/Toast.tsx:Toast
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 08fa4ac0e86a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7afba77eb2b3
 ---
 
 # Banner
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -92,8 +92,8 @@ radar-beta
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -107,7 +107,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -138,13 +137,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Banner · vendor/ui-kit: [0.93, 0.50] radius: 8, color: #1a7f37
     Banner · fixture/feature-rhodist-ignore: [0.82, 0.88]
-    Chip · fixture/feature-npm-peers: [0.74, 0.80]
-    Tag · fixture/feature-unshipped-demo: [0.70, 0.75]
-    Banner · fixture/feature-markdown-outliers: [0.59, 0.88]
+    Chip · fixture/feature-npm-peers: [0.74, 0.81]
+    Tag · fixture/feature-unshipped-demo: [0.69, 0.75]
+    Banner · fixture/feature-markdown-outliers: [0.59, 0.89]
     Toast · fixture/feature-markdown-outliers: [0.46, 0.77]
     Toast · fixture/feature-vue-imported-props: [0.37, 0.90]
-    ConditionalPortal: [0.09, 0.41]
-    ProgressTracker.StepLabel: [0.08, 0.82]
+    ConditionalPortal: [0.10, 0.41]
+    ProgressTracker.StepLabel: [0.08, 0.84]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -162,13 +161,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [Toast · @fixture/feature-markdown-outliers](../acme-design-system/fixture-feature-markdown-outliers-toast.md) |
 | 0.35 | 1 | [Toast · @fixture/feature-vue-imported-props](../acme-design-system/fixture-feature-vue-imported-props-toast.md) |
 | 0.37 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
-| 0.38 | 1 | [ProgressTracker.StepLabel](../leboncoin-spark-web/spark-ui-components-progresstracker-steplabel.md) |
-| 0.38 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
+| 0.37 | 1 | [ProgressTracker.StepLabel](../leboncoin-spark-web/spark-ui-components-progresstracker-steplabel.md) |
 | 0.38 | 1 | [Chip · @fixture/feature-vue-indirection](../acme-design-system/fixture-feature-vue-indirection-chip.md) |
 | 0.38 | 1 | [TabSegmentUIControl](../leboncoin-spark-ios/spark-tabsegmentuicontrol.md) |
 | 0.38 | 1 | [TooltipScrollContainerTest](../sveltejs-kit/tests-tooltipscrollcontainertest.md) |
-| 0.38 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
 | 0.38 | 1 | [Tag · AcmeTag](../acme-design-system/acmetag-tag.md) |
+| 0.38 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
 | 0.38 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.39 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
 | 0.39 | 1 | [PriceLevelExample](../leboncoin-spark-android/spark-catalog-pricelevelexample.md) |
@@ -178,18 +176,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [MultiRowExample](../leboncoin-spark-android/spark-catalog-multirowexample.md) |
 | 0.39 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.39 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
-| 0.40 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
-| 0.40 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
 | 0.40 | 1 | [CssVarsDetailsMobile](../huntabyte-bits-ui/docs-cssvarsdetailsmobile.md) |
+| 0.40 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
+| 0.40 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
 | 0.40 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
-| 0.40 | 2 | [MeterDemoCustom](../huntabyte-bits-ui/docs-meterdemocustom.md), [ProgressDemoCustom](../huntabyte-bits-ui/docs-progressdemocustom.md) |
 | 0.40 | 1 | [ContentTypesExample](../leboncoin-spark-android/spark-catalog-contenttypesexample.md) |
+| 0.40 | 2 | [MeterDemoCustom](../huntabyte-bits-ui/docs-meterdemocustom.md), [ProgressDemoCustom](../huntabyte-bits-ui/docs-progressdemocustom.md) |
 | 0.40 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
 | 0.40 | 1 | [EnergyRatingExample](../leboncoin-spark-android/spark-catalog-energyratingexample.md) |
 | 0.40 | 1 | [RatingSimpleSample](../leboncoin-spark-android/spark-catalog-ratingsimplesample.md) |
-| 0.40 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
 | 0.40 | 1 | [DataAttrsValueContentMobile](../huntabyte-bits-ui/docs-dataattrsvaluecontentmobile.md) |
+| 0.40 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
 | 0.40 | 1 | [SizesExample](../leboncoin-spark-android/spark-catalog-sizesexample.md) |
+| 0.40 | 1 | [FiveSegmentTypesExample](../leboncoin-spark-android/spark-catalog-fivesegmenttypesexample.md) |
 
 > [!NOTE]
 >
@@ -198,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/Banner.tsx`
-- Read on 2026-12-02
-- Fingerprint `08fa4ac0e86a`
+- Read on 2026-12-04
+- Fingerprint `7afba77eb2b3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

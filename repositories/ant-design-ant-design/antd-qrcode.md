@@ -43,9 +43,9 @@ similar:
   - ant-design/x#es/thought-chain/index.js:ThoughtChain
   - mui/base-ui#menu/positioner/MenuPositioner.mjs:MenuPositioner
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 27e8a73aefda
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5fc18df9a9bd
 ---
 
 # QRCode
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 77% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -107,7 +107,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,7 +139,7 @@ quadrantChart
     QRCodeCanvas: [0.82, 0.31]
     PtgCircle: [0.53, 0.21]
     FixedHolder: [0.41, 0.14]
-    ThoughtChain: [0.24, 0.10]
+    ThoughtChain: [0.23, 0.10]
     MenuPositioner: [0.18, 0.20]
     SelectPositioner: [0.13, 0.11]
     PopoverPositioner: [0.09, 0.26]
@@ -172,16 +171,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
 | 0.29 | 1 | [RawOptionList](../react-component-cascader/rc-component-cascader-rawoptionlist.md) |
 | 0.29 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
-| 0.29 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
 | 0.29 | 1 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) |
+| 0.29 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
 | 0.29 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2019-ui-removescroll.md) |
 | 0.29 | 1 | [QRCodeSVG](../react-component-qrcode/rc-component-qrcode-qrcodesvg.md) |
 | 0.29 | 1 | [Think](../ant-design-x/ant-design-x-think.md) |
 | 0.30 | 1 | [ForwardBubbleList](../ant-design-x/ant-design-x-forwardbubblelist.md) |
 | 0.30 | 1 | [SelectItem](../mui-base-ui/base-ui-react-selectitem.md) |
 | 0.30 | 2 | [NextScript · next](../vercel-next-js/next-nextscript.md), [NextScript · next](../vercel-next-js/next-nextscript.md) |
-| 0.30 | 1 | [Welcome](../ant-design-x/ant-design-x-welcome.md) |
 | 0.30 | 1 | [Sources](../ant-design-x/ant-design-x-sources.md) |
+| 0.31 | 1 | [Welcome](../ant-design-x/ant-design-x-welcome.md) |
 | 0.31 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
 | 0.31 | 2 | [MeterRoot](../mui-base-ui/base-ui-react-meterroot.md), [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) |
 | 0.31 | 1 | [Tour](antd-tour.md) |
@@ -201,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/qr-code/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `27e8a73aefda`
+- Read on 2026-12-04
+- Fingerprint `5fc18df9a9bd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

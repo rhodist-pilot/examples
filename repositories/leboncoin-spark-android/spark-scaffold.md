@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 64.17
+version: 5.1.0
+score: 77.67
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -19,11 +19,10 @@ dimensions:
   resilience: 0
   security: 1
   testing: 0.86
-  token-compliance: 0.3333
-  versioning: null
-findings: 10
+  token-compliance: 1
+  versioning: 1
+findings: 9
 failing:
-  - color-tokens
   - component-description
   - empty-state-handling
   - error-containment
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tags/TagFilled.kt:TagFilled
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tags/TagOutlined.kt:TagOutlined
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6cd8eed8c0dc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 39e4362bf783
 ---
 
 # Scaffold
 
-[← all components](../../README.md) · 64.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 77.7 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -56,8 +55,8 @@ fingerprint: 6cd8eed8c0dc
 ```mermaid
 radar-beta
   title Scaffold
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Scaffold"]{0.333, 0.833, 0.625, 0.860, 0.333, 1.000, 1.000, 0.000, 0.000, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["Scaffold"]{1.000, 0.833, 0.625, 0.860, 0.333, 1.000, 1.000, 0.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -66,26 +65,25 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 2 | 33%, below threshold |
+| Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 4 of 7 | 63%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Empty state | Resilience & Error Handling | 0% | The component shows something meaningful when it has no data. | Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
@@ -102,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,14 +126,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Scaffold: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkNavigationRail: [0.82, 0.63]
-    SegmentedGauge +1 tied: [0.48, 0.68]
-    TagFilled +2 tied: [0.43, 0.65]
-    BottomAppBar: [0.29, 0.79]
-    Ai: [0.22, 0.90]
-    SparkTag: [0.16, 0.59]
-    TooltipBox: [0.15, 0.84]
-    DismissibleDrawerSheet +4 tied: [0.08, 0.79]
+    SparkNavigationRail: [0.82, 0.70]
+    SegmentedGauge +1 tied: [0.48, 0.90]
+    TagFilled +2 tied: [0.42, 0.84]
+    BottomAppBar: [0.29, 0.61]
+    Ai: [0.21, 0.86]
+    SparkTag: [0.16, 0.61]
+    TooltipBox: [0.15, 0.73]
+    DismissibleDrawerSheet +4 tied: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -150,7 +147,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [SparkNavigationRail](spark-sparknavigationrail.md) |
 | 0.22 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.22 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
-| 0.24 | 1 | [BottomAppBar](spark-bottomappbar.md) |
+| 0.23 | 1 | [BottomAppBar](spark-bottomappbar.md) |
 | 0.24 | 1 | [Ai](spark-ai.md) |
 | 0.25 | 1 | [SparkTag](spark-sparktag.md) |
 | 0.25 | 1 | [TooltipBox](spark-tooltipbox.md) |
@@ -165,16 +162,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [DismissibleNavigationDrawer](spark-dismissiblenavigationdrawer.md) |
 | 0.27 | 1 | [SparkAvatarUser](spark-sparkavataruser.md) |
 | 0.28 | 1 | [AlertDialog](spark-alertdialog.md) |
-| 0.28 | 1 | [Surface](spark-core-surface.md) |
 | 0.28 | 2 | [LargeTopAppBar](spark-largetopappbar.md), [MediumTopAppBar](spark-mediumtopappbar.md) |
+| 0.28 | 1 | [Surface](spark-core-surface.md) |
 | 0.29 | 1 | [OutlinedCard](spark-outlinedcard.md) |
 | 0.29 | 2 | [HighlightElevated](spark-highlightelevated.md), [HighlightFlat](spark-highlightflat.md) |
 | 0.29 | 1 | [SparkBadge](spark-sparkbadge.md) |
 | 0.29 | 1 | [Icon](spark-core-icon.md) |
-| 0.29 | 1 | [SparkCard](spark-sparkcard.md) |
 | 0.29 | 1 | [SparkNavigationBar](spark-sparknavigationbar.md) |
+| 0.29 | 1 | [SparkCard](spark-sparkcard.md) |
 | 0.29 | 1 | [Card](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
-| 0.29 | 1 | [ElevatedCard](spark-elevatedcard.md) |
+| 0.29 | 1 | [HorizontalDivider](spark-horizontaldivider.md) |
 
 > [!NOTE]
 >
@@ -183,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/scaffold/Scaffold.kt`
-- Read on 2026-12-02
-- Fingerprint `6cd8eed8c0dc`
+- Read on 2026-12-04
+- Fingerprint `39e4362bf783`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

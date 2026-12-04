@@ -42,9 +42,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/menubar/page.tsx:Page
   - rhodist-pilot/primitives#apps/ssr-testing/app/form/page.tsx:Page
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a5b83969d06d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 62444b7646bb
 ---
 
 # Page
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,12 +99,6 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 4 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,14 +126,14 @@ Dialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Dialog.Close](../leboncoin-spark-web/spark-ui-components-dialog-close.md) | `radix-ui` | 80.3 |
-| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `radix-ui` | 81.6 |
-| [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md) | `radix-ui` | 72.5 |
-| [Dialog.Overlay](../leboncoin-spark-web/spark-ui-components-dialog-overlay.md) | `radix-ui` | 73.9 |
-| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `radix-ui` | 66.8 |
+| [Dialog.Close](../leboncoin-spark-web/spark-ui-components-dialog-close.md) | `radix-ui` | 81.1 |
+| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `radix-ui` | 82.3 |
+| [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md) | `radix-ui` | 73.3 |
+| [Dialog.Overlay](../leboncoin-spark-web/spark-ui-components-dialog-overlay.md) | `radix-ui` | 74.6 |
+| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `radix-ui` | 67.6 |
 | Dialog.Root | `radix-ui` | _not audited_ |
-| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `radix-ui` | 73.9 |
-| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `radix-ui` | 80.3 |
+| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `radix-ui` | 74.6 |
+| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `radix-ui` | 81.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -195,7 +189,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [MenubarNestedTest](../sveltejs-kit/tests-menubarnestedtest.md) |
 | 0.17 | 4 | [CarouselImplementation](../leboncoin-spark-web/spark-carouselimplementation.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [ScrollingListImplementation](../leboncoin-spark-web/spark-scrollinglistimplementation.md) |
 | 0.17 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
-| 0.17 | 4 | [PopoverMultipleTriggersTest](../sveltejs-kit/tests-popovermultipletriggerstest.md), [RadioGroupNestedTest](../sveltejs-kit/tests-radiogroupnestedtest.md), [ToggleGroupNestedTest](../sveltejs-kit/tests-togglegroupnestedtest.md), [ToolbarNestedTest](../sveltejs-kit/tests-toolbarnestedtest.md) |
+| 0.17 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
+| 0.17 | 3 | [PopoverMultipleTriggersTest](../sveltejs-kit/tests-popovermultipletriggerstest.md), [RadioGroupNestedTest](../sveltejs-kit/tests-radiogroupnestedtest.md), [ToggleGroupNestedTest](../sveltejs-kit/tests-togglegroupnestedtest.md) |
 
 > [!NOTE]
 >
@@ -204,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `apps/ssr-testing/app/dialog/page.tsx`
-- Read on 2026-12-02
-- Fingerprint `a5b83969d06d`
+- Read on 2026-12-04
+- Fingerprint `62444b7646bb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 66.85
+score: 67.61
 dimensions:
   accessibility: null
   api-design: 0.25
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 13
+findings: 12
 failing:
   - component-description
   - composed-content
@@ -30,7 +30,6 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - input-documentation
-  - peer-dependency-correctness
   - required-input-defaults
   - small-dependency-tree
   - tree-shakability
@@ -43,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/input/InputLeadingIcon.tsx:InputGroup.LeadingIcon
   - leboncoin/spark-web#packages/components/src/input/InputTrailingIcon.tsx:InputGroup.TrailingIcon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4f366f0457b1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2e3a5627b429
 ---
 
 # Progress.Track
 
-[← all components](../../README.md) · 66.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 67.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +59,7 @@ fingerprint: 4f366f0457b1
 radar-beta
   title Progress.Track
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Progress.Track"]{1.000, 0.250, 0.563, 0.700, 0.167, 0.917, 0.792, 0.000, 0.750, 1.000, 1.000}
+  curve c["Progress.Track"]{1.000, 0.250, 0.563, 0.700, 0.167, 0.917, 0.882, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -97,16 +96,17 @@ radar-beta
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'className', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: className. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -122,7 +122,7 @@ BaseProgress.Track
 | Component | From | Score |
 | :--- | :--- | ---: |
 | BaseProgress.Track | `@base-ui/react/progress` | _not audited_ |
-| [ProgressIndicator](spark-ui-components-progressindicator.md) | `./ProgressIndicator` | 68.9 |
+| [ProgressIndicator](spark-ui-components-progressindicator.md) | `./ProgressIndicator` | 69.7 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -143,13 +143,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Progress.Track: [0.93, 0.50] radius: 8, color: #1a7f37
     AlertDialog.Portal +4 tied: [0.82, 0.52]
-    PurePanel: [0.45, 0.90]
+    PurePanel: [0.45, 0.87]
     Menu.Separator: [0.39, 0.90]
-    Carousel.NextButton +1 tied: [0.30, 0.64]
+    Carousel.NextButton +1 tied: [0.30, 0.63]
     CheckboxLabel: [0.29, 0.83]
-    RadioButton: [0.11, 0.69]
-    ComboboxPortal +5 tied: [0.08, 0.56]
-    NzGraphDefs: [0.08, 0.79]
+    RadioButton: [0.11, 0.67]
+    ComboboxPortal +5 tied: [0.08, 0.53]
+    NzGraphDefs: [0.08, 0.76]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -168,15 +168,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.10 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.10 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 | 0.10 | 1 | [NzGraphDefs](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphdefs.md) |
-| 0.11 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
+| 0.10 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
 | 0.11 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.11 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
 | 0.11 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
 | 0.11 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.11 | 1 | [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) |
 | 0.11 | 1 | [TableCaption](../huntabyte-bits-ui/docs-tablecaption.md) |
-| 0.11 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
 | 0.11 | 1 | [Table.Cell](spark-ui-components-table-cell.md) |
+| 0.11 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
 | 0.11 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.11 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.11 | 1 | [ToolbarLink](../mui-base-ui/base-ui-react-toolbarlink.md) |
@@ -191,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/progress/ProgressTrack.tsx`
-- Read on 2026-12-02
-- Fingerprint `4f366f0457b1`
+- Read on 2026-12-04
+- Fingerprint `2e3a5627b429`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

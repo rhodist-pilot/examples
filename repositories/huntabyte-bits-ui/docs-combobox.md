@@ -48,9 +48,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-delay-duration.svelte:TooltipDemoDelayDuration
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-custom.svelte:SelectDemoCustom
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1065ef1d5728
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 68a3cafcfc8e
 ---
 
 # Combobox
@@ -138,11 +138,11 @@ Combobox.Root
 | :--- | :--- | ---: |
 | ChevronUpDown | `phosphor-svelte/lib/CaretUpDown` | _not audited_ |
 | Combobox.Content | `bits-ui` | _not audited_ |
-| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `bits-ui` | 79.1 |
-| [Combobox.Item](../leboncoin-spark-web/spark-ui-components-combobox-item.md) | `bits-ui` | 76.5 |
-| [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md) | `bits-ui` | 72.3 |
+| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `bits-ui` | 79.8 |
+| [Combobox.Item](../leboncoin-spark-web/spark-ui-components-combobox-item.md) | `bits-ui` | 77.2 |
+| [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md) | `bits-ui` | 73.0 |
 | Combobox.Root | `bits-ui` | _not audited_ |
-| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `bits-ui` | 69.8 |
+| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `bits-ui` | 70.4 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -159,7 +159,7 @@ quadrantChart
     CommandRerenderTest: [0.64, 0.90]
     TooltipDemoDelayDuration: [0.56, 0.56]
     SelectDemoCustom: [0.56, 0.55]
-    ComboboxDemo +1 tied: [0.51, 0.54]
+    ComboboxDemo +1 tied: [0.52, 0.54]
     AccordionDemo: [0.41, 0.54]
     MeterDemoCustom +1 tied: [0.08, 0.60]
 ```
@@ -203,7 +203,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [PreviewSwitch](docs-previewswitch.md) |
 | 0.25 | 1 | [SelectHiddenInput](bits-ui-selecthiddeninput.md) |
 | 0.25 | 3 | [DateRangeFieldSpreadPropsTest](../sveltejs-kit/tests-daterangefieldspreadpropstest.md), [DateRangePickerSpreadPropsTest](../sveltejs-kit/tests-daterangepickerspreadpropstest.md), [TimeRangeFieldSpreadPropsTest](../sveltejs-kit/tests-timerangefieldspreadpropstest.md) |
-| 0.25 | 3 | [RangeCal](docs-rangecal.md), [RangeCalendarDemo](docs-rangecalendardemo.md), [RangeCalendarDemoExcludeDisabled](docs-rangecalendardemoexcludedisabled.md) |
+| 0.25 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
+| 0.25 | 2 | [RangeCal](docs-rangecal.md), [RangeCalendarDemo](docs-rangecalendardemo.md) |
 
 > [!NOTE]
 >
@@ -212,7 +213,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/routes/(docs)/sink/combobox.svelte`
-- Read on 2026-12-02
-- Fingerprint `1065ef1d5728`
+- Read on 2026-12-04
+- Fingerprint `68a3cafcfc8e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

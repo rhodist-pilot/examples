@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#e2e/components/carousel/index.tsx:CarouselImplementation
   - vercel/next.js#dist/esm/client/components/errors/graceful-degrade-boundary.js:GracefulDegradeBoundary
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ae9aee87351d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fa4f953f27ca
 ---
 
 # Form.Provider
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -111,7 +111,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,13 +136,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Form.Provider: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextareaGroup.LeadingIcon +2 tied: [0.82, 0.51]
+    TextareaGroup.LeadingIcon +2 tied: [0.82, 0.52]
     CarouselImplementation +3 tied: [0.72, 0.32]
-    PageLoader +1 tied: [0.66, 0.10]
-    Page · repo/ssr-testing +1 tied: [0.61, 0.19]
-    DumiDemo: [0.54, 0.19]
-    GradientColorBar: [0.18, 0.38]
-    Page · repo/ssr-testing +1 tied: [0.16, 0.19]
+    PageLoader +1 tied: [0.65, 0.10]
+    Page · repo/ssr-testing +1 tied: [0.60, 0.18]
+    DumiDemo: [0.53, 0.19]
+    GradientColorBar: [0.18, 0.37]
+    Page · repo/ssr-testing +1 tied: [0.12, 0.18]
     ModeWatcherLite: [0.08, 0.39]
 ```
 
@@ -175,7 +174,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/form/context.tsx`
-- Read on 2026-12-02
-- Fingerprint `ae9aee87351d`
+- Read on 2026-12-04
+- Fingerprint `fa4f953f27ca`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

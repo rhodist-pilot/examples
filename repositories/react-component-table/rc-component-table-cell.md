@@ -42,9 +42,9 @@ similar:
   - vercel/next.js#dist/esm/pages/_document.js:Document
   - ant-design/ant-design#components/tour/index.tsx:Tour
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f44e335f45d2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e5b6fef6d445
 ---
 
 # Cell
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 52%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 70% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -113,9 +113,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,11 +136,11 @@ quadrantChart
     y-axis Low quality --> High quality
     Cell: [0.93, 0.50] radius: 8, color: #1a7f37
     MeterRoot +1 tied: [0.82, 0.77]
-    Document · next +1 tied: [0.68, 0.17]
+    Document · next +1 tied: [0.70, 0.17]
     Tour: [0.56, 0.90]
     ComboboxPositioner: [0.32, 0.50]
-    NavigationMenuViewport: [0.26, 0.58]
     Tooltip: [0.26, 0.73]
+    NavigationMenuViewport: [0.25, 0.58]
     PopoverPositioner: [0.22, 0.56]
     SelectPositioner: [0.08, 0.43]
 ```
@@ -159,33 +157,33 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 2 | [Document · next](../vercel-next-js/next-document.md), [Document · next](../vercel-next-js/next-document.md) |
 | 0.24 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
 | 0.25 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
-| 0.25 | 1 | [NavigationMenuViewport](../mui-base-ui/base-ui-react-navigationmenuviewport.md) |
 | 0.25 | 1 | [Tooltip](../react-component-tooltip/rc-component-tooltip-tooltip.md) |
+| 0.25 | 1 | [NavigationMenuViewport](../mui-base-ui/base-ui-react-navigationmenuviewport.md) |
 | 0.25 | 1 | [PopoverPositioner](../mui-base-ui/base-ui-react-popoverpositioner.md) |
 | 0.25 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
 | 0.26 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2019-ui-removescroll.md) |
 | 0.26 | 1 | [ComboboxList](../mui-base-ui/base-ui-react-comboboxlist.md) |
 | 0.26 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
-| 0.27 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.27 | 1 | [Welcome](../ant-design-x/ant-design-x-welcome.md) |
+| 0.27 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.27 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
 | 0.27 | 1 | [NavigationMenuPositioner](../mui-base-ui/base-ui-react-navigationmenupositioner.md) |
 | 0.27 | 2 | [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md), [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md) |
 | 0.27 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
 | 0.28 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
 | 0.28 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
+| 0.28 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
 | 0.28 | 1 | [ForwardDividerBubble](../ant-design-x/ant-design-x-forwarddividerbubble.md) |
 | 0.28 | 2 | [Stepper.DecrementButton](../leboncoin-spark-web/spark-ui-components-stepper-decrementbutton.md), [Stepper.IncrementButton](../leboncoin-spark-web/spark-ui-components-stepper-incrementbutton.md) |
-| 0.28 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
 | 0.28 | 1 | [Content](../react-component-dialog/rc-component-dialog-content.md) |
+| 0.29 | 2 | [Head · next](../vercel-next-js/next-head.md), [Head · next](../vercel-next-js/next-head.md) |
 | 0.29 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
 | 0.29 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
-| 0.29 | 2 | [Head · next](../vercel-next-js/next-head.md), [Head · next](../vercel-next-js/next-head.md) |
 | 0.29 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
 | 0.29 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
 | 0.29 | 1 | [Menubar](../mui-base-ui/base-ui-react-menubar.md) |
 | 0.29 | 1 | [PanelContent](../react-component-collapse/rc-component-collapse-panelcontent.md) |
-| 0.29 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
+| 0.30 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
 | 0.30 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
 | 0.30 | 1 | [Cascader.Panel](../ant-design-ant-design/antd-cascader-panel.md) |
 | 0.30 | 2 | [NextScript · next](../vercel-next-js/next-nextscript.md), [NextScript · next](../vercel-next-js/next-nextscript.md) |
@@ -197,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/Cell/index.js`
-- Read on 2026-12-02
-- Fingerprint `f44e335f45d2`
+- Read on 2026-12-04
+- Fingerprint `e5b6fef6d445`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

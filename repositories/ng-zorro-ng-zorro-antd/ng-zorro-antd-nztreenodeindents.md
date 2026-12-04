@@ -45,9 +45,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/slider/marks.component.ts:NzSliderMarks
   - NG-ZORRO/ng-zorro-antd#components/slider/step.component.ts:NzSliderStep
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 59ef760644d9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4df45ab92af2
 ---
 
 # NzTreeNodeIndents
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 52%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -114,12 +114,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 59% | The component delivers 70.8 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -146,12 +140,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTreeNodeIndents: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTreeIndent: [0.82, 0.56]
-    NzTableSorters: [0.76, 0.10]
+    NzTableSorters: [0.77, 0.10]
     NzResizeHandles: [0.61, 0.51]
     NzSliderMarks +1 tied: [0.35, 0.46]
     RootCmp: [0.29, 0.24]
     Rate: [0.17, 0.34]
-    NzStatisticContentValue: [0.10, 0.46]
+    NzStatisticContentValue: [0.11, 0.46]
     NzListItemExtra: [0.08, 0.53]
 ```
 
@@ -164,7 +158,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.16 | 1 | [NzTreeIndent](ng-zorro-antd-nztreeindent.md) |
-| 0.17 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
+| 0.16 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
 | 0.18 | 1 | [NzResizeHandles](ng-zorro-antd-nzresizehandles.md) |
 | 0.21 | 2 | [NzSliderMarks](ng-zorro-antd-nzslidermarks.md), [NzSliderStep](ng-zorro-antd-nzsliderstep.md) |
 | 0.22 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
@@ -172,8 +166,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.24 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
 | 0.25 | 1 | [NzListItemActions](ng-zorro-antd-nzlistitemactions.md) |
-| 0.25 | 1 | [MenuItemIndicator](../radix-ui-primitives/radix-ui-react-menu-menuitemindicator.md) |
 | 0.25 | 1 | [PurePanel](../ant-design-ant-design/antd-components-float-button-purepanel-purepanel.md) |
+| 0.25 | 1 | [MenuItemIndicator](../radix-ui-primitives/radix-ui-react-menu-menuitemindicator.md) |
 | 0.25 | 1 | [SortButton](../tusen-ai-naive-ui/naive-ui-sortbutton.md) |
 | 0.25 | 1 | [NzTreeNodeBuiltinCheckbox](ng-zorro-antd-nztreenodebuiltincheckbox.md) |
 | 0.25 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
@@ -187,8 +181,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.25 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
 | 0.25 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.25 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
 | 0.25 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
+| 0.25 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
 | 0.26 | 1 | [NzCheckboxGroup](ng-zorro-antd-nzcheckboxgroup.md) |
 | 0.26 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.26 | 1 | [FormMessage](../radix-ui-primitives/radix-ui-react-form-formmessage.md) |
@@ -202,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tree-view/indent.ts`
-- Read on 2026-12-02
-- Fingerprint `59ef760644d9`
+- Read on 2026-12-04
+- Fingerprint `4df45ab92af2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

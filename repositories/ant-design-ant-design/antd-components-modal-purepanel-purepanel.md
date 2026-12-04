@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogPortal.tsx:AlertDialog.Portal
   - leboncoin/spark-web#packages/components/src/dialog/DialogPortal.tsx:Dialog.Portal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 237e01171bef
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 10a3a8eac426
 ---
 
 # PurePanel
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 84% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,14 +126,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PurePanel · antd: [0.93, 0.50] radius: 8, color: #1a7f37
-    Image.PreviewGroup: [0.82, 0.14]
-    PurePanel · antd: [0.75, 0.18]
-    Menu.Divider: [0.65, 0.58]
-    AlertDialog.Portal +4 tied: [0.30, 0.14]
-    Progress.Track: [0.23, 0.10]
+    Image.PreviewGroup: [0.82, 0.10]
+    PurePanel · antd: [0.74, 0.15]
+    Menu.Divider: [0.64, 0.59]
+    AlertDialog.Portal +4 tied: [0.29, 0.15]
+    Progress.Track: [0.23, 0.11]
     Slider: [0.17, 0.56]
-    Listy: [0.12, 0.32]
-    ConfirmDialogWrapper: [0.08, 0.82]
+    Listy: [0.12, 0.30]
+    ConfirmDialogWrapper: [0.08, 0.86]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -162,7 +161,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [Input.TextArea](antd-input-textarea.md) |
 | 0.17 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
 | 0.17 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
-| 0.18 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
+| 0.17 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
 | 0.18 | 2 | [NavigationMenuLink](../mui-base-ui/base-ui-react-navigationmenulink.md), [ToolbarInput](../mui-base-ui/base-ui-react-toolbarinput.md) |
 | 0.18 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
 | 0.18 | 1 | [TabsList](../mui-base-ui/base-ui-react-tabslist.md) |
@@ -183,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/modal/PurePanel.tsx`
-- Read on 2026-12-02
-- Fingerprint `237e01171bef`
+- Read on 2026-12-04
+- Fingerprint `10a3a8eac426`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

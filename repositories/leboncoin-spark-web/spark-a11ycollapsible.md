@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/ProgressTracker.tsx:A11yProgressTracker
   - leboncoin/spark-web#e2e/a11y/pages/CircularMeter.tsx:A11yCircularMeter
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c03521fb23c2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 316de4e98771
 ---
 
 # A11yCollapsible
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -107,12 +107,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 48% | The component delivers 109.7 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -155,8 +149,8 @@ section
 | :--- | :--- | ---: |
 | Close | `@spark-ui/icons/Close` | _not audited_ |
 | Collapsible | `@spark-ui/components/collapsible` | _not audited_ |
-| [Collapsible.Content](spark-ui-components-collapsible-content.md) | `@spark-ui/components/collapsible` | 82.4 |
-| [Collapsible.Trigger](spark-ui-components-collapsible-trigger.md) | `@spark-ui/components/collapsible` | 82.4 |
+| [Collapsible.Content](spark-ui-components-collapsible-content.md) | `@spark-ui/components/collapsible` | 83.2 |
+| [Collapsible.Trigger](spark-ui-components-collapsible-trigger.md) | `@spark-ui/components/collapsible` | 83.2 |
 | Icon | `@spark-ui/components/icon` | _not audited_ |
 | IconButton | `@spark-ui/components/icon-button` | _not audited_ |
 | [MapExpand](spark-ui-icons-mapexpand.md) | `@spark-ui/icons/MapExpand` | 61.9 |
@@ -217,8 +211,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [A11yIconButton](spark-a11yiconbutton.md) |
 | 0.24 | 1 | [DataAttrsValueContentMobile](../huntabyte-bits-ui/docs-dataattrsvaluecontentmobile.md) |
 | 0.24 | 1 | [CssVarsDetailsMobile](../huntabyte-bits-ui/docs-cssvarsdetailsmobile.md) |
-| 0.24 | 1 | [A11ySelect](spark-a11yselect.md) |
 | 0.24 | 1 | [Footer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-footer.md) |
+| 0.24 | 1 | [A11ySelect](spark-a11yselect.md) |
 | 0.24 | 1 | [A11yKbd](spark-a11ykbd.md) |
 | 0.24 | 2 | [AvatarDemoLinkPreview](../huntabyte-bits-ui/docs-avatardemolinkpreview.md), [LinkPreviewDemo](../huntabyte-bits-ui/docs-linkpreviewdemo.md) |
 | 0.24 | 1 | [DropdownMenuDemo](../huntabyte-bits-ui/docs-dropdownmenudemo.md) |
@@ -226,8 +220,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [A11yRatingDisplay](spark-a11yratingdisplay.md) |
 | 0.25 | 1 | [DialogDemoNested](../huntabyte-bits-ui/docs-dialogdemonested.md) |
 | 0.25 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
-| 0.25 | 1 | [TooltipDemoSkipDelay](../huntabyte-bits-ui/docs-tooltipdemoskipdelay.md) |
 | 0.25 | 1 | [A11yInput](spark-a11yinput.md) |
+| 0.25 | 1 | [TooltipDemoSkipDelay](../huntabyte-bits-ui/docs-tooltipdemoskipdelay.md) |
 
 > [!NOTE]
 >
@@ -236,7 +230,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Collapsible.tsx`
-- Read on 2026-12-02
-- Fingerprint `c03521fb23c2`
+- Read on 2026-12-04
+- Fingerprint `316de4e98771`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

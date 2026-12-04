@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 57.54
+score: 59.19
 dimensions:
   accessibility: null
   api-design: 0.5973
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.2222
-findings: 16
+  versioning: 0.6667
+findings: 15
 failing:
   - changelog
   - component-description
@@ -32,7 +32,6 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - input-documentation
-  - semver-compliance
   - simple-functions
   - small-files
   - test-existence
@@ -46,14 +45,14 @@ similar:
   - tusen-ai/naive-ui#src/time-picker/src/TimePicker.tsx:TimePicker
   - tusen-ai/naive-ui#src/auto-complete/src/AutoComplete.tsx:AutoComplete
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dbb0da1aa69a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0f0a6587ad47
 ---
 
 # TreeSelect
 
-[← all components](../../README.md) · 57.5 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 59.2 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -63,7 +62,7 @@ fingerprint: dbb0da1aa69a
 radar-beta
   title TreeSelect
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["TreeSelect"]{1.000, 0.597, 0.143, 0.000, 0.500, 0.583, 1.000, 0.674, 1.000, 0.222, 1.000}
+  curve c["TreeSelect"]{1.000, 0.597, 0.143, 0.000, 0.500, 0.583, 1.000, 0.674, 1.000, 0.667, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,11 +77,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 58%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | 1 of 3 | 22%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 3 | 67% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -100,7 +99,6 @@ radar-beta
 | Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 43 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: bordered, cascade, checkable, clearable, clearFilterAfterSelect, consistentMenuWidth, defaultShow, defaultValue, disabled, filterable, checkStrategy, loading, maxTagCount, multiple, showLine, showPath, separator, options, placeholder, placement, show, size, value, to, menuProps, virtualScroll, status, renderTag, ellipsisTagPopoverProps, renderLabel, renderPrefix, renderSuffix, nodeProps, watchProps, getChildren, onBlur, onFocus, onLoad, onUpdateShow, onUpdateValue, onUpdate:value, onUpdate:show, leafOnly. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: slot 'arrow' was added shipped as a patch bump; ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 92 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 1102 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -133,9 +131,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -162,14 +158,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TreeSelect: [0.93, 0.50] radius: 8, color: #1a7f37
-    Cascader: [0.82, 0.49]
-    Mention: [0.46, 0.27]
-    InputOtp: [0.42, 0.57]
-    TimePicker: [0.37, 0.40]
-    AutoComplete: [0.35, 0.44]
-    Select: [0.31, 0.56]
-    InputNumber: [0.15, 0.10]
-    Transfer · naive-ui: [0.08, 0.67]
+    Cascader: [0.82, 0.56]
+    Mention: [0.46, 0.31]
+    InputOtp: [0.42, 0.65]
+    TimePicker: [0.37, 0.45]
+    AutoComplete: [0.35, 0.50]
+    Select: [0.31, 0.64]
+    InputNumber: [0.16, 0.10]
+    Transfer · naive-ui: [0.08, 0.77]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -209,8 +205,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [Calendar](naive-ui-calendar.md) |
 | 0.45 | 1 | [Log](naive-ui-log.md) |
 | 0.46 | 1 | [Progress](naive-ui-progress.md) |
-| 0.46 | 1 | [Empty](naive-ui-src-empty-src-empty-empty.md) |
 | 0.46 | 1 | [Watermark](naive-ui-watermark.md) |
+| 0.46 | 1 | [Empty](naive-ui-src-empty-src-empty-empty.md) |
 | 0.46 | 1 | [ColorPickerTrigger](naive-ui-colorpickertrigger.md) |
 | 0.46 | 1 | [PopselectPanel](naive-ui-popselectpanel.md) |
 | 0.46 | 1 | [QrCode](naive-ui-qrcode.md) |
@@ -224,7 +220,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/tree-select/src/TreeSelect.tsx`
-- Read on 2026-12-02
-- Fingerprint `dbb0da1aa69a`
+- Read on 2026-12-04
+- Fingerprint `0f0a6587ad47`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

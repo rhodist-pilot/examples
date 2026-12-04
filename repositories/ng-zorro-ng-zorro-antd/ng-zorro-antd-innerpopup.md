@@ -48,9 +48,9 @@ similar:
   - ant-design/ant-design#components/upload/UploadList/ListItem.tsx:ListItem
   - ant-design/ant-design#components/transfer/Actions.tsx:Transfer.Operation
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3fa980f36246
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 814041e9781d
 ---
 
 # InnerPopup
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 31%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -120,12 +120,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 257081 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 36960 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -182,8 +176,8 @@ quadrantChart
     Slider: [0.73, 0.24]
     ColorPresets: [0.49, 0.12]
     ListItem: [0.24, 0.10]
-    Transfer.Operation: [0.20, 0.61]
-    TransferListItem · naive-ui: [0.14, 0.46]
+    Transfer.Operation: [0.19, 0.61]
+    TransferListItem · naive-ui: [0.14, 0.54]
     NgAntdColorPreset: [0.09, 0.53]
     NzOptionItem: [0.08, 0.35]
 ```
@@ -214,8 +208,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.51 | 1 | [ColorTrigger](../ant-design-ant-design/antd-colortrigger.md) |
 | 0.51 | 1 | [NzSelectTopControl](ng-zorro-antd-nzselecttopcontrol.md) |
 | 0.51 | 1 | [QRCode](../ant-design-ant-design/antd-qrcode.md) |
-| 0.52 | 1 | [Drawer](../ant-design-ant-design/antd-drawer.md) |
 | 0.52 | 1 | [PanelHeader](../tusen-ai-naive-ui/naive-ui-panelheader.md) |
+| 0.52 | 1 | [Drawer](../ant-design-ant-design/antd-drawer.md) |
 | 0.52 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.52 | 1 | [ColorPickerTrigger](../tusen-ai-naive-ui/naive-ui-colorpickertrigger.md) |
 | 0.52 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
@@ -225,8 +219,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.52 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.52 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
 | 0.52 | 1 | [Pagination](../ant-design-ant-design/antd-pagination.md) |
-| 0.52 | 1 | [CustomStepper](../leboncoin-spark-android/spark-catalog-customstepper.md) |
 | 0.52 | 1 | [Statistic](../tusen-ai-naive-ui/naive-ui-statistic.md) |
+| 0.52 | 1 | [CustomStepper](../leboncoin-spark-android/spark-catalog-customstepper.md) |
 | 0.52 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.53 | 1 | [PairPreset](../tusen-ai-naive-ui/naive-ui-pairpreset.md) |
 | 0.53 | 1 | [NzCronExpressionPreview](ng-zorro-antd-nzcronexpressionpreview.md) |
@@ -240,7 +234,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/date-picker/inner-popup.component.ts`
-- Read on 2026-12-02
-- Fingerprint `3fa980f36246`
+- Read on 2026-12-04
+- Fingerprint `814041e9781d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

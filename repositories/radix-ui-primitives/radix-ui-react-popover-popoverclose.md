@@ -43,9 +43,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/components/button.tsx:Button
   - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7d14c317b8c1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c50c3626b4c5
 ---
 
 # PopoverClose
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -109,12 +109,6 @@ radar-beta
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `packages/react/popover/src/popover.tsx:510` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -155,7 +149,7 @@ quadrantChart
     DialogTrigger +1 tied: [0.82, 0.51]
     Button · playground-react: [0.64, 0.10]
     CopyCodeButton: [0.31, 0.30]
-    AddButton: [0.26, 0.28]
+    AddButton: [0.27, 0.28]
     CollapsibleTrigger: [0.26, 0.54]
     ProgressTrackerAccessibilityUIControl: [0.19, 0.58]
     Button · playground-vue: [0.13, 0.34]
@@ -188,11 +182,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [Toggle](radix-ui-react-toggle-toggle.md) |
 | 0.28 | 1 | [Combobox.ClearButton](../leboncoin-spark-web/spark-ui-components-combobox-clearbutton.md) |
 | 0.28 | 1 | [ToastClose](radix-ui-react-toast-toastclose.md) |
-| 0.28 | 1 | [AvatarImage](radix-ui-react-avatar-avatarimage.md) |
 | 0.28 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
+| 0.28 | 1 | [AvatarImage](radix-ui-react-avatar-avatarimage.md) |
 | 0.28 | 1 | [FormControl](radix-ui-react-form-formcontrol.md) |
 | 0.28 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
-| 0.29 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
 | 0.29 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
 | 0.29 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
 | 0.29 | 1 | [TooltipPanel](../tailwindlabs-headlessui/headlessui-react-tooltippanel.md) |
@@ -205,8 +198,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-react-dialogpanel.md) |
 | 0.29 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
 | 0.29 | 1 | [TooltipContent](radix-ui-react-tooltip-tooltipcontent.md) |
-| 0.30 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
+| 0.29 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.30 | 1 | [NzTextCopy](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztextcopy.md) |
+| 0.30 | 1 | [Input](../tailwindlabs-headlessui/playground-react-input.md) |
 
 > [!NOTE]
 >
@@ -215,7 +209,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/popover/src/popover.tsx`
-- Read on 2026-12-02
-- Fingerprint `7d14c317b8c1`
+- Read on 2026-12-04
+- Fingerprint `c50c3626b4c5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

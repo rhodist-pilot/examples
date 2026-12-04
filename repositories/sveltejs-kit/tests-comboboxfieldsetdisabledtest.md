@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/data-attrs/data-attrs-value-content-mobile.svelte:DataAttrsValueContentMobile
   - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo-custom.svelte:MeterDemoCustom
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e0308ffba415
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 49d034af527c
 ---
 
 # ComboboxFieldsetDisabledTest
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,12 +102,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 8 elements, nested 5 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -133,11 +127,11 @@ span                       text from computed
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Combobox.Content | `bits-ui` | _not audited_ |
-| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `bits-ui` | 79.1 |
-| [Combobox.Item](../leboncoin-spark-web/spark-ui-components-combobox-item.md) | `bits-ui` | 76.5 |
-| [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md) | `bits-ui` | 72.3 |
+| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `bits-ui` | 79.8 |
+| [Combobox.Item](../leboncoin-spark-web/spark-ui-components-combobox-item.md) | `bits-ui` | 77.2 |
+| [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md) | `bits-ui` | 73.0 |
 | Combobox.Root | `bits-ui` | _not audited_ |
-| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `bits-ui` | 69.8 |
+| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `bits-ui` | 70.4 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -182,14 +176,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [AccordionDemoCustomItem](../huntabyte-bits-ui/docs-accordiondemocustomitem.md) |
 | 0.30 | 1 | [ContextMenuTooltipTest](tests-contextmenutooltiptest.md) |
 | 0.30 | 1 | [MenubarNestedTest](tests-menubarnestedtest.md) |
+| 0.30 | 1 | [SubCommand](../huntabyte-bits-ui/docs-subcommand.md) |
 | 0.30 | 1 | [ContextMenuNestedSubmenuTest](tests-contextmenunestedsubmenutest.md) |
-| 0.30 | 1 | [DropdownMenuInitiallyOpenTest](tests-dropdownmenuinitiallyopentest.md) |
+| 0.31 | 1 | [DropdownMenuInitiallyOpenTest](tests-dropdownmenuinitiallyopentest.md) |
 | 0.31 | 1 | [MenubarMenuTest](tests-menubarmenutest.md) |
 | 0.31 | 1 | [TooltipPopoverTest](tests-tooltippopovertest.md) |
 | 0.31 | 1 | [AccordionDemo](../huntabyte-bits-ui/docs-accordiondemo.md) |
-| 0.31 | 1 | [SubCommand](../huntabyte-bits-ui/docs-subcommand.md) |
-| 0.31 | 1 | [ContextMenuNestedTest](tests-contextmenunestedtest.md) |
 | 0.31 | 1 | [DropdownMenuShadowTest](tests-dropdownmenushadowtest.md) |
+| 0.31 | 1 | [ContextMenuNestedTest](tests-contextmenunestedtest.md) |
 | 0.31 | 1 | [DialogBodyPointerTest](tests-dialogbodypointertest.md) |
 | 0.31 | 1 | [TabsNestedTest](tests-tabsnestedtest.md) |
 | 0.31 | 1 | [TextSelectionLayerTest](tests-textselectionlayertest.md) |
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/combobox/combobox-fieldset-disabled-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `e0308ffba415`
+- Read on 2026-12-04
+- Fingerprint `49d034af527c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

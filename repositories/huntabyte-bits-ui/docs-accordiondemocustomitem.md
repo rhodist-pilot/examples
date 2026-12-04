@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/progress-demo-custom.svelte:ProgressDemoCustom
   - huntabyte/bits-ui#docs/src/lib/components/toc/toc.svelte:Toc
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 511688b77040
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 19e9bf3b69ee
 ---
 
 # AccordionDemoCustomItem
@@ -126,7 +126,7 @@ Accordion.Item
 | :--- | :--- | ---: |
 | Accordion.Content | `bits-ui` | _not audited_ |
 | Accordion.Header | `bits-ui` | _not audited_ |
-| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 79.5 |
+| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 80.2 |
 | Accordion.Trigger | `bits-ui` | _not audited_ |
 | [CaretDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretdown.md) | `phosphor-svelte/lib/CaretDown` | 57.5 |
 
@@ -141,12 +141,12 @@ quadrantChart
     y-axis Low quality --> High quality
     AccordionDemoCustomItem: [0.93, 0.50] radius: 8, color: #1a7f37
     TooltipDemoCustom: [0.82, 0.59]
-    DialogTooltipTest: [0.77, 0.90]
+    DialogTooltipTest: [0.76, 0.90]
     MeterDemoCustom +1 tied: [0.72, 0.60]
-    Toc: [0.55, 0.69]
-    ToolbarDemo: [0.48, 0.62]
+    Toc: [0.56, 0.69]
+    ToolbarDemo: [0.47, 0.62]
     DataAttrsValueContentMobile: [0.32, 0.67]
-    DialogDemoNested: [0.09, 0.62]
+    DialogDemoNested: [0.08, 0.62]
     CssVarsDetailsMobile: [0.08, 0.77]
 ```
 
@@ -163,7 +163,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
 | 0.15 | 1 | [Toc](docs-toc.md) |
 | 0.15 | 1 | [ToolbarDemo](docs-toolbardemo.md) |
-| 0.16 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
+| 0.15 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
 | 0.16 | 1 | [DialogDemoNested](docs-dialogdemonested.md) |
 | 0.16 | 1 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) |
 | 0.17 | 1 | [MenubarMenuTest](../sveltejs-kit/tests-menubarmenutest.md) |
@@ -186,8 +186,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [Callout](docs-callout.md) |
 | 0.20 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
 | 0.20 | 1 | [ProgressDemo](docs-progressdemo.md) |
-| 0.20 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
 | 0.20 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
+| 0.20 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
 | 0.20 | 1 | [PropsTypeContentMobile](docs-propstypecontentmobile.md) |
 | 0.20 | 1 | [TooltipDemoTether](docs-tooltipdemotether.md) |
 | 0.20 | 1 | [SwitchOff](docs-switchoff.md) |
@@ -199,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/accordion-demo-custom-item.svelte`
-- Read on 2026-12-02
-- Fingerprint `511688b77040`
+- Read on 2026-12-04
+- Fingerprint `19e9bf3b69ee`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

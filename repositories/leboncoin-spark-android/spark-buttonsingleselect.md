@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 84.42
+version: 5.1.0
+score: 85
 dimensions:
   accessibility: null
   api-design: 0.8
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.8923
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 8
 failing:
   - component-description
@@ -38,14 +38,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/image/Image.kt:Image
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/segmentedcontrol/SegmentedControl.kt:Vertical
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8cf1fa3222f6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a3c16a2baa71
 ---
 
 # ButtonSingleSelect
 
-[← all components](../../README.md) · 84.4 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 85.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -54,8 +54,8 @@ fingerprint: 8cf1fa3222f6
 ```mermaid
 radar-beta
   title ButtonSingleSelect
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ButtonSingleSelect"]{1.000, 0.800, 0.625, 0.892, 0.333, 0.778, 1.000, 1.000, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["ButtonSingleSelect"]{1.000, 0.800, 0.625, 0.892, 0.333, 0.778, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,14 +70,14 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 78% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
 
@@ -101,7 +101,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Keyboard operability (Accessibility), Focus management (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,14 +120,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ButtonSingleSelect: [0.93, 0.50] radius: 8, color: #1a7f37
-    Button: [0.82, 0.22]
-    FileUploadSingleButton: [0.53, 0.37]
+    Button: [0.82, 0.31]
+    FileUploadSingleButton: [0.53, 0.29]
     FileUploadButton: [0.47, 0.10]
     Image: [0.17, 0.50]
-    Vertical: [0.10, 0.22]
-    Illustration: [0.10, 0.46]
-    Horizontal: [0.10, 0.22]
-    Snackbar: [0.08, 0.80]
+    Vertical: [0.10, 0.31]
+    Illustration: [0.10, 0.47]
+    Horizontal: [0.10, 0.31]
+    Snackbar: [0.08, 0.71]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,8 +153,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
 | 0.31 | 1 | [SparkUserAvatar](spark-sparkuseravatar.md) |
 | 0.32 | 1 | [Progressbar](spark-progressbar.md) |
-| 0.32 | 1 | [ChipDashed](spark-chipdashed.md) |
-| 0.32 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
 | 0.32 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.33 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
 | 0.33 | 1 | [SparkTabGroup](spark-sparktabgroup.md) |
@@ -171,6 +168,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [ConfiguredCard](spark-catalog-configuredcard.md) |
 | 0.34 | 1 | [Highlight](../tusen-ai-naive-ui/naive-ui-highlight.md) |
 | 0.34 | 1 | [CircularProgressIndicator](spark-circularprogressindicator.md) |
+| 0.34 | 1 | [LinearProgressIndicator](spark-linearprogressindicator.md) |
+| 0.34 | 1 | [ImageIconState](spark-imageiconstate.md) |
+| 0.34 | 1 | [TabGroup](spark-tabgroup.md) |
 
 > [!NOTE]
 >
@@ -179,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/fileupload/FileUpload.kt`
-- Read on 2026-12-02
-- Fingerprint `8cf1fa3222f6`
+- Read on 2026-12-04
+- Fingerprint `a3c16a2baa71`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

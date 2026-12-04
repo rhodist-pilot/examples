@@ -47,9 +47,9 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/example/ExampleItem.kt:ExampleItem
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/themes/ThemePicker.kt:ThemePicker
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6e02e499b055
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0a1943926943
 ---
 
 # Metadata
@@ -134,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Metadata: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComponentsListScreen: [0.82, 0.54]
-    ModeWatcherFull: [0.46, 0.72]
+    ComponentsListScreen: [0.82, 0.50]
+    ModeWatcherFull: [0.46, 0.75]
     StepLabel: [0.28, 0.90]
-    ExampleItem: [0.26, 0.68]
-    ThemePicker: [0.25, 0.74]
-    ComponentConfiguratorItem: [0.23, 0.78]
-    FontScaleItem: [0.12, 0.77]
-    QRcodeStatus: [0.08, 0.85]
+    ExampleItem: [0.26, 0.65]
+    ThemePicker: [0.26, 0.73]
+    ComponentConfiguratorItem: [0.23, 0.77]
+    FontScaleItem: [0.13, 0.77]
+    CalendarDemo +6 tied: [0.08, 0.48]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,20 +159,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [ThemePicker](../leboncoin-spark-android/spark-catalog-themepicker.md) |
 | 0.22 | 1 | [ComponentConfiguratorItem](../leboncoin-spark-android/spark-catalog-componentconfiguratoritem.md) |
 | 0.23 | 1 | [FontScaleItem](../leboncoin-spark-android/spark-catalog-fontscaleitem.md) |
-| 0.23 | 1 | [QRcodeStatus](../ant-design-ant-design/antd-qrcodestatus.md) |
 | 0.23 | 7 | [CalendarDemo](docs-calendardemo.md), [CalendarDemoMax](docs-calendardemomax.md), [CalendarDemoSelects](docs-calendardemoselects.md), [PaginationDemo](docs-paginationdemo.md), [PinInputDemo](docs-pininputdemo.md), [RatingGroupDemo](docs-ratinggroupdemo.md) and 1 more |
+| 0.23 | 1 | [QRcodeStatus](../ant-design-ant-design/antd-qrcodestatus.md) |
 | 0.24 | 1 | [Projects](docs-docs-src-lib-components-examples-command-vercel-projects-projects.md) |
 | 0.24 | 3 | [DateField](docs-datefield.md), [TooltipDemoSingleton](docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](docs-tooltipdemosingletonforcemount.md) |
 | 0.24 | 1 | [DraggableCore](../react-grid-layout-react-draggable/react-draggable-draggablecore.md) |
 | 0.24 | 9 | [AppCss](docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 3 more |
-| 0.24 | 3 | [ColorSample](../leboncoin-spark-android/spark-catalog-colorsample.md), [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md), [Src](../sveltejs-language-tools/svelte-check-src.md) |
 | 0.24 | 1 | [DefaultRenderEmpty](../ant-design-ant-design/antd-defaultrenderempty.md) |
+| 0.24 | 3 | [ColorSample](../leboncoin-spark-android/spark-catalog-colorsample.md), [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md), [Src](../sveltejs-language-tools/svelte-check-src.md) |
 | 0.24 | 1 | [ScrollLock](bits-ui-scrolllock.md) |
+| 0.25 | 1 | [CalendarSelectsTest](../sveltejs-kit/tests-calendarselectstest.md) |
 | 0.25 | 1 | [SwitchCardPreviewContent](../leboncoin-spark-android/spark-switchcardpreviewcontent.md) |
+| 0.25 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
 | 0.25 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
 | 0.25 | 1 | [MenuMask](../tusen-ai-naive-ui/naive-ui-menumask.md) |
-| 0.25 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
-| 0.25 | 1 | [CalendarSelectsTest](../sveltejs-kit/tests-calendarselectstest.md) |
 
 > [!NOTE]
 >
@@ -181,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/metadata.svelte`
-- Read on 2026-12-02
-- Fingerprint `6e02e499b055`
+- Read on 2026-12-04
+- Fingerprint `0a1943926943`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

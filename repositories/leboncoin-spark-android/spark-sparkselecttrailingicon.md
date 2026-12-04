@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 78.41
+version: 5.1.0
+score: 79.08
 dimensions:
   accessibility: 0.7647
   api-design: 0.8571
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.8923
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 12
 failing:
   - button-name
@@ -39,17 +39,17 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/UpNavigationIcon.kt:UpNavigationIcon
   - react-component/tabs#es/TabNavList/AddButton.js:AddButton
   - tailwindlabs/headlessui#playgrounds/react/components/button.tsx:Button
-  - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
-  - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerAccessibilityUIControl.swift:ProgressTrackerAccessibilityUIControl
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipOutlined.kt:ChipOutlined
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipTinted.kt:ChipTinted
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e2026ec71e19
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a0114dd049c4
 ---
 
 # SparkSelectTrailingIcon
 
-[← all components](../../README.md) · 78.4 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 79.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -58,8 +58,8 @@ fingerprint: e2026ec71e19
 ```mermaid
 radar-beta
   title SparkSelectTrailingIcon
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SparkSelectTrailingIcon"]{0.765, 1.000, 0.857, 0.458, 0.892, 0.333, 0.834, 1.000, 0.500, 0.750, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["SparkSelectTrailingIcon"]{0.765, 1.000, 0.857, 0.458, 0.892, 0.333, 0.834, 1.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,14 +74,14 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,11 +131,11 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TextFieldWithDropdown](spark-catalog-textfieldwithdropdown.md) | 52.8 |
-| [MultiChoiceDropdown](spark-multichoicedropdown.md) | 71.7 |
-| [Dropdown](spark-com-adevinta-spark-components-textfields-dropdown-355f2820-dropdown.md) | 72.0 |
-| [SingleChoiceDropdown](spark-singlechoicedropdown.md) | 72.1 |
-| [SelectTextField](spark-selecttextfield.md) | 81.3 |
+| [TextFieldWithDropdown](spark-catalog-textfieldwithdropdown.md) | 51.0 |
+| [MultiChoiceDropdown](spark-multichoicedropdown.md) | 72.5 |
+| [Dropdown](spark-com-adevinta-spark-components-textfields-dropdown-355f2820-dropdown.md) | 72.9 |
+| [SingleChoiceDropdown](spark-singlechoicedropdown.md) | 73.0 |
+| [SelectTextField](spark-selecttextfield.md) | 81.8 |
 
 ## How it compares
 
@@ -147,13 +146,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SparkSelectTrailingIcon: [0.93, 0.50] radius: 8, color: #1a7f37
     UpNavigationIcon: [0.82, 0.52]
-    AddButton: [0.25, 0.23]
-    Button · playground-react: [0.25, 0.10]
-    CopyCodeButton: [0.20, 0.24]
-    ProgressTrackerAccessibilityUIControl: [0.12, 0.45]
-    TextFieldIconButton: [0.10, 0.50]
-    NzTextCopy: [0.09, 0.36]
-    CloseIconButton: [0.08, 0.44]
+    AddButton: [0.24, 0.23]
+    Button · playground-react: [0.24, 0.10]
+    ChipOutlined +1 tied: [0.21, 0.59]
+    CopyCodeButton: [0.19, 0.24]
+    ProgressTrackerAccessibilityUIControl: [0.11, 0.44]
+    TextFieldIconButton: [0.09, 0.64]
+    NzTextCopy: [0.08, 0.35]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,6 +166,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [UpNavigationIcon](spark-upnavigationicon.md) |
 | 0.34 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
 | 0.34 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
+| 0.34 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
 | 0.35 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
 | 0.36 | 1 | [ProgressTrackerAccessibilityUIControl](../leboncoin-spark-ios/spark-progresstrackeraccessibilityuicontrol.md) |
 | 0.36 | 1 | [TextFieldIconButton](spark-textfieldiconbutton.md) |
@@ -177,8 +177,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
 | 0.37 | 1 | [Toggle](../radix-ui-primitives/radix-ui-react-toggle-toggle.md) |
 | 0.38 | 1 | [CollapsibleReplacementTest](../sveltejs-kit/tests-collapsiblereplacementtest.md) |
-| 0.38 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
 | 0.38 | 2 | [Checkbox](spark-checkbox.md), [Standalone · spark](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
+| 0.38 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
 | 0.38 | 1 | [FormSubmit](../radix-ui-primitives/radix-ui-react-form-formsubmit.md) |
 | 0.38 | 2 | [RadioButton](spark-radiobutton.md), [Standalone · spark](spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-standalone.md) |
 | 0.38 | 1 | [ConfigedCheckbox](spark-catalog-configedcheckbox.md) |
@@ -189,16 +189,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [IconButtonBellShakeScenario](spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.39 | 1 | [NavigationDrawerItem](spark-navigationdraweritem.md) |
 | 0.39 | 2 | [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdicon-icon.md), [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdiconlight-icon.md) |
-| 0.39 | 1 | [PasswordToggleFieldToggle](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldtoggle.md) |
 | 0.39 | 1 | [SnackbarAction](spark-snackbaraction.md) |
-| 0.39 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
+| 0.39 | 1 | [PasswordToggleFieldToggle](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldtoggle.md) |
 | 0.39 | 1 | [ColorClear](../ant-design-ant-design/antd-colorclear.md) |
-| 0.39 | 1 | [SparkUICard](../leboncoin-spark-ios/spark-sparkuicard.md) |
+| 0.39 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
 | 0.39 | 1 | [TooltipTriggerTeardownTest](../sveltejs-kit/tests-tooltiptriggerteardowntest.md) |
 | 0.39 | 1 | [IconButton · spark](spark-adevinta-spark-components-image-avataraddonscope-d2f8bf03-iconbutton.md) |
 | 0.39 | 1 | [NavigationRailItem](spark-navigationrailitem.md) |
 | 0.39 | 1 | [IconButton · spark](spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
-| 0.39 | 1 | [SparkNavigationRailItem](spark-sparknavigationrailitem.md) |
 | 0.39 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
 
 > [!NOTE]
@@ -208,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/textfields/Dropdown.kt`
-- Read on 2026-12-02
-- Fingerprint `e2026ec71e19`
+- Read on 2026-12-04
+- Fingerprint `a0114dd049c4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

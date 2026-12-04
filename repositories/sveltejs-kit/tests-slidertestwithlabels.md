@@ -45,9 +45,9 @@ similar:
   - sveltejs/kit#tests/src/tests/slider/slider-range-test.svelte:SliderRangeTest
   - sveltejs/kit#tests/src/tests/select/select-value-children-multi-test.svelte:SelectValueChildrenMultiTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 73b986a344e2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 57423496080c
 ---
 
 # SliderTestWithLabels
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -105,12 +105,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Input defaults | API Design | 67% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -161,7 +155,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [SliderRangeTest](tests-sliderrangetest.md) |
 | 0.19 | 2 | [SelectValueChildrenMultiTest](tests-selectvaluechildrenmultitest.md), [SelectValueChildTest](tests-selectvaluechildtest.md) |
 | 0.21 | 1 | [CalendarMultiTest](tests-calendarmultitest.md) |
-| 0.22 | 1 | [SeparatorTest](tests-separatortest.md) |
+| 0.21 | 1 | [SeparatorTest](tests-separatortest.md) |
 | 0.22 | 2 | [AccordionMultiTest](tests-accordionmultitest.md), [AccordionSingleTest](tests-accordionsingletest.md) |
 | 0.23 | 2 | [ToggleGroupMultiTest](tests-togglegroupmultitest.md), [ToggleGroupTest](tests-togglegrouptest.md) |
 | 0.23 | 1 | [DateRangeFieldTest](tests-daterangefieldtest.md) |
@@ -181,10 +175,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [SwitchTest](tests-switchtest.md) |
 | 0.26 | 1 | [AlertDialogContent](../huntabyte-bits-ui/bits-ui-alertdialogcontent.md) |
 | 0.26 | 1 | [TimeRangeFieldTest](tests-timerangefieldtest.md) |
-| 0.26 | 1 | [FloatingLayerContent](../huntabyte-bits-ui/bits-ui-floatinglayercontent.md) |
 | 0.26 | 3 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](../huntabyte-bits-ui/bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](../huntabyte-bits-ui/bits-ui-scrollareascrollbarscroll.md) |
 | 0.26 | 2 | [MeterTest](tests-metertest.md), [ProgressTest](tests-progresstest.md) |
-| 0.27 | 1 | [NavigationMenuViewport](../huntabyte-bits-ui/bits-ui-navigationmenuviewport.md) |
+| 0.26 | 1 | [FloatingLayerContent](../huntabyte-bits-ui/bits-ui-floatinglayercontent.md) |
+| 0.27 | 1 | [AvatarTest](tests-avatartest.md) |
 
 > [!NOTE]
 >
@@ -193,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/slider/slider-test-with-labels.svelte`
-- Read on 2026-12-02
-- Fingerprint `73b986a344e2`
+- Read on 2026-12-04
+- Fingerprint `57423496080c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

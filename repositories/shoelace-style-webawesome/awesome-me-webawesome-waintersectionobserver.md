@@ -46,9 +46,9 @@ similar:
   - tusen-ai/naive-ui#src/layout/src/LayoutFooter.tsx:LayoutFooter
   - shoelace-style/webawesome#packages/webawesome/src/components/markdown/markdown.ts:WaMarkdown
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e21e227c36ea
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e9a341e77401
 ---
 
 # WaIntersectionObserver
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 34%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -108,12 +108,6 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Typed inputs | API Design | 50% | Every input declares its type. | Add types to every public input. Untyped: intersectClass, rootMargin, threshold. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -135,13 +129,13 @@ quadrantChart
     y-axis Low quality --> High quality
     WaIntersectionObserver: [0.93, 0.50] radius: 8, color: #1a7f37
     WaResizeObserver: [0.82, 0.73]
-    WaMutationObserver: [0.73, 0.90]
+    WaMutationObserver: [0.72, 0.90]
     WaInclude: [0.27, 0.62]
-    LayoutFooter: [0.18, 0.63]
+    LayoutFooter: [0.18, 0.77]
     WaMarkdown: [0.17, 0.74]
-    TabPane: [0.15, 0.17]
-    UploadTrigger: [0.11, 0.52]
-    Timeline: [0.08, 0.58]
+    TabPane: [0.15, 0.26]
+    UploadTrigger: [0.11, 0.66]
+    Timeline: [0.08, 0.71]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,8 +161,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.27 | 1 | [Step](../tusen-ai-naive-ui/naive-ui-step.md) |
 | 0.27 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
-| 0.28 | 1 | [FormItem](../tusen-ai-naive-ui/naive-ui-formitem.md) |
 | 0.28 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
+| 0.28 | 1 | [FormItem](../tusen-ai-naive-ui/naive-ui-formitem.md) |
 | 0.28 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
 | 0.28 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.28 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
@@ -178,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [Affix](../tusen-ai-naive-ui/naive-ui-affix.md) |
 | 0.28 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.28 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
-| 0.29 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
+| 0.28 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
 | 0.29 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
 | 0.29 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
 | 0.29 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
@@ -195,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/intersection-observer/intersection-observer.ts`
-- Read on 2026-12-02
-- Fingerprint `e21e227c36ea`
+- Read on 2026-12-04
+- Fingerprint `e9a341e77401`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

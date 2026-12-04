@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/vercel/item.svelte:Item
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Component/ComponentViewable.swift:ComponentViewable
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d1ab80d0be34
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4e24dad73c5c
 ---
 
 # DemoCodeContainer
@@ -130,11 +130,11 @@ Collapsible.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | AppCSS | `./code-renders/app-css.svelte` | _not audited_ |
-| [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md) | `bits-ui` | 82.4 |
+| [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md) | `bits-ui` | 83.2 |
 | Collapsible.Root | `bits-ui` | _not audited_ |
 | [DemoCodeTabs](docs-democodetabs.md) | `./demo-code-tabs.svelte` | 66.5 |
 | ScrollArea | `#lib/components/ui/scroll-area.svelte` | _not audited_ |
-| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 81.1 |
+| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 81.8 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -154,12 +154,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DemoCodeContainer: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComponentPreview: [0.82, 0.45]
+    ComponentPreview: [0.82, 0.44]
     DemoContainer: [0.62, 0.57]
     SubItem: [0.59, 0.44]
     Item · docs: [0.25, 0.48]
-    ComponentViewable: [0.15, 0.90]
-    SliderInAccordionTest: [0.14, 0.57]
+    ComponentViewable: [0.16, 0.90]
+    SliderInAccordionTest: [0.14, 0.58]
     Item · docs: [0.11, 0.44]
     Loader: [0.08, 0.44]
 ```
@@ -185,26 +185,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [ScrollingList.Controls](../leboncoin-spark-web/spark-ui-components-scrollinglist-controls.md) |
 | 0.30 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
 | 0.30 | 1 | [Meta](../ant-design-ant-design/antd-meta.md) |
-| 0.31 | 2 | [DateFieldDemo](docs-datefielddemo.md), [TimeFieldDemo](docs-timefielddemo.md) |
-| 0.31 | 1 | [SelectViewportTest](../sveltejs-kit/tests-selectviewporttest.md) |
+| 0.30 | 2 | [DateFieldDemo](docs-datefielddemo.md), [TimeFieldDemo](docs-timefielddemo.md) |
+| 0.30 | 1 | [SelectViewportTest](../sveltejs-kit/tests-selectviewporttest.md) |
 | 0.31 | 1 | [DateRangePickerDemo](docs-daterangepickerdemo.md) |
-| 0.31 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
 | 0.31 | 1 | [AccordionSingleForceMountTest](../sveltejs-kit/tests-accordionsingleforcemounttest.md) |
+| 0.31 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
 | 0.31 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.31 | 1 | [AccordionDemoHorizontalCards](docs-accordiondemohorizontalcards.md) |
 | 0.31 | 4 | [SelectDemo](docs-selectdemo.md), [SelectDemoAutoScrollDelay](docs-selectdemoautoscrolldelay.md), [SelectDemoCustomValue](docs-selectdemocustomvalue.md), [SelectDemoMultiple](docs-selectdemomultiple.md) |
 | 0.31 | 2 | [AccordionMultiTest](../sveltejs-kit/tests-accordionmultitest.md), [AccordionSingleTest](../sveltejs-kit/tests-accordionsingletest.md) |
 | 0.31 | 1 | [Form.ErrorList](../ant-design-ant-design/antd-form-errorlist.md) |
-| 0.31 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
-| 0.31 | 1 | [CommandFlatScrollTest](../sveltejs-kit/tests-commandflatscrolltest.md) |
-| 0.31 | 1 | [CommandWrapper](docs-commandwrapper.md) |
-| 0.31 | 1 | [Table.BulkBarSelectedCount](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectedcount.md) |
 | 0.31 | 1 | [StatusProvider](../ant-design-ant-design/antd-statusprovider.md) |
-| 0.31 | 1 | [HomeSelect](docs-homeselect.md) |
-| 0.31 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
+| 0.31 | 1 | [CommandFlatScrollTest](../sveltejs-kit/tests-commandflatscrolltest.md) |
+| 0.31 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
+| 0.31 | 1 | [CommandWrapper](docs-commandwrapper.md) |
 | 0.31 | 2 | [DateRangeFieldDemo](docs-daterangefielddemo.md), [TimeRangeFieldDemo](docs-timerangefielddemo.md) |
+| 0.31 | 1 | [HomeSelect](docs-homeselect.md) |
+| 0.31 | 1 | [Table.BulkBarSelectedCount](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectedcount.md) |
+| 0.31 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.31 | 1 | [Button.Group](../ant-design-ant-design/antd-button-group.md) |
-| 0.32 | 1 | [ScrollArea](docs-scrollarea.md) |
+| 0.31 | 1 | [ScrollArea](docs-scrollarea.md) |
 | 0.32 | 1 | [CssVarsTable](docs-cssvarstable.md) |
 
 > [!NOTE]
@@ -214,7 +214,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demo-code-container.svelte`
-- Read on 2026-12-02
-- Fingerprint `d1ab80d0be34`
+- Read on 2026-12-04
+- Fingerprint `4e24dad73c5c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

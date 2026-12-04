@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 63.12
+version: 5.1.0
+score: 61.22
 dimensions:
   accessibility: 1
   api-design: 0.5
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.1
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/scenarios/components/ButtonScenarios.kt:ButtonStaticScenario
   - umijs/dumi#theme-default/slots/SearchBar/Input.js:Input
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7fc05e456615
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 596ef8eebe1d
 ---
 
 # IconButtonBellShakeScenario
 
-[← all components](../../README.md) · 63.1 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 61.2 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: 7fc05e456615
 radar-beta
   title IconButtonBellShakeScenario
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
-  curve c["IconButtonBellShakeScenario"]{1.000, 1.000, 0.500, 0.100, 0.000, 0.333, 1.000, 1.000, 0.375, 1.000}
+  curve c["IconButtonBellShakeScenario"]{1.000, 1.000, 0.500, 0.100, 0.000, 0.000, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -116,7 +115,7 @@ IconButtonFilled  clickable
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [IconButtonFilled](spark-iconbuttonfilled.md) | — | 91.5 |
+| [IconButtonFilled](spark-iconbuttonfilled.md) | — | 91.7 |
 
 ## How it compares
 
@@ -126,14 +125,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     IconButtonBellShakeScenario: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComponentItemWidthPreview: [0.82, 0.90]
-    PickerButton: [0.54, 0.86]
-    PanelPresets: [0.53, 0.23]
-    ButtonStaticScenario: [0.53, 0.46]
-    Input: [0.38, 0.73]
-    TextArea: [0.31, 0.83]
-    AccordionDemoMultiple +2 tied: [0.09, 0.76]
-    ButtonDemo: [0.08, 0.24]
+    ComponentItemWidthPreview: [0.82, 0.85]
+    PickerButton: [0.54, 0.90]
+    PanelPresets: [0.53, 0.35]
+    ButtonStaticScenario: [0.52, 0.47]
+    Input: [0.38, 0.79]
+    TextArea: [0.31, 0.87]
+    AccordionDemoMultiple +2 tied: [0.09, 0.80]
+    ButtonDemo: [0.08, 0.37]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,7 +153,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
 | 0.22 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
 | 0.22 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
-| 0.23 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
+| 0.22 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.23 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
 | 0.23 | 1 | [DropdownMenuDemoTransition](../huntabyte-bits-ui/docs-dropdownmenudemotransition.md) |
 | 0.23 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
@@ -176,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/scenarios/components/IconButtonScenarios.kt`
-- Read on 2026-12-02
-- Fingerprint `7fc05e456615`
+- Read on 2026-12-04
+- Fingerprint `596ef8eebe1d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

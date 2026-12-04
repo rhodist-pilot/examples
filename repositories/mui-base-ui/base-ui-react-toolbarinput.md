@@ -40,9 +40,9 @@ similar:
   - mui/base-ui#tabs/list/TabsList.mjs:TabsList
   - mui/base-ui#fieldset/root/FieldsetRoot.mjs:FieldsetRoot
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b21573bf19b2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: eddcdc858935
 ---
 
 # ToolbarInput
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -104,9 +104,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -139,11 +137,11 @@ quadrantChart
     y-axis Low quality --> High quality
     ToolbarInput +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     ToolbarButton: [0.82, 0.51]
-    ScrollAreaScrollbar: [0.68, 0.47]
+    ScrollAreaScrollbar: [0.67, 0.47]
     TabsList: [0.56, 0.50]
     FieldsetRoot +1 tied: [0.45, 0.56]
     ToolbarRoot: [0.37, 0.50]
-    ToolbarLink: [0.16, 0.30]
+    ToolbarLink: [0.17, 0.30]
     ComboboxGroup: [0.13, 0.42]
     ScrollAreaRoot: [0.08, 0.10]
 ```
@@ -172,8 +170,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.07 | 1 | [ComboboxChips](base-ui-react-comboboxchips.md) |
 | 0.07 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
 | 0.11 | 1 | [Menubar](base-ui-react-menubar.md) |
-| 0.13 | 1 | [NavigationMenuContent](base-ui-react-navigationmenucontent.md) |
 | 0.13 | 5 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingicon.md) |
+| 0.13 | 1 | [NavigationMenuContent](base-ui-react-navigationmenucontent.md) |
 | 0.13 | 1 | [LoadingButton](../ant-design-x/ant-design-x-loadingbutton.md) |
 | 0.13 | 1 | [NumberFieldScrubArea](base-ui-react-numberfieldscrubarea.md) |
 | 0.13 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
@@ -183,8 +181,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [NavigationMenuItem](base-ui-react-navigationmenuitem.md) |
 | 0.13 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.13 | 1 | [ComboboxList](base-ui-react-comboboxlist.md) |
-| 0.13 | 1 | [ToastRoot](base-ui-react-toastroot.md) |
 | 0.13 | 1 | [NavigationMenuViewport](base-ui-react-navigationmenuviewport.md) |
+| 0.13 | 1 | [ToastRoot](base-ui-react-toastroot.md) |
 | 0.13 | 1 | [ScrollAreaViewport](base-ui-react-scrollareaviewport.md) |
 
 > [!NOTE]
@@ -194,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `toolbar/input/ToolbarInput.mjs`
-- Read on 2026-12-02
-- Fingerprint `b21573bf19b2`
+- Read on 2026-12-04
+- Fingerprint `eddcdc858935`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

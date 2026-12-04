@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-thumb-labels.svelte:SliderDemoThumbLabels
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-tick-labels.svelte:SliderDemoTickLabels
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4392dbdf5837
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 27d480bc5346
 ---
 
 # TagList
@@ -69,7 +69,7 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 3 | 27%, below threshold |
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 4 of 7 | 75% |
@@ -83,9 +83,7 @@ radar-beta
 | Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -99,18 +97,12 @@ radar-beta
 | Empty state | Resilience & Error Handling | 0% | The component shows something meaningful when it has no data. | Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Usage examples | Documentation | 33% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 1 of 3 found. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 
 ## What it renders
 
@@ -142,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TagList: [0.93, 0.50] radius: 8, color: #1a7f37
-    AdaptativeStackIllustrationView: [0.82, 0.79]
-    Combobox.SelectedItems: [0.47, 0.66]
+    AdaptativeStackIllustrationView: [0.82, 0.78]
+    Combobox.SelectedItems: [0.47, 0.67]
     SliderDemoMultiple +3 tied: [0.19, 0.43]
-    RatingInputSample: [0.17, 0.28]
-    LabeledCheckboxGroupExample +1 tied: [0.16, 0.37]
+    RatingInputSample: [0.17, 0.46]
+    LabeledCheckboxGroupExample +1 tied: [0.16, 0.55]
     FileUploadPreviewGroupComponentView: [0.16, 0.90]
-    RatingFull: [0.12, 0.28]
-    ButtonSample +1 tied: [0.08, 0.40]
+    RatingFull: [0.12, 0.46]
+    ButtonSample +1 tied: [0.08, 0.60]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -185,11 +177,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [FilterExample](../leboncoin-spark-android/spark-catalog-filterexample.md) |
 | 0.28 | 1 | [ComboboxPageScrollTest](../sveltejs-kit/tests-comboboxpagescrolltest.md) |
 | 0.28 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
-| 0.28 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.28 | 1 | [MultiRowExample](../leboncoin-spark-android/spark-catalog-multirowexample.md) |
-| 0.28 | 1 | [RadioButtonCardWithoutToggleExample](../leboncoin-spark-android/spark-catalog-radiobuttoncardwithouttoggleexample.md) |
-| 0.28 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
-| 0.28 | 1 | [CalendarDemoPresets](../huntabyte-bits-ui/docs-calendardemopresets.md) |
+| 0.28 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
+| 0.28 | 3 | [HorizontalRadioButtonCardGroupExample](../leboncoin-spark-android/spark-catalog-horizontalradiobuttoncardgroupexample.md), [RadioButtonCardWithoutToggleExample](../leboncoin-spark-android/spark-catalog-radiobuttoncardwithouttoggleexample.md), [SwitchCardListExample](../leboncoin-spark-android/spark-catalog-switchcardlistexample.md) |
 
 > [!NOTE]
 >
@@ -198,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `feature-swiftui-module/Sources/AcmeTag/TagList.swift`
-- Read on 2026-12-02
-- Fingerprint `4392dbdf5837`
+- Read on 2026-12-04
+- Fingerprint `27d480bc5346`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

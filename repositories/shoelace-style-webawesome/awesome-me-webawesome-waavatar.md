@@ -43,9 +43,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/stepper/stepper.ts:WaStepper
   - tusen-ai/naive-ui#src/loading-bar/src/LoadingBar.tsx:LoadingBar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2e77402719fa
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5bbf2c1415cc
 ---
 
 # WaAvatar
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 123967 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 24484 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -168,12 +162,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [NzListItemAction](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemaction.md) |
 | 0.31 | 1 | [SpinnerPreview](../leboncoin-spark-android/spark-spinnerpreview.md) |
 | 0.31 | 1 | [WebAwesomeElement](awesome-me-webawesome-webawesomeelement.md) |
-| 0.31 | 1 | [WaRelativeTime](awesome-me-webawesome-warelativetime.md) |
 | 0.31 | 1 | [LinearProgressIndicatorIndeterminate](../leboncoin-spark-android/spark-linearprogressindicatorindeterminate.md) |
+| 0.31 | 1 | [WaRelativeTime](awesome-me-webawesome-warelativetime.md) |
 | 0.31 | 5 | [LegacyClient](../sveltejs-svelte/svelte-legacyclient.md), [LegacyServer](../sveltejs-svelte/svelte-legacyserver.md), [Migrate](../sveltejs-svelte/svelte-migrate.md), [Print](../sveltejs-svelte/svelte-print.md), [Server](../sveltejs-svelte/svelte-server.md) |
 | 0.31 | 1 | [ProgressbarIndeterminate](../leboncoin-spark-android/spark-progressbarindeterminate.md) |
+| 0.31 | 2 | [MainButton · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-mainbutton.md), [SupportButton](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-supportbutton.md) |
 | 0.31 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
-| 0.31 | 2 | [MainButton](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-mainbutton.md), [SupportButton](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-supportbutton.md) |
 | 0.31 | 1 | [WebAwesomeFormAssociatedElement](awesome-me-webawesome-webawesomeformassociatedelement.md) |
 | 0.32 | 1 | [LinearProgressIndicator](../leboncoin-spark-android/spark-linearprogressindicator.md) |
 | 0.32 | 1 | [TeleportStub](../vuejs-test-utils/vue-test-utils-teleportstub.md) |
@@ -181,9 +175,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
 | 0.32 | 1 | [NDialogProvider](../tusen-ai-naive-ui/naive-ui-ndialogprovider.md) |
 | 0.32 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
-| 0.32 | 1 | [CircularProgressIndicator](../leboncoin-spark-android/spark-circularprogressindicator.md) |
-| 0.32 | 1 | [MenuMask](../tusen-ai-naive-ui/naive-ui-menumask.md) |
 | 0.32 | 1 | [Spinner](../leboncoin-spark-android/spark-spinner.md) |
+| 0.32 | 1 | [CircularProgressIndicator](../leboncoin-spark-android/spark-circularprogressindicator.md) |
+| 0.32 | 1 | [MainButton · spark-catalog](../leboncoin-spark-android/spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md) |
 
 > [!NOTE]
 >
@@ -192,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/avatar/avatar.ts`
-- Read on 2026-12-02
-- Fingerprint `2e77402719fa`
+- Read on 2026-12-04
+- Fingerprint `5bbf2c1415cc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

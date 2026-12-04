@@ -32,9 +32,9 @@ similar:
   - acme/design-system#calibration-webcomponents/src/Button/Button.ts:Button
   - acme/design-system#calibration-svelte/src/Button/Button.svelte:Button
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 292da0f4a8f0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f0abeb33cc7c
 ---
 
 # Button
@@ -62,9 +62,9 @@ radar-beta
 | API Design | 0.10 | 70% | 6 of 6 | 100% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 2 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -85,7 +85,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -117,7 +116,7 @@ quadrantChart
     Button · fixture/calibration-vue: [0.82, 0.50]
     Button · fixture/calibration-angular: [0.59, 0.47]
     Button · fixture/calibration-lit +1 tied: [0.53, 0.47]
-    Button · fixture/calibration-svelte: [0.42, 0.49]
+    Button · fixture/calibration-svelte: [0.41, 0.49]
     Button · fixture/calibration-react: [0.35, 0.47]
     AppButton: [0.12, 0.10]
     Button · fixture/scoring-button-good: [0.09, 0.51]
@@ -147,25 +146,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [Button · AcmeButton](acmebutton-button.md) |
 | 0.43 | 1 | [TextFieldIconButton](../leboncoin-spark-android/spark-textfieldiconbutton.md) |
 | 0.43 | 1 | [Button · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-textfields-addonscope-bfc770eb-button.md) |
-| 0.44 | 1 | [Button · @fixture/feature-react-composition](fixture-feature-react-composition-button.md) |
+| 0.43 | 1 | [Button · @fixture/feature-react-composition](fixture-feature-react-composition-button.md) |
 | 0.44 | 1 | [Callout](fixture-feature-vue-scss-callout.md) |
 | 0.44 | 1 | [Toggle · @fixture/feature-angular-host](fixture-feature-angular-host-toggle.md) |
 | 0.45 | 1 | [Button · acme-button](acme-button-button.md) |
 | 0.45 | 1 | [Toggle · @fixture/feature-webcomponents-host](fixture-feature-webcomponents-host-toggle.md) |
 | 0.45 | 1 | [TextLinkButton](../leboncoin-spark-android/spark-textlinkbutton.md) |
+| 0.45 | 1 | [BaseSparkButton](../leboncoin-spark-android/spark-basesparkbutton.md) |
 | 0.45 | 1 | [TabItemUIView](../leboncoin-spark-ios/spark-tabitemuiview.md) |
 | 0.45 | 1 | [ProgressTrackerIndicatorUIControl](../leboncoin-spark-ios/spark-progresstrackerindicatoruicontrol.md) |
-| 0.45 | 1 | [BaseSparkButton](../leboncoin-spark-android/spark-basesparkbutton.md) |
-| 0.46 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
-| 0.46 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
+| 0.45 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
+| 0.46 | 2 | [ChipOutlined](../leboncoin-spark-android/spark-chipoutlined.md), [ChipTinted](../leboncoin-spark-android/spark-chiptinted.md) |
+| 0.46 | 1 | [ChipDashed](../leboncoin-spark-android/spark-chipdashed.md) |
+| 0.46 | 1 | [NavigationMenuTrigger](../huntabyte-bits-ui/bits-ui-navigationmenutrigger.md) |
 | 0.46 | 1 | [CartBadge](../acme-storefront/acme-storefront-cartbadge.md) |
 | 0.46 | 1 | [Field](fixture-feature-lit-base-class-field.md) |
-| 0.46 | 1 | [SparkUIChip](../leboncoin-spark-ios/spark-sparkuichip.md) |
 | 0.46 | 2 | [IconButtonContrast](../leboncoin-spark-android/spark-iconbuttoncontrast.md), [IconButtonGhost](../leboncoin-spark-android/spark-iconbuttonghost.md) |
-| 0.46 | 3 | [IconButtonFilled](../leboncoin-spark-android/spark-iconbuttonfilled.md), [IconButtonOutlined](../leboncoin-spark-android/spark-iconbuttonoutlined.md), [IconButtonTinted](../leboncoin-spark-android/spark-iconbuttontinted.md) |
-| 0.46 | 1 | [NavigationMenuTrigger](../huntabyte-bits-ui/bits-ui-navigationmenutrigger.md) |
-| 0.46 | 1 | [TextLinkUIView](../leboncoin-spark-ios/spark-textlinkuiview.md) |
 | 0.46 | 2 | [SparkButtonText](../leboncoin-spark-android/spark-sparkbuttontext.md), [SparkButtonUnderlined](../leboncoin-spark-android/spark-sparkbuttonunderlined.md) |
+| 0.46 | 3 | [IconButtonFilled](../leboncoin-spark-android/spark-iconbuttonfilled.md), [IconButtonOutlined](../leboncoin-spark-android/spark-iconbuttonoutlined.md), [IconButtonTinted](../leboncoin-spark-android/spark-iconbuttontinted.md) |
 | 0.46 | 1 | [SparkButtonGhost](../leboncoin-spark-android/spark-sparkbuttonghost.md) |
 
 > [!NOTE]
@@ -175,7 +173,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `calibration-svelte4/src/Button/Button.svelte`
-- Read on 2026-12-02
-- Fingerprint `292da0f4a8f0`
+- Read on 2026-12-04
+- Fingerprint `f0abeb33cc7c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

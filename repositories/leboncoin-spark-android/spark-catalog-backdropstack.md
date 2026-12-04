@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 58.61
+version: 5.1.0
+score: 56.53
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/Backdrop.kt:BackLayerTransition
   - leboncoin/spark-web#packages/components/src/carousel/CarouselSlides.tsx:Carousel.Slides
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d673887590d4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 68603fb23270
 ---
 
 # BackdropStack
 
-[← all components](../../README.md) · 58.6 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 56.5 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -60,7 +60,7 @@ fingerprint: d673887590d4
 radar-beta
   title BackdropStack
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["BackdropStack"]{1.000, 0.833, 0.071, 0.000, 0.333, 0.772, 1.000, 0.000, 1.000, 1.000}
+  curve c["BackdropStack"]{1.000, 0.833, 0.071, 0.000, 0.000, 0.772, 1.000, 0.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 77% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -108,7 +108,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,7 +127,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [BackdropScaffold](spark-catalog-backdropscaffold.md) | 42.9 |
+| [BackdropScaffold](spark-catalog-backdropscaffold.md) | 56.2 |
 
 ## How it compares
 
@@ -139,13 +138,13 @@ quadrantChart
     y-axis Low quality --> High quality
     BackdropStack: [0.93, 0.50] radius: 8, color: #1a7f37
     FadeInFadeOutWithScale: [0.82, 0.85]
-    DismissibleNavigationDrawer: [0.29, 0.85]
+    DismissibleNavigationDrawer: [0.30, 0.90]
     SparkBadgedBox: [0.25, 0.90]
-    BackLayerTransition: [0.23, 0.47]
-    Carousel.Slides: [0.15, 0.84]
-    NavigationBarItemLayout: [0.10, 0.62]
+    BackLayerTransition: [0.24, 0.47]
+    Carousel.Slides: [0.16, 0.88]
+    NavigationBarItemLayout: [0.11, 0.63]
     LabelledDivider: [0.10, 0.85]
-    SlotArea: [0.08, 0.54]
+    SlotArea: [0.08, 0.60]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -164,18 +163,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [NavigationBarItemLayout](spark-catalog-navigationbaritemlayout.md) |
 | 0.20 | 1 | [LabelledDivider](spark-labelleddivider.md) |
 | 0.20 | 1 | [SlotArea](spark-core-slotarea.md) |
-| 0.21 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
+| 0.20 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.21 | 1 | [ModalNavigationDrawer](spark-modalnavigationdrawer.md) |
 | 0.22 | 2 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](spark-sparkpermanentnavigationdrawer.md) |
 | 0.22 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.22 | 1 | [BadgedBox](spark-badgedbox.md) |
 | 0.22 | 1 | [NavigationRail](spark-navigationrail.md) |
 | 0.22 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
-| 0.22 | 1 | [CatalogTabBar](spark-catalog-catalogtabbar.md) |
+| 0.23 | 1 | [CatalogTabBar](spark-catalog-catalogtabbar.md) |
 | 0.23 | 1 | [SnackbarHost](spark-snackbarhost.md) |
+| 0.23 | 1 | [TabGroup](spark-tabgroup.md) |
 | 0.23 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.23 | 2 | [CenterAlignedTopAppBar](spark-centeralignedtopappbar.md), [TopAppBar](spark-topappbar.md) |
-| 0.23 | 1 | [TabGroup](spark-tabgroup.md) |
 | 0.23 | 2 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md), [Carousel.Viewport](../leboncoin-spark-web/spark-ui-components-carousel-viewport.md) |
 | 0.23 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
 | 0.23 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
@@ -186,8 +185,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [Overlay](../ant-design-ant-design/antd-components-popover-purepanel-overlay.md) |
 | 0.24 | 1 | [Autofill](spark-core-autofill.md) |
 | 0.24 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
-| 0.24 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.24 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
+| 0.24 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.24 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.24 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
 
@@ -198,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/Backdrop.kt`
-- Read on 2026-12-02
-- Fingerprint `d673887590d4`
+- Read on 2026-12-04
+- Fingerprint `68603fb23270`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

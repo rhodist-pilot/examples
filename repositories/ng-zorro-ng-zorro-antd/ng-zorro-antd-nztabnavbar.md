@@ -43,13 +43,13 @@ failing:
 similar:
   - NG-ZORRO/ng-zorro-antd#components/layout/sider.component.ts:NzSider
   - NG-ZORRO/ng-zorro-antd#components/color-picker/color-format.component.ts:NzColorFormat
-  - NG-ZORRO/ng-zorro-antd#components/cascader/cascader-option.component.ts:NzCascaderOption
   - NG-ZORRO/ng-zorro-antd#components/form/form-control.component.ts:NzFormControl
+  - NG-ZORRO/ng-zorro-antd#components/cascader/cascader-option.component.ts:NzCascaderOption
   - NG-ZORRO/ng-zorro-antd#components/float-button/float-button-group.component.ts:NzFloatButtonGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: be5aeed4a1da
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8613d0426c25
 ---
 
 # NzTabNavBar
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 81% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 30%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -120,12 +120,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Dependency weight | Performance | 27% | The component delivers 265.4 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Compressed bundle size | Performance | 29% | Gzipped bundle is 24810 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 10 elements, nested 4 deep: 1 interactive, 4 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -163,10 +157,10 @@ quadrantChart
     NzTabNavBar: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSider: [0.82, 0.28]
     NzColorFormat: [0.37, 0.39]
-    NzCascaderOption: [0.36, 0.44]
     NzFormControl: [0.36, 0.34]
+    NzCascaderOption: [0.36, 0.44]
     NzFloatButtonGroup: [0.32, 0.49]
-    NzSelectItem: [0.16, 0.31]
+    NzSelectItem: [0.15, 0.31]
     Picker: [0.14, 0.28]
     TabNavList: [0.08, 0.10]
 ```
@@ -180,13 +174,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.42 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
-| 0.46 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
-| 0.46 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.45 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
 | 0.46 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
+| 0.46 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.46 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.47 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.47 | 1 | [Picker](ng-zorro-antd-picker.md) |
-| 0.48 | 1 | [TabNavList](../react-component-tabs/rc-component-tabs-tabnavlist.md) |
+| 0.47 | 1 | [TabNavList](../react-component-tabs/rc-component-tabs-tabnavlist.md) |
 | 0.48 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.48 | 1 | [Layout.Sider](../ant-design-ant-design/antd-layout-sider.md) |
 | 0.48 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
@@ -195,35 +189,35 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.49 | 1 | [Popover](../ant-design-ant-design/antd-popover.md) |
 | 0.49 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.49 | 1 | [NzAnchor](ng-zorro-antd-nzanchor.md) |
-| 0.49 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
 | 0.49 | 1 | [NzCollapsePanel](ng-zorro-antd-nzcollapsepanel.md) |
+| 0.49 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
+| 0.49 | 1 | [NzTreeNodeCheckbox](ng-zorro-antd-nztreenodecheckbox.md) |
 | 0.49 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.49 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
-| 0.49 | 1 | [NzTreeNodeCheckbox](ng-zorro-antd-nztreenodecheckbox.md) |
-| 0.50 | 1 | [NzCalendarHeader](ng-zorro-antd-nzcalendarheader.md) |
-| 0.50 | 1 | [NzTreeNodeOption](ng-zorro-antd-nztreenodeoption.md) |
-| 0.50 | 1 | [CdkTable](../angular-components/angular-cdk-cdktable.md) |
-| 0.50 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
+| 0.49 | 1 | [CdkTable](../angular-components/angular-cdk-cdktable.md) |
+| 0.49 | 1 | [NzCalendarHeader](ng-zorro-antd-nzcalendarheader.md) |
+| 0.49 | 1 | [NzTreeNodeOption](ng-zorro-antd-nztreenodeoption.md) |
 | 0.50 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
 | 0.50 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
+| 0.50 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
 | 0.50 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
-| 0.50 | 1 | [NzSliderHandle](ng-zorro-antd-nzsliderhandle.md) |
 | 0.50 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
+| 0.50 | 1 | [NzSliderHandle](ng-zorro-antd-nzsliderhandle.md) |
 | 0.50 | 1 | [ColorPickerPanel](../ant-design-ant-design/antd-colorpickerpanel.md) |
-| 0.50 | 1 | [NzUpload](ng-zorro-antd-nzupload.md) |
 | 0.50 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
-| 0.50 | 1 | [NzSubmenuNoneInlineChild](ng-zorro-antd-nzsubmenunoneinlinechild.md) |
+| 0.50 | 1 | [NzUpload](ng-zorro-antd-nzupload.md) |
 | 0.50 | 1 | [NzPageHeader](ng-zorro-antd-nzpageheader.md) |
-| 0.51 | 1 | [NzSplitterBar](ng-zorro-antd-nzsplitterbar.md) |
+| 0.50 | 1 | [NzSubmenuNoneInlineChild](ng-zorro-antd-nzsubmenunoneinlinechild.md) |
+| 0.50 | 1 | [NzSplitterBar](ng-zorro-antd-nzsplitterbar.md) |
 | 0.51 | 1 | [WaTabGroup](../shoelace-style-webawesome/awesome-me-webawesome-watabgroup.md) |
 | 0.51 | 1 | [NzAlertMarquee](ng-zorro-antd-nzalertmarquee.md) |
+| 0.51 | 1 | [OverrideProvider](../ant-design-ant-design/antd-overrideprovider.md) |
 | 0.51 | 1 | [Searchbar](ng-zorro-antd-searchbar.md) |
-| 0.51 | 1 | [NzGraph](ng-zorro-antd-nzgraph.md) |
 
 ## Where these numbers came from
 
 - Source: `components/tabs/tab-nav-bar.component.ts`
-- Read on 2026-12-02
-- Fingerprint `be5aeed4a1da`
+- Read on 2026-12-04
+- Fingerprint `8613d0426c25`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

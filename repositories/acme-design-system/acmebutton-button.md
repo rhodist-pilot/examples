@@ -36,9 +36,9 @@ similar:
   - acme/design-system#calibration-uikit/Sources/AcmeButtonUIKit/Button.swift:Button
   - acme/design-system#src/Button/Button.tsx:Button
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6e16e650a36f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 626de0258a36
 ---
 
 # Button
@@ -61,7 +61,7 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 4 of 4 · 1 could not be checked | 100% |
+| Accessibility | 0.15 | 80% | 5 of 5 | 100% |
 | Design Token Compliance | 0.12 | 60% | 7 of 7 | 99% |
 | API Design | 0.10 | 70% | 4 of 6 | 76% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
@@ -88,12 +88,6 @@ radar-beta
 | Input naming | API Design | 33% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: content (slot), icon (slot). |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-
 ## What it renders
 
 5 elements, nested 3 deep: 1 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -118,11 +112,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Button · AcmeButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    Button · acme-button: [0.82, 0.54]
-    AcmeButton: [0.43, 0.28]
-    Button · fixture/calibration-react: [0.42, 0.57]
-    Button · AcmeButtonUIKit: [0.37, 0.43]
-    Button · acme/react: [0.20, 0.53]
+    Button · acme-button: [0.82, 0.55]
+    AcmeButton: [0.42, 0.33]
+    Button · fixture/calibration-react: [0.41, 0.57]
+    Button · AcmeButtonUIKit: [0.36, 0.44]
+    Button · acme/react: [0.19, 0.53]
     Button · fixture/calibration-svelte: [0.13, 0.59]
     Button · fixture/calibration-vue: [0.09, 0.60]
     IconButton: [0.08, 0.10]
@@ -150,30 +144,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [Button · @fixture/calibration-angular](fixture-calibration-angular-button.md) |
 | 0.40 | 1 | [AppButton](../acme-storefront/acme-storefront-appbutton.md) |
 | 0.41 | 1 | [Button · @fixture/calibration-svelte4](fixture-calibration-svelte4-button.md) |
-| 0.42 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
+| 0.41 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
 | 0.42 | 1 | [BaseSparkButton](../leboncoin-spark-android/spark-basesparkbutton.md) |
 | 0.44 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
-| 0.45 | 1 | [Button · @fixture/feature-react-composition](fixture-feature-react-composition-button.md) |
-| 0.45 | 1 | [ClearButton](../leboncoin-spark-ios/sparkcomponentformfield-clearbutton.md) |
+| 0.44 | 1 | [Button · @fixture/feature-react-composition](fixture-feature-react-composition-button.md) |
 | 0.45 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
+| 0.45 | 1 | [ClearButton](../leboncoin-spark-ios/sparkcomponentformfield-clearbutton.md) |
 | 0.45 | 1 | [Tag](acmetag-tag.md) |
 | 0.46 | 1 | [SparkCircularMeter](../leboncoin-spark-ios/sparkcomponentcircularmeter-sparkcircularmeter.md) |
-| 0.46 | 1 | [ChipUIView](../leboncoin-spark-ios/spark-chipuiview.md) |
 | 0.46 | 1 | [Banner · @vendor/ui-kit](../vendor-ui-kit/vendor-ui-kit-banner.md) |
-| 0.46 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
 | 0.46 | 1 | [Badge](acme-react-badge.md) |
 | 0.46 | 1 | [MenuTrigger](fixture-feature-barrel-compound-menutrigger.md) |
 | 0.46 | 1 | [SparkTextLink](../leboncoin-spark-ios/sparkcomponenttextlink-sparktextlink.md) |
 | 0.46 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
-| 0.47 | 1 | [TabItemUIView](../leboncoin-spark-ios/spark-tabitemuiview.md) |
 | 0.47 | 1 | [SparkAwarenessCard](../leboncoin-spark-ios/sparkcomponentcard-sparkawarenesscard.md) |
-| 0.47 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
 | 0.47 | 1 | [Banner · @fixture/feature-markdown-outliers](fixture-feature-markdown-outliers-banner.md) |
-| 0.47 | 1 | [ProgressTrackerIndicatorUIControl](../leboncoin-spark-ios/spark-progresstrackerindicatoruicontrol.md) |
 | 0.47 | 1 | [TabSegmentUIControl](../leboncoin-spark-ios/spark-tabsegmentuicontrol.md) |
+| 0.47 | 1 | [ProgressTrackerIndicatorUIControl](../leboncoin-spark-ios/spark-progresstrackerindicatoruicontrol.md) |
 | 0.47 | 1 | [ButtonContainerView](../leboncoin-spark-ios/sparkcomponentbutton-buttoncontainerview.md) |
 | 0.48 | 1 | [Button · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-textfields-addonscope-bfc770eb-button.md) |
 | 0.48 | 2 | [HorizontalDivider](../leboncoin-spark-android/spark-horizontaldivider.md), [VerticalDivider](../leboncoin-spark-android/spark-verticaldivider.md) |
+| 0.48 | 1 | [ChipDashed](../leboncoin-spark-android/spark-chipdashed.md) |
+| 0.48 | 1 | [Dialog](fixture-feature-react-composition-dialog.md) |
+| 0.48 | 1 | [SparkButtonGhost](../leboncoin-spark-android/spark-sparkbuttonghost.md) |
+| 0.48 | 1 | [TabItemUIView](../leboncoin-spark-ios/spark-tabitemuiview.md) |
 
 > [!NOTE]
 >
@@ -182,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `calibration-swiftui/Sources/AcmeButton/Button.swift`
-- Read on 2026-12-02
-- Fingerprint `6e16e650a36f`
+- Read on 2026-12-04
+- Fingerprint `626de0258a36`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

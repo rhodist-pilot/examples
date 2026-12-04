@@ -41,9 +41,9 @@ similar:
   - mui/base-ui#drawer/swipe-area/DrawerSwipeArea.mjs:DrawerSwipeArea
   - mui/base-ui#field/label/FieldLabel.mjs:FieldLabel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a16cae6b256f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0bf4a04bcec7
 ---
 
 # OTPFieldInput
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 67%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -125,9 +125,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -158,11 +156,10 @@ quadrantChart
     y-axis Low quality --> High quality
     OTPFieldInput +3 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     DrawerSwipeArea +3 tied: [0.82, 0.87]
-    ComboboxGroupLabel +10 tied: [0.80, 0.64]
-    AccordionPanel +1 tied: [0.80, 0.58]
+    AccordionPanel +12 tied: [0.80, 0.63]
     AccordionTrigger: [0.77, 0.85]
     AvatarFallback +8 tied: [0.32, 0.90]
-    ComboboxTrigger +1 tied: [0.27, 0.77]
+    ComboboxTrigger +1 tied: [0.26, 0.77]
     CollapsibleTrigger +4 tied: [0.13, 0.89]
     AccordionHeader +2 tied: [0.08, 0.65]
 ```
@@ -175,8 +172,7 @@ quadrantChart
 | ---: | ---: | :--- |
 | 0.00 | 3 | [FieldError](base-ui-react-fielderror.md), [ItemIndicator](base-ui-react-itemindicator.md), [SelectScrollArrow](base-ui-react-selectscrollarrow.md) |
 | 0.02 | 4 | [DrawerSwipeArea](base-ui-react-drawerswipearea.md), [FieldLabel](base-ui-react-fieldlabel.md), [ToastAction](base-ui-react-toastaction.md), [ToastClose](base-ui-react-toastclose.md) |
-| 0.02 | 11 | [ComboboxGroupLabel](base-ui-react-comboboxgrouplabel.md), [DialogDescription](base-ui-react-dialogdescription.md), [DialogTitle](base-ui-react-dialogtitle.md), [FieldDescription](base-ui-react-fielddescription.md), [FieldsetLegend](base-ui-react-fieldsetlegend.md), [FilterDropdownList](base-ui-react-filterdropdownlist.md) and 5 more |
-| 0.02 | 2 | [AccordionPanel](base-ui-react-accordionpanel.md), [CollapsiblePanel](base-ui-react-collapsiblepanel.md) |
+| 0.02 | 13 | [AccordionPanel](base-ui-react-accordionpanel.md), [CollapsiblePanel](base-ui-react-collapsiblepanel.md), [ComboboxGroupLabel](base-ui-react-comboboxgrouplabel.md), [DialogDescription](base-ui-react-dialogdescription.md), [DialogTitle](base-ui-react-dialogtitle.md), [FieldDescription](base-ui-react-fielddescription.md) and 7 more |
 | 0.02 | 1 | [AccordionTrigger](base-ui-react-accordiontrigger.md) |
 | 0.04 | 9 | [AvatarFallback](base-ui-react-avatarfallback.md), [CheckboxIndicator](base-ui-react-checkboxindicator.md), [DialogBackdrop](base-ui-react-dialogbackdrop.md), [DrawerBackdrop](base-ui-react-drawerbackdrop.md), [ListboxSeparator](base-ui-react-listboxseparator.md), [MenuCheckboxItemIndicator](base-ui-react-menucheckboxitemindicator.md) and 3 more |
 | 0.04 | 2 | [ComboboxTrigger](base-ui-react-comboboxtrigger.md), [SelectTrigger](base-ui-react-selecttrigger.md) |
@@ -185,12 +181,12 @@ quadrantChart
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 11. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 13. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `otp-field/input/OTPFieldInput.mjs`
-- Read on 2026-12-02
-- Fingerprint `a16cae6b256f`
+- Read on 2026-12-04
+- Fingerprint `0bf4a04bcec7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

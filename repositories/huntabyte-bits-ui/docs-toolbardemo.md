@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/dialog-demo-nested.svelte:DialogDemoNested
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/css-vars/css-vars-details-mobile.svelte:CssVarsDetailsMobile
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2f86c80f7e5f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cd6e5ccc0e8c
 ---
 
 # ToolbarDemo
@@ -161,11 +161,11 @@ quadrantChart
     ToolbarDemo: [0.93, 0.50] radius: 8, color: #1a7f37
     DataAttrsValueContentMobile: [0.82, 0.57]
     Toc: [0.76, 0.60]
-    DialogTooltipTest: [0.66, 0.90]
-    DialogDemoNested: [0.59, 0.50]
+    DialogTooltipTest: [0.65, 0.90]
+    DialogDemoNested: [0.58, 0.50]
     CssVarsDetailsMobile: [0.50, 0.71]
     MeterDemoCustom +1 tied: [0.34, 0.46]
-    ComboboxDemo +1 tied: [0.33, 0.39]
+    ComboboxDemo +1 tied: [0.32, 0.39]
     TooltipDemoTether: [0.08, 0.53]
 ```
 
@@ -197,8 +197,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 2 | [SliderDemo](docs-sliderdemo.md), [SliderDemoVertical](docs-sliderdemovertical.md) |
 | 0.17 | 1 | [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) |
 | 0.17 | 1 | [AvatarDemo](docs-avatardemo.md) |
-| 0.17 | 1 | [LightSwitch](docs-lightswitch.md) |
 | 0.17 | 1 | [ScrollAreaDemo](docs-scrollareademo.md) |
+| 0.17 | 1 | [LightSwitch](docs-lightswitch.md) |
 | 0.17 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
 | 0.18 | 1 | [ProgressDemo](docs-progressdemo.md) |
 | 0.18 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
@@ -217,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/toolbar-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `2f86c80f7e5f`
+- Read on 2026-12-04
+- Fingerprint `cd6e5ccc0e8c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

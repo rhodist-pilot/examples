@@ -45,9 +45,9 @@ similar:
   - ant-design/x#es/conversations/index.js:Conversations
   - xyflow/xyflow#dist/esm/index.js:NodeResizeControl
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9cfe61603bcc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b9137ce8a413
 ---
 
 # Splitter
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 7%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -110,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,10 +150,10 @@ quadrantChart
     Notifications: [0.82, 0.22]
     Tabs: [0.53, 0.33]
     Collapse: [0.52, 0.18]
-    Conversations: [0.51, 0.16]
-    NodeResizeControl: [0.35, 0.11]
+    Conversations: [0.52, 0.16]
+    NodeResizeControl: [0.36, 0.11]
     ForwardBubbleList: [0.35, 0.23]
-    FixedHolder: [0.11, 0.20]
+    FixedHolder: [0.10, 0.20]
     VirtualListWithRef: [0.08, 0.10]
 ```
 
@@ -192,8 +191,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [Attachments](../ant-design-x/ant-design-x-attachments.md) |
 | 0.43 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
 | 0.43 | 1 | [Cascader](../react-component-cascader/rc-component-cascader-cascader.md) |
-| 0.44 | 1 | [Filler](../react-component-virtual-list/rc-component-virtual-list-filler.md) |
 | 0.44 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
+| 0.44 | 1 | [Filler](../react-component-virtual-list/rc-component-virtual-list-filler.md) |
 | 0.44 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
 | 0.44 | 1 | [Think](../ant-design-x/ant-design-x-think.md) |
 | 0.44 | 1 | [PanelContent](../react-component-collapse/rc-component-collapse-panelcontent.md) |
@@ -213,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/splitter/Splitter.tsx`
-- Read on 2026-12-02
-- Fingerprint `9cfe61603bcc`
+- Read on 2026-12-04
+- Fingerprint `b9137ce8a413`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

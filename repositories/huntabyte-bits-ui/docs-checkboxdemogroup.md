@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo.svelte:TooltipDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-custom-anchor.svelte:SelectDemoCustomAnchor
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9f3731cb7122
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d310e702d707
 ---
 
 # CheckboxDemoGroup
@@ -189,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/checkbox-demo-group.svelte`
-- Read on 2026-12-02
-- Fingerprint `9f3731cb7122`
+- Read on 2026-12-04
+- Fingerprint `d310e702d707`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/Border/Illustration/BorderIllustrationView.swift:BorderIllustrationView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/BorderRadius/Illustration/BorderRadiusIllustrationView.swift:BorderRadiusIllustrationView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bad0f51b6446
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: "4432623169e2"
 ---
 
 # LabelDemo
@@ -142,9 +142,9 @@ quadrantChart
     SwitchDemo: [0.82, 0.51]
     ToggleDemo: [0.78, 0.50]
     BorderIllustrationView +2 tied: [0.63, 0.90]
-    LabeledSwitchGroupExample: [0.60, 0.59]
+    LabeledSwitchGroupExample: [0.60, 0.56]
+    ColorItemShape: [0.43, 0.89]
     DateTimePicker: [0.42, 0.61]
-    ColorItemShape: [0.42, 0.89]
     BitsConfigDirInheritTest: [0.37, 0.67]
     DismissableLayerBranch: [0.08, 0.71]
 ```
@@ -162,8 +162,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.03 | 1 | [ToggleDemo](docs-toggledemo.md) |
 | 0.05 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.05 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
-| 0.06 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.06 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
+| 0.06 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.07 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.09 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
 | 0.10 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
@@ -194,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/label-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `bad0f51b6446`
+- Read on 2026-12-04
+- Fingerprint `4432623169e2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

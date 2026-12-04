@@ -41,13 +41,13 @@ failing:
 similar:
   - umijs/dumi#theme-default/slots/SearchBar/Input.js:Input
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/hidden-input.svelte:HiddenInput
-  - leboncoin/spark-ios#Modules/Components/TextInput/Sources/Core/TextField/View/UIKit/TextFieldUIView.swift:TextFieldUIView
-  - leboncoin/spark-ios#Modules/Components/TextInput/Sources/Core/TextEditor/View/UIKit/TextEditorUIView.swift:TextEditorUIView
   - ant-design/ant-design#components/steps/index.tsx:Steps
+  - tailwindlabs/headlessui#playgrounds/react/components/button.tsx:Button
+  - leboncoin/spark-ios#Modules/Components/TextInput/Sources/Core/TextField/View/UIKit/TextFieldUIView.swift:TextFieldUIView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7f95712c4774
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3b89edbfed71
 ---
 
 # Input
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 37%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -106,12 +106,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Dependency tree size | Dependencies | 23% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 123 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -132,14 +126,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Input · playground-react: [0.93, 0.50] radius: 8, color: #1a7f37
-    Input · dumi: [0.82, 0.71]
-    HiddenInput: [0.55, 0.71]
-    TextFieldUIView: [0.45, 0.78]
-    TextEditorUIView: [0.29, 0.90]
-    Steps: [0.28, 0.67]
-    Button · playground-react: [0.23, 0.51]
-    OneTimePasswordFieldHiddenInput: [0.08, 0.68]
-    IconButtonBellShakeScenario: [0.08, 0.64]
+    Input · dumi: [0.82, 0.76]
+    HiddenInput: [0.56, 0.76]
+    Steps: [0.31, 0.72]
+    Button · playground-react: [0.26, 0.51]
+    TextFieldUIView: [0.22, 0.90]
+    OneTimePasswordFieldHiddenInput: [0.12, 0.72]
+    IconButtonBellShakeScenario: [0.12, 0.65]
+    PickerButton: [0.08, 0.80]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -152,10 +146,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.18 | 1 | [Input · dumi](../umijs-dumi/dumi-input.md) |
 | 0.21 | 1 | [HiddenInput](../huntabyte-bits-ui/bits-ui-hiddeninput.md) |
-| 0.22 | 1 | [TextFieldUIView](../leboncoin-spark-ios/spark-textfielduiview.md) |
-| 0.23 | 1 | [TextEditorUIView](../leboncoin-spark-ios/spark-texteditoruiview.md) |
 | 0.23 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.24 | 1 | [Button · playground-react](playground-react-button.md) |
+| 0.24 | 1 | [TextFieldUIView](../leboncoin-spark-ios/spark-textfielduiview.md) |
 | 0.25 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
 | 0.25 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.26 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
@@ -179,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
 | 0.28 | 1 | [SteppedSlider](../leboncoin-spark-ios/spark-steppedslider.md) |
 | 0.28 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
-| 0.29 | 1 | [TextFieldMandatoryWithHelper](../leboncoin-spark-android/spark-catalog-textfieldmandatorywithhelper.md) |
+| 0.29 | 2 | [TextFieldMandatoryWithHelper](../leboncoin-spark-android/spark-catalog-textfieldmandatorywithhelper.md), [TextFieldWithCounter](../leboncoin-spark-android/spark-catalog-textfieldwithcounter.md) |
 
 > [!NOTE]
 >
@@ -188,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/react/components/input.tsx`
-- Read on 2026-12-02
-- Fingerprint `7f95712c4774`
+- Read on 2026-12-04
+- Fingerprint `3b89edbfed71`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

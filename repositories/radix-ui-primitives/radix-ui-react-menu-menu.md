@@ -46,9 +46,9 @@ similar:
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuSub
   - radix-ui/primitives#packages/react/context-menu/src/context-menu.tsx:ContextMenuSub
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8485b8d7d8fe
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bec96297d5ae
 ---
 
 # Menu
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -115,12 +115,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 32% | Raw bundle is 36253 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -192,13 +186,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [TextareaGroup](../leboncoin-spark-web/spark-ui-components-textareagroup.md) |
 | 0.21 | 1 | [Tooltip · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
 | 0.21 | 1 | [RadioGroupItem](radix-ui-react-radio-group-radiogroupitem.md) |
-| 0.22 | 1 | [SwitchGroup](../tailwindlabs-headlessui/headlessui-react-switchgroup.md) |
+| 0.21 | 1 | [SwitchGroup](../tailwindlabs-headlessui/headlessui-react-switchgroup.md) |
 | 0.22 | 1 | [Popover · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-popover.md) |
 | 0.22 | 1 | [Transition](../tailwindlabs-headlessui/headlessui-react-transition.md) |
 | 0.22 | 1 | [Menubar](radix-ui-react-menubar-menubar.md) |
 | 0.22 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
-| 0.23 | 1 | [Group](../framer-motion/framer-motion-group.md) |
 | 0.23 | 1 | [TableRootWrapper](../leboncoin-spark-web/spark-ui-components-tablerootwrapper.md) |
+| 0.23 | 1 | [Group](../framer-motion/framer-motion-group.md) |
 | 0.23 | 1 | [Form](../ant-design-compatible/ant-design-compatible-form.md) |
 | 0.23 | 1 | [Toolbar](radix-ui-react-toolbar-toolbar.md) |
 
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/menu/src/menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `8485b8d7d8fe`
+- Read on 2026-12-04
+- Fingerprint `bec96297d5ae`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

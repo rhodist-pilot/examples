@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/color-picker/components/ColorHsbInput.tsx:ColorHsbInput
   - ant-design/ant-design#components/color-picker/components/ColorRgbInput.tsx:ColorRgbInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7cc9c41383cc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9c04065b0941
 ---
 
 # Transfer.Search
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 91% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -110,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -141,7 +140,7 @@ quadrantChart
     NgAntdColorBlock: [0.11, 0.43]
     InputField: [0.10, 0.10]
     PickerButton: [0.08, 0.50]
-    PanelPresets: [0.08, 0.26]
+    ColorClear: [0.08, 0.37]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,13 +158,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [NgAntdColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-ngantdcolorblock.md) |
 | 0.34 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
 | 0.34 | 1 | [PickerButton](antd-pickerbutton.md) |
-| 0.34 | 1 | [PanelPresets](antd-panelpresets.md) |
 | 0.34 | 1 | [ColorClear](antd-colorclear.md) |
+| 0.34 | 1 | [PanelPresets](antd-panelpresets.md) |
 | 0.35 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
 | 0.35 | 1 | [Steps](antd-components-steps-index-steps.md) |
 | 0.35 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
-| 0.35 | 1 | [Countdown](antd-countdown.md) |
 | 0.35 | 1 | [ColorInput](antd-colorinput.md) |
+| 0.35 | 1 | [Countdown](antd-countdown.md) |
 | 0.36 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
 | 0.36 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
 | 0.36 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
@@ -177,7 +176,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 | 0.38 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.38 | 1 | [IconButton](../leboncoin-spark-web/spark-ui-components-iconbutton.md) |
-| 0.38 | 1 | [TextFieldUIView](../leboncoin-spark-ios/spark-textfielduiview.md) |
 | 0.38 | 1 | [SliderTooltip](antd-slidertooltip.md) |
 | 0.38 | 1 | [MenuItem](../radix-ui-primitives/radix-ui-react-menu-menuitem.md) |
 | 0.39 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
@@ -185,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
 | 0.39 | 1 | [NzCountdown](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcountdown.md) |
 | 0.39 | 2 | [PageLoader](../tailwindlabs-headlessui/playground-react-pageloader.md), [TableHeaderSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableheaderselectioncheckbox.md) |
-| 0.39 | 1 | [TextareaGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-leadingicon.md) |
+| 0.39 | 2 | [TextareaGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-leadingicon.md), [TextareaGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-trailingicon.md) |
 
 > [!NOTE]
 >
@@ -194,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/transfer/search.tsx`
-- Read on 2026-12-02
-- Fingerprint `7cc9c41383cc`
+- Read on 2026-12-04
+- Fingerprint `9c04065b0941`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

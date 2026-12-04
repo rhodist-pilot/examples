@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/date-range-picker-demo.svelte:DateRangePickerDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/date-field-demo.svelte:DateFieldDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bafd75da2eb9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 24397a9486ef
 ---
 
 # AccordionDemoHorizontalCards
@@ -128,7 +128,7 @@ Accordion.Root
 | :--- | :--- | ---: |
 | Accordion.Content | `bits-ui` | _not audited_ |
 | Accordion.Header | `bits-ui` | _not audited_ |
-| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 79.5 |
+| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 80.2 |
 | Accordion.Root | `bits-ui` | _not audited_ |
 | Accordion.Trigger | `bits-ui` | _not audited_ |
 
@@ -175,8 +175,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 4 | [SelectDemo](docs-selectdemo.md), [SelectDemoAutoScrollDelay](docs-selectdemoautoscrolldelay.md), [SelectDemoCustomValue](docs-selectdemocustomvalue.md), [SelectDemoMultiple](docs-selectdemomultiple.md) |
 | 0.17 | 1 | [MenubarDemo](docs-menubardemo.md) |
 | 0.17 | 2 | [ContextMenuDemoTransition](docs-contextmenudemotransition.md), [TooltipDemo](docs-tooltipdemo.md) |
-| 0.17 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
 | 0.17 | 1 | [CommandFlatScrollTest](../sveltejs-kit/tests-commandflatscrolltest.md) |
+| 0.17 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
 | 0.18 | 3 | [RadioGroupDemo](docs-radiogroupdemo.md), [RadioGroupDemoDisabled](docs-radiogroupdemodisabled.md), [RadioGroupDemoReadonly](docs-radiogroupdemoreadonly.md) |
 | 0.18 | 1 | [TooltipDemoSkipDelay](docs-tooltipdemoskipdelay.md) |
 | 0.18 | 1 | [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) |
@@ -199,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/accordion-demo-horizontal-cards.svelte`
-- Read on 2026-12-02
-- Fingerprint `bafd75da2eb9`
+- Read on 2026-12-04
+- Fingerprint `24397a9486ef`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

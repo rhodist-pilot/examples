@@ -37,13 +37,13 @@ failing:
 similar:
   - NG-ZORRO/ng-zorro-antd#components/color-picker/color-block.component.ts:NzColorBlock
   - NG-ZORRO/ng-zorro-antd#components/statistic/countdown.component.ts:NzCountdown
+  - NG-ZORRO/ng-zorro-antd#components/input/textarea-count.component.ts:NzTextareaCount
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/internal/focus-sentinel.ts:FocusSentinel
   - tusen-ai/naive-ui#src/data-table/src/HeaderButton/FilterButton.tsx:FilterButton
-  - ant-design/x#es/file-card/components/ImageIcon.js:ImageIcon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 490be8a3ba43
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cfc0fff92780
 ---
 
 # HookModal
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,13 +129,13 @@ quadrantChart
     y-axis Low quality --> High quality
     HookModal: [0.93, 0.50] radius: 8, color: #1a7f37
     NzColorBlock: [0.82, 0.74]
-    NzCountdown: [0.67, 0.71]
-    FocusSentinel: [0.20, 0.64]
-    FilterButton: [0.20, 0.49]
-    ImageIcon: [0.20, 0.38]
-    NzTextareaCount: [0.18, 0.90]
+    NzCountdown: [0.69, 0.71]
+    NzTextareaCount: [0.21, 0.90]
+    FocusSentinel: [0.21, 0.64]
+    FilterButton: [0.21, 0.54]
+    ImageIcon: [0.21, 0.38]
     ToastPositioner: [0.13, 0.47]
-    NzFormItemFeedbackIcon: [0.08, 0.76]
+    TsConfigProvider: [0.08, 0.57]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -149,31 +148,31 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.19 | 1 | [NzColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcolorblock.md) |
 | 0.19 | 1 | [NzCountdown](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcountdown.md) |
+| 0.20 | 1 | [NzTextareaCount](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztextareacount.md) |
 | 0.20 | 1 | [FocusSentinel](../tailwindlabs-headlessui/headlessui-vue-focussentinel.md) |
 | 0.20 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.20 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
-| 0.20 | 1 | [NzTextareaCount](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztextareacount.md) |
 | 0.20 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
-| 0.20 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.20 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
+| 0.20 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.20 | 1 | [RadioButton](antd-radiobutton.md) |
 | 0.20 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.20 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
 | 0.20 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 | 0.20 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
 | 0.20 | 1 | [NzGraphDefs](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphdefs.md) |
-| 0.21 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
+| 0.20 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.21 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.21 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.22 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
+| 0.21 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
 | 0.22 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
 | 0.22 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
 | 0.22 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
 | 0.22 | 1 | [PurePanel](antd-components-tour-purepanel-purepanel.md) |
 | 0.22 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.22 | 5 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingicon.md) |
-| 0.22 | 1 | [NzEmptySimple](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzemptysimple.md) |
 | 0.22 | 1 | [LoadingButton](../ant-design-x/ant-design-x-loadingbutton.md) |
+| 0.22 | 1 | [NzEmptySimple](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzemptysimple.md) |
 | 0.22 | 1 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md) |
 
 > [!NOTE]
@@ -183,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/modal/useModal/HookModal.tsx`
-- Read on 2026-12-02
-- Fingerprint `490be8a3ba43`
+- Read on 2026-12-04
+- Fingerprint `cfc0fff92780`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

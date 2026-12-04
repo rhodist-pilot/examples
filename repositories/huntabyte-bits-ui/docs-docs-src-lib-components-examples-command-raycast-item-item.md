@@ -41,13 +41,13 @@ failing:
 similar:
   - huntabyte/bits-ui#docs/src/lib/components/metadata.svelte:Metadata
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/floating-layer/components/floating-layer.svelte:FloatingLayer
-  - huntabyte/bits-ui#docs/src/lib/components/examples/command/raycast/sub-item.svelte:SubItem
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/css-vars/css-vars-table.svelte:CssVarsTable
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/ComponentsScreen.kt:ComponentsListScreen
+  - huntabyte/bits-ui#docs/src/lib/components/examples/command/raycast/sub-item.svelte:SubItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e30dcb5bbf97
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: "566611530343"
 ---
 
 # Item
@@ -133,13 +133,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Item: [0.93, 0.50] radius: 8, color: #1a7f37
     Metadata: [0.82, 0.34]
-    FloatingLayer: [0.47, 0.90]
-    SubItem: [0.45, 0.50]
+    FloatingLayer: [0.46, 0.90]
     CssVarsTable: [0.45, 0.52]
-    ComponentsListScreen: [0.43, 0.41]
-    SparkTenantTheme · spark-catalog: [0.28, 0.57]
+    ComponentsListScreen: [0.44, 0.34]
+    SubItem: [0.44, 0.50]
+    SparkTenantTheme: [0.28, 0.48]
     PortalConsumer: [0.26, 0.88]
-    EmphasizeDim1 +7 tied: [0.08, 0.73]
+    EmphasizeDim1 +7 tied: [0.08, 0.78]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -152,20 +152,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.25 | 1 | [Metadata](docs-metadata.md) |
 | 0.26 | 1 | [FloatingLayer](bits-ui-floatinglayer.md) |
-| 0.26 | 1 | [SubItem](docs-subitem.md) |
 | 0.26 | 1 | [CssVarsTable](docs-cssvarstable.md) |
 | 0.26 | 1 | [ComponentsListScreen](../leboncoin-spark-android/spark-catalog-spark-catalog-configurator-componentsscreen-b250e923-componentslistscreen.md) |
-| 0.27 | 1 | [SparkTenantTheme · spark-catalog](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
+| 0.26 | 1 | [SubItem](docs-subitem.md) |
+| 0.27 | 1 | [SparkTenantTheme](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
 | 0.27 | 1 | [PortalConsumer](bits-ui-portalconsumer.md) |
 | 0.27 | 8 | [EmphasizeDim1](../leboncoin-spark-android/spark-core-emphasizedim1.md), [EmphasizeDim2](../leboncoin-spark-android/spark-core-emphasizedim2.md), [EmphasizeDim3](../leboncoin-spark-android/spark-core-emphasizedim3.md), [EmphasizeDim4](../leboncoin-spark-android/spark-core-emphasizedim4.md), [EmphasizeDim5](../leboncoin-spark-android/spark-core-emphasizedim5.md), [EmphasizeDisable](../leboncoin-spark-android/spark-core-emphasizedisable.md) and 2 more |
 | 0.27 | 1 | [DataAttrsTable](docs-dataattrstable.md) |
 | 0.28 | 1 | [Callout](docs-callout.md) |
 | 0.28 | 1 | [AccordionDemoTransitions](docs-accordiondemotransitions.md) |
 | 0.28 | 1 | [Row](../ant-design-ant-design/antd-components-descriptions-row-row.md) |
+| 0.28 | 1 | [SparkFeatureFlagProvider](../leboncoin-spark-android/spark-core-sparkfeatureflagprovider.md) |
 | 0.28 | 1 | [ProgressTracker.StepLabel](../leboncoin-spark-web/spark-ui-components-progresstracker-steplabel.md) |
+| 0.28 | 1 | [CalendarSelectsTest](../sveltejs-kit/tests-calendarselectstest.md) |
 | 0.28 | 1 | [TooltipDemoDelayDuration](docs-tooltipdemodelayduration.md) |
 | 0.28 | 3 | [DateField](docs-datefield.md), [TooltipDemoSingleton](docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](docs-tooltipdemosingletonforcemount.md) |
-| 0.28 | 1 | [CalendarSelectsTest](../sveltejs-kit/tests-calendarselectstest.md) |
 | 0.29 | 7 | [CalendarDemo](docs-calendardemo.md), [CalendarDemoMax](docs-calendardemomax.md), [CalendarDemoSelects](docs-calendardemoselects.md), [PaginationDemo](docs-paginationdemo.md), [PinInputDemo](docs-pininputdemo.md), [RatingGroupDemo](docs-ratinggroupdemo.md) and 1 more |
 | 0.29 | 1 | [SelectDemoTransition](docs-selectdemotransition.md) |
 | 0.29 | 1 | [Projects](docs-docs-src-lib-components-examples-command-vercel-projects-projects.md) |
@@ -174,7 +175,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Portal](bits-ui-portal.md) |
 | 0.29 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
 | 0.29 | 1 | [CommandFlatScrollTest](../sveltejs-kit/tests-commandflatscrolltest.md) |
-| 0.29 | 1 | [SparkTenantTheme · spark-core](../leboncoin-spark-android/spark-core-sparktenanttheme.md) |
 
 > [!NOTE]
 >
@@ -183,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/raycast/item.svelte`
-- Read on 2026-12-02
-- Fingerprint `e30dcb5bbf97`
+- Read on 2026-12-04
+- Fingerprint `566611530343`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

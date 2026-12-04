@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/dialog-demo-nested.svelte:DialogDemoNested
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/css-vars/css-vars-details-mobile.svelte:CssVarsDetailsMobile
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 393378f95617
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 478d2cc64740
 ---
 
 # TooltipDemoTether
@@ -157,12 +157,12 @@ quadrantChart
     y-axis Low quality --> High quality
     TooltipDemoTether: [0.93, 0.50] radius: 8, color: #1a7f37
     DataAttrsValueContentMobile: [0.82, 0.55]
-    PopoverDemoHover: [0.75, 0.63]
-    DialogTooltipTest: [0.61, 0.90]
-    DialogDemoNested: [0.58, 0.47]
-    CssVarsDetailsMobile: [0.32, 0.70]
+    PopoverDemoHover: [0.74, 0.63]
+    DialogTooltipTest: [0.60, 0.90]
+    DialogDemoNested: [0.57, 0.47]
+    CssVarsDetailsMobile: [0.33, 0.70]
     AvatarDemoLinkPreview +1 tied: [0.32, 0.47]
-    PropsTypeContentMobile: [0.13, 0.43]
+    PropsTypeContentMobile: [0.12, 0.43]
     ToolbarDemo: [0.08, 0.47]
 ```
 
@@ -185,8 +185,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [ContextMenuDemo](docs-contextmenudemo.md) |
 | 0.16 | 1 | [DropdownMenuDemo](docs-dropdownmenudemo.md) |
 | 0.16 | 1 | [DialogDemo](docs-dialogdemo.md) |
-| 0.17 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
 | 0.17 | 1 | [Toc](docs-toc.md) |
+| 0.17 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
 | 0.18 | 1 | [BitsConfigTest](../sveltejs-kit/tests-bitsconfigtest.md) |
 | 0.18 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
 | 0.18 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) |
@@ -215,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/tooltip-demo-tether.svelte`
-- Read on 2026-12-02
-- Fingerprint `393378f95617`
+- Read on 2026-12-04
+- Fingerprint `478d2cc64740`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

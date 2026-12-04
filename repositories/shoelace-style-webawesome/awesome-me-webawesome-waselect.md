@@ -50,9 +50,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/tag-input/tag-input.ts:WaTagInput
   - shoelace-style/webawesome#packages/webawesome/src/components/number-input/number-input.ts:WaNumberInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 899344b7bce3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 52d9d99ebe8f
 ---
 
 # WaSelect
@@ -82,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 86% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 52%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 70% |
@@ -123,12 +123,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 247764 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 46487 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 56% | The component delivers 77.6 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -197,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [WaTimeInput](awesome-me-webawesome-watimeinput.md) |
 | 0.48 | 1 | [WaInput](awesome-me-webawesome-wainput.md) |
 | 0.51 | 1 | [WaTextarea](awesome-me-webawesome-watextarea.md) |
-| 0.52 | 1 | [WaTagInput](awesome-me-webawesome-wataginput.md) |
+| 0.51 | 1 | [WaTagInput](awesome-me-webawesome-wataginput.md) |
 | 0.53 | 1 | [WaNumberInput](awesome-me-webawesome-wanumberinput.md) |
 | 0.54 | 1 | [WaOtpInput](awesome-me-webawesome-waotpinput.md) |
 | 0.55 | 1 | [WaKnownDate](awesome-me-webawesome-waknowndate.md) |
@@ -217,12 +211,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.66 | 1 | [WaDropdownItem](awesome-me-webawesome-wadropdownitem.md) |
 | 0.66 | 1 | [WaDropdown](awesome-me-webawesome-wadropdown.md) |
 | 0.66 | 1 | [NzCollapsePanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapsepanel.md) |
-| 0.67 | 1 | [WaZoomableFrame](awesome-me-webawesome-wazoomableframe.md) |
 | 0.67 | 1 | [WaStep](awesome-me-webawesome-wastep.md) |
+| 0.67 | 1 | [WaZoomableFrame](awesome-me-webawesome-wazoomableframe.md) |
 | 0.68 | 1 | [WaPopover](awesome-me-webawesome-wapopover.md) |
 | 0.68 | 1 | [WaTabGroup](awesome-me-webawesome-watabgroup.md) |
+| 0.68 | 1 | [NzInputNumber](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzinputnumber.md) |
 | 0.68 | 1 | [WaDialog](awesome-me-webawesome-wadialog.md) |
-| 0.69 | 1 | [NzInputNumber](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzinputnumber.md) |
 | 0.69 | 1 | [WaTree](awesome-me-webawesome-watree.md) |
 | 0.69 | 1 | [WaLightboxItem](awesome-me-webawesome-walightboxitem.md) |
 | 0.69 | 1 | [WaCheckboxGroup](awesome-me-webawesome-wacheckboxgroup.md) |
@@ -238,7 +232,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/select/select.ts`
-- Read on 2026-12-02
-- Fingerprint `899344b7bce3`
+- Read on 2026-12-04
+- Fingerprint `52d9d99ebe8f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 66.45
+score: 67.21
 dimensions:
   accessibility: null
   api-design: 0.6
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.4524
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - composed-content
   - edge-case-coverage
@@ -29,7 +29,6 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - input-documentation
-  - peer-dependency-correctness
   - small-dependency-tree
   - state-coverage
   - test-existence
@@ -42,14 +41,14 @@ similar:
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/codebox/highlight.component.ts:NzHighlight
   - tusen-ai/naive-ui#src/log/src/LogLine.tsx:LogLine
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f36c229c6f03
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bb98377bd199
 ---
 
 # TableSelectionCheckbox
 
-[← all components](../../README.md) · 66.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 67.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: f36c229c6f03
 radar-beta
   title TableSelectionCheckbox
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["TableSelectionCheckbox"]{1.000, 0.600, 0.452, 0.000, 0.167, 1.000, 0.792, 1.000, 0.750, 1.000, 1.000}
+  curve c["TableSelectionCheckbox"]{1.000, 0.600, 0.452, 0.000, 0.167, 1.000, 0.882, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -95,7 +94,6 @@ radar-beta
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Input documentation | Documentation | 33% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: checkboxProps, className. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
@@ -106,13 +104,8 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Bundle size | Performance | 58% | Raw bundle is 28146 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,7 +120,7 @@ span
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Checkbox](spark-ui-components-checkbox.md) | `../../checkbox` | 72.8 |
+| [Checkbox](spark-ui-components-checkbox.md) | `../../checkbox` | 73.6 |
 
 ## What is built on it
 
@@ -135,7 +128,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TableHeaderSelectionCheckbox](spark-ui-components-tableheaderselectioncheckbox.md) | 53.7 |
+| [TableHeaderSelectionCheckbox](spark-ui-components-tableheaderselectioncheckbox.md) | 54.5 |
 
 ## How it compares
 
@@ -145,14 +138,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TableSelectionCheckbox: [0.93, 0.50] radius: 8, color: #1a7f37
-    DirectionProbe: [0.82, 0.71]
-    NzSkeletonElementImage: [0.79, 0.79]
-    PriceTag: [0.56, 0.68]
-    NzHighlight: [0.42, 0.37]
-    LogLine: [0.33, 0.57]
-    WordCount: [0.20, 0.58]
-    NzSkeletonElementInput: [0.18, 0.84]
-    Badge +5 tied: [0.08, 0.10]
+    DirectionProbe: [0.82, 0.73]
+    NzSkeletonElementImage: [0.79, 0.83]
+    PriceTag: [0.53, 0.69]
+    NzHighlight: [0.36, 0.30]
+    LogLine: [0.25, 0.66]
+    A11YLabel: [0.23, 0.80]
+    WordCount: [0.11, 0.68]
+    NzSkeletonElementInput: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -168,16 +161,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [PriceTag](../acme-storefront/fixture-installed-storefront-pricetag.md) |
 | 0.24 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.24 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
+| 0.24 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.25 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
 | 0.25 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
 | 0.25 | 6 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote · docs](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P · docs](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
 | 0.25 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.25 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
-| 0.25 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.25 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
-| 0.25 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
 | 0.25 | 1 | [StatisticNumber](../ant-design-ant-design/antd-statisticnumber.md) |
 | 0.26 | 1 | [Indent](../react-component-tree/rc-component-tree-indent.md) |
+| 0.26 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
 | 0.26 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
 | 0.26 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
 | 0.27 | 1 | [P · naive-ui](../tusen-ai-naive-ui/naive-ui-p.md) |
@@ -187,14 +180,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [TextComposable · spark-catalog](../leboncoin-spark-android/spark-catalog-textcomposable.md) |
 | 0.28 | 1 | [TextComposable · spark](../leboncoin-spark-android/spark-textcomposable.md) |
 | 0.28 | 1 | [Table.BulkBarSelectedCount](spark-ui-components-table-bulkbarselectedcount.md) |
-| 0.28 | 1 | [NzBreadCrumbItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbitem.md) |
 | 0.28 | 1 | [SingleNumber](../ant-design-ant-design/antd-singlenumber.md) |
+| 0.28 | 1 | [NzBreadCrumbItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbitem.md) |
 | 0.28 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.28 | 1 | [Radio](../tusen-ai-naive-ui/naive-ui-radio.md) |
 | 0.28 | 1 | [ConfirmDialogWrapper](../ant-design-ant-design/antd-confirmdialogwrapper.md) |
 | 0.28 | 1 | [SortButton](../tusen-ai-naive-ui/naive-ui-sortbutton.md) |
 | 0.28 | 1 | [AvatarFallback](../radix-ui-primitives/radix-ui-react-avatar-avatarfallback.md) |
-| 0.29 | 1 | [NzTreeNodeBuiltinCheckbox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodebuiltincheckbox.md) |
+| 0.28 | 1 | [NzTreeNodeBuiltinCheckbox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodebuiltincheckbox.md) |
 | 0.29 | 1 | [Progress.Track](spark-ui-components-progress-track.md) |
 
 > [!NOTE]
@@ -204,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/table/internal/TableSelectionCheckbox.tsx`
-- Read on 2026-12-02
-- Fingerprint `f36c229c6f03`
+- Read on 2026-12-04
+- Fingerprint `bb98377bd199`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

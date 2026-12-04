@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 74.55
+score: 75.28
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 0.375
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - composed-content
@@ -30,7 +30,6 @@ failing:
   - input-defaults
   - input-documentation
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - style-overrides
   - tree-shakability
@@ -42,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/radio-group/Radio.tsx:RadioGroup.Radio
   - leboncoin/spark-web#packages/components/src/checkbox/Checkbox.tsx:Checkbox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1f65b4522def
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d331afc1615e
 ---
 
 # ChipIcon
 
-[← all components](../../README.md) · 74.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: 1f65b4522def
 radar-beta
   title ChipIcon
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["ChipIcon"]{1.000, 0.833, 0.563, 0.700, 0.167, 1.000, 0.792, 1.000, 0.000, 0.375, 1.000, 1.000}
+  curve c["ChipIcon"]{1.000, 0.833, 0.563, 0.700, 0.167, 1.000, 0.882, 1.000, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -96,15 +95,16 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -125,8 +125,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Chip.LeadingIcon](spark-ui-components-chip-leadingicon.md) | 74.7 |
-| [Chip.TrailingIcon](spark-ui-components-chip-trailingicon.md) | 74.7 |
+| [Chip.LeadingIcon](spark-ui-components-chip-leadingicon.md) | 75.4 |
+| [Chip.TrailingIcon](spark-ui-components-chip-trailingicon.md) | 75.4 |
 
 ## Measures the same as
 
@@ -148,10 +148,10 @@ quadrantChart
     Dropdown.ItemText: [0.61, 0.57]
     RadioGroup.Radio: [0.48, 0.66]
     Checkbox: [0.37, 0.35]
-    FormFieldMessage: [0.34, 0.51]
-    SegmentedControl.Indicator: [0.20, 0.79]
-    Combobox.ItemText: [0.15, 0.73]
-    Label +1 tied: [0.08, 0.61]
+    FormFieldMessage: [0.33, 0.51]
+    SegmentedControl.Indicator: [0.20, 0.78]
+    Combobox.ItemText: [0.16, 0.73]
+    Label +1 tied: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -171,29 +171,29 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [SegmentedControl.Indicator](spark-ui-components-segmentedcontrol-indicator.md) |
 | 0.21 | 1 | [Combobox.ItemText](spark-ui-components-combobox-itemtext.md) |
 | 0.22 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
-| 0.22 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.22 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
+| 0.22 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.23 | 1 | [Divider.Content](spark-ui-components-divider-content.md) |
 | 0.23 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
 | 0.23 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
 | 0.24 | 1 | [CommandLabel](../huntabyte-bits-ui/bits-ui-commandlabel.md) |
-| 0.24 | 2 | [Popover.Anchor](spark-ui-components-popover-anchor.md), [Popover.Trigger](spark-ui-components-popover-trigger.md) |
 | 0.24 | 1 | [ProgressTracker.StepLabel](spark-ui-components-progresstracker-steplabel.md) |
+| 0.24 | 2 | [Popover.Anchor](spark-ui-components-popover-anchor.md), [Popover.Trigger](spark-ui-components-popover-trigger.md) |
 | 0.24 | 1 | [Popover.Content](spark-ui-components-popover-content.md) |
 | 0.25 | 1 | [SegmentedGauge.Track](spark-ui-components-segmentedgauge-track.md) |
 | 0.25 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
 | 0.25 | 1 | [Accordion.ItemHeader](spark-ui-components-accordion-itemheader.md) |
-| 0.25 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.25 | 2 | [Combobox.ItemIndicator](spark-ui-components-combobox-itemindicator.md), [Dropdown.ItemIndicator](spark-ui-components-dropdown-itemindicator.md) |
+| 0.25 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.25 | 1 | [Combobox.Popover](spark-ui-components-combobox-popover.md) |
 | 0.25 | 4 | [AlertDialog.Description](spark-ui-components-alertdialog-description.md), [CheckboxIndicator](spark-ui-components-checkboxindicator.md), [Dialog.Description](spark-ui-components-dialog-description.md), [Drawer.Description](spark-ui-components-drawer-description.md) |
 | 0.25 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
-| 0.26 | 1 | [Indent](../react-component-tree/rc-component-tree-indent.md) |
+| 0.25 | 1 | [Indent](../react-component-tree/rc-component-tree-indent.md) |
 | 0.26 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.26 | 1 | [TextareaGroup.ClearButton](spark-ui-components-textareagroup-clearbutton.md) |
 | 0.26 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
-| 0.26 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
 | 0.26 | 2 | [MeterDemoCustom](../huntabyte-bits-ui/docs-meterdemocustom.md), [ProgressDemoCustom](../huntabyte-bits-ui/docs-progressdemocustom.md) |
+| 0.26 | 1 | [Dropdown.Divider](spark-ui-components-dropdown-divider.md) |
 
 > [!NOTE]
 >
@@ -202,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/chip/ChipIcon.tsx`
-- Read on 2026-12-02
-- Fingerprint `1f65b4522def`
+- Read on 2026-12-04
+- Fingerprint `d331afc1615e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

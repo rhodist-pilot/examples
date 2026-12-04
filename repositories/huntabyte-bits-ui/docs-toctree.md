@@ -47,9 +47,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Typography/TypographyView.swift:TypographyView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Dims/DimsView.swift:DimsView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 46366950d455
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cc4df5bb8d0d
 ---
 
 # TocTree
@@ -153,14 +153,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TocTree: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorView: [0.82, 0.64]
-    ThemeView: [0.80, 0.68]
-    FileUploadComponentsView: [0.60, 0.70]
-    TypographyView: [0.38, 0.78]
+    ColorView: [0.82, 0.62]
+    ThemeView: [0.79, 0.66]
+    FileUploadComponentsView: [0.60, 0.68]
+    TypographyView: [0.38, 0.77]
     DimsView +2 tied: [0.35, 0.90]
-    SparkDotsIndicator: [0.26, 0.83]
+    SparkDotsIndicator: [0.26, 0.85]
     ContributorsList: [0.17, 0.50]
-    BorderView: [0.08, 0.79]
+    BorderView: [0.08, 0.78]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -184,10 +184,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [AccordionMountAnimationTest](../sveltejs-kit/tests-accordionmountanimationtest.md) |
 | 0.31 | 1 | [CollapsibleMountAnimationTest](../sveltejs-kit/tests-collapsiblemountanimationtest.md) |
 | 0.31 | 1 | [TooltipManyTest](../sveltejs-kit/tests-tooltipmanytest.md) |
-| 0.32 | 2 | [DateFieldDemo](docs-datefielddemo.md), [TimeFieldDemo](docs-timefielddemo.md) |
+| 0.31 | 2 | [DateFieldDemo](docs-datefielddemo.md), [TimeFieldDemo](docs-timefielddemo.md) |
 | 0.32 | 1 | [CommandFlatScrollTest](../sveltejs-kit/tests-commandflatscrolltest.md) |
-| 0.32 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
 | 0.32 | 1 | [DatePickerDemo](docs-datepickerdemo.md) |
+| 0.32 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
 | 0.32 | 1 | [SelectDemoTransition](docs-selectdemotransition.md) |
 | 0.32 | 2 | [DateRangeFieldDemo](docs-daterangefielddemo.md), [TimeRangeFieldDemo](docs-timerangefielddemo.md) |
 | 0.32 | 3 | [DateField](docs-datefield.md), [TooltipDemoSingleton](docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](docs-tooltipdemosingletonforcemount.md) |
@@ -198,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [SliderInAccordionTest](../sveltejs-kit/tests-sliderinaccordiontest.md) |
 | 0.32 | 1 | [NzListItemActions](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemactions.md) |
 | 0.32 | 7 | [CalendarDemo](docs-calendardemo.md), [CalendarDemoMax](docs-calendardemomax.md), [CalendarDemoSelects](docs-calendardemoselects.md), [PaginationDemo](docs-paginationdemo.md), [PinInputDemo](docs-pininputdemo.md), [RatingGroupDemo](docs-ratinggroupdemo.md) and 1 more |
-| 0.33 | 1 | [SelectDemo](docs-selectdemo.md) |
+| 0.32 | 1 | [SelectDemo](docs-selectdemo.md) |
 
 > [!NOTE]
 >
@@ -207,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/toc/toc-tree.svelte`
-- Read on 2026-12-02
-- Fingerprint `46366950d455`
+- Read on 2026-12-04
+- Fingerprint `cc4df5bb8d0d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

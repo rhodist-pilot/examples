@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/command/components/command-group.svelte:CommandGroup
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/separator/components/separator.svelte:Separator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9369d297bd51
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3625fb105361
 ---
 
 # TabsContent
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -146,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TabsContent +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccordionContent +4 tied: [0.82, 0.70]
-    AccordionHeader +2 tied: [0.77, 0.58]
+    AccordionContent +4 tied: [0.82, 0.90]
+    AccordionHeader +2 tied: [0.77, 0.66]
     DateRangeFieldInput +1 tied: [0.74, 0.50]
-    CommandEmpty +3 tied: [0.55, 0.58]
-    CommandList +3 tied: [0.48, 0.44]
-    DateFieldInput +1 tied: [0.42, 0.58]
-    SelectScrollDownButton +1 tied: [0.18, 0.58]
-    AccordionItem: [0.08, 0.90]
+    CommandEmpty +3 tied: [0.51, 0.66]
+    ScrollArea: [0.43, 0.73]
+    CommandList +2 tied: [0.43, 0.26]
+    DateFieldInput +1 tied: [0.37, 0.66]
+    SelectScrollDownButton +1 tied: [0.08, 0.66]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,7 +163,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.02 | 3 | [AccordionHeader](bits-ui-accordionheader.md), [CommandLoading](bits-ui-commandloading.md), [DialogTitle](bits-ui-dialogtitle.md) |
 | 0.02 | 2 | [DateRangeFieldInput](bits-ui-daterangefieldinput.md), [TimeRangeFieldInput](bits-ui-timerangefieldinput.md) |
 | 0.02 | 4 | [CommandEmpty](bits-ui-commandempty.md), [CommandSeparator](bits-ui-commandseparator.md), [DialogOverlay](bits-ui-dialogoverlay.md), [PopoverOverlay](bits-ui-popoveroverlay.md) |
-| 0.02 | 4 | [CommandList](bits-ui-commandlist.md), [PinInputCell](bits-ui-pininputcell.md), [ScrollArea](bits-ui-scrollarea.md), [ScrollAreaThumbImpl](bits-ui-scrollareathumbimpl.md) |
+| 0.02 | 1 | [ScrollArea](bits-ui-scrollarea.md) |
+| 0.02 | 3 | [CommandList](bits-ui-commandlist.md), [PinInputCell](bits-ui-pininputcell.md), [ScrollAreaThumbImpl](bits-ui-scrollareathumbimpl.md) |
 | 0.02 | 2 | [DateFieldInput](bits-ui-datefieldinput.md), [TimeFieldInput](bits-ui-timefieldinput.md) |
 | 0.03 | 2 | [SelectScrollDownButton](bits-ui-selectscrolldownbutton.md), [SelectScrollUpButton](bits-ui-selectscrollupbutton.md) |
 | 0.03 | 1 | [AccordionItem](bits-ui-accordionitem.md) |
@@ -183,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/tabs/components/tabs-content.svelte`
-- Read on 2026-12-02
-- Fingerprint `9369d297bd51`
+- Read on 2026-12-04
+- Fingerprint `3625fb105361`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

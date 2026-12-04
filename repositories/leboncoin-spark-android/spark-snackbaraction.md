@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 76.77
+version: 5.1.0
+score: 75.05
 dimensions:
   accessibility: 1
   api-design: 0.9167
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.5
   i18n: 0.6667
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.8923
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/buttons/FloatingActionButton.kt:SmallFloatingActionButton
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/toggles/CheckboxConfigurator.kt:ConfigedCheckbox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cadf6803fb71
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ebd4b03834e7
 ---
 
 # SnackbarAction
 
-[← all components](../../README.md) · 76.8 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 75.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -58,7 +58,7 @@ fingerprint: cadf6803fb71
 radar-beta
   title SnackbarAction
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["SnackbarAction"]{1.000, 0.320, 0.917, 0.500, 0.892, 0.333, 0.833, 1.000, 0.667, 1.000, 0.750, 1.000}
+  curve c["SnackbarAction"]{1.000, 0.320, 0.917, 0.500, 0.892, 0.000, 0.833, 1.000, 0.667, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 92% |
 | Documentation | 0.10 | 70% | 4 of 7 | 50%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -90,7 +90,7 @@ radar-beta
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: color, onClick, modifier, actionLabel. |
-| Shadow tokens | Design Token Compliance | 0% | Every shadow value that a design token could carry comes from one. | Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. |
+| Shadow tokens | Design Token Compliance | 0% | Every shadow value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 914 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -124,7 +123,7 @@ BaseSparkButton  clickable  ·  1 styles, 1 hardcoded
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [BaseSparkButton](spark-basesparkbutton.md) | — | 74.2 |
+| [BaseSparkButton](spark-basesparkbutton.md) | — | 81.3 |
 
 ## What is built on it
 
@@ -132,7 +131,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SparkSnackbar](spark-sparksnackbar.md) | 81.8 |
+| [SparkSnackbar](spark-sparksnackbar.md) | 84.0 |
 
 ## How it compares
 
@@ -143,13 +142,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SnackbarAction: [0.93, 0.50] radius: 8, color: #1a7f37
     Checkbox +1 tied: [0.82, 0.90]
-    FloatingActionButton +1 tied: [0.40, 0.39]
-    ConfigedCheckbox: [0.39, 0.34]
-    SparkCheckbox: [0.38, 0.67]
-    LargeFloatingActionButton: [0.33, 0.42]
-    UpNavigationIcon: [0.32, 0.57]
-    IconButton · spark: [0.22, 0.68]
-    RouteToRebrandedIconButton: [0.08, 0.67]
+    FloatingActionButton +1 tied: [0.39, 0.70]
+    ConfigedCheckbox: [0.38, 0.35]
+    SparkCheckbox: [0.38, 0.65]
+    LargeFloatingActionButton: [0.33, 0.70]
+    UpNavigationIcon: [0.32, 0.62]
+    IconButton · spark: [0.22, 0.65]
+    RouteToRebrandedIconButton: [0.08, 0.65]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -174,8 +173,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [IconButtonBellShakeScenario](spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.34 | 1 | [SparkButton](spark-sparkbutton.md) |
 | 0.34 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
+| 0.34 | 1 | [ComponentItemWidthPreview](spark-catalog-componentitemwidthpreview.md) |
 | 0.34 | 1 | [SparkNavigationDrawerItem](spark-sparknavigationdraweritem.md) |
-| 0.35 | 1 | [ComponentItemWidthPreview](spark-catalog-componentitemwidthpreview.md) |
 | 0.35 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
 | 0.35 | 2 | [FilledIconButton](spark-fillediconbutton.md), [FilledTonalIconButton](spark-filledtonaliconbutton.md) |
 | 0.35 | 1 | [NavigationDrawerItem](spark-navigationdraweritem.md) |
@@ -183,17 +182,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.35 | 1 | [OutlinedIconButton](spark-outlinediconbutton.md) |
 | 0.35 | 1 | [CheckboxLabelled](spark-checkboxlabelled.md) |
+| 0.35 | 2 | [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdicon-icon.md), [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdiconlight-icon.md) |
 | 0.35 | 1 | [SparkRadioButton](spark-sparkradiobutton.md) |
 | 0.35 | 1 | [SparkButtonDanger](spark-sparkbuttondanger.md) |
-| 0.35 | 2 | [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdicon-icon.md), [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdiconlight-icon.md) |
-| 0.36 | 1 | [TextEditorUIView](../leboncoin-spark-ios/spark-texteditoruiview.md) |
 | 0.36 | 1 | [NavigationRailItem](spark-navigationrailitem.md) |
 | 0.36 | 1 | [Input](../umijs-dumi/dumi-input.md) |
 | 0.36 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
 | 0.36 | 1 | [NMenuOption](../tusen-ai-naive-ui/naive-ui-nmenuoption.md) |
-| 0.37 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
+| 0.36 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
 | 0.37 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
 | 0.37 | 1 | [SparkButtonContrast](spark-sparkbuttoncontrast.md) |
+| 0.37 | 1 | [ConfiguredRadioButton](spark-catalog-configuredradiobutton.md) |
 
 > [!NOTE]
 >
@@ -202,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/snackbars/Snackbar.kt`
-- Read on 2026-12-02
-- Fingerprint `cadf6803fb71`
+- Read on 2026-12-04
+- Fingerprint `ebd4b03834e7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

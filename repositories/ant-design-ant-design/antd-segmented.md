@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/menu/MenuDivider.tsx:Menu.Divider
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialogAction
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: aa21a2aa0652
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 61575fb85d6c
 ---
 
 # Segmented
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 62% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 22%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -136,8 +135,8 @@ quadrantChart
     y-axis Low quality --> High quality
     Segmented: [0.93, 0.50] radius: 8, color: #1a7f37
     Listy: [0.82, 0.10]
-    Input.TextArea: [0.43, 0.57]
-    PurePanel: [0.32, 0.32]
+    Input.TextArea: [0.42, 0.57]
+    PurePanel: [0.31, 0.32]
     Menu.Divider: [0.12, 0.41]
     AlertDialogAction +35 tied: [0.08, 0.12]
 ```
@@ -161,7 +160,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `components/segmented/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `aa21a2aa0652`
+- Read on 2026-12-04
+- Fingerprint `61575fb85d6c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

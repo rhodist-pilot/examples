@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 64.18
+score: 66.26
 dimensions:
   accessibility: 1
   api-design: 0.6857
@@ -20,15 +20,14 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 13
+  versioning: 1
+findings: 12
 failing:
   - changelog
   - component-description
   - edge-case-coverage
   - few-runtime-dependencies
   - input-documentation
-  - semver-compliance
   - simple-functions
   - ssr-compatibility
   - style-overrides
@@ -43,14 +42,14 @@ similar:
   - tusen-ai/naive-ui#src/message/src/MessageProvider.tsx:MessageProvider
   - NG-ZORRO/ng-zorro-antd#components/slider/track.component.ts:NzSliderTrack
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 96e9b255b988
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: dbcc9f10043b
 ---
 
 # BackTop
 
-[← all components](../../README.md) · 64.2 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 66.3 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -60,7 +59,7 @@ fingerprint: 96e9b255b988
 radar-beta
   title BackTop
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["BackTop"]{1.000, 1.000, 0.686, 0.143, 0.000, 0.500, 0.822, 1.000, 0.800, 0.250, 0.333, 1.000}
+  curve c["BackTop"]{1.000, 1.000, 0.686, 0.143, 0.000, 0.500, 0.822, 1.000, 0.800, 0.250, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,11 +74,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 82% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 80% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 25%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -93,7 +92,6 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: show, right, bottom, to, visibilityHeight, listenTo, onUpdate:show, target, onShow, onHide. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: slot 'default' was added shipped as a patch bump; ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -108,9 +106,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,13 +134,13 @@ quadrantChart
     y-axis Low quality --> High quality
     BackTop: [0.93, 0.50] radius: 8, color: #1a7f37
     Affix: [0.82, 0.43]
-    Timeline: [0.55, 0.62]
-    TabPane: [0.47, 0.34]
-    MessageProvider: [0.34, 0.58]
+    Timeline: [0.55, 0.67]
+    TabPane: [0.48, 0.28]
+    MessageProvider: [0.34, 0.62]
     NzSliderTrack: [0.15, 0.90]
-    Grid: [0.12, 0.44]
-    Overlay: [0.08, 0.35]
-    CascaderSubmenu: [0.08, 0.34]
+    Grid: [0.12, 0.33]
+    Overlay: [0.09, 0.21]
+    CascaderSubmenu: [0.08, 0.31]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -163,8 +159,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [Grid](naive-ui-grid.md) |
 | 0.35 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.35 | 1 | [CascaderSubmenu](naive-ui-cascadersubmenu.md) |
-| 0.35 | 1 | [Col](naive-ui-col.md) |
 | 0.35 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
+| 0.35 | 1 | [Col](naive-ui-col.md) |
 | 0.35 | 1 | [SparkAdaptiveUIStackView](../leboncoin-spark-ios/spark-sparkadaptiveuistackview.md) |
 | 0.35 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.35 | 1 | [DividerSeparatorUIView](../leboncoin-spark-ios/spark-dividerseparatoruiview.md) |
@@ -181,11 +177,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [LayoutFooter](naive-ui-layoutfooter.md) |
 | 0.35 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.35 | 1 | [RadioButtonToggleUIView](../leboncoin-spark-ios/spark-radiobuttontoggleuiview.md) |
-| 0.36 | 1 | [NIconWrapper](naive-ui-niconwrapper.md) |
+| 0.35 | 1 | [NIconWrapper](naive-ui-niconwrapper.md) |
 | 0.36 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
 | 0.36 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
-| 0.36 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.36 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
+| 0.36 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.36 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
 | 0.36 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
 | 0.36 | 1 | [NotificationContainer](naive-ui-notificationcontainer.md) |
@@ -198,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/back-top/src/BackTop.tsx`
-- Read on 2026-12-02
-- Fingerprint `96e9b255b988`
+- Read on 2026-12-04
+- Fingerprint `dbcc9f10043b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

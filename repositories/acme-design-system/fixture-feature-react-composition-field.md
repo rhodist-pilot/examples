@@ -37,9 +37,9 @@ similar:
   - ant-design/ant-design#components/skeleton/Node.tsx:Skeleton.Node
   - leboncoin/spark-ios#Modules/Components/Divider/Sources/Core/View/UIKit/SparkUIDivider.swift:SparkUIDivider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3568441dc656
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 453270a68a68
 ---
 
 # Field
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -95,9 +95,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,13 +127,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Field: [0.93, 0.50] radius: 8, color: #1a7f37
     AccessibleIcon: [0.82, 0.59]
-    RefOptionList · rc-component/tree-select: [0.74, 0.44]
-    CustomPortalContainer: [0.39, 0.10]
+    RefOptionList · rc-component/tree-select: [0.76, 0.44]
+    CustomPortalContainer: [0.40, 0.10]
     Skeleton.Node: [0.37, 0.61]
-    SparkUIDivider: [0.29, 0.68]
-    ContentView: [0.29, 0.86]
-    Switch: [0.13, 0.14]
-    AnimatedButtons +1 tied: [0.08, 0.47]
+    SparkUIDivider: [0.32, 0.68]
+    ContentView: [0.31, 0.86]
+    Switch: [0.14, 0.14]
+    AnimatedButtons +1 tied: [0.08, 0.48]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,7 +157,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.21 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
 | 0.21 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
-| 0.22 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
+| 0.21 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
 | 0.22 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
 | 0.22 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) |
 | 0.22 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
@@ -169,8 +167,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.23 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
 | 0.23 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
-| 0.23 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
 | 0.23 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
+| 0.23 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
 | 0.23 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.23 | 1 | [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) |
 | 0.23 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
@@ -179,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
 | 0.23 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
 | 0.23 | 1 | [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
-| 0.23 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
+| 0.23 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
 
 > [!NOTE]
 >
@@ -188,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `feature-react-composition/src/Field/Field.tsx`
-- Read on 2026-12-02
-- Fingerprint `3568441dc656`
+- Read on 2026-12-04
+- Fingerprint `453270a68a68`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

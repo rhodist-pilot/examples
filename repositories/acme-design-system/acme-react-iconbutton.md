@@ -42,14 +42,14 @@ failing:
   - usage-guidance
 similar:
   - acme/storefront#src/components/AppButton.vue:AppButton
-  - leboncoin/spark-ios#Modules/Components/Button/Sources/Core/View/Deprecated/UIKit/Main/ButtonMainUIView.swift:ButtonMainUIView
   - acme/design-system#feature-react-composition/src/Button/Button.tsx:Button
-  - acme/design-system#src/Button/Button.tsx:Button
   - leboncoin/spark-web#packages/components/src/carousel/CarouselPageIndicator.tsx:Carousel.PageIndicator
+  - acme/design-system#src/Button/Button.tsx:Button
+  - leboncoin/spark-ios#Modules/Components/Slider/Sources/Core/Deprecated/Handle/View/SliderHandleUIControlDeprecated.swift:SliderHandleUIControlDeprecated
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e29ab3decce7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 89bbeea3fbb9
 ---
 
 # IconButton
@@ -77,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 5 | 69%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 19%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -95,8 +95,8 @@ radar-beta
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -104,17 +104,11 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Input documentation | Documentation | 40% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: variant, disabled, onClick. |
-| Border tokens | Design Token Compliance | 50% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
+| Border tokens | Design Token Compliance | 50% | Every border value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded border properties with border tokens. |
 | Input naming | API Design | 50% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: icon (slot). |
 | Theme compatibility | Design Token Compliance | 50% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
-| Color tokens | Design Token Compliance | 57% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
+| Color tokens | Design Token Compliance | 57% | Every color value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Input defaults | API Design | 67% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -141,13 +135,13 @@ quadrantChart
     y-axis Low quality --> High quality
     IconButton · acme/react: [0.93, 0.50] radius: 8, color: #1a7f37
     AppButton: [0.82, 0.54]
-    ButtonMainUIView: [0.71, 0.59]
     Button · fixture/feature-react-composition: [0.62, 0.71]
+    Carousel.PageIndicator: [0.32, 0.75]
     Button · acme/react: [0.32, 0.86]
-    Carousel.PageIndicator: [0.32, 0.74]
-    SliderHandleUIControlDeprecated: [0.19, 0.55]
-    Button · fixture/calibration-react: [0.12, 0.90]
-    TextFieldClearButton: [0.08, 0.52]
+    SliderHandleUIControlDeprecated: [0.20, 0.55]
+    Button · fixture/calibration-react: [0.15, 0.90]
+    TextFieldClearButton: [0.09, 0.51]
+    FilledIconButton +1 tied: [0.08, 0.80]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,42 +153,41 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.32 | 1 | [AppButton](../acme-storefront/acme-storefront-appbutton.md) |
-| 0.33 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
 | 0.33 | 1 | [Button · @fixture/feature-react-composition](fixture-feature-react-composition-button.md) |
-| 0.35 | 1 | [Button · @acme/react](acme-react-button.md) |
 | 0.35 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
+| 0.35 | 1 | [Button · @acme/react](acme-react-button.md) |
 | 0.36 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
 | 0.36 | 1 | [Button · @fixture/calibration-react](fixture-calibration-react-button.md) |
 | 0.36 | 1 | [TextFieldClearButton](../leboncoin-spark-ios/sparkcomponenttextinput-textfieldclearbutton.md) |
+| 0.36 | 2 | [FilledIconButton](../leboncoin-spark-android/spark-fillediconbutton.md), [FilledTonalIconButton](../leboncoin-spark-android/spark-filledtonaliconbutton.md) |
 | 0.36 | 1 | [Button · AcmeButton](acmebutton-button.md) |
 | 0.36 | 1 | [ProgressTrackerAccessibilityUIControl](../leboncoin-spark-ios/spark-progresstrackeraccessibilityuicontrol.md) |
-| 0.36 | 2 | [FilledIconButton](../leboncoin-spark-android/spark-fillediconbutton.md), [FilledTonalIconButton](../leboncoin-spark-android/spark-filledtonaliconbutton.md) |
-| 0.37 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
+| 0.36 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
 | 0.37 | 1 | [OutlinedIconButton](../leboncoin-spark-android/spark-outlinediconbutton.md) |
 | 0.37 | 1 | [RovingFocusToggle](../rhodist-pilot-primitives/repo-ssr-testing-rovingfocustoggle.md) |
 | 0.37 | 1 | [UpNavigationIcon](../leboncoin-spark-android/spark-upnavigationicon.md) |
 | 0.38 | 1 | [ButtonContainerView](../leboncoin-spark-ios/sparkcomponentbutton-buttoncontainerview.md) |
+| 0.38 | 1 | [ChipDashed](../leboncoin-spark-android/spark-chipdashed.md) |
 | 0.38 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
-| 0.39 | 1 | [IconButton · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
-| 0.39 | 1 | [SparkTextLink](../leboncoin-spark-ios/sparkcomponenttextlink-sparktextlink.md) |
+| 0.38 | 1 | [IconButton · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
 | 0.39 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
-| 0.39 | 1 | [ExtendedFloatingActionButton](../leboncoin-spark-android/spark-extendedfloatingactionbutton.md) |
+| 0.39 | 1 | [SparkTextLink](../leboncoin-spark-ios/sparkcomponenttextlink-sparktextlink.md) |
 | 0.39 | 1 | [SparkChip](../leboncoin-spark-android/spark-sparkchip.md) |
+| 0.39 | 1 | [ExtendedFloatingActionButton](../leboncoin-spark-android/spark-extendedfloatingactionbutton.md) |
 | 0.39 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
 | 0.39 | 1 | [MenuTrigger](fixture-feature-barrel-compound-menutrigger.md) |
 | 0.39 | 1 | [TextFieldIconButton](../leboncoin-spark-android/spark-textfieldiconbutton.md) |
-| 0.39 | 2 | [SparkButtonPrimary](../leboncoin-spark-android/spark-sparkbuttonprimary.md), [SparkButtonSecondary](../leboncoin-spark-android/spark-sparkbuttonsecondary.md) |
-| 0.39 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
 | 0.39 | 1 | [Button · @fixture/calibration-vue](fixture-calibration-vue-button.md) |
+| 0.39 | 2 | [SparkButtonPrimary](../leboncoin-spark-android/spark-sparkbuttonprimary.md), [SparkButtonSecondary](../leboncoin-spark-android/spark-sparkbuttonsecondary.md) |
 | 0.39 | 1 | [TabItemViewDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabitemviewdeprecated.md) |
-| 0.39 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
+| 0.39 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
+| 0.39 | 1 | [ProgressTrackerIndicatorUIControl](../leboncoin-spark-ios/spark-progresstrackerindicatoruicontrol.md) |
 | 0.39 | 1 | [SparkButtonAi](../leboncoin-spark-android/spark-sparkbuttonai.md) |
 | 0.39 | 1 | [SparkButtonGhost](../leboncoin-spark-android/spark-sparkbuttonghost.md) |
-| 0.39 | 1 | [ProgressTrackerIndicatorUIControl](../leboncoin-spark-ios/spark-progresstrackerindicatoruicontrol.md) |
 | 0.39 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
 | 0.40 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
 | 0.40 | 1 | [AcmeButton](../acme-ios/acmeui-acmebutton.md) |
-| 0.40 | 1 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md) |
+| 0.40 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
 
 > [!NOTE]
 >
@@ -203,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/IconButton/IconButton.tsx`
-- Read on 2026-12-02
-- Fingerprint `e29ab3decce7`
+- Read on 2026-12-04
+- Fingerprint `89bbeea3fbb9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

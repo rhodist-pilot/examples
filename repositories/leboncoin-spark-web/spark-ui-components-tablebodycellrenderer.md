@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 54.94
+score: 55.66
 dimensions:
   accessibility: null
   api-design: 0.25
   code-quality: 0.9625
   composition: 0.375
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.1429
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 14
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - element-access
   - few-runtime-dependencies
   - input-documentation
-  - peer-dependency-correctness
   - required-input-defaults
   - small-dependency-tree
   - state-coverage
@@ -42,17 +41,17 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/ui/table/table-cell.svelte:TableCell
   - huntabyte/bits-ui#docs/src/lib/components/markdown/td.svelte:Td
   - tusen-ai/naive-ui#src/table/src/Td.tsx:Td
-  - huntabyte/bits-ui#docs/src/lib/components/demos/button-demo.svelte:ButtonDemo
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/Viewer/FileUploadPreviewPDFViewer.swift:FileUploadPreviewPDFViewer
+  - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/Viewer/FileUploadPreviewVideoViewer.swift:FileUploadPreviewVideoViewer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f5f07ae9ddbc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: dd70469c72e0
 ---
 
 # TableBodyCellRenderer
 
-[← all components](../../README.md) · 54.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 55.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +61,7 @@ fingerprint: f5f07ae9ddbc
 radar-beta
   title TableBodyCellRenderer
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["TableBodyCellRenderer"]{1.000, 0.250, 0.143, 0.000, 0.167, 0.963, 0.792, 1.000, 0.333, 0.375, 1.000, 1.000}
+  curve c["TableBodyCellRenderer"]{1.000, 0.250, 0.143, 0.000, 0.167, 0.963, 0.882, 1.000, 0.333, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -101,7 +100,6 @@ radar-beta
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: cell, state, resizeState. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Missing required inputs | Resilience & Error Handling | 33% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'cell', 'state', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
@@ -114,12 +112,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 194005 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 25031 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -139,7 +132,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TableBodyRowRenderer](spark-ui-components-tablebodyrowrenderer.md) | 49.9 |
+| [TableBodyRowRenderer](spark-ui-components-tablebodyrowrenderer.md) | 50.5 |
 
 ## How it compares
 
@@ -149,12 +142,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TableBodyCellRenderer: [0.93, 0.50] radius: 8, color: #1a7f37
-    TableCell +1 tied: [0.82, 0.51]
-    Td · naive-ui: [0.81, 0.81]
-    ButtonDemo: [0.68, 0.58]
-    FileUploadPreviewPDFViewer +2 tied: [0.67, 0.90]
-    AccordionDemoMultiple +2 tied: [0.63, 0.79]
-    DialogOpenOnMountTest +1 tied: [0.24, 0.70]
+    TableCell +1 tied: [0.82, 0.49]
+    Td · naive-ui: [0.81, 0.90]
+    FileUploadPreviewPDFViewer +2 tied: [0.69, 0.90]
+    ButtonDemo: [0.68, 0.57]
+    AccordionDemoMultiple +2 tied: [0.63, 0.81]
+    DialogOpenOnMountTest +1 tied: [0.24, 0.71]
     DropdownMenuDemoTransition: [0.16, 0.63]
     ToggleGroupDemo: [0.08, 0.63]
 ```
@@ -169,8 +162,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.18 | 2 | [TableCell](../huntabyte-bits-ui/docs-tablecell.md), [Td · docs](../huntabyte-bits-ui/docs-td.md) |
 | 0.18 | 1 | [Td · naive-ui](../tusen-ai-naive-ui/naive-ui-td.md) |
-| 0.18 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
 | 0.18 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
+| 0.18 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
 | 0.18 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
 | 0.19 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
 | 0.19 | 1 | [DropdownMenuDemoTransition](../huntabyte-bits-ui/docs-dropdownmenudemotransition.md) |
@@ -184,8 +177,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [HomeToolbar](../huntabyte-bits-ui/docs-hometoolbar.md) |
 | 0.21 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.21 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
-| 0.21 | 1 | [ScrollLock](../huntabyte-bits-ui/bits-ui-scrolllock.md) |
 | 0.21 | 1 | [AvatarDemo](../huntabyte-bits-ui/docs-avatardemo.md) |
+| 0.21 | 1 | [ScrollLock](../huntabyte-bits-ui/bits-ui-scrolllock.md) |
 | 0.21 | 1 | [SelectDemoCustomAnchor](../huntabyte-bits-ui/docs-selectdemocustomanchor.md) |
 | 0.21 | 9 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 3 more |
 | 0.21 | 1 | [ColorSample](../leboncoin-spark-android/spark-catalog-colorsample.md) |
@@ -197,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/table/internal/TableBodyCellRenderer.tsx`
-- Read on 2026-12-02
-- Fingerprint `f5f07ae9ddbc`
+- Read on 2026-12-04
+- Fingerprint `dd70469c72e0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

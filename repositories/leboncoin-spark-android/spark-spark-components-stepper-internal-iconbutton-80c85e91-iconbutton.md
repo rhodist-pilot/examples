@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 72.8
+version: 5.1.0
+score: 81.13
 dimensions:
   accessibility: 0.8125
   api-design: 1
@@ -15,16 +15,14 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0.8923
-  token-compliance: 0.25
+  token-compliance: 1
   versioning: null
-findings: 10
+findings: 8
 failing:
-  - border-tokens
-  - color-tokens
   - component-description
   - composed-content
   - few-runtime-dependencies
@@ -40,14 +38,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/buttons/FloatingActionButton.kt:LargeFloatingActionButton
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/image/AvatarAddonScope.kt:IconButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3a18a8a823a4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 424c8b23dd1a
 ---
 
 # IconButton
 
-[← all components](../../README.md) · 72.8 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 81.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +55,7 @@ fingerprint: 3a18a8a823a4
 radar-beta
   title IconButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
-  curve c["IconButton"]{0.813, 0.250, 1.000, 0.375, 0.892, 0.333, 1.000, 1.000, 0.750, 1.000}
+  curve c["IconButton"]{0.813, 1.000, 1.000, 0.375, 0.892, 0.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -66,13 +64,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 4 of 5 | 81% |
-| Design Token Compliance | 0.12 | 60% | 1 of 3 | 25%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 3 of 3 | 100% |
 | API Design | 0.10 | 70% | 5 of 5 | 100% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -85,8 +83,6 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
@@ -102,7 +98,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,14 +124,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     IconButton · spark: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkChip: [0.82, 0.79]
-    FloatingActionButton +1 tied: [0.43, 0.50]
-    LargeFloatingActionButton: [0.38, 0.52]
-    IconButton · spark: [0.38, 0.80]
-    SparkChipSelectable: [0.23, 0.77]
-    FilledIconButton +1 tied: [0.13, 0.88]
-    OutlinedIconButton: [0.11, 0.90]
-    SegmentWrapper: [0.08, 0.39]
+    SparkChip: [0.82, 0.71]
+    FloatingActionButton +1 tied: [0.42, 0.61]
+    LargeFloatingActionButton: [0.38, 0.61]
+    IconButton · spark: [0.37, 0.52]
+    SparkChipSelectable: [0.23, 0.68]
+    FilledIconButton +1 tied: [0.13, 0.76]
+    OutlinedIconButton: [0.12, 0.79]
+    SegmentWrapper: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -147,7 +142,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.21 | 1 | [SparkChip](spark-sparkchip.md) |
+| 0.20 | 1 | [SparkChip](spark-sparkchip.md) |
 | 0.26 | 2 | [FloatingActionButton](spark-floatingactionbutton.md), [SmallFloatingActionButton](spark-smallfloatingactionbutton.md) |
 | 0.26 | 1 | [LargeFloatingActionButton](spark-largefloatingactionbutton.md) |
 | 0.26 | 1 | [IconButton · spark](spark-adevinta-spark-components-image-avataraddonscope-d2f8bf03-iconbutton.md) |
@@ -155,9 +150,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 2 | [FilledIconButton](spark-fillediconbutton.md), [FilledTonalIconButton](spark-filledtonaliconbutton.md) |
 | 0.29 | 1 | [OutlinedIconButton](spark-outlinediconbutton.md) |
 | 0.30 | 1 | [SegmentWrapper](spark-segmentwrapper.md) |
-| 0.31 | 1 | [InputStepperButton](spark-inputstepperbutton.md) |
 | 0.31 | 1 | [TextFieldIconButton](spark-textfieldiconbutton.md) |
 | 0.31 | 2 | [Checkbox](spark-checkbox.md), [Standalone](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
+| 0.31 | 1 | [InputStepperButton](spark-inputstepperbutton.md) |
 | 0.32 | 1 | [IconButton · spark](spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
 | 0.32 | 1 | [ExtendedFloatingActionButton](spark-extendedfloatingactionbutton.md) |
 | 0.33 | 1 | [NavigationRailItem](spark-navigationrailitem.md) |
@@ -166,23 +161,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [RouteToRebrandedIconButton](spark-routetorebrandediconbutton.md) |
 | 0.34 | 1 | [NavigationDrawerItem](spark-navigationdraweritem.md) |
 | 0.34 | 2 | [SparkButtonPrimary](spark-sparkbuttonprimary.md), [SparkButtonSecondary](spark-sparkbuttonsecondary.md) |
-| 0.34 | 1 | [BackTop](../ant-design-ant-design/antd-components-back-top-index-backtop.md) |
 | 0.34 | 1 | [SparkCheckbox](spark-sparkcheckbox.md) |
+| 0.34 | 1 | [BackTop](../ant-design-ant-design/antd-components-back-top-index-backtop.md) |
 | 0.34 | 1 | [SparkButtonAi](spark-sparkbuttonai.md) |
 | 0.34 | 1 | [ConfigedCheckbox](spark-catalog-configedcheckbox.md) |
 | 0.35 | 1 | [UpNavigationIcon](spark-upnavigationicon.md) |
-| 0.35 | 1 | [PreviewFileClearButton](spark-previewfileclearbutton.md) |
 | 0.35 | 1 | [ConfiguredChip](spark-catalog-configuredchip.md) |
+| 0.35 | 1 | [PreviewFileClearButton](spark-previewfileclearbutton.md) |
 | 0.36 | 1 | [ConfiguredButton](spark-catalog-configuredbutton.md) |
 | 0.36 | 1 | [SparkButtonSuccess](spark-sparkbuttonsuccess.md) |
 | 0.36 | 1 | [SparkButtonTertiary](spark-sparkbuttontertiary.md) |
 | 0.36 | 1 | [ConfiguredIconButton](spark-catalog-configurediconbutton.md) |
 | 0.36 | 1 | [SparkButtonGhost](spark-sparkbuttonghost.md) |
 | 0.36 | 1 | [SparkButtonBoost](spark-sparkbuttonboost.md) |
+| 0.36 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
 | 0.36 | 1 | [SparkButtonContrast](spark-sparkbuttoncontrast.md) |
+| 0.36 | 1 | [Indicator](spark-com-adevinta-spark-components-gauge-segmentedgauge-1b7266ed-indicator.md) |
 | 0.36 | 1 | [Cell](spark-cell.md) |
-| 0.37 | 1 | [Indicator](spark-segmentedcontrol-segmentedcontroldefaults-ded196ab-indicator.md) |
-| 0.37 | 1 | [RadioButton](spark-radiobutton.md) |
 
 > [!NOTE]
 >
@@ -191,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/stepper/internal/IconButton.kt`
-- Read on 2026-12-02
-- Fingerprint `3a18a8a823a4`
+- Read on 2026-12-04
+- Fingerprint `424c8b23dd1a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

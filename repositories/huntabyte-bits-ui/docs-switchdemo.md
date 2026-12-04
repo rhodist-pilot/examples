@@ -41,9 +41,9 @@ similar:
   - sveltejs/kit#tests/src/tests/utilities/bits-config/bits-config-dir-inherit-test.svelte:BitsConfigDirInheritTest
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/Border/Illustration/BorderIllustrationView.swift:BorderIllustrationView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "1e6969975259"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a6ee08efabcb
 ---
 
 # SwitchDemo
@@ -133,11 +133,11 @@ quadrantChart
     SwitchDemo: [0.93, 0.50] radius: 8, color: #1a7f37
     ToggleDemo: [0.82, 0.49]
     CheckboxDemo +1 tied: [0.65, 0.49]
-    BitsConfigDirInheritTest: [0.55, 0.66]
-    BorderIllustrationView +2 tied: [0.22, 0.90]
+    BitsConfigDirInheritTest: [0.55, 0.67]
+    BorderIllustrationView +2 tied: [0.21, 0.90]
     DateTimePicker: [0.21, 0.60]
-    LabeledSwitchGroupExample: [0.20, 0.58]
-    TooltipDemoCustomAnchor: [0.16, 0.49]
+    LabeledSwitchGroupExample: [0.19, 0.55]
+    TooltipDemoCustomAnchor: [0.15, 0.49]
     ColorItemShape: [0.08, 0.89]
 ```
 
@@ -164,8 +164,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.10 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
 | 0.11 | 4 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md), [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
 | 0.11 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
-| 0.12 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 | 0.12 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
+| 0.12 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 | 0.12 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.13 | 1 | [AvatarDemo](docs-avatardemo.md) |
 | 0.13 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
@@ -186,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/switch-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `1e6969975259`
+- Read on 2026-12-04
+- Fingerprint `a6ee08efabcb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -35,9 +35,9 @@ similar:
   - acme/design-system#calibration-vue/src/Button/Button.vue:Button
   - acme/design-system#calibration-svelte4/src/Button/Button.svelte:Button
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ad3cdf8ac665
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 11253a690cb3
 ---
 
 # Button
@@ -65,9 +65,9 @@ radar-beta
 | API Design | 0.10 | 70% | 6 of 6 | 98% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 2 of 3 | 63% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 71% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -83,14 +83,8 @@ radar-beta
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Token resolution safety | Design Token Compliance | 0% | Every token the component references renders something sensible if the token is missing. | 24 token references are resolved by name while the component runs and have nothing to fall back on. Give them a fallback value, or reference the token through something the build resolves, so a renamed token cannot silently render the wrong thing. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Border tokens | Design Token Compliance | 40% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
+| Border tokens | Design Token Compliance | 40% | Every border value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded border properties with border tokens. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,9 +125,9 @@ quadrantChart
     Button · fixture/calibration-react: [0.82, 0.54]
     Button · fixture/scoring-button-good: [0.70, 0.59]
     AppButton: [0.68, 0.10]
-    Button · fixture/calibration-vue: [0.56, 0.58]
+    Button · fixture/calibration-vue: [0.57, 0.58]
     Button · fixture/calibration-svelte4: [0.17, 0.58]
-    Button · fixture/calibration-lit +1 tied: [0.16, 0.54]
+    Button · fixture/calibration-lit +1 tied: [0.17, 0.54]
     Button · fixture/calibration-angular: [0.13, 0.55]
     Button · fixture/calibration-svelte: [0.08, 0.57]
 ```
@@ -156,7 +150,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [Button · @fixture/calibration-svelte](fixture-calibration-svelte-button.md) |
 | 0.35 | 1 | [IconButton](acme-react-iconbutton.md) |
 | 0.35 | 1 | [Button · AcmeButton](acmebutton-button.md) |
-| 0.36 | 1 | [Button · AcmeButtonUIKit](acmebuttonuikit-button.md) |
+| 0.35 | 1 | [Button · AcmeButtonUIKit](acmebuttonuikit-button.md) |
 | 0.36 | 1 | [AcmeButton](../acme-ios/acmeui-acmebutton.md) |
 | 0.38 | 1 | [Button · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-textfields-addonscope-bfc770eb-button.md) |
 | 0.38 | 1 | [BaseSparkButton](../leboncoin-spark-android/spark-basesparkbutton.md) |
@@ -174,16 +168,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [RouteToRebrandedButton](../leboncoin-spark-android/spark-routetorebrandedbutton.md) |
 | 0.46 | 2 | [SparkButtonPrimary](../leboncoin-spark-android/spark-sparkbuttonprimary.md), [SparkButtonSecondary](../leboncoin-spark-android/spark-sparkbuttonsecondary.md) |
 | 0.46 | 1 | [SparkButtonAi](../leboncoin-spark-android/spark-sparkbuttonai.md) |
+| 0.46 | 1 | [ChipUIView](../leboncoin-spark-ios/spark-chipuiview.md) |
+| 0.46 | 1 | [ChipDashed](../leboncoin-spark-android/spark-chipdashed.md) |
 | 0.46 | 1 | [SparkChip](../leboncoin-spark-android/spark-sparkchip.md) |
-| 0.46 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
 | 0.46 | 1 | [Toast](fixture-feature-vue-imported-props-toast.md) |
 | 0.46 | 1 | [SparkButtonGhost](../leboncoin-spark-android/spark-sparkbuttonghost.md) |
-| 0.47 | 1 | [SparkButtonTertiary](../leboncoin-spark-android/spark-sparkbuttontertiary.md) |
+| 0.46 | 1 | [TabItemUIView](../leboncoin-spark-ios/spark-tabitemuiview.md) |
 | 0.47 | 1 | [SparkUIButton](../leboncoin-spark-ios/spark-sparkuibutton.md) |
+| 0.47 | 1 | [SparkButtonTertiary](../leboncoin-spark-android/spark-sparkbuttontertiary.md) |
 | 0.47 | 1 | [SparkButton](../leboncoin-spark-android/spark-sparkbutton.md) |
 | 0.47 | 1 | [CartBadge](../acme-storefront/acme-storefront-cartbadge.md) |
-| 0.47 | 1 | [SparkButtonSuccess](../leboncoin-spark-android/spark-sparkbuttonsuccess.md) |
-| 0.47 | 1 | [SparkButtonContrast](../leboncoin-spark-android/spark-sparkbuttoncontrast.md) |
 
 > [!NOTE]
 >
@@ -192,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/Button/Button.tsx`
-- Read on 2026-12-02
-- Fingerprint `ad3cdf8ac665`
+- Read on 2026-12-04
+- Fingerprint `11253a690cb3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

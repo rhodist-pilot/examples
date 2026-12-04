@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.92
+score: 76.72
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.75
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - element-access
   - few-runtime-dependencies
   - import-hygiene
-  - peer-dependency-correctness
   - small-dependency-tree
   - style-overrides
   - tree-shakability
@@ -41,14 +40,14 @@ similar:
   - umijs/dumi#dist/client/theme-api/DumiDemo/index.js:DumiDemo
   - leboncoin/spark-web#packages/components/src/link-box/LinkBox.tsx:LinkBox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 91d7c9ae3c75
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cf36fc588f63
 ---
 
 # TextareaGroup
 
-[← all components](../../README.md) · 75.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 91d7c9ae3c75
 radar-beta
   title TextareaGroup
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["TextareaGroup"]{1.000, 0.500, 0.750, 0.740, 0.167, 0.917, 0.792, 0.375, 1.000, 1.000}
+  curve c["TextareaGroup"]{1.000, 0.500, 0.750, 0.740, 0.167, 0.917, 0.882, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -93,7 +92,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
@@ -104,13 +102,8 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Bundle size | Performance | 42% | Raw bundle is 33239 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -124,7 +117,7 @@ InputGroup
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [InputGroup](spark-ui-components-inputgroup.md) | `../input` | 71.4 |
+| [InputGroup](spark-ui-components-inputgroup.md) | `../input` | 72.1 |
 
 ## What is built on it
 
@@ -143,13 +136,13 @@ quadrantChart
     y-axis Low quality --> High quality
     TextareaGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     Form: [0.82, 0.28]
-    Table: [0.39, 0.62]
-    ConfigProvider: [0.33, 0.43]
+    Table: [0.39, 0.61]
+    ConfigProvider: [0.37, 0.42]
     DumiDemo: [0.10, 0.10]
     LinkBox: [0.09, 0.51]
     TextareaGroup.LeadingIcon +2 tied: [0.09, 0.45]
+    AlertDialog: [0.08, 0.40]
     CarouselImplementation +3 tied: [0.08, 0.24]
-    AlertDialog: [0.08, 0.41]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -162,12 +155,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.12 | 1 | [Form](../ant-design-compatible/ant-design-compatible-form.md) |
 | 0.15 | 1 | [Table](../ant-design-ant-design/antd-table.md) |
-| 0.16 | 1 | [ConfigProvider](../ant-design-ant-design/antd-configprovider.md) |
+| 0.15 | 1 | [ConfigProvider](../ant-design-ant-design/antd-configprovider.md) |
 | 0.17 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
 | 0.17 | 1 | [LinkBox](spark-ui-components-linkbox.md) |
 | 0.17 | 3 | [TextareaGroup.LeadingIcon](spark-ui-components-textareagroup-leadingicon.md), [TextareaGroup.TrailingIcon](spark-ui-components-textareagroup-trailingicon.md), [Upload](../react-component-upload/rc-component-upload-upload.md) |
-| 0.18 | 4 | [CarouselImplementation](spark-carouselimplementation.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [ScrollingListImplementation](spark-scrollinglistimplementation.md) |
 | 0.18 | 1 | [AlertDialog](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialog.md) |
+| 0.18 | 4 | [CarouselImplementation](spark-carouselimplementation.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [ScrollingListImplementation](spark-scrollinglistimplementation.md) |
 | 0.18 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
 | 0.18 | 2 | [PageLoader](../tailwindlabs-headlessui/playground-react-pageloader.md), [TableHeaderSelectionCheckbox](spark-ui-components-tableheaderselectioncheckbox.md) |
 | 0.18 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
@@ -176,8 +169,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
 | 0.18 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) |
 | 0.18 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-checkbox-page-page.md) |
-| 0.18 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
 | 0.18 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
+| 0.18 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
 | 0.19 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-collapsible-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-toggle-group-page-page.md) |
 | 0.19 | 1 | [RefForm](../react-component-field-form/rc-component-form-refform.md) |
 | 0.19 | 11 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 5 more |
@@ -189,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/textarea/TextareaGroup.tsx`
-- Read on 2026-12-02
-- Fingerprint `91d7c9ae3c75`
+- Read on 2026-12-04
+- Fingerprint `cf36fc588f63`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

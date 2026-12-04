@@ -40,9 +40,9 @@ similar:
   - react-component/segmented#es/index.js:TypedSegmented
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/listbox/listbox.tsx:Listbox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f9e74e9428d4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bbb30cea8bf3
 ---
 
 # Checkbox
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 92% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,13 +127,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Checkbox: [0.93, 0.50] radius: 8, color: #1a7f37
-    Switch: [0.82, 0.52]
-    RadioGroup · headlessui/react: [0.32, 0.39]
-    ColorPicker: [0.27, 0.20]
-    TypedSegmented: [0.18, 0.29]
-    Listbox: [0.16, 0.32]
-    QRCodeCanvas: [0.11, 0.21]
-    RawOptionList: [0.10, 0.16]
+    Switch: [0.82, 0.53]
+    RadioGroup · headlessui/react: [0.32, 0.37]
+    ColorPicker: [0.27, 0.15]
+    TypedSegmented: [0.18, 0.26]
+    Listbox: [0.16, 0.29]
+    QRCodeCanvas: [0.11, 0.16]
+    RawOptionList: [0.10, 0.10]
     FilterMenu: [0.08, 0.10]
 ```
 
@@ -159,9 +158,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [ToggleGroup](../mui-base-ui/base-ui-react-togglegroup.md) |
 | 0.33 | 1 | [SenderSwitch](../ant-design-x/ant-design-x-senderswitch.md) |
 | 0.34 | 1 | [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) |
+| 0.34 | 1 | [FilterSearch](../ant-design-ant-design/antd-filtersearch.md) |
 | 0.34 | 1 | [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) |
 | 0.34 | 1 | [TransferHeader](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
-| 0.34 | 1 | [FilterSearch](../ant-design-ant-design/antd-filtersearch.md) |
 | 0.34 | 1 | [QRCode](../ant-design-ant-design/antd-qrcode.md) |
 | 0.34 | 1 | [TabsRoot](../mui-base-ui/base-ui-react-tabsroot.md) |
 | 0.34 | 1 | [CollapsibleRoot](../mui-base-ui/base-ui-react-collapsibleroot.md) |
@@ -177,14 +176,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [RadioGroup · @base-ui/react](../mui-base-ui/base-ui-react-radiogroup.md) |
 | 0.36 | 1 | [Group](../ant-design-ant-design/antd-components-checkbox-group-group.md) |
 | 0.36 | 2 | [NextScript · next](../vercel-next-js/next-nextscript.md), [NextScript · next](../vercel-next-js/next-nextscript.md) |
-| 0.36 | 1 | [FieldControl](../mui-base-ui/base-ui-react-fieldcontrol.md) |
 | 0.36 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
+| 0.36 | 1 | [FieldControl](../mui-base-ui/base-ui-react-fieldcontrol.md) |
 | 0.36 | 1 | [QRCodeSVG](../react-component-qrcode/rc-component-qrcode-qrcodesvg.md) |
 | 0.36 | 1 | [PairPreset](../tusen-ai-naive-ui/naive-ui-pairpreset.md) |
 | 0.36 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.36 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
-| 0.36 | 1 | [Dropdown](../react-component-dropdown/rc-component-dropdown-dropdown.md) |
 | 0.36 | 1 | [ColorPresets](../ant-design-ant-design/antd-colorpresets.md) |
+| 0.36 | 1 | [Dropdown](../react-component-dropdown/rc-component-dropdown-dropdown.md) |
 
 > [!NOTE]
 >
@@ -193,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/checkbox/checkbox.tsx`
-- Read on 2026-12-02
-- Fingerprint `f9e74e9428d4`
+- Read on 2026-12-04
+- Fingerprint `bbb30cea8bf3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

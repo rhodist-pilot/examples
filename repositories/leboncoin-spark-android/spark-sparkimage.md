@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 78.27
+version: 5.1.0
+score: 79.04
 dimensions:
   accessibility: null
   api-design: 0.7464
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.8923
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 10
 failing:
   - component-description
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/image/UserAvatar.kt:SparkUserAvatar
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/image/AvatarCompany.kt:SparkAvatarCompany
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9ef4fc6c7c7c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 05c2c8863ba1
 ---
 
 # SparkImage
 
-[← all components](../../README.md) · 78.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 79.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -56,8 +56,8 @@ fingerprint: 9ef4fc6c7c7c
 ```mermaid
 radar-beta
   title SparkImage
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SparkImage"]{1.000, 0.746, 0.375, 0.892, 0.333, 0.949, 1.000, 0.000, 1.000, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["SparkImage"]{1.000, 0.746, 0.375, 0.892, 0.333, 0.949, 1.000, 0.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,14 +72,14 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,8 +127,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SparkAvatar](spark-sparkavatar.md) | 73.3 |
-| [Image](spark-image.md) | 84.4 |
+| [SparkAvatar](spark-sparkavatar.md) | 81.3 |
+| [Image](spark-image.md) | 85.0 |
 
 ## How it compares
 
@@ -142,11 +141,11 @@ quadrantChart
     Image: [0.82, 0.90]
     Button: [0.25, 0.61]
     ButtonSingleSelect: [0.21, 0.90]
-    SparkUserAvatar: [0.16, 0.86]
-    SparkAvatarCompany: [0.13, 0.84]
-    DismissibleDrawerSheet +4 tied: [0.09, 0.60]
-    ListItem +1 tied: [0.09, 0.80]
-    FileUploadButton: [0.08, 0.49]
+    SparkUserAvatar: [0.16, 0.68]
+    SparkAvatarCompany: [0.13, 0.66]
+    DismissibleDrawerSheet +4 tied: [0.09, 0.49]
+    ListItem +1 tied: [0.09, 0.71]
+    FileUploadButton: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -168,7 +167,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [SparkTheme](spark-core-sparktheme.md) |
 | 0.35 | 2 | [LargeTopAppBar](spark-largetopappbar.md), [MediumTopAppBar](spark-mediumtopappbar.md) |
 | 0.35 | 1 | [TooltipBox](spark-tooltipbox.md) |
-| 0.35 | 1 | [FileUploadSingleButton](spark-fileuploadsinglebutton.md) |
+| 0.36 | 1 | [FileUploadSingleButton](spark-fileuploadsinglebutton.md) |
 | 0.36 | 1 | [AlertDialog](spark-alertdialog.md) |
 | 0.36 | 1 | [Illustration](spark-illustration.md) |
 | 0.36 | 1 | [Snackbar](spark-snackbar.md) |
@@ -180,9 +179,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [SparkAvatarUser](spark-sparkavataruser.md) |
 | 0.37 | 1 | [BottomAppBar](spark-bottomappbar.md) |
 | 0.37 | 1 | [Vertical](spark-vertical.md) |
-| 0.37 | 1 | [TabGroup](spark-tabgroup.md) |
 | 0.37 | 1 | [DismissibleNavigationDrawer](spark-dismissiblenavigationdrawer.md) |
-| 0.37 | 1 | [Horizontal](spark-horizontal.md) |
+| 0.37 | 1 | [TabGroup](spark-tabgroup.md) |
+| 0.38 | 1 | [Horizontal](spark-horizontal.md) |
 | 0.38 | 1 | [AnimatedNullableVisibility](spark-catalog-animatednullablevisibility.md) |
 | 0.38 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.38 | 1 | [SparkSelectionCard](spark-sparkselectioncard.md) |
@@ -197,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/image/Image.kt`
-- Read on 2026-12-02
-- Fingerprint `9ef4fc6c7c7c`
+- Read on 2026-12-04
+- Fingerprint `05c2c8863ba1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

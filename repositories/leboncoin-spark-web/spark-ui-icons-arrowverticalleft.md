@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/icons/src/icons/AddFill.tsx:AddFill
   - leboncoin/spark-web#packages/icons/src/icons/AddImageFill.tsx:AddImageFill
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5081ba909beb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6b9d52b41e74
 ---
 
 # ArrowVerticalLeft
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -122,9 +122,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ScrollingList.PrevButton](spark-ui-components-scrollinglist-prevbutton.md) | 69.1 |
-| [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) | 70.4 |
-| [Tabs.List](spark-ui-components-tabs-list.md) | 81.0 |
+| [ScrollingList.PrevButton](spark-ui-components-scrollinglist-prevbutton.md) | 69.7 |
+| [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) | 71.1 |
+| [Tabs.List](spark-ui-components-tabs-list.md) | 81.7 |
 
 ## Measures the same as
 
@@ -164,7 +164,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `packages/icons/src/icons/ArrowVerticalLeft.tsx`
-- Read on 2026-12-02
-- Fingerprint `5081ba909beb`
+- Read on 2026-12-04
+- Fingerprint `6b9d52b41e74`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

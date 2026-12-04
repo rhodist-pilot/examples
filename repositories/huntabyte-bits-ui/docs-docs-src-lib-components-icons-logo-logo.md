@@ -39,9 +39,9 @@ similar:
   - tusen-ai/naive-ui#src/_internal/icons/Photo.tsx:Photo
   - tusen-ai/naive-ui#src/_internal/icons/File.tsx:File
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1cb42134116b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bae7fa35c8c0
 ---
 
 # Logo
@@ -135,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Logo: [0.93, 0.50] radius: 8, color: #1a7f37
-    Claude +1 tied: [0.82, 0.40]
-    XCom: [0.55, 0.90]
-    Photo: [0.33, 0.73]
-    File: [0.22, 0.73]
-    EyeOff: [0.19, 0.73]
-    ArrowUp +3 tied: [0.15, 0.80]
-    ArrowDown +4 tied: [0.10, 0.73]
-    ArrowBack +2 tied: [0.08, 0.83]
+    Claude +1 tied: [0.82, 0.44]
+    XCom: [0.55, 0.76]
+    Photo: [0.33, 0.84]
+    File: [0.22, 0.84]
+    EyeOff: [0.19, 0.84]
+    ArrowUp +3 tied: [0.15, 0.88]
+    ArrowDown +4 tied: [0.10, 0.84]
+    ArrowBack +2 tied: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -179,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/icons/logo.svelte`
-- Read on 2026-12-02
-- Fingerprint `1cb42134116b`
+- Read on 2026-12-04
+- Fingerprint `bae7fa35c8c0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

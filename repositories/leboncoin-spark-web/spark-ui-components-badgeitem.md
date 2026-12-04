@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 76.94
+score: 77.59
 dimensions:
   accessibility: 0.75
   api-design: 0.9
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.7625
   i18n: 0
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - null-tolerance
-  - peer-dependency-correctness
   - semantic-elements
   - small-dependency-tree
   - translatable-text
@@ -42,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/input/InputAddon.tsx:InputAddon
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogOverlay.tsx:AlertDialog.Overlay
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fc632fe5dbff
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4aa148c6b211
 ---
 
 # BadgeItem
 
-[← all components](../../README.md) · 76.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: fc632fe5dbff
 radar-beta
   title BadgeItem
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["BadgeItem"]{0.750, 1.000, 0.900, 0.762, 0.740, 0.167, 1.000, 0.792, 0.000, 0.400, 0.750, 1.000, 1.000}
+  curve c["BadgeItem"]{0.750, 1.000, 0.900, 0.762, 0.740, 0.167, 1.000, 0.882, 0.000, 0.400, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -92,17 +91,18 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Input defaults | API Design | 40% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 40% | Every optional input can be left out without breaking the component. | Add defensive access for the 3 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -122,7 +122,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Badge](spark-ui-components-badge.md) | 74.5 |
+| [Badge](spark-ui-components-badge.md) | 75.2 |
 
 ## How it compares
 
@@ -133,12 +133,12 @@ quadrantChart
     y-axis Low quality --> High quality
     BadgeItem: [0.93, 0.50] radius: 8, color: #1a7f37
     Avatar.OnlineBadge: [0.82, 0.60]
-    Badge +1 tied: [0.23, 0.38]
+    Badge +1 tied: [0.23, 0.39]
     InputAddon: [0.22, 0.49]
     AlertDialog.Overlay +15 tied: [0.21, 0.44]
-    SegmentedGauge.Segment: [0.16, 0.66]
-    WaFormatBytes: [0.15, 0.32]
-    Spinner: [0.11, 0.31]
+    SegmentedGauge.Segment: [0.16, 0.65]
+    WaFormatBytes: [0.14, 0.31]
+    Spinner: [0.12, 0.32]
     ScrollAreaCorner: [0.08, 0.10]
 ```
 
@@ -178,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/badge/BadgeItem.tsx`
-- Read on 2026-12-02
-- Fingerprint `fc632fe5dbff`
+- Read on 2026-12-04
+- Fingerprint `4aa148c6b211`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

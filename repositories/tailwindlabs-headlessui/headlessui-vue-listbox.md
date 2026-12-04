@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/drawer/Drawer.tsx:Drawer
   - leboncoin/spark-web#packages/components/src/dialog/Dialog.tsx:Dialog
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 538ccbf1af0e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ad20a1e163bd
 ---
 
 # Listbox
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 80% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -111,7 +111,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,8 +150,8 @@ quadrantChart
     Combobox: [0.82, 0.23]
     RadioGroup: [0.51, 0.64]
     Dialog · headlessui/vue: [0.21, 0.20]
-    Drawer: [0.13, 0.56]
-    Dialog · spark-ui/components: [0.11, 0.41]
+    Drawer: [0.13, 0.62]
+    Dialog · spark-ui/components: [0.11, 0.47]
     TabGroup: [0.09, 0.63]
     PopoverPanel: [0.08, 0.54]
     DialogBackdrop: [0.08, 0.90]
@@ -169,7 +168,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.03 | 1 | [Combobox](headlessui-vue-combobox.md) |
 | 0.19 | 1 | [RadioGroup](headlessui-vue-radiogroup.md) |
 | 0.34 | 1 | [Dialog · @headlessui/vue](headlessui-vue-dialog.md) |
-| 0.39 | 1 | [Drawer](../leboncoin-spark-web/spark-ui-components-drawer.md) |
+| 0.38 | 1 | [Drawer](../leboncoin-spark-web/spark-ui-components-drawer.md) |
 | 0.39 | 1 | [Dialog · @spark-ui/components](../leboncoin-spark-web/spark-ui-components-dialog.md) |
 | 0.40 | 1 | [TabGroup](headlessui-vue-tabgroup.md) |
 | 0.41 | 1 | [PopoverPanel](headlessui-vue-popoverpanel.md) |
@@ -183,23 +182,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [DialogPanel](headlessui-vue-dialogpanel.md) |
 | 0.42 | 1 | [Popover](headlessui-vue-popover.md) |
 | 0.42 | 1 | [Switch](headlessui-vue-switch.md) |
-| 0.43 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
+| 0.42 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
 | 0.44 | 1 | [ToggleGroup](../leboncoin-spark-web/spark-ui-components-togglegroup.md) |
 | 0.44 | 1 | [PopoverGroup](headlessui-vue-popovergroup.md) |
 | 0.44 | 1 | [Nudger](../leboncoin-spark-android/spark-nudger.md) |
 | 0.44 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
 | 0.44 | 1 | [Disclosure · @headlessui/react](headlessui-react-disclosure.md) |
 | 0.44 | 1 | [ConfigProvider](../ant-design-ant-design/antd-configprovider.md) |
+| 0.44 | 1 | [Input](../leboncoin-spark-android/spark-input.md) |
+| 0.44 | 1 | [Root](../leboncoin-spark-web/spark-ui-components-root.md) |
 | 0.45 | 1 | [DisclosureButton](headlessui-vue-disclosurebutton.md) |
-| 0.45 | 1 | [Root](../leboncoin-spark-web/spark-ui-components-root.md) |
-| 0.45 | 1 | [Input](../leboncoin-spark-android/spark-input.md) |
-| 0.45 | 1 | [NzSubmenuInlineChild](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenuinlinechild.md) |
 | 0.45 | 1 | [Hidden](headlessui-vue-hidden.md) |
 | 0.45 | 1 | [NzOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoption.md) |
+| 0.45 | 1 | [NzSubmenuInlineChild](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenuinlinechild.md) |
 | 0.45 | 5 | [IconToggleButtonContrast](../leboncoin-spark-android/spark-icontogglebuttoncontrast.md), [IconToggleButtonFilled](../leboncoin-spark-android/spark-icontogglebuttonfilled.md), [IconToggleButtonGhost](../leboncoin-spark-android/spark-icontogglebuttonghost.md), [IconToggleButtonOutlined](../leboncoin-spark-android/spark-icontogglebuttonoutlined.md), [IconToggleButtonTinted](../leboncoin-spark-android/spark-icontogglebuttontinted.md) |
 | 0.45 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.45 | 1 | [Dialog · @headlessui/react](headlessui-react-dialog.md) |
-| 0.45 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
+| 0.45 | 1 | [Tree](../ant-design-ant-design/antd-tree.md) |
 | 0.45 | 1 | [LinkBox](../leboncoin-spark-web/spark-ui-components-linkbox.md) |
 
 > [!NOTE]
@@ -209,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/listbox/listbox.ts`
-- Read on 2026-12-02
-- Fingerprint `538ccbf1af0e`
+- Read on 2026-12-04
+- Fingerprint `ad20a1e163bd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

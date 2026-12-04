@@ -48,9 +48,9 @@ similar:
   - angular/components#fesm2022/stepper.mjs:CdkStep
   - ant-design/ant-design#components/modal/useModal/HookModal.tsx:HookModal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b53b7da2b4c7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 813f772f66f3
 ---
 
 # NzSplitter
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -118,12 +118,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 16% | Raw bundle is 82522 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -152,12 +146,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzSplitter: [0.93, 0.50] radius: 8, color: #1a7f37
     NzResizeHandle: [0.82, 0.51]
-    NzGraph: [0.61, 0.33]
+    NzGraph: [0.62, 0.33]
     Picker: [0.37, 0.36]
     CdkStep: [0.30, 0.10]
-    HookModal: [0.15, 0.25]
-    NzAutocomplete: [0.13, 0.53]
-    PasswordToggleField: [0.12, 0.40]
+    HookModal: [0.14, 0.25]
+    NzAutocomplete: [0.14, 0.53]
+    PasswordToggleField: [0.11, 0.40]
     NzColorBlock: [0.08, 0.57]
 ```
 
@@ -178,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [PasswordToggleField](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefield.md) |
 | 0.39 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.39 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
-| 0.40 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
+| 0.39 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
 | 0.40 | 1 | [NzCountdown](ng-zorro-antd-nzcountdown.md) |
 | 0.40 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.40 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
@@ -196,9 +190,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
 | 0.41 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
 | 0.41 | 1 | [Transition](../tailwindlabs-headlessui/headlessui-react-transition.md) |
-| 0.41 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.41 | 1 | [ProgressTracker](../leboncoin-spark-web/spark-ui-components-progresstracker.md) |
 | 0.41 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
+| 0.41 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.41 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
 | 0.41 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
 | 0.41 | 1 | [FormField](../radix-ui-primitives/radix-ui-react-form-formfield.md) |
@@ -213,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/splitter/splitter.component.ts`
-- Read on 2026-12-02
-- Fingerprint `b53b7da2b4c7`
+- Read on 2026-12-04
+- Fingerprint `813f772f66f3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

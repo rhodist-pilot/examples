@@ -45,9 +45,9 @@ similar:
   - sveltejs/kit#tests/src/tests/slider/slider-in-accordion-test.svelte:SliderInAccordionTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/date-field-demo.svelte:DateFieldDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b28ce474e825
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 97ef0ab3b18b
 ---
 
 # DateRangePickerDemo
@@ -202,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/date-range-picker-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `b28ce474e825`
+- Read on 2026-12-04
+- Fingerprint `97ef0ab3b18b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

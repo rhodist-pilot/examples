@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-sub-trigger.svelte:MenuSubTrigger
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/command/components/command-link-item.svelte:CommandLinkItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d40af517bd24
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 136044fa67bb
 ---
 
 # AspectRatio
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -101,12 +101,6 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 40% | Every optional input can be left out without breaking the component. | Add defensive access for the 3 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -136,7 +130,7 @@ quadrantChart
     ContextMenuTrigger: [0.28, 0.50]
     MenuSubTrigger: [0.24, 0.59]
     CommandLinkItem: [0.13, 0.90]
-    ScrollAreaViewport: [0.11, 0.49]
+    ScrollAreaViewport: [0.11, 0.46]
     AccordionHeader +2 tied: [0.08, 0.50]
     Steps: [0.08, 0.10]
 ```
@@ -152,7 +146,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.02 | 1 | [CommandGroupItems](bits-ui-commandgroupitems.md) |
 | 0.09 | 1 | [CommandItem](bits-ui-commanditem.md) |
 | 0.13 | 1 | [ContextMenuTrigger](bits-ui-contextmenutrigger.md) |
-| 0.14 | 1 | [MenuSubTrigger](bits-ui-menusubtrigger.md) |
+| 0.13 | 1 | [MenuSubTrigger](bits-ui-menusubtrigger.md) |
 | 0.16 | 1 | [CommandLinkItem](bits-ui-commandlinkitem.md) |
 | 0.16 | 1 | [ScrollAreaViewport](bits-ui-scrollareaviewport.md) |
 | 0.16 | 3 | [AccordionHeader](bits-ui-accordionheader.md), [CommandLoading](bits-ui-commandloading.md), [DialogTitle](bits-ui-dialogtitle.md) |
@@ -170,7 +164,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/aspect-ratio/components/aspect-ratio.svelte`
-- Read on 2026-12-02
-- Fingerprint `d40af517bd24`
+- Read on 2026-12-04
+- Fingerprint `136044fa67bb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

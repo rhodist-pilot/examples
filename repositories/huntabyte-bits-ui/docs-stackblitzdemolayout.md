@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/carousel/CarouselViewport.tsx:Carousel.Viewport
   - huntabyte/bits-ui#docs/src/lib/components/homepage/card-toggle.svelte:CardToggle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9cbd3ead64e1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 91ae1891867c
 ---
 
 # StackblitzDemoLayout
@@ -131,12 +131,12 @@ quadrantChart
     y-axis Low quality --> High quality
     StackblitzDemoLayout: [0.93, 0.50] radius: 8, color: #1a7f37
     CommandWrapper: [0.82, 0.65]
-    Skeleton.Node: [0.78, 0.83]
+    Skeleton.Node: [0.79, 0.82]
     AnimatedButtons +1 tied: [0.67, 0.70]
-    CardToggle: [0.43, 0.45]
-    Providers: [0.26, 0.37]
-    Logo: [0.18, 0.73]
-    NavigationBarItemLayout: [0.17, 0.61]
+    CardToggle: [0.44, 0.45]
+    Providers: [0.27, 0.38]
+    Logo: [0.18, 0.72]
+    NavigationBarItemLayout: [0.16, 0.57]
     Carousel.Controls: [0.08, 0.90]
 ```
 
@@ -164,17 +164,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [RootLayout](../tailwindlabs-headlessui/playground-react-rootlayout.md) |
 | 0.27 | 1 | [ScrollingList.Controls](../leboncoin-spark-web/spark-ui-components-scrollinglist-controls.md) |
 | 0.27 | 1 | [Steps](docs-steps.md) |
-| 0.27 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
 | 0.27 | 1 | [CommandGroupItems](bits-ui-commandgroupitems.md) |
+| 0.27 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
 | 0.27 | 1 | [HoistFormFields](../tailwindlabs-headlessui/headlessui-react-hoistformfields.md) |
 | 0.27 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
 | 0.27 | 1 | [AspectRatio](bits-ui-aspectratio.md) |
-| 0.28 | 1 | [AlertDescription](docs-alertdescription.md) |
+| 0.27 | 1 | [AlertDescription](docs-alertdescription.md) |
+| 0.28 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
 | 0.28 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
 | 0.28 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
-| 0.28 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
-| 0.28 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
 | 0.28 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
+| 0.28 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
 | 0.28 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.28 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
 | 0.28 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
@@ -190,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/stackblitz-demo-layout.svelte`
-- Read on 2026-12-02
-- Fingerprint `9cbd3ead64e1`
+- Read on 2026-12-04
+- Fingerprint `91ae1891867c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

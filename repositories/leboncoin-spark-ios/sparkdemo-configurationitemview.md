@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 86.59
+score: 86.09
 dimensions:
   accessibility: null
   api-design: 0.7333
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.92
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 7
 failing:
   - component-description
@@ -37,14 +37,14 @@ similar:
   - ant-design/ant-design#components/layout/layout.tsx:Layout.Content
   - ant-design/ant-design#components/layout/layout.tsx:Layout.Footer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 393cac8110e5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 70575f38418c
 ---
 
 # ConfigurationItemView
 
-[← all components](../../README.md) · 86.6 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 86.1 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -53,8 +53,8 @@ fingerprint: 393cac8110e5
 ```mermaid
 radar-beta
   title ConfigurationItemView
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["ConfigurationItemView"]{1.000, 0.733, 0.438, 0.920, 1.000, 1.000, 1.000, 1.000, 0.375, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["ConfigurationItemView"]{1.000, 0.733, 0.438, 0.920, 1.000, 1.000, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -62,23 +62,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 4 | 73% |
 | Documentation | 0.10 | 70% | 4 of 7 | 44%, below threshold |
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -91,13 +89,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 33% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 1 of 3 found. |
 | Input defaults | API Design | 67% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,12 +112,12 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [PickerConfigurationItemView](sparkdemo-pickerconfigurationitemview.md) | 69.3 |
-| [OptionalPickerConfigurationItemView](sparkdemo-optionalpickerconfigurationitemview.md) | 72.3 |
-| [SliderConfigurationItemView](sparkdemo-sliderconfigurationitemview.md) | 73.7 |
-| [StepperConfigurationItemView](sparkdemo-stepperconfigurationitemview.md) | 76.1 |
-| [ToggleConfigurationItemView](sparkdemo-toggleconfigurationitemview.md) | 78.8 |
-| [TextFieldConfigurationItemView](sparkdemo-textfieldconfigurationitemview.md) | 79.3 |
+| [PickerConfigurationItemView](sparkdemo-pickerconfigurationitemview.md) | 68.4 |
+| [OptionalPickerConfigurationItemView](sparkdemo-optionalpickerconfigurationitemview.md) | 71.4 |
+| [SliderConfigurationItemView](sparkdemo-sliderconfigurationitemview.md) | 72.9 |
+| [StepperConfigurationItemView](sparkdemo-stepperconfigurationitemview.md) | 75.3 |
+| [ToggleConfigurationItemView](sparkdemo-toggleconfigurationitemview.md) | 78.1 |
+| [TextFieldConfigurationItemView](sparkdemo-textfieldconfigurationitemview.md) | 78.6 |
 
 ## Measures the same as
 
@@ -144,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ConfigurationItemView +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkDivider: [0.82, 0.38]
-    DividerView: [0.46, 0.34]
-    Layout.Content +2 tied: [0.20, 0.35]
-    SparkProgressBar: [0.16, 0.58]
-    RatingDisplayView: [0.15, 0.62]
-    Snackbar: [0.13, 0.10]
-    CommonGroup: [0.12, 0.38]
-    WaRelativeTime: [0.08, 0.15]
+    SparkDivider: [0.82, 0.37]
+    DividerView: [0.46, 0.33]
+    Layout.Content +2 tied: [0.20, 0.34]
+    SparkProgressBar: [0.17, 0.61]
+    RatingDisplayView: [0.16, 0.66]
+    Snackbar: [0.13, 0.39]
+    CommonGroup: [0.12, 0.35]
+    WaRelativeTime: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -164,7 +155,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.00 | 1 | [ItemConfigurationView](sparkdemo-itemconfigurationview.md) |
 | 0.11 | 1 | [SparkDivider](sparkcomponentdivider-sparkdivider.md) |
-| 0.18 | 1 | [DividerView](sparkcomponentdivider-dividerview.md) |
+| 0.17 | 1 | [DividerView](sparkcomponentdivider-dividerview.md) |
 | 0.23 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
 | 0.23 | 1 | [SparkProgressBar](sparkcomponentprogressbar-sparkprogressbar.md) |
 | 0.23 | 1 | [RatingDisplayView](sparkcomponentrating-ratingdisplayview.md) |
@@ -178,15 +169,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [ToggleGroupItem](../radix-ui-primitives/radix-ui-react-toggle-group-togglegroupitem.md) |
 | 0.26 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
 | 0.26 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
-| 0.27 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
-| 0.27 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-react-popovergroup.md) |
+| 0.26 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
 | 0.27 | 4 | [AlertDialogPortal](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogportal.md), [ContextMenuPortal](../radix-ui-primitives/radix-ui-react-context-menu-contextmenuportal.md), [DropdownMenuPortal](../radix-ui-primitives/radix-ui-react-dropdown-menu-dropdownmenuportal.md), [MenubarPortal](../radix-ui-primitives/radix-ui-react-menubar-menubarportal.md) |
-| 0.27 | 2 | [PageLoader](../tailwindlabs-headlessui/playground-react-pageloader.md), [TableHeaderSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableheaderselectioncheckbox.md) |
+| 0.27 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-react-popovergroup.md) |
 | 0.27 | 1 | [SliderThumbProvider](../radix-ui-primitives/radix-ui-react-slider-sliderthumbprovider.md) |
+| 0.27 | 2 | [PageLoader](../tailwindlabs-headlessui/playground-react-pageloader.md), [TableHeaderSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableheaderselectioncheckbox.md) |
 | 0.27 | 1 | [MenubarMenu](../radix-ui-primitives/radix-ui-react-menubar-menubarmenu.md) |
 | 0.27 | 1 | [RovingFocusGroup](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroup.md) |
-| 0.27 | 4 | [CarouselImplementation](../leboncoin-spark-web/spark-carouselimplementation.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [ScrollingListImplementation](../leboncoin-spark-web/spark-scrollinglistimplementation.md) |
 | 0.27 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
+| 0.27 | 4 | [CarouselImplementation](../leboncoin-spark-web/spark-carouselimplementation.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [ScrollingListImplementation](../leboncoin-spark-web/spark-scrollinglistimplementation.md) |
 | 0.27 | 1 | [DialogPortal](../radix-ui-primitives/radix-ui-react-dialog-dialogportal.md) |
 | 0.27 | 3 | [TextareaGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-leadingicon.md), [TextareaGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-trailingicon.md), [Upload](../react-component-upload/rc-component-upload-upload.md) |
 | 0.27 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
@@ -198,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Main/ConfigurationItemView.swift`
-- Read on 2026-12-02
-- Fingerprint `393cac8110e5`
+- Read on 2026-12-04
+- Fingerprint `70575f38418c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

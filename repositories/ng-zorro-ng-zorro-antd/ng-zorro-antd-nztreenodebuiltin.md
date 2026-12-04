@@ -49,9 +49,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/select/option-item.component.ts:NzOptionItem
   - NG-ZORRO/ng-zorro-antd#components/upload/upload.component.ts:NzUpload
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "775900524701"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7bf54efd0578
 ---
 
 # NzTreeNodeBuiltin
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 48%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -119,12 +119,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 104267 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -164,10 +158,10 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTreeNodeBuiltin: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTree: [0.82, 0.57]
-    NzPagination: [0.23, 0.63]
+    NzPagination: [0.24, 0.63]
     NzColorPicker: [0.18, 0.66]
     NzOptionItem: [0.14, 0.54]
-    NzUpload: [0.14, 0.49]
+    NzUpload: [0.14, 0.56]
     NzSlider: [0.10, 0.50]
     NzFloatButton: [0.08, 0.73]
     NzTransfer: [0.08, 0.90]
@@ -190,17 +184,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.55 | 1 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) |
 | 0.55 | 1 | [NzTransfer](ng-zorro-antd-nztransfer.md) |
 | 0.56 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
-| 0.57 | 1 | [NzGraph](ng-zorro-antd-nzgraph.md) |
 | 0.57 | 1 | [NzTreeNodeCheckbox](ng-zorro-antd-nztreenodecheckbox.md) |
-| 0.57 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
+| 0.57 | 1 | [NzGraph](ng-zorro-antd-nzgraph.md) |
 | 0.57 | 1 | [NzCarousel](ng-zorro-antd-nzcarousel.md) |
+| 0.57 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.57 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.57 | 1 | [NzTag](ng-zorro-antd-nztag.md) |
 | 0.57 | 1 | [NzAnchor](ng-zorro-antd-nzanchor.md) |
 | 0.57 | 1 | [NzSplitter](ng-zorro-antd-nzsplitter.md) |
-| 0.57 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
-| 0.58 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
+| 0.58 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.58 | 1 | [NzTypography](ng-zorro-antd-nztypography.md) |
+| 0.58 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.58 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.58 | 1 | [NzInputOtp](ng-zorro-antd-nzinputotp.md) |
 | 0.58 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
@@ -219,13 +213,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.59 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.60 | 1 | [NzThSelection](ng-zorro-antd-nzthselection.md) |
 | 0.60 | 1 | [Form.ErrorList](../ant-design-ant-design/antd-form-errorlist.md) |
-| 0.60 | 1 | [NzOptionContainer](ng-zorro-antd-nzoptioncontainer.md) |
-| 0.60 | 1 | [NzTable](ng-zorro-antd-nztable.md) |
+| 0.60 | 1 | [NzModalFooter](ng-zorro-antd-nzmodalfooter.md) |
+| 0.60 | 1 | [Actions](../ant-design-x/ant-design-x-actions.md) |
 
 ## Where these numbers came from
 
 - Source: `components/tree/tree-node.component.ts`
-- Read on 2026-12-02
-- Fingerprint `775900524701`
+- Read on 2026-12-04
+- Fingerprint `7bf54efd0578`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

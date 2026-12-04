@@ -42,9 +42,9 @@ similar:
   - radix-ui/primitives#packages/react/accordion/src/accordion.tsx:AccordionTrigger
   - radix-ui/primitives#packages/react/menubar/src/menubar.tsx:MenubarContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 69055e79b474
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 44ceee816f7f
 ---
 
 # MenubarTrigger
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -109,12 +109,6 @@ radar-beta
 | `packages/react/menubar/src/menubar.tsx:382` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
 | `packages/react/menubar/src/menubar.tsx:639` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 4 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -145,7 +139,7 @@ quadrantChart
     y-axis Low quality --> High quality
     MenubarTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
     DropdownMenuTrigger: [0.82, 0.52]
-    MenuSubTrigger: [0.64, 0.10]
+    MenuSubTrigger: [0.63, 0.10]
     MenuSubContent: [0.33, 0.15]
     AccordionTrigger: [0.26, 0.52]
     MenubarContent: [0.17, 0.47]
@@ -183,9 +177,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 2 | [HoverCardContent](radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](radix-ui-react-menu-menuradiogroup.md) |
 | 0.31 | 1 | [Fieldset](../tailwindlabs-headlessui/headlessui-react-fieldset.md) |
 | 0.31 | 1 | [TabPanel](../tailwindlabs-headlessui/headlessui-react-tabpanel.md) |
+| 0.31 | 1 | [PopoverPanel](../tailwindlabs-headlessui/headlessui-react-popoverpanel.md) |
 | 0.31 | 1 | [MenuRadioItem](radix-ui-react-menu-menuradioitem.md) |
 | 0.31 | 1 | [MenuCheckboxItem](radix-ui-react-menu-menucheckboxitem.md) |
-| 0.31 | 1 | [PopoverPanel](../tailwindlabs-headlessui/headlessui-react-popoverpanel.md) |
 | 0.31 | 1 | [MenuItem · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-menuitem.md) |
 | 0.31 | 1 | [RovingFocusGroupItem](radix-ui-react-roving-focus-rovingfocusgroupitem.md) |
 | 0.31 | 13 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) and 7 more |
@@ -197,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/menubar/src/menubar.tsx`
-- Read on 2026-12-02
-- Fingerprint `69055e79b474`
+- Read on 2026-12-04
+- Fingerprint `44ceee816f7f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 0.2.0
-score: 63.35
+score: 65.76
 dimensions:
   accessibility: null
   api-design: 0.6
@@ -20,15 +20,14 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 12
+  versioning: 1
+findings: 11
 failing:
   - changelog
   - component-description
   - composed-content
   - edge-case-coverage
   - input-documentation
-  - semver-compliance
   - state-coverage
   - test-existence
   - tree-shakability
@@ -42,14 +41,14 @@ similar:
   - tusen-ai/naive-ui#src/form/src/FormItemGridItem.ts:FormItemGridItem
   - tusen-ai/naive-ui#src/form/src/FormItemRow.ts:FormItemRow
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8a3017a4ddf2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 30bcc06adc4b
 ---
 
 # TsConfigProvider
 
-[← all components](../../README.md) · 63.4 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 65.8 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -59,7 +58,7 @@ fingerprint: 8a3017a4ddf2
 radar-beta
   title TsConfigProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["TsConfigProvider"]{1.000, 0.600, 0.000, 0.000, 0.667, 1.000, 1.000, 1.000, 0.750, 0.333, 1.000}
+  curve c["TsConfigProvider"]{1.000, 0.600, 0.000, 0.000, 0.667, 1.000, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,11 +73,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -94,7 +93,6 @@ radar-beta
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: themeName. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: themeName. |
@@ -108,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -134,14 +131,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TsConfigProvider: [0.93, 0.50] radius: 8, color: #1a7f37
-    ImageIcon: [0.82, 0.20]
+    ImageIcon: [0.82, 0.10]
     FilterButton: [0.79, 0.44]
     FormItemCol +3 tied: [0.59, 0.70]
-    ToastPositioner: [0.46, 0.41]
-    ComboboxPortal +5 tied: [0.45, 0.73]
-    RadioButton: [0.21, 0.90]
-    ListyWithForwardRef: [0.15, 0.61]
-    AnchorAdapter: [0.08, 0.76]
+    ToastPositioner: [0.46, 0.30]
+    ComboboxPortal +5 tied: [0.44, 0.62]
+    RadioButton: [0.20, 0.78]
+    ListyWithForwardRef: [0.15, 0.50]
+    AnchorAdapter: [0.08, 0.75]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -174,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.10 | 5 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingicon.md) |
 | 0.10 | 1 | [LoadingButton](../ant-design-x/ant-design-x-loadingbutton.md) |
 | 0.11 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
-| 0.11 | 2 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](../leboncoin-spark-web/spark-ui-components-carousel-prevbutton.md) |
 | 0.11 | 1 | [DropdownOption](naive-ui-dropdownoption.md) |
+| 0.11 | 2 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](../leboncoin-spark-web/spark-ui-components-carousel-prevbutton.md) |
 | 0.11 | 1 | [NzOptionItemGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptionitemgroup.md) |
 | 0.11 | 1 | [MenuItem](../react-component-menu/rc-component-menu-menuitem.md) |
 | 0.11 | 1 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md) |
@@ -187,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `themes/tusimple/src/TsConfigProvider.tsx`
-- Read on 2026-12-02
-- Fingerprint `8a3017a4ddf2`
+- Read on 2026-12-04
+- Fingerprint `30bcc06adc4b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

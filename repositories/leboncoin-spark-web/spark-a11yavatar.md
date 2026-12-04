@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Kbd.tsx:A11yKbd
   - leboncoin/spark-web#e2e/a11y/pages/Breadcrumb.tsx:A11yBreadcrumb
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6771cc0869dc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9896439abc02
 ---
 
 # A11yAvatar
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,12 +100,6 @@ radar-beta
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 11 elements, nested 4 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -129,11 +123,11 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Avatar | `@spark-ui/components/avatar` | _not audited_ |
-| [Avatar.Action](spark-ui-components-avatar-action.md) | `@spark-ui/components/avatar` | 77.8 |
-| [Avatar.Image](spark-ui-components-avatar-image.md) | `@spark-ui/components/avatar` | 80.2 |
-| [Avatar.OnlineBadge](spark-ui-components-avatar-onlinebadge.md) | `@spark-ui/components/avatar` | 80.8 |
-| [Avatar.Placeholder](spark-ui-components-avatar-placeholder.md) | `@spark-ui/components/avatar` | 76.3 |
-| [Avatar.User](spark-ui-components-avatar-user.md) | `@spark-ui/components/avatar` | 81.6 |
+| [Avatar.Action](spark-ui-components-avatar-action.md) | `@spark-ui/components/avatar` | 78.5 |
+| [Avatar.Image](spark-ui-components-avatar-image.md) | `@spark-ui/components/avatar` | 80.9 |
+| [Avatar.OnlineBadge](spark-ui-components-avatar-onlinebadge.md) | `@spark-ui/components/avatar` | 81.5 |
+| [Avatar.Placeholder](spark-ui-components-avatar-placeholder.md) | `@spark-ui/components/avatar` | 77.0 |
+| [Avatar.User](spark-ui-components-avatar-user.md) | `@spark-ui/components/avatar` | 82.2 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -150,7 +144,7 @@ quadrantChart
     A11yDivider: [0.75, 0.34]
     A11yKbd: [0.24, 0.34]
     A11yBreadcrumb: [0.17, 0.70]
-    A11ySwitch: [0.16, 0.70]
+    A11ySwitch: [0.17, 0.70]
     A11yRatingDisplay: [0.14, 0.90]
     A11yIcon: [0.08, 0.55]
 ```
@@ -198,8 +192,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md) |
 | 0.25 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-popover-page-page.md) |
 | 0.25 | 1 | [PortalDemo](../huntabyte-bits-ui/docs-portaldemo.md) |
-| 0.25 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-checkbox-page-page.md) |
 | 0.25 | 1 | [A11yTextarea](spark-a11ytextarea.md) |
+| 0.25 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-checkbox-page-page.md) |
 | 0.25 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-tooltip-page-page.md) |
 
 > [!NOTE]
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Avatar.tsx`
-- Read on 2026-12-02
-- Fingerprint `6771cc0869dc`
+- Read on 2026-12-04
+- Fingerprint `9896439abc02`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 67.59
+version: 5.1.0
+score: 65.51
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.5
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0
@@ -40,14 +40,14 @@ similar:
   - svecosystem/mode-watcher#dist/components/mode-watcher-full.svelte:ModeWatcherFull
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/tracker/ProgressTracker.kt:StepLabel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7fe3005d9262
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e6860e592837
 ---
 
 # Component
 
-[← all components](../../README.md) · 67.6 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 65.5 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: 7fe3005d9262
 radar-beta
   title Component
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Component"]{1.000, 0.750, 0.500, 0.000, 0.333, 0.801, 1.000, 1.000, 0.500, 1.000}
+  curve c["Component"]{1.000, 0.750, 0.500, 0.000, 0.000, 0.801, 1.000, 1.000, 0.500, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 4 of 7 | 50%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 80% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 2 · 1 could not be checked | 50% |
@@ -105,7 +105,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,11 +127,11 @@ quadrantChart
     ComponentConfiguratorItem: [0.82, 0.56]
     ThemePicker: [0.78, 0.50]
     ExampleItem: [0.73, 0.39]
-    ModeWatcherFull: [0.55, 0.45]
-    StepLabel: [0.48, 0.75]
-    FontScaleItem: [0.21, 0.55]
-    SwitchCardPreviewContent: [0.10, 0.88]
-    BadgeIntentPreview: [0.08, 0.90]
+    ModeWatcherFull: [0.56, 0.52]
+    StepLabel: [0.50, 0.74]
+    FontScaleItem: [0.24, 0.55]
+    SwitchCardPreviewContent: [0.11, 0.90]
+    BadgeIntentPreview: [0.08, 0.89]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,19 +153,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [DefaultRenderEmpty](../ant-design-ant-design/antd-defaultrenderempty.md) |
 | 0.20 | 1 | [DraggableCore](../react-grid-layout-react-draggable/react-draggable-draggablecore.md) |
 | 0.20 | 1 | [ColorSample](spark-catalog-colorsample.md) |
-| 0.21 | 9 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 3 more |
+| 0.20 | 9 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 3 more |
 | 0.21 | 2 | [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md), [Src](../sveltejs-language-tools/svelte-check-src.md) |
 | 0.21 | 1 | [ScrollLock](../huntabyte-bits-ui/bits-ui-scrolllock.md) |
 | 0.22 | 1 | [ComponentsListScreen](spark-catalog-spark-catalog-configurator-componentsscreen-b250e923-componentslistscreen.md) |
 | 0.22 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
-| 0.22 | 1 | [ImageIconState](spark-imageiconstate.md) |
 | 0.22 | 4 | [MockList](../react-component-virtual-list/rc-component-virtual-list-mocklist.md), [NumberFieldDecrement](../mui-base-ui/base-ui-react-numberfielddecrement.md), [NumberFieldIncrement](../mui-base-ui/base-ui-react-numberfieldincrement.md), [OperationNode](../react-component-tabs/rc-component-tabs-operationnode.md) |
+| 0.22 | 1 | [ImageIconState](spark-imageiconstate.md) |
 | 0.22 | 1 | [SpinnerPreview](spark-spinnerpreview.md) |
-| 0.23 | 1 | [QRcodeStatus](../ant-design-ant-design/antd-qrcodestatus.md) |
-| 0.23 | 1 | [ChipDashed](spark-chipdashed.md) |
+| 0.22 | 1 | [QRcodeStatus](../ant-design-ant-design/antd-qrcodestatus.md) |
 | 0.23 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
 | 0.23 | 1 | [IconsScreen](spark-catalog-iconsscreen.md) |
 | 0.23 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
+| 0.23 | 1 | [RenderSorter](../tusen-ai-naive-ui/naive-ui-rendersorter.md) |
 
 > [!NOTE]
 >
@@ -175,7 +174,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/component/Component.kt`
-- Read on 2026-12-02
-- Fingerprint `7fe3005d9262`
+- Read on 2026-12-04
+- Fingerprint `e6860e592837`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

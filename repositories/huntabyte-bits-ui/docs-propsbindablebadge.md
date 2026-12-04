@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-scrollbar-y.svelte:ScrollAreaScrollbarY
   - storybookjs/storybook#svelte/HOC.svelte:HOC
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c0519d189270
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8bdc50790941
 ---
 
 # PropsBindableBadge
@@ -161,7 +161,7 @@ quadrantChart
     PropsBindableBadge +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     PopoverContent: [0.82, 0.54]
     ScrollAreaScrollbarX +1 tied: [0.45, 0.71]
-    HOC: [0.44, 0.53]
+    HOC: [0.45, 0.53]
     ScrollAreaScrollbarAuto +2 tied: [0.44, 0.71]
     CheckboxInput +5 tied: [0.44, 0.70]
     MenubarMenu: [0.42, 0.64]
@@ -207,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/api-ref/props/props-bindable-badge.svelte`
-- Read on 2026-12-02
-- Fingerprint `c0519d189270`
+- Read on 2026-12-04
+- Fingerprint `8bdc50790941`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

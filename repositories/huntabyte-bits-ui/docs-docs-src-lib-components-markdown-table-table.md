@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/circular-meter/CircularMeterContent.tsx:CircularMeter.Content
   - NG-ZORRO/ng-zorro-antd#components/list/list-item-meta-cell.ts:NzListItemMetaDescription
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1ea5b341b71a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 96d7de731134
 ---
 
 # Table
@@ -143,10 +143,10 @@ quadrantChart
     Table · docs +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     AlertDescription: [0.82, 0.50]
     Steps: [0.61, 0.50]
-    CircularMeter.Content: [0.36, 0.77]
-    NzListItemMetaDescription: [0.30, 0.83]
-    NzDropdownMenu: [0.26, 0.83]
-    InputGroupLabel: [0.18, 0.59]
+    CircularMeter.Content: [0.36, 0.78]
+    NzListItemMetaDescription: [0.31, 0.82]
+    NzDropdownMenu: [0.26, 0.82]
+    InputGroupLabel: [0.18, 0.63]
     InputOTP.Group: [0.12, 0.90]
     InputOTP.Separator: [0.08, 0.88]
 ```
@@ -170,14 +170,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 | 0.18 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
 | 0.19 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
+| 0.19 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.19 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
 | 0.19 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
-| 0.19 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.20 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.20 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
 | 0.20 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
-| 0.20 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.20 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
+| 0.20 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.20 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
 | 0.21 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.21 | 1 | [CommandGroupItems](bits-ui-commandgroupitems.md) |
@@ -203,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/markdown/table.svelte`
-- Read on 2026-12-02
-- Fingerprint `1ea5b341b71a`
+- Read on 2026-12-04
+- Fingerprint `96d7de731134`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-tether.svelte:TooltipDemoTether
   - huntabyte/bits-ui#docs/src/lib/components/demos/collapsible-hidden-until-found-demo.svelte:CollapsibleHiddenUntilFoundDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1689b7db3aa1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b9274e18be88
 ---
 
 # AccordionDemoCheckoutSteps
@@ -180,7 +180,7 @@ Accordion.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Accordion.Content | `bits-ui` | _not audited_ |
-| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 79.5 |
+| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 80.2 |
 | Accordion.Root | `bits-ui` | _not audited_ |
 | Button.Root | `bits-ui` | _not audited_ |
 
@@ -235,15 +235,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [ContextMenuIntegrationTest](../sveltejs-kit/tests-contextmenuintegrationtest.md) |
 | 0.27 | 1 | [ToolbarDemo](docs-toolbardemo.md) |
 | 0.27 | 1 | [CardToggle](docs-cardtoggle.md) |
-| 0.28 | 1 | [ScrollAreaDemo](docs-scrollareademo.md) |
+| 0.27 | 1 | [ScrollAreaDemo](docs-scrollareademo.md) |
 | 0.28 | 1 | [BitsConfigTest](../sveltejs-kit/tests-bitsconfigtest.md) |
 | 0.28 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-page-page.md) |
 | 0.28 | 1 | [Toc](docs-toc.md) |
 | 0.28 | 1 | [ContextMenuDemoNested](docs-contextmenudemonested.md) |
 | 0.28 | 1 | [A11yAccordion](../leboncoin-spark-web/spark-a11yaccordion.md) |
 | 0.29 | 1 | [DialogDemoCustom](docs-dialogdemocustom.md) |
-| 0.29 | 1 | [MobileNav](docs-mobilenav.md) |
 | 0.29 | 1 | [PropsTable](docs-propstable.md) |
+| 0.29 | 1 | [MobileNav](docs-mobilenav.md) |
 | 0.29 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
 | 0.29 | 1 | [ScrollAreaDemoCustom](docs-scrollareademocustom.md) |
 | 0.29 | 1 | [MenubarMenuTest](../sveltejs-kit/tests-menubarmenutest.md) |
@@ -256,7 +256,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/accordion-demo-checkout-steps.svelte`
-- Read on 2026-12-02
-- Fingerprint `1689b7db3aa1`
+- Read on 2026-12-04
+- Fingerprint `b9274e18be88`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

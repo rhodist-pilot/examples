@@ -42,9 +42,9 @@ similar:
   - react-component/tabs#es/TabNavList/AddButton.js:AddButton
   - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerAccessibilityUIControl.swift:ProgressTrackerAccessibilityUIControl
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9bbba23fceeb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4943a5449642
 ---
 
 # Button
@@ -131,10 +131,10 @@ quadrantChart
     Button · docs: [0.93, 0.50] radius: 8, color: #1a7f37
     CopyCodeButton: [0.82, 0.41]
     Button · playground-react: [0.67, 0.10]
-    Button · playground-vue: [0.59, 0.48]
+    Button · playground-vue: [0.60, 0.48]
     AddButton: [0.49, 0.39]
     ProgressTrackerAccessibilityUIControl: [0.48, 0.85]
-    MobileLink: [0.09, 0.41]
+    MobileLink: [0.08, 0.41]
     A: [0.08, 0.44]
     DialogClose · radix-ui/react-dialog +1 tied: [0.08, 0.72]
 ```
@@ -160,19 +160,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [MenuTrigger](bits-ui-menutrigger.md) |
 | 0.25 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
 | 0.25 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
-| 0.26 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
-| 0.26 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
+| 0.25 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.26 | 2 | [AlertDialogAction](bits-ui-alertdialogaction.md), [PopoverClose · bits-ui](bits-ui-popoverclose.md) |
 | 0.26 | 7 | [AlertDialogCancel](bits-ui-alertdialogcancel.md), [CalendarNextButton](bits-ui-calendarnextbutton.md), [CalendarPrevButton](bits-ui-calendarprevbutton.md), [CollapsibleTrigger](bits-ui-collapsibletrigger.md), [ComboboxTrigger](bits-ui-comboboxtrigger.md), [DialogClose · bits-ui](bits-ui-dialogclose.md) and 1 more |
 | 0.26 | 1 | [RadioGroupItem](bits-ui-radiogroupitem.md) |
 | 0.26 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
 | 0.26 | 4 | [AccordionTrigger](bits-ui-accordiontrigger.md), [PaginationNextButton](bits-ui-paginationnextbutton.md), [PaginationPrevButton](bits-ui-paginationprevbutton.md), [ToolbarButton](bits-ui-toolbarbutton.md) |
-| 0.26 | 1 | [SparkUICard](../leboncoin-spark-ios/spark-sparkuicard.md) |
-| 0.26 | 3 | [TabsTrigger](bits-ui-tabstrigger.md), [ToggleGroupItem](bits-ui-togglegroupitem.md), [ToolbarGroupItem](bits-ui-toolbargroupitem.md) |
 | 0.26 | 1 | [Toggle](../radix-ui-primitives/radix-ui-react-toggle-toggle.md) |
+| 0.26 | 3 | [TabsTrigger](bits-ui-tabstrigger.md), [ToggleGroupItem](bits-ui-togglegroupitem.md), [ToolbarGroupItem](bits-ui-toolbargroupitem.md) |
 | 0.26 | 1 | [PopoverTrigger](bits-ui-popovertrigger.md) |
 | 0.26 | 1 | [PaginationPage](bits-ui-paginationpage.md) |
 | 0.26 | 1 | [Combobox.ClearButton](../leboncoin-spark-web/spark-ui-components-combobox-clearbutton.md) |
+| 0.26 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
+| 0.27 | 1 | [ScrollArea](docs-scrollarea.md) |
 
 > [!NOTE]
 >
@@ -181,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/ui/button/button.svelte`
-- Read on 2026-12-02
-- Fingerprint `9bbba23fceeb`
+- Read on 2026-12-04
+- Fingerprint `4943a5449642`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

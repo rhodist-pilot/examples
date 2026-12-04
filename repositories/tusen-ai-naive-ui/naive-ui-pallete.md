@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 60.39
+score: 62.86
 dimensions:
   accessibility: null
   api-design: 0.7778
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 13
+  versioning: 1
+findings: 12
 failing:
   - changelog
   - component-description
@@ -30,7 +30,6 @@ failing:
   - few-runtime-dependencies
   - input-documentation
   - required-input-defaults
-  - semver-compliance
   - ssr-compatibility
   - test-existence
   - typed-inputs
@@ -43,14 +42,14 @@ similar:
   - tusen-ai/naive-ui#src/dropdown/src/DropdownDivider.tsx:DropdownDivider
   - tusen-ai/naive-ui#src/cascader/src/CascaderSubmenu.tsx:CascaderSubmenu
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 59cea939f8c0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f17c2f20c000
 ---
 
 # Pallete
 
-[← all components](../../README.md) · 60.4 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 62.9 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -60,7 +59,7 @@ fingerprint: 59cea939f8c0
 radar-beta
   title Pallete
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Pallete"]{1.000, 0.778, 0.143, 0.000, 0.500, 1.000, 1.000, 0.667, 0.375, 0.333, 1.000}
+  curve c["Pallete"]{1.000, 0.778, 0.143, 0.000, 0.500, 1.000, 1.000, 0.667, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,11 +74,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -97,7 +96,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: clsPrefix, rgba, displayedHue, displayedSv, onUpdateSV, onComplete. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'displayedSv', 'onUpdateSV', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -110,9 +108,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,12 +136,12 @@ quadrantChart
     Pallete: [0.93, 0.50] radius: 8, color: #1a7f37
     AlphaSlider: [0.82, 0.52]
     HueSlider: [0.73, 0.52]
-    Col: [0.17, 0.73]
+    Col: [0.17, 0.72]
     DropdownDivider: [0.16, 0.90]
-    CascaderSubmenu: [0.15, 0.47]
+    CascaderSubmenu: [0.15, 0.46]
     ColorPickerSwatches: [0.13, 0.19]
-    DropdownRenderOption: [0.09, 0.28]
-    ToggleBar: [0.08, 0.79]
+    DropdownRenderOption: [0.10, 0.28]
+    ToggleBar: [0.08, 0.78]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -171,10 +167,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [Timeline](naive-ui-timeline.md) |
 | 0.24 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.24 | 1 | [InputGroupLabel](naive-ui-inputgrouplabel.md) |
-| 0.25 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
+| 0.24 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.25 | 1 | [CollapseItem](naive-ui-collapseitem.md) |
-| 0.25 | 1 | [NIconWrapper](naive-ui-niconwrapper.md) |
 | 0.25 | 1 | [NotificationContainer](naive-ui-notificationcontainer.md) |
+| 0.25 | 1 | [NIconWrapper](naive-ui-niconwrapper.md) |
 | 0.25 | 1 | [Result](naive-ui-result.md) |
 | 0.25 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 | 0.25 | 1 | [Message](naive-ui-message.md) |
@@ -183,13 +179,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.25 | 1 | [Empty](naive-ui-src-empty-src-empty-empty.md) |
 | 0.25 | 1 | [TransferHeader](naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
-| 0.26 | 1 | [ToggleButton](naive-ui-togglebutton.md) |
-| 0.26 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
+| 0.25 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
+| 0.25 | 1 | [ToggleButton](naive-ui-togglebutton.md) |
 | 0.26 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
 | 0.26 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.26 | 4 | [A](naive-ui-a.md), [InputGroup](naive-ui-inputgroup.md), [LayoutHeader](naive-ui-layoutheader.md), [UploadDragger](naive-ui-uploaddragger.md) |
-| 0.26 | 1 | [MessageProvider](naive-ui-messageprovider.md) |
 | 0.26 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
+| 0.26 | 1 | [MessageProvider](naive-ui-messageprovider.md) |
 | 0.26 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.26 | 1 | [MainTable](naive-ui-maintable.md) |
 
@@ -200,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/color-picker/src/Pallete.tsx`
-- Read on 2026-12-02
-- Fingerprint `59cea939f8c0`
+- Read on 2026-12-04
+- Fingerprint `f17c2f20c000`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -34,14 +34,14 @@ failing:
   - visual-regression-baseline
 similar:
   - radix-ui/primitives#packages/react/label/src/label.tsx:Label
-  - leboncoin/spark-ios#Modules/Components/FormField/Sources/Core/View/UIKit/FormFieldUIView.swift:A11YLabel
   - mui/base-ui#combobox/utils/ComboboxInternalDismissButton.mjs:ComboboxInternalDismissButton
+  - leboncoin/spark-ios#Modules/Components/FormField/Sources/Core/View/UIKit/FormFieldUIView.swift:A11YLabel
   - mui/base-ui#utils/FocusGuard.mjs:FocusGuard
   - sveltejs/kit#tests/src/tests/utilities/bits-config/direction-probe.svelte:DirectionProbe
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 84ea23337712
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 869c2877aa55
 ---
 
 # VisuallyHidden
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -93,12 +93,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,13 +126,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     VisuallyHidden +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    A11YLabel: [0.82, 0.69]
-    ComboboxInternalDismissButton: [0.67, 0.44]
-    FocusGuard: [0.45, 0.44]
-    DirectionProbe: [0.32, 0.39]
-    NzSkeletonElementInput: [0.20, 0.50]
-    LogLine: [0.16, 0.27]
-    NzHighlight: [0.14, 0.10]
+    ComboboxInternalDismissButton: [0.82, 0.44]
+    A11YLabel: [0.68, 0.43]
+    FocusGuard: [0.54, 0.44]
+    DirectionProbe: [0.38, 0.39]
+    NzSkeletonElementInput: [0.23, 0.50]
+    LogLine: [0.17, 0.34]
+    NzHighlight: [0.15, 0.10]
     NzSkeletonElementAvatar +1 tied: [0.08, 0.50]
 ```
 
@@ -151,8 +145,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.00 | 1 | [Label](radix-ui-react-label-label.md) |
-| 0.02 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.04 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
+| 0.06 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.08 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
 | 0.10 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
 | 0.12 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
@@ -163,7 +157,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [P · naive-ui](../tusen-ai-naive-ui/naive-ui-p.md) |
 | 0.15 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
 | 0.16 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
-| 0.16 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
 | 0.17 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
 | 0.17 | 1 | [TextComposable · spark](../leboncoin-spark-android/spark-textcomposable.md) |
 | 0.18 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
@@ -178,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
 | 0.21 | 1 | [RadioGroup.Radio](../leboncoin-spark-web/spark-ui-components-radiogroup-radio.md) |
 | 0.21 | 1 | [ToggleGroupDemo](../huntabyte-bits-ui/docs-togglegroupdemo.md) |
-| 0.21 | 1 | [MockList](../react-component-virtual-list/rc-component-virtual-list-mocklist.md) |
+| 0.21 | 2 | [MockList](../react-component-virtual-list/rc-component-virtual-list-mocklist.md), [NumberFieldDecrement](../mui-base-ui/base-ui-react-numberfielddecrement.md) |
 
 > [!NOTE]
 >
@@ -187,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/visually-hidden/src/visually-hidden.tsx`
-- Read on 2026-12-02
-- Fingerprint `84ea23337712`
+- Read on 2026-12-04
+- Fingerprint `869c2877aa55`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

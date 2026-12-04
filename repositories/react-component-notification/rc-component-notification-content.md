@@ -40,9 +40,9 @@ similar:
   - tusen-ai/naive-ui#src/legacy-grid/src/Col.tsx:Col
   - ant-design/ant-design#components/splitter/Panel.tsx:InternalPanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a956dc490725
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3108a4d5326e
 ---
 
 # Content
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -109,9 +109,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -136,10 +134,10 @@ quadrantChart
     ComboboxInput: [0.82, 0.43]
     GroupHeaderWithRef: [0.79, 0.34]
     TabsIndicator: [0.47, 0.61]
-    Col: [0.24, 0.47]
+    Col: [0.24, 0.55]
     InternalPanel: [0.19, 0.76]
-    DropdownRenderOption: [0.15, 0.23]
-    Card.Grid: [0.14, 0.90]
+    Card.Grid: [0.16, 0.90]
+    DropdownRenderOption: [0.15, 0.31]
     StepIcon: [0.08, 0.45]
 ```
 
@@ -156,8 +154,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
 | 0.15 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.15 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
-| 0.16 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
-| 0.16 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
+| 0.15 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
+| 0.15 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.16 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.17 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.17 | 1 | [SelectPopup](../mui-base-ui/base-ui-react-selectpopup.md) |
@@ -165,8 +163,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.17 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.17 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
+| 0.17 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.17 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
-| 0.18 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.18 | 1 | [FloatingPortalLite](../mui-base-ui/base-ui-react-floatingportallite.md) |
 | 0.18 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.18 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
@@ -182,8 +180,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.20 | 1 | [Placeholder](../ant-design-x/ant-design-x-placeholder.md) |
 | 0.20 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
-| 0.20 | 2 | [ComboboxTrigger](../mui-base-ui/base-ui-react-comboboxtrigger.md), [SelectTrigger](../mui-base-ui/base-ui-react-selecttrigger.md) |
 | 0.20 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
+| 0.20 | 2 | [ComboboxTrigger](../mui-base-ui/base-ui-react-comboboxtrigger.md), [SelectTrigger](../mui-base-ui/base-ui-react-selecttrigger.md) |
 | 0.20 | 2 | [AccordionTrigger](../mui-base-ui/base-ui-react-accordiontrigger.md), [Button](../mui-base-ui/base-ui-react-button.md) |
 
 > [!NOTE]
@@ -193,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/NotificationList/Content.js`
-- Read on 2026-12-02
-- Fingerprint `a956dc490725`
+- Read on 2026-12-04
+- Fingerprint `3108a4d5326e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

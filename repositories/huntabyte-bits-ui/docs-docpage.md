@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/date-picker-demo.svelte:DatePickerDemo
   - sveltejs/kit#tests/src/tests/slider/slider-in-accordion-test.svelte:SliderInAccordionTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 18fe919c08c1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 40de6028fd25
 ---
 
 # DocPage
@@ -152,11 +152,11 @@ quadrantChart
     y-axis Low quality --> High quality
     DocPage: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioGroupScrollLayoutTest: [0.82, 0.52]
-    ComboboxDemoTransition: [0.73, 0.10]
+    ComboboxDemoTransition: [0.72, 0.10]
     RadioGroupPopoverTest: [0.46, 0.73]
-    DatePickerDemo: [0.33, 0.10]
+    DatePickerDemo: [0.32, 0.10]
     SliderInAccordionTest: [0.31, 0.68]
-    CalendarMultiTest: [0.22, 0.76]
+    CalendarMultiTest: [0.21, 0.76]
     PaginationTest: [0.12, 0.83]
     SliderRangeTest: [0.08, 0.56]
 ```
@@ -179,21 +179,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [SliderRangeTest](../sveltejs-kit/tests-sliderrangetest.md) |
 | 0.31 | 1 | [TooltipDemoCustom](docs-tooltipdemocustom.md) |
 | 0.31 | 2 | [DateFieldDemo](docs-datefielddemo.md), [TimeFieldDemo](docs-timefielddemo.md) |
-| 0.31 | 1 | [NzTableInnerDefault](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztableinnerdefault.md) |
 | 0.31 | 1 | [TooltipSingletonForceMountTest](../sveltejs-kit/tests-tooltipsingletonforcemounttest.md) |
-| 0.32 | 1 | [NzNotificationContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nznotificationcontainer.md) |
+| 0.31 | 1 | [NzTableInnerDefault](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztableinnerdefault.md) |
+| 0.31 | 1 | [NzNotificationContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nznotificationcontainer.md) |
 | 0.32 | 1 | [SliderManyStepsTest](../sveltejs-kit/tests-slidermanystepstest.md) |
 | 0.32 | 1 | [ComboboxPageScrollTest](../sveltejs-kit/tests-comboboxpagescrolltest.md) |
 | 0.32 | 1 | [AccordionDemoHorizontalCards](docs-accordiondemohorizontalcards.md) |
 | 0.32 | 1 | [DateRangeFieldTest](../sveltejs-kit/tests-daterangefieldtest.md) |
-| 0.32 | 1 | [NzTableSorters](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztablesorters.md) |
 | 0.32 | 1 | [SelectViewportTest](../sveltejs-kit/tests-selectviewporttest.md) |
 | 0.32 | 1 | [DateRangePickerDemo](docs-daterangepickerdemo.md) |
 | 0.32 | 2 | [AccordionMultiTest](../sveltejs-kit/tests-accordionmultitest.md), [AccordionSingleTest](../sveltejs-kit/tests-accordionsingletest.md) |
+| 0.32 | 1 | [NzTableSorters](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztablesorters.md) |
 | 0.32 | 1 | [ApiSection](docs-apisection.md) |
 | 0.32 | 1 | [SliderTestMulti](../sveltejs-kit/tests-slidertestmulti.md) |
-| 0.32 | 2 | [DateRangeFieldDemo](docs-daterangefielddemo.md), [TimeRangeFieldDemo](docs-timerangefielddemo.md) |
 | 0.32 | 1 | [SliderDemoCustomSteps](docs-sliderdemocustomsteps.md) |
+| 0.32 | 2 | [DateRangeFieldDemo](docs-daterangefielddemo.md), [TimeRangeFieldDemo](docs-timerangefielddemo.md) |
 | 0.33 | 3 | [DateRangeFieldSpreadPropsTest](../sveltejs-kit/tests-daterangefieldspreadpropstest.md), [DateRangePickerSpreadPropsTest](../sveltejs-kit/tests-daterangepickerspreadpropstest.md), [TimeRangeFieldSpreadPropsTest](../sveltejs-kit/tests-timerangefieldspreadpropstest.md) |
 | 0.33 | 2 | [ComboboxDemo](docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](docs-comboboxdemoautoscrolldelay.md) |
 | 0.33 | 2 | [DatePickerSpreadPropsTest](../sveltejs-kit/tests-datepickerspreadpropstest.md), [TimeFieldSpreadPropsTest](../sveltejs-kit/tests-timefieldspreadpropstest.md) |
@@ -210,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/doc-page.svelte`
-- Read on 2026-12-02
-- Fingerprint `18fe919c08c1`
+- Read on 2026-12-04
+- Fingerprint `40de6028fd25`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

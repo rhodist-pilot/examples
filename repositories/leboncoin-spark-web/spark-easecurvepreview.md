@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/popover/PurePanel.tsx:RawPurePanel
   - huntabyte/bits-ui#docs/src/lib/components/open-in-stackblitz.svelte:OpenInStackblitz
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 19a1bc860554
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5093c271222f
 ---
 
 # EaseCurvePreview
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -125,12 +125,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `documentation/styling/EaseCurvePreview.tsx:125` | `oxc/erasing-op` | error | Unexpected erasing operation. This expression will always evaluate to zero. |
 | `documentation/styling/EaseCurvePreview.tsx:228` | `oxc/erasing-op` | error | Unexpected erasing operation. This expression will always evaluate to zero. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 9 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -166,13 +160,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     EaseCurvePreview: [0.93, 0.50] radius: 8, color: #1a7f37
-    TabBackgroundLineDeprecated: [0.82, 0.73]
+    TabBackgroundLineDeprecated: [0.82, 0.90]
     Clipboard +1 tied: [0.60, 0.56]
-    RawPurePanel: [0.41, 0.71]
-    OpenInStackblitz: [0.14, 0.60]
-    ProgressTrackerIndicatorView: [0.11, 0.52]
-    TabApportionsSizeViewDeprecated +1 tied: [0.09, 0.90]
-    Page · repo/ssr-testing: [0.09, 0.21]
+    RawPurePanel: [0.40, 0.70]
+    OpenInStackblitz: [0.13, 0.59]
+    ProgressTrackerIndicatorView: [0.12, 0.72]
+    Page · repo/ssr-testing: [0.10, 0.22]
+    TabApportionsSizeViewDeprecated +1 tied: [0.09, 0.87]
     RatingDisplayStar: [0.08, 0.81]
 ```
 
@@ -189,9 +183,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
 | 0.29 | 1 | [OpenInStackblitz](../huntabyte-bits-ui/docs-openinstackblitz.md) |
 | 0.29 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
-| 0.30 | 2 | [TabApportionsSizeViewDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabapportionssizeviewdeprecated.md), [TabEqualSizeViewDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabequalsizeviewdeprecated.md) |
-| 0.30 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-password-toggle-field-page-page.md) |
-| 0.30 | 1 | [RatingDisplayStar](spark-ui-components-ratingdisplaystar.md) |
+| 0.29 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-password-toggle-field-page-page.md) |
+| 0.29 | 2 | [TabApportionsSizeViewDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabapportionssizeviewdeprecated.md), [TabEqualSizeViewDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabequalsizeviewdeprecated.md) |
+| 0.29 | 1 | [RatingDisplayStar](spark-ui-components-ratingdisplaystar.md) |
 | 0.30 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
 | 0.30 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.30 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
@@ -202,23 +196,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 4 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
 | 0.30 | 1 | [Steps](../ant-design-ant-design/antd-components-progress-steps-steps.md) |
 | 0.30 | 1 | [AvatarLetterState](../leboncoin-spark-android/spark-avatarletterstate.md) |
-| 0.30 | 1 | [ProgressIcon](../ant-design-ant-design/antd-progressicon.md) |
 | 0.30 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
+| 0.30 | 1 | [ProgressIcon](../ant-design-ant-design/antd-progressicon.md) |
 | 0.30 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
 | 0.31 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
-| 0.31 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.31 | 1 | [InternalTable](../ant-design-ant-design/antd-internaltable.md) |
-| 0.31 | 1 | [ProgressTrackerTrackUIView](../leboncoin-spark-ios/spark-progresstrackertrackuiview.md) |
 | 0.31 | 1 | [AspectRatio](../radix-ui-primitives/radix-ui-react-aspect-ratio-aspectratio.md) |
+| 0.31 | 1 | [ProgressTrackerTrackUIView](../leboncoin-spark-ios/spark-progresstrackertrackuiview.md) |
+| 0.31 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.31 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) |
-| 0.31 | 1 | [NIconWrapper](../tusen-ai-naive-ui/naive-ui-niconwrapper.md) |
 | 0.31 | 1 | [PopperContent](../radix-ui-primitives/radix-ui-react-popper-poppercontent.md) |
+| 0.31 | 1 | [NIconWrapper](../tusen-ai-naive-ui/naive-ui-niconwrapper.md) |
 | 0.31 | 1 | [RadioButtonToggleUIView](../leboncoin-spark-ios/spark-radiobuttontoggleuiview.md) |
 | 0.31 | 1 | [TimelineItem](../tusen-ai-naive-ui/naive-ui-timelineitem.md) |
 | 0.31 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
-| 0.32 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
-| 0.32 | 1 | [Spin](../tusen-ai-naive-ui/naive-ui-spin.md) |
-| 0.32 | 1 | [QrCode](../tusen-ai-naive-ui/naive-ui-qrcode.md) |
+| 0.31 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
+| 0.31 | 1 | [Spin](../tusen-ai-naive-ui/naive-ui-spin.md) |
+| 0.32 | 1 | [ScrollAreaViewport](../radix-ui-primitives/radix-ui-react-scroll-area-scrollareaviewport.md) |
 
 > [!NOTE]
 >
@@ -227,7 +221,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `documentation/styling/EaseCurvePreview.tsx`
-- Read on 2026-12-02
-- Fingerprint `19a1bc860554`
+- Read on 2026-12-04
+- Fingerprint `5093c271222f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

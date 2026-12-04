@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/avatar-demo.svelte:AvatarDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/context-menu-demo-transition.svelte:ContextMenuDemoTransition
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 99a23d30dbfd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a1ee53818578
 ---
 
 # RadioGroupDemoReadonly
@@ -187,8 +187,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [ContextMenuNestedTest](../sveltejs-kit/tests-contextmenunestedtest.md) |
 | 0.14 | 1 | [CollapsibleDemoTransitions](docs-collapsibledemotransitions.md) |
 | 0.14 | 2 | [DateFieldDemo](docs-datefielddemo.md), [TimeFieldDemo](docs-timefielddemo.md) |
-| 0.14 | 1 | [DatePickerDemo](docs-datepickerdemo.md) |
 | 0.14 | 1 | [TooltipDemoTransition](docs-tooltipdemotransition.md) |
+| 0.14 | 1 | [DatePickerDemo](docs-datepickerdemo.md) |
 | 0.14 | 1 | [ToggleDemo](docs-toggledemo.md) |
 | 0.14 | 1 | [TabsNestedTest](../sveltejs-kit/tests-tabsnestedtest.md) |
 | 0.14 | 1 | [TooltipDemoCustomAnchor](docs-tooltipdemocustomanchor.md) |
@@ -206,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/radio-group-demo-readonly.svelte`
-- Read on 2026-12-02
-- Fingerprint `99a23d30dbfd`
+- Read on 2026-12-04
+- Fingerprint `a1ee53818578`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

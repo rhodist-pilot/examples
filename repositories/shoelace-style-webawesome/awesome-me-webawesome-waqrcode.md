@@ -41,13 +41,13 @@ failing:
 similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/format-number/format-number.ts:WaFormatNumber
   - tusen-ai/naive-ui#src/code/src/Code.tsx:Code
-  - shoelace-style/webawesome#packages/webawesome/src/components/format-bytes/format-bytes.ts:WaFormatBytes
   - NG-ZORRO/ng-zorro-antd#components/qr-code/qrcode-svg.component.ts:NzQrcodeSvg
+  - shoelace-style/webawesome#packages/webawesome/src/components/format-bytes/format-bytes.ts:WaFormatBytes
   - NG-ZORRO/ng-zorro-antd#components/layout/sider-trigger.component.ts:NzSiderTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 696d5b68d2f2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0382861ae956
 ---
 
 # WaQrCode
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -95,7 +95,7 @@ radar-beta
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -105,12 +105,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Typed inputs | API Design | 64% | Every input declares its type. | Add types to every public input. Untyped: background, fill, label, value. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,13 +128,13 @@ quadrantChart
     y-axis Low quality --> High quality
     WaQrCode: [0.93, 0.50] radius: 8, color: #1a7f37
     WaFormatNumber: [0.82, 0.52]
-    Code: [0.76, 0.30]
-    WaFormatBytes: [0.30, 0.42]
-    NzQrcodeSvg: [0.29, 0.10]
-    NzSiderTrigger: [0.23, 0.50]
-    NzImageView: [0.17, 0.61]
-    NzQrcodeCanvas: [0.11, 0.11]
-    DescriptionsItem: [0.08, 0.29]
+    Code: [0.74, 0.36]
+    NzQrcodeSvg: [0.36, 0.10]
+    WaFormatBytes: [0.32, 0.42]
+    NzSiderTrigger: [0.30, 0.50]
+    NzImageView: [0.19, 0.60]
+    NzQrcodeCanvas: [0.14, 0.11]
+    DescriptionsItem: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -153,8 +147,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.29 | 1 | [WaFormatNumber](awesome-me-webawesome-waformatnumber.md) |
 | 0.29 | 1 | [Code](../tusen-ai-naive-ui/naive-ui-code.md) |
-| 0.30 | 1 | [WaFormatBytes](awesome-me-webawesome-waformatbytes.md) |
 | 0.30 | 1 | [NzQrcodeSvg](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzqrcodesvg.md) |
+| 0.30 | 1 | [WaFormatBytes](awesome-me-webawesome-waformatbytes.md) |
 | 0.30 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
 | 0.30 | 1 | [NzImageView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimageview.md) |
 | 0.31 | 1 | [NzQrcodeCanvas](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzqrcodecanvas.md) |
@@ -174,20 +168,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [CarouselDots](../tusen-ai-naive-ui/naive-ui-carouseldots.md) |
 | 0.32 | 1 | [Cell](../tusen-ai-naive-ui/naive-ui-cell.md) |
 | 0.32 | 1 | [MessageProvider](../tusen-ai-naive-ui/naive-ui-messageprovider.md) |
+| 0.32 | 1 | [RatingSimple](../leboncoin-spark-android/spark-ratingsimple.md) |
 | 0.32 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.33 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
-| 0.33 | 1 | [RatingSimple](../leboncoin-spark-android/spark-ratingsimple.md) |
-| 0.33 | 2 | [NzSliderMarks](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidermarks.md), [NzSliderStep](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderstep.md) |
 | 0.33 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
+| 0.33 | 2 | [NzSliderMarks](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidermarks.md), [NzSliderStep](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderstep.md) |
 | 0.33 | 1 | [Affix](../tusen-ai-naive-ui/naive-ui-affix.md) |
 | 0.33 | 1 | [NIconWrapper](../tusen-ai-naive-ui/naive-ui-niconwrapper.md) |
-| 0.33 | 1 | [Highlight](../tusen-ai-naive-ui/naive-ui-highlight.md) |
 | 0.33 | 1 | [Badge](../leboncoin-spark-android/spark-badge.md) |
 | 0.33 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
+| 0.33 | 1 | [Highlight](../tusen-ai-naive-ui/naive-ui-highlight.md) |
 | 0.33 | 1 | [NzDivider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdivider.md) |
 | 0.33 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
-| 0.33 | 1 | [WaRelativeTime](awesome-me-webawesome-warelativetime.md) |
 | 0.33 | 1 | [RatingSimpleLarge](../leboncoin-spark-android/spark-ratingsimplelarge.md) |
+| 0.33 | 1 | [WaRelativeTime](awesome-me-webawesome-warelativetime.md) |
 
 > [!NOTE]
 >
@@ -196,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/qr-code/qr-code.ts`
-- Read on 2026-12-02
-- Fingerprint `696d5b68d2f2`
+- Read on 2026-12-04
+- Fingerprint `0382861ae956`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

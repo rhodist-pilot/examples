@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/combobox-countries.vue:ComboboxCountries
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/combobox-open-on-focus.vue:ComboboxOpenOnFocus
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a58e032690ab
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1028d57722f7
 ---
 
 # Layout
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -97,12 +97,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Dependency tree size | Dependencies | 59% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 79 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -176,7 +170,7 @@ quadrantChart
     ComboboxCountries +2 tied: [0.44, 0.36]
     MenuWithTransition: [0.36, 0.47]
     Menu: [0.36, 0.47]
-    LogLoader: [0.14, 0.57]
+    LogLoader: [0.14, 0.63]
     RefOptionList: [0.08, 0.90]
 ```
 
@@ -206,18 +200,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.31 | 1 | [ExampleMenu](playground-react-examplemenu.md) |
 | 0.31 | 1 | [Listbox](playground-vue-listbox.md) |
+| 0.31 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
 | 0.31 | 2 | [Clipboard](../huntabyte-bits-ui/docs-clipboard.md), [Hammer](../huntabyte-bits-ui/docs-hammer.md) |
 | 0.31 | 1 | [MultipleElements · playground-vue](playground-vue-playgrounds-vue-src-components-menu-multiple-elements-multipleelements.md) |
-| 0.31 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
 | 0.31 | 1 | [TimelineItem](../tusen-ai-naive-ui/naive-ui-timelineitem.md) |
 | 0.31 | 1 | [MultipleElements · playground-vue](playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) |
-| 0.31 | 2 | [Home · playground-react](playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
 | 0.31 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
+| 0.31 | 2 | [Home · playground-react](playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
 | 0.31 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
 | 0.32 | 1 | [CommandPalette](playground-vue-commandpalette.md) |
 | 0.32 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
-| 0.32 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
 | 0.32 | 1 | [ContextMenuTrigger](../radix-ui-primitives/radix-ui-react-context-menu-contextmenutrigger.md) |
+| 0.32 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
 | 0.32 | 1 | [VirtualExample](playground-vue-virtualexample.md) |
 | 0.32 | 1 | [A11yProgress](../leboncoin-spark-web/spark-a11yprogress.md) |
 | 0.32 | 1 | [ColorIndicator](../tusen-ai-naive-ui/naive-ui-colorindicator.md) |
@@ -232,7 +226,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/vue/src/Layout.vue`
-- Read on 2026-12-02
-- Fingerprint `a58e032690ab`
+- Read on 2026-12-04
+- Fingerprint `1028d57722f7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

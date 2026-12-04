@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.41
+score: 76.14
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 1
   composition: 0.625
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -21,14 +21,13 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - edge-case-coverage
   - element-access
   - few-runtime-dependencies
   - input-documentation
-  - peer-dependency-correctness
   - required-input-defaults
   - small-dependency-tree
   - style-overrides
@@ -42,14 +41,14 @@ similar:
   - vercel/next.js#dist/esm/client/components/redirect-boundary.js:RedirectErrorBoundary
   - react-component/menu#es/MenuItemGroup.js:MenuItemGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 93c5c99c38ad
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2e1c5a3c042b
 ---
 
 # DrawerProvider
 
-[← all components](../../README.md) · 75.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: 93c5c99c38ad
 radar-beta
   title DrawerProvider
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["DrawerProvider"]{1.000, 0.500, 0.563, 0.700, 0.167, 1.000, 0.792, 1.000, 0.667, 0.625, 1.000, 1.000}
+  curve c["DrawerProvider"]{1.000, 0.500, 0.563, 0.700, 0.167, 1.000, 0.882, 1.000, 0.667, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -96,15 +95,16 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: children, withFade. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -128,7 +128,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Drawer](spark-ui-components-drawer.md) | 77.9 |
+| [Drawer](spark-ui-components-drawer.md) | 78.7 |
 
 ## Measures the same as
 
@@ -147,12 +147,12 @@ quadrantChart
     y-axis Low quality --> High quality
     DrawerProvider +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     MotionContent: [0.82, 0.20]
-    RedirectErrorBoundary · next +1 tied: [0.54, 0.18]
-    MenuItemGroup +1 tied: [0.41, 0.30]
-    ForcePortalRoot: [0.28, 0.40]
-    Dropdown: [0.11, 0.34]
-    PageLoader +1 tied: [0.08, 0.10]
-    Page · repo/ssr-testing +1 tied: [0.08, 0.18]
+    RedirectErrorBoundary · next +1 tied: [0.54, 0.17]
+    MenuItemGroup +1 tied: [0.41, 0.29]
+    ForcePortalRoot: [0.29, 0.39]
+    Dropdown: [0.11, 0.36]
+    PageLoader +1 tied: [0.09, 0.10]
+    Page · repo/ssr-testing +1 tied: [0.08, 0.17]
     IdProvider +2 tied: [0.08, 0.29]
 ```
 
@@ -176,12 +176,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 8 | [Combobox.LeadingIcon](spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](spark-ui-components-select-leadingicon.md), [SelectGroupProvider](spark-ui-components-selectgroupprovider.md) and 2 more |
 | 0.13 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
 | 0.13 | 3 | [TextareaGroup.LeadingIcon](spark-ui-components-textareagroup-leadingicon.md), [TextareaGroup.TrailingIcon](spark-ui-components-textareagroup-trailingicon.md), [Upload](../react-component-upload/rc-component-upload-upload.md) |
-| 0.13 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
 | 0.13 | 4 | [CarouselImplementation](spark-carouselimplementation.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [ScrollingListImplementation](spark-scrollinglistimplementation.md) |
+| 0.13 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
 | 0.13 | 1 | [SparkButtonImage](../leboncoin-spark-ios/sparkcomponentbutton-sparkbuttonimage.md) |
 | 0.13 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-progress-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-switch-page-page.md) |
-| 0.13 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) |
 | 0.13 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
+| 0.13 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) |
 | 0.13 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-checkbox-page-page.md) |
 | 0.13 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
 | 0.14 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-collapsible-page-page.md) |
@@ -193,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/drawer/DrawerContext.tsx`
-- Read on 2026-12-02
-- Fingerprint `93c5c99c38ad`
+- Read on 2026-12-04
+- Fingerprint `2e1c5a3c042b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

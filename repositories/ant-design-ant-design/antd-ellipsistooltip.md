@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/config-provider/SizeContext.tsx:SizeContextProvider
   - ant-design/ant-design#components/locale/index.tsx:LocaleProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c03d4005c1c0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 576dd4a41461
 ---
 
 # EllipsisTooltip
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,12 +128,12 @@ quadrantChart
     y-axis Low quality --> High quality
     EllipsisTooltip: [0.93, 0.50] radius: 8, color: #1a7f37
     DisabledContextProvider: [0.82, 0.90]
-    DirectionProvider +1 tied: [0.54, 0.60]
+    DirectionProvider +1 tied: [0.53, 0.60]
     SizeContextProvider: [0.48, 0.90]
     LocaleProvider: [0.40, 0.62]
-    ClearPressResponder +2 tied: [0.40, 0.83]
+    ClearPressResponder +2 tied: [0.40, 0.85]
     MotionWrapper: [0.29, 0.85]
-    IdProvider +2 tied: [0.10, 0.33]
+    IdProvider +2 tied: [0.10, 0.34]
     MainTreeProvider: [0.08, 0.75]
 ```
 
@@ -157,18 +156,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.20 | 8 | [Combobox.LeadingIcon](../leboncoin-spark-web/spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](../leboncoin-spark-web/spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](../leboncoin-spark-web/spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](../leboncoin-spark-web/spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](../leboncoin-spark-web/spark-ui-components-select-leadingicon.md), [SelectGroupProvider](../leboncoin-spark-web/spark-ui-components-selectgroupprovider.md) and 2 more |
 | 0.21 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
-| 0.22 | 1 | [Menu.Item](antd-menu-item.md) |
 | 0.22 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
+| 0.22 | 1 | [Menu.Item](antd-menu-item.md) |
 | 0.23 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
 | 0.23 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.23 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
 | 0.23 | 1 | [RootLayout](../tailwindlabs-headlessui/playground-react-rootlayout.md) |
 | 0.23 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
 | 0.23 | 2 | [CloseProvider](../tailwindlabs-headlessui/headlessui-react-closeprovider.md), [DisabledProvider](../tailwindlabs-headlessui/headlessui-react-disabledprovider.md) |
+| 0.23 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
+| 0.24 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
 | 0.24 | 1 | [Menu.SubMenu](antd-menu-submenu.md) |
-| 0.24 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
-| 0.24 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
-| 0.24 | 1 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md) |
 
 > [!NOTE]
 >
@@ -177,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/typography/Base/EllipsisTooltip.tsx`
-- Read on 2026-12-02
-- Fingerprint `c03d4005c1c0`
+- Read on 2026-12-04
+- Fingerprint `576dd4a41461`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

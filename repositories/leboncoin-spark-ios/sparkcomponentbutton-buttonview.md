@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Main/ItemConfigurationView.swift:ItemConfigurationView
   - leboncoin/spark-ios#Modules/Components/TextLink/Sources/Core/View/SparkTextLink.swift:SparkTextLink
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d75b70772b75
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f022a4ddeeff
 ---
 
 # ButtonView
@@ -67,14 +67,14 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 1 of 2 · 1 could not be checked | 50%, below threshold |
+| Accessibility | 0.15 | 80% | 1 of 2 | 50%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 5 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 6 | 57%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 42%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,13 +100,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -126,7 +119,7 @@ ButtonContainerView
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ButtonContainerView](sparkcomponentbutton-buttoncontainerview.md) | — | 64.5 |
+| [ButtonContainerView](sparkcomponentbutton-buttoncontainerview.md) | — | 74.5 |
 
 ## How it compares
 
@@ -137,11 +130,11 @@ quadrantChart
     y-axis Low quality --> High quality
     ButtonView: [0.93, 0.50] radius: 8, color: #1a7f37
     IconButtonView: [0.82, 0.50]
-    DividerView: [0.18, 0.77]
+    DividerView: [0.18, 0.78]
     ConfigurationItemView +1 tied: [0.11, 0.90]
-    SparkTextLink: [0.10, 0.87]
-    ChipView: [0.10, 0.65]
-    PanelPresets: [0.09, 0.33]
+    SparkTextLink: [0.10, 0.88]
+    ChipView: [0.09, 0.66]
+    PanelPresets: [0.09, 0.32]
     PickerButton: [0.09, 0.56]
     TextLinkView: [0.08, 0.67]
 ```
@@ -156,7 +149,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.10 | 1 | [IconButtonView](sparkcomponentbutton-iconbuttonview.md) |
 | 0.29 | 1 | [DividerView](sparkcomponentdivider-dividerview.md) |
-| 0.31 | 2 | [ConfigurationItemView](sparkdemo-configurationitemview.md), [ItemConfigurationView](sparkdemo-itemconfigurationview.md) |
+| 0.30 | 2 | [ConfigurationItemView](sparkdemo-configurationitemview.md), [ItemConfigurationView](sparkdemo-itemconfigurationview.md) |
 | 0.31 | 1 | [SparkTextLink](sparkcomponenttextlink-sparktextlink.md) |
 | 0.31 | 1 | [ChipView](sparkcomponentchip-chipview.md) |
 | 0.31 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
@@ -167,14 +160,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
 | 0.33 | 1 | [SparkDivider](sparkcomponentdivider-sparkdivider.md) |
 | 0.33 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
-| 0.34 | 1 | [ComponentItemWidthPreview](../leboncoin-spark-android/spark-catalog-componentitemwidthpreview.md) |
+| 0.33 | 1 | [ComponentItemWidthPreview](../leboncoin-spark-android/spark-catalog-componentitemwidthpreview.md) |
 | 0.34 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.34 | 1 | [Input.Password](../ant-design-ant-design/antd-input-password.md) |
 | 0.34 | 1 | [WaFormatDate](../shoelace-style-webawesome/awesome-me-webawesome-waformatdate.md) |
 | 0.34 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
 | 0.34 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
 | 0.34 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
-| 0.35 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
+| 0.34 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
 | 0.35 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
 | 0.35 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
 | 0.35 | 1 | [SparkProgressBar](sparkcomponentprogressbar-sparkprogressbar.md) |
@@ -196,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Button/Sources/Core/View/Deprecated/SwiftUI/Public/Button/ButtonView.swift`
-- Read on 2026-12-02
-- Fingerprint `d75b70772b75`
+- Read on 2026-12-04
+- Fingerprint `f022a4ddeeff`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

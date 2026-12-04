@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/listbox/listbox.ts:ListboxOptions
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/popover/popover.ts:PopoverButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: eaece391d9d1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 89a5b01eac71
 ---
 
 # MenuItem
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -142,12 +141,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MenuItem · headlessui/vue: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextArea: [0.82, 0.23]
-    MenuItem · fixture/feature-barrel-compound: [0.59, 0.28]
+    TextArea: [0.82, 0.26]
+    MenuItem · fixture/feature-barrel-compound: [0.60, 0.30]
     IconButtonBellShakeScenario: [0.52, 0.10]
-    ListboxOptions: [0.50, 0.48]
-    PopoverButton: [0.49, 0.43]
-    DisclosureButton: [0.30, 0.59]
+    ListboxOptions: [0.50, 0.49]
+    PopoverButton: [0.48, 0.43]
+    DisclosureButton: [0.29, 0.58]
     PopoverPanel: [0.18, 0.43]
     Tab: [0.08, 0.53]
 ```
@@ -171,33 +170,32 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [ListboxOption](headlessui-vue-listboxoption.md) |
 | 0.34 | 1 | [RadioGroupOption](headlessui-vue-radiogroupoption.md) |
 | 0.34 | 1 | [ComponentItemWidthPreview](../leboncoin-spark-android/spark-catalog-componentitemwidthpreview.md) |
-| 0.34 | 1 | [MenuItems](headlessui-vue-menuitems.md) |
 | 0.34 | 1 | [ComboboxOptions](headlessui-vue-comboboxoptions.md) |
+| 0.34 | 1 | [MenuItems](headlessui-vue-menuitems.md) |
 | 0.34 | 1 | [PopoverGroup](headlessui-vue-popovergroup.md) |
 | 0.35 | 1 | [Input](../umijs-dumi/dumi-input.md) |
 | 0.35 | 1 | [ComboboxOption](headlessui-vue-comboboxoption.md) |
 | 0.35 | 1 | [MenuItem · @radix-ui/react-menu](../radix-ui-primitives/radix-ui-react-menu-menuitem.md) |
 | 0.35 | 1 | [NMenuOption](../tusen-ai-naive-ui/naive-ui-nmenuoption.md) |
-| 0.35 | 1 | [MenuButton](headlessui-vue-menubutton.md) |
 | 0.35 | 1 | [SteppedSlider](../leboncoin-spark-ios/spark-steppedslider.md) |
+| 0.35 | 1 | [MenuButton](headlessui-vue-menubutton.md) |
 | 0.35 | 1 | [ProgressTrackerAccessibilityUIControl](../leboncoin-spark-ios/spark-progresstrackeraccessibilityuicontrol.md) |
 | 0.35 | 1 | [ToastTrigger](../leboncoin-spark-web/spark-ui-components-toasttrigger.md) |
 | 0.35 | 1 | [ComboboxButton](headlessui-vue-comboboxbutton.md) |
 | 0.35 | 1 | [ListboxButton](headlessui-vue-listboxbutton.md) |
 | 0.35 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
 | 0.35 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
-| 0.35 | 1 | [TextFieldUIView](../leboncoin-spark-ios/spark-textfielduiview.md) |
 | 0.36 | 1 | [Label](headlessui-vue-label.md) |
 | 0.36 | 1 | [SparkUIProgressBarIndeterminate](../leboncoin-spark-ios/spark-sparkuiprogressbarindeterminate.md) |
-| 0.36 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
 | 0.36 | 1 | [ButtonStaticScenario](../leboncoin-spark-android/spark-catalog-buttonstaticscenario.md) |
+| 0.36 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
 | 0.36 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
-| 0.36 | 2 | [Description](headlessui-vue-description.md), [DisclosurePanel](headlessui-vue-disclosurepanel.md) |
 | 0.36 | 1 | [NIcon](../tusen-ai-naive-ui/naive-ui-nicon.md) |
-| 0.36 | 1 | [DialogBackdrop](headlessui-vue-dialogbackdrop.md) |
+| 0.36 | 2 | [Description](headlessui-vue-description.md), [DisclosurePanel](headlessui-vue-disclosurepanel.md) |
 | 0.36 | 1 | [Hidden](headlessui-vue-hidden.md) |
+| 0.36 | 1 | [DialogBackdrop](headlessui-vue-dialogbackdrop.md) |
 | 0.36 | 1 | [DialogOverlay](headlessui-vue-dialogoverlay.md) |
-| 0.36 | 1 | [SparkUIProgressBar](../leboncoin-spark-ios/spark-sparkuiprogressbar.md) |
+| 0.36 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
 
 > [!NOTE]
 >
@@ -206,7 +204,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/menu/menu.ts`
-- Read on 2026-12-02
-- Fingerprint `eaece391d9d1`
+- Read on 2026-12-04
+- Fingerprint `89a5b01eac71`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

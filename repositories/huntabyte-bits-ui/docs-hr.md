@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/props/props-required-badge.svelte:PropsRequiredBadge
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-scrollbar-x.svelte:ScrollAreaScrollbarX
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9a30bbe18320
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9d29f67de2b6
 ---
 
 # Hr
@@ -135,12 +135,12 @@ quadrantChart
     Hr · docs: [0.93, 0.50] radius: 8, color: #1a7f37
     Hr · naive-ui: [0.82, 0.90]
     PopoverContent: [0.20, 0.50]
-    PropsBindableBadge +1 tied: [0.19, 0.42]
-    ScrollAreaScrollbarX +1 tied: [0.09, 0.80]
+    PropsBindableBadge +1 tied: [0.18, 0.43]
+    ScrollAreaScrollbarX +1 tied: [0.09, 0.75]
     HOC: [0.09, 0.48]
-    ScrollAreaScrollbarAuto +2 tied: [0.09, 0.79]
-    CheckboxInput +5 tied: [0.09, 0.77]
-    MenuSeparator: [0.08, 0.66]
+    ScrollAreaScrollbarAuto +2 tied: [0.09, 0.75]
+    CheckboxInput +5 tied: [0.08, 0.73]
+    MenuSeparator: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -162,8 +162,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [MenubarMenu](bits-ui-menubarmenu.md) |
 | 0.19 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
 | 0.20 | 1 | [Img](docs-img.md) |
-| 0.21 | 5 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingicon.md) |
 | 0.21 | 1 | [Spacer](../leboncoin-spark-android/spark-core-spacer.md) |
+| 0.21 | 5 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingicon.md) |
 | 0.21 | 1 | [Divider](../tusen-ai-naive-ui/naive-ui-divider.md) |
 | 0.21 | 1 | [AccordionTestIsolated](../sveltejs-kit/tests-accordiontestisolated.md) |
 | 0.21 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
@@ -183,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/markdown/hr.svelte`
-- Read on 2026-12-02
-- Fingerprint `9a30bbe18320`
+- Read on 2026-12-04
+- Fingerprint `9d29f67de2b6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

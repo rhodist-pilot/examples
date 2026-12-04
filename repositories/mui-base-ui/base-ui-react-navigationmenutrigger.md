@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/log/src/LogLoader.tsx:LogLoader
   - tusen-ai/naive-ui#src/tree/src/TreeNode.tsx:TreeNode
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 63bb01074854
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b4e0d41cfbc5
 ---
 
 # NavigationMenuTrigger
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 58%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -117,9 +117,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,13 +147,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NavigationMenuTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    CascaderOption: [0.82, 0.12]
+    CascaderOption: [0.82, 0.20]
     FloatingPortal: [0.70, 0.19]
     ComboboxInput: [0.66, 0.36]
-    LogLoader: [0.38, 0.21]
-    TreeNode: [0.26, 0.17]
-    Month: [0.20, 0.40]
-    DatePicker: [0.17, 0.37]
+    LogLoader: [0.38, 0.28]
+    TreeNode: [0.26, 0.25]
+    Month: [0.20, 0.47]
+    DatePicker: [0.17, 0.45]
     Switch: [0.08, 0.10]
 ```
 
@@ -177,16 +175,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) |
 | 0.25 | 1 | [Tab](../tusen-ai-naive-ui/naive-ui-tab.md) |
 | 0.26 | 1 | [Monthrange](../tusen-ai-naive-ui/naive-ui-monthrange.md) |
-| 0.26 | 1 | [SelectPopup](base-ui-react-selectpopup.md) |
 | 0.26 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
+| 0.26 | 1 | [SelectPopup](base-ui-react-selectpopup.md) |
 | 0.26 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
 | 0.26 | 1 | [FocusTrap](../tailwindlabs-headlessui/headlessui-react-focustrap.md) |
 | 0.27 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
 | 0.27 | 1 | [UploadFile](../tusen-ai-naive-ui/naive-ui-uploadfile.md) |
 | 0.27 | 1 | [Datetime](../tusen-ai-naive-ui/naive-ui-datetime.md) |
 | 0.27 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
-| 0.27 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 | 0.27 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
+| 0.27 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 | 0.27 | 1 | [Date](../tusen-ai-naive-ui/naive-ui-date.md) |
 | 0.27 | 1 | [ContextMenuTrigger](../radix-ui-primitives/radix-ui-react-context-menu-contextmenutrigger.md) |
 | 0.27 | 1 | [PopoverButton](../tailwindlabs-headlessui/headlessui-react-popoverbutton.md) |
@@ -195,10 +193,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [ComboboxPopup](base-ui-react-comboboxpopup.md) |
 | 0.28 | 1 | [Placeholder](../ant-design-x/ant-design-x-placeholder.md) |
 | 0.28 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
-| 0.28 | 1 | [Daterange](../tusen-ai-naive-ui/naive-ui-daterange.md) |
 | 0.28 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
-| 0.28 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
+| 0.28 | 1 | [Daterange](../tusen-ai-naive-ui/naive-ui-daterange.md) |
 | 0.28 | 1 | [ConfirmContent](../ant-design-ant-design/antd-confirmcontent.md) |
+| 0.28 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.28 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
 | 0.28 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.28 | 1 | [NumberFieldScrubArea](base-ui-react-numberfieldscrubarea.md) |
@@ -206,12 +204,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [ScrollAreaViewport](base-ui-react-scrollareaviewport.md) |
 | 0.29 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
 | 0.29 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
-| 0.29 | 1 | [TabsIndicator](base-ui-react-tabsindicator.md) |
+| 0.29 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
 
 ## Where these numbers came from
 
 - Source: `navigation-menu/trigger/NavigationMenuTrigger.mjs`
-- Read on 2026-12-02
-- Fingerprint `63bb01074854`
+- Read on 2026-12-04
+- Fingerprint `b4e0d41cfbc5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

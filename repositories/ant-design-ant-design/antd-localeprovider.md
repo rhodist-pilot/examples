@@ -42,9 +42,9 @@ similar:
   - adobe/react-spectrum#src/PressResponder.tsx:ClearPressResponder
   - leboncoin/spark-web#packages/components/src/form-field/FormFieldProvider.tsx:FormFieldProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a54a1d0d7274
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 16b2d4d597bb
 ---
 
 # LocaleProvider
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,13 +133,13 @@ quadrantChart
     y-axis Low quality --> High quality
     LocaleProvider: [0.93, 0.50] radius: 8, color: #1a7f37
     DirectionProvider +1 tied: [0.82, 0.47]
-    SizeContextProvider: [0.80, 0.89]
-    ClearPressResponder +2 tied: [0.63, 0.79]
-    DisabledContextProvider: [0.53, 0.89]
-    MotionWrapper: [0.52, 0.82]
-    Combobox.LeadingIcon +7 tied: [0.11, 0.49]
+    SizeContextProvider: [0.80, 0.90]
+    ClearPressResponder +2 tied: [0.64, 0.83]
+    DisabledContextProvider: [0.53, 0.90]
+    MotionWrapper: [0.52, 0.83]
+    Combobox.LeadingIcon +7 tied: [0.11, 0.51]
     IdProvider +2 tied: [0.10, 0.10]
-    MainTreeProvider: [0.08, 0.67]
+    MainTreeProvider: [0.08, 0.68]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -158,20 +157,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.08 | 1 | [MotionWrapper](antd-motionwrapper.md) |
 | 0.11 | 8 | [Combobox.LeadingIcon](../leboncoin-spark-web/spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](../leboncoin-spark-web/spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](../leboncoin-spark-web/spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](../leboncoin-spark-web/spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](../leboncoin-spark-web/spark-ui-components-select-leadingicon.md), [SelectGroupProvider](../leboncoin-spark-web/spark-ui-components-selectgroupprovider.md) and 2 more |
 | 0.11 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
-| 0.12 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
+| 0.11 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
 | 0.14 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
 | 0.14 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
 | 0.15 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.15 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
-| 0.16 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
+| 0.15 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.16 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
 | 0.16 | 1 | [RootLayout](../tailwindlabs-headlessui/playground-react-rootlayout.md) |
 | 0.16 | 1 | [SubItem](../huntabyte-bits-ui/docs-subitem.md) |
 | 0.17 | 1 | [Menu.SubMenu](antd-menu-submenu.md) |
-| 0.17 | 1 | [Menu.Item](antd-menu-item.md) |
 | 0.17 | 2 | [CloseProvider](../tailwindlabs-headlessui/headlessui-react-closeprovider.md), [DisabledProvider](../tailwindlabs-headlessui/headlessui-react-disabledprovider.md) |
-| 0.17 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
 | 0.17 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
+| 0.17 | 1 | [Menu.Item](antd-menu-item.md) |
+| 0.17 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
 | 0.17 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
 
 > [!NOTE]
@@ -181,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/locale/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `a54a1d0d7274`
+- Read on 2026-12-04
+- Fingerprint `16b2d4d597bb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/color-picker/color-picker.component.ts:NzColorPicker
   - NG-ZORRO/ng-zorro-antd#components/slider/slider.component.ts:NzSlider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 572dfa90fd00
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: afccc596fd72
 ---
 
 # NzTable
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 87% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 38%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -121,12 +121,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 363253 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 51864 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 9 elements, nested 4 deep: 0 interactive, 6 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -166,10 +160,10 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTable: [0.93, 0.50] radius: 8, color: #1a7f37
     NzPagination: [0.82, 0.58]
-    NzUpload: [0.71, 0.41]
+    NzUpload: [0.72, 0.50]
     NzOptionItem: [0.53, 0.47]
     NzColorPicker: [0.34, 0.61]
-    NzSlider: [0.17, 0.43]
+    NzSlider: [0.18, 0.43]
     NzCheckList: [0.16, 0.76]
     NzSubMenu: [0.12, 0.90]
     NzGraph: [0.08, 0.58]
@@ -207,8 +201,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.52 | 1 | [NzSplitter](ng-zorro-antd-nzsplitter.md) |
 | 0.52 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
 | 0.52 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
-| 0.52 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.52 | 1 | [NzSelect](ng-zorro-antd-nzselect.md) |
+| 0.52 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.52 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.52 | 1 | [NzCard](ng-zorro-antd-nzcard.md) |
 | 0.52 | 1 | [Anchor](../ant-design-ant-design/antd-anchor.md) |
@@ -216,18 +210,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.53 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.53 | 1 | [Form](../ant-design-ant-design/antd-form.md) |
 | 0.53 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
-| 0.53 | 1 | [NzCalendar](ng-zorro-antd-nzcalendar.md) |
 | 0.53 | 1 | [Layout.Sider](../ant-design-ant-design/antd-layout-sider.md) |
+| 0.53 | 1 | [NzCalendar](ng-zorro-antd-nzcalendar.md) |
 | 0.53 | 1 | [NzTypography](ng-zorro-antd-nztypography.md) |
-| 0.53 | 1 | [Masonry](../ant-design-ant-design/antd-masonry.md) |
 | 0.53 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
+| 0.53 | 1 | [Masonry](../ant-design-ant-design/antd-masonry.md) |
 | 0.53 | 1 | [NzCarousel](ng-zorro-antd-nzcarousel.md) |
 | 0.53 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 
 ## Where these numbers came from
 
 - Source: `components/table/src/table/table.component.ts`
-- Read on 2026-12-02
-- Fingerprint `572dfa90fd00`
+- Read on 2026-12-04
+- Fingerprint `afccc596fd72`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

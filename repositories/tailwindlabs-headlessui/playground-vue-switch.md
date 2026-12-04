@@ -42,9 +42,9 @@ similar:
   - radix-ui/primitives#packages/react/context-menu/src/context-menu.tsx:ContextMenuTrigger
   - tailwindlabs/headlessui#playgrounds/vue/src/components/disclosure/disclosure.vue:Disclosure
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 636a3c782804
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c93dea9bcea3
 ---
 
 # Switch
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -108,12 +108,6 @@ radar-beta
 | :--- | :--- | :--- | :--- |
 | `playgrounds/vue/src/components/switch/switch.vue:30` | `vue/no-reserved-component-names` | error | Name "Switch" is reserved. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 5 elements, nested 4 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -136,7 +130,7 @@ div
 | :--- | :--- | ---: |
 | [Switch](headlessui-vue-switch.md) | `@headlessui/vue` | 80.9 |
 | [SwitchGroup](headlessui-vue-switchgroup.md) | `@headlessui/vue` | 82.0 |
-| [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) | `@headlessui/vue` | 76.3 |
+| [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) | `@headlessui/vue` | 77.0 |
 
 ## How it compares
 
@@ -146,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Switch: [0.93, 0.50] radius: 8, color: #1a7f37
-    LogLoader: [0.82, 0.56]
+    LogLoader: [0.82, 0.61]
     RefOptionList · rc-component/tree-select: [0.50, 0.78]
-    CustomPortalContainer: [0.36, 0.47]
+    CustomPortalContainer: [0.35, 0.47]
     ContextMenuTrigger: [0.30, 0.80]
-    Disclosure: [0.30, 0.50]
-    Message: [0.28, 0.52]
-    NzCronExpressionLabel: [0.16, 0.90]
-    NotificationContainer: [0.08, 0.59]
+    Disclosure: [0.29, 0.50]
+    Message: [0.28, 0.56]
+    NzCronExpressionLabel: [0.18, 0.90]
+    NotificationContainer: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -181,8 +175,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [ColorIndicator](../tusen-ai-naive-ui/naive-ui-colorindicator.md) |
 | 0.19 | 1 | [CascaderOption](../tusen-ai-naive-ui/naive-ui-cascaderoption.md) |
 | 0.19 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
-| 0.19 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 | 0.19 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
+| 0.19 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 | 0.19 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
 | 0.19 | 1 | [ProgressDemo](../huntabyte-bits-ui/docs-progressdemo.md) |
 | 0.19 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
@@ -193,11 +187,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [Home · playground-react](playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
 | 0.20 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
 | 0.20 | 1 | [Statistic](../tusen-ai-naive-ui/naive-ui-statistic.md) |
-| 0.20 | 1 | [Home · playground-react](playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.20 | 1 | [SparkUIDivider](../leboncoin-spark-ios/spark-sparkuidivider.md) |
+| 0.20 | 1 | [Home · playground-react](playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.20 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
-| 0.20 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.20 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
+| 0.20 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.21 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) |
 | 0.21 | 1 | [NzMessageContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) |
 | 0.21 | 1 | [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) |
@@ -210,7 +204,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/vue/src/components/switch/switch.vue`
-- Read on 2026-12-02
-- Fingerprint `636a3c782804`
+- Read on 2026-12-04
+- Fingerprint `c93dea9bcea3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

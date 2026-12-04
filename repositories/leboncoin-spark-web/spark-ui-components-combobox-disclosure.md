@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.2
+score: 77.88
 dimensions:
   accessibility: 1
   api-design: 0.8333
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - composed-content
@@ -31,7 +31,6 @@ failing:
   - input-defaults
   - input-documentation
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -42,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogTitle.tsx:AlertDialog.Title
   - leboncoin/spark-web#packages/components/src/chip/ChipLeadingIcon.tsx:Chip.LeadingIcon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e32896c61375
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 291be2555634
 ---
 
 # Combobox.Disclosure
 
-[← all components](../../README.md) · 77.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: e32896c61375
 radar-beta
   title Combobox.Disclosure
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Combobox.Disclosure"]{1.000, 1.000, 0.833, 0.563, 0.740, 0.167, 0.917, 0.792, 0.000, 0.750, 1.000, 1.000}
+  curve c["Combobox.Disclosure"]{1.000, 1.000, 0.833, 0.563, 0.740, 0.167, 0.917, 0.882, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -95,7 +94,6 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
@@ -107,12 +105,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 53882 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -129,8 +122,8 @@ IconButton                 aria-label="(dynamic)"
 | Component | From | Score |
 | :--- | :--- | ---: |
 | [ArrowHorizontalDown](spark-ui-icons-arrowhorizontaldown.md) | `@spark-ui/icons/ArrowHorizontalDown` | 61.9 |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
-| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 70.3 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 77.6 |
+| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 71.0 |
 
 ## What is built on it
 
@@ -151,12 +144,12 @@ quadrantChart
     Combobox.Disclosure: [0.93, 0.50] radius: 8, color: #1a7f37
     Popover.CloseButton: [0.82, 0.46]
     Breadcrumb.Link: [0.39, 0.41]
-    AlertDialog.Overlay +14 tied: [0.26, 0.26]
+    AlertDialog.Overlay +14 tied: [0.27, 0.27]
+    InputAddon: [0.25, 0.44]
     TextareaGroup.ClearButton: [0.25, 0.23]
-    InputAddon: [0.25, 0.43]
     RadioIndicator: [0.14, 0.49]
-    Badge +1 tied: [0.13, 0.10]
-    Slot: [0.08, 0.34]
+    Badge +1 tied: [0.14, 0.10]
+    Slot: [0.08, 0.35]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -170,8 +163,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [Popover.CloseButton](spark-ui-components-popover-closebutton.md) |
 | 0.19 | 1 | [Breadcrumb.Link](spark-ui-components-breadcrumb-link.md) |
 | 0.20 | 15 | [AlertDialog.Overlay](spark-ui-components-alertdialog-overlay.md), [AlertDialog.Title](spark-ui-components-alertdialog-title.md), [Chip.LeadingIcon](spark-ui-components-chip-leadingicon.md), [Chip.TrailingIcon](spark-ui-components-chip-trailingicon.md), [Dialog.Overlay](spark-ui-components-dialog-overlay.md), [Dialog.Title](spark-ui-components-dialog-title.md) and 9 more |
-| 0.20 | 1 | [TextareaGroup.ClearButton](spark-ui-components-textareagroup-clearbutton.md) |
 | 0.20 | 1 | [InputAddon](spark-ui-components-inputaddon.md) |
+| 0.20 | 1 | [TextareaGroup.ClearButton](spark-ui-components-textareagroup-clearbutton.md) |
 | 0.21 | 1 | [RadioIndicator](spark-ui-components-radioindicator.md) |
 | 0.21 | 2 | [Badge](spark-ui-components-badge.md), [Kbd](spark-ui-components-kbd.md) |
 | 0.22 | 1 | [Slot](spark-ui-components-slot.md) |
@@ -180,7 +173,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 4 | [AlertDialog.Description](spark-ui-components-alertdialog-description.md), [CheckboxIndicator](spark-ui-components-checkboxindicator.md), [Dialog.Description](spark-ui-components-dialog-description.md), [Drawer.Description](spark-ui-components-drawer-description.md) |
 | 0.23 | 2 | [Menu.CheckboxItem](spark-ui-components-menu-checkboxitem.md), [Menu.RadioItem](spark-ui-components-menu-radioitem.md) |
 | 0.23 | 2 | [Popover.Anchor](spark-ui-components-popover-anchor.md), [Popover.Trigger](spark-ui-components-popover-trigger.md) |
-| 0.24 | 5 | [Accordion.Item](spark-ui-components-accordion-item.md), [Accordion.ItemContent](spark-ui-components-accordion-itemcontent.md), [AlertDialog.Action](spark-ui-components-alertdialog-action.md), [AlertDialog.Cancel](spark-ui-components-alertdialog-cancel.md), [AlertDialog.Trigger](spark-ui-components-alertdialog-trigger.md) |
+| 0.24 | 2 | [Combobox.Item](spark-ui-components-combobox-item.md), [Dropdown.Item](spark-ui-components-dropdown-item.md) |
+| 0.24 | 3 | [Accordion.Item](spark-ui-components-accordion-item.md), [Accordion.ItemContent](spark-ui-components-accordion-itemcontent.md), [AlertDialog.Action](spark-ui-components-alertdialog-action.md) |
 
 > [!NOTE]
 >
@@ -189,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/combobox/ComboboxDisclosure.tsx`
-- Read on 2026-12-02
-- Fingerprint `e32896c61375`
+- Read on 2026-12-04
+- Fingerprint `291be2555634`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

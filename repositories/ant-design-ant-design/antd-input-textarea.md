@@ -40,9 +40,9 @@ similar:
   - mui/base-ui#dialog/popup/DialogPopup.mjs:DialogPopup
   - mui/base-ui#drawer/popup/DrawerPopup.mjs:DrawerPopup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6b51e511f6aa
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 42ff4b1db62c
 ---
 
 # Input.TextArea
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 14%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,12 +127,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Input.TextArea: [0.93, 0.50] radius: 8, color: #1a7f37
     Slider: [0.82, 0.44]
-    PurePanel · antd: [0.52, 0.42]
-    Listy: [0.24, 0.35]
-    DialogPopup +1 tied: [0.21, 0.10]
-    PopoverPopup: [0.17, 0.13]
-    MenuPopupPlain: [0.12, 0.10]
-    Menu.Divider: [0.08, 0.45]
+    PurePanel · antd: [0.51, 0.42]
+    Listy: [0.25, 0.35]
+    DialogPopup +1 tied: [0.23, 0.10]
+    PopoverPopup: [0.20, 0.13]
+    MenuPopupPlain: [0.15, 0.10]
+    Menu.Divider: [0.10, 0.45]
     Segmented: [0.08, 0.48]
 ```
 
@@ -145,11 +144,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.15 | 1 | [Slider](antd-slider.md) |
+| 0.14 | 1 | [Slider](antd-slider.md) |
 | 0.17 | 1 | [PurePanel · antd](antd-components-modal-purepanel-purepanel.md) |
 | 0.20 | 1 | [Listy](antd-listy.md) |
 | 0.20 | 2 | [DialogPopup](../mui-base-ui/base-ui-react-dialogpopup.md), [DrawerPopup](../mui-base-ui/base-ui-react-drawerpopup.md) |
-| 0.21 | 1 | [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) |
+| 0.20 | 1 | [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) |
 | 0.21 | 1 | [MenuPopupPlain](../mui-base-ui/base-ui-react-menupopupplain.md) |
 | 0.21 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.21 | 1 | [Segmented](antd-segmented.md) |
@@ -163,16 +162,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [Image.PreviewGroup](antd-image-previewgroup.md) |
 | 0.23 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
 | 0.23 | 1 | [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) |
-| 0.23 | 1 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) |
 | 0.23 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
 | 0.23 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
 | 0.23 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
+| 0.23 | 1 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) |
 | 0.23 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
-| 0.24 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
+| 0.23 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
 | 0.24 | 1 | [ForwardDividerBubble](../ant-design-x/ant-design-x-forwarddividerbubble.md) |
-| 0.25 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
-| 0.25 | 1 | [AccordionItem](../radix-ui-primitives/radix-ui-react-accordion-accordionitem.md) |
-| 0.25 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
+| 0.24 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
+| 0.24 | 1 | [AccordionItem](../radix-ui-primitives/radix-ui-react-accordion-accordionitem.md) |
+| 0.24 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
 | 0.25 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.25 | 4 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md) |
 
@@ -183,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/input/TextArea.tsx`
-- Read on 2026-12-02
-- Fingerprint `6b51e511f6aa`
+- Read on 2026-12-04
+- Fingerprint `42ff4b1db62c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

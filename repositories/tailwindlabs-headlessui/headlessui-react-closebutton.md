@@ -39,9 +39,9 @@ similar:
   - radix-ui/primitives#packages/react/form/src/form.tsx:FormControl
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/legend/legend.tsx:Legend
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4dd26a3941f3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 69248cacbe89
 ---
 
 # CloseButton
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,7 +99,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,11 +125,11 @@ quadrantChart
     y-axis Low quality --> High quality
     CloseButton: [0.93, 0.50] radius: 8, color: #1a7f37
     OneTimePasswordFieldHiddenInput: [0.82, 0.56]
-    PickerButton: [0.59, 0.68]
-    PanelPresets: [0.58, 0.36]
+    PickerButton: [0.58, 0.68]
+    PanelPresets: [0.57, 0.36]
     FormControl: [0.18, 0.67]
-    Legend: [0.18, 0.65]
-    MenuSection: [0.17, 0.90]
+    Legend: [0.17, 0.65]
+    MenuSection: [0.16, 0.90]
     ToggleGroupItem: [0.11, 0.73]
     MenuItem: [0.08, 0.40]
 ```
@@ -156,7 +155,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [PopoverGroup](headlessui-react-popovergroup.md) |
 | 0.21 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
 | 0.21 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
-| 0.22 | 1 | [RovingFocusGroup](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroup.md) |
+| 0.21 | 1 | [RovingFocusGroup](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroup.md) |
 | 0.22 | 1 | [SwitchGroup](headlessui-react-switchgroup.md) |
 | 0.22 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.22 | 23 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 17 more |
@@ -168,7 +167,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/close-button/close-button.tsx`
-- Read on 2026-12-02
-- Fingerprint `4dd26a3941f3`
+- Read on 2026-12-04
+- Fingerprint `69248cacbe89`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/table/src/addon/filter.component.ts:NzTableFilter
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/fixed-widgets/fixed-widgets.component.ts:FixedWidgets
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e80bf71a831b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c823d9843025
 ---
 
 # CalendarFooter
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 80% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -103,12 +103,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 113356 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -141,9 +135,9 @@ quadrantChart
     NzPaginationItem: [0.50, 0.42]
     NzPaginationSimple: [0.43, 0.30]
     NzTableFilter: [0.43, 0.26]
-    FixedWidgets: [0.31, 0.32]
+    FixedWidgets: [0.32, 0.32]
     NzTabNavOperation: [0.23, 0.30]
-    FocusTrap: [0.18, 0.10]
+    FocusTrap: [0.19, 0.10]
     NzModalFooter: [0.08, 0.45]
 ```
 
@@ -169,8 +163,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [CarouselArrow](../tusen-ai-naive-ui/naive-ui-carouselarrow.md) |
 | 0.46 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.46 | 1 | [NzRateItem](ng-zorro-antd-nzrateitem.md) |
-| 0.46 | 1 | [NzCarousel](ng-zorro-antd-nzcarousel.md) |
 | 0.46 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) |
+| 0.46 | 1 | [NzCarousel](ng-zorro-antd-nzcarousel.md) |
 | 0.47 | 1 | [ColorInput](../ant-design-ant-design/antd-colorinput.md) |
 | 0.47 | 1 | [NzCollapsePanel](ng-zorro-antd-nzcollapsepanel.md) |
 | 0.47 | 1 | [NzSplitterBar](ng-zorro-antd-nzsplitterbar.md) |
@@ -179,15 +173,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.47 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
 | 0.47 | 1 | [Banner](../acme-design-system/fixture-feature-rhodist-ignore-banner.md) |
 | 0.47 | 2 | [ContextMenuForceMountTest](../sveltejs-kit/tests-contextmenuforcemounttest.md), [DropdownMenuForceMountTest](../sveltejs-kit/tests-dropdownmenuforcemounttest.md) |
-| 0.48 | 1 | [AccordionMultiTestControlled](../sveltejs-kit/tests-accordionmultitestcontrolled.md) |
-| 0.48 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
+| 0.47 | 1 | [AccordionMultiTestControlled](../sveltejs-kit/tests-accordionmultitestcontrolled.md) |
+| 0.47 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.48 | 1 | [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
 | 0.48 | 1 | [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) |
 | 0.48 | 1 | [NzCronExpressionInput](ng-zorro-antd-nzcronexpressioninput.md) |
-| 0.48 | 1 | [NzPaginationOptions](ng-zorro-antd-nzpaginationoptions.md) |
 | 0.48 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
-| 0.48 | 1 | [NzTimePickerPanel](ng-zorro-antd-nztimepickerpanel.md) |
+| 0.48 | 1 | [NzPaginationOptions](ng-zorro-antd-nzpaginationoptions.md) |
 | 0.48 | 1 | [Popover](../tailwindlabs-headlessui/playground-vue-popover.md) |
+| 0.48 | 1 | [NzTimePickerPanel](ng-zorro-antd-nztimepickerpanel.md) |
 | 0.48 | 1 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) |
 | 0.48 | 5 | [DateHeader](ng-zorro-antd-dateheader.md), [DecadeHeader](ng-zorro-antd-decadeheader.md), [MonthHeader](ng-zorro-antd-monthheader.md), [QuarterHeader](ng-zorro-antd-quarterheader.md), [YearHeader](ng-zorro-antd-yearheader.md) |
 
@@ -198,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/date-picker/calendar-footer.component.ts`
-- Read on 2026-12-02
-- Fingerprint `e80bf71a831b`
+- Read on 2026-12-04
+- Fingerprint `c823d9843025`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

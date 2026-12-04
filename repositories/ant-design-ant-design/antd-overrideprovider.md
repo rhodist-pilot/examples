@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/link-box/LinkBoxRaised.tsx:LinkBox.Raised
   - tusen-ai/naive-ui#src/collapse/src/CollapseItemContent.tsx:CollapseItemContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6ea94e7d8144
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3894e43f4e75
 ---
 
 # OverrideProvider
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 5 of 5 | 94% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -110,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,14 +137,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     OverrideProvider: [0.93, 0.50] radius: 8, color: #1a7f37
-    Dropdown.Button: [0.82, 0.59]
-    Breadcrumb.Item: [0.74, 0.57]
+    Dropdown.Button: [0.82, 0.62]
+    Breadcrumb.Item: [0.74, 0.59]
     BackTop: [0.69, 0.51]
-    LinkBox.Raised: [0.17, 0.62]
-    CollapseItemContent: [0.14, 0.26]
-    LoadingBarProvider: [0.11, 0.10]
-    TabsButton: [0.10, 0.14]
-    NzColorBlock: [0.08, 0.55]
+    LinkBox.Raised: [0.17, 0.70]
+    CollapseItemContent: [0.14, 0.31]
+    LoadingBarProvider: [0.10, 0.10]
+    TabsButton: [0.10, 0.15]
+    NzColorBlock: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -166,26 +165,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [NzColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcolorblock.md) |
 | 0.28 | 1 | [NzCountdown](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcountdown.md) |
 | 0.28 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
-| 0.28 | 1 | [PurePanel · antd](antd-components-popover-purepanel-purepanel.md) |
+| 0.28 | 1 | [PurePanel](antd-components-popover-purepanel-purepanel.md) |
 | 0.29 | 1 | [HookModal](antd-hookmodal.md) |
 | 0.29 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
-| 0.29 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.29 | 1 | [NzTextareaCount](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztextareacount.md) |
+| 0.29 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.29 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.29 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.29 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
 | 0.29 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
-| 0.30 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
+| 0.29 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
 | 0.30 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
-| 0.30 | 1 | [Tabs](antd-tabs.md) |
 | 0.30 | 1 | [NzFormItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitem.md) |
+| 0.30 | 1 | [Tabs](antd-tabs.md) |
 | 0.30 | 11 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md), [NzContent](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcontent.md), [NzFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfooter.md), [NzFormSplit](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformsplit.md) and 5 more |
 | 0.30 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
 | 0.30 | 1 | [NzSubmenuInlineChild](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenuinlinechild.md) |
-| 0.30 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.30 | 1 | [ConfirmCancelBtn](antd-confirmcancelbtn.md) |
-| 0.30 | 1 | [PurePanel · antd](antd-components-modal-purepanel-purepanel.md) |
-| 0.30 | 1 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md) |
+| 0.30 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
+| 0.30 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
 
 > [!NOTE]
 >
@@ -194,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/menu/OverrideContext.tsx`
-- Read on 2026-12-02
-- Fingerprint `6ea94e7d8144`
+- Read on 2026-12-04
+- Fingerprint `3894e43f4e75`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

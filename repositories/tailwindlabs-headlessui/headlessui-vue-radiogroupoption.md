@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/menu/menu.ts:MenuItem
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/combobox/combobox.ts:ComboboxOptions
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2e4dee9d2c52
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 09b2c3c8fe7f
 ---
 
 # RadioGroupOption
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 78% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -179,18 +178,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
 | 0.41 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.41 | 1 | [Hidden](headlessui-vue-hidden.md) |
-| 0.42 | 1 | [NzSegmentedItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsegmenteditem.md) |
 | 0.42 | 1 | [TabList](headlessui-vue-tablist.md) |
+| 0.42 | 1 | [NzSegmentedItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsegmenteditem.md) |
 | 0.42 | 1 | [ConfiguredRadioButton](../leboncoin-spark-android/spark-catalog-configuredradiobutton.md) |
 | 0.42 | 1 | [RouterLink](../vuejs-router/vue-router-routerlink.md) |
-| 0.42 | 1 | [Label](headlessui-vue-label.md) |
 | 0.42 | 1 | [CarouselItem](../tusen-ai-naive-ui/naive-ui-carouselitem.md) |
+| 0.42 | 1 | [Label](headlessui-vue-label.md) |
 | 0.42 | 1 | [TabPanel](headlessui-vue-tabpanel.md) |
 | 0.42 | 1 | [DisclosurePanel](headlessui-vue-disclosurepanel.md) |
 | 0.42 | 1 | [Description](headlessui-vue-description.md) |
 | 0.42 | 1 | [PopoverPanel](headlessui-vue-popoverpanel.md) |
-| 0.42 | 1 | [SwitchLabelled](../leboncoin-spark-android/spark-switchlabelled.md) |
-| 0.42 | 1 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md) |
+| 0.42 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
 
 > [!NOTE]
 >
@@ -199,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/radio-group/radio-group.ts`
-- Read on 2026-12-02
-- Fingerprint `2e4dee9d2c52`
+- Read on 2026-12-04
+- Fingerprint `09b2c3c8fe7f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

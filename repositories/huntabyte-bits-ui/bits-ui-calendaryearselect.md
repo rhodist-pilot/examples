@@ -48,9 +48,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/toggle-group/components/toggle-group-item.svelte:ToggleGroupItem
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/toolbar/components/toolbar-group-item.svelte:ToolbarGroupItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 70ea7b515004
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 313ddcefc4c5
 ---
 
 # CalendarYearSelect
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -161,9 +155,9 @@ quadrantChart
     CalendarYearSelect +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     PaginationPage: [0.82, 0.87]
     TabsTrigger +2 tied: [0.69, 0.87]
-    AccordionTrigger +3 tied: [0.57, 0.90]
-    RadioGroupItem: [0.46, 0.83]
-    AlertDialogCancel +6 tied: [0.25, 0.86]
+    AccordionTrigger +3 tied: [0.56, 0.90]
+    RadioGroupItem: [0.45, 0.83]
+    AlertDialogCancel +6 tied: [0.24, 0.86]
     ToolbarLink: [0.22, 0.74]
     MenuRadioItem: [0.12, 0.59]
     MenuItem +2 tied: [0.08, 0.62]
@@ -191,8 +185,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [AccordionItem](bits-ui-accordionitem.md) |
 | 0.26 | 5 | [AccordionContent](bits-ui-accordioncontent.md), [CollapsibleContent](bits-ui-collapsiblecontent.md), [CommandGroup](bits-ui-commandgroup.md), [Separator](bits-ui-separator.md), [Toolbar](bits-ui-toolbar.md) |
 | 0.26 | 2 | [RatingGroupItem](bits-ui-ratinggroupitem.md), [TabsContent](bits-ui-tabscontent.md) |
-| 0.26 | 2 | [AlertDialogAction](bits-ui-alertdialogaction.md), [PopoverClose](bits-ui-popoverclose.md) |
 | 0.26 | 2 | [DateRangeFieldInput](bits-ui-daterangefieldinput.md), [TimeRangeFieldInput](bits-ui-timerangefieldinput.md) |
+| 0.26 | 2 | [AlertDialogAction](bits-ui-alertdialogaction.md), [PopoverClose](bits-ui-popoverclose.md) |
 | 0.26 | 2 | [SelectScrollDownButton](bits-ui-selectscrolldownbutton.md), [SelectScrollUpButton](bits-ui-selectscrollupbutton.md) |
 | 0.26 | 2 | [CommandEmpty](bits-ui-commandempty.md), [CommandSeparator](bits-ui-commandseparator.md) |
 
@@ -203,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/calendar/components/calendar-year-select.svelte`
-- Read on 2026-12-02
-- Fingerprint `70ea7b515004`
+- Read on 2026-12-04
+- Fingerprint `313ddcefc4c5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/time-range-field/components/time-range-field.svelte:TimeRangeField
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-checkbox-item.svelte:MenuCheckboxItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 71f4ebbd0812
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c7079971b591
 ---
 
 # DateRangePicker
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -107,12 +107,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 55% | The component delivers 83.4 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -172,7 +166,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [Menubar](bits-ui-menubar.md) |
 | 0.21 | 1 | [ToolbarGroup](bits-ui-toolbargroup.md) |
 | 0.21 | 1 | [NavigationMenuSub](bits-ui-navigationmenusub.md) |
-| 0.21 | 1 | [Avatar](bits-ui-avatar.md) |
+| 0.22 | 1 | [Avatar](bits-ui-avatar.md) |
 | 0.22 | 1 | [DatePicker](bits-ui-datepicker.md) |
 | 0.22 | 1 | [MenuSubTrigger](bits-ui-menusubtrigger.md) |
 | 0.22 | 1 | [DateField](bits-ui-datefield.md) |
@@ -181,14 +175,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [SelectItem](bits-ui-selectitem.md) |
 | 0.23 | 1 | [CommandItem](bits-ui-commanditem.md) |
 | 0.23 | 1 | [NavigationMenu](bits-ui-navigationmenu.md) |
-| 0.23 | 1 | [MenuRadioItem](bits-ui-menuradioitem.md) |
+| 0.24 | 1 | [MenuRadioItem](bits-ui-menuradioitem.md) |
 | 0.24 | 3 | [MenuItem](bits-ui-menuitem.md), [Meter](bits-ui-meter.md), [Progress](bits-ui-progress.md) |
 | 0.25 | 1 | [ScrollArea](bits-ui-scrollarea.md) |
 | 0.25 | 1 | [ContextMenuTrigger](bits-ui-contextmenutrigger.md) |
 | 0.25 | 1 | [AccordionItem](bits-ui-accordionitem.md) |
 | 0.25 | 1 | [Checkbox](bits-ui-checkbox.md) |
 | 0.25 | 1 | [TimeField](bits-ui-timefield.md) |
-| 0.25 | 4 | [AccordionContent](bits-ui-accordioncontent.md), [CollapsibleContent](bits-ui-collapsiblecontent.md), [CommandGroup](bits-ui-commandgroup.md), [Separator](bits-ui-separator.md) |
+| 0.26 | 4 | [AccordionContent](bits-ui-accordioncontent.md), [CollapsibleContent](bits-ui-collapsiblecontent.md), [CommandGroup](bits-ui-commandgroup.md), [Separator](bits-ui-separator.md) |
 
 > [!NOTE]
 >
@@ -197,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/date-range-picker/components/date-range-picker.svelte`
-- Read on 2026-12-02
-- Fingerprint `71f4ebbd0812`
+- Read on 2026-12-04
+- Fingerprint `c7079971b591`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

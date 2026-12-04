@@ -5,7 +5,7 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
+version: 5.1.0
 score: 88.71
 dimensions:
   accessibility: 1
@@ -37,9 +37,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/CheckBox.kt:Checkbox
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/CheckBox.kt:Standalone
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e50db3913252
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 97545e70eb1f
 ---
 
 # Standalone
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 97% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -96,7 +96,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,13 +134,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Standalone · spark +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     NavigationRailItem: [0.82, 0.49]
-    SparkRadioButton: [0.69, 0.38]
-    Checkbox +1 tied: [0.65, 0.56]
-    ConfiguredChip: [0.43, 0.10]
-    SparkNavigationRailItem: [0.35, 0.44]
-    RadioButtonLabelled: [0.34, 0.43]
-    Tab: [0.23, 0.49]
-    SparkCheckbox: [0.08, 0.40]
+    SparkRadioButton: [0.69, 0.29]
+    Checkbox +1 tied: [0.66, 0.59]
+    ConfiguredChip: [0.42, 0.10]
+    SparkNavigationRailItem: [0.35, 0.38]
+    RadioButtonLabelled: [0.34, 0.42]
+    Tab: [0.23, 0.50]
+    Card · spark: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -160,31 +159,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [SparkNavigationRailItem](spark-sparknavigationrailitem.md) |
 | 0.22 | 1 | [RadioButtonLabelled](spark-radiobuttonlabelled.md) |
 | 0.24 | 1 | [Tab](spark-tab.md) |
-| 0.26 | 1 | [SparkCheckbox](spark-sparkcheckbox.md) |
 | 0.26 | 1 | [Card · spark](spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-card.md) |
+| 0.26 | 1 | [SparkCheckbox](spark-sparkcheckbox.md) |
 | 0.26 | 1 | [RouteToRebrandedIconButton](spark-routetorebrandediconbutton.md) |
 | 0.27 | 1 | [NavigationDrawerItem](spark-navigationdraweritem.md) |
 | 0.28 | 1 | [IconButton](spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
 | 0.28 | 1 | [CheckboxLabelled](spark-checkboxlabelled.md) |
 | 0.29 | 1 | [ConfiguredRadioButton](spark-catalog-configuredradiobutton.md) |
 | 0.30 | 1 | [SparkButtonContrast](spark-sparkbuttoncontrast.md) |
-| 0.31 | 2 | [FilledIconButton](spark-fillediconbutton.md), [FilledTonalIconButton](spark-filledtonaliconbutton.md) |
+| 0.30 | 2 | [FilledIconButton](spark-fillediconbutton.md), [FilledTonalIconButton](spark-filledtonaliconbutton.md) |
 | 0.31 | 1 | [OutlinedIconButton](spark-outlinediconbutton.md) |
 | 0.32 | 3 | [IconButtonFilled](spark-iconbuttonfilled.md), [IconButtonOutlined](spark-iconbuttonoutlined.md), [IconButtonTinted](spark-iconbuttontinted.md) |
 | 0.32 | 2 | [IconButtonContrast](spark-iconbuttoncontrast.md), [IconButtonGhost](spark-iconbuttonghost.md) |
+| 0.32 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
 | 0.32 | 1 | [SparkButtonDanger](spark-sparkbuttondanger.md) |
 | 0.32 | 2 | [SparkButtonPrimary](spark-sparkbuttonprimary.md), [SparkButtonSecondary](spark-sparkbuttonsecondary.md) |
 | 0.32 | 1 | [Card · spark](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-card.md) |
 | 0.32 | 1 | [SparkButtonAi](spark-sparkbuttonai.md) |
-| 0.32 | 1 | [ButtonFilled](spark-buttonfilled.md) |
+| 0.33 | 1 | [ButtonFilled](spark-buttonfilled.md) |
 | 0.33 | 1 | [SnackbarAction](spark-snackbaraction.md) |
 | 0.33 | 2 | [ButtonContrast](spark-buttoncontrast.md), [ButtonGhost](spark-buttonghost.md) |
 | 0.33 | 1 | [SparkNavigationDrawerItem](spark-sparknavigationdraweritem.md) |
 | 0.33 | 1 | [SparkTab](spark-sparktab.md) |
 | 0.33 | 1 | [ConfigedCheckbox](spark-catalog-configedcheckbox.md) |
 | 0.33 | 1 | [SparkChipSelectable](spark-sparkchipselectable.md) |
-| 0.33 | 1 | [RouteToRebrandedButton](spark-routetorebrandedbutton.md) |
-| 0.34 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
 
 > [!NOTE]
 >
@@ -193,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/toggles/RadioButton.kt`
-- Read on 2026-12-02
-- Fingerprint `e50db3913252`
+- Read on 2026-12-04
+- Fingerprint `97545e70eb1f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

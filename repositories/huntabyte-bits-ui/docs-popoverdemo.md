@@ -44,9 +44,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-built-in-transition.tsx:Home
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-controlled-trigger-id.svelte:TooltipDemoControlledTriggerId
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4ccc2d872c58
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0c79a0cd876c
 ---
 
 # PopoverDemo
@@ -152,10 +152,10 @@ Popover.Root
 | :--- | :--- | ---: |
 | [ImageSquare](../haruaki07-phosphor-svelte/i/phosphor-svelte-imagesquare.md) | `phosphor-svelte/lib/ImageSquare` | 57.5 |
 | [LinkSimpleHorizontalBreak](../haruaki07-phosphor-svelte/l/phosphor-svelte-linksimplehorizontalbreak.md) | `phosphor-svelte/lib/LinkSimpleHorizontalBreak` | 57.5 |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.0 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 72.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 76.6 |
 | Separator.Root | `bits-ui` | _not audited_ |
 | Toggle.Root | `bits-ui` | _not audited_ |
 
@@ -233,7 +233,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/popover-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `4ccc2d872c58`
+- Read on 2026-12-04
+- Fingerprint `0c79a0cd876c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

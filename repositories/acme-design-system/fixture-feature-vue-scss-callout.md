@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.1.0
-score: 88.15
+score: 88.63
 dimensions:
   accessibility: 1
   api-design: 1
@@ -19,7 +19,7 @@ dimensions:
   resilience: 1
   security: 1
   testing: 0.5692
-  token-compliance: 0.6949
+  token-compliance: 0.7341
   versioning: null
 findings: 5
 failing:
@@ -33,16 +33,16 @@ similar:
   - acme/storefront#src/components/CartBadge.vue:CartBadge
   - AcmeKit#Sources/Badge.swift:Badge
   - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerIndicatorUIControl.swift:ProgressTrackerIndicatorUIControl
-  - leboncoin/spark-ios#Modules/Components/Badge/Sources/Core/View/Deprecated/BadgeUIView.swift:BadgeUIView
+  - leboncoin/spark-ios#Modules/Components/Snackbar/Sources/Core/View/Deprecated/UIKit/SnackbarUIView.swift:SnackbarUIView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d20b9f0396ad
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f6b4f659f2f2
 ---
 
 # Callout
 
-[← all components](../../README.md) · 88.2 · vue · acme/design-system
+[← all components](../../README.md) · 88.6 · vue · acme/design-system
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -52,7 +52,7 @@ fingerprint: d20b9f0396ad
 radar-beta
   title Callout
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Callout"]{1.000, 0.695, 1.000, 1.000, 0.569, 1.000, 1.000, 1.000, 0.333, 1.000, 1.000, 1.000}
+  curve c["Callout"]{1.000, 0.734, 1.000, 1.000, 0.569, 1.000, 1.000, 1.000, 0.333, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -61,13 +61,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 9 of 9 | 100% |
-| Design Token Compliance | 0.12 | 60% | 6 of 7 | 69% |
+| Design Token Compliance | 0.12 | 60% | 6 of 7 | 73% |
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 33%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -91,7 +91,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -121,14 +120,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Callout: [0.93, 0.50] radius: 8, color: #1a7f37
-    PromoBanner: [0.82, 0.12]
-    CartBadge: [0.47, 0.21]
-    Badge · AcmeKit: [0.34, 0.22]
-    ProgressTrackerIndicatorUIControl: [0.30, 0.22]
-    BadgeUIView: [0.30, 0.21]
-    SnackbarUIView: [0.18, 0.10]
-    TabItemUIView: [0.09, 0.31]
-    ButtonUIView: [0.08, 0.27]
+    PromoBanner: [0.82, 0.11]
+    CartBadge: [0.48, 0.20]
+    Badge · AcmeKit: [0.35, 0.21]
+    ProgressTrackerIndicatorUIControl: [0.32, 0.21]
+    SnackbarUIView: [0.16, 0.12]
+    BadgeUIView: [0.13, 0.16]
+    ButtonUIView: [0.11, 0.18]
+    PriceTag · acme/design-system: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -143,37 +142,37 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [CartBadge](../acme-storefront/acme-storefront-cartbadge.md) |
 | 0.34 | 1 | [Badge · AcmeKit](../acmekit/sources-badge.md) |
 | 0.34 | 1 | [ProgressTrackerIndicatorUIControl](../leboncoin-spark-ios/spark-progresstrackerindicatoruicontrol.md) |
-| 0.34 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
 | 0.35 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
-| 0.36 | 1 | [TabItemUIView](../leboncoin-spark-ios/spark-tabitemuiview.md) |
+| 0.36 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
 | 0.36 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
 | 0.36 | 1 | [PriceTag · acme/design-system](installed-pods-sources-storefront-pricetag.md) |
+| 0.37 | 1 | [TabItemUIView](../leboncoin-spark-ios/spark-tabitemuiview.md) |
 | 0.37 | 1 | [Button](fixture-feature-react-composition-button.md) |
-| 0.37 | 1 | [TextLinkUIView](../leboncoin-spark-ios/spark-textlinkuiview.md) |
-| 0.38 | 1 | [ChipUIView](../leboncoin-spark-ios/spark-chipuiview.md) |
-| 0.38 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
 | 0.38 | 1 | [TabSegmentUIControl](../leboncoin-spark-ios/spark-tabsegmentuicontrol.md) |
-| 0.38 | 2 | [SparkUIRatingDisplay](../leboncoin-spark-ios/spark-sparkuiratingdisplay.md), [SparkUIXXX](../leboncoin-spark-ios/spark-claude-skills-spark-component-view-template-uikit-sparkuixxx-sparkuixxx.md) |
-| 0.39 | 1 | [SparkUIChip](../leboncoin-spark-ios/spark-sparkuichip.md) |
-| 0.39 | 5 | [DateHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-dateheader.md), [DecadeHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-decadeheader.md), [MonthHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-monthheader.md), [QuarterHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-quarterheader.md), [YearHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-yearheader.md) |
-| 0.39 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
-| 0.39 | 1 | [AvatarLetterState](../leboncoin-spark-android/spark-avatarletterstate.md) |
-| 0.39 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
-| 0.39 | 1 | [Tooltip](acme-react-tooltip.md) |
+| 0.38 | 5 | [DateHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-dateheader.md), [DecadeHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-decadeheader.md), [MonthHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-monthheader.md), [QuarterHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-quarterheader.md), [YearHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-yearheader.md) |
+| 0.38 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
+| 0.38 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
 | 0.39 | 1 | [CheckboxControlUIView](../leboncoin-spark-ios/spark-checkboxcontroluiview.md) |
+| 0.39 | 1 | [AvatarLetterState](../leboncoin-spark-android/spark-avatarletterstate.md) |
+| 0.39 | 1 | [Tooltip](acme-react-tooltip.md) |
 | 0.39 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
-| 0.39 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
 | 0.39 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
+| 0.39 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
 | 0.39 | 1 | [PriceTag · @acme/storefront](../acme-storefront/acme-storefront-pricetag.md) |
-| 0.39 | 1 | [FormFieldUIView](../leboncoin-spark-ios/spark-formfielduiview.md) |
-| 0.39 | 1 | [RatingDisplayUIView](../leboncoin-spark-ios/spark-ratingdisplayuiview.md) |
 | 0.39 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
-| 0.39 | 1 | [TabUIView](../leboncoin-spark-ios/spark-tabuiview.md) |
-| 0.40 | 1 | [SparkUISegmentedGauge](../leboncoin-spark-ios/spark-sparkuisegmentedgauge.md) |
-| 0.40 | 1 | [Badge · @acme/react](acme-react-badge.md) |
-| 0.40 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
-| 0.40 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
 | 0.40 | 1 | [CollapsibleHiddenUntilFoundTest](../sveltejs-kit/tests-collapsiblehiddenuntilfoundtest.md) |
+| 0.40 | 1 | [TextLinkUIView](../leboncoin-spark-ios/spark-textlinkuiview.md) |
+| 0.40 | 1 | [Badge · @acme/react](acme-react-badge.md) |
+| 0.40 | 1 | [AccordionDemoCustomItem](../huntabyte-bits-ui/docs-accordiondemocustomitem.md) |
+| 0.40 | 1 | [EmptyExamplesState](../leboncoin-spark-android/spark-catalog-emptyexamplesstate.md) |
+| 0.40 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
+| 0.40 | 1 | [MicroAnimationContentUIView](../leboncoin-spark-ios/spark-microanimationcontentuiview.md) |
+| 0.40 | 1 | [Banner](fixture-feature-rhodist-ignore-banner.md) |
+| 0.40 | 1 | [SparkUIChip](../leboncoin-spark-ios/spark-sparkuichip.md) |
+| 0.40 | 2 | [ButtonSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-buttonslottable.md), [ButtonSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-buttonslottable.md) |
+| 0.40 | 1 | [Field](fixture-feature-lit-base-class-field.md) |
+| 0.40 | 1 | [CarouselArrow](../tusen-ai-naive-ui/naive-ui-carouselarrow.md) |
+| 0.40 | 1 | [Chip](fixture-feature-vue-indirection-chip.md) |
 
 > [!NOTE]
 >
@@ -182,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `feature-vue-scss/src/Callout/Callout.vue`
-- Read on 2026-12-02
-- Fingerprint `d20b9f0396ad`
+- Read on 2026-12-04
+- Fingerprint `f6b4f659f2f2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -32,14 +32,14 @@ failing:
   - visual-regression-baseline
 similar:
   - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Single/View/UIKit/Container/ProgressBarContainerUIView.swift:ProgressBarContainerUIView
-  - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarMainUIViewDeprecated.swift:ProgressBarMainUIViewDeprecated
   - leboncoin/spark-ios#Modules/Components/Spinner/Sources/Core/View/Deprecated/SpinnerUIView.swift:SpinnerUIView
+  - leboncoin/spark-ios#Modules/Components/Icon/Sources/Core/View/Deprecated/IconUIView.swift:IconUIView
+  - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarMainUIViewDeprecated.swift:ProgressBarMainUIViewDeprecated
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/TabGroupDefaults.kt:Indicator
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/TabRowDefaults.kt:Indicator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 06c9f3e75900
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2987402748ab
 ---
 
 # SparkUISpinner
@@ -62,40 +62,33 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 3 | 24%, below threshold |
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 97% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
 | Accessibility tests | Testing | 0% | The component's tests assert that it is accessible. | Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
+| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,14 +114,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkUISpinner: [0.93, 0.50] radius: 8, color: #1a7f37
-    ProgressBarContainerUIView: [0.82, 0.71]
-    ProgressBarMainUIViewDeprecated: [0.29, 0.60]
-    SpinnerUIView: [0.28, 0.40]
-    Indicator · spark +1 tied: [0.16, 0.73]
-    DividerSeparatorUIView: [0.14, 0.72]
-    CheckboxControlUIView: [0.13, 0.41]
-    RadioButtonToggleUIView: [0.10, 0.33]
-    IconUIView: [0.08, 0.10]
+    ProgressBarContainerUIView: [0.82, 0.69]
+    SpinnerUIView: [0.71, 0.47]
+    IconUIView: [0.33, 0.10]
+    ProgressBarMainUIViewDeprecated: [0.28, 0.59]
+    Indicator · spark +1 tied: [0.13, 0.68]
+    DividerSeparatorUIView: [0.12, 0.67]
+    CheckboxControlUIView: [0.11, 0.39]
+    RadioButtonToggleUIView: [0.08, 0.32]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -140,36 +133,37 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.04 | 1 | [ProgressBarContainerUIView](spark-progressbarcontaineruiview.md) |
+| 0.06 | 1 | [SpinnerUIView](spark-spinneruiview.md) |
+| 0.15 | 1 | [IconUIView](spark-iconuiview.md) |
 | 0.16 | 1 | [ProgressBarMainUIViewDeprecated](spark-progressbarmainuiviewdeprecated.md) |
-| 0.16 | 1 | [SpinnerUIView](spark-spinneruiview.md) |
-| 0.20 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
+| 0.19 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.20 | 1 | [DividerSeparatorUIView](spark-dividerseparatoruiview.md) |
 | 0.20 | 1 | [CheckboxControlUIView](spark-checkboxcontroluiview.md) |
 | 0.21 | 1 | [RadioButtonToggleUIView](spark-radiobuttontoggleuiview.md) |
-| 0.21 | 1 | [IconUIView](spark-iconuiview.md) |
-| 0.22 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
-| 0.22 | 2 | [SparkUIRatingDisplay](spark-sparkuiratingdisplay.md), [SparkUIXXX](spark-claude-skills-spark-component-view-template-uikit-sparkuixxx-sparkuixxx.md) |
-| 0.22 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
-| 0.22 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
+| 0.21 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
+| 0.21 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
 | 0.22 | 1 | [FormFieldDynamicUIView](spark-formfielddynamicuiview.md) |
-| 0.22 | 1 | [DragHandle](../leboncoin-spark-android/spark-draghandle.md) |
+| 0.22 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.22 | 1 | [ProgressTrackerTrackUIView](spark-progresstrackertrackuiview.md) |
+| 0.22 | 1 | [DragHandle](../leboncoin-spark-android/spark-draghandle.md) |
 | 0.22 | 1 | [SparkUIBadge](spark-sparkuibadge.md) |
-| 0.22 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
 | 0.22 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
-| 0.23 | 1 | [RatingStarUIView](spark-ratingstaruiview.md) |
-| 0.23 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
-| 0.23 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
-| 0.23 | 3 | [TagFilled](../leboncoin-spark-android/spark-tagfilled.md), [TagOutlined](../leboncoin-spark-android/spark-tagoutlined.md), [TagTinted](../leboncoin-spark-android/spark-tagtinted.md) |
+| 0.22 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
+| 0.22 | 1 | [RatingStarUIView](spark-ratingstaruiview.md) |
+| 0.22 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
+| 0.22 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.23 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.23 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
-| 0.23 | 2 | [SegmentedGauge](../leboncoin-spark-android/spark-segmentedgauge.md), [SegmentedGaugeShort](../leboncoin-spark-android/spark-segmentedgaugeshort.md) |
+| 0.23 | 3 | [TagFilled](../leboncoin-spark-android/spark-tagfilled.md), [TagOutlined](../leboncoin-spark-android/spark-tagoutlined.md), [TagTinted](../leboncoin-spark-android/spark-tagtinted.md) |
 | 0.23 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
-| 0.23 | 1 | [ColorItemShape](sparkdemo-coloritemshape.md) |
-| 0.23 | 1 | [SparkUISnackbar](spark-sparkuisnackbar.md) |
 | 0.23 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
-| 0.23 | 1 | [Col](../ant-design-ant-design/antd-col.md) |
+| 0.23 | 2 | [SegmentedGauge](../leboncoin-spark-android/spark-segmentedgauge.md), [SegmentedGaugeShort](../leboncoin-spark-android/spark-segmentedgaugeshort.md) |
 | 0.23 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
+| 0.23 | 1 | [ColorItemShape](sparkdemo-coloritemshape.md) |
+| 0.23 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
+| 0.23 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
+| 0.23 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
+| 0.23 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
 
 > [!NOTE]
 >
@@ -178,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Spinner/Sources/Core/View/SparkUISpinner.swift`
-- Read on 2026-12-02
-- Fingerprint `06c9f3e75900`
+- Read on 2026-12-04
+- Fingerprint `2987402748ab`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

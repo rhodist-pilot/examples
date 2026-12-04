@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 42.38
+version: 5.1.0
+score: 59.66
 dimensions:
   accessibility: null
   api-design: 0.6667
@@ -19,11 +19,10 @@ dimensions:
   resilience: null
   security: 1
   testing: 0
-  token-compliance: 0.2222
-  versioning: null
-findings: 14
+  token-compliance: 1
+  versioning: 1
+findings: 12
 failing:
-  - color-tokens
   - component-description
   - edge-case-coverage
   - element-access
@@ -31,7 +30,6 @@ failing:
   - input-documentation
   - input-naming
   - locale-aware-formatting
-  - spacing-tokens
   - state-coverage
   - style-overrides
   - test-existence
@@ -44,14 +42,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/NavigationRail.kt:SparkNavigationRail
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tags/Tag.kt:Ai
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b28ea6f0a48f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5030f9d069eb
 ---
 
 # PreviewTheme
 
-[← all components](../../README.md) · 42.4 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 59.7 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -60,8 +58,8 @@ fingerprint: b28ea6f0a48f
 ```mermaid
 radar-beta
   title PreviewTheme
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["PreviewTheme"]{0.222, 0.667, 0.071, 0.000, 0.333, 1.000, 1.000, 0.000, 0.625, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["PreviewTheme"]{1.000, 0.667, 0.071, 0.000, 0.333, 1.000, 1.000, 0.000, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,26 +68,25 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 3 | 22%, below threshold |
+| Design Token Compliance | 0.16 | 60% | 3 of 3 | 100% |
 | API Design | 0.10 | 70% | 3 of 5 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
@@ -97,7 +94,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: useDarkColors, padding, contentPadding, color, content. |
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: color (slot), content (slot). |
 | Locale-aware formatting | Internationalization | 0% | Dates, numbers and currency are formatted for the reader's locale. | Use locale-aware formatting APIs for dates, numbers and currency. A hardcoded format is correct in one locale and wrong in hundreds. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -109,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -124,7 +119,7 @@ SparkTenantTheme
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [PreviewWrapper](spark-core-previewwrapper.md) | — | 46.0 |
+| [PreviewWrapper](spark-core-previewwrapper.md) | — | 63.1 |
 | SparkTenantTheme | — | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -137,14 +132,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PreviewTheme · spark-core: [0.93, 0.50] radius: 8, color: #1a7f37
-    PreviewTheme · spark-catalog: [0.82, 0.50]
-    PreviewWrapper: [0.66, 0.53]
-    SparkTenantTheme · spark-core: [0.29, 0.67]
-    SparkNavigationRail: [0.17, 0.77]
-    Ai: [0.11, 0.90]
-    TagFilled +2 tied: [0.10, 0.77]
-    SegmentedGauge +1 tied: [0.10, 0.79]
-    SparkTenantTheme · spark-catalog: [0.08, 0.67]
+    PreviewTheme · spark-catalog: [0.82, 0.45]
+    PreviewWrapper: [0.66, 0.55]
+    SparkTenantTheme · spark-core: [0.29, 0.49]
+    SparkNavigationRail: [0.16, 0.83]
+    Ai: [0.11, 0.88]
+    TagFilled +2 tied: [0.10, 0.88]
+    SegmentedGauge +1 tied: [0.09, 0.90]
+    SparkTenantTheme · spark-catalog: [0.08, 0.49]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -157,7 +152,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.15 | 1 | [PreviewTheme · spark-catalog](spark-catalog-previewtheme.md) |
 | 0.17 | 1 | [PreviewWrapper](spark-core-previewwrapper.md) |
-| 0.23 | 1 | [SparkTenantTheme · spark-core](spark-core-sparktenanttheme.md) |
+| 0.22 | 1 | [SparkTenantTheme · spark-core](spark-core-sparktenanttheme.md) |
 | 0.24 | 1 | [SparkNavigationRail](spark-sparknavigationrail.md) |
 | 0.25 | 1 | [Ai](spark-ai.md) |
 | 0.25 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
@@ -168,16 +163,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [NavigationRail](spark-navigationrail.md) |
 | 0.26 | 1 | [BadgedBox](spark-badgedbox.md) |
 | 0.26 | 8 | [EmphasizeDim1](spark-core-emphasizedim1.md), [EmphasizeDim2](spark-core-emphasizedim2.md), [EmphasizeDim3](spark-core-emphasizedim3.md), [EmphasizeDim4](spark-core-emphasizedim4.md), [EmphasizeDim5](spark-core-emphasizedim5.md), [EmphasizeDisable](spark-core-emphasizedisable.md) and 2 more |
+| 0.26 | 1 | [SparkFeatureFlagProvider](spark-core-sparkfeatureflagprovider.md) |
 | 0.27 | 2 | [ListItem](spark-listitem.md), [SparkListItem](spark-sparklistitem.md) |
 | 0.27 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
-| 0.27 | 1 | [HighlightOutlined](spark-highlightoutlined.md) |
 | 0.27 | 1 | [TooltipBox](spark-tooltipbox.md) |
+| 0.27 | 1 | [HighlightOutlined](spark-highlightoutlined.md) |
 | 0.27 | 1 | [SparkTag](spark-sparktag.md) |
 | 0.27 | 5 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](spark-sparkpermanentdrawersheet.md) |
 | 0.28 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
 | 0.28 | 1 | [Horizontal](spark-horizontal.md) |
+| 0.28 | 1 | [Menu.Item](../ant-design-ant-design/antd-menu-item.md) |
 | 0.28 | 1 | [Decoration](spark-decoration.md) |
-| 0.28 | 2 | [HighlightElevated](spark-highlightelevated.md), [HighlightFlat](spark-highlightflat.md) |
 
 > [!NOTE]
 >
@@ -186,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-core/src/commonMain/kotlin/com/adevinta/spark/SparkTheme.kt`
-- Read on 2026-12-02
-- Fingerprint `b28ea6f0a48f`
+- Read on 2026-12-04
+- Fingerprint `5030f9d069eb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

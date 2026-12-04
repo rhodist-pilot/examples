@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/list/src/ListItem.tsx:ListItem
   - leboncoin/spark-web#packages/components/src/pagination/PaginationEllipsis.tsx:Pagination.Ellipsis
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b8c4b7121c3a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bad48cb2bbb8
 ---
 
 # Li
@@ -132,12 +132,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Li · docs: [0.93, 0.50] radius: 8, color: #1a7f37
-    Li · naive-ui: [0.82, 0.76]
-    Breadcrumb.Separator: [0.27, 0.82]
-    ScrollArea: [0.24, 0.54]
-    ListItem: [0.22, 0.75]
+    Li · naive-ui: [0.82, 0.81]
+    Breadcrumb.Separator: [0.27, 0.81]
+    ScrollArea: [0.24, 0.53]
+    ListItem: [0.22, 0.79]
     Pagination.Ellipsis: [0.12, 0.90]
-    NzCardTab: [0.11, 0.90]
+    NzCardTab: [0.11, 0.89]
     PopoverContent: [0.09, 0.48]
     PropsBindableBadge +1 tied: [0.08, 0.43]
 ```
@@ -174,8 +174,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
 | 0.23 | 1 | [Breadcrumb.Item](../leboncoin-spark-web/spark-ui-components-breadcrumb-item.md) |
 | 0.23 | 1 | [Img](docs-img.md) |
-| 0.23 | 1 | [Callout](docs-callout.md) |
 | 0.23 | 1 | [AlertDescription](docs-alertdescription.md) |
+| 0.23 | 1 | [Callout](docs-callout.md) |
 | 0.23 | 1 | [NzOptionGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptiongroup.md) |
 | 0.23 | 3 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md) |
 
@@ -186,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/markdown/li.svelte`
-- Read on 2026-12-02
-- Fingerprint `b8c4b7121c3a`
+- Read on 2026-12-04
+- Fingerprint `bad48cb2bbb8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

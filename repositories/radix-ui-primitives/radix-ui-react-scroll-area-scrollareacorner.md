@@ -46,9 +46,9 @@ similar:
   - radix-ui/primitives#packages/react/select/src/select.tsx:SelectScrollUpButton
   - radix-ui/primitives#packages/react/slider/src/slider.tsx:SliderThumbProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e62b9fb49023
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8d83090845a9
 ---
 
 # ScrollAreaCorner
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 73% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -125,12 +125,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `packages/react/scroll-area/src/scroll-area.tsx:338` | `no-unused-expressions` | error | Expected expression to be used |
 | `packages/react/scroll-area/src/scroll-area.tsx:340` | `no-unused-expressions` | error | Expected expression to be used |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -158,7 +152,7 @@ quadrantChart
     SelectScrollDownButton +1 tied: [0.60, 0.67]
     SliderThumbProvider: [0.54, 0.47]
     SliderBubbleInput: [0.28, 0.77]
-    CheckboxProvider +2 tied: [0.26, 0.10]
+    CheckboxProvider +2 tied: [0.27, 0.10]
     TabsContent: [0.09, 0.81]
     SelectArrow: [0.08, 0.73]
 ```
@@ -188,12 +182,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [MenuSection](../tailwindlabs-headlessui/headlessui-react-menusection.md) |
 | 0.19 | 1 | [SelectPortal](radix-ui-react-select-selectportal.md) |
 | 0.20 | 1 | [DialogPortal](radix-ui-react-dialog-dialogportal.md) |
-| 0.20 | 1 | [ToastAction](radix-ui-react-toast-toastaction.md) |
 | 0.20 | 1 | [NavProgressBar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-navprogressbar.md) |
+| 0.20 | 1 | [ToastAction](radix-ui-react-toast-toastaction.md) |
 | 0.20 | 3 | [NavigationMenuContent](radix-ui-react-navigation-menu-navigationmenucontent.md), [NavigationMenuIndicator](radix-ui-react-navigation-menu-navigationmenuindicator.md), [NavigationMenuViewport](radix-ui-react-navigation-menu-navigationmenuviewport.md) |
 | 0.20 | 1 | [ComboboxOptions](../tailwindlabs-headlessui/headlessui-react-comboboxoptions.md) |
-| 0.20 | 1 | [CommonGroup](../leboncoin-spark-ios/sparkcomponentselectioncontrols-commongroup.md) |
 | 0.20 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slider-page-page.md) |
+| 0.20 | 1 | [CommonGroup](../leboncoin-spark-ios/sparkcomponentselectioncontrols-commongroup.md) |
 | 0.20 | 1 | [TooltipArrow](radix-ui-react-tooltip-tooltiparrow.md) |
 | 0.21 | 1 | [ProgressTrackerTrackView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackertrackview.md) |
 | 0.21 | 1 | [DialogBackdrop](../tailwindlabs-headlessui/headlessui-react-dialogbackdrop.md) |
@@ -202,7 +196,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [TooltipContent](radix-ui-react-tooltip-tooltipcontent.md) |
 | 0.21 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
 | 0.22 | 1 | [SliderThumb](radix-ui-react-slider-sliderthumb.md) |
-| 0.22 | 3 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md) |
+| 0.22 | 1 | [SwitchGroup](../tailwindlabs-headlessui/headlessui-react-switchgroup.md) |
+| 0.22 | 2 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md) |
 
 > [!NOTE]
 >
@@ -211,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/scroll-area/src/scroll-area.tsx`
-- Read on 2026-12-02
-- Fingerprint `e62b9fb49023`
+- Read on 2026-12-04
+- Fingerprint `8d83090845a9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

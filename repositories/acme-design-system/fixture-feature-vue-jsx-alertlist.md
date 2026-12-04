@@ -36,9 +36,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/blockquote.svelte:Blockquote
   - huntabyte/bits-ui#docs/src/lib/components/markdown/code.svelte:Code
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dfed14718eb9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b33ffbb48d7b
 ---
 
 # AlertList
@@ -68,7 +68,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -125,14 +124,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     AlertList: [0.93, 0.50] radius: 8, color: #1a7f37
-    Blockquote · naive-ui: [0.82, 0.29]
-    P · naive-ui: [0.66, 0.11]
+    Blockquote · naive-ui: [0.82, 0.32]
+    P · naive-ui: [0.66, 0.15]
     Badge +5 tied: [0.53, 0.10]
-    NzBreadCrumbItem: [0.43, 0.30]
-    GradientText: [0.34, 0.13]
-    LogLine: [0.26, 0.27]
-    NzHighlight: [0.17, 0.20]
-    WordCount: [0.08, 0.27]
+    NzBreadCrumbItem: [0.44, 0.30]
+    GradientText: [0.35, 0.17]
+    LogLine: [0.26, 0.30]
+    NzHighlight: [0.16, 0.20]
+    WordCount: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -156,14 +155,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 2 | [RatingDisplay.Count](../leboncoin-spark-web/spark-ui-components-ratingdisplay-count.md), [RatingDisplay.Value](../leboncoin-spark-web/spark-ui-components-ratingdisplay-value.md) |
 | 0.28 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.29 | 1 | [CommandLabel](../huntabyte-bits-ui/bits-ui-commandlabel.md) |
-| 0.29 | 1 | [Indent](../react-component-tree/rc-component-tree-indent.md) |
 | 0.29 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
+| 0.29 | 1 | [Indent](../react-component-tree/rc-component-tree-indent.md) |
 | 0.29 | 1 | [VisuallyHidden · bits-ui](../huntabyte-bits-ui/bits-ui-visuallyhidden.md) |
 | 0.29 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
+| 0.29 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.29 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.30 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden · @radix-ui/react-visually-hidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.30 | 1 | [SortButton](../tusen-ai-naive-ui/naive-ui-sortbutton.md) |
-| 0.30 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.31 | 1 | [PriceTag](../acme-storefront/fixture-installed-storefront-pricetag.md) |
 | 0.31 | 1 | [Callout](../huntabyte-bits-ui/docs-callout.md) |
 | 0.31 | 1 | [Progress](../ant-design-ant-design/antd-components-spin-indicator-progress-progress.md) |
@@ -182,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `feature-vue-jsx/src/Alert/Alert.tsx`
-- Read on 2026-12-02
-- Fingerprint `dfed14718eb9`
+- Read on 2026-12-04
+- Fingerprint `b33ffbb48d7b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

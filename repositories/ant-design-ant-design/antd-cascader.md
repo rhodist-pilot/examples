@@ -42,11 +42,11 @@ similar:
   - ant-design/ant-design#components/select/index.tsx:Select
   - ant-design/ant-design#components/dropdown/dropdown.tsx:Dropdown
   - ant-design/ant-design#components/auto-complete/AutoComplete.tsx:RefAutoComplete
-  - ant-design/ant-design#components/anchor/Anchor.tsx:Anchor
+  - ant-design/ant-design#components/collapse/Collapse.tsx:Collapse
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9a3f9ce8200d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 99a5e6bff9f5
 ---
 
 # Cascader
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 91% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 81% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 12%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -110,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,8 +139,8 @@ quadrantChart
     Select: [0.35, 0.81]
     Dropdown: [0.32, 0.48]
     RefAutoComplete: [0.30, 0.48]
-    Anchor: [0.27, 0.18]
     Collapse: [0.27, 0.90]
+    Anchor: [0.27, 0.18]
     Transfer: [0.22, 0.46]
     InputNumber: [0.08, 0.78]
 ```
@@ -158,8 +157,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [Select](antd-select.md) |
 | 0.35 | 1 | [Dropdown](antd-dropdown.md) |
 | 0.36 | 1 | [RefAutoComplete](antd-refautocomplete.md) |
-| 0.37 | 1 | [Anchor](antd-anchor.md) |
 | 0.37 | 1 | [Collapse](antd-collapse.md) |
+| 0.37 | 1 | [Anchor](antd-anchor.md) |
 | 0.38 | 1 | [Transfer](antd-transfer.md) |
 | 0.42 | 1 | [InputNumber](antd-inputnumber.md) |
 | 0.42 | 1 | [Masonry](antd-masonry.md) |
@@ -167,18 +166,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [Breadcrumb](antd-breadcrumb.md) |
 | 0.44 | 1 | [List.Item](antd-list-item.md) |
 | 0.44 | 1 | [Timeline](antd-timeline.md) |
-| 0.44 | 1 | [Alert](antd-alert.md) |
 | 0.44 | 1 | [Popconfirm](antd-popconfirm.md) |
+| 0.44 | 1 | [Alert](antd-alert.md) |
 | 0.44 | 1 | [Form](antd-form.md) |
 | 0.44 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
 | 0.45 | 1 | [Base](antd-base.md) |
-| 0.46 | 1 | [BackTop](antd-components-float-button-backtop-backtop.md) |
 | 0.46 | 1 | [Form.Item](antd-form-item.md) |
+| 0.46 | 1 | [BackTop](antd-components-float-button-backtop-backtop.md) |
 | 0.46 | 1 | [OverrideProvider](antd-overrideprovider.md) |
-| 0.46 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
 | 0.46 | 1 | [Card](antd-card.md) |
-| 0.47 | 1 | [Watermark](antd-watermark.md) |
+| 0.46 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
 | 0.47 | 1 | [ListItem · antd](antd-components-upload-uploadlist-listitem-listitem.md) |
+| 0.47 | 1 | [Watermark](antd-watermark.md) |
 | 0.47 | 1 | [Input.TextArea](antd-input-textarea.md) |
 | 0.47 | 1 | [List](antd-list.md) |
 | 0.47 | 1 | [CollapsePanel](antd-collapsepanel.md) |
@@ -198,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/cascader/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `9a3f9ce8200d`
+- Read on 2026-12-04
+- Fingerprint `99a5e6bff9f5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

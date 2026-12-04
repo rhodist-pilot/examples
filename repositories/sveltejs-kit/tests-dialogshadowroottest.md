@@ -42,9 +42,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dialog/dialog-shadow-field-test.svelte:DialogShadowFieldTest
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-trigger-detach-test.svelte:TooltipTriggerDetachTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 79e552ff2f5f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 917c9bf4fa28
 ---
 
 # DialogShadowRootTest
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,12 +99,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,12 +127,12 @@ Dialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Dialog.Close](../leboncoin-spark-web/spark-ui-components-dialog-close.md) | `bits-ui` | 80.3 |
-| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 81.6 |
-| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 66.8 |
+| [Dialog.Close](../leboncoin-spark-web/spark-ui-components-dialog-close.md) | `bits-ui` | 81.1 |
+| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 82.3 |
+| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 67.6 |
 | Dialog.Root | `bits-ui` | _not audited_ |
-| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `bits-ui` | 73.9 |
-| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `bits-ui` | 80.3 |
+| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `bits-ui` | 74.6 |
+| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `bits-ui` | 81.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -151,10 +145,10 @@ quadrantChart
     y-axis Low quality --> High quality
     DialogShadowRootTest: [0.93, 0.50] radius: 8, color: #1a7f37
     TooltipTriggerTeardownTest: [0.82, 0.36]
-    TooltipScrollContainerTest: [0.74, 0.36]
+    TooltipScrollContainerTest: [0.75, 0.36]
     CollapsibleReplacementTest: [0.43, 0.21]
     DialogShadowFieldTest: [0.30, 0.39]
-    TooltipTriggerDetachTest: [0.24, 0.36]
+    TooltipTriggerDetachTest: [0.25, 0.36]
     TouchOutsideStopPropagationTest: [0.10, 0.37]
     OneSlidePerMove +1 tied: [0.10, 0.10]
     TooltipSafePolygonIntermediateTargetTest: [0.08, 0.36]
@@ -188,13 +182,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [DropdownMenuInitiallyOpenTest](tests-dropdownmenuinitiallyopentest.md) |
 | 0.23 | 1 | [TooltipSingletonEdgeTest](tests-tooltipsingletonedgetest.md) |
 | 0.23 | 2 | [ComboboxTriggerInputTest](tests-comboboxtriggerinputtest.md), [SelectChildTriggerTest](tests-selectchildtriggertest.md) |
-| 0.24 | 1 | [AccordionNestedTest](tests-accordionnestedtest.md) |
+| 0.23 | 1 | [AccordionNestedTest](tests-accordionnestedtest.md) |
 | 0.24 | 1 | [DialogBodyPointerTest](tests-dialogbodypointertest.md) |
 | 0.24 | 1 | [TooltipSingletonControlledTest](tests-tooltipsingletoncontrolledtest.md) |
 | 0.24 | 1 | [AlertDialogDemo](../huntabyte-bits-ui/docs-alertdialogdemo.md) |
 | 0.24 | 1 | [App](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) |
-| 0.24 | 1 | [AvatarTest](tests-avatartest.md) |
 | 0.24 | 1 | [PopoverEditorToolbarTest](tests-popovereditortoolbartest.md) |
+| 0.24 | 1 | [AvatarTest](tests-avatartest.md) |
 | 0.24 | 1 | [TooltipTetherTest](tests-tooltiptethertest.md) |
 | 0.24 | 1 | [FocusScopeScrollTest](tests-focusscopescrolltest.md) |
 | 0.24 | 1 | [TooltipPopoverTest](tests-tooltippopovertest.md) |
@@ -210,7 +204,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/dialog/dialog-shadow-root-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `79e552ff2f5f`
+- Read on 2026-12-04
+- Fingerprint `917c9bf4fa28`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

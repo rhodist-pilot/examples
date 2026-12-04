@@ -43,12 +43,12 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/select/option-item.component.ts:NzOptionItem
   - NG-ZORRO/ng-zorro-antd#components/select/select-top-control.component.ts:NzSelectTopControl
   - NG-ZORRO/ng-zorro-antd#components/check-list/check-list.component.ts:NzCheckList
-  - NG-ZORRO/ng-zorro-antd#components/pagination/pagination-default.component.ts:NzPaginationDefault
   - NG-ZORRO/ng-zorro-antd#components/table/src/table/table-inner-default.component.ts:NzTableInnerDefault
+  - NG-ZORRO/ng-zorro-antd#components/pagination/pagination-default.component.ts:NzPaginationDefault
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 566a1028ca41
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 90720f90c4a3
 ---
 
 # NzOptionContainer
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 37%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -118,12 +118,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Dependency weight | Performance | 35% | The component delivers 181.9 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Compressed bundle size | Performance | 43% | Gzipped bundle is 21936 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 7 elements, nested 4 deep: 0 interactive, 3 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -160,11 +154,11 @@ quadrantChart
     NzOptionContainer: [0.93, 0.50] radius: 8, color: #1a7f37
     NzOptionItem: [0.82, 0.24]
     NzSelectTopControl: [0.29, 0.33]
-    NzCheckList: [0.20, 0.76]
+    NzCheckList: [0.21, 0.76]
+    NzTableInnerDefault: [0.14, 0.66]
     NzPaginationDefault: [0.14, 0.54]
-    NzTableInnerDefault: [0.13, 0.66]
-    NgAntdColorPreset: [0.11, 0.62]
     NzCascaderOption: [0.11, 0.90]
+    NgAntdColorPreset: [0.11, 0.62]
     NzSelectItem: [0.08, 0.58]
 ```
 
@@ -179,10 +173,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
 | 0.40 | 1 | [NzSelectTopControl](ng-zorro-antd-nzselecttopcontrol.md) |
 | 0.40 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
-| 0.41 | 1 | [NzPaginationDefault](ng-zorro-antd-nzpaginationdefault.md) |
 | 0.41 | 1 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) |
-| 0.41 | 1 | [NgAntdColorPreset](ng-zorro-antd-ngantdcolorpreset.md) |
+| 0.41 | 1 | [NzPaginationDefault](ng-zorro-antd-nzpaginationdefault.md) |
 | 0.41 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.41 | 1 | [NgAntdColorPreset](ng-zorro-antd-ngantdcolorpreset.md) |
 | 0.41 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.42 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.42 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
@@ -204,15 +198,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [NzThSelection](ng-zorro-antd-nzthselection.md) |
 | 0.45 | 1 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) |
 | 0.45 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
-| 0.45 | 1 | [Composite](../floating-ui-floating-ui/floating-ui-react-composite.md) |
 | 0.45 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
+| 0.45 | 1 | [Composite](../floating-ui-floating-ui/floating-ui-react-composite.md) |
 | 0.45 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.45 | 1 | [Form.List](../ant-design-ant-design/antd-form-list.md) |
 | 0.45 | 1 | [StatusProvider](../ant-design-ant-design/antd-statusprovider.md) |
 | 0.45 | 1 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) |
 | 0.45 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
-| 0.45 | 2 | [NzSliderMarks](ng-zorro-antd-nzslidermarks.md), [NzSliderStep](ng-zorro-antd-nzsliderstep.md) |
 | 0.45 | 1 | [NzTreeIndent](ng-zorro-antd-nztreeindent.md) |
+| 0.45 | 2 | [NzSliderMarks](ng-zorro-antd-nzslidermarks.md), [NzSliderStep](ng-zorro-antd-nzsliderstep.md) |
 | 0.45 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
 | 0.45 | 1 | [ComponentsScreen](../leboncoin-spark-android/spark-catalog-componentsscreen.md) |
 
@@ -223,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/select/option-container.component.ts`
-- Read on 2026-12-02
-- Fingerprint `566a1028ca41`
+- Read on 2026-12-04
+- Fingerprint `90720f90c4a3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

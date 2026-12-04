@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 73.28
+version: 5.1.0
+score: 71.2
 dimensions:
   accessibility: null
   api-design: 0.5952
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.86
@@ -42,16 +42,16 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/textfields/SparkTextFieldImpl.kt:Decoration
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/popover/Tooltip.kt:TooltipBox
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/segmentedcontrol/SegmentedControl.kt:SegmentedControlImpl
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/Chip.kt:ChipContent
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/animations/AnimatedNullableVisibility.kt:AnimatedNullableVisibility
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ff0d08187b2d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 651e6a1d5d6b
 ---
 
 # SparkDecorationBox
 
-[← all components](../../README.md) · 73.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 71.2 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -61,7 +61,7 @@ fingerprint: ff0d08187b2d
 radar-beta
   title SparkDecorationBox
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["SparkDecorationBox"]{1.000, 0.595, 0.071, 0.860, 0.333, 0.762, 1.000, 1.000, 0.625, 1.000}
+  curve c["SparkDecorationBox"]{1.000, 0.595, 0.071, 0.860, 0.000, 0.762, 1.000, 1.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 6 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 76% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -110,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,7 +125,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SparkTextField](spark-sparktextfield.md) | 76.0 |
+| [SparkTextField](spark-sparktextfield.md) | 74.3 |
 
 ## How it compares
 
@@ -136,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkDecorationBox: [0.93, 0.50] radius: 8, color: #1a7f37
-    Transition: [0.82, 0.47]
-    Decoration: [0.55, 0.48]
-    TooltipBox: [0.31, 0.69]
-    SegmentedControlImpl: [0.28, 0.50]
-    ChipContent: [0.22, 0.62]
-    AnimatedNullableVisibility: [0.11, 0.52]
-    CatalogConfigurationOverride: [0.11, 0.10]
-    SparkTheme: [0.08, 0.43]
+    Transition: [0.82, 0.46]
+    Decoration: [0.59, 0.48]
+    TooltipBox: [0.38, 0.75]
+    SegmentedControlImpl: [0.35, 0.50]
+    AnimatedNullableVisibility: [0.21, 0.52]
+    CatalogConfigurationOverride: [0.20, 0.10]
+    SparkTheme: [0.18, 0.50]
+    Horizontal: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -158,7 +157,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Decoration](spark-decoration.md) |
 | 0.31 | 1 | [TooltipBox](spark-tooltipbox.md) |
 | 0.31 | 1 | [SegmentedControlImpl](spark-segmentedcontrolimpl.md) |
-| 0.32 | 1 | [ChipContent](spark-chipcontent.md) |
 | 0.32 | 1 | [AnimatedNullableVisibility](spark-catalog-animatednullablevisibility.md) |
 | 0.32 | 1 | [CatalogConfigurationOverride](spark-catalog-catalogconfigurationoverride.md) |
 | 0.33 | 1 | [SparkTheme](spark-core-sparktheme.md) |
@@ -166,6 +164,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [Vertical](spark-vertical.md) |
 | 0.34 | 1 | [SparkTenantTheme · spark-core](spark-core-sparktenanttheme.md) |
 | 0.34 | 2 | [LargeTopAppBar](spark-largetopappbar.md), [MediumTopAppBar](spark-mediumtopappbar.md) |
+| 0.34 | 1 | [SparkFeatureFlagProvider](spark-core-sparkfeatureflagprovider.md) |
 | 0.35 | 1 | [FileUploadPattern](spark-fileuploadpattern.md) |
 | 0.35 | 1 | [ModalNavigationDrawer](spark-modalnavigationdrawer.md) |
 | 0.35 | 1 | [FormItemInput](../ant-design-ant-design/antd-formiteminput.md) |
@@ -174,19 +173,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [BadgedBox](spark-badgedbox.md) |
 | 0.36 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
 | 0.36 | 1 | [PreviewTheme](spark-core-previewtheme.md) |
-| 0.36 | 1 | [FileUploadSingleButton](spark-fileuploadsinglebutton.md) |
 | 0.36 | 1 | [NavigationRail](spark-navigationrail.md) |
-| 0.36 | 1 | [ButtonSingleSelect](spark-buttonsingleselect.md) |
-| 0.36 | 1 | [SparkTabGroup](spark-sparktabgroup.md) |
-| 0.36 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
+| 0.36 | 1 | [FileUploadSingleButton](spark-fileuploadsinglebutton.md) |
 | 0.36 | 1 | [BottomAppBar](spark-bottomappbar.md) |
+| 0.36 | 1 | [SparkTabGroup](spark-sparktabgroup.md) |
+| 0.36 | 1 | [ButtonSingleSelect](spark-buttonsingleselect.md) |
 | 0.36 | 1 | [SparkNavigationRail](spark-sparknavigationrail.md) |
-| 0.36 | 1 | [CollapsePanel](../ant-design-ant-design/antd-collapsepanel.md) |
 | 0.36 | 2 | [IconToggleButtonSample](spark-catalog-icontogglebuttonsample.md), [TagSample](spark-catalog-tagsample.md) |
-| 0.36 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
-| 0.36 | 1 | [SparkTenantTheme · spark-catalog](spark-catalog-sparktenanttheme.md) |
 | 0.36 | 1 | [SectionHeadline](spark-sectionheadline.md) |
+| 0.36 | 1 | [SparkTenantTheme · spark-catalog](spark-catalog-sparktenanttheme.md) |
+| 0.36 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
+| 0.36 | 1 | [CollapsePanel](../ant-design-ant-design/antd-collapsepanel.md) |
 | 0.36 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
+| 0.36 | 2 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md) |
 
 > [!NOTE]
 >
@@ -195,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/textfields/SparkTextFieldImpl.kt`
-- Read on 2026-12-02
-- Fingerprint `ff0d08187b2d`
+- Read on 2026-12-04
+- Fingerprint `651e6a1d5d6b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

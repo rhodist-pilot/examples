@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-custom-anchor.svelte:SelectDemoCustomAnchor
   - huntabyte/bits-ui#docs/src/lib/components/light-switch.svelte:LightSwitch
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 200df106d5ea
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3c75fd0ef309
 ---
 
 # LinkPreviewDemoTransition
@@ -123,7 +123,7 @@ LinkPreview.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Avatar.Fallback | `bits-ui` | _not audited_ |
-| [Avatar.Image](../leboncoin-spark-web/spark-ui-components-avatar-image.md) | `bits-ui` | 80.2 |
+| [Avatar.Image](../leboncoin-spark-web/spark-ui-components-avatar-image.md) | `bits-ui` | 80.9 |
 | Avatar.Root | `bits-ui` | _not audited_ |
 | LinkPreview.Content | `bits-ui` | _not audited_ |
 | LinkPreview.Root | `bits-ui` | _not audited_ |
@@ -196,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/link-preview-demo-transition.svelte`
-- Read on 2026-12-02
-- Fingerprint `200df106d5ea`
+- Read on 2026-12-04
+- Fingerprint `3c75fd0ef309`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

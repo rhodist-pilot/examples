@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/focus-trap/focus-trap.vue:FocusTrap
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combinations/tabs-in-dialog.tsx:App
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 949c6c62d1ea
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4f779a5e0f1f
 ---
 
 # DropdownMenuMultipleTest
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -97,12 +97,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -170,9 +164,9 @@ quadrantChart
     DropdownMenuMultipleTest: [0.93, 0.50] radius: 8, color: #1a7f37
     App · playground-react: [0.82, 0.18]
     Popover: [0.65, 0.25]
-    DropdownWithinDialog: [0.46, 0.32]
-    FocusTrap: [0.40, 0.28]
-    App · playground-react: [0.37, 0.10]
+    DropdownWithinDialog: [0.45, 0.32]
+    FocusTrap: [0.39, 0.28]
+    App · playground-react: [0.36, 0.10]
     TooltipDemoControlledTriggerId: [0.26, 0.30]
     DialogShadowFieldTest: [0.13, 0.44]
     PropCopy: [0.08, 0.33]
@@ -204,16 +198,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [TooltipTriggerDetachTest](tests-tooltiptriggerdetachtest.md) |
 | 0.26 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-popover-popover-home.md) |
 | 0.26 | 1 | [TooltipTetherTest](tests-tooltiptethertest.md) |
-| 0.26 | 1 | [ComboboxWithinDialog](../leboncoin-spark-web/spark-comboboxwithindialog.md) |
 | 0.26 | 2 | [OneSlidePerMove](../leboncoin-spark-web/spark-oneslidepermove.md), [TwoSlidesPerPage](../leboncoin-spark-web/spark-twoslidesperpage.md) |
-| 0.27 | 1 | [RaycastCommand](../huntabyte-bits-ui/docs-raycastcommand.md) |
+| 0.26 | 1 | [ComboboxWithinDialog](../leboncoin-spark-web/spark-comboboxwithindialog.md) |
+| 0.26 | 1 | [RaycastCommand](../huntabyte-bits-ui/docs-raycastcommand.md) |
 | 0.27 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
 | 0.27 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.27 | 1 | [DropdownWithAdjacentButtons](../leboncoin-spark-web/spark-dropdownwithadjacentbuttons.md) |
 | 0.27 | 1 | [DropdownMenuScrollPaddingTest](tests-dropdownmenuscrollpaddingtest.md) |
-| 0.28 | 1 | [TooltipSingletonEdgeTest](tests-tooltipsingletonedgetest.md) |
-| 0.28 | 1 | [AccordionSingleTestControlled](tests-accordionsingletestcontrolled.md) |
-| 0.28 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
+| 0.27 | 1 | [TooltipSingletonEdgeTest](tests-tooltipsingletonedgetest.md) |
+| 0.27 | 1 | [AccordionSingleTestControlled](tests-accordionsingletestcontrolled.md) |
+| 0.27 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
 | 0.28 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
 | 0.28 | 1 | [TailwindIndicator](../huntabyte-bits-ui/docs-tailwindindicator.md) |
 | 0.28 | 1 | [TabsInDialog](../tailwindlabs-headlessui/playground-vue-tabsindialog.md) |
@@ -231,7 +225,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/dropdown-menu/dropdown-menu-multiple-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `949c6c62d1ea`
+- Read on 2026-12-04
+- Fingerprint `4f779a5e0f1f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

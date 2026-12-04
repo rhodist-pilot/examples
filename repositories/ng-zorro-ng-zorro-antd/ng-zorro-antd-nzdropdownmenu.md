@@ -40,9 +40,9 @@ similar:
   - tusen-ai/naive-ui#src/input/src/InputGroup.tsx:InputGroup
   - tusen-ai/naive-ui#src/layout/src/LayoutHeader.tsx:LayoutHeader
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3dabeacb4bd4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8c61e8f21b8d
 ---
 
 # NzDropdownMenu
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -105,12 +105,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 105402 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 15986 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -134,13 +128,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzDropdownMenu: [0.93, 0.50] radius: 8, color: #1a7f37
     NzListItemMetaDescription: [0.82, 0.50]
-    InputGroupLabel: [0.46, 0.21]
-    A +3 tied: [0.45, 0.37]
+    InputGroupLabel: [0.46, 0.26]
+    A +3 tied: [0.45, 0.42]
     Steps: [0.35, 0.10]
     AlertDescription: [0.15, 0.10]
-    NzListItemMetaAvatar: [0.11, 0.36]
+    NzListItemMetaAvatar: [0.12, 0.36]
     KeyCaster: [0.08, 0.16]
-    UploadFileList: [0.08, 0.37]
+    UploadFileList: [0.08, 0.42]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -163,28 +157,28 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.12 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.12 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
 | 0.13 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
-| 0.13 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.13 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
+| 0.13 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.13 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.14 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 | 0.14 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.14 | 1 | [FooterCol](ng-zorro-antd-footercol.md) |
-| 0.15 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
+| 0.14 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.15 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.15 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.15 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
 | 0.15 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
-| 0.16 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
+| 0.15 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
 | 0.16 | 1 | [WaMarkdown](../shoelace-style-webawesome/awesome-me-webawesome-wamarkdown.md) |
 | 0.16 | 1 | [DividerSeparatorUIView](../leboncoin-spark-ios/spark-dividerseparatoruiview.md) |
 | 0.16 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
 | 0.16 | 1 | [ButtonUIImageView](../leboncoin-spark-ios/spark-buttonuiimageview.md) |
 | 0.16 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.16 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
-| 0.16 | 1 | [RatingStarUIView](../leboncoin-spark-ios/spark-ratingstaruiview.md) |
-| 0.16 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
-| 0.16 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
 | 0.16 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
+| 0.16 | 1 | [RatingStarUIView](../leboncoin-spark-ios/spark-ratingstaruiview.md) |
+| 0.16 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
+| 0.16 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
 | 0.17 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.17 | 2 | [Table · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-markdown-table-table.md), [Table · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-table-table-table.md) |
 
@@ -195,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/dropdown/dropdown-menu.component.ts`
-- Read on 2026-12-02
-- Fingerprint `3dabeacb4bd4`
+- Read on 2026-12-04
+- Fingerprint `8c61e8f21b8d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

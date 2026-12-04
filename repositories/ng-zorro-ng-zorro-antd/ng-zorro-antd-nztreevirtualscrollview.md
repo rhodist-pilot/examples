@@ -44,9 +44,9 @@ similar:
   - radix-ui/primitives#packages/react/hover-card/src/hover-card.tsx:HoverCardContent
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuRadioGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5b939df4571f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b7d417567630
 ---
 
 # NzTreeVirtualScrollView
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 52%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -113,12 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 19% | Raw bundle is 40225 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Dependency weight | Performance | 44% | The component delivers 127.9 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -147,12 +141,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTreeVirtualScrollView: [0.93, 0.50] radius: 8, color: #1a7f37
     MenuItem: [0.82, 0.82]
-    Upload.Dragger: [0.69, 0.89]
+    Upload.Dragger: [0.72, 0.89]
     Fieldset: [0.60, 0.90]
-    HoverCardContent +1 tied: [0.49, 0.27]
-    ToolbarToggleItem: [0.35, 0.72]
+    HoverCardContent +1 tied: [0.51, 0.27]
+    ToolbarToggleItem: [0.38, 0.72]
     ListboxOptions: [0.34, 0.82]
-    OneTimePasswordFieldInput: [0.26, 0.39]
+    OneTimePasswordFieldInput: [0.28, 0.39]
     Field: [0.08, 0.90]
 ```
 
@@ -181,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tree-view/tree-virtual-scroll-view.ts`
-- Read on 2026-12-02
-- Fingerprint `5b939df4571f`
+- Read on 2026-12-04
+- Fingerprint `b7d417567630`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

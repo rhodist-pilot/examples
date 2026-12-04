@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#themes/tusimple/src/TsConfigProvider.tsx:TsConfigProvider
   - tusen-ai/naive-ui#src/form/src/FormItemCol.ts:FormItemCol
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f25a7a5292cc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b2ac9313580d
 ---
 
 # NzCountdown
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 42% | Raw bundle is 66539 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -140,13 +134,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzCountdown: [0.93, 0.50] radius: 8, color: #1a7f37
-    SelectionMenu: [0.82, 0.36]
-    DropdownGroup: [0.60, 0.27]
-    NzColorBlock: [0.43, 0.53]
-    TsConfigProvider: [0.25, 0.27]
-    FormItemCol +3 tied: [0.21, 0.37]
+    SelectionMenu: [0.82, 0.42]
+    DropdownGroup: [0.59, 0.34]
+    NzColorBlock: [0.44, 0.53]
+    TsConfigProvider: [0.25, 0.33]
+    FormItemCol +3 tied: [0.22, 0.44]
     ImageIcon: [0.17, 0.10]
-    FilterButton: [0.14, 0.23]
+    FilterButton: [0.15, 0.29]
     ToastPositioner: [0.08, 0.21]
 ```
 
@@ -163,7 +157,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.17 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.17 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
-| 0.18 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
+| 0.17 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
 | 0.18 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.18 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
 | 0.18 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
@@ -178,12 +172,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
 | 0.19 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
 | 0.19 | 1 | [FocusSentinel](../tailwindlabs-headlessui/headlessui-vue-focussentinel.md) |
-| 0.19 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.19 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
-| 0.19 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
+| 0.19 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.19 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
-| 0.20 | 1 | [NModalEnvironment](../tusen-ai-naive-ui/naive-ui-nmodalenvironment.md) |
+| 0.19 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.20 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
+| 0.20 | 1 | [NModalEnvironment](../tusen-ai-naive-ui/naive-ui-nmodalenvironment.md) |
 | 0.20 | 1 | [NzEmptySimple](ng-zorro-antd-nzemptysimple.md) |
 | 0.20 | 5 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingicon.md) |
 
@@ -194,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/statistic/countdown.component.ts`
-- Read on 2026-12-02
-- Fingerprint `f25a7a5292cc`
+- Read on 2026-12-04
+- Fingerprint `b2ac9313580d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

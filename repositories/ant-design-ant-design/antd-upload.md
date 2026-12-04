@@ -41,9 +41,9 @@ similar:
   - react-component/tooltip#es/Tooltip.js:Tooltip
   - react-component/cascader#es/Cascader.js:Cascader
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 09b604697bde
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fc78918b245c
 ---
 
 # Upload
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 5 of 5 | 94% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 71% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 63% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -113,7 +113,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -185,14 +184,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.49 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
 | 0.49 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.49 | 1 | [FloatingLayerContent](../huntabyte-bits-ui/bits-ui-floatinglayercontent.md) |
-| 0.49 | 1 | [AvatarImage](../mui-base-ui/base-ui-react-avatarimage.md) |
 | 0.49 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
+| 0.49 | 1 | [AvatarImage](../mui-base-ui/base-ui-react-avatarimage.md) |
 | 0.49 | 1 | [ImgCrop](../nanxiaobei-antd-img-crop/antd-img-crop-imgcrop.md) |
 | 0.49 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
 | 0.49 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
 | 0.49 | 1 | [PopoverPositioner](../mui-base-ui/base-ui-react-popoverpositioner.md) |
-| 0.50 | 1 | [NodeResizeControl](../xyflow-xyflow/xyflow-react-noderesizecontrol.md) |
 | 0.50 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
+| 0.50 | 1 | [NodeResizeControl](../xyflow-xyflow/xyflow-react-noderesizecontrol.md) |
 | 0.50 | 1 | [MotionTreeNode](../react-component-tree/rc-component-tree-motiontreenode.md) |
 | 0.50 | 1 | [Sources](../ant-design-x/ant-design-x-sources.md) |
 | 0.50 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
@@ -206,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/upload/Upload.tsx`
-- Read on 2026-12-02
-- Fingerprint `09b604697bde`
+- Read on 2026-12-04
+- Fingerprint `fc78918b245c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

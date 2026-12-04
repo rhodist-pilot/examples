@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListNextButton.tsx:ScrollingList.NextButton
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListPrevButton.tsx:ScrollingList.PrevButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7222d391d4bd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fdac6f14cbc1
 ---
 
 # Icon
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 93% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 14%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -116,9 +116,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -157,14 +155,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Icon · ant-design/icons +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Icon · ant-design/icons: [0.82, 0.68]
-    ActionButton: [0.64, 0.26]
+    Icon · ant-design/icons: [0.82, 0.67]
+    ActionButton: [0.64, 0.28]
     ScrollingList.NextButton +1 tied: [0.50, 0.90]
-    ThoughtChain.Item: [0.22, 0.22]
-    NMenuOption: [0.16, 0.74]
-    Steps: [0.16, 0.68]
+    ThoughtChain.Item: [0.21, 0.25]
+    NMenuOption: [0.16, 0.82]
+    Steps: [0.16, 0.67]
     AddButton: [0.09, 0.53]
-    NzSelectClear: [0.08, 0.80]
+    NzSelectClear: [0.08, 0.77]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -183,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [NMenuOption](../tusen-ai-naive-ui/naive-ui-nmenuoption.md) |
 | 0.29 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.29 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
-| 0.30 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
+| 0.29 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
 | 0.30 | 1 | [Sparkline](../vendor-chart-kit/vendor-chart-kit-sparkline.md) |
 | 0.30 | 1 | [Loading](../tusen-ai-naive-ui/naive-ui-loading.md) |
 | 0.30 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
@@ -192,11 +190,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
 | 0.31 | 1 | [Input](../tailwindlabs-headlessui/playground-react-input.md) |
 | 0.31 | 1 | [Img](../huntabyte-bits-ui/docs-img.md) |
-| 0.31 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
 | 0.31 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
+| 0.31 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
 | 0.31 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
-| 0.31 | 1 | [ForwardDividerBubble](../ant-design-x/ant-design-x-forwarddividerbubble.md) |
 | 0.31 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
+| 0.31 | 1 | [ForwardDividerBubble](../ant-design-x/ant-design-x-forwarddividerbubble.md) |
 | 0.31 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
 | 0.31 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
 | 0.31 | 1 | [Button](../tailwindlabs-headlessui/playground-react-button.md) |
@@ -219,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/components/AntdIconLight.js`
-- Read on 2026-12-02
-- Fingerprint `7222d391d4bd`
+- Read on 2026-12-04
+- Fingerprint `fdac6f14cbc1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

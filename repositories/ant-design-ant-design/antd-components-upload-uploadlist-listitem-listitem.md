@@ -48,9 +48,9 @@ similar:
   - ant-design/ant-design#components/masonry/Masonry.tsx:Masonry
   - ant-design/ant-design#components/transfer/Actions.tsx:Transfer.Operation
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4fa9a20e5e63
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f80209d9886e
 ---
 
 # ListItem
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 66%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 38%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -125,7 +125,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,14 +146,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ListItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    Watermark: [0.82, 0.66]
-    Pagination: [0.62, 0.58]
-    ColorTrigger: [0.61, 0.58]
-    Masonry: [0.56, 0.64]
-    Transfer.Operation: [0.48, 0.67]
-    Chip: [0.23, 0.90]
-    RefAutoComplete: [0.09, 0.66]
-    BorderBeam: [0.08, 0.64]
+    Watermark: [0.82, 0.89]
+    Pagination: [0.66, 0.70]
+    ColorTrigger: [0.65, 0.68]
+    Masonry: [0.61, 0.82]
+    Transfer.Operation: [0.55, 0.90]
+    RefAutoComplete: [0.23, 0.88]
+    BorderBeam: [0.22, 0.83]
+    DrawerPanel: [0.08, 0.82]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -166,18 +165,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.40 | 1 | [Watermark](antd-watermark.md) |
-| 0.40 | 1 | [Pagination](antd-pagination.md) |
+| 0.41 | 1 | [Pagination](antd-pagination.md) |
 | 0.41 | 1 | [ColorTrigger](antd-colortrigger.md) |
 | 0.41 | 1 | [Masonry](antd-masonry.md) |
 | 0.41 | 1 | [Transfer.Operation](antd-transfer-operation.md) |
-| 0.42 | 1 | [Chip](../leboncoin-spark-android/spark-chip.md) |
 | 0.43 | 1 | [RefAutoComplete](antd-refautocomplete.md) |
 | 0.43 | 1 | [BorderBeam](antd-borderbeam.md) |
 | 0.43 | 1 | [DrawerPanel](antd-drawerpanel.md) |
-| 0.43 | 1 | [MasonryItem](antd-masonryitem.md) |
-| 0.44 | 1 | [ChipSelectable](../leboncoin-spark-android/spark-chipselectable.md) |
+| 0.44 | 1 | [MasonryItem](antd-masonryitem.md) |
 | 0.44 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
 | 0.44 | 1 | [UploadList](antd-uploadlist.md) |
+| 0.44 | 1 | [Indicator](../leboncoin-spark-android/spark-com-adevinta-spark-components-gauge-segmentedgauge-1b7266ed-indicator.md) |
 | 0.44 | 1 | [Anchor](antd-anchor.md) |
 | 0.44 | 1 | [ConfiguredHighlightedCard](../leboncoin-spark-android/spark-catalog-configuredhighlightedcard.md) |
 | 0.44 | 1 | [Autofill](../leboncoin-spark-android/spark-core-autofill.md) |
@@ -191,19 +189,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [Cell](../leboncoin-spark-android/spark-cell.md) |
 | 0.45 | 1 | [OutlinedBorderContainerBox](../leboncoin-spark-android/spark-outlinedbordercontainerbox.md) |
 | 0.45 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
-| 0.45 | 1 | [Space.Compact](antd-space-compact.md) |
-| 0.46 | 1 | [Skeleton](antd-skeleton.md) |
+| 0.46 | 1 | [Space.Compact](antd-space-compact.md) |
 | 0.46 | 1 | [ScrollBar](../react-component-virtual-list/rc-component-virtual-list-scrollbar.md) |
+| 0.46 | 1 | [Skeleton](antd-skeleton.md) |
 | 0.46 | 1 | [Progress](antd-components-image-progress-progress.md) |
 | 0.46 | 1 | [Card.Grid](antd-card-grid.md) |
-| 0.46 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
 | 0.46 | 1 | [Popover](antd-popover.md) |
-| 0.46 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
-| 0.46 | 1 | [Carousel](antd-carousel.md) |
+| 0.46 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
 | 0.46 | 1 | [ComponentsScreen](../leboncoin-spark-android/spark-catalog-componentsscreen.md) |
-| 0.46 | 1 | [Meta](antd-meta.md) |
+| 0.46 | 1 | [Carousel](antd-carousel.md) |
+| 0.46 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
 | 0.46 | 2 | [ProgressTrackerColumn](../leboncoin-spark-android/spark-progresstrackercolumn.md), [ProgressTrackerRow](../leboncoin-spark-android/spark-progresstrackerrow.md) |
+| 0.46 | 1 | [Meta](antd-meta.md) |
 | 0.46 | 1 | [ColorPresets](antd-colorpresets.md) |
+| 0.46 | 1 | [Col](antd-col.md) |
 
 > [!NOTE]
 >
@@ -212,7 +211,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/upload/UploadList/ListItem.tsx`
-- Read on 2026-12-02
-- Fingerprint `4fa9a20e5e63`
+- Read on 2026-12-04
+- Fingerprint `f80209d9886e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

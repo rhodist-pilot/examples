@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/codebox/highlight.component.ts:NzHighlight
   - tusen-ai/naive-ui#src/typography/src/p.tsx:P
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bc7135ecb7f5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b22b24130476
 ---
 
 # NzSkeletonElementInput
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -98,12 +98,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -125,13 +119,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzSkeletonElementInput: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSkeletonElementAvatar +1 tied: [0.82, 0.50]
-    LogLine: [0.58, 0.34]
-    NzHighlight: [0.50, 0.23]
+    LogLine: [0.59, 0.38]
+    NzHighlight: [0.51, 0.19]
     P · naive-ui: [0.28, 0.10]
-    Blockquote · naive-ui: [0.23, 0.37]
-    A11YLabel: [0.10, 0.63]
-    Label +1 tied: [0.09, 0.50]
-    NzSkeletonElementImage: [0.08, 0.47]
+    Blockquote · naive-ui: [0.24, 0.41]
+    Label +1 tied: [0.10, 0.50]
+    NzSkeletonElementImage: [0.09, 0.46]
+    GradientText: [0.08, 0.14]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -147,11 +141,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.08 | 1 | [NzHighlight](ng-zorro-antd-nzhighlight.md) |
 | 0.10 | 1 | [P · naive-ui](../tusen-ai-naive-ui/naive-ui-p.md) |
 | 0.11 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
-| 0.12 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.12 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.12 | 1 | [NzSkeletonElementImage](ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.12 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
 | 0.13 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
+| 0.13 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.14 | 1 | [AvatarFallback](../radix-ui-primitives/radix-ui-react-avatar-avatarfallback.md) |
 | 0.14 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
 | 0.14 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
@@ -177,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/skeleton/skeleton-element.component.ts`
-- Read on 2026-12-02
-- Fingerprint `bc7135ecb7f5`
+- Read on 2026-12-04
+- Fingerprint `b22b24130476`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

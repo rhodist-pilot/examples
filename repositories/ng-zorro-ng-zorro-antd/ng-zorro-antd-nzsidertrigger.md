@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/notification/src/NotificationProvider.tsx:NotificationProvider
   - NG-ZORRO/ng-zorro-antd#components/core/form/nz-form-item-feedback-icon.component.ts:NzFormItemFeedbackIcon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f77d424ac4f5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b7759af671ce
 ---
 
 # NzSiderTrigger
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 39% | Raw bundle is 34007 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 2 deep: 0 interactive, 3 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -146,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzSiderTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTreeDropIndicator: [0.82, 0.49]
-    Time: [0.55, 0.30]
-    DropdownOption: [0.55, 0.10]
-    NotificationProvider: [0.48, 0.27]
-    NzFormItemFeedbackIcon: [0.24, 0.55]
-    NzTreeNodeSwitcher: [0.16, 0.33]
-    UploadProgress: [0.14, 0.26]
-    ListyWithForwardRef: [0.08, 0.27]
+    NzTreeDropIndicator: [0.82, 0.48]
+    Time: [0.60, 0.35]
+    DropdownOption: [0.59, 0.10]
+    NotificationProvider: [0.49, 0.31]
+    NzFormItemFeedbackIcon: [0.22, 0.57]
+    UploadProgress: [0.13, 0.29]
+    NzTreeNodeSwitcher: [0.10, 0.29]
+    ListyWithForwardRef: [0.08, 0.23]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,37 +161,37 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [NzTreeDropIndicator](ng-zorro-antd-nztreedropindicator.md) |
 | 0.18 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.18 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
-| 0.19 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
-| 0.20 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
-| 0.20 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
+| 0.18 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
+| 0.19 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.20 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
+| 0.20 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.20 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
-| 0.20 | 1 | [Badge](../leboncoin-spark-android/spark-badge.md) |
 | 0.20 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
+| 0.20 | 1 | [Badge](../leboncoin-spark-android/spark-badge.md) |
 | 0.21 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
 | 0.21 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
-| 0.22 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
-| 0.22 | 1 | [NScrollbar](../tusen-ai-naive-ui/naive-ui-nscrollbar.md) |
-| 0.22 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
-| 0.22 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
+| 0.21 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
+| 0.21 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
+| 0.21 | 1 | [NScrollbar](../tusen-ai-naive-ui/naive-ui-nscrollbar.md) |
+| 0.21 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.22 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.22 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.22 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
 | 0.22 | 1 | [Skeleton](../tusen-ai-naive-ui/naive-ui-skeleton.md) |
-| 0.23 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
+| 0.22 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
+| 0.22 | 1 | [MotionWrapper](../tusen-ai-naive-ui/naive-ui-motionwrapper.md) |
+| 0.22 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
+| 0.22 | 1 | [CollapseTransition](../tusen-ai-naive-ui/naive-ui-collapsetransition.md) |
+| 0.22 | 1 | [ListboxOptions](../tailwindlabs-headlessui/headlessui-react-listboxoptions.md) |
+| 0.22 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.23 | 1 | [Illustration](../leboncoin-spark-android/spark-illustration.md) |
-| 0.23 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
-| 0.23 | 1 | [MotionWrapper](../tusen-ai-naive-ui/naive-ui-motionwrapper.md) |
-| 0.23 | 1 | [CollapseTransition](../tusen-ai-naive-ui/naive-ui-collapsetransition.md) |
-| 0.23 | 1 | [ListboxOptions](../tailwindlabs-headlessui/headlessui-react-listboxoptions.md) |
-| 0.23 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.23 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
 | 0.23 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
 | 0.23 | 1 | [MenuItems](../tailwindlabs-headlessui/headlessui-react-menuitems.md) |
 | 0.23 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
-| 0.23 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.23 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
 | 0.23 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
+| 0.23 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.23 | 1 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md) |
 
 > [!NOTE]
@@ -207,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/layout/sider-trigger.component.ts`
-- Read on 2026-12-02
-- Fingerprint `f77d424ac4f5`
+- Read on 2026-12-04
+- Fingerprint `b7759af671ce`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

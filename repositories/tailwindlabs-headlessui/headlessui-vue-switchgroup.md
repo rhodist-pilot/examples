@@ -38,9 +38,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/portal/portal.ts:PortalGroup
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/internal/portal-force-root.ts:ForcePortalRoot
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b144cf26eb1b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b868313c4562
 ---
 
 # SwitchGroup
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -99,7 +99,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,7 +129,7 @@ quadrantChart
     DialogTitle: [0.82, 0.44]
     Portal +1 tied: [0.55, 0.43]
     PortalGroup: [0.53, 0.37]
-    ForcePortalRoot: [0.50, 0.28]
+    ForcePortalRoot: [0.49, 0.28]
     Description: [0.45, 0.52]
     Label: [0.38, 0.52]
     DisclosurePanel: [0.24, 0.48]
@@ -166,17 +165,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [MenuMask](../tusen-ai-naive-ui/naive-ui-menumask.md) |
 | 0.23 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
 | 0.23 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
-| 0.23 | 1 | [Hidden](headlessui-vue-hidden.md) |
 | 0.23 | 1 | [AcmeElement](../acme-design-system/fixture-feature-lit-base-class-acmeelement.md) |
-| 0.24 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
+| 0.23 | 1 | [Hidden](headlessui-vue-hidden.md) |
 | 0.24 | 1 | [NzSplitterPanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsplitterpanel.md) |
+| 0.24 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
 | 0.24 | 1 | [NInjectionExtractor](../tusen-ai-naive-ui/naive-ui-ninjectionextractor.md) |
 | 0.24 | 1 | [MyCustomElement](playground-react-mycustomelement.md) |
 | 0.24 | 1 | [AcmeFormElement](../acme-design-system/fixture-feature-lit-base-class-acmeformelement.md) |
 | 0.24 | 1 | [TooltipPanel](headlessui-react-tooltippanel.md) |
 | 0.24 | 3 | [ButtonUISpinner](../leboncoin-spark-ios/spark-buttonuispinner.md), [IconButtonUIView](../leboncoin-spark-ios/spark-iconbuttonuiview.md), [SegmentedGaugeSegmentMarkerUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentmarkeruiview.md) |
 | 0.25 | 3 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](../huntabyte-bits-ui/bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](../huntabyte-bits-ui/bits-ui-scrollareascrollbarscroll.md) |
-| 0.25 | 1 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md) |
+| 0.25 | 1 | [MemoChildren](../react-component-dialog/rc-component-dialog-memochildren.md) |
 
 > [!NOTE]
 >
@@ -185,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/switch/switch.ts`
-- Read on 2026-12-02
-- Fingerprint `b144cf26eb1b`
+- Read on 2026-12-04
+- Fingerprint `b868313c4562`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

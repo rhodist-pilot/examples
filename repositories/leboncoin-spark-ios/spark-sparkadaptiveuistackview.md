@@ -35,9 +35,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/TabGroupDefaults.kt:Indicator
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/TabRowDefaults.kt:Indicator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1802dd390897
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c9b6e8323866
 ---
 
 # SparkAdaptiveUIStackView
@@ -60,21 +60,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 4 of 4 | 92% |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 89% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -85,13 +85,6 @@ radar-beta
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -114,13 +107,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SparkAdaptiveUIStackView: [0.93, 0.50] radius: 8, color: #1a7f37
     Affix: [0.82, 0.10]
-    NzSliderTrack: [0.62, 0.32]
-    MessageProvider: [0.49, 0.17]
-    Indicator · spark +1 tied: [0.37, 0.41]
-    Timeline: [0.32, 0.19]
-    SparkUIBadge: [0.31, 0.54]
-    StarUIView: [0.16, 0.31]
-    GridItem: [0.08, 0.18]
+    NzSliderTrack: [0.61, 0.30]
+    MessageProvider: [0.49, 0.18]
+    Indicator · spark +1 tied: [0.36, 0.39]
+    Timeline: [0.32, 0.20]
+    SparkUIBadge: [0.31, 0.55]
+    StarUIView: [0.18, 0.29]
+    GridItem: [0.08, 0.19]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -150,21 +143,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.27 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.27 | 1 | [Grid](../tusen-ai-naive-ui/naive-ui-grid.md) |
-| 0.27 | 1 | [Col · naive-ui](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.27 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
+| 0.27 | 1 | [Col · naive-ui](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.27 | 1 | [Illustration](../leboncoin-spark-android/spark-illustration.md) |
-| 0.27 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
 | 0.27 | 1 | [Spin](../tusen-ai-naive-ui/naive-ui-spin.md) |
-| 0.27 | 1 | [SparkUISpinner](spark-sparkuispinner.md) |
+| 0.27 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
 | 0.27 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
+| 0.27 | 1 | [SpinnerUIView](spark-spinneruiview.md) |
+| 0.27 | 1 | [SparkUISpinner](spark-sparkuispinner.md) |
 | 0.28 | 1 | [ProgressBarContainerUIView](spark-progressbarcontaineruiview.md) |
 | 0.28 | 1 | [FormFieldDynamicUIView](spark-formfielddynamicuiview.md) |
 | 0.28 | 1 | [ColorItemShape](sparkdemo-coloritemshape.md) |
 | 0.28 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
-| 0.28 | 1 | [SparkUISegmentedGauge](spark-sparkuisegmentedgauge.md) |
 | 0.28 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
-| 0.28 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.28 | 1 | [Badge · naive-ui](../tusen-ai-naive-ui/naive-ui-badge.md) |
+| 0.28 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 
 > [!NOTE]
 >
@@ -173,7 +166,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Common/Sources/Core/View/Stack/UIKit/AdaptiveUIStackView.swift`
-- Read on 2026-12-02
-- Fingerprint `1802dd390897`
+- Read on 2026-12-04
+- Fingerprint `c9b6e8323866`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

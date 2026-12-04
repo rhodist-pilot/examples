@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/form/form-item.component.ts:NzFormItem
   - tusen-ai/naive-ui#src/loading-bar/src/LoadingBarProvider.tsx:LoadingBarProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1109bc7a394a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1c1aeb48e13b
 ---
 
 # NzRadioGroup
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 27% | Raw bundle is 37926 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -141,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzRadioGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzListItemExtra: [0.82, 0.43]
-    RouterView · vue-router +1 tied: [0.59, 0.18]
-    NzFormItem: [0.37, 0.37]
-    LoadingBarProvider: [0.31, 0.10]
-    RootCmp: [0.24, 0.20]
-    CollapseItemContent: [0.18, 0.26]
-    NzAvatarGroup +10 tied: [0.14, 0.62]
-    NzUploadBtn: [0.08, 0.12]
+    NzListItemExtra: [0.82, 0.41]
+    RouterView · vue-router +1 tied: [0.58, 0.10]
+    NzFormItem: [0.36, 0.34]
+    LoadingBarProvider: [0.32, 0.12]
+    RootCmp: [0.25, 0.12]
+    CollapseItemContent: [0.18, 0.32]
+    NzAvatarGroup +10 tied: [0.15, 0.64]
+    NzUploadBtn: [0.08, 0.13]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,31 +153,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.19 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
+| 0.18 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
 | 0.20 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
 | 0.21 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
 | 0.21 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.22 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
 | 0.22 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.22 | 11 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 5 more |
-| 0.23 | 1 | [NzUploadBtn](ng-zorro-antd-nzuploadbtn.md) |
-| 0.23 | 1 | [ThemeEditor](../tusen-ai-naive-ui/naive-ui-themeeditor.md) |
+| 0.22 | 1 | [NzUploadBtn](ng-zorro-antd-nzuploadbtn.md) |
+| 0.22 | 1 | [ThemeEditor](../tusen-ai-naive-ui/naive-ui-themeeditor.md) |
 | 0.23 | 1 | [NzListItemAction](ng-zorro-antd-nzlistitemaction.md) |
 | 0.23 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
 | 0.23 | 1 | [NotificationEnvironment](../tusen-ai-naive-ui/naive-ui-notificationenvironment.md) |
 | 0.23 | 1 | [NzCheckboxGroup](ng-zorro-antd-nzcheckboxgroup.md) |
 | 0.23 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
-| 0.24 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
-| 0.24 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
+| 0.23 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.24 | 1 | [InfiniteScroll](../tusen-ai-naive-ui/naive-ui-infinitescroll.md) |
+| 0.24 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.24 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
 | 0.24 | 1 | [NDialogEnvironment](../tusen-ai-naive-ui/naive-ui-ndialogenvironment.md) |
 | 0.24 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.24 | 1 | [NzSubmenuInlineChild](ng-zorro-antd-nzsubmenuinlinechild.md) |
 | 0.24 | 1 | [FormMessage](../radix-ui-primitives/radix-ui-react-form-formmessage.md) |
 | 0.24 | 1 | [TableCaption](../huntabyte-bits-ui/docs-tablecaption.md) |
-| 0.24 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
-| 0.24 | 5 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md) |
+| 0.24 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 
 > [!NOTE]
 >
@@ -192,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/radio/radio-group.component.ts`
-- Read on 2026-12-02
-- Fingerprint `1109bc7a394a`
+- Read on 2026-12-04
+- Fingerprint `1c1aeb48e13b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

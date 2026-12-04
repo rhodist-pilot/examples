@@ -4,6 +4,47 @@
 
 Every setting in this organization's contract that differs from Rhodist's default, with each change that set it, newest first. A setting not listed here uses Rhodist's default. Pull request titles and descriptions are shown as they were when this page was last updated.
 
+## `dimensions.dependencies.rules.peer-dependency-correctness.weight`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-03 | `1` | `0` | pushed directly by Donnie D'Amato, without review | Count only what every platform answers, and leave examples out |
+| 2026-10-13 | `0` | `1` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.performance.rules.small-styles.weight`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-03 | `1` | `0` | pushed directly by Donnie D'Amato, without review | Count only what every platform answers, and leave examples out |
+| 2026-10-13 | `0` | `1` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `ignoreRepositories`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-03 | not set | `["examples"]` | pushed directly by Donnie D'Amato, without review | Count only what every platform answers, and leave examples out |
+
+## `dimensions.dependencies.rules.dependency-freshness.enabled`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-03 | `true` | not set | pushed directly by Donnie D'Amato, without review | Remove dependency freshness from the contract [skip ci] |
+| 2026-10-13 | not set | `true` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.dependencies.rules.dependency-freshness.parameters.minorBehindCredit`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-03 | `0.5` | not set | pushed directly by Donnie D'Amato, without review | Remove dependency freshness from the contract [skip ci] |
+| 2026-10-13 | not set | `0.5` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.dependencies.rules.dependency-freshness.weight`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-03 | `1` | not set | pushed directly by Donnie D'Amato, without review | Remove dependency freshness from the contract [skip ci] |
+| 2026-10-13 | not set | `1` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
 ## `dimensions.code-quality.rules.framework-best-practices.weight`
 
 | When | From | To | Decided by | Why |

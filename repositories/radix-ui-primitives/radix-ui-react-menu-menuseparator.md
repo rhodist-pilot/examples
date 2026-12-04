@@ -44,9 +44,9 @@ similar:
   - tusen-ai/naive-ui#src/divider/src/Divider.tsx:Divider
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialogAction
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c41ec84a9bd8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d173544c10ec
 ---
 
 # MenuSeparator
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 32% | Raw bundle is 36253 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -142,10 +136,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MenuSeparator: [0.93, 0.50] radius: 8, color: #1a7f37
-    Hr · naive-ui: [0.82, 0.71]
-    Hr · docs: [0.50, 0.36]
+    Hr · naive-ui: [0.82, 0.77]
+    Hr · docs: [0.51, 0.36]
     DropdownMenuContent: [0.21, 0.90]
-    Divider: [0.09, 0.72]
+    Divider: [0.09, 0.78]
     AlertDialogAction +35 tied: [0.08, 0.78]
 ```
 
@@ -168,7 +162,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `packages/react/menu/src/menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `c41ec84a9bd8`
+- Read on 2026-12-04
+- Fingerprint `d173544c10ec`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

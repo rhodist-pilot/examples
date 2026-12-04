@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.85
+score: 76.63
 dimensions:
   accessibility: null
   api-design: 0.775
   code-quality: 0.6928
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.8125
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7692
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 13
 failing:
   - component-description
   - composed-content
@@ -32,7 +32,6 @@ failing:
   - input-defaults
   - no-debug-output
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - small-files
   - tree-shakability
@@ -44,14 +43,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/link-box/LinkBox.tsx:LinkBox
   - leboncoin/spark-web#packages/components/src/collapsible/Root.tsx:Root
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0e2c63ecf535
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: efcd400fb91c
 ---
 
 # Dialog
 
-[← all components](../../README.md) · 75.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +60,7 @@ fingerprint: 0e2c63ecf535
 radar-beta
   title Dialog
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Dialog"]{1.000, 0.775, 0.813, 0.769, 0.167, 0.693, 0.792, 0.333, 0.750, 1.000, 1.000}
+  curve c["Dialog"]{1.000, 0.775, 0.813, 0.769, 0.167, 0.693, 0.882, 0.333, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 69%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -97,18 +96,19 @@ radar-beta
 | Debug leftovers | Code Quality | 0% | The component ships no debugging output. | Remove the 1 debug artifact(s). They pollute the console, risk leaking information, and signal unfinished work. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Input defaults | API Design | 20% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Missing optional inputs | Resilience & Error Handling | 33% | Every optional input can be left out without breaking the component. | Add defensive access for the 4 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 10 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | File size | Code Quality | 66% | The component is small enough to read in one sitting. | The component is 506 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -124,7 +124,7 @@ DialogProvider
 | Component | From | Score |
 | :--- | :--- | ---: |
 | BaseDialog.Root | `@base-ui/react/dialog` | _not audited_ |
-| [DialogProvider](spark-ui-components-dialogprovider.md) | `./DialogContext` | 75.4 |
+| [DialogProvider](spark-ui-components-dialogprovider.md) | `./DialogContext` | 76.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -137,13 +137,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Dialog · spark-ui/components: [0.93, 0.50] radius: 8, color: #1a7f37
     Drawer · spark-ui/components: [0.82, 0.59]
-    AlertDialog · spark-ui/components: [0.42, 0.65]
-    ToggleGroup: [0.16, 0.73]
+    AlertDialog · spark-ui/components: [0.42, 0.64]
+    ToggleGroup: [0.16, 0.71]
     LinkBox: [0.15, 0.52]
-    Root: [0.14, 0.80]
-    Card: [0.14, 0.84]
+    Root: [0.14, 0.77]
+    Card: [0.14, 0.81]
     CollapsibleRoot: [0.09, 0.10]
-    Tabs: [0.08, 0.80]
+    Tabs: [0.08, 0.77]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -200,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/dialog/Dialog.tsx`
-- Read on 2026-12-02
-- Fingerprint `0e2c63ecf535`
+- Read on 2026-12-04
+- Fingerprint `efcd400fb91c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

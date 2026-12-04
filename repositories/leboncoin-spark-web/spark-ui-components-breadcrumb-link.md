@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 76.06
+score: 76.82
 dimensions:
   accessibility: null
   api-design: 0.875
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - composed-content
@@ -30,7 +30,6 @@ failing:
   - input-defaults
   - input-documentation
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - validated-urls
@@ -42,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogAction.tsx:AlertDialog.Action
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogCancel.tsx:AlertDialog.Cancel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 845bf7530a66
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 839eee6f053c
 ---
 
 # Breadcrumb.Link
 
-[← all components](../../README.md) · 76.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: 845bf7530a66
 radar-beta
   title Breadcrumb.Link
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Breadcrumb.Link"]{1.000, 0.875, 0.563, 0.700, 0.167, 1.000, 0.792, 0.250, 0.750, 1.000, 0.870}
+  curve c["Breadcrumb.Link"]{1.000, 0.875, 0.563, 0.700, 0.167, 1.000, 0.882, 0.250, 0.750, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -96,15 +95,16 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Input defaults | API Design | 25% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 25% | Every optional input can be left out without breaking the component. | Add defensive access for the 3 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -118,7 +118,7 @@ TextLink
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TextLink](spark-ui-components-textlink.md) | `../text-link` | 83.3 |
+| [TextLink](spark-ui-components-textlink.md) | `../text-link` | 84.0 |
 
 ## What is built on it
 
@@ -138,13 +138,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Breadcrumb.Link: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioIndicator: [0.82, 0.56]
-    Accordion.Item +12 tied: [0.41, 0.76]
+    Accordion.Item +12 tied: [0.42, 0.76]
     Tabs.Content: [0.26, 0.79]
     Menu.CheckboxItem +1 tied: [0.23, 0.90]
     RadioInput: [0.15, 0.56]
-    Accordion.ItemTrigger: [0.09, 0.69]
-    AlertDialog.Overlay +14 tied: [0.08, 0.40]
-    Popover.CloseButton: [0.08, 0.54]
+    Accordion.ItemTrigger: [0.10, 0.69]
+    AlertDialog.Overlay +14 tied: [0.09, 0.40]
+    Popover.CloseButton: [0.08, 0.53]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -163,10 +163,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [Accordion.ItemTrigger](spark-ui-components-accordion-itemtrigger.md) |
 | 0.18 | 15 | [AlertDialog.Overlay](spark-ui-components-alertdialog-overlay.md), [AlertDialog.Title](spark-ui-components-alertdialog-title.md), [Chip.LeadingIcon](spark-ui-components-chip-leadingicon.md), [Chip.TrailingIcon](spark-ui-components-chip-trailingicon.md), [Dialog.Overlay](spark-ui-components-dialog-overlay.md), [Dialog.Title](spark-ui-components-dialog-title.md) and 9 more |
 | 0.18 | 1 | [Popover.CloseButton](spark-ui-components-popover-closebutton.md) |
-| 0.19 | 1 | [InputAddon](spark-ui-components-inputaddon.md) |
+| 0.18 | 1 | [InputAddon](spark-ui-components-inputaddon.md) |
 | 0.19 | 1 | [TextareaGroup.ClearButton](spark-ui-components-textareagroup-clearbutton.md) |
 | 0.19 | 1 | [Combobox.Disclosure](spark-ui-components-combobox-disclosure.md) |
-| 0.20 | 2 | [Badge](spark-ui-components-badge.md), [Kbd](spark-ui-components-kbd.md) |
+| 0.19 | 2 | [Badge](spark-ui-components-badge.md), [Kbd](spark-ui-components-kbd.md) |
 
 > [!NOTE]
 >
@@ -175,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/breadcrumb/BreadcrumbLink.tsx`
-- Read on 2026-12-02
-- Fingerprint `845bf7530a66`
+- Read on 2026-12-04
+- Fingerprint `839eee6f053c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

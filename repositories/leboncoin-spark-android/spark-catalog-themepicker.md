@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 67.55
+version: 5.1.0
+score: 65.47
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0
@@ -39,14 +39,14 @@ similar:
   - svecosystem/mode-watcher#dist/components/mode-watcher-full.svelte:ModeWatcherFull
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/themes/ThemePicker.kt:FontScaleItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a63037a86aaa
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9243645d3b44
 ---
 
 # ThemePicker
 
-[← all components](../../README.md) · 67.5 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 65.5 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -56,7 +56,7 @@ fingerprint: a63037a86aaa
 radar-beta
   title ThemePicker
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ThemePicker"]{1.000, 0.750, 0.375, 0.000, 0.333, 0.953, 1.000, 1.000, 0.500, 1.000}
+  curve c["ThemePicker"]{1.000, 0.750, 0.375, 0.000, 0.000, 0.953, 1.000, 1.000, 0.500, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 2 · 1 could not be checked | 50% |
@@ -103,7 +103,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -123,13 +122,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ThemePicker: [0.93, 0.50] radius: 8, color: #1a7f37
-    ExampleItem: [0.82, 0.42]
+    ExampleItem: [0.82, 0.41]
     ComponentConfiguratorItem: [0.73, 0.55]
-    StepLabel: [0.62, 0.69]
-    ModeWatcherFull: [0.50, 0.47]
-    FontScaleItem: [0.27, 0.54]
-    SwitchCardPreviewContent: [0.12, 0.78]
-    DefaultRenderEmpty: [0.10, 0.61]
+    StepLabel: [0.63, 0.70]
+    ModeWatcherFull: [0.51, 0.52]
+    FontScaleItem: [0.28, 0.54]
+    SwitchCardPreviewContent: [0.10, 0.83]
+    DefaultRenderEmpty: [0.10, 0.68]
     DraggableCore: [0.08, 0.10]
 ```
 
@@ -157,7 +156,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [Component](spark-catalog-component.md) |
 | 0.15 | 4 | [MockList](../react-component-virtual-list/rc-component-virtual-list-mocklist.md), [NumberFieldDecrement](../mui-base-ui/base-ui-react-numberfielddecrement.md), [NumberFieldIncrement](../mui-base-ui/base-ui-react-numberfieldincrement.md), [OperationNode](../react-component-tabs/rc-component-tabs-operationnode.md) |
 | 0.16 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
-| 0.17 | 1 | [QRcodeStatus](../ant-design-ant-design/antd-qrcodestatus.md) |
+| 0.16 | 1 | [QRcodeStatus](../ant-design-ant-design/antd-qrcodestatus.md) |
 | 0.17 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
 | 0.17 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
 | 0.17 | 1 | [SpinnerPreview](spark-spinnerpreview.md) |
@@ -173,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/themes/ThemePicker.kt`
-- Read on 2026-12-02
-- Fingerprint `a63037a86aaa`
+- Read on 2026-12-04
+- Fingerprint `9243645d3b44`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

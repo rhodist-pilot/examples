@@ -41,9 +41,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/rsc/page.tsx:Page
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/gauge/SegmentedGaugeExamples.kt:FiveSegmentTypesExample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 367c427fcea2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 11e29fe541a4
 ---
 
 # BitsConfigTest
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -97,12 +97,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -154,14 +148,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     BitsConfigTest: [0.93, 0.50] radius: 8, color: #1a7f37
-    TooltipDemoTether: [0.82, 0.35]
-    CollapsibleHiddenUntilFoundDemo: [0.57, 0.34]
-    CardSound: [0.53, 0.31]
-    Page · repo/ssr-testing: [0.47, 0.29]
-    FiveSegmentTypesExample: [0.26, 0.10]
-    SizesExample: [0.18, 0.10]
-    PopoverDemoHover: [0.10, 0.41]
-    DataAttrsValueContentMobile: [0.08, 0.37]
+    TooltipDemoTether: [0.82, 0.34]
+    CollapsibleHiddenUntilFoundDemo: [0.56, 0.32]
+    CardSound: [0.52, 0.29]
+    Page · repo/ssr-testing: [0.47, 0.27]
+    FiveSegmentTypesExample: [0.25, 0.10]
+    SizesExample: [0.17, 0.13]
+    PopoverDemoHover: [0.09, 0.40]
+    DataAttrsValueContentMobile: [0.08, 0.36]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -186,8 +180,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [DialogDemoNested](../huntabyte-bits-ui/docs-dialogdemonested.md) |
 | 0.21 | 2 | [CustomColorsExample](../leboncoin-spark-android/spark-catalog-customcolorsexample.md), [ThreeSegmentTypesExample](../leboncoin-spark-android/spark-catalog-threesegmenttypesexample.md) |
 | 0.21 | 1 | [DialogTooltipTest](tests-dialogtooltiptest.md) |
-| 0.22 | 1 | [ProgressDemo](../huntabyte-bits-ui/docs-progressdemo.md) |
 | 0.22 | 2 | [AvatarDemoLinkPreview](../huntabyte-bits-ui/docs-avatardemolinkpreview.md), [LinkPreviewDemo](../huntabyte-bits-ui/docs-linkpreviewdemo.md) |
+| 0.22 | 1 | [ProgressDemo](../huntabyte-bits-ui/docs-progressdemo.md) |
 | 0.22 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) |
 | 0.22 | 1 | [TabsDemo](../huntabyte-bits-ui/docs-tabsdemo.md) |
 | 0.22 | 1 | [AppearExample](../tailwindlabs-headlessui/playground-react-appearexample.md) |
@@ -217,7 +211,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/utilities/bits-config/bits-config-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `367c427fcea2`
+- Read on 2026-12-04
+- Fingerprint `11e29fe541a4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

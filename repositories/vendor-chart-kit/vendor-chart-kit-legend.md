@@ -40,9 +40,9 @@ similar:
   - tusen-ai/naive-ui#src/typography/src/ol.tsx:Ol
   - tusen-ai/naive-ui#src/typography/src/ul.tsx:Ul
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8a5bbddc39a3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0f2b377e39bb
 ---
 
 # Legend
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -126,12 +125,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Legend: [0.93, 0.50] radius: 8, color: #1a7f37
-    DimsView +2 tied: [0.82, 0.75]
-    Ol · naive-ui +1 tied: [0.79, 0.53]
+    DimsView +2 tied: [0.82, 0.72]
+    Ol · naive-ui +1 tied: [0.79, 0.60]
     ButtonDemo: [0.26, 0.19]
-    AccordionDemoMultiple +2 tied: [0.24, 0.47]
+    AccordionDemoMultiple +2 tied: [0.24, 0.46]
     Ol · docs +1 tied: [0.22, 0.10]
-    FileUploadPreviewPDFViewer +2 tied: [0.17, 0.61]
+    FileUploadPreviewPDFViewer +2 tied: [0.17, 0.57]
     DialogOpenOnMountTest +1 tied: [0.11, 0.35]
     DropdownMenuDemoTransition: [0.08, 0.25]
 ```
@@ -168,7 +167,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `dist/index.js`
-- Read on 2026-12-02
-- Fingerprint `8a5bbddc39a3`
+- Read on 2026-12-04
+- Fingerprint `0f2b377e39bb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

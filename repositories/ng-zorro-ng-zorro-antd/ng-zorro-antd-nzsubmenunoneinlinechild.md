@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/collapse/collapse.component.ts:NzCollapse
   - NG-ZORRO/ng-zorro-antd#components/float-button/float-button-group.component.ts:NzFloatButtonGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: aa6fe2912963
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7c80ed8090da
 ---
 
 # NzSubmenuNoneInlineChild
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -99,12 +99,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,11 +128,11 @@ quadrantChart
     NzSubmenuNoneInlineChild: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSubmenuInlineChild: [0.82, 0.10]
     WaTabPanel: [0.43, 0.42]
-    NzSpaceCompact: [0.37, 0.46]
-    NzCollapse: [0.28, 0.52]
-    NzFloatButtonGroup: [0.25, 0.26]
-    NzRibbon: [0.21, 0.42]
-    WaRelativeTime: [0.20, 0.11]
+    NzSpaceCompact: [0.36, 0.46]
+    NzCollapse: [0.26, 0.52]
+    NzFloatButtonGroup: [0.23, 0.26]
+    NzRibbon: [0.20, 0.42]
+    WaRelativeTime: [0.19, 0.11]
     Layout.Content +2 tied: [0.08, 0.88]
 ```
 
@@ -157,34 +151,34 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.33 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
 | 0.33 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
-| 0.34 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
+| 0.33 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
 | 0.34 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.34 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.34 | 1 | [WaTag](../shoelace-style-webawesome/awesome-me-webawesome-watag.md) |
 | 0.34 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 | 0.34 | 1 | [TransferFilter](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferfilter-transferfilter.md) |
-| 0.34 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.34 | 1 | [NzAlertMarquee](ng-zorro-antd-nzalertmarquee.md) |
+| 0.34 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.34 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.34 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
-| 0.35 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
+| 0.34 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.35 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
 | 0.35 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
-| 0.35 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.35 | 1 | [ColorInputUnit](../tusen-ai-naive-ui/naive-ui-colorinputunit.md) |
 | 0.35 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.35 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
+| 0.35 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.35 | 1 | [WaDivider](../shoelace-style-webawesome/awesome-me-webawesome-wadivider.md) |
-| 0.35 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.35 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
-| 0.35 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
+| 0.35 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.35 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
+| 0.35 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
 | 0.35 | 1 | [RatingSimpleLarge](../leboncoin-spark-android/spark-ratingsimplelarge.md) |
-| 0.35 | 1 | [Drawer](../ant-design-ant-design/antd-drawer.md) |
-| 0.35 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.35 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
+| 0.35 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
+| 0.35 | 1 | [Drawer](../ant-design-ant-design/antd-drawer.md) |
 | 0.35 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
-| 0.36 | 1 | [Typography.Paragraph](../ant-design-ant-design/antd-typography-paragraph.md) |
+| 0.35 | 1 | [Typography.Paragraph](../ant-design-ant-design/antd-typography-paragraph.md) |
 | 0.36 | 2 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md) |
 
 > [!NOTE]
@@ -194,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/menu/submenu-non-inline-child.component.ts`
-- Read on 2026-12-02
-- Fingerprint `aa6fe2912963`
+- Read on 2026-12-04
+- Fingerprint `7c80ed8090da`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

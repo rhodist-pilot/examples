@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingList.tsx:ScrollingList
   - ant-design/ant-design#components/badge/Ribbon.tsx:Badge.Ribbon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f94a1268f38c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3b6357aad76c
 ---
 
 # Badge
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 44%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -107,7 +107,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,12 +136,12 @@ quadrantChart
     Badge · antd: [0.93, 0.50] radius: 8, color: #1a7f37
     Spin: [0.82, 0.71]
     Space: [0.56, 0.51]
-    Badge · fixture/feature-react-wrapper: [0.43, 0.90]
-    ScrollingList: [0.36, 0.78]
+    Badge · fixture/feature-react-wrapper: [0.44, 0.90]
+    ScrollingList: [0.34, 0.80]
     Badge.Ribbon: [0.28, 0.56]
-    List: [0.20, 0.50]
-    Carousel: [0.18, 0.65]
-    InputNumber: [0.08, 0.58]
+    List: [0.19, 0.50]
+    Carousel: [0.17, 0.65]
+    Result: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -155,29 +154,29 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.30 | 1 | [Spin](antd-spin.md) |
 | 0.31 | 1 | [Space](antd-space.md) |
-| 0.32 | 1 | [Badge · @fixture/feature-react-wrapper](../acme-design-system/fixture-feature-react-wrapper-badge.md) |
+| 0.31 | 1 | [Badge · @fixture/feature-react-wrapper](../acme-design-system/fixture-feature-react-wrapper-badge.md) |
 | 0.32 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
 | 0.32 | 1 | [Badge.Ribbon](antd-badge-ribbon.md) |
 | 0.33 | 1 | [List](antd-list.md) |
 | 0.33 | 1 | [Carousel](antd-carousel.md) |
+| 0.33 | 1 | [Result](antd-result.md) |
 | 0.33 | 1 | [InputNumber](antd-inputnumber.md) |
 | 0.33 | 1 | [NzBadge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbadge.md) |
-| 0.33 | 1 | [Result](antd-result.md) |
 | 0.34 | 1 | [Cell](antd-cell.md) |
 | 0.34 | 1 | [Divider](antd-divider.md) |
-| 0.34 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.34 | 1 | [IconWrapper](antd-iconwrapper.md) |
+| 0.34 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.35 | 1 | [Item](antd-item.md) |
 | 0.35 | 1 | [Tree](antd-tree.md) |
 | 0.35 | 1 | [FloatButton](antd-floatbutton.md) |
 | 0.35 | 1 | [Empty](antd-components-empty-index-empty.md) |
-| 0.36 | 1 | [Table.BulkBarSelectedCount](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectedcount.md) |
+| 0.35 | 1 | [Table.BulkBarSelectedCount](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectedcount.md) |
 | 0.36 | 1 | [Collapse](antd-collapse.md) |
 | 0.37 | 1 | [DrawerPanel](antd-drawerpanel.md) |
 | 0.37 | 1 | [Watermark](antd-watermark.md) |
 | 0.37 | 1 | [Card.Meta](antd-card-meta.md) |
+| 0.37 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.38 | 1 | [Timeline](antd-timeline.md) |
-| 0.38 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.38 | 1 | [PurePanel · antd](antd-components-notification-purepanel-purepanel.md) |
 | 0.38 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
 | 0.38 | 1 | [Button.Group](antd-button-group.md) |
@@ -188,16 +187,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [FormItemLabel](antd-formitemlabel.md) |
 | 0.40 | 1 | [App](antd-app.md) |
 | 0.40 | 1 | [Table.BulkBar](../leboncoin-spark-web/spark-ui-components-table-bulkbar.md) |
+| 0.40 | 1 | [PurePanel · antd](antd-components-message-purepanel-purepanel.md) |
 | 0.40 | 1 | [Avatar.Group](antd-avatar-group.md) |
 | 0.40 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
-| 0.40 | 1 | [PurePanel · antd](antd-components-message-purepanel-purepanel.md) |
 | 0.40 | 1 | [Circle](antd-circle.md) |
-| 0.41 | 1 | [ListItem](../leboncoin-spark-android/spark-listitem.md) |
+| 0.40 | 1 | [Overlay](antd-components-popover-purepanel-overlay.md) |
 
 ## Where these numbers came from
 
 - Source: `components/badge/Badge.tsx`
-- Read on 2026-12-02
-- Fingerprint `f94a1268f38c`
+- Read on 2026-12-04
+- Fingerprint `3b6357aad76c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

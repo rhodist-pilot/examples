@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/footer/footer-item.component.ts:FooterItem
   - shoelace-style/webawesome#packages/webawesome/src/components/lightbox-item/lightbox-item.ts:WaLightboxItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 15cf1a619909
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f1607b507603
 ---
 
 # WaBreadcrumbItem
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -103,12 +103,6 @@ radar-beta
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Typed inputs | API Design | 67% | Every input declares its type. | Add types to every public input. Untyped: rel. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,9 +138,9 @@ quadrantChart
     WaBadge: [0.82, 0.40]
     NavigationMenuTrigger: [0.42, 0.10]
     WaTimelineItem: [0.38, 0.38]
-    FooterItem: [0.17, 0.13]
+    FooterItem: [0.16, 0.13]
     WaLightboxItem: [0.15, 0.44]
-    NzBreadCrumbItem: [0.10, 0.23]
+    NzBreadCrumbItem: [0.11, 0.23]
     WaBreadcrumb: [0.09, 0.30]
     NzAnchorLink: [0.08, 0.38]
 ```
@@ -175,8 +169,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [ToolbarLink](../huntabyte-bits-ui/bits-ui-toolbarlink.md) |
 | 0.41 | 1 | [NzRibbon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzribbon.md) |
 | 0.41 | 1 | [RadioGroupItem](../huntabyte-bits-ui/bits-ui-radiogroupitem.md) |
-| 0.42 | 4 | [AccordionTrigger](../huntabyte-bits-ui/bits-ui-accordiontrigger.md), [PaginationNextButton](../huntabyte-bits-ui/bits-ui-paginationnextbutton.md), [PaginationPrevButton](../huntabyte-bits-ui/bits-ui-paginationprevbutton.md), [ToolbarButton](../huntabyte-bits-ui/bits-ui-toolbarbutton.md) |
 | 0.42 | 1 | [WaCheckboxGroup](awesome-me-webawesome-wacheckboxgroup.md) |
+| 0.42 | 4 | [AccordionTrigger](../huntabyte-bits-ui/bits-ui-accordiontrigger.md), [PaginationNextButton](../huntabyte-bits-ui/bits-ui-paginationnextbutton.md), [PaginationPrevButton](../huntabyte-bits-ui/bits-ui-paginationprevbutton.md), [ToolbarButton](../huntabyte-bits-ui/bits-ui-toolbarbutton.md) |
 | 0.42 | 1 | [PaginationPage](../huntabyte-bits-ui/bits-ui-paginationpage.md) |
 | 0.42 | 3 | [TabsTrigger](../huntabyte-bits-ui/bits-ui-tabstrigger.md), [ToggleGroupItem](../huntabyte-bits-ui/bits-ui-togglegroupitem.md), [ToolbarGroupItem](../huntabyte-bits-ui/bits-ui-toolbargroupitem.md) |
 | 0.42 | 1 | [WaPage](awesome-me-webawesome-wapage.md) |
@@ -194,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/breadcrumb-item/breadcrumb-item.ts`
-- Read on 2026-12-02
-- Fingerprint `15cf1a619909`
+- Read on 2026-12-04
+- Fingerprint `f1607b507603`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

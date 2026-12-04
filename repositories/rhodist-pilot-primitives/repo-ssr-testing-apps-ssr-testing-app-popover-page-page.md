@@ -42,9 +42,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/dialog/page.tsx:Page
   - rhodist-pilot/primitives#apps/ssr-testing/app/toast/page.tsx:Page
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ea85fdcb4b1b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 71b4e138f42e
 ---
 
 # Page
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 43% | The component delivers 133.1 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, tslib. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 4 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -136,12 +130,12 @@ Popover.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Popover.Arrow](../leboncoin-spark-web/spark-ui-components-popover-arrow.md) | `radix-ui` | 74.7 |
+| [Popover.Arrow](../leboncoin-spark-web/spark-ui-components-popover-arrow.md) | `radix-ui` | 75.4 |
 | Popover.Close | `radix-ui` | _not audited_ |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `radix-ui` | 78.3 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `radix-ui` | 71.7 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `radix-ui` | 79.0 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `radix-ui` | 72.5 |
 | Popover.Root | `radix-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `radix-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `radix-ui` | 76.6 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -194,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 2 | [PageLoader](../tailwindlabs-headlessui/playground-react-pageloader.md), [TableHeaderSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableheaderselectioncheckbox.md) |
 | 0.13 | 1 | [SwitchGroup](../tailwindlabs-headlessui/headlessui-react-switchgroup.md) |
 | 0.13 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
-| 0.14 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
+| 0.13 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
 | 0.14 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
 | 0.14 | 2 | [MenuFilterGroup](../mui-base-ui/base-ui-react-menufiltergroup.md), [MenuFilterRadioGroup](../mui-base-ui/base-ui-react-menufilterradiogroup.md) |
 | 0.14 | 4 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md) |
@@ -206,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `apps/ssr-testing/app/popover/page.tsx`
-- Read on 2026-12-02
-- Fingerprint `ea85fdcb4b1b`
+- Read on 2026-12-04
+- Fingerprint `71b4e138f42e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

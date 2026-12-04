@@ -47,9 +47,9 @@ similar:
   - codesandbox/sandpack#dist/unstyled/index.mjs:SandpackPreview
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/footer/footer-item.component.ts:FooterItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 93bb4d4e54b9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 72c2291ea0d1
 ---
 
 # NzInputWrapper
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 91% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 19%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -116,12 +116,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 97570 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Dependency weight | Performance | 54% | The component delivers 84.8 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -181,7 +175,7 @@ quadrantChart
     FooterItem: [0.33, 0.35]
     NzCodeBox: [0.29, 0.20]
     NzSpin: [0.27, 0.42]
-    SlideOver: [0.10, 0.18]
+    SlideOver: [0.11, 0.18]
     NzCollapsePanel: [0.08, 0.37]
 ```
 
@@ -206,19 +200,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [ThemeEditor](../ant-design-antd-token-previewer/antd-token-previewer-themeeditor.md) |
 | 0.43 | 1 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) |
 | 0.44 | 1 | [ComponentMeta](ng-zorro-antd-componentmeta.md) |
-| 0.44 | 1 | [WaStep](../shoelace-style-webawesome/awesome-me-webawesome-wastep.md) |
 | 0.44 | 1 | [App](ng-zorro-antd-app.md) |
+| 0.44 | 1 | [WaStep](../shoelace-style-webawesome/awesome-me-webawesome-wastep.md) |
 | 0.44 | 2 | [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackconsole.md), [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackconsole.md) |
 | 0.44 | 1 | [NzTreeNodeOption](ng-zorro-antd-nztreenodeoption.md) |
+| 0.44 | 1 | [NavigationMenuTrigger](../huntabyte-bits-ui/bits-ui-navigationmenutrigger.md) |
 | 0.44 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.44 | 1 | [NzUploadBtn](ng-zorro-antd-nzuploadbtn.md) |
-| 0.44 | 1 | [NavigationMenuTrigger](../huntabyte-bits-ui/bits-ui-navigationmenutrigger.md) |
 | 0.45 | 1 | [NzMenuItem](ng-zorro-antd-nzmenuitem.md) |
 | 0.45 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
 | 0.45 | 1 | [NzTableFilter](ng-zorro-antd-nztablefilter.md) |
 | 0.45 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
-| 0.45 | 1 | [NzTreeNodeTitle](ng-zorro-antd-nztreenodetitle.md) |
 | 0.45 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.45 | 1 | [NzTreeNodeTitle](ng-zorro-antd-nztreenodetitle.md) |
 | 0.45 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.46 | 1 | [NzResult](ng-zorro-antd-nzresult.md) |
 | 0.46 | 1 | [NzTdAddOn](ng-zorro-antd-nztdaddon.md) |
@@ -227,8 +221,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [Menu.LinkItem](../leboncoin-spark-web/spark-ui-components-menu-linkitem.md) |
 | 0.46 | 1 | [NzCheckboxGroup](ng-zorro-antd-nzcheckboxgroup.md) |
 | 0.46 | 1 | [Banner](../acme-design-system/fixture-feature-rhodist-ignore-banner.md) |
-| 0.46 | 1 | [Chip](../acme-design-system/fixture-feature-vue-indirection-chip.md) |
 | 0.46 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
+| 0.46 | 1 | [Chip](../acme-design-system/fixture-feature-vue-indirection-chip.md) |
 | 0.46 | 1 | [ScrollAreaDemoCustom](../huntabyte-bits-ui/docs-scrollareademocustom.md) |
 
 > [!NOTE]
@@ -238,7 +232,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/input/input-wrapper.component.ts`
-- Read on 2026-12-02
-- Fingerprint `93bb4d4e54b9`
+- Read on 2026-12-04
+- Fingerprint `72c2291ea0d1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dialog/dialog-tooltip-test.svelte:DialogTooltipTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo-custom.svelte:MeterDemoCustom
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a0db1fb81cd7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 580bc8776560
 ---
 
 # Toc
@@ -189,9 +189,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [MeterDemo](docs-meterdemo.md) |
 | 0.17 | 1 | [TooltipDemoTether](docs-tooltipdemotether.md) |
 | 0.17 | 1 | [PropsTypeContentMobile](docs-propstypecontentmobile.md) |
-| 0.17 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
 | 0.17 | 1 | [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) |
 | 0.17 | 3 | [RadioGroupDemo](docs-radiogroupdemo.md), [RadioGroupDemoDisabled](docs-radiogroupdemodisabled.md), [RadioGroupDemoReadonly](docs-radiogroupdemoreadonly.md) |
+| 0.17 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
 | 0.17 | 1 | [AvatarDemo](docs-avatardemo.md) |
 | 0.18 | 1 | [LightSwitch](docs-lightswitch.md) |
 | 0.18 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
@@ -212,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/toc/toc.svelte`
-- Read on 2026-12-02
-- Fingerprint `a0db1fb81cd7`
+- Read on 2026-12-04
+- Fingerprint `580bc8776560`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

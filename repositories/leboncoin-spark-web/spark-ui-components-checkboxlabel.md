@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.46
+score: 76.22
 dimensions:
   accessibility: null
   api-design: 0.6
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.8125
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - composed-content
@@ -30,7 +30,6 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -41,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dialog/DialogPortal.tsx:Dialog.Portal
   - leboncoin/spark-web#packages/components/src/drawer/DrawerPortal.tsx:Drawer.Portal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dc877824c9cf
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f69f8a284109
 ---
 
 # CheckboxLabel
 
-[← all components](../../README.md) · 75.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: dc877824c9cf
 radar-beta
   title CheckboxLabel
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["CheckboxLabel"]{1.000, 0.600, 0.813, 0.740, 0.167, 1.000, 0.792, 0.000, 0.750, 1.000, 1.000}
+  curve c["CheckboxLabel"]{1.000, 0.600, 0.813, 0.740, 0.167, 1.000, 0.882, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -94,15 +93,16 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -116,7 +116,7 @@ Label
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Label](spark-ui-components-label.md) | `../label` | 74.7 |
+| [Label](spark-ui-components-label.md) | `../label` | 75.4 |
 
 ## How it compares
 
@@ -127,13 +127,13 @@ quadrantChart
     y-axis Low quality --> High quality
     CheckboxLabel: [0.93, 0.50] radius: 8, color: #1a7f37
     Menu.Separator: [0.82, 0.54]
-    PurePanel: [0.62, 0.54]
+    PurePanel: [0.62, 0.52]
     AlertDialog.Portal +4 tied: [0.27, 0.33]
-    AnchorAdapter: [0.22, 0.36]
-    Progress.Track: [0.18, 0.31]
+    AnchorAdapter: [0.22, 0.40]
+    Progress.Track: [0.18, 0.32]
     Carousel.NextButton +1 tied: [0.14, 0.39]
     ImageIcon: [0.08, 0.10]
-    TsConfigProvider: [0.08, 0.24]
+    TsConfigProvider: [0.08, 0.28]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -177,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/checkbox/CheckboxLabel.tsx`
-- Read on 2026-12-02
-- Fingerprint `dc877824c9cf`
+- Read on 2026-12-04
+- Fingerprint `f69f8a284109`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

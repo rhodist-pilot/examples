@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-arrow.svelte:MenuArrow
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/popover/components/popover-arrow.svelte:PopoverArrow
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2df72355c103
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d2fcb39d7fd6
 ---
 
 # ScrollAreaCorner
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 55% | The component delivers 81.8 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 1 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -143,7 +137,7 @@ quadrantChart
     ScrollAreaThumb: [0.74, 0.63]
     NavigationMenuViewport: [0.56, 0.42]
     MenubarContent +1 tied: [0.15, 0.79]
-    ScrollAreaScrollbar: [0.10, 0.37]
+    ScrollAreaScrollbar: [0.09, 0.37]
     MenubarMenu: [0.08, 0.36]
     ScrollAreaScrollbarAuto +2 tied: [0.08, 0.78]
 ```
@@ -160,7 +154,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.02 | 3 | [MenuArrow](bits-ui-menuarrow.md), [PopoverArrow](bits-ui-popoverarrow.md), [TooltipArrow](bits-ui-tooltiparrow.md) |
 | 0.03 | 1 | [ScrollAreaThumb](bits-ui-scrollareathumb.md) |
 | 0.05 | 1 | [NavigationMenuViewport](bits-ui-navigationmenuviewport.md) |
-| 0.12 | 2 | [MenubarContent](bits-ui-menubarcontent.md), [MenubarContentStatic](bits-ui-menubarcontentstatic.md) |
+| 0.11 | 2 | [MenubarContent](bits-ui-menubarcontent.md), [MenubarContentStatic](bits-ui-menubarcontentstatic.md) |
 | 0.12 | 1 | [ScrollAreaScrollbar](bits-ui-scrollareascrollbar.md) |
 | 0.12 | 1 | [MenubarMenu](bits-ui-menubarmenu.md) |
 | 0.13 | 3 | [ScrollAreaScrollbarAuto](bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](bits-ui-scrollareascrollbarscroll.md) |
@@ -188,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-corner.svelte`
-- Read on 2026-12-02
-- Fingerprint `2df72355c103`
+- Read on 2026-12-04
+- Fingerprint `d2fcb39d7fd6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

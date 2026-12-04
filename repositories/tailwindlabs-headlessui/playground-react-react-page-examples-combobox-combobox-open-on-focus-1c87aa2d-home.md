@@ -48,9 +48,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/listbox/listbox-with-pure-tailwind.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-virtual-with-empty-states.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d83dfac20920
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a38f60d4e6ac
 ---
 
 # Home
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 20%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -120,12 +120,6 @@ radar-beta
 | :--- | :--- | :--- | :--- |
 | `playgrounds/react/page-examples/combobox/combobox-open-on-focus.tsx:38` | `react/set-state-in-effect` | error | Calling setState synchronously within an effect can trigger cascading renders |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 16 elements, nested 10 deep: 2 interactive, 1 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -164,8 +158,8 @@ div
 | :--- | :--- | ---: |
 | [Combobox](headlessui-react-combobox.md) | `@headlessui/react` | 66.3 |
 | Combobox.Button | `@headlessui/react` | _not audited_ |
-| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `@headlessui/react` | 79.1 |
-| [Combobox.Label](../leboncoin-spark-web/spark-ui-components-combobox-label.md) | `@headlessui/react` | 77.3 |
+| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `@headlessui/react` | 79.8 |
+| [Combobox.Label](../leboncoin-spark-web/spark-ui-components-combobox-label.md) | `@headlessui/react` | 78.0 |
 | Combobox.Option | `@headlessui/react` | _not audited_ |
 | Combobox.Options | `@headlessui/react` | _not audited_ |
 
@@ -249,7 +243,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/react/page-examples/combobox/combobox-open-on-focus.tsx`
-- Read on 2026-12-02
-- Fingerprint `d83dfac20920`
+- Read on 2026-12-04
+- Fingerprint `a38f60d4e6ac`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

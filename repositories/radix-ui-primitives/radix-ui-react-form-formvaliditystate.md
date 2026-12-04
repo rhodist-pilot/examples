@@ -47,9 +47,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/BorderRadius/Illustration/BorderRadiusIllustrationView.swift:BorderRadiusIllustrationView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/CornerRadius/Illustration/CornerRadiusIllustrationView.swift:CornerRadiusIllustrationView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 05af7efdb451
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: dfdd50eecda8
 ---
 
 # FormValidityState
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -126,7 +126,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,11 +148,11 @@ quadrantChart
     y-axis Low quality --> High quality
     FormValidityState: [0.93, 0.50] radius: 8, color: #1a7f37
     TransitionChild: [0.82, 0.63]
-    ColorItemShape: [0.50, 0.89]
+    ColorItemShape: [0.49, 0.89]
     BorderIllustrationView +2 tied: [0.41, 0.90]
-    LabeledSwitchGroupExample: [0.40, 0.44]
+    LabeledSwitchGroupExample: [0.40, 0.39]
     CheckboxDemo +1 tied: [0.28, 0.30]
-    MenuLabel +1 tied: [0.27, 0.46]
+    MenuLabel +1 tied: [0.26, 0.45]
     SwitchDemo: [0.12, 0.32]
     ToggleDemo: [0.08, 0.30]
 ```
@@ -175,9 +174,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
 | 0.19 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
 | 0.19 | 1 | [DismissableLayerBranch](radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
-| 0.20 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
+| 0.19 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.20 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
-| 0.21 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
+| 0.20 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.21 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.21 | 1 | [FileUploadPreviewImageViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewimageviewer.md) |
 | 0.21 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
@@ -204,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/form/src/form.tsx`
-- Read on 2026-12-02
-- Fingerprint `05af7efdb451`
+- Read on 2026-12-04
+- Fingerprint `dfdd50eecda8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/table/src/table/title-footer.component.ts:NzTableTitleFooter
   - NG-ZORRO/ng-zorro-antd#components/tabs/tab-add-button.component.ts:NzTabAddButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 07a93db343dd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1ee976083ca0
 ---
 
 # NzCardMeta
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -99,12 +99,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,12 +129,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzCardMeta: [0.93, 0.50] radius: 8, color: #1a7f37
     NzFloatButtonContent: [0.82, 0.50]
-    Typography.Text: [0.70, 0.48]
+    Typography.Text: [0.71, 0.48]
     Row: [0.56, 0.67]
     NzTableTitleFooter: [0.42, 0.50]
     NzTabAddButton +1 tied: [0.41, 0.70]
     NzOptionItemGroup: [0.36, 0.56]
-    Skeleton.Rectangle: [0.14, 0.55]
+    Skeleton.Rectangle: [0.14, 0.59]
     Typography.Paragraph: [0.08, 0.90]
 ```
 
@@ -152,7 +146,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.12 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
+| 0.11 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.12 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
 | 0.14 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.15 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
@@ -170,8 +164,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [NzListEmpty](ng-zorro-antd-nzlistempty.md) |
 | 0.19 | 1 | [NzEmptySimple](ng-zorro-antd-nzemptysimple.md) |
 | 0.19 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
-| 0.19 | 1 | [NzTreeVirtualScrollView](ng-zorro-antd-nztreevirtualscrollview.md) |
 | 0.19 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
+| 0.19 | 1 | [NzTreeVirtualScrollView](ng-zorro-antd-nztreevirtualscrollview.md) |
 | 0.19 | 4 | [Menu.Group](../leboncoin-spark-web/spark-ui-components-menu-group.md), [Menu.Portal](../leboncoin-spark-web/spark-ui-components-menu-portal.md), [Menu.Positioner](../leboncoin-spark-web/spark-ui-components-menu-positioner.md), [Menu.RadioGroup](../leboncoin-spark-web/spark-ui-components-menu-radiogroup.md) |
 | 0.19 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
 | 0.19 | 1 | [NzSelectPlaceholder](ng-zorro-antd-nzselectplaceholder.md) |
@@ -190,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/card/card-meta.component.ts`
-- Read on 2026-12-02
-- Fingerprint `07a93db343dd`
+- Read on 2026-12-04
+- Fingerprint `1ee976083ca0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

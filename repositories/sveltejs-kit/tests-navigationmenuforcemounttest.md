@@ -44,9 +44,9 @@ similar:
   - sveltejs/kit#tests/src/tests/select/select-value-label-persist-test.svelte:SelectValueLabelPersistTest
   - sveltejs/kit#tests/src/tests/toggle-group/toggle-group-multi-test.svelte:ToggleGroupMultiTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 870efe689558
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3d4188d581fa
 ---
 
 # NavigationMenuForceMountTest
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -103,12 +103,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -195,8 +189,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [DateRangePickerTest](tests-daterangepickertest.md) |
 | 0.27 | 1 | [RangeCalendarTest](tests-rangecalendartest.md) |
 | 0.28 | 1 | [ComboboxTest](tests-comboboxtest.md) |
-| 0.28 | 1 | [CollapsibleTest](tests-collapsibletest.md) |
 | 0.28 | 1 | [TooltipScrollContainerTest](tests-tooltipscrollcontainertest.md) |
+| 0.28 | 1 | [CollapsibleTest](tests-collapsibletest.md) |
 | 0.28 | 1 | [MenubarTest](tests-menubartest.md) |
 | 0.28 | 1 | [CollapsibleForceMountTest](tests-collapsibleforcemounttest.md) |
 | 0.28 | 1 | [TooltipForceMountTest](tests-tooltipforcemounttest.md) |
@@ -212,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/navigation-menu/navigation-menu-force-mount-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `870efe689558`
+- Read on 2026-12-04
+- Fingerprint `3d4188d581fa`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

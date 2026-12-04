@@ -44,9 +44,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/dialog/dialog.tsx:DialogBackdrop
   - radix-ui/primitives#packages/react/dialog/src/dialog.tsx:DialogOverlay
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cb9a043fbac9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: adbf1106e909
 ---
 
 # TooltipContent
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -120,12 +120,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | :--- | :--- |
 | `packages/react/tooltip/src/tooltip.tsx:588` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -156,12 +150,12 @@ quadrantChart
     TooltipContent: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogContent +1 tied: [0.82, 0.56]
     TooltipArrow: [0.63, 0.61]
-    DialogBackdrop: [0.35, 0.87]
-    DialogOverlay: [0.33, 0.66]
-    DialogPanel: [0.21, 0.87]
-    OneTimePasswordFieldInput: [0.16, 0.45]
-    PopoverAnchor +1 tied: [0.09, 0.67]
-    DisclosurePanel: [0.08, 0.90]
+    DialogBackdrop: [0.37, 0.87]
+    DialogOverlay: [0.32, 0.66]
+    DialogPanel: [0.23, 0.87]
+    OneTimePasswordFieldInput: [0.15, 0.45]
+    DisclosurePanel: [0.09, 0.90]
+    PopoverAnchor +1 tied: [0.08, 0.67]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -178,22 +172,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.07 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
 | 0.07 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-react-dialogpanel.md) |
 | 0.07 | 1 | [OneTimePasswordFieldInput](radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
-| 0.08 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
 | 0.08 | 1 | [DisclosurePanel](../tailwindlabs-headlessui/headlessui-react-disclosurepanel.md) |
+| 0.08 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
 | 0.08 | 1 | [ToolbarToggleItem](radix-ui-react-toolbar-toolbartoggleitem.md) |
 | 0.08 | 2 | [HoverCardContent](radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](radix-ui-react-menu-menuradiogroup.md) |
-| 0.09 | 1 | [Fieldset](../tailwindlabs-headlessui/headlessui-react-fieldset.md) |
+| 0.08 | 1 | [Fieldset](../tailwindlabs-headlessui/headlessui-react-fieldset.md) |
 | 0.09 | 1 | [CollapsibleContent](radix-ui-react-collapsible-collapsiblecontent.md) |
-| 0.09 | 25 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) and 19 more |
+| 0.09 | 1 | [MenuItem](../tailwindlabs-headlessui/headlessui-react-menuitem.md) |
+| 0.09 | 24 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) and 18 more |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 25. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 24. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `packages/react/tooltip/src/tooltip.tsx`
-- Read on 2026-12-02
-- Fingerprint `cb9a043fbac9`
+- Read on 2026-12-04
+- Fingerprint `adbf1106e909`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

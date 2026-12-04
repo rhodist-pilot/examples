@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 76.32
+score: 77.02
 dimensions:
   accessibility: 0.5
   api-design: 0.75
   code-quality: 0.9042
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.8125
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8308
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - composed-content
@@ -30,7 +30,6 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - keyboard-operability
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -41,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListPrevButton.tsx:ScrollingList.PrevButton
   - ant-design/ant-design#components/date-picker/PickerButton.tsx:PickerButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 97182e76d1a6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4667046756d1
 ---
 
 # FileUpload.RejectedFileDeleteTrigger
 
-[← all components](../../README.md) · 76.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 97182e76d1a6
 radar-beta
   title FileUpload.RejectedFileDeleteTrigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["FileUpload.RejectedFileDeleteTrigger"]{0.500, 1.000, 0.750, 0.813, 0.831, 0.167, 0.904, 0.792, 0.750, 1.000, 1.000}
+  curve c["FileUpload.RejectedFileDeleteTrigger"]{0.500, 1.000, 0.750, 0.813, 0.831, 0.167, 0.904, 0.882, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -92,7 +91,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
@@ -104,13 +102,8 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Bundle size | Performance | 54% | Raw bundle is 59270 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,8 +124,8 @@ IconButton
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Close | `@spark-ui/icons/Close` | _not audited_ |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
-| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 70.3 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 77.6 |
+| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 71.0 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -153,11 +146,11 @@ quadrantChart
     y-axis Low quality --> High quality
     FileUpload.RejectedFileDeleteTrigger +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     Steps: [0.82, 0.26]
-    ScrollingList.NextButton +1 tied: [0.58, 0.35]
-    PickerButton: [0.43, 0.36]
+    ScrollingList.NextButton +1 tied: [0.59, 0.35]
+    PickerButton: [0.44, 0.35]
     PanelPresets: [0.42, 0.12]
     MenuItem: [0.23, 0.15]
-    TextArea: [0.14, 0.35]
+    TextArea: [0.14, 0.34]
     ActionButton: [0.09, 0.10]
     OneTimePasswordFieldHiddenInput: [0.08, 0.27]
 ```
@@ -173,31 +166,31 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.00 | 1 | [FileUpload.ItemDeleteTrigger](spark-ui-components-fileupload-itemdeletetrigger.md) |
 | 0.17 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.18 | 2 | [ScrollingList.NextButton](spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](spark-ui-components-scrollinglist-prevbutton.md) |
-| 0.19 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
+| 0.18 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
 | 0.19 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
 | 0.20 | 1 | [MenuItem](../radix-ui-primitives/radix-ui-react-menu-menuitem.md) |
 | 0.20 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
 | 0.20 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
 | 0.20 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
 | 0.21 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
-| 0.22 | 2 | [Carousel.NextButton](spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) |
+| 0.21 | 2 | [Carousel.NextButton](spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) |
 | 0.22 | 1 | [Menu.Separator](spark-ui-components-menu-separator.md) |
 | 0.22 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
 | 0.22 | 1 | [Progress.Track](spark-ui-components-progress-track.md) |
 | 0.22 | 1 | [CheckboxLabel](spark-ui-components-checkboxlabel.md) |
 | 0.22 | 1 | [AccordionItem](../radix-ui-primitives/radix-ui-react-accordion-accordionitem.md) |
 | 0.23 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
-| 0.23 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
 | 0.23 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
+| 0.23 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
 | 0.23 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 | 0.23 | 1 | [NzGraphDefs](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphdefs.md) |
 | 0.23 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.23 | 1 | [AccordionTrigger](../radix-ui-primitives/radix-ui-react-accordion-accordiontrigger.md) |
 | 0.23 | 5 | [AlertDialog.Portal](spark-ui-components-alertdialog-portal.md), [Dialog.Portal](spark-ui-components-dialog-portal.md), [Drawer.Portal](spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](spark-ui-components-inputgroup-trailingicon.md) |
 | 0.23 | 1 | [NzEmptySimple](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzemptysimple.md) |
+| 0.23 | 1 | [AccordionTrigger](../radix-ui-primitives/radix-ui-react-accordion-accordiontrigger.md) |
 | 0.23 | 1 | [ScrollingList.SkipButton](spark-ui-components-scrollinglist-skipbutton.md) |
-| 0.23 | 1 | [IconButton](spark-ui-components-iconbutton.md) |
 | 0.23 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
+| 0.23 | 1 | [IconButton](spark-ui-components-iconbutton.md) |
 | 0.23 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 
 > [!NOTE]
@@ -207,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/file-upload/FileUploadRejectedFileDeleteTrigger.tsx`
-- Read on 2026-12-02
-- Fingerprint `97182e76d1a6`
+- Read on 2026-12-04
+- Fingerprint `4667046756d1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

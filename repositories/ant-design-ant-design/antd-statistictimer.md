@@ -39,9 +39,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/statistic/countdown.component.ts:NzCountdown
   - tusen-ai/naive-ui#src/countdown/src/Countdown.tsx:Countdown
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7f6f76414051
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1c35811c7bf1
 ---
 
 # StatisticTimer
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -108,7 +108,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -142,12 +141,12 @@ quadrantChart
     StatisticTimer: [0.93, 0.50] radius: 8, color: #1a7f37
     Countdown · antd: [0.82, 0.28]
     HookModal: [0.28, 0.14]
-    NzColorBlock: [0.28, 0.35]
+    NzColorBlock: [0.27, 0.35]
     NzCountdown: [0.27, 0.32]
     Countdown · naive-ui: [0.09, 0.10]
-    Menu.Separator: [0.09, 0.42]
+    Menu.Separator: [0.09, 0.43]
     FocusSentinel · headlessui/vue: [0.08, 0.26]
-    CheckboxLabel: [0.08, 0.38]
+    CheckboxLabel: [0.08, 0.39]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -175,11 +174,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
 | 0.29 | 2 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](../leboncoin-spark-web/spark-ui-components-carousel-prevbutton.md) |
 | 0.29 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
-| 0.29 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.29 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.29 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
-| 0.30 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
-| 0.30 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
+| 0.29 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
+| 0.29 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
+| 0.29 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
 | 0.30 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 | 0.30 | 1 | [RadioButton](antd-radiobutton.md) |
 | 0.30 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
@@ -193,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/statistic/Timer.tsx`
-- Read on 2026-12-02
-- Fingerprint `7f6f76414051`
+- Read on 2026-12-04
+- Fingerprint `1c35811c7bf1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

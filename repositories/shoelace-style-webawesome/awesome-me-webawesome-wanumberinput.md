@@ -44,9 +44,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/otp-input/otp-input.ts:WaOtpInput
   - shoelace-style/webawesome#packages/webawesome/src/components/checkbox/checkbox.ts:WaCheckbox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1e8708c25df3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c29052b544db
 ---
 
 # WaNumberInput
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 63% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 165772 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 32912 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -195,8 +189,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.60 | 1 | [WaLightboxItem](awesome-me-webawesome-walightboxitem.md) |
 | 0.60 | 1 | [WaPopup](awesome-me-webawesome-wapopup.md) |
 | 0.61 | 1 | [NzCollapsePanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapsepanel.md) |
-| 0.61 | 1 | [WaRadio](awesome-me-webawesome-waradio.md) |
 | 0.61 | 1 | [WaCheckboxGroup](awesome-me-webawesome-wacheckboxgroup.md) |
+| 0.61 | 1 | [WaRadio](awesome-me-webawesome-waradio.md) |
 | 0.62 | 1 | [NzQRCode](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzqrcode.md) |
 | 0.62 | 1 | [WaDetails](awesome-me-webawesome-wadetails.md) |
 | 0.62 | 1 | [WaBadge](awesome-me-webawesome-wabadge.md) |
@@ -208,9 +202,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.63 | 1 | [WaSplitPanel](awesome-me-webawesome-wasplitpanel.md) |
 | 0.64 | 1 | [NzAlert](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalert.md) |
 | 0.64 | 1 | [WaLightbox](awesome-me-webawesome-walightbox.md) |
+| 0.64 | 2 | [Button · @fixture/calibration-lit](../acme-design-system/fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](../acme-design-system/fixture-calibration-webcomponents-button.md) |
 | 0.64 | 1 | [WaTimelineItem](awesome-me-webawesome-watimelineitem.md) |
-| 0.65 | 1 | [WaComparison](awesome-me-webawesome-wacomparison.md) |
-| 0.65 | 2 | [Button · @fixture/calibration-lit](../acme-design-system/fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](../acme-design-system/fixture-calibration-webcomponents-button.md) |
+| 0.64 | 1 | [WaComparison](awesome-me-webawesome-wacomparison.md) |
 
 > [!NOTE]
 >
@@ -219,7 +213,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/number-input/number-input.ts`
-- Read on 2026-12-02
-- Fingerprint `1e8708c25df3`
+- Read on 2026-12-04
+- Fingerprint `c29052b544db`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

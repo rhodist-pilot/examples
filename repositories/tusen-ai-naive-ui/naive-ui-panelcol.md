@@ -42,9 +42,9 @@ similar:
   - tusen-ai/naive-ui#src/dropdown/src/DropdownGroupHeader.tsx:DropdownGroupHeader
   - tusen-ai/naive-ui#src/data-table/src/HeaderButton/RenderSorter.ts:RenderSorter
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 568ecba99349
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7ee91709d0bc
 ---
 
 # PanelCol
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -108,9 +108,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,10 +128,10 @@ quadrantChart
     PanelCol: [0.93, 0.50] radius: 8, color: #1a7f37
     SelectGroupHeader +1 tied: [0.82, 0.35]
     MenuMask: [0.72, 0.51]
-    DropdownGroupHeader: [0.68, 0.60]
+    DropdownGroupHeader: [0.69, 0.60]
     RenderSorter: [0.62, 0.48]
-    NDialogProvider: [0.23, 0.44]
-    RenderFilter: [0.22, 0.59]
+    NDialogProvider: [0.23, 0.51]
+    RenderFilter: [0.23, 0.59]
     AcmeElement: [0.14, 0.83]
     AcmeFormElement: [0.08, 0.90]
 ```
@@ -176,7 +174,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/time-picker/src/PanelCol.tsx`
-- Read on 2026-12-02
-- Fingerprint `568ecba99349`
+- Read on 2026-12-04
+- Fingerprint `7ee91709d0bc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

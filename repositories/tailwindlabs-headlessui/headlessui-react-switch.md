@@ -39,9 +39,9 @@ similar:
   - react-component/color-picker#es/ColorPicker.js:ColorPicker
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/combobox/combobox.tsx:Combobox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 007c2d077c77
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 227a10c6dcbf
 ---
 
 # Switch
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 88% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -143,7 +142,7 @@ quadrantChart
     ColorPicker: [0.17, 0.23]
     Combobox: [0.15, 0.26]
     ThoughtChain: [0.10, 0.10]
-    Dialog: [0.09, 0.45]
+    Dialog: [0.10, 0.45]
     TypedSegmented: [0.08, 0.31]
 ```
 
@@ -165,15 +164,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) |
 | 0.36 | 1 | [FocusTrap](headlessui-react-focustrap.md) |
 | 0.37 | 1 | [FilterMenu](../tusen-ai-naive-ui/naive-ui-filtermenu.md) |
-| 0.37 | 1 | [RawOptionList](../react-component-cascader/rc-component-cascader-rawoptionlist.md) |
-| 0.37 | 1 | [Collapse](../react-component-collapse/rc-component-collapse-collapse.md) |
 | 0.37 | 1 | [FilterSearch](../ant-design-ant-design/antd-filtersearch.md) |
+| 0.37 | 1 | [Collapse](../react-component-collapse/rc-component-collapse-collapse.md) |
+| 0.37 | 1 | [RawOptionList](../react-component-cascader/rc-component-cascader-rawoptionlist.md) |
 | 0.37 | 1 | [Disclosure](headlessui-react-disclosure.md) |
 | 0.37 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
 | 0.37 | 1 | [NzTreeView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
 | 0.37 | 1 | [TransferHeader](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
-| 0.37 | 1 | [Cascader](../react-component-cascader/rc-component-cascader-cascader.md) |
 | 0.37 | 1 | [NzModalTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodaltitle.md) |
+| 0.37 | 1 | [Cascader](../react-component-cascader/rc-component-cascader-cascader.md) |
 | 0.37 | 1 | [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) |
 | 0.37 | 1 | [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) |
 | 0.37 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
@@ -188,18 +187,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
 | 0.38 | 1 | [Menu](headlessui-react-menu.md) |
 | 0.38 | 1 | [Group](../ant-design-ant-design/antd-components-checkbox-group-group.md) |
-| 0.38 | 1 | [Mentions](../react-component-mentions/rc-component-mentions-mentions.md) |
 | 0.38 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
 | 0.38 | 1 | [Tooltip](headlessui-react-tooltip.md) |
+| 0.38 | 1 | [Mentions](../react-component-mentions/rc-component-mentions-mentions.md) |
 | 0.38 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
 | 0.38 | 1 | [TransferListItem](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.38 | 1 | [ColorPickerTrigger](../tusen-ai-naive-ui/naive-ui-colorpickertrigger.md) |
-| 0.39 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
+| 0.38 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/switch/switch.tsx`
-- Read on 2026-12-02
-- Fingerprint `007c2d077c77`
+- Read on 2026-12-04
+- Fingerprint `227a10c6dcbf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

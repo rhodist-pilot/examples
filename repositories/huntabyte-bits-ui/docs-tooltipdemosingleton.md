@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/calendar-demo-max.svelte:CalendarDemoMax
   - huntabyte/bits-ui#docs/src/lib/components/demos/calendar-demo-selects.svelte:CalendarDemoSelects
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7086a1501cfd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2a17626137de
 ---
 
 # TooltipDemoSingleton
@@ -182,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/tooltip-demo-singleton.svelte`
-- Read on 2026-12-02
-- Fingerprint `7086a1501cfd`
+- Read on 2026-12-04
+- Fingerprint `2a17626137de`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

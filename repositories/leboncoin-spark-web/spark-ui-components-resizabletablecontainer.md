@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 57.91
+score: 58.65
 dimensions:
   accessibility: null
   api-design: 0.6667
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.1429
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 13
 failing:
   - component-description
   - composed-content
@@ -31,7 +31,6 @@ failing:
   - input-defaults
   - input-documentation
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - state-coverage
   - test-existence
@@ -44,14 +43,14 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/statistic/countdown.component.ts:NzCountdown
   - ant-design/ant-design#components/modal/useModal/HookModal.tsx:HookModal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b1f259a17210
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b688c1e5f391
 ---
 
 # ResizableTableContainer
 
-[← all components](../../README.md) · 57.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 58.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +60,7 @@ fingerprint: b1f259a17210
 radar-beta
   title ResizableTableContainer
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["ResizableTableContainer"]{1.000, 0.667, 0.143, 0.000, 0.167, 1.000, 0.792, 1.000, 0.000, 0.750, 1.000, 1.000}
+  curve c["ResizableTableContainer"]{1.000, 0.667, 0.143, 0.000, 0.167, 1.000, 0.882, 1.000, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -100,15 +99,16 @@ radar-beta
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -138,11 +138,11 @@ quadrantChart
     ResizableTableContainer: [0.93, 0.50] radius: 8, color: #1a7f37
     StatisticTimer: [0.82, 0.90]
     Picker: [0.72, 0.64]
-    NzColorBlock: [0.51, 0.77]
-    NzCountdown: [0.44, 0.74]
-    HookModal: [0.31, 0.58]
-    Countdown: [0.28, 0.71]
-    Menu.Group +3 tied: [0.10, 0.87]
+    NzColorBlock: [0.51, 0.76]
+    NzCountdown: [0.43, 0.74]
+    HookModal: [0.32, 0.57]
+    Countdown: [0.27, 0.70]
+    Menu.Group +3 tied: [0.10, 0.88]
     ColorPickerPanel: [0.08, 0.67]
 ```
 
@@ -174,14 +174,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [Footer](../ant-design-ant-design/antd-footer.md) |
 | 0.35 | 3 | [Combobox.Portal](spark-ui-components-combobox-portal.md), [Dropdown.Portal](spark-ui-components-dropdown-portal.md), [Popover.Portal](spark-ui-components-popover-portal.md) |
 | 0.35 | 5 | [AlertDialog.Portal](spark-ui-components-alertdialog-portal.md), [Dialog.Portal](spark-ui-components-dialog-portal.md), [Drawer.Portal](spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](spark-ui-components-inputgroup-trailingicon.md) |
-| 0.35 | 1 | [FocusSentinel](../tailwindlabs-headlessui/headlessui-react-focussentinel.md) |
 | 0.35 | 1 | [NzTextareaCount](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztextareacount.md) |
-| 0.36 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
+| 0.35 | 1 | [FocusSentinel](../tailwindlabs-headlessui/headlessui-react-focussentinel.md) |
+| 0.35 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
 | 0.36 | 1 | [Avatar.User](spark-ui-components-avatar-user.md) |
 | 0.36 | 2 | [Carousel.NextButton](spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) |
 | 0.36 | 1 | [ResponseGrid](../react-component-table/rc-component-table-responsegrid.md) |
-| 0.36 | 1 | [Group](../framer-motion/framer-motion-group.md) |
 | 0.36 | 1 | [TableCaption](../huntabyte-bits-ui/docs-tablecaption.md) |
+| 0.36 | 1 | [Group](../framer-motion/framer-motion-group.md) |
 
 > [!NOTE]
 >
@@ -190,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/table/internal/ResizableTableContainer.tsx`
-- Read on 2026-12-02
-- Fingerprint `b1f259a17210`
+- Read on 2026-12-04
+- Fingerprint `b688c1e5f391`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

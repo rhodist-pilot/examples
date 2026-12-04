@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tabs-demo.svelte:TabsDemo
   - rhodist-pilot/primitives#apps/ssr-testing/app/rsc/page.tsx:Page
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 28c263f602f9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b26d0729e2e4
 ---
 
 # CollapsibleHiddenUntilFoundDemo
@@ -136,9 +136,9 @@ div
 | Component | From | Score |
 | :--- | :--- | ---: |
 | [CaretUpDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretupdown.md) | `phosphor-svelte/lib/CaretUpDown` | 57.5 |
-| [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md) | `bits-ui` | 82.4 |
+| [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md) | `bits-ui` | 83.2 |
 | Collapsible.Root | `bits-ui` | _not audited_ |
-| [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) | `bits-ui` | 82.4 |
+| [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) | `bits-ui` | 83.2 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -211,7 +211,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/collapsible-hidden-until-found-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `28c263f602f9`
+- Read on 2026-12-04
+- Fingerprint `b26d0729e2e4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

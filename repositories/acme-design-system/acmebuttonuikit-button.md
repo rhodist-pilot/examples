@@ -6,9 +6,9 @@ origin: written
 owner: null
 ownerSource: null
 version: null
-score: 85.35
+score: 85.89
 dimensions:
-  accessibility: 0.7647
+  accessibility: 0.8
   api-design: 0.9762
   code-quality: 1
   composition: 0.625
@@ -38,14 +38,14 @@ similar:
   - acme/design-system#calibration-vue/src/Button/Button.vue:Button
   - acme/design-system#calibration-compose/acme-button/src/main/kotlin/com/acme/design/Button.kt:Button
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 926306eee224
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0c72fd9de11d
 ---
 
 # Button
 
-[← all components](../../README.md) · 85.3 · uikit · acme/design-system
+[← all components](../../README.md) · 85.9 · uikit · acme/design-system
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -55,7 +55,7 @@ fingerprint: 926306eee224
 radar-beta
   title Button
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Button"]{0.765, 0.755, 0.976, 1.000, 0.600, 1.000, 1.000, 1.000, 1.000, 0.833, 0.625, 1.000}
+  curve c["Button"]{0.800, 0.755, 0.976, 1.000, 0.600, 1.000, 1.000, 1.000, 1.000, 0.833, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -63,7 +63,7 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 4 of 5 · 1 could not be checked | 76%, below threshold |
+| Accessibility | 0.15 | 80% | 5 of 6 | 80% |
 | Design Token Compliance | 0.12 | 60% | 4 of 7 | 76% |
 | API Design | 0.10 | 70% | 6 of 6 | 98% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
@@ -89,14 +89,8 @@ radar-beta
 | Token resolution safety | Design Token Compliance | 0% | Every token the component references renders something sensible if the token is missing. | 6 token references are resolved by name while the component runs and have nothing to fall back on. Give them a fallback value, or reference the token through something the build resolves, so a renamed token cannot silently render the wrong thing. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
-| Border tokens | Design Token Compliance | 50% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
-| Spacing tokens | Design Token Compliance | 50% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
+| Border tokens | Design Token Compliance | 50% | Every border value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded border properties with border tokens. |
+| Spacing tokens | Design Token Compliance | 50% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 
 ## What it renders
 
@@ -130,14 +124,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Button · AcmeButtonUIKit: [0.93, 0.50] radius: 8, color: #1a7f37
-    AcmeButton: [0.82, 0.29]
-    Button · acme-button-views: [0.38, 0.65]
-    Button · AcmeButton: [0.35, 0.60]
-    Button · fixture/calibration-vue: [0.18, 0.75]
-    Button · acme-button: [0.14, 0.67]
-    Button · acme/react: [0.10, 0.65]
+    AcmeButton: [0.82, 0.36]
+    Button · acme-button-views: [0.38, 0.64]
+    Button · AcmeButton: [0.35, 0.59]
+    Button · fixture/calibration-vue: [0.18, 0.73]
+    Button · acme-button: [0.13, 0.66]
+    Button · acme/react: [0.10, 0.63]
     AppButton: [0.10, 0.10]
-    Button · fixture/calibration-lit +1 tied: [0.08, 0.70]
+    Button · fixture/calibration-lit +1 tied: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -153,40 +147,40 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [Button · AcmeButton](acmebutton-button.md) |
 | 0.35 | 1 | [Button · @fixture/calibration-vue](fixture-calibration-vue-button.md) |
 | 0.35 | 1 | [Button · acme-button](acme-button-button.md) |
-| 0.36 | 1 | [Button · @acme/react](acme-react-button.md) |
-| 0.36 | 1 | [AppButton](../acme-storefront/acme-storefront-appbutton.md) |
+| 0.35 | 1 | [Button · @acme/react](acme-react-button.md) |
+| 0.35 | 1 | [AppButton](../acme-storefront/acme-storefront-appbutton.md) |
 | 0.36 | 2 | [Button · @fixture/calibration-lit](fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](fixture-calibration-webcomponents-button.md) |
-| 0.37 | 1 | [ChipUIView](../leboncoin-spark-ios/spark-chipuiview.md) |
 | 0.37 | 1 | [Button · @fixture/calibration-angular](fixture-calibration-angular-button.md) |
 | 0.37 | 1 | [ProgressTrackerIndicatorUIControl](../leboncoin-spark-ios/spark-progresstrackerindicatoruicontrol.md) |
 | 0.38 | 1 | [Button · @fixture/calibration-react](fixture-calibration-react-button.md) |
-| 0.38 | 1 | [TabItemUIView](../leboncoin-spark-ios/spark-tabitemuiview.md) |
-| 0.38 | 1 | [TextLinkUIView](../leboncoin-spark-ios/spark-textlinkuiview.md) |
+| 0.38 | 1 | [ChipUIView](../leboncoin-spark-ios/spark-chipuiview.md) |
+| 0.39 | 1 | [TabItemUIView](../leboncoin-spark-ios/spark-tabitemuiview.md) |
 | 0.39 | 1 | [Button · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-textfields-addonscope-bfc770eb-button.md) |
+| 0.40 | 1 | [TextLinkUIView](../leboncoin-spark-ios/spark-textlinkuiview.md) |
 | 0.40 | 1 | [Button · @fixture/calibration-svelte4](fixture-calibration-svelte4-button.md) |
 | 0.40 | 1 | [SparkUIChip](../leboncoin-spark-ios/spark-sparkuichip.md) |
 | 0.40 | 1 | [Button · @fixture/scoring-button-good](../acme-ui-components/fixture-scoring-button-good-button.md) |
 | 0.41 | 1 | [TabSegmentUIControl](../leboncoin-spark-ios/spark-tabsegmentuicontrol.md) |
-| 0.41 | 1 | [Callout](fixture-feature-vue-scss-callout.md) |
 | 0.41 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
-| 0.41 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
-| 0.42 | 1 | [SparkUICheckbox](../leboncoin-spark-ios/spark-sparkuicheckbox.md) |
+| 0.41 | 1 | [SparkUITextLink](../leboncoin-spark-ios/spark-sparkuitextlink.md) |
+| 0.41 | 1 | [Callout](fixture-feature-vue-scss-callout.md) |
+| 0.41 | 1 | [SparkUIButton](../leboncoin-spark-ios/spark-sparkuibutton.md) |
 | 0.42 | 1 | [Button · @fixture/feature-react-composition](fixture-feature-react-composition-button.md) |
-| 0.42 | 1 | [SparkUIButton](../leboncoin-spark-ios/spark-sparkuibutton.md) |
 | 0.42 | 1 | [Button · @fixture/calibration-svelte](fixture-calibration-svelte-button.md) |
-| 0.43 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
-| 0.43 | 1 | [SparkUITextLink](../leboncoin-spark-ios/spark-sparkuitextlink.md) |
-| 0.43 | 1 | [TabUIView](../leboncoin-spark-ios/spark-tabuiview.md) |
+| 0.42 | 1 | [SparkUICheckbox](../leboncoin-spark-ios/spark-sparkuicheckbox.md) |
 | 0.43 | 1 | [IconButton](acme-react-iconbutton.md) |
 | 0.43 | 1 | [ClearButton](../leboncoin-spark-ios/sparkcomponentformfield-clearbutton.md) |
-| 0.43 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
 | 0.43 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
+| 0.43 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
 | 0.43 | 1 | [BaseSparkButton](../leboncoin-spark-android/spark-basesparkbutton.md) |
-| 0.44 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
-| 0.44 | 1 | [SparkUISlider](../leboncoin-spark-ios/spark-sparkuislider.md) |
-| 0.44 | 1 | [SparkUISwitch](../leboncoin-spark-ios/spark-sparkuiswitch.md) |
+| 0.43 | 1 | [SparkUISwitch](../leboncoin-spark-ios/spark-sparkuiswitch.md) |
 | 0.44 | 1 | [PromoBanner](../acme-storefront/acme-storefront-promobanner.md) |
 | 0.44 | 1 | [Toast](fixture-feature-vue-imported-props-toast.md) |
+| 0.44 | 1 | [TabUIView](../leboncoin-spark-ios/spark-tabuiview.md) |
+| 0.45 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
+| 0.45 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
+| 0.45 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
+| 0.45 | 1 | [TextFieldClearButton](../leboncoin-spark-ios/sparkcomponenttextinput-textfieldclearbutton.md) |
 
 > [!NOTE]
 >
@@ -195,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `calibration-uikit/Sources/AcmeButtonUIKit/Button.swift`
-- Read on 2026-12-02
-- Fingerprint `926306eee224`
+- Read on 2026-12-04
+- Fingerprint `0c72fd9de11d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

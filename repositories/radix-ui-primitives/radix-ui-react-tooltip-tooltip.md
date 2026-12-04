@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/dropdown-menu/src/dropdown-menu.tsx:DropdownMenu
   - radix-ui/primitives#packages/react/hover-card/src/hover-card.tsx:HoverCard
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f7933b792a69
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: eb185ec241fc
 ---
 
 # Tooltip
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -114,12 +114,6 @@ radar-beta
 | :--- | :--- | :--- | :--- |
 | `packages/react/tooltip/src/tooltip.tsx:588` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -150,10 +144,10 @@ quadrantChart
     Dialog: [0.76, 0.55]
     ContextMenu +2 tied: [0.72, 0.53]
     Menu · radix-ui/react-menu: [0.67, 0.10]
-    MenuSub: [0.63, 0.10]
-    ContextMenuSub +2 tied: [0.63, 0.57]
-    Popper: [0.25, 0.42]
-    TooltipPortal +1 tied: [0.08, 0.50]
+    ContextMenuSub +3 tied: [0.63, 0.45]
+    Popper: [0.26, 0.42]
+    TooltipPortal +1 tied: [0.09, 0.50]
+    Collapsible: [0.08, 0.68]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -168,8 +162,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.06 | 1 | [Dialog](radix-ui-react-dialog-dialog.md) |
 | 0.07 | 3 | [ContextMenu](radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](radix-ui-react-hover-card-hovercard.md) |
 | 0.08 | 1 | [Menu · @radix-ui/react-menu](radix-ui-react-menu-menu.md) |
-| 0.08 | 1 | [MenuSub](radix-ui-react-menu-menusub.md) |
-| 0.08 | 3 | [ContextMenuSub](radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](radix-ui-react-menubar-menubarsub.md) |
+| 0.08 | 4 | [ContextMenuSub](radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](radix-ui-react-menubar-menubarsub.md), [MenuSub](radix-ui-react-menu-menusub.md) |
 | 0.15 | 1 | [Popper](radix-ui-react-popper-popper.md) |
 | 0.17 | 2 | [TooltipPortal](radix-ui-react-tooltip-tooltipportal.md), [TooltipProvider](radix-ui-react-tooltip-tooltipprovider.md) |
 | 0.18 | 1 | [Collapsible](radix-ui-react-collapsible-collapsible.md) |
@@ -193,19 +186,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [Transition](../tailwindlabs-headlessui/headlessui-react-transition.md) |
 | 0.22 | 1 | [SwitchGroup](../tailwindlabs-headlessui/headlessui-react-switchgroup.md) |
 | 0.22 | 1 | [DialogPortal](radix-ui-react-dialog-dialogportal.md) |
-| 0.23 | 1 | [Avatar](radix-ui-react-avatar-avatar.md) |
 | 0.23 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
+| 0.23 | 1 | [Avatar](radix-ui-react-avatar-avatar.md) |
 | 0.23 | 1 | [RovingFocusGroup](radix-ui-react-roving-focus-rovingfocusgroup.md) |
 | 0.23 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-react-popovergroup.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `packages/react/tooltip/src/tooltip.tsx`
-- Read on 2026-12-02
-- Fingerprint `f7933b792a69`
+- Read on 2026-12-04
+- Fingerprint `eb185ec241fc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

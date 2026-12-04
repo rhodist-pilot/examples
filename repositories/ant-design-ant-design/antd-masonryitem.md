@@ -39,12 +39,12 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/TabGroupDefaults.kt:Indicator
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/TabRowDefaults.kt:Indicator
   - ant-design/ant-design#components/card/CardGrid.tsx:Card.Grid
-  - leboncoin/spark-ios#Modules/Components/Badge/Sources/Core/View/SparkUIBadge.swift:SparkUIBadge
   - react-component/listy#es/GroupHeader.js:GroupHeaderWithRef
+  - leboncoin/spark-ios#Modules/Components/Badge/Sources/Core/View/SparkUIBadge.swift:SparkUIBadge
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d5934dcebc52
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 45a5d8982a0b
 ---
 
 # MasonryItem
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MasonryItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    Indicator · spark +1 tied: [0.82, 0.71]
+    Indicator · spark +1 tied: [0.82, 0.69]
     Card.Grid: [0.63, 0.65]
-    SparkUIBadge: [0.26, 0.90]
-    GroupHeaderWithRef: [0.21, 0.20]
-    OutlinedBorderContainerBox: [0.20, 0.89]
-    Space.Compact: [0.15, 0.54]
-    MenuLabel +1 tied: [0.14, 0.31]
-    Col: [0.08, 0.64]
+    GroupHeaderWithRef: [0.22, 0.20]
+    SparkUIBadge: [0.22, 0.90]
+    OutlinedBorderContainerBox: [0.17, 0.84]
+    MenuLabel +1 tied: [0.13, 0.31]
+    Space.Compact: [0.12, 0.54]
+    Content: [0.08, 0.33]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -148,41 +147,41 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.26 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.27 | 1 | [Card.Grid](antd-card-grid.md) |
-| 0.29 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
 | 0.29 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
+| 0.29 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
 | 0.29 | 1 | [OutlinedBorderContainerBox](../leboncoin-spark-android/spark-outlinedbordercontainerbox.md) |
+| 0.29 | 2 | [MenuLabel](../radix-ui-primitives/radix-ui-react-menu-menulabel.md), [ProgressIndicator](../radix-ui-primitives/radix-ui-react-progress-progressindicator.md) |
 | 0.30 | 1 | [Space.Compact](antd-space-compact.md) |
-| 0.30 | 2 | [MenuLabel](../radix-ui-primitives/radix-ui-react-menu-menulabel.md), [ProgressIndicator](../radix-ui-primitives/radix-ui-react-progress-progressindicator.md) |
-| 0.30 | 1 | [Col](antd-col.md) |
 | 0.30 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
-| 0.30 | 1 | [Cell](../leboncoin-spark-android/spark-cell.md) |
+| 0.30 | 1 | [Col](antd-col.md) |
 | 0.30 | 1 | [NIconWrapper](../tusen-ai-naive-ui/naive-ui-niconwrapper.md) |
-| 0.31 | 1 | [ConfiguredHighlightedCard](../leboncoin-spark-android/spark-catalog-configuredhighlightedcard.md) |
+| 0.30 | 1 | [Cell](../leboncoin-spark-android/spark-cell.md) |
 | 0.31 | 1 | [Circle](antd-circle.md) |
+| 0.31 | 1 | [ConfiguredHighlightedCard](../leboncoin-spark-android/spark-catalog-configuredhighlightedcard.md) |
 | 0.31 | 1 | [Steps](antd-components-progress-steps-steps.md) |
 | 0.31 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
+| 0.31 | 1 | [InternalTable](antd-internaltable.md) |
+| 0.31 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
+| 0.31 | 1 | [InternalPanel](antd-internalpanel.md) |
+| 0.31 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.31 | 1 | [Line](antd-line.md) |
 | 0.31 | 1 | [Badge](../leboncoin-spark-android/spark-badge.md) |
 | 0.31 | 1 | [RatingFull](../leboncoin-spark-android/spark-ratingfull.md) |
-| 0.31 | 1 | [Illustration](../leboncoin-spark-android/spark-illustration.md) |
-| 0.31 | 1 | [InternalTable](antd-internaltable.md) |
 | 0.31 | 1 | [Indicator · spark](../leboncoin-spark-android/spark-segmentedcontrol-segmentedcontroldefaults-ded196ab-indicator.md) |
-| 0.31 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
-| 0.31 | 1 | [InternalPanel](antd-internalpanel.md) |
 | 0.31 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
-| 0.32 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
-| 0.32 | 1 | [ButtonGroup](../leboncoin-spark-android/spark-catalog-buttongroup.md) |
+| 0.31 | 1 | [Illustration](../leboncoin-spark-android/spark-illustration.md) |
+| 0.31 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
 | 0.32 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
+| 0.32 | 1 | [ButtonGroup](../leboncoin-spark-android/spark-catalog-buttongroup.md) |
 | 0.32 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
 | 0.32 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.32 | 1 | [ColorPickerSwatches](../tusen-ai-naive-ui/naive-ui-colorpickerswatches.md) |
 | 0.32 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
-| 0.32 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
+| 0.32 | 1 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-gauge-segmentedgauge-1b7266ed-indicator.md) |
 | 0.32 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
 | 0.32 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
 | 0.32 | 1 | [TourPanel](antd-tourpanel.md) |
-| 0.32 | 1 | [ConfigedSegmentedControl](../leboncoin-spark-android/spark-catalog-configedsegmentedcontrol.md) |
-| 0.32 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
+| 0.32 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
 
 > [!NOTE]
 >
@@ -191,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/masonry/MasonryItem.tsx`
-- Read on 2026-12-02
-- Fingerprint `d5934dcebc52`
+- Read on 2026-12-04
+- Fingerprint `45a5d8982a0b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

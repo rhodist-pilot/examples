@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 59.93
+version: 5.1.0
+score: 63.34
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: 0.6667
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
-  token-compliance: 0.7273
+  token-compliance: 1
   versioning: null
-findings: 12
+findings: 11
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - element-access
   - few-runtime-dependencies
   - input-documentation
-  - spacing-tokens
   - style-overrides
   - test-existence
   - text-overflow-handling
@@ -40,16 +39,16 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Color/ColorItemView.swift:ColorItemView
   - leboncoin/spark-android#catalog/src/main/kotlin/com/adevinta/spark/catalog/BenchmarkActivity.kt:BenchmarkExampleItem
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/DevMode/DevModeView.swift:DevModeView
-  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/toggles/RadioButtonExamples.kt:LabeledRadioButtonVerticalGroupExample
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/segmentedcontrol/SegmentedControlExamples.kt:EnergyRatingExample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f1dc6fd48b6f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: eab812ccd431
 ---
 
 # LabeledRadioButtonGroupHorizontalExample
 
-[← all components](../../README.md) · 59.9 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 63.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -59,7 +58,7 @@ fingerprint: f1dc6fd48b6f
 radar-beta
   title LabeledRadioButtonGroupHorizontalExample
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["LabeledRadioButtonGroupHorizontalExample"]{0.727, 0.750, 0.375, 0.000, 0.333, 1.000, 1.000, 0.667, 0.375, 1.000}
+  curve c["LabeledRadioButtonGroupHorizontalExample"]{1.000, 0.750, 0.375, 0.000, 0.000, 1.000, 1.000, 0.667, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,13 +67,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 4 of 5 | 73% |
+| Design Token Compliance | 0.16 | 60% | 5 of 5 | 100% |
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -93,7 +92,6 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 19 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: labels. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
@@ -106,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,7 +130,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [LabeledRadioButtonGroupExample](spark-catalog-labeledradiobuttongroupexample.md) | 50.9 |
+| [LabeledRadioButtonGroupExample](spark-catalog-labeledradiobuttongroupexample.md) | 61.5 |
 
 ## Measures the same as
 
@@ -151,13 +148,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     LabeledRadioButtonGroupHorizontalExample +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorItemView: [0.82, 0.77]
-    BenchmarkExampleItem: [0.66, 0.32]
-    DevModeView: [0.61, 0.61]
-    LabeledRadioButtonVerticalGroupExample: [0.55, 0.61]
-    EnergyRatingExample: [0.55, 0.10]
-    FilterExample: [0.45, 0.10]
-    MultiRowExample: [0.43, 0.10]
+    ColorItemView: [0.82, 0.66]
+    BenchmarkExampleItem: [0.73, 0.32]
+    DevModeView: [0.59, 0.52]
+    EnergyRatingExample: [0.54, 0.10]
+    LabeledRadioButtonVerticalGroupExample: [0.54, 0.50]
+    FilterExample: [0.44, 0.13]
+    MultiRowExample: [0.42, 0.10]
     SingleRowExample: [0.08, 0.10]
 ```
 
@@ -173,13 +170,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
 | 0.17 | 1 | [BenchmarkExampleItem](catalog-benchmarkexampleitem.md) |
 | 0.17 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
-| 0.17 | 1 | [LabeledRadioButtonVerticalGroupExample](spark-catalog-labeledradiobuttonverticalgroupexample.md) |
 | 0.17 | 1 | [EnergyRatingExample](spark-catalog-energyratingexample.md) |
+| 0.17 | 1 | [LabeledRadioButtonVerticalGroupExample](spark-catalog-labeledradiobuttonverticalgroupexample.md) |
 | 0.17 | 1 | [FilterExample](spark-catalog-filterexample.md) |
 | 0.17 | 1 | [MultiRowExample](spark-catalog-multirowexample.md) |
 | 0.18 | 1 | [SingleRowExample](spark-catalog-singlerowexample.md) |
-| 0.18 | 1 | [RatingSimpleSample](spark-catalog-ratingsimplesample.md) |
 | 0.18 | 2 | [CardContent · spark-catalog](spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
+| 0.18 | 1 | [RatingSimpleSample](spark-catalog-ratingsimplesample.md) |
 | 0.19 | 1 | [LabeledCheckboxGroupVerticalExample](spark-catalog-labeledcheckboxgroupverticalexample.md) |
 | 0.19 | 1 | [ShakePresetsExample](spark-catalog-shakepresetsexample.md) |
 | 0.20 | 3 | [PulseColorsExample](spark-catalog-pulsecolorsexample.md), [PulseShapesExample](spark-catalog-pulseshapesexample.md), [PulseTimingExample](spark-catalog-pulsetimingexample.md) |
@@ -195,9 +192,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [TextContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-textcontent.md) |
 | 0.22 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
 | 0.22 | 1 | [ContentTypesExample](spark-catalog-contenttypesexample.md) |
+| 0.22 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.22 | 1 | [TextContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-textcontent.md) |
 | 0.22 | 2 | [ButtonSample](spark-buttonsample.md), [RatingsScenario](spark-catalog-ratingsscenario.md) |
-| 0.22 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.22 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
 | 0.22 | 1 | [WipIllustration](spark-catalog-wipillustration.md) |
 
@@ -208,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/toggles/RadioButtonExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `f1dc6fd48b6f`
+- Read on 2026-12-04
+- Fingerprint `eab812ccd431`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

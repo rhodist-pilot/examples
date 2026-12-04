@@ -38,9 +38,9 @@ similar:
   - react-component/notification#es/NotificationList/Content.js:Content
   - leboncoin/spark-web#packages/components/src/circular-meter/CircularMeterContent.tsx:CircularMeter.Content
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: efe362fc9cf0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 410a1690433c
 ---
 
 # TabsIndicator
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 84% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -118,9 +118,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,12 +142,12 @@ quadrantChart
     TabsIndicator: [0.93, 0.50] radius: 8, color: #1a7f37
     StepIcon: [0.82, 0.36]
     InternalPanel: [0.62, 0.64]
-    FloatingPortalLite: [0.44, 0.31]
+    FloatingPortalLite: [0.43, 0.31]
     Content: [0.36, 0.40]
-    CircularMeter.Content: [0.35, 0.61]
-    Slider.MaxValue +1 tied: [0.16, 0.87]
+    CircularMeter.Content: [0.35, 0.63]
+    Slider.MaxValue +1 tied: [0.16, 0.89]
     AlertDescription: [0.15, 0.10]
-    InputGroupLabel: [0.08, 0.27]
+    InputGroupLabel: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -188,13 +186,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.19 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.19 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
-| 0.19 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
 | 0.19 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
+| 0.19 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
 | 0.19 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.19 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
 | 0.19 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
+| 0.19 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.19 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
-| 0.20 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 
 > [!NOTE]
 >
@@ -203,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tabs/indicator/TabsIndicator.mjs`
-- Read on 2026-12-02
-- Fingerprint `efe362fc9cf0`
+- Read on 2026-12-04
+- Fingerprint `410a1690433c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 83.44
+version: 5.1.0
+score: 84.01
 dimensions:
   accessibility: null
   api-design: 0.96
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.86
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 7
 failing:
   - component-description
@@ -32,19 +32,19 @@ failing:
   - visual-regression-baseline
 similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/rating/RatingLong.kt:RatingFull
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipOutlined.kt:ChipOutlined
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipTinted.kt:ChipTinted
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/rating/RatingSmall.kt:RatingSimpleLarge
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/rating/RatingSmall.kt:RatingSimple
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/badge/Badge.kt:Badge
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/image/Illustration.kt:Illustration
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fac4dab64c80
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ad7fd51b81ac
 ---
 
 # Circular
 
-[← all components](../../README.md) · 83.4 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 84.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -53,8 +53,8 @@ fingerprint: fac4dab64c80
 ```mermaid
 radar-beta
   title Circular
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Circular"]{1.000, 0.960, 0.625, 0.860, 0.333, 1.000, 1.000, 0.000, 1.000, 0.750, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["Circular"]{1.000, 0.960, 0.625, 0.860, 0.333, 1.000, 1.000, 0.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,14 +69,14 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -96,7 +96,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -123,13 +122,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Circular: [0.93, 0.50] radius: 8, color: #1a7f37
     RatingFull: [0.82, 0.73]
-    ChipOutlined +1 tied: [0.52, 0.65]
-    RatingSimpleLarge: [0.47, 0.63]
-    RatingSimple: [0.45, 0.64]
-    Badge: [0.41, 0.51]
-    Illustration: [0.29, 0.51]
-    ChipDashed: [0.13, 0.65]
-    Spacer: [0.08, 0.10]
+    RatingSimpleLarge: [0.49, 0.64]
+    RatingSimple: [0.47, 0.64]
+    Badge: [0.43, 0.51]
+    Illustration: [0.32, 0.51]
+    Spacer: [0.11, 0.10]
+    DismissibleDrawerSheet +4 tied: [0.09, 0.34]
+    Spinner: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -141,17 +140,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.15 | 1 | [RatingFull](spark-ratingfull.md) |
-| 0.18 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
 | 0.19 | 1 | [RatingSimpleLarge](spark-ratingsimplelarge.md) |
 | 0.19 | 1 | [RatingSimple](spark-ratingsimple.md) |
-| 0.19 | 1 | [Badge](spark-badge.md) |
+| 0.20 | 1 | [Badge](spark-badge.md) |
 | 0.21 | 1 | [Illustration](spark-illustration.md) |
-| 0.23 | 1 | [ChipDashed](spark-chipdashed.md) |
 | 0.23 | 1 | [Spacer](spark-core-spacer.md) |
 | 0.24 | 5 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](spark-sparkpermanentdrawersheet.md) |
 | 0.24 | 1 | [Spinner](spark-spinner.md) |
-| 0.24 | 1 | [Content](spark-content.md) |
 | 0.24 | 2 | [ProgressTrackerColumn](spark-progresstrackercolumn.md), [ProgressTrackerRow](spark-progresstrackerrow.md) |
+| 0.24 | 1 | [Content](spark-content.md) |
 | 0.24 | 1 | [AnimatedCounterText](spark-animatedcountertext.md) |
 | 0.25 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
 | 0.25 | 1 | [ModeWatcherFull](../svecosystem-mode-watcher/mode-watcher-modewatcherfull.md) |
@@ -172,6 +169,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
 | 0.26 | 1 | [FontScaleItem](spark-catalog-fontscaleitem.md) |
 | 0.26 | 1 | [Input.TextArea](../ant-design-ant-design/antd-input-textarea.md) |
+| 0.26 | 1 | [LinearProgressIndicatorIndeterminate](spark-linearprogressindicatorindeterminate.md) |
+| 0.26 | 1 | [TabsTab](../mui-base-ui/base-ui-react-tabstab.md) |
+| 0.26 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 
 > [!NOTE]
 >
@@ -180,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/meter/Meter.kt`
-- Read on 2026-12-02
-- Fingerprint `fac4dab64c80`
+- Read on 2026-12-04
+- Fingerprint `ad7fd51b81ac`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

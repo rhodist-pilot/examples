@@ -41,9 +41,9 @@ similar:
   - react-component/select#es/SelectInput/Input.js:Input
   - ant-design/ant-design#components/tag/CheckableTag.tsx:Tag.CheckableTag
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 078b7e7b6dbc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6876b6e91811
 ---
 
 # Switch
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 81% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -111,9 +111,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -139,13 +137,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Switch: [0.93, 0.50] radius: 8, color: #1a7f37
     Checkbox: [0.82, 0.44]
-    Mentions: [0.41, 0.12]
-    ResizableTextArea: [0.30, 0.32]
-    Input: [0.26, 0.10]
-    Tag.CheckableTag: [0.18, 0.64]
-    ColorPicker · rc-component/color-picker: [0.14, 0.24]
-    SenderSwitch: [0.13, 0.11]
-    ConfiguredSwitch: [0.08, 0.37]
+    Mentions: [0.40, 0.12]
+    ResizableTextArea: [0.29, 0.32]
+    Input: [0.25, 0.10]
+    Tag.CheckableTag: [0.17, 0.64]
+    ColorPicker · rc-component/color-picker: [0.13, 0.24]
+    SenderSwitch: [0.12, 0.11]
+    ConfiguredSwitch: [0.08, 0.32]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -173,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [ThoughtChain.Item](../ant-design-x/ant-design-x-thoughtchain-item.md) |
 | 0.46 | 1 | [TabsRoot](../mui-base-ui/base-ui-react-tabsroot.md) |
 | 0.47 | 1 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) |
-| 0.47 | 1 | [TextArea](../react-component-input/rc-component-input-textarea.md) |
 | 0.47 | 1 | [ConfigedCheckbox](../leboncoin-spark-android/spark-catalog-configedcheckbox.md) |
+| 0.47 | 1 | [TextArea](../react-component-input/rc-component-input-textarea.md) |
 | 0.47 | 1 | [CollapsibleRoot](../mui-base-ui/base-ui-react-collapsibleroot.md) |
 | 0.47 | 1 | [FieldControl](../mui-base-ui/base-ui-react-fieldcontrol.md) |
 | 0.47 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
@@ -183,9 +181,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.47 | 1 | [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) |
 | 0.48 | 1 | [SliderRoot](../mui-base-ui/base-ui-react-sliderroot.md) |
 | 0.48 | 1 | [RadioGroup](../mui-base-ui/base-ui-react-radiogroup.md) |
+| 0.48 | 1 | [ColorClear](../ant-design-ant-design/antd-colorclear.md) |
 | 0.48 | 1 | [Star](../react-component-rate/rc-component-rate-star.md) |
 | 0.48 | 1 | [Rate](../react-component-rate/rc-component-rate-rate.md) |
-| 0.48 | 1 | [ColorClear](../ant-design-ant-design/antd-colorclear.md) |
 | 0.48 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
 | 0.48 | 1 | [AccordionItem](../mui-base-ui/base-ui-react-accordionitem.md) |
 | 0.48 | 1 | [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-icon-icon.md) |
@@ -202,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/index.js`
-- Read on 2026-12-02
-- Fingerprint `078b7e7b6dbc`
+- Read on 2026-12-04
+- Fingerprint `6876b6e91811`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/float-button/BackTop.tsx:BackTop
   - ant-design/ant-design#components/input/Search.tsx:Input.Search
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6a88df90010a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c792b7ec15a6
 ---
 
 # Switch
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 5%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -109,7 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,7 +128,7 @@ Wave
 | Component | From | Score |
 | :--- | :--- | ---: |
 | RcSwitch | `@rc-component/switch` | _not audited_ |
-| [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) | `../_util/wave` | 67.8 |
+| [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) | `../_util/wave` | 70.0 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -143,8 +142,8 @@ quadrantChart
     Switch: [0.93, 0.50] radius: 8, color: #1a7f37
     Dropdown.Button: [0.82, 0.77]
     Breadcrumb.Item: [0.64, 0.74]
-    CheckboxInput: [0.46, 0.80]
-    BackTop: [0.43, 0.67]
+    CheckboxInput: [0.46, 0.83]
+    BackTop: [0.41, 0.67]
     Input.Search: [0.36, 0.54]
     FloatButtonGroup: [0.27, 0.49]
     Collapse: [0.10, 0.81]
@@ -161,7 +160,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.42 | 1 | [Dropdown.Button](antd-dropdown-button.md) |
 | 0.43 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
-| 0.43 | 1 | [CheckboxInput](../leboncoin-spark-web/spark-ui-components-checkboxinput.md) |
+| 0.44 | 1 | [CheckboxInput](../leboncoin-spark-web/spark-ui-components-checkboxinput.md) |
 | 0.44 | 1 | [BackTop](antd-components-float-button-backtop-backtop.md) |
 | 0.44 | 1 | [Input.Search](antd-input-search.md) |
 | 0.44 | 1 | [FloatButtonGroup](antd-floatbuttongroup.md) |
@@ -185,13 +184,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.47 | 1 | [DrawerPanel](antd-drawerpanel.md) |
 | 0.47 | 1 | [Card · spark](../leboncoin-spark-android/spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-card.md) |
 | 0.47 | 1 | [Tag.CheckableTag](antd-tag-checkabletag.md) |
-| 0.47 | 1 | [Dropdown](antd-dropdown.md) |
 | 0.47 | 1 | [TreeSelect](antd-treeselect.md) |
+| 0.47 | 1 | [Dropdown](antd-dropdown.md) |
 | 0.48 | 2 | [FilledIconToggleButton](../leboncoin-spark-android/spark-filledicontogglebutton.md), [FilledTonalIconToggleButton](../leboncoin-spark-android/spark-filledtonalicontogglebutton.md) |
 | 0.48 | 1 | [OutlinedIconToggleButton](../leboncoin-spark-android/spark-outlinedicontogglebutton.md) |
 | 0.48 | 1 | [Tag](antd-tag.md) |
-| 0.48 | 1 | [Input.TextArea](antd-input-textarea.md) |
 | 0.48 | 1 | [SparkButtonSuccess](../leboncoin-spark-android/spark-sparkbuttonsuccess.md) |
+| 0.48 | 1 | [Input.TextArea](antd-input-textarea.md) |
 | 0.48 | 1 | [SparkButtonTertiary](../leboncoin-spark-android/spark-sparkbuttontertiary.md) |
 | 0.48 | 1 | [Card · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-card.md) |
 | 0.48 | 1 | [Card · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-card.md) |
@@ -205,7 +204,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/switch/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `6a88df90010a`
+- Read on 2026-12-04
+- Fingerprint `c792b7ec15a6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

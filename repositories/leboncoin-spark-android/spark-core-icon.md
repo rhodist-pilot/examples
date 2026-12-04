@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 55.24
+version: 5.1.0
+score: 69.04
 dimensions:
   accessibility: null
   api-design: 0.95
@@ -19,11 +19,10 @@ dimensions:
   resilience: 0.5
   security: 1
   testing: 0
-  token-compliance: 0.3333
-  versioning: null
-findings: 11
+  token-compliance: 1
+  versioning: 1
+findings: 10
 failing:
-  - color-tokens
   - component-description
   - composed-content
   - edge-case-coverage
@@ -41,14 +40,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tags/TagTinted.kt:TagTinted
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/gauge/SegmentedGauge.kt:SegmentedGauge
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d041c684c93b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: acb1ea232687
 ---
 
 # Icon
 
-[← all components](../../README.md) · 55.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 69.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,8 +56,8 @@ fingerprint: d041c684c93b
 ```mermaid
 radar-beta
   title Icon
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Icon"]{0.333, 0.950, 0.625, 0.000, 0.333, 0.988, 1.000, 0.000, 0.500, 0.750, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["Icon"]{1.000, 0.950, 0.625, 0.000, 0.333, 0.988, 1.000, 0.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -67,26 +66,25 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 2 | 33%, below threshold |
+| Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 4 of 4 | 95% |
 | Documentation | 0.10 | 70% | 4 of 7 | 63%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 99% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
@@ -103,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,14 +126,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Icon: [0.93, 0.50] radius: 8, color: #1a7f37
-    UserAvatar: [0.82, 0.72]
-    TagFilled +2 tied: [0.80, 0.71]
-    SegmentedGauge +1 tied: [0.77, 0.72]
-    ConfiguratorComponentsScreen: [0.60, 0.55]
-    ChipDashed: [0.52, 0.90]
-    Spacer: [0.23, 0.68]
-    Ai: [0.14, 0.87]
-    SparkTag: [0.08, 0.67]
+    UserAvatar: [0.82, 0.89]
+    TagFilled +2 tied: [0.82, 0.87]
+    SegmentedGauge +1 tied: [0.79, 0.90]
+    ConfiguratorComponentsScreen: [0.61, 0.24]
+    Spacer: [0.23, 0.55]
+    Ai: [0.16, 0.88]
+    SparkTag: [0.12, 0.74]
+    Badge: [0.08, 0.83]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -151,29 +148,28 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
 | 0.20 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.21 | 1 | [ConfiguratorComponentsScreen](spark-catalog-configuratorcomponentsscreen.md) |
-| 0.21 | 1 | [ChipDashed](spark-chipdashed.md) |
 | 0.22 | 1 | [Spacer](spark-core-spacer.md) |
 | 0.22 | 1 | [Ai](spark-ai.md) |
 | 0.22 | 1 | [SparkTag](spark-sparktag.md) |
 | 0.22 | 1 | [Badge](spark-badge.md) |
 | 0.23 | 1 | [Spinner](spark-spinner.md) |
-| 0.23 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
 | 0.23 | 1 | [Illustration](spark-illustration.md) |
+| 0.23 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
 | 0.23 | 1 | [SparkProgressbar](spark-sparkprogressbar.md) |
 | 0.24 | 1 | [Progressbar](spark-progressbar.md) |
-| 0.24 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
 | 0.24 | 1 | [RatingGroupDemoCustom](../huntabyte-bits-ui/docs-ratinggroupdemocustom.md) |
 | 0.24 | 1 | [IconDemoScreen](spark-catalog-icondemoscreen.md) |
 | 0.24 | 1 | [SparkUIIcon](../leboncoin-spark-ios/spark-sparkuiicon.md) |
 | 0.24 | 1 | [ComponentsScreen](spark-catalog-componentsscreen.md) |
 | 0.24 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
 | 0.24 | 7 | [CalendarDemo](../huntabyte-bits-ui/docs-calendardemo.md), [CalendarDemoMax](../huntabyte-bits-ui/docs-calendardemomax.md), [CalendarDemoSelects](../huntabyte-bits-ui/docs-calendardemoselects.md), [PaginationDemo](../huntabyte-bits-ui/docs-paginationdemo.md), [PinInputDemo](../huntabyte-bits-ui/docs-pininputdemo.md), [RatingGroupDemo](../huntabyte-bits-ui/docs-ratinggroupdemo.md) and 1 more |
-| 0.24 | 1 | [SparkLinearProgressIndicator](spark-sparklinearprogressindicator.md) |
 | 0.24 | 1 | [Projects](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-projects-projects.md) |
-| 0.25 | 3 | [DateRangeFieldSpreadPropsTest](../sveltejs-kit/tests-daterangefieldspreadpropstest.md), [DateRangePickerSpreadPropsTest](../sveltejs-kit/tests-daterangepickerspreadpropstest.md), [TimeRangeFieldSpreadPropsTest](../sveltejs-kit/tests-timerangefieldspreadpropstest.md) |
-| 0.25 | 2 | [DatePickerSpreadPropsTest](../sveltejs-kit/tests-datepickerspreadpropstest.md), [TimeFieldSpreadPropsTest](../sveltejs-kit/tests-timefieldspreadpropstest.md) |
+| 0.24 | 3 | [DateRangeFieldSpreadPropsTest](../sveltejs-kit/tests-daterangefieldspreadpropstest.md), [DateRangePickerSpreadPropsTest](../sveltejs-kit/tests-daterangepickerspreadpropstest.md), [TimeRangeFieldSpreadPropsTest](../sveltejs-kit/tests-timerangefieldspreadpropstest.md) |
+| 0.24 | 1 | [SparkLinearProgressIndicator](spark-sparklinearprogressindicator.md) |
+| 0.24 | 2 | [DatePickerSpreadPropsTest](../sveltejs-kit/tests-datepickerspreadpropstest.md), [TimeFieldSpreadPropsTest](../sveltejs-kit/tests-timefieldspreadpropstest.md) |
 | 0.25 | 1 | [NavHostSpark](spark-catalog-navhostspark.md) |
-| 0.25 | 1 | [DateField](../huntabyte-bits-ui/docs-datefield.md) |
+| 0.25 | 3 | [DateField](../huntabyte-bits-ui/docs-datefield.md), [TooltipDemoSingleton](../huntabyte-bits-ui/docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](../huntabyte-bits-ui/docs-tooltipdemosingletonforcemount.md) |
+| 0.25 | 1 | [MainButton](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md) |
 
 > [!NOTE]
 >
@@ -182,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-core/src/commonMain/kotlin/com/adevinta/spark/components/icons/Icon.kt`
-- Read on 2026-12-02
-- Fingerprint `d041c684c93b`
+- Read on 2026-12-04
+- Fingerprint `acb1ea232687`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

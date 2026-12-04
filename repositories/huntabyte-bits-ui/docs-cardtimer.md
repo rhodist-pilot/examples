@@ -47,9 +47,9 @@ similar:
   - sveltejs/kit#tests/src/tests/utilities/bits-config/bits-config-test.svelte:BitsConfigTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo.svelte:AccordionDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bd5ca45266b4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6f3f9d2bdc3f
 ---
 
 # CardTimer
@@ -77,7 +77,7 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
 | Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
@@ -182,14 +182,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [CollapsibleHiddenUntilFoundDemo](docs-collapsiblehiddenuntilfounddemo.md) |
 | 0.26 | 2 | [RatingGroupDemoNoHover](docs-ratinggroupdemonohover.md), [RatingGroupDemoRtl](docs-ratinggroupdemortl.md) |
 | 0.26 | 1 | [TooltipDemoTether](docs-tooltipdemotether.md) |
-| 0.26 | 1 | [ContextMenuDemoNested](docs-contextmenudemonested.md) |
 | 0.26 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
+| 0.26 | 1 | [ContextMenuDemoNested](docs-contextmenudemonested.md) |
 | 0.26 | 1 | [SizesExample](../leboncoin-spark-android/spark-catalog-sizesexample.md) |
 | 0.26 | 1 | [TooltipDemoSkipDelay](docs-tooltipdemoskipdelay.md) |
 | 0.26 | 2 | [ComboboxDemo](docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](docs-comboboxdemoautoscrolldelay.md) |
+| 0.26 | 1 | [PropsTable](docs-propstable.md) |
 | 0.26 | 1 | [MeterDemo](docs-meterdemo.md) |
 | 0.26 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) |
-| 0.26 | 1 | [PropsTable](docs-propstable.md) |
 | 0.27 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
 | 0.27 | 1 | [FiveSegmentTypesExample](../leboncoin-spark-android/spark-catalog-fivesegmenttypesexample.md) |
 | 0.27 | 1 | [AvatarLetterState](../leboncoin-spark-android/spark-avatarletterstate.md) |
@@ -203,12 +203,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [ProgressDemo](docs-progressdemo.md) |
 | 0.27 | 1 | [SeparatorDemo](docs-separatordemo.md) |
 | 0.27 | 2 | [CustomColorsExample](../leboncoin-spark-android/spark-catalog-customcolorsexample.md), [ThreeSegmentTypesExample](../leboncoin-spark-android/spark-catalog-threesegmenttypesexample.md) |
+| 0.27 | 1 | [BadgedBoxIntentPreview](../leboncoin-spark-android/spark-badgedboxintentpreview.md) |
 | 0.27 | 1 | [SimpleTabs](../tailwindlabs-headlessui/playground-vue-simpletabs.md) |
-| 0.28 | 1 | [BadgedBoxIntentPreview](../leboncoin-spark-android/spark-badgedboxintentpreview.md) |
 | 0.28 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
-| 0.28 | 1 | [DropdownMenuScrollPaddingTest](../sveltejs-kit/tests-dropdownmenuscrollpaddingtest.md) |
-| 0.28 | 1 | [DialogDemoNested](docs-dialogdemonested.md) |
 | 0.28 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
+| 0.28 | 1 | [DialogDemoNested](docs-dialogdemonested.md) |
+| 0.28 | 1 | [DropdownMenuScrollPaddingTest](../sveltejs-kit/tests-dropdownmenuscrollpaddingtest.md) |
 | 0.28 | 1 | [TextColorPreview](../leboncoin-spark-web/spark-textcolorpreview.md) |
 
 > [!NOTE]
@@ -218,7 +218,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/homepage/card-timer.svelte`
-- Read on 2026-12-02
-- Fingerprint `bd5ca45266b4`
+- Read on 2026-12-04
+- Fingerprint `6f3f9d2bdc3f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

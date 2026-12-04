@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-custom-value.svelte:SelectDemoCustomValue
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-multiple.svelte:SelectDemoMultiple
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fa2df4298b9d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d91e8b358e80
 ---
 
 # HomeSelect
@@ -134,12 +134,12 @@ Select.Root
 | [CaretDoubleUp](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretdoubleup.md) | `phosphor-svelte/lib/CaretDoubleUp` | 57.5 |
 | [CaretUpDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretupdown.md) | `phosphor-svelte/lib/CaretUpDown` | 57.5 |
 | Select.Content | `bits-ui` | _not audited_ |
-| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 79.2 |
+| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 80.0 |
 | Select.Portal | `bits-ui` | _not audited_ |
 | Select.Root | `bits-ui` | _not audited_ |
 | Select.ScrollDownButton | `bits-ui` | _not audited_ |
 | Select.ScrollUpButton | `bits-ui` | _not audited_ |
-| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 75.9 |
+| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 76.7 |
 | Select.Viewport | `bits-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -191,13 +191,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [DatePickerDemo](docs-datepickerdemo.md) |
 | 0.18 | 1 | [SubCommand](docs-subcommand.md) |
 | 0.18 | 1 | [SelectViewportTest](../sveltejs-kit/tests-selectviewporttest.md) |
-| 0.19 | 1 | [TooltipPopoverTest](../sveltejs-kit/tests-tooltippopovertest.md) |
+| 0.18 | 1 | [TooltipPopoverTest](../sveltejs-kit/tests-tooltippopovertest.md) |
 | 0.19 | 1 | [ContextMenuNestedTest](../sveltejs-kit/tests-contextmenunestedtest.md) |
 | 0.19 | 2 | [DateFieldDemo](docs-datefielddemo.md), [TimeFieldDemo](docs-timefielddemo.md) |
 | 0.19 | 1 | [HomeToolbar](docs-hometoolbar.md) |
 | 0.19 | 1 | [AccordionMountAnimationTest](../sveltejs-kit/tests-accordionmountanimationtest.md) |
-| 0.19 | 1 | [Projects](docs-docs-src-lib-components-examples-command-vercel-projects-projects.md) |
 | 0.19 | 2 | [AccordionMultiTest](../sveltejs-kit/tests-accordionmultitest.md), [AccordionSingleTest](../sveltejs-kit/tests-accordionsingletest.md) |
+| 0.19 | 1 | [Projects](docs-docs-src-lib-components-examples-command-vercel-projects-projects.md) |
 | 0.19 | 2 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md), [TooltipDemoTransition](docs-tooltipdemotransition.md) |
 | 0.19 | 6 | [CalendarDemo](docs-calendardemo.md), [CalendarDemoMax](docs-calendardemomax.md), [CalendarDemoSelects](docs-calendardemoselects.md), [PaginationDemo](docs-paginationdemo.md), [PinInputDemo](docs-pininputdemo.md), [RatingGroupDemo](docs-ratinggroupdemo.md) |
 
@@ -208,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/homepage/home-select.svelte`
-- Read on 2026-12-02
-- Fingerprint `fa2df4298b9d`
+- Read on 2026-12-04
+- Fingerprint `d91e8b358e80`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

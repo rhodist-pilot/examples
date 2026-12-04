@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/drawer/Drawer.tsx:Drawer
   - leboncoin/spark-web#packages/components/src/dialog/Dialog.tsx:Dialog
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 45b2e518f1ec
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 77751d725e06
 ---
 
 # Combobox
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 53%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 83% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 25%, below threshold |
@@ -115,7 +115,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -160,8 +159,8 @@ quadrantChart
     Listbox: [0.82, 0.66]
     RadioGroup · headlessui/vue: [0.50, 0.74]
     Dialog · headlessui/vue: [0.22, 0.48]
-    Drawer: [0.13, 0.70]
-    Dialog · spark-ui/components: [0.12, 0.61]
+    Drawer: [0.13, 0.73]
+    Dialog · spark-ui/components: [0.12, 0.64]
     TabGroup: [0.10, 0.74]
     PopoverPanel: [0.09, 0.69]
     DialogBackdrop: [0.08, 0.90]
@@ -195,8 +194,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [Popover](headlessui-vue-popover.md) |
 | 0.44 | 1 | [Nudger](../leboncoin-spark-android/spark-nudger.md) |
 | 0.44 | 1 | [ToggleGroup](../leboncoin-spark-web/spark-ui-components-togglegroup.md) |
-| 0.45 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
 | 0.45 | 1 | [Input](../leboncoin-spark-android/spark-input.md) |
+| 0.45 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
 | 0.45 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.45 | 1 | [Tree](../ant-design-ant-design/antd-tree.md) |
 | 0.45 | 1 | [PopoverGroup](headlessui-vue-popovergroup.md) |
@@ -205,10 +204,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.45 | 1 | [Skeleton](../tusen-ai-naive-ui/naive-ui-skeleton.md) |
 | 0.45 | 1 | [DisclosureButton](headlessui-vue-disclosurebutton.md) |
-| 0.45 | 1 | [TransitionRoot](headlessui-vue-transitionroot.md) |
-| 0.46 | 1 | [ConfigProvider](../ant-design-ant-design/antd-configprovider.md) |
-| 0.46 | 1 | [NzSubmenuInlineChild](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenuinlinechild.md) |
+| 0.45 | 1 | [ConfigProvider](../ant-design-ant-design/antd-configprovider.md) |
+| 0.46 | 1 | [TransitionRoot](headlessui-vue-transitionroot.md) |
 | 0.46 | 1 | [Disclosure · @headlessui/react](headlessui-react-disclosure.md) |
+| 0.46 | 1 | [NzSubmenuInlineChild](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenuinlinechild.md) |
 | 0.46 | 1 | [RadioGroup · @headlessui/react](headlessui-react-radiogroup.md) |
 
 > [!NOTE]
@@ -218,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/combobox/combobox.ts`
-- Read on 2026-12-02
-- Fingerprint `45b2e518f1ec`
+- Read on 2026-12-04
+- Fingerprint `77751d725e06`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -45,9 +45,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/anchor/anchor-link.component.ts:NzAnchorLink
   - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handle.component.ts:NzResizeHandle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9e09dcc5871a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 657f818f4626
 ---
 
 # NzBreadCrumb
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 60% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -113,12 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 131268 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 55% | Gzipped bundle is 19539 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 3 deep: 1 interactive, 1 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -148,11 +142,11 @@ quadrantChart
     y-axis Low quality --> High quality
     NzBreadCrumb: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSpace: [0.82, 0.10]
-    NzGraphNode: [0.73, 0.10]
+    NzGraphNode: [0.72, 0.10]
     NzOption: [0.47, 0.20]
-    NzAnchorLink: [0.38, 0.40]
-    NzResizeHandle: [0.34, 0.24]
-    NzGraphEdge: [0.26, 0.11]
+    NzAnchorLink: [0.37, 0.40]
+    NzResizeHandle: [0.35, 0.24]
+    NzGraphEdge: [0.27, 0.11]
     NzLayout: [0.26, 0.37]
     NzCheckboxGroup: [0.08, 0.49]
 ```
@@ -178,11 +172,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
 | 0.34 | 1 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) |
 | 0.34 | 1 | [Form.List](../ant-design-ant-design/antd-form-list.md) |
-| 0.34 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
 | 0.34 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
+| 0.34 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
 | 0.34 | 1 | [NzListItemMeta](ng-zorro-antd-nzlistitemmeta.md) |
-| 0.34 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
 | 0.34 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
+| 0.34 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
 | 0.34 | 1 | [NzUploadBtn](ng-zorro-antd-nzuploadbtn.md) |
 | 0.34 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
 | 0.34 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
@@ -194,15 +188,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.35 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.35 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
-| 0.35 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.35 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
+| 0.35 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.35 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
-| 0.35 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.35 | 1 | [TableRootWrapper](../leboncoin-spark-web/spark-ui-components-tablerootwrapper.md) |
+| 0.35 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.35 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
 | 0.35 | 2 | [NzTabAddButton](ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](ng-zorro-antd-nztabclosebutton.md) |
-| 0.36 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
-| 0.36 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
+| 0.35 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
+| 0.35 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
 
 > [!NOTE]
 >
@@ -211,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/breadcrumb/breadcrumb.component.ts`
-- Read on 2026-12-02
-- Fingerprint `9e09dcc5871a`
+- Read on 2026-12-04
+- Fingerprint `657f818f4626`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

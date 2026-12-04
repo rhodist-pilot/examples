@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/menubar/src/menubar.tsx:Menubar
   - NG-ZORRO/ng-zorro-antd#components/tree-view/tree-view.ts:NzTreeView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ef11774f3aa9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9603c17beb81
 ---
 
 # Popover
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 53%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -130,7 +130,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -201,8 +200,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [Disclosure](headlessui-react-disclosure.md) |
 | 0.19 | 1 | [Dialog](headlessui-react-dialog.md) |
 | 0.20 | 1 | [Field](headlessui-react-field.md) |
-| 0.20 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
 | 0.20 | 1 | [MenuContent](../radix-ui-primitives/radix-ui-react-menu-menucontent.md) |
+| 0.20 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
 | 0.20 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
 | 0.21 | 1 | [Toolbar](../radix-ui-primitives/radix-ui-react-toolbar-toolbar.md) |
 | 0.21 | 1 | [AlertDialog](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialog.md) |
@@ -219,15 +218,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [DisclosurePanel](headlessui-react-disclosurepanel.md) |
 | 0.23 | 1 | [NzGraphEdge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphedge.md) |
 | 0.23 | 3 | [ContextMenu](../radix-ui-primitives/radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](../radix-ui-primitives/radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](../radix-ui-primitives/radix-ui-react-hover-card-hovercard.md) |
-| 0.23 | 1 | [Fieldset](headlessui-react-fieldset.md) |
 | 0.23 | 1 | [Toast](../radix-ui-primitives/radix-ui-react-toast-toast.md) |
+| 0.23 | 1 | [Fieldset](headlessui-react-fieldset.md) |
 | 0.23 | 1 | [MenuItem](headlessui-react-menuitem.md) |
 | 0.23 | 1 | [OneTimePasswordFieldInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
 | 0.24 | 1 | [Tabs](../radix-ui-primitives/radix-ui-react-tabs-tabs.md) |
 | 0.24 | 1 | [ToolbarToggleItem](../radix-ui-primitives/radix-ui-react-toolbar-toolbartoggleitem.md) |
 | 0.24 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
-| 0.24 | 1 | [Portal](headlessui-react-portal.md) |
 | 0.24 | 1 | [DialogOverlay](../radix-ui-primitives/radix-ui-react-dialog-dialogoverlay.md) |
+| 0.24 | 1 | [Portal](headlessui-react-portal.md) |
 | 0.24 | 1 | [PopoverPanel](headlessui-react-popoverpanel.md) |
 | 0.24 | 1 | [SliderThumb](../radix-ui-primitives/radix-ui-react-slider-sliderthumb.md) |
 
@@ -238,7 +237,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/popover/popover.tsx`
-- Read on 2026-12-02
-- Fingerprint `ef11774f3aa9`
+- Read on 2026-12-04
+- Fingerprint `9603c17beb81`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

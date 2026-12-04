@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 62.75
+version: 5.1.0
+score: 74.75
 dimensions:
   accessibility: null
   api-design: 0.6
@@ -15,15 +15,14 @@ dimensions:
   dependencies: 1
   documentation: 0.5
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0.86
-  token-compliance: 0.3333
+  token-compliance: 1
   versioning: null
-findings: 11
+findings: 10
 failing:
-  - color-tokens
   - component-description
   - element-access
   - few-runtime-dependencies
@@ -36,19 +35,19 @@ failing:
   - visual-regression-baseline
 similar:
   - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerTrackUIView.swift:ProgressTrackerTrackUIView
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/badge/BadgedBox.kt:SparkBadgedBox
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/command-wrapper.svelte:CommandWrapper
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/badge/BadgedBox.kt:SparkBadgedBox
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/icons/IconsExamples.kt:NavigationBarItemLayout
   - leboncoin/spark-android#catalog/src/main/kotlin/com/adevinta/spark/catalog/BenchmarkActivity.kt:ScenarioShowcase
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 79dd195b6e98
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5a1759852b04
 ---
 
 # CardHeading
 
-[← all components](../../README.md) · 62.8 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 74.8 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -58,7 +57,7 @@ fingerprint: 79dd195b6e98
 radar-beta
   title CardHeading
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["CardHeading"]{0.333, 0.600, 0.500, 0.860, 0.333, 0.733, 1.000, 0.625, 1.000}
+  curve c["CardHeading"]{1.000, 0.600, 0.500, 0.860, 0.000, 0.733, 1.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -67,13 +66,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 2 | 33%, below threshold |
+| Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 7 | 50%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 73% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -86,7 +85,6 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
@@ -104,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CardHeading: [0.93, 0.50] radius: 8, color: #1a7f37
-    ProgressTrackerTrackUIView: [0.82, 0.54]
-    SparkBadgedBox: [0.27, 0.87]
-    CommandWrapper: [0.26, 0.60]
-    NavigationBarItemLayout: [0.20, 0.56]
-    ScenarioShowcase: [0.16, 0.10]
-    AnimatedButtons +1 tied: [0.16, 0.65]
-    OnlineIndicator: [0.15, 0.79]
-    TabBackgroundLineDeprecated: [0.08, 0.66]
+    ProgressTrackerTrackUIView: [0.82, 0.30]
+    CommandWrapper: [0.26, 0.39]
+    SparkBadgedBox: [0.26, 0.62]
+    NavigationBarItemLayout: [0.20, 0.32]
+    ScenarioShowcase: [0.17, 0.10]
+    AnimatedButtons +1 tied: [0.16, 0.44]
+    OnlineIndicator: [0.16, 0.54]
+    SlotArea: [0.08, 0.29]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -156,22 +153,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.16 | 1 | [ProgressTrackerTrackUIView](../leboncoin-spark-ios/spark-progresstrackertrackuiview.md) |
-| 0.20 | 1 | [SparkBadgedBox](spark-sparkbadgedbox.md) |
 | 0.20 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
+| 0.20 | 1 | [SparkBadgedBox](spark-sparkbadgedbox.md) |
 | 0.20 | 1 | [NavigationBarItemLayout](spark-catalog-navigationbaritemlayout.md) |
 | 0.20 | 1 | [ScenarioShowcase](catalog-scenarioshowcase.md) |
 | 0.20 | 2 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md), [Carousel.Viewport](../leboncoin-spark-web/spark-ui-components-carousel-viewport.md) |
-| 0.21 | 1 | [OnlineIndicator](spark-onlineindicator.md) |
-| 0.21 | 1 | [TabBackgroundLineDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabbackgroundlinedeprecated.md) |
+| 0.20 | 1 | [OnlineIndicator](spark-onlineindicator.md) |
 | 0.21 | 1 | [SlotArea](spark-core-slotarea.md) |
+| 0.21 | 1 | [TabBackgroundLineDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabbackgroundlinedeprecated.md) |
 | 0.21 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
-| 0.22 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
 | 0.22 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.22 | 1 | [TabLayout](spark-tablayout.md) |
 | 0.22 | 1 | [ProgressBarMainUIViewDeprecated](../leboncoin-spark-ios/spark-progressbarmainuiviewdeprecated.md) |
 | 0.22 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
-| 0.22 | 1 | [CatalogTabBar](spark-catalog-catalogtabbar.md) |
 | 0.22 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
+| 0.22 | 1 | [CatalogTabBar](spark-catalog-catalogtabbar.md) |
 | 0.23 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
 | 0.23 | 1 | [RadioButtonToggleUIView](../leboncoin-spark-ios/spark-radiobuttontoggleuiview.md) |
 | 0.23 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
@@ -181,16 +177,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [CompanyAvatarPlaceholder](spark-companyavatarplaceholder.md) |
 | 0.24 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.24 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
-| 0.24 | 1 | [IconUIView](../leboncoin-spark-ios/spark-iconuiview.md) |
 | 0.24 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
 | 0.24 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.24 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
-| 0.25 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
-| 0.25 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
+| 0.24 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
+| 0.24 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
+| 0.24 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
 | 0.25 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
-| 0.25 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
-| 0.25 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
+| 0.25 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
 | 0.25 | 1 | [LabeledSwitchGroupExample](spark-catalog-labeledswitchgroupexample.md) |
+| 0.25 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
+| 0.25 | 1 | [SegmentedGaugeSegmentUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentuiview.md) |
 
 > [!NOTE]
 >
@@ -199,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/card/Card.kt`
-- Read on 2026-12-02
-- Fingerprint `79dd195b6e98`
+- Read on 2026-12-04
+- Fingerprint `5a1759852b04`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/tree/tree-node-checkbox.component.ts:NzTreeNodeBuiltinCheckbox
   - NG-ZORRO/ng-zorro-antd#components/layout/sider-trigger.component.ts:NzSiderTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d6fbb77903c4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0acc6dccf25a
 ---
 
 # NzTreeNodeTitle
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 16% | Raw bundle is 41287 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 4 deep: 0 interactive, 3 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -149,14 +143,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzTreeNodeTitle: [0.93, 0.50] radius: 8, color: #1a7f37
-    Cell: [0.82, 0.13]
-    TransferList · naive-ui: [0.73, 0.26]
-    NzTreeNodeSwitcher: [0.66, 0.31]
-    NzTreeNodeBuiltinCheckbox: [0.57, 0.30]
-    NzSiderTrigger: [0.34, 0.47]
-    Time: [0.27, 0.29]
-    DropdownOption: [0.14, 0.10]
-    NotificationProvider: [0.08, 0.26]
+    Cell: [0.82, 0.10]
+    TransferList · naive-ui: [0.74, 0.32]
+    NzTreeNodeSwitcher: [0.65, 0.30]
+    NzTreeNodeBuiltinCheckbox: [0.59, 0.29]
+    NzSiderTrigger: [0.33, 0.47]
+    Time: [0.28, 0.35]
+    DropdownOption: [0.15, 0.14]
+    NotificationProvider: [0.08, 0.32]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -182,30 +176,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [TabsButton](../tusen-ai-naive-ui/naive-ui-tabsbutton.md) |
 | 0.29 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.30 | 1 | [Skeleton](../tusen-ai-naive-ui/naive-ui-skeleton.md) |
-| 0.30 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.30 | 1 | [TransferList · naive-ui](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlist-transferlist.md) |
+| 0.30 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.30 | 1 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) |
 | 0.30 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
 | 0.30 | 1 | [TreeNodeCheckbox](../tusen-ai-naive-ui/naive-ui-treenodecheckbox.md) |
+| 0.30 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
 | 0.30 | 1 | [FormItemLabel](../ant-design-ant-design/antd-formitemlabel.md) |
-| 0.31 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
 | 0.31 | 1 | [MotionWrapper](../tusen-ai-naive-ui/naive-ui-motionwrapper.md) |
 | 0.31 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
-| 0.31 | 1 | [NoCompactStyle](../ant-design-ant-design/antd-nocompactstyle.md) |
 | 0.31 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.31 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
+| 0.31 | 1 | [NoCompactStyle](../ant-design-ant-design/antd-nocompactstyle.md) |
 | 0.31 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
 | 0.31 | 1 | [PopoverPositioner](../mui-base-ui/base-ui-react-popoverpositioner.md) |
 | 0.31 | 1 | [NScrollbar](../tusen-ai-naive-ui/naive-ui-nscrollbar.md) |
-| 0.32 | 1 | [WaQrCode](../shoelace-style-webawesome/awesome-me-webawesome-waqrcode.md) |
+| 0.32 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
 | 0.32 | 1 | [Menubar](../mui-base-ui/base-ui-react-menubar.md) |
+| 0.32 | 1 | [WaQrCode](../shoelace-style-webawesome/awesome-me-webawesome-waqrcode.md) |
 | 0.32 | 1 | [PopoverBody](../tusen-ai-naive-ui/naive-ui-popoverbody.md) |
 | 0.32 | 1 | [CollapseTransition](../tusen-ai-naive-ui/naive-ui-collapsetransition.md) |
-| 0.32 | 1 | [NzTreeDropIndicator](ng-zorro-antd-nztreedropindicator.md) |
 | 0.32 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
 | 0.32 | 1 | [Close](../tusen-ai-naive-ui/naive-ui-close.md) |
+| 0.32 | 1 | [NzTreeDropIndicator](ng-zorro-antd-nztreedropindicator.md) |
 | 0.32 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
-| 0.32 | 1 | [PanelHeader](../tusen-ai-naive-ui/naive-ui-panelheader.md) |
 
 > [!NOTE]
 >
@@ -214,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tree/tree-node-title.component.ts`
-- Read on 2026-12-02
-- Fingerprint `d6fbb77903c4`
+- Read on 2026-12-04
+- Fingerprint `0acc6dccf25a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

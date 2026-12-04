@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/date-picker/date-picker.component.ts:NzDatePicker
   - NG-ZORRO/ng-zorro-antd#components/slider/slider.component.ts:NzSlider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8c7ece27b5f2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d5a7e71af3ce
 ---
 
 # NzTreeSelect
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 56% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -119,12 +119,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 370478 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 52535 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 28% | The component delivers 255.3 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -186,8 +180,8 @@ quadrantChart
     NzCascader: [0.68, 0.43]
     NzSelect: [0.33, 0.10]
     NzDatePicker: [0.29, 0.89]
-    NzSlider: [0.20, 0.18]
-    NzUpload: [0.19, 0.16]
+    NzSlider: [0.19, 0.18]
+    NzUpload: [0.19, 0.31]
     NzSelectTopControl: [0.10, 0.34]
     NzColorPicker: [0.08, 0.50]
 ```
@@ -226,17 +220,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.59 | 1 | [NzAnchor](ng-zorro-antd-nzanchor.md) |
 | 0.59 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
 | 0.60 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
-| 0.60 | 1 | [NzSegmented](ng-zorro-antd-nzsegmented.md) |
 | 0.60 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
-| 0.60 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.60 | 1 | [NzList](ng-zorro-antd-nzlist.md) |
+| 0.60 | 1 | [NzSegmented](ng-zorro-antd-nzsegmented.md) |
+| 0.60 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.60 | 1 | [NzCard](ng-zorro-antd-nzcard.md) |
-| 0.60 | 1 | [NzDescriptions](ng-zorro-antd-nzdescriptions.md) |
 | 0.60 | 1 | [NzCalendar](ng-zorro-antd-nzcalendar.md) |
+| 0.60 | 1 | [NzDescriptions](ng-zorro-antd-nzdescriptions.md) |
 | 0.60 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.60 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
-| 0.60 | 1 | [NgAntdColorPicker](ng-zorro-antd-ngantdcolorpicker.md) |
 | 0.60 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
+| 0.60 | 1 | [NgAntdColorPicker](ng-zorro-antd-ngantdcolorpicker.md) |
 | 0.60 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
 | 0.60 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.60 | 1 | [WaRating](../shoelace-style-webawesome/awesome-me-webawesome-warating.md) |
@@ -244,7 +238,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tree-select/tree-select.component.ts`
-- Read on 2026-12-02
-- Fingerprint `8c7ece27b5f2`
+- Read on 2026-12-04
+- Fingerprint `d5a7e71af3ce`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

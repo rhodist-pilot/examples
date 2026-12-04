@@ -43,9 +43,9 @@ similar:
   - vercel/next.js#dist/esm/client/components/error-boundary.js:ErrorBoundaryHandler
   - vercel/next.js#dist/esm/client/components/error-boundary.js:ErrorBoundaryHandler
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c23e36813997
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 560774ec4023
 ---
 
 # Providers
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -101,12 +101,6 @@ radar-beta
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: children. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,13 +132,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Providers: [0.93, 0.50] radius: 8, color: #1a7f37
     AnimatedButtons +1 tied: [0.82, 0.75]
-    Transform: [0.77, 0.62]
-    ErrorBoundaryHandler · next +1 tied: [0.74, 0.50]
-    CommandWrapper: [0.73, 0.72]
-    FileUpload.Context +1 tied: [0.66, 0.90]
-    Frozen: [0.52, 0.63]
-    Skeleton.Node: [0.31, 0.85]
-    DateTimePicker: [0.08, 0.66]
+    Transform: [0.76, 0.62]
+    ErrorBoundaryHandler · next +1 tied: [0.73, 0.50]
+    CommandWrapper: [0.73, 0.71]
+    FileUpload.Context +1 tied: [0.65, 0.90]
+    Frozen: [0.51, 0.63]
+    Skeleton.Node: [0.32, 0.84]
+    DateTimePicker: [0.08, 0.65]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -158,10 +152,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.09 | 2 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md), [Carousel.Viewport](../leboncoin-spark-web/spark-ui-components-carousel-viewport.md) |
 | 0.09 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.09 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
-| 0.10 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
+| 0.09 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
 | 0.10 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
 | 0.11 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
-| 0.12 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
+| 0.11 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
 | 0.13 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.13 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
 | 0.13 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
@@ -177,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.15 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
 | 0.15 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
-| 0.15 | 1 | [NavigationBarItemLayout](../leboncoin-spark-android/spark-catalog-navigationbaritemlayout.md) |
 | 0.15 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
+| 0.15 | 1 | [NavigationBarItemLayout](../leboncoin-spark-android/spark-catalog-navigationbaritemlayout.md) |
 | 0.16 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
 | 0.16 | 1 | [ButtonUIImageView](../leboncoin-spark-ios/spark-buttonuiimageview.md) |
 | 0.16 | 1 | [DividerSeparatorUIView](../leboncoin-spark-ios/spark-dividerseparatoruiview.md) |
@@ -197,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `apps/ssr-testing/app/primitive-merge/providers.tsx`
-- Read on 2026-12-02
-- Fingerprint `c23e36813997`
+- Read on 2026-12-04
+- Fingerprint `560774ec4023`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

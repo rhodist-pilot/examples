@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 80.79
+score: 81.46
 dimensions:
   accessibility: 0.8
   api-design: 0.8
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - element-access
   - few-runtime-dependencies
   - input-documentation
-  - peer-dependency-correctness
   - semantic-elements
   - small-dependency-tree
   - tree-shakability
@@ -41,14 +40,14 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-scrollbar-scroll.svelte:ScrollAreaScrollbarScroll
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-scrollbar-x.svelte:ScrollAreaScrollbarX
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 30372189843d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1f4a15e1d55e
 ---
 
 # Avatar.OnlineBadge
 
-[← all components](../../README.md) · 80.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 81.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 30372189843d
 radar-beta
   title Avatar.OnlineBadge
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Avatar.OnlineBadge"]{0.800, 1.000, 0.800, 0.563, 0.740, 0.167, 1.000, 0.792, 1.000, 0.750, 1.000, 1.000}
+  curve c["Avatar.OnlineBadge"]{0.800, 1.000, 0.800, 0.563, 0.740, 0.167, 1.000, 0.882, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -94,9 +93,16 @@ radar-beta
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, disabled, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What the linter found
 
@@ -105,12 +111,6 @@ radar-beta
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `packages/components/src/avatar/AvatarOnlineBadge.tsx:36` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,13 +140,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Avatar.OnlineBadge: [0.93, 0.50] radius: 8, color: #1a7f37
-    Spinner: [0.82, 0.33]
+    Spinner: [0.82, 0.34]
     ScrollAreaScrollbarAuto +2 tied: [0.23, 0.25]
-    ScrollAreaScrollbarX +1 tied: [0.22, 0.26]
+    ScrollAreaScrollbarX +1 tied: [0.22, 0.25]
     HOC: [0.21, 0.10]
     MenubarMenu: [0.21, 0.19]
     CheckboxInput +5 tied: [0.21, 0.24]
-    RangeCalendarSpreadPropsTest: [0.15, 0.42]
+    RangeCalendarSpreadPropsTest: [0.15, 0.41]
     PopoverContent: [0.08, 0.11]
 ```
 
@@ -192,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/avatar/AvatarOnlineBadge.tsx`
-- Read on 2026-12-02
-- Fingerprint `30372189843d`
+- Read on 2026-12-04
+- Fingerprint `1f4a15e1d55e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

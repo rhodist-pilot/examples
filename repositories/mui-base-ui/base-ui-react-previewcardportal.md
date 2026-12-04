@@ -38,9 +38,9 @@ similar:
   - mui/base-ui#popover/portal/PopoverPortal.mjs:PopoverPortal
   - mui/base-ui#tooltip/portal/TooltipPortal.mjs:TooltipPortal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: edcb078fba50
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: db6d9408d8ee
 ---
 
 # PreviewCardPortal
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -105,9 +105,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,12 +147,12 @@ quadrantChart
     PreviewCardPortal +5 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioButton: [0.82, 0.55]
     NzGraphDefs: [0.62, 0.63]
-    TsConfigProvider: [0.49, 0.29]
-    ImageIcon: [0.28, 0.10]
-    FilterButton: [0.27, 0.26]
-    FormItemCol +3 tied: [0.16, 0.42]
-    DialogPortal: [0.09, 0.32]
-    ToastPositioner: [0.08, 0.23]
+    TsConfigProvider: [0.49, 0.37]
+    ImageIcon: [0.27, 0.10]
+    FilterButton: [0.26, 0.33]
+    FormItemCol +3 tied: [0.15, 0.50]
+    DialogPortal: [0.08, 0.32]
+    NzFormItemFeedbackIcon: [0.08, 0.65]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -173,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.04 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.04 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
 | 0.04 | 1 | [DialogPortal](base-ui-react-dialogportal.md) |
-| 0.04 | 1 | [ToastPositioner](base-ui-react-toastpositioner.md) |
 | 0.04 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
+| 0.04 | 1 | [ToastPositioner](base-ui-react-toastpositioner.md) |
 | 0.05 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.05 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
 | 0.07 | 1 | [NzEmptySimple](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzemptysimple.md) |
@@ -186,8 +184,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.09 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
 | 0.10 | 2 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](../leboncoin-spark-web/spark-ui-components-carousel-prevbutton.md) |
 | 0.10 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
-| 0.10 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
 | 0.10 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
+| 0.10 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
 | 0.11 | 5 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingicon.md) |
 | 0.11 | 1 | [LoadingButton](../ant-design-x/ant-design-x-loadingbutton.md) |
 | 0.11 | 1 | [NzGraphMinimap](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphminimap.md) |
@@ -200,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `preview-card/portal/PreviewCardPortal.mjs`
-- Read on 2026-12-02
-- Fingerprint `edcb078fba50`
+- Read on 2026-12-04
+- Fingerprint `db6d9408d8ee`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

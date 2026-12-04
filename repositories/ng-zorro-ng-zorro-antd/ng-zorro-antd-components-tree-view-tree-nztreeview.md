@@ -42,9 +42,9 @@ similar:
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialog
   - radix-ui/primitives#packages/react/accordion/src/accordion.tsx:Accordion
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 84c23695b733
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b497253c524c
 ---
 
 # NzTreeView
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 52%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 83% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 59% | The component delivers 70.8 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 No elements. Rhodist read the component, and it renders nothing itself, like a provider or a component that only adds behavior.
@@ -133,10 +127,10 @@ quadrantChart
     RadioGroupItem: [0.82, 0.49]
     RefForm: [0.68, 0.41]
     TooltipPanel: [0.46, 0.10]
-    AlertDialog: [0.45, 0.42]
-    Accordion: [0.45, 0.35]
-    Menu · headlessui/react: [0.33, 0.54]
-    AcmeFormElement: [0.10, 0.60]
+    AlertDialog: [0.44, 0.42]
+    Accordion: [0.43, 0.35]
+    Menu · headlessui/react: [0.32, 0.54]
+    AcmeFormElement: [0.09, 0.60]
     Focusable: [0.08, 0.31]
 ```
 
@@ -175,11 +169,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 3 | [Checkbox](../radix-ui-primitives/radix-ui-react-checkbox-checkbox.md), [Radio](../radix-ui-primitives/radix-ui-react-radio-group-radio.md), [Switch](../radix-ui-primitives/radix-ui-react-switch-switch.md) |
 | 0.28 | 2 | [Button](../mui-base-ui/base-ui-react-button.md), [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) |
 | 0.28 | 1 | [ListboxOptions](../tailwindlabs-headlessui/headlessui-react-listboxoptions.md) |
-| 0.28 | 1 | [ChipDashed](../leboncoin-spark-android/spark-chipdashed.md) |
 | 0.28 | 1 | [MenuMask](../tusen-ai-naive-ui/naive-ui-menumask.md) |
 | 0.28 | 1 | [Menu · @headlessui/vue](../tailwindlabs-headlessui/headlessui-vue-menu.md) |
-| 0.29 | 1 | [ScrollLock](../huntabyte-bits-ui/bits-ui-scrolllock.md) |
-| 0.29 | 5 | [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md), [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md), [DialogClose](../mui-base-ui/base-ui-react-dialogclose.md), [FilterDropdownClear](../mui-base-ui/base-ui-react-filterdropdownclear.md), [PopoverClose](../mui-base-ui/base-ui-react-popoverclose.md) |
+| 0.28 | 5 | [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md), [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md), [DialogClose](../mui-base-ui/base-ui-react-dialogclose.md), [FilterDropdownClear](../mui-base-ui/base-ui-react-filterdropdownclear.md), [PopoverClose](../mui-base-ui/base-ui-react-popoverclose.md) |
+| 0.28 | 1 | [ScrollLock](../huntabyte-bits-ui/bits-ui-scrolllock.md) |
+| 0.29 | 1 | [NzCommentAction](ng-zorro-antd-nzcommentaction.md) |
 
 > [!NOTE]
 >
@@ -188,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tree-view/tree.ts`
-- Read on 2026-12-02
-- Fingerprint `84c23695b733`
+- Read on 2026-12-04
+- Fingerprint `b497253c524c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

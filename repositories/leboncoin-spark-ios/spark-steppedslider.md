@@ -6,9 +6,9 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 78.47
+score: 78.7
 dimensions:
-  accessibility: 0.6923
+  accessibility: 0.75
   api-design: 1
   code-quality: 0.9592
   composition: 0.5
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.4154
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 8
 failing:
   - accessibility-tests
@@ -38,14 +38,14 @@ similar:
   - ant-design/ant-design#components/date-picker/PickerButton.tsx:PickerButton
   - ant-design/ant-design#components/modal/components/NormalCancelBtn.tsx:NormalCancelBtn
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b001f3915eec
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f3cef39b3efa
 ---
 
 # SteppedSlider
 
-[← all components](../../README.md) · 78.5 · uikit · leboncoin/spark-ios
+[← all components](../../README.md) · 78.7 · uikit · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -54,8 +54,8 @@ fingerprint: b001f3915eec
 ```mermaid
 radar-beta
   title SteppedSlider
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["SteppedSlider"]{0.692, 1.000, 1.000, 0.400, 0.415, 1.000, 0.959, 1.000, 1.000, 0.500, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
+  curve c["SteppedSlider"]{0.750, 1.000, 1.000, 0.400, 0.415, 1.000, 0.959, 1.000, 1.000, 0.500, 1.000}
   max 1
   min 0
   showLegend false
@@ -63,21 +63,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 3 of 4 · 1 could not be checked | 69%, below threshold |
+| Accessibility | 0.15 | 80% | 4 of 5 | 75%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 3 of 5 | 40%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 42%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -91,13 +91,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -124,14 +117,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SteppedSlider: [0.93, 0.50] radius: 8, color: #1a7f37
-    IconButtonBellShakeScenario: [0.82, 0.20]
-    ProgressTrackerAccessibilityUIControl: [0.80, 0.44]
-    PanelPresets: [0.75, 0.10]
-    PickerButton: [0.74, 0.33]
-    NormalCancelBtn +1 tied: [0.49, 0.11]
+    IconButtonBellShakeScenario: [0.82, 0.16]
+    ProgressTrackerAccessibilityUIControl: [0.79, 0.44]
+    PanelPresets: [0.74, 0.10]
+    PickerButton: [0.74, 0.32]
+    NormalCancelBtn +1 tied: [0.50, 0.11]
     CloseButton: [0.38, 0.20]
-    SparkUIProgressBarIndeterminate: [0.35, 0.73]
-    ComponentItemWidthPreview: [0.08, 0.34]
+    SparkUIProgressBarIndeterminate: [0.34, 0.72]
+    ComponentItemWidthPreview: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -151,7 +144,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [SparkUIProgressBarIndeterminate](spark-sparkuiprogressbarindeterminate.md) |
 | 0.27 | 1 | [ComponentItemWidthPreview](../leboncoin-spark-android/spark-catalog-componentitemwidthpreview.md) |
 | 0.27 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
-| 0.28 | 1 | [TextFieldUIView](spark-textfielduiview.md) |
 | 0.28 | 3 | [ButtonUISpinner](spark-buttonuispinner.md), [IconButtonUIView](spark-iconbuttonuiview.md), [SegmentedGaugeSegmentMarkerUIView](spark-segmentedgaugesegmentmarkeruiview.md) |
 | 0.28 | 1 | [Portal](../huntabyte-bits-ui/bits-ui-portal.md) |
 | 0.28 | 1 | [Input · dumi](../umijs-dumi/dumi-input.md) |
@@ -165,15 +157,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
 | 0.28 | 1 | [CarouselItem](../tusen-ai-naive-ui/naive-ui-carouselitem.md) |
 | 0.28 | 1 | [NzCardTab](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcardtab.md) |
-| 0.28 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
 | 0.28 | 3 | [FileUploadPreviewPDFViewer](sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
+| 0.28 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
 | 0.29 | 1 | [A](../huntabyte-bits-ui/docs-a.md) |
 | 0.29 | 1 | [DropdownMenuDemoTransition](../huntabyte-bits-ui/docs-dropdownmenudemotransition.md) |
 | 0.29 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
 | 0.29 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
-| 0.29 | 1 | [TextEditorUIView](spark-texteditoruiview.md) |
 | 0.29 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
 | 0.29 | 1 | [ButtonStaticScenario](../leboncoin-spark-android/spark-catalog-buttonstaticscenario.md) |
+| 0.29 | 1 | [ToggleGroupDemo](../huntabyte-bits-ui/docs-togglegroupdemo.md) |
+| 0.29 | 1 | [CollapsibleReplacementTest](../sveltejs-kit/tests-collapsiblereplacementtest.md) |
 
 > [!NOTE]
 >
@@ -182,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Slider/Sources/Core/View/UIKit/SparkUISlider.swift`
-- Read on 2026-12-02
-- Fingerprint `b001f3915eec`
+- Read on 2026-12-04
+- Fingerprint `f3cef39b3efa`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

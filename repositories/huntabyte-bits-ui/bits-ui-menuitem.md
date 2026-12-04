@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/accordion/components/accordion-item.svelte:AccordionItem
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-radio-item.svelte:MenuRadioItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6f2e68e8b39a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b94e0a18ca40
 ---
 
 # MenuItem
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 57% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.2 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -146,13 +140,13 @@ quadrantChart
     y-axis Low quality --> High quality
     MenuItem +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     ScrollArea: [0.82, 0.26]
-    AccordionItem: [0.80, 0.66]
-    MenuRadioItem: [0.80, 0.38]
-    AccordionContent +4 tied: [0.64, 0.38]
-    RatingGroupItem +1 tied: [0.33, 0.10]
-    DateRangeFieldInput +1 tied: [0.23, 0.10]
-    SelectItem: [0.20, 0.47]
-    AccordionHeader +2 tied: [0.08, 0.21]
+    AccordionItem +1 tied: [0.80, 0.52]
+    AccordionContent +4 tied: [0.65, 0.38]
+    RatingGroupItem +1 tied: [0.36, 0.10]
+    DateRangeFieldInput +1 tied: [0.27, 0.10]
+    SelectItem: [0.24, 0.47]
+    AccordionHeader +2 tied: [0.12, 0.21]
+    CommandEmpty +3 tied: [0.08, 0.21]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -165,8 +159,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.00 | 2 | [Meter](bits-ui-meter.md), [Progress](bits-ui-progress.md) |
 | 0.02 | 1 | [ScrollArea](bits-ui-scrollarea.md) |
-| 0.02 | 1 | [AccordionItem](bits-ui-accordionitem.md) |
-| 0.02 | 1 | [MenuRadioItem](bits-ui-menuradioitem.md) |
+| 0.02 | 2 | [AccordionItem](bits-ui-accordionitem.md), [MenuRadioItem](bits-ui-menuradioitem.md) |
 | 0.02 | 5 | [AccordionContent](bits-ui-accordioncontent.md), [CollapsibleContent](bits-ui-collapsiblecontent.md), [CommandGroup](bits-ui-commandgroup.md), [Separator](bits-ui-separator.md), [Toolbar](bits-ui-toolbar.md) |
 | 0.04 | 2 | [RatingGroupItem](bits-ui-ratinggroupitem.md), [TabsContent](bits-ui-tabscontent.md) |
 | 0.04 | 2 | [DateRangeFieldInput](bits-ui-daterangefieldinput.md), [TimeRangeFieldInput](bits-ui-timerangefieldinput.md) |
@@ -185,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/menu/components/menu-item.svelte`
-- Read on 2026-12-02
-- Fingerprint `6f2e68e8b39a`
+- Read on 2026-12-04
+- Fingerprint `b94e0a18ca40`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

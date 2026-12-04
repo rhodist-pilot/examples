@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/focus-scope/focus-scope.svelte:FocusScope
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/presence-layer/presence-layer.svelte:PresenceLayer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c6db0a9180ad
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: dc321641d208
 ---
 
 # DismissibleLayer
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -101,12 +101,6 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -174,8 +168,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [DialogContent](bits-ui-dialogcontent.md) |
 | 0.19 | 3 | [DatePickerContent](bits-ui-datepickercontent.md), [DatePickerContentStatic](bits-ui-datepickercontentstatic.md), [FloatingLayerArrow](bits-ui-floatinglayerarrow.md) |
 | 0.19 | 1 | [ScrollAreaCorner](bits-ui-scrollareacorner.md) |
-| 0.19 | 1 | [AlertDialogContent](bits-ui-alertdialogcontent.md) |
 | 0.19 | 1 | [BitsConfig](bits-ui-bitsconfig.md) |
+| 0.19 | 1 | [AlertDialogContent](bits-ui-alertdialogcontent.md) |
 | 0.19 | 1 | [ContextMenuTrigger](bits-ui-contextmenutrigger.md) |
 | 0.20 | 1 | [AvatarImage](bits-ui-avatarimage.md) |
 | 0.20 | 2 | [LinkPreviewContentStatic](bits-ui-linkpreviewcontentstatic.md), [TooltipContentStatic](bits-ui-tooltipcontentstatic.md) |
@@ -191,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/utilities/dismissible-layer/dismissible-layer.svelte`
-- Read on 2026-12-02
-- Fingerprint `c6db0a9180ad`
+- Read on 2026-12-04
+- Fingerprint `dc321641d208`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

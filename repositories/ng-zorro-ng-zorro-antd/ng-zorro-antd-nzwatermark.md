@@ -6,7 +6,7 @@ origin: written
 owner: "@OriginRing"
 ownerSource: codeowners
 version: 22.2.1
-score: 73.24
+score: 72.43
 dimensions:
   accessibility: null
   api-design: 0.9333
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0
   i18n: null
-  performance: 0.7301
+  performance: 0.5952
   resilience: 0.6667
   security: 1
   testing: 0.4
@@ -42,14 +42,14 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/descriptions/descriptions-item.component.ts:NzDescriptionsItem
   - NG-ZORRO/ng-zorro-antd#components/image/image-group.component.ts:NzImageGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2d82091eb34a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6d0160671e5c
 ---
 
 # NzWatermark
 
-[← all components](../../README.md) · 73.2 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 72.4 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@OriginRing](https://github.com/OriginRing) · from CODEOWNERS
 
@@ -59,7 +59,7 @@ fingerprint: 2d82091eb34a
 radar-beta
   title NzWatermark
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["NzWatermark"]{1.000, 0.933, 0.000, 0.400, 0.730, 0.975, 1.000, 0.667, 0.625, 1.000, 1.000}
+  curve c["NzWatermark"]{1.000, 0.933, 0.000, 0.400, 0.595, 0.975, 1.000, 0.667, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 93% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 | 73% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -100,12 +100,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Input defaults | API Design | 67% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -126,13 +120,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzWatermark: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzOption: [0.82, 0.36]
-    NzBadge: [0.61, 0.41]
-    NzSplitterPanel: [0.49, 0.39]
-    NzDescriptionsItem: [0.36, 0.56]
-    NzImageGroup: [0.29, 0.69]
-    NzOptionGroup: [0.27, 0.71]
-    NotificationProvider: [0.12, 0.10]
+    NzOption: [0.82, 0.34]
+    NzBadge: [0.61, 0.42]
+    NzSplitterPanel: [0.49, 0.40]
+    NzDescriptionsItem: [0.36, 0.67]
+    NzImageGroup: [0.29, 0.87]
+    NzOptionGroup: [0.27, 0.90]
+    NotificationProvider: [0.11, 0.14]
     Tooltip: [0.08, 0.38]
 ```
 
@@ -155,9 +149,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [NzCommentAction](ng-zorro-antd-nzcommentaction.md) |
 | 0.32 | 1 | [Circular](../leboncoin-spark-android/spark-circular.md) |
 | 0.33 | 1 | [Menu](../tailwindlabs-headlessui/headlessui-vue-menu.md) |
+| 0.33 | 1 | [Badge](../leboncoin-spark-android/spark-badge.md) |
 | 0.33 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.33 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
-| 0.33 | 1 | [Badge](../leboncoin-spark-android/spark-badge.md) |
 | 0.33 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
 | 0.33 | 1 | [Affix](../tusen-ai-naive-ui/naive-ui-affix.md) |
 | 0.33 | 1 | [MessageProvider](../tusen-ai-naive-ui/naive-ui-messageprovider.md) |
@@ -165,18 +159,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [NIconWrapper](../tusen-ai-naive-ui/naive-ui-niconwrapper.md) |
 | 0.33 | 1 | [TabPanel](../tailwindlabs-headlessui/headlessui-vue-tabpanel.md) |
 | 0.33 | 1 | [NzCardTab](ng-zorro-antd-nzcardtab.md) |
+| 0.33 | 1 | [Tabs](../acme-design-system/fixture-feature-vue-compound-tabs.md) |
 | 0.33 | 1 | [NzTreeDropIndicator](ng-zorro-antd-nztreedropindicator.md) |
 | 0.33 | 1 | [SparkUIRatingInput](../leboncoin-spark-ios/spark-sparkuiratinginput.md) |
 | 0.33 | 5 | [DismissibleDrawerSheet](../leboncoin-spark-android/spark-dismissibledrawersheet.md), [ModalDrawerSheet](../leboncoin-spark-android/spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](../leboncoin-spark-android/spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](../leboncoin-spark-android/spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](../leboncoin-spark-android/spark-sparkpermanentdrawersheet.md) |
-| 0.33 | 1 | [Tabs](../acme-design-system/fixture-feature-vue-compound-tabs.md) |
 | 0.33 | 1 | [SliderThumb](../radix-ui-primitives/radix-ui-react-slider-sliderthumb.md) |
 | 0.34 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
-| 0.34 | 1 | [TooltipProvider](../huntabyte-bits-ui/bits-ui-tooltipprovider.md) |
 | 0.34 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
+| 0.34 | 1 | [TooltipProvider](../huntabyte-bits-ui/bits-ui-tooltipprovider.md) |
 | 0.34 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.34 | 1 | [DialogTitle](../tailwindlabs-headlessui/headlessui-vue-dialogtitle.md) |
-| 0.34 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.34 | 1 | [SparkUIProgressBar](../leboncoin-spark-ios/spark-sparkuiprogressbar.md) |
+| 0.34 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.34 | 1 | [NzSliderTrack](ng-zorro-antd-nzslidertrack.md) |
 | 0.34 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-vue-dialogpanel.md) |
 | 0.34 | 1 | [Slider.Value](../leboncoin-spark-web/spark-ui-components-slider-value.md) |
@@ -188,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/watermark/watermark.component.ts`
-- Read on 2026-12-02
-- Fingerprint `2d82091eb34a`
+- Read on 2026-12-04
+- Fingerprint `6d0160671e5c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

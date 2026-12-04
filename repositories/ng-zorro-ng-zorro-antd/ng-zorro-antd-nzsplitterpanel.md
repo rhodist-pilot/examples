@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/image/image-group.component.ts:NzImageGroup
   - NG-ZORRO/ng-zorro-antd#components/table/src/table/title-footer.component.ts:NzTableTitleFooter
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c398b1729262
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: dc06d186dba6
 ---
 
 # NzSplitterPanel
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -99,12 +99,6 @@ radar-beta
 | Input defaults | API Design | 33% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 33% | Every optional input can be left out without breaking the component. | Add defensive access for the 4 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,9 +138,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.08 | 1 | [NzDescriptionsItem](ng-zorro-antd-nzdescriptionsitem.md) |
+| 0.07 | 1 | [NzDescriptionsItem](ng-zorro-antd-nzdescriptionsitem.md) |
 | 0.09 | 1 | [NzOptionGroup](ng-zorro-antd-nzoptiongroup.md) |
-| 0.16 | 1 | [NzCardTab](ng-zorro-antd-nzcardtab.md) |
+| 0.15 | 1 | [NzCardTab](ng-zorro-antd-nzcardtab.md) |
 | 0.17 | 1 | [NzImageGroup](ng-zorro-antd-nzimagegroup.md) |
 | 0.19 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
 | 0.19 | 1 | [NzOptionItemGroup](ng-zorro-antd-nzoptionitemgroup.md) |
@@ -159,15 +153,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 3 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](../huntabyte-bits-ui/bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](../huntabyte-bits-ui/bits-ui-scrollareascrollbarscroll.md) |
 | 0.20 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
 | 0.20 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
-| 0.20 | 1 | [PortalGroup](../tailwindlabs-headlessui/headlessui-vue-portalgroup.md) |
 | 0.20 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
+| 0.20 | 1 | [PortalGroup](../tailwindlabs-headlessui/headlessui-vue-portalgroup.md) |
 | 0.20 | 1 | [Label](../tailwindlabs-headlessui/headlessui-vue-label.md) |
 | 0.20 | 1 | [Skeleton.Rectangle](../leboncoin-spark-web/spark-ui-components-skeleton-rectangle.md) |
 | 0.20 | 1 | [AcmeFormElement](../acme-design-system/fixture-feature-lit-base-class-acmeformelement.md) |
 | 0.20 | 6 | [CheckboxInput](../huntabyte-bits-ui/bits-ui-checkboxinput.md), [DateFieldHiddenInput](../huntabyte-bits-ui/bits-ui-datefieldhiddeninput.md), [RadioGroupInput](../huntabyte-bits-ui/bits-ui-radiogroupinput.md), [RatingGroupInput](../huntabyte-bits-ui/bits-ui-ratinggroupinput.md), [SwitchInput](../huntabyte-bits-ui/bits-ui-switchinput.md), [TimeFieldHiddenInput](../huntabyte-bits-ui/bits-ui-timefieldhiddeninput.md) |
 | 0.20 | 2 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](../huntabyte-bits-ui/bits-ui-scrollareascrollbary.md) |
-| 0.21 | 2 | [Portal · @headlessui/vue](../tailwindlabs-headlessui/headlessui-vue-portal.md), [TabPanels](../tailwindlabs-headlessui/headlessui-vue-tabpanels.md) |
-| 0.21 | 1 | [SparkUIProgressBarIndeterminate](../leboncoin-spark-ios/spark-sparkuiprogressbarindeterminate.md) |
+| 0.20 | 1 | [SparkUIProgressBarIndeterminate](../leboncoin-spark-ios/spark-sparkuiprogressbarindeterminate.md) |
+| 0.20 | 2 | [Portal · @headlessui/vue](../tailwindlabs-headlessui/headlessui-vue-portal.md), [TabPanels](../tailwindlabs-headlessui/headlessui-vue-tabpanels.md) |
 | 0.21 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.21 | 1 | [DisclosurePanel](../tailwindlabs-headlessui/headlessui-vue-disclosurepanel.md) |
 | 0.21 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
@@ -180,7 +174,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/splitter/splitter-panel.component.ts`
-- Read on 2026-12-02
-- Fingerprint `c398b1729262`
+- Read on 2026-12-04
+- Fingerprint `dc06d186dba6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

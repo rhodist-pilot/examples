@@ -40,9 +40,9 @@ similar:
   - tusen-ai/naive-ui#src/dropdown/src/DropdownMenu.tsx:DropdownMenu
   - ant-design/ant-design#components/space/Compact.tsx:Space.Compact
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6d3842665673
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 52e7132bf328
 ---
 
 # Skeleton
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,14 +133,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Skeleton: [0.93, 0.50] radius: 8, color: #1a7f37
-    Card.Grid: [0.82, 0.44]
-    DefaultLoadingIcon: [0.55, 0.22]
-    Tabs: [0.50, 0.80]
+    Card.Grid: [0.82, 0.43]
+    DefaultLoadingIcon: [0.55, 0.15]
+    Tabs: [0.51, 0.87]
     DropdownMenu: [0.47, 0.10]
-    Space.Compact: [0.35, 0.32]
-    Tree: [0.24, 0.35]
-    Tooltip: [0.24, 0.25]
-    Form: [0.08, 0.41]
+    Space.Compact: [0.37, 0.28]
+    Tree: [0.27, 0.32]
+    Tooltip: [0.27, 0.20]
+    Form: [0.08, 0.39]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -152,37 +151,37 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.31 | 1 | [Card.Grid](antd-card-grid.md) |
+| 0.30 | 1 | [Card.Grid](antd-card-grid.md) |
 | 0.32 | 1 | [DefaultLoadingIcon](antd-defaultloadingicon.md) |
 | 0.32 | 1 | [Tabs](../acme-design-system/fixture-feature-vue-compound-tabs.md) |
 | 0.32 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.32 | 1 | [Space.Compact](antd-space-compact.md) |
 | 0.33 | 1 | [Tree](antd-tree.md) |
 | 0.33 | 1 | [Tooltip](antd-tooltip.md) |
-| 0.33 | 1 | [Form](antd-form.md) |
+| 0.34 | 1 | [Form](antd-form.md) |
 | 0.34 | 1 | [Circle](antd-circle.md) |
 | 0.34 | 1 | [Space](antd-space.md) |
 | 0.34 | 1 | [Watermark](antd-watermark.md) |
 | 0.34 | 1 | [NzModalTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodaltitle.md) |
-| 0.35 | 1 | [Carousel](antd-carousel.md) |
+| 0.34 | 1 | [Carousel](antd-carousel.md) |
 | 0.35 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
 | 0.35 | 1 | [ProgressbarIndeterminate](../leboncoin-spark-android/spark-progressbarindeterminate.md) |
-| 0.35 | 1 | [Line](antd-line.md) |
 | 0.35 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
+| 0.35 | 1 | [Line](antd-line.md) |
 | 0.35 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.35 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
-| 0.35 | 1 | [OutlinedBorderContainerBox](../leboncoin-spark-android/spark-outlinedbordercontainerbox.md) |
 | 0.35 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
+| 0.35 | 1 | [OutlinedBorderContainerBox](../leboncoin-spark-android/spark-outlinedbordercontainerbox.md) |
 | 0.35 | 1 | [Spin](../tusen-ai-naive-ui/naive-ui-spin.md) |
-| 0.35 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.35 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
+| 0.35 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.35 | 1 | [Progressbar](../leboncoin-spark-android/spark-progressbar.md) |
-| 0.35 | 1 | [NzImageView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimageview.md) |
-| 0.35 | 1 | [LabelledDivider](../leboncoin-spark-android/spark-labelleddivider.md) |
 | 0.35 | 1 | [TourPanel](antd-tourpanel.md) |
+| 0.35 | 1 | [LabelledDivider](../leboncoin-spark-android/spark-labelleddivider.md) |
+| 0.35 | 1 | [NzImageView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimageview.md) |
 | 0.35 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
-| 0.36 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
-| 0.36 | 1 | [Pagination](antd-pagination.md) |
+| 0.35 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
+| 0.35 | 1 | [Pagination](antd-pagination.md) |
 | 0.36 | 1 | [Image](antd-image.md) |
 | 0.36 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.36 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
@@ -199,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/skeleton/Skeleton.tsx`
-- Read on 2026-12-02
-- Fingerprint `6d3842665673`
+- Read on 2026-12-04
+- Fingerprint `52e7132bf328`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

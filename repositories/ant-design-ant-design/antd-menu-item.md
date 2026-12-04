@@ -39,12 +39,12 @@ similar:
   - ant-design/ant-design#components/menu/SubMenu.tsx:Menu.SubMenu
   - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/portal-force-root.tsx:ForcePortalRoot
   - ant-design/ant-design#components/popover/PurePanel.tsx:PurePanel
+  - ant-design/ant-design#components/form/FormItemInput.tsx:FormItemInput
   - ant-design/ant-design#components/tooltip/UniqueProvider/MotionContent.tsx:MotionContent
-  - ant-design/ant-design#components/config-provider/DisabledContext.tsx:DisabledContextProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3827d48d0183
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 36a59aa7058a
 ---
 
 # Menu.Item
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -114,7 +114,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -142,12 +141,12 @@ quadrantChart
     Menu.Item: [0.93, 0.50] radius: 8, color: #1a7f37
     Menu.SubMenu: [0.82, 0.53]
     ForcePortalRoot: [0.62, 0.39]
-    PurePanel: [0.13, 0.61]
-    MotionContent: [0.11, 0.10]
-    DisabledContextProvider: [0.10, 0.60]
-    DialogProvider +1 tied: [0.10, 0.55]
-    SparkButtonImage: [0.09, 0.71]
-    FormItemInput: [0.08, 0.50]
+    PurePanel: [0.12, 0.61]
+    FormItemInput: [0.10, 0.50]
+    MotionContent: [0.10, 0.10]
+    DisabledContextProvider: [0.09, 0.60]
+    DialogProvider +1 tied: [0.09, 0.57]
+    SparkButtonImage: [0.08, 0.71]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -161,14 +160,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.06 | 1 | [Menu.SubMenu](antd-menu-submenu.md) |
 | 0.08 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.14 | 1 | [PurePanel](antd-components-popover-purepanel-purepanel.md) |
+| 0.15 | 1 | [FormItemInput](antd-formiteminput.md) |
 | 0.15 | 1 | [MotionContent](antd-motioncontent.md) |
 | 0.15 | 1 | [DisabledContextProvider](antd-disabledcontextprovider.md) |
 | 0.15 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
 | 0.15 | 1 | [SparkButtonImage](../leboncoin-spark-ios/sparkcomponentbutton-sparkbuttonimage.md) |
-| 0.15 | 1 | [FormItemInput](antd-formiteminput.md) |
 | 0.15 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
-| 0.16 | 1 | [SparkTenantTheme](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
 | 0.16 | 1 | [SizeContextProvider](antd-sizecontextprovider.md) |
+| 0.16 | 1 | [SparkTenantTheme](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
 | 0.16 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
 | 0.16 | 1 | [MotionWrapper](antd-motionwrapper.md) |
 | 0.16 | 8 | [EmphasizeDim1](../leboncoin-spark-android/spark-core-emphasizedim1.md), [EmphasizeDim2](../leboncoin-spark-android/spark-core-emphasizedim2.md), [EmphasizeDim3](../leboncoin-spark-android/spark-core-emphasizedim3.md), [EmphasizeDim4](../leboncoin-spark-android/spark-core-emphasizedim4.md), [EmphasizeDim5](../leboncoin-spark-android/spark-core-emphasizedim5.md), [EmphasizeDisable](../leboncoin-spark-android/spark-core-emphasizedisable.md) and 2 more |
@@ -178,12 +177,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [LocaleProvider](antd-localeprovider.md) |
 | 0.17 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
 | 0.17 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
-| 0.18 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
+| 0.17 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.18 | 1 | [SparkIcon](../leboncoin-spark-ios/sparkcomponenticon-sparkicon.md) |
 | 0.19 | 1 | [TextFieldAddon](../leboncoin-spark-ios/sparkcomponenttextinput-textfieldaddon.md) |
-| 0.19 | 2 | [IconToggleButtonSample](../leboncoin-spark-android/spark-catalog-icontogglebuttonsample.md), [TagSample](../leboncoin-spark-android/spark-catalog-tagsample.md) |
+| 0.19 | 1 | [SparkFeatureFlagProvider](../leboncoin-spark-android/spark-core-sparkfeatureflagprovider.md) |
 | 0.19 | 1 | [Alert.ErrorBoundary](antd-alert-errorboundary.md) |
-| 0.19 | 1 | [Combobox.LeadingIcon](../leboncoin-spark-web/spark-ui-components-combobox-leadingicon.md) |
+| 0.19 | 2 | [IconToggleButtonSample](../leboncoin-spark-android/spark-catalog-icontogglebuttonsample.md), [TagSample](../leboncoin-spark-android/spark-catalog-tagsample.md) |
 
 > [!NOTE]
 >
@@ -192,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/menu/MenuItem.tsx`
-- Read on 2026-12-02
-- Fingerprint `3827d48d0183`
+- Read on 2026-12-04
+- Fingerprint `36a59aa7058a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

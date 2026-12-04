@@ -49,9 +49,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/form-fields.tsx:FormFields
   - storybookjs/storybook#dist/_browser-chunks/WithTooltip-7X4HQR7L.js:Tooltip
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1b04dc615c1c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 61feaf91326c
 ---
 
 # Tabs
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 2 of 6 | 45%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 3 of 3 | 71% |
 | Resilience & Error Handling | 0.05 | 50% | 3 of 5 | 62% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 25%, below threshold |
@@ -164,9 +164,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -211,9 +209,9 @@ quadrantChart
     DragOverlay: [0.68, 0.41]
     EdgeText: [0.66, 0.48]
     FormFields: [0.44, 0.44]
-    Tooltip · storybook: [0.26, 0.40]
-    Toast: [0.18, 0.61]
-    NzSpin: [0.10, 0.90]
+    Tooltip · storybook: [0.25, 0.40]
+    Toast: [0.18, 0.63]
+    NzSpin: [0.11, 0.90]
     Page: [0.08, 0.38]
 ```
 
@@ -248,8 +246,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [Background](../xyflow-xyflow/xyflow-react-background.md) |
 | 0.46 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
 | 0.46 | 2 | [SandpackCodeViewer · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackcodeviewer.md), [SandpackCodeViewer · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackcodeviewer.md) |
-| 0.46 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
 | 0.46 | 1 | [Tooltip · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
+| 0.46 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
 | 0.46 | 2 | [Head · next](../vercel-next-js/next-head.md), [Head · next](../vercel-next-js/next-head.md) |
 | 0.46 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
 | 0.46 | 1 | [TableRootWrapper](../leboncoin-spark-web/spark-ui-components-tablerootwrapper.md) |
@@ -264,7 +262,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `dist/components/index.js`
-- Read on 2026-12-02
-- Fingerprint `1b04dc615c1c`
+- Read on 2026-12-04
+- Fingerprint `61feaf91326c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

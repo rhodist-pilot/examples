@@ -47,9 +47,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-close.component.ts:NzModalClose
   - leboncoin/spark-ios#Modules/Components/TextInput/Sources/Core/TextField/Addons/View/UIKit/TextFieldAddonsUIView.swift:TextFieldAddonsUIView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5559b4a2d395
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ca6875fadff5
 ---
 
 # WaAnimatedImage
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -98,7 +98,7 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -118,12 +118,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 136560 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 12% | Gzipped bundle is 28277 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -158,13 +152,13 @@ quadrantChart
     y-axis Low quality --> High quality
     WaAnimatedImage: [0.93, 0.50] radius: 8, color: #1a7f37
     Button · playground-vue: [0.82, 0.36]
-    PasswordToggleFieldToggle: [0.69, 0.57]
-    UpNavigationIcon: [0.66, 0.83]
-    NzModalClose: [0.61, 0.90]
-    TextFieldAddonsUIView: [0.20, 0.61]
-    SparkUICheckbox: [0.18, 0.72]
+    PasswordToggleFieldToggle: [0.70, 0.57]
+    UpNavigationIcon: [0.65, 0.85]
+    NzModalClose: [0.62, 0.90]
+    TextFieldAddonsUIView: [0.18, 0.59]
     WaTabPanel: [0.14, 0.71]
-    WaComparison: [0.08, 0.65]
+    WaComparison: [0.09, 0.65]
+    TabSegmentUIControl: [0.08, 0.67]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -180,39 +174,39 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [UpNavigationIcon](../leboncoin-spark-android/spark-upnavigationicon.md) |
 | 0.45 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
 | 0.46 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
-| 0.46 | 1 | [SparkUICheckbox](../leboncoin-spark-ios/spark-sparkuicheckbox.md) |
 | 0.46 | 1 | [WaTabPanel](awesome-me-webawesome-watabpanel.md) |
 | 0.46 | 1 | [WaComparison](awesome-me-webawesome-wacomparison.md) |
 | 0.46 | 1 | [TabSegmentUIControl](../leboncoin-spark-ios/spark-tabsegmentuicontrol.md) |
 | 0.47 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
+| 0.47 | 1 | [SparkUICheckbox](../leboncoin-spark-ios/spark-sparkuicheckbox.md) |
 | 0.47 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
 | 0.47 | 1 | [Combobox.ClearButton](../leboncoin-spark-web/spark-ui-components-combobox-clearbutton.md) |
 | 0.47 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
-| 0.47 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
 | 0.47 | 1 | [MenuTrigger](../acme-design-system/fixture-feature-barrel-compound-menutrigger.md) |
 | 0.47 | 1 | [Loading](../tusen-ai-naive-ui/naive-ui-loading.md) |
 | 0.47 | 1 | [TabsInDialog](../tailwindlabs-headlessui/playground-vue-tabsindialog.md) |
 | 0.47 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
 | 0.47 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
+| 0.47 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
+| 0.47 | 1 | [SparkUISwitch](../leboncoin-spark-ios/spark-sparkuiswitch.md) |
 | 0.48 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
 | 0.48 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
-| 0.48 | 1 | [TextLinkUIView](../leboncoin-spark-ios/spark-textlinkuiview.md) |
-| 0.48 | 2 | [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdicon-icon.md), [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdiconlight-icon.md) |
 | 0.48 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
+| 0.48 | 2 | [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdicon-icon.md), [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdiconlight-icon.md) |
 | 0.48 | 1 | [Toggle](../radix-ui-primitives/radix-ui-react-toggle-toggle.md) |
+| 0.48 | 1 | [TextLinkUIView](../leboncoin-spark-ios/spark-textlinkuiview.md) |
 | 0.48 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
-| 0.48 | 1 | [SparkUISwitch](../leboncoin-spark-ios/spark-sparkuiswitch.md) |
 | 0.48 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
-| 0.48 | 1 | [SparkUIChip](../leboncoin-spark-ios/spark-sparkuichip.md) |
 | 0.48 | 1 | [Date](../tusen-ai-naive-ui/naive-ui-date.md) |
-| 0.48 | 1 | [TabUIView](../leboncoin-spark-ios/spark-tabuiview.md) |
 | 0.48 | 1 | [FileUpload.Dropzone](../leboncoin-spark-web/spark-ui-components-fileupload-dropzone.md) |
 | 0.48 | 1 | [Alert](../acme-design-system/fixture-feature-vue-jsx-alert.md) |
 | 0.48 | 1 | [NzTextCopy](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztextcopy.md) |
+| 0.48 | 2 | [Button · @fixture/calibration-lit](../acme-design-system/fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](../acme-design-system/fixture-calibration-webcomponents-button.md) |
 | 0.48 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
-| 0.48 | 2 | [SparkUITab](../leboncoin-spark-ios/spark-sparkuitab.md), [SparkUIXXX](../leboncoin-spark-ios/spark-snapshots-testing-template-code-sparkuixxx-5040afc4-sparkuixxx.md) |
+| 0.48 | 1 | [SparkUITextLink](../leboncoin-spark-ios/spark-sparkuitextlink.md) |
 | 0.48 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
 | 0.48 | 1 | [WaZoomableFrame](awesome-me-webawesome-wazoomableframe.md) |
+| 0.48 | 1 | [DocPageHeader](../huntabyte-bits-ui/docs-docpageheader.md) |
 
 > [!NOTE]
 >
@@ -221,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/animated-image/animated-image.ts`
-- Read on 2026-12-02
-- Fingerprint `5559b4a2d395`
+- Read on 2026-12-04
+- Fingerprint `ca6875fadff5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

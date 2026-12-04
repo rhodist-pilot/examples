@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/menu/menu-item.component.ts:NzMenuItem
   - NG-ZORRO/ng-zorro-antd#components/anchor/anchor-link.component.ts:NzAnchorLink
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 27883fd2bf5c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b7bd55e0d0d5
 ---
 
 # NzSegmentedItem
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 34%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -101,7 +101,7 @@ radar-beta
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzValue, nzIcon, nzDisabled. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -119,12 +119,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 55% | The component delivers 81.1 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -157,14 +151,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzSegmentedItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    Radio · naive-ui: [0.82, 0.46]
-    RadioButton: [0.78, 0.51]
+    Radio · naive-ui: [0.82, 0.55]
+    RadioButton: [0.78, 0.59]
     NzRadio: [0.24, 0.58]
     NzMenuItem: [0.23, 0.40]
     NzAnchorLink: [0.15, 0.83]
-    App: [0.10, 0.10]
+    App: [0.09, 0.10]
     NzFormLabel: [0.09, 0.45]
-    TableSelectionCheckbox: [0.08, 0.49]
+    TableSelectionCheckbox: [0.08, 0.52]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -188,11 +182,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
 | 0.42 | 1 | [WaOption](../shoelace-style-webawesome/awesome-me-webawesome-waoption.md) |
 | 0.42 | 1 | [WaTab](../shoelace-style-webawesome/awesome-me-webawesome-watab.md) |
-| 0.42 | 1 | [NzUploadBtn](ng-zorro-antd-nzuploadbtn.md) |
 | 0.42 | 1 | [UploadFile](../tusen-ai-naive-ui/naive-ui-uploadfile.md) |
+| 0.42 | 1 | [NzUploadBtn](ng-zorro-antd-nzuploadbtn.md) |
 | 0.42 | 1 | [NzCollapsePanel](ng-zorro-antd-nzcollapsepanel.md) |
-| 0.42 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
 | 0.42 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
+| 0.42 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
 | 0.43 | 1 | [ConfiguredRadioButton](../leboncoin-spark-android/spark-catalog-configuredradiobutton.md) |
 | 0.43 | 1 | [NzModalClose](ng-zorro-antd-nzmodalclose.md) |
 | 0.43 | 1 | [NzButton](ng-zorro-antd-nzbutton.md) |
@@ -200,18 +194,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
 | 0.43 | 2 | [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackconsole.md), [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackconsole.md) |
 | 0.43 | 1 | [FooterItem](ng-zorro-antd-footeritem.md) |
-| 0.43 | 1 | [Checkbox](../ant-design-ant-design/antd-checkbox.md) |
 | 0.43 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
+| 0.43 | 1 | [Checkbox](../ant-design-ant-design/antd-checkbox.md) |
 | 0.43 | 1 | [NzSkeletonElementImage](ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.43 | 1 | [AjaxUploader](../react-component-upload/rc-component-upload-ajaxuploader.md) |
 | 0.43 | 1 | [NzBreadCrumbItem](ng-zorro-antd-nzbreadcrumbitem.md) |
 | 0.43 | 1 | [NavigationMenuTrigger](../mui-base-ui/base-ui-react-navigationmenutrigger.md) |
 | 0.43 | 1 | [NzCheckboxGroup](ng-zorro-antd-nzcheckboxgroup.md) |
-| 0.43 | 1 | [Chip.ClearButton](../leboncoin-spark-web/spark-ui-components-chip-clearbutton.md) |
+| 0.44 | 1 | [Chip.ClearButton](../leboncoin-spark-web/spark-ui-components-chip-clearbutton.md) |
 | 0.44 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
-| 0.44 | 1 | [SegmentedControl.Item](../leboncoin-spark-web/spark-ui-components-segmentedcontrol-item.md) |
-| 0.44 | 1 | [MenuItem](../radix-ui-primitives/radix-ui-react-menu-menuitem.md) |
 | 0.44 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
+| 0.44 | 1 | [MenuItem](../radix-ui-primitives/radix-ui-react-menu-menuitem.md) |
+| 0.44 | 1 | [SegmentedControl.Item](../leboncoin-spark-web/spark-ui-components-segmentedcontrol-item.md) |
 | 0.44 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
 
 > [!NOTE]
@@ -221,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/segmented/segmented-item.component.ts`
-- Read on 2026-12-02
-- Fingerprint `27883fd2bf5c`
+- Read on 2026-12-04
+- Fingerprint `b7bd55e0d0d5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

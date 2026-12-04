@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/color-picker/components/ColorPresets.tsx:ColorPresets
   - ant-design/ant-design#components/color-picker/components/ColorAlphaInput.tsx:ColorAlphaInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e8eb32fcccb6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: af35b07a492b
 ---
 
 # FilterSearch
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -110,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,10 +136,10 @@ quadrantChart
     FilterSearch: [0.93, 0.50] radius: 8, color: #1a7f37
     ColorHsbInput +1 tied: [0.82, 0.54]
     ColorInput: [0.48, 0.44]
-    ColorPresets: [0.38, 0.41]
-    ColorAlphaInput +1 tied: [0.36, 0.54]
-    CalendarHeader: [0.30, 0.64]
-    SingleContent: [0.12, 0.36]
+    ColorPresets: [0.37, 0.41]
+    ColorAlphaInput +1 tied: [0.35, 0.54]
+    CalendarHeader: [0.29, 0.64]
+    SingleContent: [0.13, 0.36]
     PanelPicker: [0.10, 0.44]
     Home · playground-react +1 tied: [0.08, 0.10]
 ```
@@ -163,13 +162,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
 | 0.33 | 1 | [RawPurePanel](antd-rawpurepanel.md) |
 | 0.33 | 1 | [Transfer.Search](antd-transfer-search.md) |
-| 0.34 | 1 | [TransferHeader](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
+| 0.33 | 1 | [TransferHeader](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
 | 0.34 | 1 | [DotsIndicatorDot](../leboncoin-spark-ios/sparkcomponentdotsindicator-dotsindicatordot.md) |
 | 0.34 | 1 | [Checkbox](../tailwindlabs-headlessui/headlessui-react-checkbox.md) |
 | 0.34 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
 | 0.34 | 1 | [RatingDisplayStar](../leboncoin-spark-web/spark-ui-components-ratingdisplaystar.md) |
-| 0.35 | 1 | [ColorSteppers](antd-colorsteppers.md) |
-| 0.35 | 1 | [InternalTable](antd-internaltable.md) |
+| 0.34 | 1 | [InternalTable](antd-internaltable.md) |
+| 0.34 | 1 | [ColorSteppers](antd-colorsteppers.md) |
 | 0.35 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.35 | 1 | [PurePanel](antd-components-tooltip-purepanel-purepanel.md) |
 | 0.35 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-switch-switch-with-pure-tailwind-50fa8f3c-home.md) |
@@ -177,14 +176,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.35 | 1 | [ProgressBarContentViewDeprecated](../leboncoin-spark-ios/sparkcomponentprogressbar-progressbarcontentviewdeprecated.md) |
 | 0.35 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
-| 0.35 | 1 | [OpenInStackblitz](../huntabyte-bits-ui/docs-openinstackblitz.md) |
 | 0.35 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
+| 0.35 | 1 | [OpenInStackblitz](../huntabyte-bits-ui/docs-openinstackblitz.md) |
 | 0.35 | 1 | [InputPreset](../tusen-ai-naive-ui/naive-ui-inputpreset.md) |
 | 0.35 | 1 | [PairPreset](../tusen-ai-naive-ui/naive-ui-pairpreset.md) |
 | 0.35 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.35 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
-| 0.35 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
 | 0.35 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-multiple-elements-home.md) |
+| 0.35 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
 | 0.35 | 1 | [FormValidityState](../radix-ui-primitives/radix-ui-react-form-formvaliditystate.md) |
 | 0.35 | 1 | [NgAntdColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-ngantdcolorblock.md) |
 | 0.36 | 1 | [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
@@ -196,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/table/hooks/useFilter/FilterSearch.tsx`
-- Read on 2026-12-02
-- Fingerprint `e8eb32fcccb6`
+- Read on 2026-12-04
+- Fingerprint `af35b07a492b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

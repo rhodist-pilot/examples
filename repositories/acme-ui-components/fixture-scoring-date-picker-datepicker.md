@@ -35,9 +35,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/stepper/internal/SparkStepperInput.kt:SparkStepperInput
   - acme/design-system#calibration-react/src/Button/Button.tsx:Button
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0ae01e8670b5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 41f7fb3e3aaa
 ---
 
 # DatePicker
@@ -65,9 +65,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 94% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 5 of 5 | 100% |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 91% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 4 of 5 | 77% |
 | Resilience & Error Handling | 0.05 | 50% | 4 of 4 | 96% |
 | Composition & Integration | 0.05 | 50% | 4 of 4 | 100% |
@@ -99,9 +99,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -173,9 +171,9 @@ quadrantChart
     TextField: [0.82, 0.41]
     Dialog · acme/react: [0.63, 0.35]
     Button · fixture/scoring-button-good: [0.57, 0.54]
-    SparkStepperInput: [0.48, 0.26]
-    Button · fixture/calibration-react: [0.33, 0.51]
-    Button · acme/react: [0.24, 0.49]
+    SparkStepperInput: [0.49, 0.28]
+    Button · fixture/calibration-react: [0.32, 0.51]
+    Button · acme/react: [0.23, 0.49]
     Field: [0.13, 0.44]
     Switch: [0.08, 0.10]
 ```
@@ -196,8 +194,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.71 | 1 | [Button · @acme/react](../acme-design-system/acme-react-button.md) |
 | 0.71 | 1 | [Field](../acme-design-system/fixture-feature-lit-base-class-field.md) |
 | 0.72 | 1 | [Switch](../acme-design-system/acme-react-switch.md) |
-| 0.72 | 1 | [Button · @fixture/calibration-vue](../acme-design-system/fixture-calibration-vue-button.md) |
 | 0.72 | 1 | [SparkIconButton](../leboncoin-spark-android/spark-sparkiconbutton.md) |
+| 0.72 | 1 | [Button · @fixture/calibration-vue](../acme-design-system/fixture-calibration-vue-button.md) |
 | 0.72 | 1 | [ColorSelector](../leboncoin-spark-android/spark-catalog-colorselector.md) |
 | 0.72 | 1 | [Tab](../acme-design-system/acme-react-tab.md) |
 | 0.72 | 1 | [Rating](../leboncoin-spark-web/spark-ui-components-rating.md) |
@@ -207,24 +205,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.72 | 1 | [Toast](../acme-design-system/fixture-feature-vue-imported-props-toast.md) |
 | 0.73 | 1 | [Toggle](../acme-design-system/fixture-feature-angular-host-toggle.md) |
 | 0.73 | 1 | [Dialog · @fixture/feature-react-composition](../acme-design-system/fixture-feature-react-composition-dialog.md) |
-| 0.73 | 1 | [Button · @fixture/calibration-angular](../acme-design-system/fixture-calibration-angular-button.md) |
 | 0.73 | 1 | [NzTransfer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztransfer.md) |
+| 0.73 | 1 | [Button · @fixture/calibration-angular](../acme-design-system/fixture-calibration-angular-button.md) |
 | 0.73 | 1 | [Button · @fixture/calibration-svelte](../acme-design-system/fixture-calibration-svelte-button.md) |
 | 0.73 | 2 | [Button · @fixture/calibration-lit](../acme-design-system/fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](../acme-design-system/fixture-calibration-webcomponents-button.md) |
-| 0.73 | 1 | [Button · acme-button](../acme-design-system/acme-button-button.md) |
 | 0.73 | 1 | [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) |
-| 0.73 | 1 | [EdgeToEdgeExample](../leboncoin-spark-android/spark-catalog-edgetoedgeexample.md) |
+| 0.73 | 1 | [Button · acme-button](../acme-design-system/acme-button-button.md) |
 | 0.73 | 1 | [PreviewFile](../leboncoin-spark-android/spark-previewfile.md) |
-| 0.73 | 1 | [Callout](../acme-design-system/fixture-feature-vue-scss-callout.md) |
 | 0.73 | 1 | [NzCollapsePanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapsepanel.md) |
+| 0.73 | 1 | [EdgeToEdgeExample](../leboncoin-spark-android/spark-catalog-edgetoedgeexample.md) |
+| 0.73 | 1 | [Callout](../acme-design-system/fixture-feature-vue-scss-callout.md) |
+| 0.73 | 1 | [Alert](../acme-design-system/fixture-feature-vue-jsx-alert.md) |
 | 0.74 | 1 | [Checkbox](../acme-design-system/acme-react-checkbox.md) |
 | 0.74 | 1 | [StepperFormScaffold](../leboncoin-spark-android/spark-stepperformscaffold.md) |
-| 0.74 | 1 | [Alert](../acme-design-system/fixture-feature-vue-jsx-alert.md) |
-| 0.74 | 1 | [IconPickerItem](../leboncoin-spark-android/spark-catalog-iconpickeritem.md) |
 | 0.74 | 1 | [NzInputNumber](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzinputnumber.md) |
-| 0.74 | 1 | [SenderSwitch](../ant-design-x/ant-design-x-senderswitch.md) |
+| 0.74 | 1 | [IconPickerItem](../leboncoin-spark-android/spark-catalog-iconpickeritem.md) |
 | 0.74 | 1 | [CustomStepper](../leboncoin-spark-android/spark-catalog-customstepper.md) |
 | 0.74 | 1 | [InputStepperButton](../leboncoin-spark-android/spark-inputstepperbutton.md) |
+| 0.74 | 1 | [SenderSwitch](../ant-design-x/ant-design-x-senderswitch.md) |
 | 0.74 | 1 | [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) |
 | 0.74 | 1 | [Tag.CheckableTag](../ant-design-ant-design/antd-tag-checkabletag.md) |
 
@@ -235,7 +233,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `scoring-date-picker/src/DatePicker/DatePicker.tsx`
-- Read on 2026-12-02
-- Fingerprint `0ae01e8670b5`
+- Read on 2026-12-04
+- Fingerprint `41f7fb3e3aaa`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

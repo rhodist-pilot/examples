@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/circular-meter/CircularMeterValue.tsx:CircularMeter.Value
   - leboncoin/spark-web#packages/components/src/progress/ProgressValue.tsx:Progress.Value
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a5ea8a65b3c2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d5cbda25dbf8
 ---
 
 # Button.Group
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,13 +127,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Button.Group: [0.93, 0.50] radius: 8, color: #1a7f37
-    LinkBox.Raised: [0.82, 0.52]
-    Indicator: [0.80, 0.13]
+    LinkBox.Raised: [0.82, 0.54]
+    Indicator: [0.78, 0.13]
     PurePanel · antd: [0.19, 0.33]
-    CircularMeter.Value +1 tied: [0.14, 0.40]
+    CircularMeter.Value +1 tied: [0.18, 0.42]
     Menu.Divider: [0.14, 0.47]
-    ToastBar: [0.12, 0.10]
-    InputIcon: [0.09, 0.48]
+    ToastBar: [0.14, 0.10]
+    InputIcon: [0.13, 0.50]
     LocaleProvider: [0.08, 0.37]
 ```
 
@@ -152,33 +151,33 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
 | 0.19 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.19 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
-| 0.20 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
+| 0.19 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
 | 0.20 | 1 | [LocaleProvider](antd-localeprovider.md) |
-| 0.21 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
+| 0.20 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
 | 0.21 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
-| 0.22 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
-| 0.22 | 2 | [Table.BulkBarClearButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectallbutton.md) |
+| 0.21 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.22 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
 | 0.22 | 1 | [PurePanel · antd](antd-components-message-purepanel-purepanel.md) |
 | 0.22 | 1 | [PurePanel · antd](antd-components-popover-purepanel-purepanel.md) |
-| 0.22 | 1 | [SizeContextProvider](antd-sizecontextprovider.md) |
+| 0.22 | 2 | [Table.BulkBarClearButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectallbutton.md) |
 | 0.22 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
+| 0.22 | 1 | [SizeContextProvider](antd-sizecontextprovider.md) |
 | 0.22 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
 | 0.22 | 1 | [ComboboxList](../mui-base-ui/base-ui-react-comboboxlist.md) |
-| 0.23 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
-| 0.23 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
-| 0.23 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
+| 0.22 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
+| 0.22 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
 | 0.23 | 1 | [TableCaption](../huntabyte-bits-ui/docs-tablecaption.md) |
+| 0.23 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.23 | 1 | [NavigationMenuViewport](../mui-base-ui/base-ui-react-navigationmenuviewport.md) |
 | 0.23 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
-| 0.23 | 1 | [PurePanel · antd](antd-components-modal-purepanel-purepanel.md) |
 | 0.23 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
+| 0.23 | 1 | [PurePanel · antd](antd-components-modal-purepanel-purepanel.md) |
 | 0.23 | 1 | [DisabledContextProvider](antd-disabledcontextprovider.md) |
-| 0.23 | 1 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) |
-| 0.23 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.23 | 1 | [MotionWrapper](antd-motionwrapper.md) |
+| 0.23 | 1 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) |
 | 0.23 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
-| 0.24 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
+| 0.23 | 1 | [ScrollNumber](antd-scrollnumber.md) |
+| 0.23 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
 
 > [!NOTE]
 >
@@ -187,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/button/ButtonGroup.tsx`
-- Read on 2026-12-02
-- Fingerprint `a5ea8a65b3c2`
+- Read on 2026-12-04
+- Fingerprint `d5cbda25dbf8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

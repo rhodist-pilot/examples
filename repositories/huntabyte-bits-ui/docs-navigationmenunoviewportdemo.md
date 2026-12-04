@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/navigation-menu-submenu-viewport-demo.svelte:NavigationMenuSubmenuViewportDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/navigation-menu-submenu-demo.svelte:NavigationMenuSubmenuDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "145325260e14"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 101ff17abbd8
 ---
 
 # NavigationMenuNoViewportDemo
@@ -175,7 +175,7 @@ quadrantChart
     y-axis Low quality --> High quality
     NavigationMenuNoViewportDemo: [0.93, 0.50] radius: 8, color: #1a7f37
     NavigationMenuDemo +2 tied: [0.82, 0.50]
-    NavigationMenuSubmenuViewportDemo: [0.68, 0.50]
+    NavigationMenuSubmenuViewportDemo: [0.69, 0.50]
     NavigationMenuSubmenuDemo: [0.64, 0.50]
     TooltipDemoGroup: [0.13, 0.74]
     ContextMenuDemoNested: [0.13, 0.44]
@@ -236,7 +236,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/navigation-menu-no-viewport-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `145325260e14`
+- Read on 2026-12-04
+- Fingerprint `101ff17abbd8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 73.02
+score: 73.79
 dimensions:
   accessibility: null
   api-design: 0.6
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.78
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - composed-content
@@ -31,7 +31,6 @@ failing:
   - input-defaults
   - input-documentation
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -42,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/drawer/DrawerPortal.tsx:Drawer.Portal
   - leboncoin/spark-web#packages/components/src/input/InputLeadingIcon.tsx:InputGroup.LeadingIcon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 48e7a54fe73e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5a53f11d5480
 ---
 
 # Table.Cell
 
-[← all components](../../README.md) · 73.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 73.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: 48e7a54fe73e
 radar-beta
   title Table.Cell
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Table.Cell"]{1.000, 0.600, 0.563, 0.780, 0.167, 1.000, 0.792, 0.000, 0.750, 1.000, 1.000}
+  curve c["Table.Cell"]{1.000, 0.600, 0.563, 0.780, 0.167, 1.000, 0.882, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -97,17 +96,23 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: className, checkbox. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,12 +149,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Table.Cell: [0.93, 0.50] radius: 8, color: #1a7f37
     LoadingButton: [0.82, 0.10]
-    AlertDialog.Portal +4 tied: [0.81, 0.36]
-    Form.Provider: [0.69, 0.48]
+    AlertDialog.Portal +4 tied: [0.81, 0.37]
+    Form.Provider: [0.67, 0.47]
     Progress.Track: [0.63, 0.35]
     CheckboxLabel: [0.44, 0.56]
-    Menu.Divider: [0.16, 0.52]
-    Menu.Separator: [0.15, 0.61]
+    Menu.Divider: [0.18, 0.50]
+    Menu.Separator: [0.15, 0.60]
     TextareaGroup.LeadingIcon +2 tied: [0.08, 0.50]
 ```
 
@@ -169,10 +174,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.12 | 1 | [Menu.Divider](../ant-design-ant-design/antd-menu-divider.md) |
 | 0.12 | 1 | [Menu.Separator](spark-ui-components-menu-separator.md) |
 | 0.12 | 3 | [TextareaGroup.LeadingIcon](spark-ui-components-textareagroup-leadingicon.md), [TextareaGroup.TrailingIcon](spark-ui-components-textareagroup-trailingicon.md), [Upload](../react-component-upload/rc-component-upload-upload.md) |
+| 0.12 | 1 | [ConfirmDialogWrapper](../ant-design-ant-design/antd-confirmdialogwrapper.md) |
 | 0.13 | 4 | [CarouselImplementation](spark-carouselimplementation.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [ScrollingListImplementation](spark-scrollinglistimplementation.md) |
 | 0.13 | 2 | [PageLoader](../tailwindlabs-headlessui/playground-react-pageloader.md), [TableHeaderSelectionCheckbox](spark-ui-components-tableheaderselectioncheckbox.md) |
 | 0.13 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
-| 0.13 | 1 | [ConfirmDialogWrapper](../ant-design-ant-design/antd-confirmdialogwrapper.md) |
 | 0.13 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
 | 0.13 | 1 | [PurePanel · antd](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
 | 0.13 | 1 | [PurePanel · antd](../ant-design-ant-design/antd-components-popconfirm-purepanel-purepanel.md) |
@@ -195,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/table/TableCell.tsx`
-- Read on 2026-12-02
-- Fingerprint `48e7a54fe73e`
+- Read on 2026-12-04
+- Fingerprint `5a53f11d5480`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

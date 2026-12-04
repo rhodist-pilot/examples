@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/context-menu/src/context-menu.tsx:ContextMenu
   - radix-ui/primitives#packages/react/dropdown-menu/src/dropdown-menu.tsx:DropdownMenu
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 47db8e50a0a2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 73428fc58cc9
 ---
 
 # Popper
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -113,7 +113,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -167,9 +166,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [ToastProvider](radix-ui-react-toast-toastprovider.md) |
 | 0.22 | 1 | [Select](radix-ui-react-select-select.md) |
 | 0.22 | 1 | [TooltipProvider](radix-ui-react-tooltip-tooltipprovider.md) |
+| 0.22 | 3 | [Checkbox](radix-ui-react-checkbox-checkbox.md), [Radio](radix-ui-react-radio-group-radio.md), [Switch](radix-ui-react-switch-switch.md) |
 | 0.22 | 1 | [Table](../ant-design-ant-design/antd-table.md) |
 | 0.22 | 1 | [Collapsible](radix-ui-react-collapsible-collapsible.md) |
-| 0.22 | 3 | [Checkbox](radix-ui-react-checkbox-checkbox.md), [Radio](radix-ui-react-radio-group-radio.md), [Switch](radix-ui-react-switch-switch.md) |
 | 0.23 | 1 | [SliderThumbProvider](radix-ui-react-slider-sliderthumbprovider.md) |
 | 0.23 | 1 | [NzTreeView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
 | 0.23 | 1 | [PasswordToggleField](radix-ui-react-password-toggle-field-passwordtogglefield.md) |
@@ -178,8 +177,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [ScrollAreaCorner](radix-ui-react-scroll-area-scrollareacorner.md) |
 | 0.23 | 1 | [AlertDialog](radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.24 | 1 | [PopoverPortal](radix-ui-react-popover-popoverportal.md) |
-| 0.24 | 2 | [HoverCardPortal](radix-ui-react-hover-card-hovercardportal.md), [MenuPortal](radix-ui-react-menu-menuportal.md) |
 | 0.24 | 3 | [CheckboxProvider](radix-ui-react-checkbox-checkboxprovider.md), [RadioProvider](radix-ui-react-radio-group-radioprovider.md), [SwitchProvider](radix-ui-react-switch-switchprovider.md) |
+| 0.24 | 2 | [HoverCardPortal](radix-ui-react-hover-card-hovercardportal.md), [MenuPortal](radix-ui-react-menu-menuportal.md) |
 | 0.24 | 1 | [Accordion](radix-ui-react-accordion-accordion.md) |
 | 0.25 | 1 | [TextareaGroup](../leboncoin-spark-web/spark-ui-components-textareagroup.md) |
 | 0.25 | 1 | [RadioGroupItem](radix-ui-react-radio-group-radiogroupitem.md) |
@@ -193,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/popper/src/popper.tsx`
-- Read on 2026-12-02
-- Fingerprint `47db8e50a0a2`
+- Read on 2026-12-04
+- Fingerprint `73428fc58cc9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

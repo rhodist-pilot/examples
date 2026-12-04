@@ -40,13 +40,13 @@ failing:
 similar:
   - NG-ZORRO/ng-zorro-antd#components/space/space.component.ts:NzSpace
   - NG-ZORRO/ng-zorro-antd#components/form/form-label.component.ts:NzFormLabel
-  - NG-ZORRO/ng-zorro-antd#components/avatar/avatar.component.ts:NzAvatar
   - NG-ZORRO/ng-zorro-antd#components/empty/empty.component.ts:NzEmpty
+  - NG-ZORRO/ng-zorro-antd#components/avatar/avatar.component.ts:NzAvatar
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingList.tsx:ScrollingList
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e12a271392b5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 76e7cf220318
 ---
 
 # NzSpin
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -103,12 +103,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 5 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Typed inputs | API Design | 50% | Every input declares its type. | Add types to every public input. Untyped: nzDelay, nzSimple, nzSpinning. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -148,14 +142,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzSpin: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzSpace: [0.82, 0.34]
-    NzFormLabel: [0.43, 0.23]
-    NzAvatar: [0.33, 0.53]
+    NzSpace: [0.82, 0.35]
+    NzFormLabel: [0.43, 0.25]
     NzEmpty: [0.33, 0.50]
+    NzAvatar: [0.32, 0.53]
     ScrollingList: [0.15, 0.90]
-    NzGraphNode: [0.14, 0.34]
+    NzGraphNode: [0.14, 0.36]
     Popover: [0.10, 0.88]
-    NzStatistic: [0.08, 0.38]
+    NzStatistic: [0.08, 0.39]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -168,8 +162,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.22 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.25 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
-| 0.26 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.26 | 1 | [NzEmpty](ng-zorro-antd-nzempty.md) |
+| 0.26 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.28 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
 | 0.28 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.28 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
@@ -184,27 +178,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.30 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
 | 0.30 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
-| 0.30 | 1 | [NzRadio](ng-zorro-antd-nzradio.md) |
 | 0.30 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
 | 0.30 | 1 | [NzMenuItem](ng-zorro-antd-nzmenuitem.md) |
+| 0.30 | 1 | [NzRadio](ng-zorro-antd-nzradio.md) |
 | 0.30 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
 | 0.30 | 1 | [TableRootWrapper](../leboncoin-spark-web/spark-ui-components-tablerootwrapper.md) |
 | 0.30 | 2 | [Combobox](../leboncoin-spark-web/spark-ui-components-combobox.md), [Dropdown](../leboncoin-spark-web/spark-ui-components-dropdown.md) |
-| 0.31 | 1 | [NzTreeNode](ng-zorro-antd-nztreenode.md) |
+| 0.30 | 1 | [NzTreeNode](ng-zorro-antd-nztreenode.md) |
 | 0.31 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
 | 0.31 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
-| 0.31 | 1 | [DndContext](../clauderic-dnd-kit/dnd-kit-core-dndcontext.md) |
 | 0.31 | 1 | [NzAlertMarquee](ng-zorro-antd-nzalertmarquee.md) |
-| 0.31 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
+| 0.31 | 1 | [DndContext](../clauderic-dnd-kit/dnd-kit-core-dndcontext.md) |
 | 0.31 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
+| 0.31 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.31 | 1 | [Carousel](../leboncoin-spark-web/spark-ui-components-carousel.md) |
 | 0.31 | 1 | [NzCheckboxGroup](ng-zorro-antd-nzcheckboxgroup.md) |
 | 0.31 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
-| 0.31 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
 | 0.31 | 1 | [FooterItem](ng-zorro-antd-footeritem.md) |
+| 0.31 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
 | 0.31 | 1 | [Card](../leboncoin-spark-web/spark-ui-components-card.md) |
+| 0.31 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
 | 0.31 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
-| 0.31 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 
 > [!NOTE]
 >
@@ -213,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/spin/spin.component.ts`
-- Read on 2026-12-02
-- Fingerprint `e12a271392b5`
+- Read on 2026-12-04
+- Fingerprint `76e7cf220318`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

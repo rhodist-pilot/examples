@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menubar/components/menubar-content-static.svelte:MenubarContentStatic
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/popper-layer/popper-layer-inner.svelte:PopperLayerInner
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7f6974cd6f0c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e1f40d0e7d60
 ---
 
 # NavigationMenuContentImpl
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 55% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 54% | The component delivers 83.6 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -149,9 +143,9 @@ quadrantChart
     DialogContent: [0.82, 0.61]
     AlertDialogContent: [0.76, 0.60]
     MenubarContent +1 tied: [0.69, 0.73]
-    PopperLayerInner: [0.47, 0.10]
+    PopperLayerInner: [0.46, 0.10]
     PopperLayer: [0.45, 0.14]
-    NavigationMenuViewport: [0.14, 0.42]
+    NavigationMenuViewport: [0.15, 0.42]
     ContextMenuContentStatic +2 tied: [0.09, 0.56]
     DropdownMenuContentStatic +3 tied: [0.08, 0.55]
 ```
@@ -199,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/navigation-menu/components/navigation-menu-content-impl.svelte`
-- Read on 2026-12-02
-- Fingerprint `7f6974cd6f0c`
+- Read on 2026-12-04
+- Fingerprint `e1f40d0e7d60`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

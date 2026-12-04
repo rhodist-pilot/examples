@@ -47,9 +47,9 @@ similar:
   - xyflow/xyflow#dist/esm/index.js:MiniMapNode
   - ant-design/x#es/thought-chain/Item.js:ThoughtChain.Item
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fca59f6b418f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: dcf9f3ccc656
 ---
 
 # Handle
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 2 of 6 | 33%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 55% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -160,9 +160,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -192,9 +190,9 @@ quadrantChart
     Handle: [0.93, 0.50] radius: 8, color: #1a7f37
     NodeResizeControl: [0.82, 0.52]
     Mermaid: [0.70, 0.65]
-    Panel: [0.60, 0.76]
-    MiniMapNode: [0.48, 0.10]
-    ThoughtChain.Item: [0.33, 0.57]
+    Panel: [0.61, 0.76]
+    MiniMapNode: [0.49, 0.10]
+    ThoughtChain.Item: [0.34, 0.57]
     EdgeText: [0.27, 0.59]
     Think: [0.12, 0.62]
     FixedHolder: [0.08, 0.71]
@@ -241,8 +239,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 2 | [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdicon-icon.md), [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdiconlight-icon.md) |
 | 0.44 | 1 | [Tooltip](../storybookjs-storybook/storybook-tooltip.md) |
 | 0.44 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
-| 0.44 | 1 | [ThoughtChain](../ant-design-x/ant-design-x-thoughtchain.md) |
 | 0.44 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
+| 0.44 | 1 | [ThoughtChain](../ant-design-x/ant-design-x-thoughtchain.md) |
 | 0.45 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.45 | 1 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) |
 | 0.45 | 1 | [Attachments](../ant-design-x/ant-design-x-attachments.md) |
@@ -255,7 +253,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `dist/esm/index.js`
-- Read on 2026-12-02
-- Fingerprint `fca59f6b418f`
+- Read on 2026-12-04
+- Fingerprint `dcf9f3ccc656`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

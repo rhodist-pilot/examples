@@ -37,15 +37,15 @@ failing:
   - usage-examples
   - usage-guidance
 similar:
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/Chip.kt:ChipSelectable
   - ant-design/ant-design#components/watermark/index.tsx:Watermark
   - ant-design/ant-design#components/statistic/Statistic.tsx:Statistic
   - ant-design/ant-design#components/masonry/MasonryItem.tsx:MasonryItem
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/Chip.kt:Chip
+  - ant-design/ant-design#components/back-top/index.tsx:BackTop
+  - ant-design/ant-design#components/float-button/BackTop.tsx:BackTop
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 672db29a6cbe
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 45e2d3612847
 ---
 
 # ColorTrigger
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 11%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -108,7 +108,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -139,14 +138,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ColorTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    ChipSelectable: [0.82, 0.88]
-    Watermark: [0.54, 0.61]
-    Statistic: [0.45, 0.65]
-    MasonryItem: [0.43, 0.63]
-    Chip: [0.31, 0.90]
-    BackTop · antd: [0.27, 0.50]
-    BackTop · antd: [0.21, 0.64]
-    Circular: [0.08, 0.79]
+    Watermark: [0.82, 0.64]
+    Statistic: [0.69, 0.70]
+    MasonryItem: [0.65, 0.67]
+    BackTop · antd: [0.42, 0.50]
+    BackTop · antd: [0.34, 0.69]
+    Indicator · spark: [0.19, 0.71]
+    Circular: [0.16, 0.90]
+    Card.Grid: [0.08, 0.77]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -157,13 +156,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.37 | 1 | [ChipSelectable](../leboncoin-spark-android/spark-chipselectable.md) |
 | 0.38 | 1 | [Watermark](antd-watermark.md) |
 | 0.38 | 1 | [Statistic](antd-statistic.md) |
 | 0.38 | 1 | [MasonryItem](antd-masonryitem.md) |
-| 0.39 | 1 | [Chip](../leboncoin-spark-android/spark-chip.md) |
 | 0.39 | 1 | [BackTop · antd](antd-components-back-top-index-backtop.md) |
 | 0.39 | 1 | [BackTop · antd](antd-components-float-button-backtop-backtop.md) |
+| 0.40 | 1 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-gauge-segmentedgauge-1b7266ed-indicator.md) |
 | 0.40 | 1 | [Circular](../leboncoin-spark-android/spark-circular.md) |
 | 0.40 | 1 | [Card.Grid](antd-card-grid.md) |
 | 0.40 | 1 | [Space.Compact](antd-space-compact.md) |
@@ -177,23 +175,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [Cell](../leboncoin-spark-android/spark-cell.md) |
 | 0.41 | 1 | [ToggleBar](../tusen-ai-naive-ui/naive-ui-togglebar.md) |
 | 0.42 | 1 | [Col](antd-col.md) |
-| 0.42 | 1 | [ConfigedSegmentedControl](../leboncoin-spark-android/spark-catalog-configedsegmentedcontrol.md) |
 | 0.42 | 1 | [TourPanel](antd-tourpanel.md) |
+| 0.42 | 1 | [ConfigedSegmentedControl](../leboncoin-spark-android/spark-catalog-configedsegmentedcontrol.md) |
 | 0.42 | 1 | [NoFormStyle](antd-noformstyle.md) |
 | 0.42 | 1 | [Badge](../tusen-ai-naive-ui/naive-ui-badge.md) |
 | 0.42 | 1 | [OutlinedBorderContainerBox](../leboncoin-spark-android/spark-outlinedbordercontainerbox.md) |
 | 0.42 | 1 | [InternalBreadcrumbItem](antd-internalbreadcrumbitem.md) |
-| 0.42 | 1 | [Transfer.Operation](antd-transfer-operation.md) |
 | 0.42 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
+| 0.42 | 1 | [Transfer.Operation](antd-transfer-operation.md) |
+| 0.42 | 1 | [ToggleButton](../tusen-ai-naive-ui/naive-ui-togglebutton.md) |
 | 0.43 | 1 | [ConfiguredHighlightedCard](../leboncoin-spark-android/spark-catalog-configuredhighlightedcard.md) |
-| 0.43 | 1 | [ToggleButton](../tusen-ai-naive-ui/naive-ui-togglebutton.md) |
-| 0.43 | 1 | [RatingFull](../leboncoin-spark-android/spark-ratingfull.md) |
 | 0.43 | 1 | [InputPreset](../tusen-ai-naive-ui/naive-ui-inputpreset.md) |
+| 0.43 | 1 | [RatingFull](../leboncoin-spark-android/spark-ratingfull.md) |
 | 0.43 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.43 | 1 | [PairPreset](../tusen-ai-naive-ui/naive-ui-pairpreset.md) |
 | 0.43 | 1 | [ComponentItem](../leboncoin-spark-android/spark-catalog-componentitem.md) |
 | 0.43 | 1 | [ConfiguredRebrandedIconButton](../leboncoin-spark-android/spark-catalog-configuredrebrandediconbutton.md) |
 | 0.43 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
+| 0.43 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
 | 0.43 | 1 | [Editable](antd-editable.md) |
 | 0.43 | 1 | [RangeSlider](../leboncoin-spark-android/spark-rangeslider.md) |
 
@@ -204,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/color-picker/components/ColorTrigger.tsx`
-- Read on 2026-12-02
-- Fingerprint `672db29a6cbe`
+- Read on 2026-12-04
+- Fingerprint `45e2d3612847`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

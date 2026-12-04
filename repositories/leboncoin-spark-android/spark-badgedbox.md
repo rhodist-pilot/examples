@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 86.93
+version: 5.1.0
+score: 87.43
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.86
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 6
 failing:
   - component-description
@@ -36,14 +36,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/PermanentDrawerSheet.kt:PermanentDrawerSheet
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/popover/Tooltip.kt:TooltipBox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3170287c8ef6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 182550ef930c
 ---
 
 # BadgedBox
 
-[← all components](../../README.md) · 86.9 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 87.4 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -52,8 +52,8 @@ fingerprint: 3170287c8ef6
 ```mermaid
 radar-beta
   title BadgedBox
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["BadgedBox"]{1.000, 0.833, 0.688, 0.860, 0.333, 1.000, 1.000, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
+  curve c["BadgedBox"]{1.000, 0.833, 0.688, 0.860, 0.333, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,14 +68,14 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-4 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -94,7 +94,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -108,7 +107,7 @@ SparkBadgedBox
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [SparkBadgedBox](spark-sparkbadgedbox.md) | — | 83.6 |
+| [SparkBadgedBox](spark-sparkbadgedbox.md) | — | 81.4 |
 
 ## What is built on it
 
@@ -116,7 +115,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [BadgedBoxIntentPreview](spark-badgedboxintentpreview.md) | 71.0 |
+| [BadgedBoxIntentPreview](spark-badgedboxintentpreview.md) | 80.4 |
 
 ## How it compares
 
@@ -126,13 +125,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     BadgedBox: [0.93, 0.50] radius: 8, color: #1a7f37
-    PermanentNavigationDrawer +1 tied: [0.82, 0.48]
+    PermanentNavigationDrawer +1 tied: [0.82, 0.46]
     NavigationRail: [0.82, 0.51]
     PermanentDrawerSheet: [0.32, 0.49]
-    TooltipBox: [0.24, 0.44]
-    DismissibleNavigationDrawer: [0.18, 0.40]
-    EmphasizeDim1 +7 tied: [0.11, 0.16]
-    ModalNavigationDrawer: [0.08, 0.40]
+    TooltipBox: [0.25, 0.44]
+    DismissibleNavigationDrawer: [0.19, 0.42]
+    EmphasizeDim1 +7 tied: [0.11, 0.21]
+    ModalNavigationDrawer: [0.09, 0.42]
     SparkTenantTheme: [0.08, 0.10]
 ```
 
@@ -158,15 +157,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [Horizontal](spark-horizontal.md) |
 | 0.17 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
 | 0.17 | 1 | [Pressable](../adobe-react-spectrum/react-aria-interactions-pressable.md) |
-| 0.17 | 5 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](spark-sparkpermanentdrawersheet.md) |
 | 0.17 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
+| 0.17 | 5 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](spark-sparkpermanentdrawersheet.md) |
 | 0.18 | 1 | [ElevatedCard](spark-elevatedcard.md) |
 | 0.18 | 1 | [NavigationBar](spark-navigationbar.md) |
-| 0.18 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
 | 0.18 | 1 | [SnackbarHost](spark-snackbarhost.md) |
+| 0.18 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
 | 0.18 | 1 | [TabGroup](spark-tabgroup.md) |
 | 0.18 | 1 | [Card](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
-| 0.18 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
+| 0.19 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.19 | 1 | [CenterAlignedTopAppBar](spark-centeralignedtopappbar.md) |
 
 > [!NOTE]
@@ -176,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/badge/BadgedBox.kt`
-- Read on 2026-12-02
-- Fingerprint `3170287c8ef6`
+- Read on 2026-12-04
+- Fingerprint `182550ef930c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

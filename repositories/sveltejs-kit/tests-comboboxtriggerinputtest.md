@@ -42,9 +42,9 @@ similar:
   - sveltejs/kit#tests/src/tests/toggle/toggle-test.svelte:ToggleTest
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-safe-polygon-intermediate-target-test.svelte:TooltipSafePolygonIntermediateTargetTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6c0f00ffd848
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 734f3759bb2a
 ---
 
 # ComboboxTriggerInputTest
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -99,12 +99,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,10 +126,10 @@ main
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Combobox.Content | `bits-ui` | _not audited_ |
-| [Combobox.Item](../leboncoin-spark-web/spark-ui-components-combobox-item.md) | `bits-ui` | 76.5 |
-| [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md) | `bits-ui` | 72.3 |
+| [Combobox.Item](../leboncoin-spark-web/spark-ui-components-combobox-item.md) | `bits-ui` | 77.2 |
+| [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md) | `bits-ui` | 73.0 |
 | Combobox.Root | `bits-ui` | _not audited_ |
-| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `bits-ui` | 69.8 |
+| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `bits-ui` | 70.4 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -159,7 +153,7 @@ quadrantChart
     SwitchTest: [0.69, 0.48]
     ToggleTest: [0.46, 0.48]
     TooltipSafePolygonIntermediateTargetTest: [0.41, 0.38]
-    MeterTest +1 tied: [0.39, 0.47]
+    MeterTest +1 tied: [0.40, 0.47]
     DropdownMenuTooltipTriggerTest: [0.36, 0.38]
     CollapsibleTest: [0.09, 0.33]
     CollapsibleForceMountTest: [0.08, 0.33]
@@ -183,11 +177,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [CollapsibleTest](tests-collapsibletest.md) |
 | 0.15 | 1 | [CollapsibleForceMountTest](tests-collapsibleforcemounttest.md) |
 | 0.15 | 2 | [ToggleGroupMultiTest](tests-togglegroupmultitest.md), [ToggleGroupTest](tests-togglegrouptest.md) |
-| 0.15 | 1 | [LinkPreviewTest](tests-linkpreviewtest.md) |
+| 0.16 | 1 | [LinkPreviewTest](tests-linkpreviewtest.md) |
 | 0.16 | 1 | [FocusScopeScrollTest](tests-focusscopescrolltest.md) |
 | 0.16 | 1 | [TooltipForceMountTest](tests-tooltipforcemounttest.md) |
 | 0.16 | 1 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) |
-| 0.16 | 1 | [PopoverOverlayTest](tests-popoveroverlaytest.md) |
+| 0.17 | 1 | [PopoverOverlayTest](tests-popoveroverlaytest.md) |
 | 0.17 | 1 | [PopoverTest](tests-popovertest.md) |
 | 0.18 | 1 | [TooltipTest](tests-tooltiptest.md) |
 | 0.19 | 1 | [MenubarTest](tests-menubartest.md) |
@@ -218,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/combobox/combobox-trigger-input-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `6c0f00ffd848`
+- Read on 2026-12-04
+- Fingerprint `734f3759bb2a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/locale/index.tsx:LocaleProvider
   - ant-design/ant-design#components/menu/MenuItem.tsx:Menu.Item
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b8ce074561ff
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3bfc77408d4d
 ---
 
 # FormItemLabel
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -107,7 +107,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,7 +129,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ItemHolder](antd-itemholder.md) | 51.1 |
+| [ItemHolder](antd-itemholder.md) | 59.6 |
 
 ## How it compares
 
@@ -141,12 +140,12 @@ quadrantChart
     y-axis Low quality --> High quality
     FormItemLabel: [0.93, 0.50] radius: 8, color: #1a7f37
     FormItemInput: [0.82, 0.49]
-    SwitcherIconCom: [0.55, 0.10]
+    SwitcherIconCom: [0.54, 0.10]
     ForcePortalRoot: [0.43, 0.35]
     LocaleProvider: [0.38, 0.39]
     Menu.Item: [0.26, 0.49]
-    SizeContextProvider: [0.20, 0.62]
-    DirectionProvider +1 tied: [0.19, 0.38]
+    SizeContextProvider: [0.19, 0.62]
+    DirectionProvider +1 tied: [0.18, 0.38]
     NoCompactStyle: [0.08, 0.41]
 ```
 
@@ -166,12 +165,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [SizeContextProvider](antd-sizecontextprovider.md) |
 | 0.23 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
 | 0.23 | 1 | [NoCompactStyle](antd-nocompactstyle.md) |
-| 0.24 | 1 | [DisabledContextProvider](antd-disabledcontextprovider.md) |
+| 0.23 | 1 | [DisabledContextProvider](antd-disabledcontextprovider.md) |
 | 0.24 | 1 | [Menu.SubMenu](antd-menu-submenu.md) |
 | 0.24 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
 | 0.24 | 1 | [MotionContent](antd-motioncontent.md) |
-| 0.24 | 1 | [EllipsisTooltip](antd-ellipsistooltip.md) |
 | 0.24 | 2 | [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md), [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md) |
+| 0.24 | 1 | [EllipsisTooltip](antd-ellipsistooltip.md) |
 | 0.25 | 1 | [SparkButtonImage](../leboncoin-spark-ios/sparkcomponentbutton-sparkbuttonimage.md) |
 | 0.25 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
 | 0.25 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
@@ -179,16 +178,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [MotionWrapper](antd-motionwrapper.md) |
 | 0.25 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
 | 0.25 | 1 | [PurePanel](antd-components-popover-purepanel-purepanel.md) |
-| 0.25 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.25 | 1 | [NzTreeNodeBuiltinCheckbox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodebuiltincheckbox.md) |
+| 0.25 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.26 | 1 | [GradientColorBar](antd-gradientcolorbar.md) |
 | 0.26 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
 | 0.26 | 1 | [SparkTenantTheme](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
+| 0.26 | 1 | [SparkFeatureFlagProvider](../leboncoin-spark-android/spark-core-sparkfeatureflagprovider.md) |
 | 0.26 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
 | 0.26 | 1 | [FocusScope](../adobe-react-spectrum/react-aria-focus-focusscope.md) |
-| 0.26 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
-| 0.26 | 1 | [Indicator](antd-indicator.md) |
 | 0.26 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
+| 0.26 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
+| 0.26 | 1 | [Indicator](antd-indicator.md) |
 
 > [!NOTE]
 >
@@ -197,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/form/FormItemLabel.tsx`
-- Read on 2026-12-02
-- Fingerprint `b8ce074561ff`
+- Read on 2026-12-04
+- Fingerprint `3bfc77408d4d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

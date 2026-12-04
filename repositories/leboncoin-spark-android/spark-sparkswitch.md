@@ -5,23 +5,23 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 83.07
+version: 5.1.0
+score: 81.95
 dimensions:
   accessibility: 0.7895
   api-design: 0.9125
   code-quality: 0.942
   composition: 0.8
   dependencies: 1
-  documentation: 0.4375
+  documentation: 0.5
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.8923
   token-compliance: 1
   versioning: null
-findings: 10
+findings: 9
 failing:
   - component-description
   - composed-content
@@ -30,7 +30,6 @@ failing:
   - form-field-name
   - input-documentation
   - small-files
-  - usage-examples
   - usage-guidance
   - visual-regression-baseline
 similar:
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/Switch.kt:Switch
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/Switch.kt:SwitchLabelled
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c2ec312e04f5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c1f21923faeb
 ---
 
 # SparkSwitch
 
-[← all components](../../README.md) · 83.1 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 82.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +56,7 @@ fingerprint: c2ec312e04f5
 radar-beta
   title SparkSwitch
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SparkSwitch"]{0.789, 1.000, 0.912, 0.438, 0.892, 0.333, 0.942, 1.000, 1.000, 0.800, 1.000}
+  curve c["SparkSwitch"]{0.789, 1.000, 0.912, 0.500, 0.892, 0.000, 0.942, 1.000, 1.000, 0.800, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,11 +67,11 @@ radar-beta
 | Accessibility | 0.15 | 80% | 5 of 6 | 79%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 6 of 7 | 91% |
-| Documentation | 0.10 | 70% | 3 of 7 | 44%, below threshold |
+| Documentation | 0.10 | 70% | 4 of 7 | 50%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 94% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -94,7 +93,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
 | File size | Code Quality | 65% | The component is small enough to read in one sitting. | The component is 509 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-| Usage examples | Documentation | 67% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 2 of 3 found. |
 
 ## Could not be checked
 
@@ -102,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,9 +124,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SwitchLabelled](spark-switchlabelled.md) | 89.5 |
-| [Standalone](spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-standalone.md) | 90.8 |
-| [Switch](spark-switch.md) | 90.8 |
+| [SwitchLabelled](spark-switchlabelled.md) | 90.5 |
+| [Standalone](spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-standalone.md) | 91.5 |
+| [Switch](spark-switch.md) | 91.8 |
 
 ## How it compares
 
@@ -140,13 +137,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SparkSwitch: [0.93, 0.50] radius: 8, color: #1a7f37
     SwitchPair: [0.82, 0.10]
-    TextFieldIconToggleButton: [0.74, 0.38]
-    Standalone · spark +1 tied: [0.60, 0.68]
-    SwitchLabelled: [0.58, 0.65]
-    IconToggleButtonContrast +4 tied: [0.54, 0.68]
-    IconToggleButton: [0.25, 0.57]
-    FilledIconToggleButton +1 tied: [0.08, 0.57]
-    OutlinedIconToggleButton: [0.08, 0.59]
+    TextFieldIconToggleButton: [0.80, 0.62]
+    Standalone · spark +1 tied: [0.61, 0.72]
+    SwitchLabelled: [0.59, 0.70]
+    IconToggleButtonContrast +4 tied: [0.55, 0.71]
+    IconToggleButton: [0.25, 0.60]
+    FilledIconToggleButton +1 tied: [0.08, 0.60]
+    OutlinedIconToggleButton: [0.08, 0.62]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -158,11 +155,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.23 | 1 | [SwitchPair](spark-catalog-switchpair.md) |
-| 0.24 | 1 | [TextFieldIconToggleButton](spark-textfieldicontogglebutton.md) |
+| 0.23 | 1 | [TextFieldIconToggleButton](spark-textfieldicontogglebutton.md) |
 | 0.26 | 2 | [Standalone · spark](spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-standalone.md), [Switch](spark-switch.md) |
 | 0.26 | 1 | [SwitchLabelled](spark-switchlabelled.md) |
-| 0.26 | 5 | [IconToggleButtonContrast](spark-icontogglebuttoncontrast.md), [IconToggleButtonFilled](spark-icontogglebuttonfilled.md), [IconToggleButtonGhost](spark-icontogglebuttonghost.md), [IconToggleButtonOutlined](spark-icontogglebuttonoutlined.md), [IconToggleButtonTinted](spark-icontogglebuttontinted.md) |
-| 0.30 | 1 | [IconToggleButton](spark-icontogglebutton.md) |
+| 0.27 | 5 | [IconToggleButtonContrast](spark-icontogglebuttoncontrast.md), [IconToggleButtonFilled](spark-icontogglebuttonfilled.md), [IconToggleButtonGhost](spark-icontogglebuttonghost.md), [IconToggleButtonOutlined](spark-icontogglebuttonoutlined.md), [IconToggleButtonTinted](spark-icontogglebuttontinted.md) |
+| 0.31 | 1 | [IconToggleButton](spark-icontogglebutton.md) |
 | 0.33 | 2 | [FilledIconToggleButton](spark-filledicontogglebutton.md), [FilledTonalIconToggleButton](spark-filledtonalicontogglebutton.md) |
 | 0.33 | 1 | [OutlinedIconToggleButton](spark-outlinedicontogglebutton.md) |
 | 0.36 | 1 | [Card](spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-card.md) |
@@ -176,17 +173,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [RangeSlider](spark-rangeslider.md) |
 | 0.40 | 1 | [ColorClear](../ant-design-ant-design/antd-colorclear.md) |
 | 0.40 | 1 | [SwitchTrigger](../radix-ui-primitives/radix-ui-react-switch-switchtrigger.md) |
-| 0.40 | 2 | [ColorAlphaInput](../ant-design-ant-design/antd-coloralphainput.md), [ColorHexInput](../ant-design-ant-design/antd-colorhexinput.md) |
 | 0.40 | 1 | [SparkRadioButton · SparkComponentSelectionControls](../leboncoin-spark-ios/sparkcomponentselectioncontrols-sparkradiobutton.md) |
+| 0.40 | 2 | [ColorAlphaInput](../ant-design-ant-design/antd-coloralphainput.md), [ColorHexInput](../ant-design-ant-design/antd-colorhexinput.md) |
 | 0.40 | 1 | [SparkCheckbox · SparkComponentSelectionControls](../leboncoin-spark-ios/sparkcomponentselectioncontrols-sparkcheckbox.md) |
-| 0.40 | 1 | [Nudger](spark-nudger.md) |
 | 0.40 | 1 | [Tab](spark-tab.md) |
+| 0.40 | 1 | [Nudger](spark-nudger.md) |
 | 0.41 | 1 | [SparkRadioButton · spark](spark-sparkradiobutton.md) |
-| 0.41 | 1 | [SparkCheckbox · spark](spark-sparkcheckbox.md) |
-| 0.41 | 2 | [InputForm](spark-inputform.md), [NudgerForm](spark-nudgerform.md) |
 | 0.41 | 1 | [Toggle](../acme-design-system/fixture-feature-angular-host-toggle.md) |
-| 0.41 | 1 | [SparkToggle](../leboncoin-spark-ios/sparkcomponentselectioncontrols-sparktoggle.md) |
+| 0.41 | 2 | [InputForm](spark-inputform.md), [NudgerForm](spark-nudgerform.md) |
+| 0.41 | 1 | [SparkCheckbox · spark](spark-sparkcheckbox.md) |
 | 0.41 | 1 | [SparkButtonContrast](spark-sparkbuttoncontrast.md) |
+| 0.41 | 1 | [SparkToggle](../leboncoin-spark-ios/sparkcomponentselectioncontrols-sparktoggle.md) |
 
 > [!NOTE]
 >
@@ -195,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/toggles/Switch.kt`
-- Read on 2026-12-02
-- Fingerprint `c2ec312e04f5`
+- Read on 2026-12-04
+- Fingerprint `c1f21923faeb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

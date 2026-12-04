@@ -50,9 +50,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/switch/switch.ts:WaSwitch
   - shoelace-style/webawesome#packages/webawesome/src/components/checkbox/checkbox.ts:WaCheckbox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: aadefcb562f7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 659944e96d3c
 ---
 
 # WaOtpInput
@@ -82,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 76% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -114,12 +114,6 @@ radar-beta
 | Semantic elements | Accessibility | 50% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Complexity | Code Quality | 55% | No function in the component is too complex to follow. | The most complex function scores 19 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 5 elements, nested 2 deep: 1 interactive, 0 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -149,10 +143,10 @@ quadrantChart
     y-axis Low quality --> High quality
     WaOtpInput: [0.93, 0.50] radius: 8, color: #1a7f37
     WaTextarea: [0.82, 0.40]
-    WaTagInput: [0.63, 0.75]
+    WaTagInput: [0.64, 0.75]
     WaInput: [0.63, 0.76]
     WaSwitch: [0.61, 0.89]
-    WaCheckbox: [0.53, 0.55]
+    WaCheckbox: [0.54, 0.55]
     WaNumberInput: [0.33, 0.81]
     WaKnownDate: [0.23, 0.90]
     WaRadioGroup: [0.08, 0.58]
@@ -210,7 +204,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/otp-input/otp-input.ts`
-- Read on 2026-12-02
-- Fingerprint `aadefcb562f7`
+- Read on 2026-12-04
+- Fingerprint `659944e96d3c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

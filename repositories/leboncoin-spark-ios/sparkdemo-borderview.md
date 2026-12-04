@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 73.75
+score: 72.82
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.92
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 8
 failing:
   - component-description
@@ -38,14 +38,14 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Dims/DimsView.swift:DimsView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Elevation/ElevationView.swift:ElevationView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c3e5e171b1f2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8724f650ac45
 ---
 
 # BorderView
 
-[← all components](../../README.md) · 73.8 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 72.8 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -54,8 +54,8 @@ fingerprint: c3e5e171b1f2
 ```mermaid
 radar-beta
   title BorderView
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["BorderView"]{1.000, 0.500, 0.400, 0.920, 1.000, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["BorderView"]{1.000, 0.500, 0.400, 0.920, 1.000, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -63,21 +63,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 5 | 40%, below threshold |
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -91,13 +91,6 @@ radar-beta
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -114,7 +107,7 @@ List
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [BorderItemView](sparkdemo-borderitemview.md) | — | 65.1 |
+| [BorderItemView](sparkdemo-borderitemview.md) | — | 68.9 |
 
 ## How it compares
 
@@ -125,13 +118,13 @@ quadrantChart
     y-axis Low quality --> High quality
     BorderView: [0.93, 0.50] radius: 8, color: #1a7f37
     FeatureTogglesView: [0.82, 0.50]
-    TypographyView: [0.57, 0.47]
+    TypographyView: [0.57, 0.48]
     DropShadowView: [0.52, 0.50]
-    DimsView +2 tied: [0.44, 0.78]
-    SparkDotsIndicator: [0.40, 0.60]
+    DimsView +2 tied: [0.44, 0.79]
+    SparkDotsIndicator: [0.40, 0.67]
     FileUploadComponentsView: [0.30, 0.25]
-    ColorView: [0.11, 0.10]
-    Legend: [0.08, 0.11]
+    ColorView: [0.12, 0.10]
+    Legend: [0.08, 0.19]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -150,8 +143,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [FileUploadComponentsView](sparkdemo-fileuploadcomponentsview.md) |
 | 0.24 | 1 | [ColorView](sparkdemo-colorview.md) |
 | 0.24 | 1 | [Legend](../vendor-chart-kit/vendor-chart-kit-legend.md) |
-| 0.25 | 1 | [CommandFlatScrollTest](../sveltejs-kit/tests-commandflatscrolltest.md) |
 | 0.25 | 1 | [AdaptativeStackIllustrationView](sparkdemo-adaptativestackillustrationview.md) |
+| 0.25 | 1 | [CommandFlatScrollTest](../sveltejs-kit/tests-commandflatscrolltest.md) |
 | 0.25 | 1 | [SelectDemoTransition](../huntabyte-bits-ui/docs-selectdemotransition.md) |
 | 0.26 | 3 | [DateField](../huntabyte-bits-ui/docs-datefield.md), [TooltipDemoSingleton](../huntabyte-bits-ui/docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](../huntabyte-bits-ui/docs-tooltipdemosingletonforcemount.md) |
 | 0.26 | 4 | [SelectDemo](../huntabyte-bits-ui/docs-selectdemo.md), [SelectDemoAutoScrollDelay](../huntabyte-bits-ui/docs-selectdemoautoscrolldelay.md), [SelectDemoCustomValue](../huntabyte-bits-ui/docs-selectdemocustomvalue.md), [SelectDemoMultiple](../huntabyte-bits-ui/docs-selectdemomultiple.md) |
@@ -175,7 +168,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Demo/Sources/Core/Scene/Other/Theme/Border/BorderView.swift`
-- Read on 2026-12-02
-- Fingerprint `c3e5e171b1f2`
+- Read on 2026-12-04
+- Fingerprint `8724f650ac45`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

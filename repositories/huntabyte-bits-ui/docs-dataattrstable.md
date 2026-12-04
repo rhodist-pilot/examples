@@ -47,9 +47,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/context-menu-demo-nested.svelte:ContextMenuDemoNested
   - huntabyte/bits-ui#docs/src/lib/components/demos/combobox-demo.svelte:ComboboxDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c75a67dd0a63
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6eac29c7f908
 ---
 
 # DataAttrsTable
@@ -149,10 +149,10 @@ Table.Root                               when dataAttrs.length is true
 | Code | `#lib/components/markdown/code.svelte` | _not audited_ |
 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) | `./data-attrs-value-content-mobile.svelte` | 59.8 |
 | DataAttrValueContent | `./data-attrs-value-content.svelte` | _not audited_ |
-| [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) | `#lib/components/ui/table/index.js` | 73.2 |
-| [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) | `#lib/components/ui/table/index.js` | 73.0 |
+| [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) | `#lib/components/ui/table/index.js` | 73.9 |
+| [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) | `#lib/components/ui/table/index.js` | 73.8 |
 | Table.Head | `#lib/components/ui/table/index.js` | _not audited_ |
-| [Table.Header](../leboncoin-spark-web/spark-ui-components-table-header.md) | `#lib/components/ui/table/index.js` | 76.0 |
+| [Table.Header](../leboncoin-spark-web/spark-ui-components-table-header.md) | `#lib/components/ui/table/index.js` | 76.8 |
 | Table.Root | `#lib/components/ui/table/index.js` | _not audited_ |
 | Table.Row | `#lib/components/ui/table/index.js` | _not audited_ |
 
@@ -196,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [DropdownMenuDemoNested](docs-dropdownmenudemonested.md) |
 | 0.16 | 1 | [AccordionDemoTransitions](docs-accordiondemotransitions.md) |
 | 0.18 | 1 | [ContextMenuDemoNested](docs-contextmenudemonested.md) |
-| 0.19 | 2 | [ComboboxDemo](docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](docs-comboboxdemoautoscrolldelay.md) |
+| 0.18 | 2 | [ComboboxDemo](docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](docs-comboboxdemoautoscrolldelay.md) |
 | 0.19 | 1 | [AccordionDemo](docs-accordiondemo.md) |
 | 0.19 | 1 | [CommandRerenderTest](../sveltejs-kit/tests-commandrerendertest.md) |
 | 0.20 | 1 | [PropsTable](docs-propstable.md) |
@@ -213,16 +213,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [TooltipDemoSkipDelay](docs-tooltipdemoskipdelay.md) |
 | 0.22 | 1 | [ContextMenuNestedSubmenuTest](../sveltejs-kit/tests-contextmenunestedsubmenutest.md) |
 | 0.23 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
-| 0.23 | 1 | [ApiSection](docs-apisection.md) |
 | 0.23 | 1 | [AccordionSingleForceMountTest](../sveltejs-kit/tests-accordionsingleforcemounttest.md) |
+| 0.23 | 1 | [ApiSection](docs-apisection.md) |
 | 0.23 | 1 | [ContextMenuTooltipTest](../sveltejs-kit/tests-contextmenutooltiptest.md) |
 | 0.23 | 1 | [MenubarNestedTest](../sveltejs-kit/tests-menubarnestedtest.md) |
 | 0.23 | 1 | [SliderInAccordionTest](../sveltejs-kit/tests-sliderinaccordiontest.md) |
 | 0.23 | 1 | [ToolbarDemo](docs-toolbardemo.md) |
 | 0.23 | 1 | [SelectDemoTransition](docs-selectdemotransition.md) |
 | 0.23 | 1 | [DialogBodyPointerTest](../sveltejs-kit/tests-dialogbodypointertest.md) |
-| 0.23 | 1 | [DatePickerDemo](docs-datepickerdemo.md) |
 | 0.23 | 1 | [CalendarDemoPresets](docs-calendardemopresets.md) |
+| 0.23 | 1 | [DatePickerDemo](docs-datepickerdemo.md) |
 | 0.23 | 1 | [DropdownMenuShadowTest](../sveltejs-kit/tests-dropdownmenushadowtest.md) |
 | 0.23 | 1 | [DateRangePickerDemo](docs-daterangepickerdemo.md) |
 | 0.24 | 1 | [SelectViewportTest](../sveltejs-kit/tests-selectviewporttest.md) |
@@ -235,7 +235,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/api-ref/data-attrs/data-attrs-table.svelte`
-- Read on 2026-12-02
-- Fingerprint `c75a67dd0a63`
+- Read on 2026-12-04
+- Fingerprint `6eac29c7f908`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 76.97
+score: 77.6
 dimensions:
   accessibility: 0.88
   api-design: 0.8889
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.5385
   token-compliance: 1
   versioning: 1
-findings: 13
+findings: 12
 failing:
   - component-description
   - composed-content
@@ -32,7 +32,6 @@ failing:
   - interaction-tests
   - keyboard-operability
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -43,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/accordion/AccordionItemTrigger.tsx:Accordion.ItemTrigger
   - leboncoin/spark-web#packages/components/src/popover/PopoverContent.tsx:Popover.Content
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2227cb48d687
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8f2ab7322b25
 ---
 
 # Breadcrumb.CurrentPage
 
-[← all components](../../README.md) · 77.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +59,7 @@ fingerprint: 2227cb48d687
 radar-beta
   title Breadcrumb.CurrentPage
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Breadcrumb.CurrentPage"]{0.880, 1.000, 0.889, 0.563, 0.538, 0.167, 1.000, 0.792, 1.000, 0.333, 0.750, 1.000, 1.000}
+  curve c["Breadcrumb.CurrentPage"]{0.880, 1.000, 0.889, 0.563, 0.538, 0.167, 1.000, 0.882, 1.000, 0.333, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -94,17 +93,18 @@ radar-beta
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
 | Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Input defaults | API Design | 33% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 33% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -140,10 +140,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Breadcrumb.CurrentPage: [0.93, 0.50] radius: 8, color: #1a7f37
-    IconButton: [0.82, 0.31]
-    A: [0.71, 0.12]
+    IconButton: [0.82, 0.32]
+    A: [0.72, 0.12]
     MobileLink: [0.68, 0.10]
-    Accordion.ItemTrigger: [0.26, 0.57]
+    Accordion.ItemTrigger: [0.27, 0.57]
     Popover.Content: [0.18, 0.54]
     Combobox.Disclosure: [0.16, 0.51]
     Select.Items: [0.12, 0.47]
@@ -168,8 +168,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [Breadcrumb.Separator](spark-ui-components-breadcrumb-separator.md) |
 | 0.36 | 1 | [RadioIndicator](spark-ui-components-radioindicator.md) |
 | 0.36 | 1 | [Tabs.List](spark-ui-components-tabs-list.md) |
-| 0.36 | 1 | [InputGroup.ClearButton](spark-ui-components-inputgroup-clearbutton.md) |
 | 0.36 | 1 | [Accordion.ItemHeader](spark-ui-components-accordion-itemheader.md) |
+| 0.36 | 1 | [InputGroup.ClearButton](spark-ui-components-inputgroup-clearbutton.md) |
 | 0.36 | 1 | [Button](../huntabyte-bits-ui/bits-ui-button.md) |
 | 0.36 | 1 | [Breadcrumb.Link](spark-ui-components-breadcrumb-link.md) |
 | 0.36 | 1 | [Combobox.ClearButton](spark-ui-components-combobox-clearbutton.md) |
@@ -178,8 +178,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 13 | [Accordion.Item](spark-ui-components-accordion-item.md), [Accordion.ItemContent](spark-ui-components-accordion-itemcontent.md), [AlertDialog.Action](spark-ui-components-alertdialog-action.md), [AlertDialog.Cancel](spark-ui-components-alertdialog-cancel.md), [AlertDialog.Trigger](spark-ui-components-alertdialog-trigger.md), [Dialog.Close](spark-ui-components-dialog-close.md) and 7 more |
 | 0.36 | 2 | [Popover.Anchor](spark-ui-components-popover-anchor.md), [Popover.Trigger](spark-ui-components-popover-trigger.md) |
 | 0.37 | 2 | [Menu.CheckboxItem](spark-ui-components-menu-checkboxitem.md), [Menu.RadioItem](spark-ui-components-menu-radioitem.md) |
-| 0.37 | 1 | [Card](spark-documentation-helpers-card-index-card.md) |
 | 0.37 | 1 | [SegmentedGauge.Track](spark-ui-components-segmentedgauge-track.md) |
+| 0.37 | 1 | [Card](spark-documentation-helpers-card-index-card.md) |
 | 0.37 | 4 | [Pagination.FirstPageTrigger](spark-ui-components-pagination-firstpagetrigger.md), [Pagination.LastPageTrigger](spark-ui-components-pagination-lastpagetrigger.md), [Pagination.NextTrigger](spark-ui-components-pagination-nexttrigger.md), [Pagination.PrevTrigger](spark-ui-components-pagination-prevtrigger.md) |
 
 > [!NOTE]
@@ -189,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/breadcrumb/BreadcrumbCurrentPage.tsx`
-- Read on 2026-12-02
-- Fingerprint `2227cb48d687`
+- Read on 2026-12-04
+- Fingerprint `8f2ab7322b25`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menubar/components/menubar-menu.svelte:MenubarMenu
   - storybookjs/storybook#svelte/HOC.svelte:HOC
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7286d4e32028
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e1317a4898ac
 ---
 
 # Img
@@ -138,7 +138,7 @@ quadrantChart
     PopoverContent: [0.82, 0.39]
     PropsBindableBadge +1 tied: [0.76, 0.33]
     MenubarMenu: [0.45, 0.52]
-    HOC: [0.38, 0.38]
+    HOC: [0.39, 0.38]
     ScrollAreaScrollbarAuto +2 tied: [0.38, 0.63]
     ScrollAreaScrollbarX +1 tied: [0.28, 0.63]
     CheckboxInput +5 tied: [0.25, 0.61]
@@ -171,13 +171,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [PreviewSwitch](docs-previewswitch.md) |
 | 0.18 | 1 | [ScrollAreaScrollbarVisible](bits-ui-scrollareascrollbarvisible.md) |
 | 0.18 | 1 | [AvatarImage](../radix-ui-primitives/radix-ui-react-avatar-avatarimage.md) |
+| 0.18 | 1 | [SparkUIIcon](../leboncoin-spark-ios/spark-sparkuiicon.md) |
 | 0.18 | 3 | [AccordionDemoMultiple](docs-accordiondemomultiple.md), [AccordionDemoSingle](docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
 | 0.18 | 1 | [ButtonDemo](docs-buttondemo.md) |
 | 0.18 | 1 | [SelectHiddenInput](bits-ui-selecthiddeninput.md) |
-| 0.18 | 1 | [SparkUIIcon](../leboncoin-spark-ios/spark-sparkuiicon.md) |
-| 0.18 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
-| 0.18 | 1 | [ScrollArea](docs-scrollarea.md) |
-| 0.18 | 1 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md) |
+| 0.18 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
 
 > [!NOTE]
 >
@@ -186,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/markdown/img.svelte`
-- Read on 2026-12-02
-- Fingerprint `7286d4e32028`
+- Read on 2026-12-04
+- Fingerprint `e1317a4898ac`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 88.31
+version: 5.1.0
+score: 88.68
 dimensions:
   accessibility: 0.7895
   api-design: 0.9286
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.8923
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 7
 failing:
   - few-runtime-dependencies
@@ -37,14 +37,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/CheckBox.kt:Standalone
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/CheckBox.kt:Card
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 252204883d40
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3bdfc55f7236
 ---
 
 # CheckboxLabelled
 
-[← all components](../../README.md) · 88.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 88.7 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -53,8 +53,8 @@ fingerprint: 252204883d40
 ```mermaid
 radar-beta
   title CheckboxLabelled
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["CheckboxLabelled"]{0.789, 1.000, 0.929, 0.875, 0.892, 0.333, 0.985, 1.000, 1.000, 0.800, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["CheckboxLabelled"]{0.789, 1.000, 0.929, 0.875, 0.892, 0.333, 0.985, 1.000, 1.000, 0.800, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,14 +69,14 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -96,7 +96,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -116,7 +115,7 @@ SparkToggleLabelledContainer  clickable  ·  disabled="(dynamic)"  ·  role="Che
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [SparkToggleLabelledContainer](spark-sparktogglelabelledcontainer.md) | — | 80.0 |
+| [SparkToggleLabelledContainer](spark-sparktogglelabelledcontainer.md) | — | 82.5 |
 
 ## What is built on it
 
@@ -124,9 +123,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [LabeledCheckboxGroupVerticalExample](spark-catalog-labeledcheckboxgroupverticalexample.md) | 64.1 |
-| [CheckboxStates](spark-checkboxstates.md) | 70.4 |
-| [ConfigedCheckbox](spark-catalog-configedcheckbox.md) | 70.5 |
+| [LabeledCheckboxGroupVerticalExample](spark-catalog-labeledcheckboxgroupverticalexample.md) | 62.3 |
+| [ConfigedCheckbox](spark-catalog-configedcheckbox.md) | 68.7 |
+| [CheckboxStates](spark-checkboxstates.md) | 76.5 |
 
 ## How it compares
 
@@ -136,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CheckboxLabelled: [0.93, 0.50] radius: 8, color: #1a7f37
-    IconButton: [0.82, 0.35]
-    SparkCheckbox: [0.77, 0.10]
-    Checkbox +1 tied: [0.73, 0.80]
-    Card · spark: [0.62, 0.77]
-    RadioButtonLabelled: [0.42, 0.23]
-    ButtonFilled: [0.30, 0.87]
-    SparkButtonContrast: [0.16, 0.82]
-    ButtonContrast +1 tied: [0.08, 0.73]
+    IconButton: [0.82, 0.40]
+    SparkCheckbox: [0.80, 0.10]
+    Checkbox +1 tied: [0.74, 0.70]
+    Card · spark: [0.63, 0.67]
+    RadioButtonLabelled: [0.41, 0.32]
+    ButtonFilled: [0.30, 0.75]
+    SparkButtonContrast: [0.16, 0.60]
+    ButtonContrast +1 tied: [0.08, 0.66]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -193,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/toggles/CheckBox.kt`
-- Read on 2026-12-02
-- Fingerprint `252204883d40`
+- Read on 2026-12-04
+- Fingerprint `3bdfc55f7236`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 57.02
+score: 59.48
 dimensions:
   accessibility: null
   api-design: 0.8095
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 16
+  versioning: 1
+findings: 15
 failing:
   - changelog
   - component-description
@@ -32,7 +32,6 @@ failing:
   - input-defaults
   - input-documentation
   - loading-state-handling
-  - semver-compliance
   - simple-functions
   - small-files
   - test-existence
@@ -46,14 +45,14 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/list/list-item-cell.ts:NzListItemExtra
   - tusen-ai/naive-ui#src/data-table/src/HeaderButton/FilterButton.tsx:FilterButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 43abf1a42761
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 605d9d340864
 ---
 
 # Body
 
-[← all components](../../README.md) · 57.0 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 59.5 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -63,7 +62,7 @@ fingerprint: 43abf1a42761
 radar-beta
   title Body
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Body"]{1.000, 0.809, 0.143, 0.000, 0.500, 0.567, 1.000, 0.375, 0.750, 0.333, 1.000}
+  curve c["Body"]{1.000, 0.809, 0.143, 0.000, 0.500, 0.567, 1.000, 0.375, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,11 +77,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 38%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -101,7 +100,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: onResize, showHeader, flexHeight, bodyStyle. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 104 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 1133 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -133,9 +131,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -161,13 +157,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Body: [0.93, 0.50] radius: 8, color: #1a7f37
-    RootCmp: [0.82, 0.72]
-    AnchorAdapter: [0.31, 0.85]
-    ListyWithForwardRef: [0.16, 0.76]
-    NzListItemExtra: [0.14, 0.90]
-    FilterButton: [0.14, 0.65]
-    DropdownOption: [0.12, 0.59]
-    TsConfigProvider: [0.11, 0.69]
+    RootCmp: [0.82, 0.67]
+    AnchorAdapter: [0.31, 0.90]
+    ListyWithForwardRef: [0.15, 0.71]
+    NzListItemExtra: [0.14, 0.88]
+    FilterButton: [0.13, 0.67]
+    DropdownOption: [0.12, 0.60]
+    TsConfigProvider: [0.11, 0.71]
     NDialogEnvironment: [0.08, 0.48]
 ```
 
@@ -184,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.19 | 1 | [NzListItemExtra](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemextra.md) |
 | 0.19 | 1 | [FilterButton](naive-ui-filterbutton.md) |
-| 0.20 | 1 | [DropdownOption](naive-ui-dropdownoption.md) |
+| 0.19 | 1 | [DropdownOption](naive-ui-dropdownoption.md) |
 | 0.20 | 1 | [TsConfigProvider](naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.20 | 1 | [NDialogEnvironment](naive-ui-ndialogenvironment.md) |
 | 0.20 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
@@ -195,20 +191,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 4 | [FormItemCol](naive-ui-formitemcol.md), [FormItemGridItem](naive-ui-formitemgriditem.md), [FormItemRow](naive-ui-formitemrow.md), [Tooltip](naive-ui-tooltip.md) |
 | 0.20 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.20 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
+| 0.20 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.20 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
 | 0.20 | 1 | [NzGraphDefs](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphdefs.md) |
-| 0.20 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.20 | 1 | [DropdownGroup](naive-ui-dropdowngroup.md) |
 | 0.20 | 1 | [FormMessage](../radix-ui-primitives/radix-ui-react-form-formmessage.md) |
 | 0.20 | 1 | [ScrollAreaViewport](../mui-base-ui/base-ui-react-scrollareaviewport.md) |
-| 0.21 | 1 | [CatchAllPage](../tailwindlabs-headlessui/playground-react-catchallpage.md) |
 | 0.21 | 1 | [SelectionMenu](naive-ui-selectionmenu.md) |
+| 0.21 | 1 | [CatchAllPage](../tailwindlabs-headlessui/playground-react-catchallpage.md) |
 | 0.21 | 2 | [App · next](../vercel-next-js/next-app.md), [App · next](../vercel-next-js/next-app.md) |
 | 0.21 | 1 | [NotificationEnvironment](naive-ui-notificationenvironment.md) |
 | 0.21 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.21 | 1 | [NumberFieldScrubArea](../mui-base-ui/base-ui-react-numberfieldscrubarea.md) |
-| 0.21 | 1 | [CollapseItemContent](naive-ui-collapseitemcontent.md) |
 | 0.21 | 1 | [ToastRoot](../mui-base-ui/base-ui-react-toastroot.md) |
+| 0.21 | 1 | [CollapseItemContent](naive-ui-collapseitemcontent.md) |
 | 0.21 | 1 | [CollapseTransition](naive-ui-collapsetransition.md) |
 
 > [!NOTE]
@@ -218,7 +214,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/data-table/src/TableParts/Body.tsx`
-- Read on 2026-12-02
-- Fingerprint `43abf1a42761`
+- Read on 2026-12-04
+- Fingerprint `605d9d340864`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

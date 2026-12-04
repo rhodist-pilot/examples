@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 76.46
+score: 75.58
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.54
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 9
 failing:
   - accessibility-tests
@@ -39,14 +39,14 @@ similar:
   - sveltejs/svelte#src/legacy/legacy-client.js:LegacyClient
   - sveltejs/svelte#src/legacy/legacy-server.js:LegacyServer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bed5ae4e6638
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 480c7e39c05b
 ---
 
 # FileUploadPreviewImageViewer
 
-[← all components](../../README.md) · 76.5 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 75.6 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -55,8 +55,8 @@ fingerprint: bed5ae4e6638
 ```mermaid
 radar-beta
   title FileUploadPreviewImageViewer
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["FileUploadPreviewImageViewer"]{1.000, 0.750, 0.286, 0.540, 1.000, 1.000, 1.000, 0.500, 0.375, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["FileUploadPreviewImageViewer"]{1.000, 0.750, 0.286, 0.540, 1.000, 1.000, 1.000, 0.500, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -64,23 +64,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 50% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -95,13 +93,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -125,7 +116,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [FileUploadPreviewFileViewer](sparkcomponentfileupload-fileuploadpreviewfileviewer.md) | 67.3 |
+| [FileUploadPreviewFileViewer](sparkcomponentfileupload-fileuploadpreviewfileviewer.md) | 66.2 |
 
 ## How it compares
 
@@ -135,13 +126,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FileUploadPreviewImageViewer: [0.93, 0.50] radius: 8, color: #1a7f37
-    ChangeSelectedNavControllerOnPageChange: [0.82, 0.24]
-    TrackScrollJank: [0.71, 0.20]
-    MonitorPagerChanges: [0.49, 0.19]
-    LegacyClient +4 tied: [0.37, 0.10]
-    FileUploadPreviewPDFViewer +2 tied: [0.22, 0.44]
-    StepperAnimateScenario +1 tied: [0.14, 0.15]
-    AccordionDemoMultiple +2 tied: [0.11, 0.36]
+    ChangeSelectedNavControllerOnPageChange: [0.82, 0.21]
+    TrackScrollJank: [0.68, 0.17]
+    MonitorPagerChanges: [0.45, 0.16]
+    LegacyClient +4 tied: [0.35, 0.10]
+    FileUploadPreviewPDFViewer +2 tied: [0.20, 0.43]
+    StepperAnimateScenario +1 tied: [0.13, 0.12]
+    AccordionDemoMultiple +2 tied: [0.11, 0.37]
     ButtonDemo: [0.08, 0.21]
 ```
 
@@ -173,9 +164,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [AspectRatioDemo](../huntabyte-bits-ui/docs-aspectratiodemo.md) |
 | 0.16 | 1 | [DefaultRenderEmpty](../ant-design-ant-design/antd-defaultrenderempty.md) |
 | 0.16 | 1 | [HomeToolbar](../huntabyte-bits-ui/docs-hometoolbar.md) |
-| 0.16 | 1 | [SwitchCardPreviewContent](../leboncoin-spark-android/spark-switchcardpreviewcontent.md) |
-| 0.17 | 1 | [IconExampleScreen](../leboncoin-spark-android/spark-catalog-iconexamplescreen.md) |
-| 0.17 | 1 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md) |
+| 0.16 | 1 | [IconExampleScreen](../leboncoin-spark-android/spark-catalog-iconexamplescreen.md) |
+| 0.16 | 1 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md) |
+| 0.17 | 1 | [SwitchCardPreviewContent](../leboncoin-spark-android/spark-switchcardpreviewcontent.md) |
 | 0.17 | 5 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md) |
 
 > [!NOTE]
@@ -185,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/Viewer/FileUploadPreviewImageViewer.swift`
-- Read on 2026-12-02
-- Fingerprint `bed5ae4e6638`
+- Read on 2026-12-04
+- Fingerprint `480c7e39c05b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

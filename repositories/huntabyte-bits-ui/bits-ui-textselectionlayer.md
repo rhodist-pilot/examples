@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/focus-scope/focus-scope.svelte:FocusScope
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/presence-layer/presence-layer.svelte:PresenceLayer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9f9fa1055f37
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c5fb3db8ed7f
 ---
 
 # TextSelectionLayer
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 43%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -103,12 +103,6 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 43% | Every optional input can be left out without breaking the component. | Add defensive access for the 4 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -161,8 +155,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [ScrollAreaThumb](bits-ui-scrollareathumb.md) |
 | 0.18 | 1 | [NavigationMenuContentImpl](bits-ui-navigationmenucontentimpl.md) |
 | 0.18 | 1 | [ContextMenu](bits-ui-contextmenu.md) |
-| 0.18 | 2 | [AlertDialog](bits-ui-alertdialog.md), [Dialog](bits-ui-dialog.md) |
 | 0.18 | 3 | [DatePickerContent](bits-ui-datepickercontent.md), [DatePickerContentStatic](bits-ui-datepickercontentstatic.md), [FloatingLayerArrow](bits-ui-floatinglayerarrow.md) |
+| 0.18 | 2 | [AlertDialog](bits-ui-alertdialog.md), [Dialog](bits-ui-dialog.md) |
 | 0.18 | 1 | [Menu](bits-ui-menu.md) |
 | 0.18 | 1 | [ScrollAreaCorner](bits-ui-scrollareacorner.md) |
 | 0.18 | 2 | [MenuSub](bits-ui-menusub.md), [Popover](bits-ui-popover.md) |
@@ -187,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/utilities/text-selection-layer/text-selection-layer.svelte`
-- Read on 2026-12-02
-- Fingerprint `9f9fa1055f37`
+- Read on 2026-12-04
+- Fingerprint `c5fb3db8ed7f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

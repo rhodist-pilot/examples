@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/image/image-group.component.ts:NzImageGroup
   - NG-ZORRO/ng-zorro-antd#components/list/list-item-cell.ts:NzListItemAction
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 599fa4cb9389
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a5cb7fbef976
 ---
 
 # NzDescriptionsItem
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -98,12 +98,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Typed inputs | API Design | 50% | Every input declares its type. | Add types to every public input. Untyped: nzSpan. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 1 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -125,7 +119,7 @@ quadrantChart
     y-axis Low quality --> High quality
     NzDescriptionsItem: [0.93, 0.50] radius: 8, color: #1a7f37
     NzOptionGroup: [0.82, 0.58]
-    NzSplitterPanel: [0.58, 0.41]
+    NzSplitterPanel: [0.59, 0.41]
     NzCardTab: [0.37, 0.53]
     NzImageGroup: [0.26, 0.57]
     NzListItemAction: [0.10, 0.39]
@@ -143,7 +137,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.03 | 1 | [NzOptionGroup](ng-zorro-antd-nzoptiongroup.md) |
-| 0.08 | 1 | [NzSplitterPanel](ng-zorro-antd-nzsplitterpanel.md) |
+| 0.07 | 1 | [NzSplitterPanel](ng-zorro-antd-nzsplitterpanel.md) |
 | 0.12 | 1 | [NzCardTab](ng-zorro-antd-nzcardtab.md) |
 | 0.14 | 1 | [NzImageGroup](ng-zorro-antd-nzimagegroup.md) |
 | 0.17 | 1 | [NzListItemAction](ng-zorro-antd-nzlistitemaction.md) |
@@ -160,8 +154,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [Portal](../huntabyte-bits-ui/bits-ui-portal.md) |
 | 0.18 | 2 | [NzTabAddButton](ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](ng-zorro-antd-nztabclosebutton.md) |
 | 0.18 | 11 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 5 more |
-| 0.18 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
 | 0.18 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
+| 0.18 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
 | 0.18 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
 
 > [!NOTE]
@@ -171,7 +165,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/descriptions/descriptions-item.component.ts`
-- Read on 2026-12-02
-- Fingerprint `599fa4cb9389`
+- Read on 2026-12-04
+- Fingerprint `a5cb7fbef976`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

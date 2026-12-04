@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/p.svelte:P
   - huntabyte/bits-ui#docs/src/lib/components/page-header/page-header-description.svelte:PageHeaderDescription
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f617e88433c5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6853dfc0f6cd
 ---
 
 # Callout
@@ -142,14 +142,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Callout: [0.93, 0.50] radius: 8, color: #1a7f37
-    Badge +5 tied: [0.82, 0.57]
-    ScrollArea: [0.75, 0.78]
-    VisuallyHidden: [0.57, 0.71]
-    Portal: [0.37, 0.55]
-    IconContext: [0.33, 0.82]
-    AccordionDemoCustomItem: [0.15, 0.13]
-    GradientText: [0.13, 0.90]
-    MeterDemoCustom +1 tied: [0.08, 0.68]
+    Badge +5 tied: [0.82, 0.54]
+    ScrollArea: [0.75, 0.66]
+    VisuallyHidden: [0.57, 0.62]
+    Portal: [0.37, 0.53]
+    IconContext: [0.33, 0.68]
+    AccordionDemoCustomItem: [0.15, 0.29]
+    GradientText: [0.12, 0.90]
+    MeterDemoCustom +1 tied: [0.08, 0.60]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -175,14 +175,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [NzCardTab](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcardtab.md) |
 | 0.21 | 2 | [PropsBindableBadge](docs-propsbindablebadge.md), [PropsRequiredBadge](docs-propsrequiredbadge.md) |
 | 0.21 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
-| 0.21 | 6 | [AvatarFallback](bits-ui-avatarfallback.md), [CheckboxGroupLabel](bits-ui-checkboxgrouplabel.md), [DateRangeFieldLabel](bits-ui-daterangefieldlabel.md), [SliderRange](bits-ui-sliderrange.md), [SwitchThumb](bits-ui-switchthumb.md), [TimeRangeFieldLabel](bits-ui-timerangefieldlabel.md) |
 | 0.21 | 1 | [AccordionTestIsolated](../sveltejs-kit/tests-accordiontestisolated.md) |
+| 0.21 | 6 | [AvatarFallback](bits-ui-avatarfallback.md), [CheckboxGroupLabel](bits-ui-checkboxgrouplabel.md), [DateRangeFieldLabel](bits-ui-daterangefieldlabel.md), [SliderRange](bits-ui-sliderrange.md), [SwitchThumb](bits-ui-switchthumb.md), [TimeRangeFieldLabel](bits-ui-timerangefieldlabel.md) |
 | 0.21 | 1 | [PopoverContent](docs-popovercontent.md) |
 | 0.21 | 4 | [DateFieldSegment](bits-ui-datefieldsegment.md), [Label](bits-ui-label.md), [SliderTick](bits-ui-slidertick.md), [TimeFieldSegment](bits-ui-timefieldsegment.md) |
 | 0.21 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](docs-popoverdemotransition.md) |
 | 0.21 | 1 | [ScrollAreaDemo](docs-scrollareademo.md) |
 | 0.21 | 2 | [SliderThumbLabel](bits-ui-sliderthumblabel.md), [SliderTickLabel](bits-ui-sliderticklabel.md) |
-| 0.21 | 1 | [SliderThumb](bits-ui-sliderthumb.md) |
+| 0.21 | 1 | [DropdownMenuDemoTransition](docs-dropdownmenudemotransition.md) |
 
 > [!NOTE]
 >
@@ -191,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/callout.svelte`
-- Read on 2026-12-02
-- Fingerprint `f617e88433c5`
+- Read on 2026-12-04
+- Fingerprint `6853dfc0f6cd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

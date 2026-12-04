@@ -49,9 +49,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/select/option-container.component.ts:NzOptionContainer
   - NG-ZORRO/ng-zorro-antd#components/table/src/addon/selection.component.ts:NzTableSelection
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 92d9882ecd2d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 490f94d99389
 ---
 
 # NzPaginationOptions
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -101,7 +101,7 @@ radar-beta
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzSize, disabled, showSizeChanger, showQuickJumper, locale, total, pageIndex, pageSize, pageSizeOptions, onPageIndexChange, onPageSizeChange. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -120,12 +120,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 240151 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 36065 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -158,12 +152,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzPaginationOptions: [0.93, 0.50] radius: 8, color: #1a7f37
     NzPaginationDefault: [0.82, 0.43]
-    NzPaginationSimple: [0.37, 0.68]
+    NzPaginationSimple: [0.36, 0.68]
     NzCronExpressionPreview: [0.23, 0.42]
     NzOptionContainer: [0.12, 0.40]
     NzTableSelection: [0.11, 0.50]
     FixedWidgets: [0.11, 0.74]
-    NgAntdColorPreset: [0.09, 0.49]
+    NgAntdColorPreset: [0.08, 0.49]
     NzThSelection: [0.08, 0.10]
 ```
 
@@ -211,9 +205,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.47 | 1 | [Searchbar](ng-zorro-antd-searchbar.md) |
 | 0.47 | 1 | [NzResizeHandles](ng-zorro-antd-nzresizehandles.md) |
 | 0.47 | 1 | [Transfer.Operation](../ant-design-ant-design/antd-transfer-operation.md) |
-| 0.48 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
+| 0.47 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.48 | 1 | [NzSelectArrow](ng-zorro-antd-nzselectarrow.md) |
-| 0.48 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
+| 0.48 | 1 | [NzInputOtp](ng-zorro-antd-nzinputotp.md) |
 
 > [!NOTE]
 >
@@ -222,7 +216,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/pagination/pagination-options.component.ts`
-- Read on 2026-12-02
-- Fingerprint `92d9882ecd2d`
+- Read on 2026-12-04
+- Fingerprint `490f94d99389`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

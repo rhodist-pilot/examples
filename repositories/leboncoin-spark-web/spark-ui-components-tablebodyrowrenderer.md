@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 49.88
+score: 50.51
 dimensions:
   accessibility: 0.5
   api-design: 0.25
   code-quality: 1
   composition: 0.375
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.1429
   i18n: 0.8
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 19
+findings: 18
 failing:
   - component-description
   - composed-content
@@ -32,7 +32,6 @@ failing:
   - few-runtime-dependencies
   - input-documentation
   - labels-from-page
-  - peer-dependency-correctness
   - pluralization
   - required-input-defaults
   - small-dependency-tree
@@ -49,14 +48,14 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/primitive-merge/page.tsx:Page
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxSelectedItems.tsx:Combobox.SelectedItems
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cfdd92899678
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 15c50e98663e
 ---
 
 # TableBodyRowRenderer
 
-[← all components](../../README.md) · 49.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 50.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -66,7 +65,7 @@ fingerprint: cfdd92899678
 radar-beta
   title TableBodyRowRenderer
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["TableBodyRowRenderer"]{0.500, 1.000, 0.250, 0.143, 0.000, 0.167, 1.000, 0.792, 0.800, 0.000, 0.375, 1.000, 1.000}
+  curve c["TableBodyRowRenderer"]{0.500, 1.000, 0.250, 0.143, 0.000, 0.167, 1.000, 0.882, 0.800, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -81,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,7 +99,7 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: item, state, resizeState. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'item', 'state', 'resizeState', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -108,7 +107,6 @@ radar-beta
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: item, state, resizeState. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
@@ -120,12 +118,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 234423 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 31689 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -144,7 +137,7 @@ tr                        text from i18n
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TableBodyCellRenderer](spark-ui-components-tablebodycellrenderer.md) | `./TableBodyCellRenderer` | 54.9 |
+| [TableBodyCellRenderer](spark-ui-components-tablebodycellrenderer.md) | `./TableBodyCellRenderer` | 55.7 |
 
 ## What is built on it
 
@@ -152,7 +145,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TableRoot](spark-ui-components-tableroot.md) | 61.5 |
+| [TableRoot](spark-ui-components-tableroot.md) | 62.1 |
 
 ## How it compares
 
@@ -162,14 +155,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TableBodyRowRenderer: [0.93, 0.50] radius: 8, color: #1a7f37
-    TableHeaderRowRenderer: [0.82, 0.55]
+    TableHeaderRowRenderer: [0.82, 0.56]
     PickerButton: [0.29, 0.90]
-    PanelPresets: [0.29, 0.67]
-    Page · repo/ssr-testing: [0.17, 0.58]
-    Combobox.SelectedItems: [0.12, 0.87]
-    IconButtonBellShakeScenario: [0.11, 0.77]
-    DateField +2 tied: [0.09, 0.60]
-    Projects: [0.08, 0.60]
+    PanelPresets: [0.29, 0.66]
+    Page · repo/ssr-testing: [0.17, 0.57]
+    Combobox.SelectedItems: [0.12, 0.88]
+    IconButtonBellShakeScenario: [0.11, 0.72]
+    DateField +2 tied: [0.09, 0.59]
+    Projects: [0.08, 0.59]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -189,8 +182,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 3 | [DateField](../huntabyte-bits-ui/docs-datefield.md), [TooltipDemoSingleton](../huntabyte-bits-ui/docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](../huntabyte-bits-ui/docs-tooltipdemosingletonforcemount.md) |
 | 0.31 | 1 | [Projects](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-projects-projects.md) |
 | 0.31 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
-| 0.31 | 7 | [CalendarDemo](../huntabyte-bits-ui/docs-calendardemo.md), [CalendarDemoMax](../huntabyte-bits-ui/docs-calendardemomax.md), [CalendarDemoSelects](../huntabyte-bits-ui/docs-calendardemoselects.md), [PaginationDemo](../huntabyte-bits-ui/docs-paginationdemo.md), [PinInputDemo](../huntabyte-bits-ui/docs-pininputdemo.md), [RatingGroupDemo](../huntabyte-bits-ui/docs-ratinggroupdemo.md) and 1 more |
 | 0.31 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
+| 0.31 | 7 | [CalendarDemo](../huntabyte-bits-ui/docs-calendardemo.md), [CalendarDemoMax](../huntabyte-bits-ui/docs-calendardemomax.md), [CalendarDemoSelects](../huntabyte-bits-ui/docs-calendardemoselects.md), [PaginationDemo](../huntabyte-bits-ui/docs-paginationdemo.md), [PinInputDemo](../huntabyte-bits-ui/docs-pininputdemo.md), [RatingGroupDemo](../huntabyte-bits-ui/docs-ratinggroupdemo.md) and 1 more |
 | 0.31 | 1 | [SelectDemoTransition](../huntabyte-bits-ui/docs-selectdemotransition.md) |
 | 0.31 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
 | 0.31 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
@@ -214,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/table/internal/TableBodyRowRenderer.tsx`
-- Read on 2026-12-02
-- Fingerprint `cfdd92899678`
+- Read on 2026-12-04
+- Fingerprint `15c50e98663e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

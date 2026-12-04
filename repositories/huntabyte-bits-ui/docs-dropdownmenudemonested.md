@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/css-vars/css-vars-table.svelte:CssVarsTable
   - huntabyte/bits-ui#docs/src/lib/components/demos/menubar-demo.svelte:MenubarDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f02905f53eaa
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 86ebc2b93dc5
 ---
 
 # DropdownMenuDemoNested
@@ -244,8 +244,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [CommandRerenderTest](../sveltejs-kit/tests-commandrerendertest.md) |
 | 0.20 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
 | 0.20 | 1 | [AccordionNestedTest](../sveltejs-kit/tests-accordionnestedtest.md) |
-| 0.21 | 1 | [CommandGridDemo](docs-commandgriddemo.md) |
 | 0.21 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
+| 0.21 | 1 | [CommandGridDemo](docs-commandgriddemo.md) |
 | 0.21 | 1 | [TooltipDemoSkipDelay](docs-tooltipdemoskipdelay.md) |
 | 0.21 | 4 | [SelectDemo](docs-selectdemo.md), [SelectDemoAutoScrollDelay](docs-selectdemoautoscrolldelay.md), [SelectDemoCustomValue](docs-selectdemocustomvalue.md), [SelectDemoMultiple](docs-selectdemomultiple.md) |
 | 0.21 | 1 | [TooltipDemoDelayDuration](docs-tooltipdemodelayduration.md) |
@@ -260,12 +260,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [MenubarNestedTest](../sveltejs-kit/tests-menubarnestedtest.md) |
 | 0.23 | 1 | [SliderInAccordionTest](../sveltejs-kit/tests-sliderinaccordiontest.md) |
 | 0.23 | 1 | [DateRangePickerDemo](docs-daterangepickerdemo.md) |
-| 0.23 | 1 | [AccordionDemoHorizontalCards](docs-accordiondemohorizontalcards.md) |
 | 0.23 | 1 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) |
+| 0.23 | 1 | [AccordionDemoHorizontalCards](docs-accordiondemohorizontalcards.md) |
 | 0.23 | 1 | [DropdownMenuShadowTest](../sveltejs-kit/tests-dropdownmenushadowtest.md) |
 | 0.23 | 1 | [CommandDemoDialog](docs-commanddemodialog.md) |
-| 0.23 | 1 | [CommandDemo](docs-commanddemo.md) |
 | 0.23 | 1 | [MobileNav](docs-mobilenav.md) |
+| 0.23 | 1 | [CommandDemo](docs-commanddemo.md) |
 | 0.23 | 1 | [AccordionSingleForceMountTest](../sveltejs-kit/tests-accordionsingleforcemounttest.md) |
 
 > [!NOTE]
@@ -275,7 +275,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/dropdown-menu-demo-nested.svelte`
-- Read on 2026-12-02
-- Fingerprint `f02905f53eaa`
+- Read on 2026-12-04
+- Fingerprint `86ebc2b93dc5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

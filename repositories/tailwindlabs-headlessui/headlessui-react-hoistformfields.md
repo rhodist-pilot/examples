@@ -41,9 +41,9 @@ similar:
   - react-component/color-picker#es/components/Transform.js:Transform
   - vercel/next.js#dist/esm/client/components/error-boundary.js:ErrorBoundaryHandler
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 058f9372106a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7f9ce7510e79
 ---
 
 # HoistFormFields
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -107,12 +107,6 @@ radar-beta
 | `packages/@headlessui-react/src/internal/form-fields.tsx:51` | `react/exhaustive-deps` | error | React Hook useEffect has a missing dependency: 'd' |
 | `packages/@headlessui-react/src/internal/form-fields.tsx:57` | `react/jsx-key` | error | Missing "key" prop for element in iterator. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -144,12 +138,12 @@ quadrantChart
     HoistFormFields: [0.93, 0.50] radius: 8, color: #1a7f37
     Providers: [0.82, 0.41]
     AnimatedButtons +1 tied: [0.34, 0.72]
-    Transform: [0.32, 0.56]
-    ErrorBoundaryHandler · next +1 tied: [0.31, 0.41]
+    Transform: [0.31, 0.55]
+    ErrorBoundaryHandler · next +1 tied: [0.30, 0.42]
     CommandWrapper: [0.30, 0.67]
     FileUpload.Context +1 tied: [0.26, 0.90]
-    Frozen: [0.19, 0.57]
-    Skeleton.Node: [0.08, 0.84]
+    Frozen: [0.18, 0.56]
+    Skeleton.Node: [0.08, 0.83]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -182,9 +176,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.20 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.20 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
-| 0.21 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
-| 0.21 | 1 | [NavigationBarItemLayout](../leboncoin-spark-android/spark-catalog-navigationbaritemlayout.md) |
+| 0.20 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.21 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
+| 0.21 | 1 | [NavigationBarItemLayout](../leboncoin-spark-android/spark-catalog-navigationbaritemlayout.md) |
 | 0.21 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
 | 0.21 | 1 | [ButtonUIImageView](../leboncoin-spark-ios/spark-buttonuiimageview.md) |
 | 0.21 | 1 | [DividerSeparatorUIView](../leboncoin-spark-ios/spark-dividerseparatoruiview.md) |
@@ -200,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/internal/form-fields.tsx`
-- Read on 2026-12-02
-- Fingerprint `058f9372106a`
+- Read on 2026-12-04
+- Fingerprint `7f9ce7510e79`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

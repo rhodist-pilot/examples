@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/menu/MenuDivider.tsx:Menu.Divider
   - leboncoin/spark-web#packages/components/src/table/TableCell.tsx:Table.Cell
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3f2da29db27e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f308b31229ef
 ---
 
 # CopyBtn
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -108,7 +108,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,12 +133,12 @@ quadrantChart
     y-axis Low quality --> High quality
     CopyBtn: [0.93, 0.50] radius: 8, color: #1a7f37
     DefaultLoadingIcon: [0.82, 0.72]
-    Rect: [0.41, 0.64]
-    PurePanel · antd: [0.37, 0.85]
+    Rect: [0.41, 0.74]
+    PurePanel · antd: [0.38, 0.85]
     Menu.Divider: [0.30, 0.90]
-    Table.Cell: [0.20, 0.87]
+    Table.Cell: [0.20, 0.90]
     Listy: [0.15, 0.73]
-    Modal: [0.10, 0.71]
+    Modal: [0.11, 0.71]
     PurePanel · antd: [0.08, 0.64]
 ```
 
@@ -157,7 +156,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.35 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
 | 0.35 | 1 | [Listy](antd-listy.md) |
-| 0.36 | 1 | [Modal](antd-modal.md) |
+| 0.35 | 1 | [Modal](antd-modal.md) |
 | 0.36 | 1 | [PurePanel · antd](antd-components-popconfirm-purepanel-purepanel.md) |
 | 0.36 | 1 | [Steps](antd-components-steps-index-steps.md) |
 | 0.36 | 1 | [NoFormStyle](antd-noformstyle.md) |
@@ -165,10 +164,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [Input.TextArea](antd-input-textarea.md) |
 | 0.37 | 1 | [Progressbar](../leboncoin-spark-android/spark-progressbar.md) |
 | 0.37 | 1 | [Image.PreviewGroup](antd-image-previewgroup.md) |
-| 0.38 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
-| 0.38 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
-| 0.38 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
-| 0.38 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
+| 0.37 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
+| 0.37 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
+| 0.37 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
+| 0.37 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
 | 0.38 | 1 | [Segmented](antd-segmented.md) |
 | 0.38 | 2 | [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md), [ToolbarGroup](../mui-base-ui/base-ui-react-toolbargroup.md) |
 | 0.38 | 5 | [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md), [ComboboxChip](../mui-base-ui/base-ui-react-comboboxchip.md), [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md), [MenuGroupPlain](../mui-base-ui/base-ui-react-menugroupplain.md), [SelectGroup](../mui-base-ui/base-ui-react-selectgroup.md) |
@@ -176,11 +175,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
 | 0.38 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
 | 0.38 | 1 | [TabsList](../mui-base-ui/base-ui-react-tabslist.md) |
-| 0.38 | 1 | [Suffix](../tusen-ai-naive-ui/naive-ui-suffix.md) |
 | 0.38 | 1 | [ToolbarLink](../mui-base-ui/base-ui-react-toolbarlink.md) |
-| 0.38 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.38 | 1 | [NoCompactStyle](antd-nocompactstyle.md) |
 | 0.38 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
+| 0.38 | 1 | [Suffix](../tusen-ai-naive-ui/naive-ui-suffix.md) |
+| 0.38 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.38 | 2 | [NavigationMenuLink](../mui-base-ui/base-ui-react-navigationmenulink.md), [ToolbarInput](../mui-base-ui/base-ui-react-toolbarinput.md) |
 | 0.38 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
 | 0.38 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
@@ -193,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/typography/Base/CopyBtn.tsx`
-- Read on 2026-12-02
-- Fingerprint `3f2da29db27e`
+- Read on 2026-12-04
+- Fingerprint `f308b31229ef`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

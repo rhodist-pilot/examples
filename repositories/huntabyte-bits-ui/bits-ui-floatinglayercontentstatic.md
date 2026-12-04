@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/ContentColor.kt:EmphasizeDim2
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/ContentColor.kt:EmphasizeDim3
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "371696324515"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c0490ecb6db8
 ---
 
 # FloatingLayerContentStatic
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -97,12 +97,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Input naming | API Design | 50% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: content (slot). |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,11 +128,11 @@ quadrantChart
     FloatingLayerContentStatic: [0.93, 0.50] radius: 8, color: #1a7f37
     PortalConsumer: [0.82, 0.63]
     FloatingLayer: [0.72, 0.65]
-    EmphasizeDim1 +7 tied: [0.60, 0.45]
-    SparkTenantTheme · spark-catalog: [0.54, 0.27]
-    AccordionDemoMultiple +2 tied: [0.11, 0.56]
-    IconToggleButtonSample +1 tied: [0.10, 0.23]
+    EmphasizeDim1 +7 tied: [0.60, 0.51]
+    SparkTenantTheme · spark-catalog: [0.54, 0.17]
+    AccordionDemoMultiple +2 tied: [0.11, 0.55]
     ButtonDemo: [0.09, 0.14]
+    IconToggleButtonSample +1 tied: [0.09, 0.13]
     IconContext: [0.08, 0.10]
 ```
 
@@ -155,8 +149,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 8 | [EmphasizeDim1](../leboncoin-spark-android/spark-core-emphasizedim1.md), [EmphasizeDim2](../leboncoin-spark-android/spark-core-emphasizedim2.md), [EmphasizeDim3](../leboncoin-spark-android/spark-core-emphasizedim3.md), [EmphasizeDim4](../leboncoin-spark-android/spark-core-emphasizedim4.md), [EmphasizeDim5](../leboncoin-spark-android/spark-core-emphasizedim5.md), [EmphasizeDisable](../leboncoin-spark-android/spark-core-emphasizedisable.md) and 2 more |
 | 0.18 | 1 | [SparkTenantTheme · spark-catalog](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
 | 0.20 | 3 | [AccordionDemoMultiple](docs-accordiondemomultiple.md), [AccordionDemoSingle](docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
-| 0.20 | 2 | [IconToggleButtonSample](../leboncoin-spark-android/spark-catalog-icontogglebuttonsample.md), [TagSample](../leboncoin-spark-android/spark-catalog-tagsample.md) |
 | 0.20 | 1 | [ButtonDemo](docs-buttondemo.md) |
+| 0.20 | 2 | [IconToggleButtonSample](../leboncoin-spark-android/spark-catalog-icontogglebuttonsample.md), [TagSample](../leboncoin-spark-android/spark-catalog-tagsample.md) |
 | 0.20 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
 | 0.20 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
 | 0.21 | 1 | [Portal](bits-ui-portal.md) |
@@ -170,12 +164,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 2 | [MemoChildren](../react-component-dialog/rc-component-dialog-memochildren.md), [PopupContent](../react-component-trigger/rc-component-trigger-popupcontent.md) |
 | 0.22 | 1 | [TooltipDemoTransition](docs-tooltipdemotransition.md) |
 | 0.22 | 1 | [AspectRatioDemo](docs-aspectratiodemo.md) |
-| 0.22 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.22 | 1 | [HomeToolbar](docs-hometoolbar.md) |
-| 0.23 | 1 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md) |
+| 0.22 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
+| 0.22 | 1 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md) |
+| 0.23 | 1 | [SparkFeatureFlagProvider](../leboncoin-spark-android/spark-core-sparkfeatureflagprovider.md) |
 | 0.23 | 1 | [ButtonImageView](../leboncoin-spark-ios/sparkcomponentbutton-buttonimageview.md) |
 | 0.23 | 1 | [ContextIsolator](../ant-design-ant-design/antd-contextisolator.md) |
-| 0.23 | 1 | [AppCss](docs-appcss.md) |
 
 > [!NOTE]
 >
@@ -184,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/utilities/floating-layer/components/floating-layer-content-static.svelte`
-- Read on 2026-12-02
-- Fingerprint `371696324515`
+- Read on 2026-12-04
+- Fingerprint `c0490ecb6db8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

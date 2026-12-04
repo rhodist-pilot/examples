@@ -30,15 +30,15 @@ failing:
   - typed-inputs
   - usage-examples
 similar:
-  - acme/design-system#feature-lit-base-class/src/internal/form-element.ts:AcmeFormElement
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-with-shadow-children.tsx:MyCustomElement
+  - acme/design-system#feature-lit-base-class/src/internal/form-element.ts:AcmeFormElement
   - tusen-ai/naive-ui#src/data-table/src/HeaderButton/RenderSorter.ts:RenderSorter
   - tusen-ai/naive-ui#src/_internal/menu-mask/src/MenuMask.tsx:MenuMask
   - tusen-ai/naive-ui#src/_internal/select-menu/src/SelectGroupHeader.tsx:SelectGroupHeader
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d16483b21562
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c2fdd13aa55e
 ---
 
 # AcmeElement
@@ -68,7 +68,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 2 · 1 could not be checked | 100% |
@@ -96,7 +96,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -116,13 +115,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     AcmeElement: [0.93, 0.50] radius: 8, color: #1a7f37
+    MyCustomElement: [0.82, 0.10]
     AcmeFormElement: [0.82, 0.55]
-    MyCustomElement: [0.81, 0.10]
     RenderSorter: [0.43, 0.23]
     MenuMask: [0.24, 0.25]
-    SelectGroupHeader +1 tied: [0.20, 0.13]
-    DropdownGroupHeader: [0.13, 0.32]
-    RenderFilter: [0.08, 0.31]
+    SelectGroupHeader +1 tied: [0.21, 0.13]
+    DropdownGroupHeader: [0.14, 0.32]
+    RenderFilter: [0.09, 0.31]
     MockList +3 tied: [0.08, 0.39]
 ```
 
@@ -134,8 +133,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.04 | 1 | [AcmeFormElement](fixture-feature-lit-base-class-acmeformelement.md) |
 | 0.04 | 1 | [MyCustomElement](../tailwindlabs-headlessui/playground-react-mycustomelement.md) |
+| 0.04 | 1 | [AcmeFormElement](fixture-feature-lit-base-class-acmeformelement.md) |
 | 0.08 | 1 | [RenderSorter](../tusen-ai-naive-ui/naive-ui-rendersorter.md) |
 | 0.10 | 1 | [MenuMask](../tusen-ai-naive-ui/naive-ui-menumask.md) |
 | 0.10 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
@@ -149,8 +148,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
 | 0.13 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.13 | 2 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](../huntabyte-bits-ui/bits-ui-scrollareascrollbary.md) |
-| 0.13 | 6 | [CheckboxInput](../huntabyte-bits-ui/bits-ui-checkboxinput.md), [DateFieldHiddenInput](../huntabyte-bits-ui/bits-ui-datefieldhiddeninput.md), [RadioGroupInput](../huntabyte-bits-ui/bits-ui-radiogroupinput.md), [RatingGroupInput](../huntabyte-bits-ui/bits-ui-ratinggroupinput.md), [SwitchInput](../huntabyte-bits-ui/bits-ui-switchinput.md), [TimeFieldHiddenInput](../huntabyte-bits-ui/bits-ui-timefieldhiddeninput.md) |
 | 0.13 | 1 | [NDialogProvider](../tusen-ai-naive-ui/naive-ui-ndialogprovider.md) |
+| 0.13 | 6 | [CheckboxInput](../huntabyte-bits-ui/bits-ui-checkboxinput.md), [DateFieldHiddenInput](../huntabyte-bits-ui/bits-ui-datefieldhiddeninput.md), [RadioGroupInput](../huntabyte-bits-ui/bits-ui-radiogroupinput.md), [RatingGroupInput](../huntabyte-bits-ui/bits-ui-ratinggroupinput.md), [SwitchInput](../huntabyte-bits-ui/bits-ui-switchinput.md), [TimeFieldHiddenInput](../huntabyte-bits-ui/bits-ui-timefieldhiddeninput.md) |
 | 0.14 | 10 | [AccordionHeader](../mui-base-ui/base-ui-react-accordionheader.md), [ComboboxArrow](../mui-base-ui/base-ui-react-comboboxarrow.md), [ComboboxBackdrop](../mui-base-ui/base-ui-react-comboboxbackdrop.md), [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md), [ComboboxInputGroup](../mui-base-ui/base-ui-react-comboboxinputgroup.md), [ComboboxLabel](../mui-base-ui/base-ui-react-comboboxlabel.md) and 4 more |
 
 > [!NOTE]
@@ -160,7 +159,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `feature-lit-base-class/src/internal/acme-element.ts`
-- Read on 2026-12-02
-- Fingerprint `d16483b21562`
+- Read on 2026-12-04
+- Fingerprint `c2fdd13aa55e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

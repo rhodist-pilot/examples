@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 63.58
+version: 5.1.0
+score: 61.3
 dimensions:
   accessibility: null
   api-design: 0.9286
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/example/Example.kt:Example
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/animations/AnimatedNullableVisibility.kt:AnimatedNullableVisibility
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d273d6abf2f0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d5365a1ae515
 ---
 
 # ButtonGroup
 
-[← all components](../../README.md) · 63.6 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 61.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: d273d6abf2f0
 radar-beta
   title ButtonGroup
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["ButtonGroup"]{1.000, 0.929, 0.071, 0.000, 0.333, 1.000, 1.000, 0.750, 1.000}
+  curve c["ButtonGroup"]{1.000, 0.929, 0.071, 0.000, 0.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 93% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -116,7 +115,7 @@ ButtonGroupLayout
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ButtonGroupLayout](spark-catalog-buttongrouplayout.md) | — | 56.4 |
+| [ButtonGroupLayout](spark-catalog-buttongrouplayout.md) | — | 54.3 |
 
 ## How it compares
 
@@ -128,9 +127,9 @@ quadrantChart
     ButtonGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     DropdownEnum: [0.82, 0.50]
     ConfiguratorComponentScreen: [0.18, 0.53]
-    Spacer: [0.16, 0.60]
-    Example: [0.15, 0.53]
-    AnimatedNullableVisibility: [0.10, 0.67]
+    Spacer: [0.16, 0.64]
+    Example: [0.15, 0.52]
+    AnimatedNullableVisibility: [0.10, 0.66]
     IconsTabsSample +4 tied: [0.09, 0.42]
     CircularProgressIndicator: [0.08, 0.89]
     LinearProgressIndicator: [0.08, 0.90]
@@ -149,7 +148,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [Spacer](spark-core-spacer.md) |
 | 0.25 | 1 | [Example](spark-catalog-example.md) |
 | 0.26 | 1 | [AnimatedNullableVisibility](spark-catalog-animatednullablevisibility.md) |
-| 0.27 | 5 | [IconsTabsSample](spark-catalog-iconstabssample.md), [MultiSelectDropdown](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-multiselectdropdown.md), [ScrollableTabsSample](spark-catalog-scrollabletabssample.md), [TabSimpleSample](spark-catalog-tabsimplesample.md), [TabWithBadgeSample](spark-catalog-tabwithbadgesample.md) |
+| 0.26 | 5 | [IconsTabsSample](spark-catalog-iconstabssample.md), [MultiSelectDropdown](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-multiselectdropdown.md), [ScrollableTabsSample](spark-catalog-scrollabletabssample.md), [TabSimpleSample](spark-catalog-tabsimplesample.md), [TabWithBadgeSample](spark-catalog-tabwithbadgesample.md) |
 | 0.27 | 1 | [CircularProgressIndicator](spark-circularprogressindicator.md) |
 | 0.27 | 1 | [LinearProgressIndicator](spark-linearprogressindicator.md) |
 | 0.27 | 1 | [Progressbar](spark-progressbar.md) |
@@ -163,7 +162,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/ButtonGroup.kt`
-- Read on 2026-12-02
-- Fingerprint `d273d6abf2f0`
+- Read on 2026-12-04
+- Fingerprint `d5365a1ae515`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

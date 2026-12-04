@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/Viewer/FileUploadPreviewPDFViewer.swift:FileUploadPreviewPDFViewer
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/Viewer/FileUploadPreviewVideoViewer.swift:FileUploadPreviewVideoViewer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7e74c580cd50
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7a72d080b612
 ---
 
 # AccordionDemoMultiple
@@ -129,14 +129,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     AccordionDemoMultiple +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    ButtonDemo: [0.82, 0.39]
-    FileUploadPreviewPDFViewer +2 tied: [0.63, 0.90]
-    DropdownMenuDemoTransition: [0.41, 0.47]
-    DialogOpenOnMountTest +1 tied: [0.39, 0.59]
-    ToggleGroupDemo: [0.35, 0.47]
-    TooltipDemoTransition: [0.14, 0.47]
-    AspectRatioDemo: [0.10, 0.66]
-    HomeToolbar: [0.08, 0.47]
+    ButtonDemo: [0.82, 0.37]
+    FileUploadPreviewPDFViewer +2 tied: [0.64, 0.90]
+    DropdownMenuDemoTransition: [0.41, 0.46]
+    DialogOpenOnMountTest +1 tied: [0.39, 0.60]
+    ToggleGroupDemo: [0.35, 0.46]
+    TooltipDemoTransition: [0.14, 0.46]
+    AspectRatioDemo: [0.10, 0.69]
+    HomeToolbar: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -157,15 +157,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.10 | 1 | [AspectRatioDemo](docs-aspectratiodemo.md) |
 | 0.10 | 1 | [HomeToolbar](docs-hometoolbar.md) |
 | 0.10 | 1 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md) |
-| 0.10 | 9 | [AppCss](docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 3 more |
-| 0.11 | 1 | [ColorSample](../leboncoin-spark-android/spark-catalog-colorsample.md) |
-| 0.11 | 2 | [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md), [Src](../sveltejs-language-tools/svelte-check-src.md) |
+| 0.11 | 9 | [AppCss](docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 3 more |
+| 0.11 | 3 | [ColorSample](../leboncoin-spark-android/spark-catalog-colorsample.md), [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md), [Src](../sveltejs-language-tools/svelte-check-src.md) |
 | 0.11 | 1 | [DefaultRenderEmpty](../ant-design-ant-design/antd-defaultrenderempty.md) |
 | 0.11 | 2 | [ScrollAreaScrollbarX](bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](bits-ui-scrollareascrollbary.md) |
 | 0.11 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
 | 0.11 | 6 | [CheckboxInput](bits-ui-checkboxinput.md), [DateFieldHiddenInput](bits-ui-datefieldhiddeninput.md), [RadioGroupInput](bits-ui-radiogroupinput.md), [RatingGroupInput](bits-ui-ratinggroupinput.md), [SwitchInput](bits-ui-switchinput.md), [TimeFieldHiddenInput](bits-ui-timefieldhiddeninput.md) |
-| 0.11 | 1 | [DraggableCore](../react-grid-layout-react-draggable/react-draggable-draggablecore.md) |
-| 0.11 | 3 | [PopoverMultipleTriggersTest](../sveltejs-kit/tests-popovermultipletriggerstest.md), [RadioGroupNestedTest](../sveltejs-kit/tests-radiogroupnestedtest.md), [ToggleGroupNestedTest](../sveltejs-kit/tests-togglegroupnestedtest.md) |
+| 0.11 | 4 | [PopoverMultipleTriggersTest](../sveltejs-kit/tests-popovermultipletriggerstest.md), [RadioGroupNestedTest](../sveltejs-kit/tests-radiogroupnestedtest.md), [ToggleGroupNestedTest](../sveltejs-kit/tests-togglegroupnestedtest.md), [ToolbarNestedTest](../sveltejs-kit/tests-toolbarnestedtest.md) |
 
 > [!NOTE]
 >
@@ -174,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/accordion-demo-multiple.svelte`
-- Read on 2026-12-02
-- Fingerprint `7e74c580cd50`
+- Read on 2026-12-04
+- Fingerprint `7a72d080b612`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

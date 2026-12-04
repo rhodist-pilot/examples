@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Dropdown.tsx:A11yDropdown
   - leboncoin/spark-web#e2e/a11y/pages/Pagination.tsx:A11yPagination
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e4bea86147ae
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 542bfff8ae6d
 ---
 
 # A11yInputOTP
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,12 +99,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -163,11 +157,11 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | FormField | `@spark-ui/components/form-field` | _not audited_ |
-| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.1 |
-| [InputOTP](spark-ui-components-inputotp.md) | `@spark-ui/components/input-otp` | 78.1 |
-| [InputOTP.Group](spark-ui-components-inputotp-group.md) | `@spark-ui/components/input-otp` | 79.3 |
-| [InputOTP.Separator](spark-ui-components-inputotp-separator.md) | `@spark-ui/components/input-otp` | 78.2 |
-| [InputOTP.Slot](spark-ui-components-inputotp-slot.md) | `@spark-ui/components/input-otp` | 74.7 |
+| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.8 |
+| [InputOTP](spark-ui-components-inputotp.md) | `@spark-ui/components/input-otp` | 78.7 |
+| [InputOTP.Group](spark-ui-components-inputotp-group.md) | `@spark-ui/components/input-otp` | 80.0 |
+| [InputOTP.Separator](spark-ui-components-inputotp-separator.md) | `@spark-ui/components/input-otp` | 79.0 |
+| [InputOTP.Slot](spark-ui-components-inputotp-slot.md) | `@spark-ui/components/input-otp` | 75.3 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -184,7 +178,7 @@ quadrantChart
     A11yMeter: [0.67, 0.50]
     A11yDropdown: [0.66, 0.50]
     A11yPagination: [0.54, 0.50]
-    A11yRadioGroup: [0.45, 0.10]
+    A11yRadioGroup: [0.46, 0.10]
     A11yStepper: [0.43, 0.72]
     A11yCollapsible: [0.08, 0.50]
 ```
@@ -206,8 +200,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [A11yStepper](spark-a11ystepper.md) |
 | 0.20 | 1 | [A11yCollapsible](spark-a11ycollapsible.md) |
 | 0.20 | 1 | [A11yCombobox](spark-a11ycombobox.md) |
-| 0.21 | 1 | [A11yRatingDisplay](spark-a11yratingdisplay.md) |
 | 0.21 | 1 | [A11yRating](spark-a11yrating.md) |
+| 0.21 | 1 | [A11yRatingDisplay](spark-a11yratingdisplay.md) |
 | 0.21 | 1 | [A11yIconButton](spark-a11yiconbutton.md) |
 | 0.21 | 1 | [A11ySwitch](spark-a11yswitch.md) |
 | 0.21 | 1 | [A11yTabs](spark-a11ytabs.md) |
@@ -241,7 +235,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/InputOTP.tsx`
-- Read on 2026-12-02
-- Fingerprint `e4bea86147ae`
+- Read on 2026-12-04
+- Fingerprint `542bfff8ae6d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

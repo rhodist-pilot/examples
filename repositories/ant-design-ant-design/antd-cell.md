@@ -42,9 +42,9 @@ similar:
   - ant-design/ant-design#components/notification/PurePanel.tsx:PurePanel
   - ant-design/ant-design#components/divider/index.tsx:Divider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6b8520604f71
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1f0ad2add36a
 ---
 
 # Cell
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 84% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 9%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,11 +131,11 @@ quadrantChart
     y-axis Low quality --> High quality
     Cell: [0.93, 0.50] radius: 8, color: #1a7f37
     Avatar.Group: [0.82, 0.60]
-    Item: [0.57, 0.63]
-    Badge.Ribbon: [0.44, 0.70]
+    Item: [0.58, 0.63]
+    Badge.Ribbon: [0.45, 0.70]
     PurePanel · antd: [0.26, 0.33]
     Divider: [0.20, 0.65]
-    FormItemLabel: [0.19, 0.65]
+    FormItemLabel: [0.18, 0.65]
     Button.Group: [0.14, 0.90]
     Result: [0.08, 0.61]
 ```
@@ -161,7 +160,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
 | 0.34 | 1 | [Space](antd-space.md) |
 | 0.34 | 1 | [Indicator](antd-indicator.md) |
-| 0.35 | 1 | [CollapsePanel](antd-collapsepanel.md) |
+| 0.34 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.35 | 1 | [App](antd-app.md) |
 | 0.35 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.35 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
@@ -172,22 +171,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [Overlay](antd-components-popover-purepanel-overlay.md) |
 | 0.36 | 1 | [Spin](antd-spin.md) |
 | 0.36 | 1 | [FormItemInput](antd-formiteminput.md) |
-| 0.37 | 1 | [LocaleProvider](antd-localeprovider.md) |
+| 0.36 | 1 | [LocaleProvider](antd-localeprovider.md) |
 | 0.37 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
 | 0.37 | 1 | [PurePanel · antd](antd-components-message-purepanel-purepanel.md) |
-| 0.37 | 1 | [DrawerPanel](antd-drawerpanel.md) |
 | 0.37 | 1 | [Card.Meta](antd-card-meta.md) |
-| 0.37 | 1 | [Carousel](antd-carousel.md) |
+| 0.37 | 1 | [DrawerPanel](antd-drawerpanel.md) |
 | 0.37 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
+| 0.37 | 1 | [Carousel](antd-carousel.md) |
 | 0.37 | 1 | [Tag](antd-tag.md) |
 | 0.37 | 1 | [FilterDropdown](antd-filterdropdown.md) |
-| 0.38 | 1 | [PaginationProvider](../leboncoin-spark-web/spark-ui-components-paginationprovider.md) |
-| 0.38 | 1 | [NoFormStyle](antd-noformstyle.md) |
+| 0.37 | 1 | [PaginationProvider](../leboncoin-spark-web/spark-ui-components-paginationprovider.md) |
 | 0.38 | 1 | [DemoContainer](../huntabyte-bits-ui/docs-democontainer.md) |
+| 0.38 | 1 | [NoFormStyle](antd-noformstyle.md) |
 | 0.38 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
 | 0.38 | 1 | [Timeline](antd-timeline.md) |
-| 0.38 | 1 | [Affix](antd-affix.md) |
 | 0.38 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
+| 0.38 | 1 | [Affix](antd-affix.md) |
 
 > [!NOTE]
 >
@@ -196,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/descriptions/Cell.tsx`
-- Read on 2026-12-02
-- Fingerprint `6b8520604f71`
+- Read on 2026-12-04
+- Fingerprint `1f0ad2add36a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

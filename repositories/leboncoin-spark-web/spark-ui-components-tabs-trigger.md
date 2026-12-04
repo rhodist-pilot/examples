@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 82.72
+score: 83.45
 dimensions:
   accessibility: null
   api-design: 0.9524
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.7625
   i18n: 0.5
   performance: 0.1667
@@ -21,14 +21,13 @@ dimensions:
   testing: 0.78
   token-compliance: 1
   versioning: 1
-findings: 9
+findings: 8
 failing:
   - component-description
   - edge-case-coverage
   - few-runtime-dependencies
   - import-hygiene
   - input-defaults
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -39,14 +38,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/input/InputTrailingAddon.tsx:InputGroup.TrailingAddon
   - leboncoin/spark-web#packages/components/src/accordion/AccordionItemTrigger.tsx:Accordion.ItemTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ecaf410ac4e0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cbabc24e1095
 ---
 
 # Tabs.Trigger
 
-[← all components](../../README.md) · 82.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 83.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +55,7 @@ fingerprint: ecaf410ac4e0
 radar-beta
   title Tabs.Trigger
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Tabs.Trigger"]{1.000, 0.952, 0.762, 0.780, 0.167, 0.917, 0.792, 0.500, 0.750, 1.000, 1.000, 1.000}
+  curve c["Tabs.Trigger"]{1.000, 0.952, 0.762, 0.780, 0.167, 0.917, 0.882, 0.500, 0.750, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -87,7 +86,6 @@ radar-beta
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, boundary. |
@@ -101,13 +99,13 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 3% | Raw bundle is 45203 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -153,9 +151,9 @@ quadrantChart
     Tabs.Content: [0.82, 0.41]
     RadioInput: [0.76, 0.20]
     InputGroup.LeadingAddon +1 tied: [0.57, 0.10]
-    Accordion.ItemTrigger: [0.51, 0.33]
-    Drawer.Body: [0.41, 0.14]
-    AlertDialog.Body +1 tied: [0.37, 0.24]
+    Accordion.ItemTrigger: [0.51, 0.32]
+    Drawer.Body: [0.40, 0.13]
+    AlertDialog.Body +1 tied: [0.38, 0.24]
     Combobox.Label +1 tied: [0.28, 0.19]
     FileUpload.PreviewImage: [0.08, 0.33]
 ```
@@ -186,8 +184,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [Stepper.Input](spark-ui-components-stepper-input.md) |
 | 0.28 | 3 | [Combobox.Group](spark-ui-components-combobox-group.md), [Dropdown.Group](spark-ui-components-dropdown-group.md), [Select.Group](spark-ui-components-select-group.md) |
 | 0.28 | 13 | [Accordion.Item](spark-ui-components-accordion-item.md), [Accordion.ItemContent](spark-ui-components-accordion-itemcontent.md), [AlertDialog.Action](spark-ui-components-alertdialog-action.md), [AlertDialog.Cancel](spark-ui-components-alertdialog-cancel.md), [AlertDialog.Trigger](spark-ui-components-alertdialog-trigger.md), [Dialog.Close](spark-ui-components-dialog-close.md) and 7 more |
+| 0.28 | 2 | [FormField.Label](spark-ui-components-formfield-label.md), [Slider.Label](spark-ui-components-slider-label.md) |
 | 0.29 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
-| 0.29 | 2 | [FormField.Label](spark-ui-components-formfield-label.md), [Slider.Label](spark-ui-components-slider-label.md) |
 
 > [!NOTE]
 >
@@ -196,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/tabs/TabsTrigger.tsx`
-- Read on 2026-12-02
-- Fingerprint `ecaf410ac4e0`
+- Read on 2026-12-04
+- Fingerprint `cbabc24e1095`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

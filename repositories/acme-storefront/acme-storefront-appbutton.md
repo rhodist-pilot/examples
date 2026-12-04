@@ -47,9 +47,9 @@ similar:
   - acme/design-system#calibration-lit/src/Button/Button.ts:Button
   - acme/design-system#calibration-webcomponents/src/Button/Button.ts:Button
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dd15d591daab
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b9303f6ca0ab
 ---
 
 # AppButton
@@ -77,9 +77,9 @@ radar-beta
 | API Design | 0.10 | 70% | 6 of 6 | 100% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -93,28 +93,22 @@ radar-beta
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
 | Accessibility tests | Testing | 0% | The component's tests assert that it is accessible. | Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
+| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded border properties with border tokens. |
 | Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
+| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: variant, disabled, loading, onClick. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default, loading. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
-| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from one. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
+| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Hardcoded values | Design Token Compliance | 48% | The component's styles carry few values that a token change cannot reach. | Reduce the total hardcoded style values (13 found). Each one is a value that cannot respond to a token change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -152,12 +146,12 @@ quadrantChart
     y-axis Low quality --> High quality
     AppButton: [0.93, 0.50] radius: 8, color: #1a7f37
     Button · acme/react: [0.82, 0.84]
-    Button · fixture/calibration-vue: [0.75, 0.90]
+    Button · fixture/calibration-vue: [0.76, 0.90]
     Button · fixture/calibration-react: [0.29, 0.87]
-    Button · fixture/calibration-lit +1 tied: [0.22, 0.87]
+    Button · fixture/calibration-lit +1 tied: [0.21, 0.87]
     Button · fixture/calibration-svelte4: [0.20, 0.90]
     Button · fixture/calibration-angular: [0.16, 0.87]
-    Button · fixture/feature-react-composition: [0.09, 0.67]
+    Button · fixture/feature-react-composition: [0.08, 0.67]
     IconButton: [0.08, 0.46]
 ```
 
@@ -178,14 +172,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [Button · @fixture/feature-react-composition](../acme-design-system/fixture-feature-react-composition-button.md) |
 | 0.32 | 1 | [IconButton](../acme-design-system/acme-react-iconbutton.md) |
 | 0.32 | 1 | [Button · @fixture/scoring-button-good](../acme-ui-components/fixture-scoring-button-good-button.md) |
-| 0.34 | 1 | [ProgressTrackerIndicatorUIControl](../leboncoin-spark-ios/spark-progresstrackerindicatoruicontrol.md) |
+| 0.33 | 1 | [ProgressTrackerIndicatorUIControl](../leboncoin-spark-ios/spark-progresstrackerindicatoruicontrol.md) |
 | 0.34 | 1 | [AcmeButton](../acme-ios/acmeui-acmebutton.md) |
-| 0.36 | 1 | [Button · AcmeButtonUIKit](../acme-design-system/acmebuttonuikit-button.md) |
-| 0.37 | 1 | [Button · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-textfields-addonscope-bfc770eb-button.md) |
+| 0.35 | 1 | [Button · AcmeButtonUIKit](../acme-design-system/acmebuttonuikit-button.md) |
+| 0.36 | 1 | [Button · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-textfields-addonscope-bfc770eb-button.md) |
 | 0.38 | 1 | [PromoBanner](acme-storefront-promobanner.md) |
 | 0.38 | 1 | [Button · @fixture/calibration-svelte](../acme-design-system/fixture-calibration-svelte-button.md) |
-| 0.38 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
-| 0.38 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
 | 0.38 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
 | 0.39 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
 | 0.39 | 1 | [ClearButton](../leboncoin-spark-ios/sparkcomponentformfield-clearbutton.md) |
@@ -195,19 +187,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
 | 0.40 | 1 | [TextFieldIconButton](../leboncoin-spark-android/spark-textfieldiconbutton.md) |
 | 0.41 | 1 | [BaseSparkButton](../leboncoin-spark-android/spark-basesparkbutton.md) |
-| 0.41 | 1 | [ChipUIView](../leboncoin-spark-ios/spark-chipuiview.md) |
-| 0.42 | 1 | [TabSegmentUIControl](../leboncoin-spark-ios/spark-tabsegmentuicontrol.md) |
-| 0.42 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
-| 0.42 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
+| 0.41 | 1 | [TabSegmentUIControl](../leboncoin-spark-ios/spark-tabsegmentuicontrol.md) |
 | 0.42 | 1 | [UpNavigationIcon](../leboncoin-spark-android/spark-upnavigationicon.md) |
-| 0.42 | 1 | [SparkUIChip](../leboncoin-spark-ios/spark-sparkuichip.md) |
+| 0.42 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
 | 0.42 | 1 | [CustomColorItem](../leboncoin-spark-android/spark-catalog-customcoloritem.md) |
 | 0.42 | 1 | [ColorTokenItem](../leboncoin-spark-android/spark-catalog-colortokenitem.md) |
+| 0.42 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
 | 0.42 | 1 | [CartBadge](acme-storefront-cartbadge.md) |
 | 0.42 | 1 | [TextFieldClearButton](../leboncoin-spark-ios/sparkcomponenttextinput-textfieldclearbutton.md) |
-| 0.42 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
-| 0.42 | 1 | [TextLinkUIView](../leboncoin-spark-ios/spark-textlinkuiview.md) |
-| 0.42 | 1 | [SparkUICheckbox](../leboncoin-spark-ios/spark-sparkuicheckbox.md) |
+| 0.42 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
+| 0.43 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
+| 0.43 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
+| 0.43 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
+| 0.43 | 1 | [ProgressTrackerAccessibilityUIControl](../leboncoin-spark-ios/spark-progresstrackeraccessibilityuicontrol.md) |
+| 0.43 | 1 | [TabItemViewDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabitemviewdeprecated.md) |
+| 0.43 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
 
 > [!NOTE]
 >
@@ -216,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/components/AppButton.vue`
-- Read on 2026-12-02
-- Fingerprint `dd15d591daab`
+- Read on 2026-12-04
+- Fingerprint `b9303f6ca0ab`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

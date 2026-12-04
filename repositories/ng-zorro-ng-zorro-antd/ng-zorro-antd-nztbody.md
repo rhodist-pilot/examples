@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/ui/table/table-body.svelte:TableBody
   - huntabyte/bits-ui#docs/src/lib/components/ui/table/table-footer.svelte:TableFooter
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b65dc052f10e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 909eb1c57bb5
 ---
 
 # NzTbody
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 111333 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 18593 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 5 elements, nested 3 deep: 0 interactive, 2 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -144,7 +138,7 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTbody: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTfootSummary: [0.82, 0.67]
-    Tbody +1 tied: [0.64, 0.46]
+    Tbody +1 tied: [0.64, 0.53]
     TableBody +2 tied: [0.52, 0.10]
     NzListItemExtra: [0.48, 0.52]
     NzListItemAction: [0.21, 0.52]
@@ -173,8 +167,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
 | 0.30 | 1 | [ThemeEditor](../tusen-ai-naive-ui/naive-ui-themeeditor.md) |
 | 0.31 | 1 | [Tr · naive-ui](../tusen-ai-naive-ui/naive-ui-tr.md) |
-| 0.31 | 1 | [NzListEmpty](ng-zorro-antd-nzlistempty.md) |
 | 0.31 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
+| 0.31 | 1 | [NzListEmpty](ng-zorro-antd-nzlistempty.md) |
 | 0.31 | 2 | [TableRow](../huntabyte-bits-ui/docs-tablerow.md), [Tr · docs](../huntabyte-bits-ui/docs-tr.md) |
 | 0.31 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.32 | 1 | [TableCaption](../huntabyte-bits-ui/docs-tablecaption.md) |
@@ -189,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/table/src/table/tbody.component.ts`
-- Read on 2026-12-02
-- Fingerprint `b65dc052f10e`
+- Read on 2026-12-04
+- Fingerprint `909eb1c57bb5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

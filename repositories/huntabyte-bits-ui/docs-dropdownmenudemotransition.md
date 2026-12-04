@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-transition.svelte:TooltipDemoTransition
   - huntabyte/bits-ui#docs/src/lib/components/homepage/home-toolbar.svelte:HomeToolbar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1064c094fb25
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fa1c819518da
 ---
 
 # DropdownMenuDemoTransition
@@ -136,7 +136,7 @@ quadrantChart
     HomeToolbar: [0.51, 0.50]
     DropdownMenuInitiallyOpenTest: [0.24, 0.90]
     ContextMenuNestedTest: [0.11, 0.90]
-    AccordionDemoMultiple +2 tied: [0.09, 0.82]
+    AccordionDemoMultiple +2 tied: [0.09, 0.81]
     TooltipPopoverTest: [0.08, 0.90]
 ```
 
@@ -184,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/dropdown-menu-demo-transition.svelte`
-- Read on 2026-12-02
-- Fingerprint `1064c094fb25`
+- Read on 2026-12-04
+- Fingerprint `fa1c819518da`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

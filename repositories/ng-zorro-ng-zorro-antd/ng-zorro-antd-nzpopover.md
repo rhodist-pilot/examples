@@ -42,9 +42,9 @@ similar:
   - acme/design-system#feature-vue-compound/src/Tabs/Tabs.ts:Tabs
   - radix-ui/primitives#packages/react/portal/src/portal.tsx:Portal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9b03297f5aa7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1e69b02ea5f3
 ---
 
 # NzPopover
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Dependency weight | Performance | 35% | The component delivers 181.9 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Compressed bundle size | Performance | 41% | Gzipped bundle is 11131 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 7 elements, nested 5 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -144,12 +138,12 @@ quadrantChart
     NzPopover: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTooltip: [0.82, 0.55]
     NzModalTitle: [0.54, 0.63]
-    Message: [0.17, 0.10]
-    Tabs: [0.13, 0.88]
-    Portal: [0.09, 0.66]
-    CollapseItem: [0.08, 0.25]
-    InputOTP.Separator: [0.08, 0.63]
-    MenuDivider: [0.08, 0.38]
+    Message: [0.17, 0.14]
+    Tabs: [0.13, 0.90]
+    Portal: [0.09, 0.67]
+    CollapseItem: [0.09, 0.30]
+    InputOTP.Separator: [0.08, 0.65]
+    MenuDivider: [0.08, 0.44]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -181,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [NzDropdownMenu](ng-zorro-antd-nzdropdownmenu.md) |
 | 0.28 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.28 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
-| 0.29 | 1 | [NzTreeView](ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
+| 0.28 | 1 | [NzTreeView](ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
 | 0.29 | 1 | [NzListItemMetaDescription](ng-zorro-antd-nzlistitemmetadescription.md) |
 | 0.29 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
 | 0.29 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
@@ -190,8 +184,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [TooltipDemoCustomAnchor](../huntabyte-bits-ui/docs-tooltipdemocustomanchor.md) |
 | 0.29 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
 | 0.29 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
-| 0.29 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
 | 0.29 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
+| 0.29 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
 | 0.29 | 1 | [DataTable](../tusen-ai-naive-ui/naive-ui-datatable.md) |
 | 0.29 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.29 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
@@ -204,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/popover/popover.ts`
-- Read on 2026-12-02
-- Fingerprint `9b03297f5aa7`
+- Read on 2026-12-04
+- Fingerprint `1e69b02ea5f3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.36
+score: 78.17
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.75
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 10
+findings: 9
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - element-access
   - few-runtime-dependencies
   - import-hygiene
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dialog/DialogPortal.tsx:Dialog.Portal
   - leboncoin/spark-web#packages/components/src/drawer/DrawerPortal.tsx:Drawer.Portal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e21f4cd8d07e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: da1c5d9e828d
 ---
 
 # Menu.Separator
 
-[← all components](../../README.md) · 77.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 78.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +56,7 @@ fingerprint: e21f4cd8d07e
 radar-beta
   title Menu.Separator
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["Menu.Separator"]{1.000, 0.500, 0.750, 0.740, 0.167, 0.917, 0.792, 0.750, 1.000, 1.000}
+  curve c["Menu.Separator"]{1.000, 0.500, 0.750, 0.740, 0.167, 0.917, 0.882, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -91,7 +90,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
@@ -103,12 +101,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 12% | The component delivers 746.4 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, @floating-ui/core. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -142,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Menu.Separator: [0.93, 0.50] radius: 8, color: #1a7f37
-    PurePanel: [0.82, 0.50]
+    PurePanel: [0.82, 0.48]
     CheckboxLabel: [0.73, 0.46]
-    AlertDialog.Portal +4 tied: [0.32, 0.31]
-    Progress.Track: [0.21, 0.29]
-    Carousel.NextButton +1 tied: [0.15, 0.36]
-    FormItemCol +3 tied: [0.11, 0.31]
+    AlertDialog.Portal +4 tied: [0.33, 0.31]
+    Progress.Track: [0.21, 0.30]
+    Carousel.NextButton +1 tied: [0.15, 0.37]
+    FormItemCol +3 tied: [0.11, 0.35]
     ImageIcon: [0.08, 0.10]
-    TsConfigProvider: [0.08, 0.23]
+    TsConfigProvider: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -190,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/menu/MenuSeparator.tsx`
-- Read on 2026-12-02
-- Fingerprint `e21f4cd8d07e`
+- Read on 2026-12-04
+- Fingerprint `da1c5d9e828d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

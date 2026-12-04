@@ -44,9 +44,9 @@ similar:
   - adobe/react-spectrum#src/PressResponder.tsx:ClearPressResponder
   - leboncoin/spark-web#packages/components/src/form-field/FormFieldProvider.tsx:FormFieldProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 05e73cd64cd7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bcc32ee762a2
 ---
 
 # SubItem
@@ -146,10 +146,10 @@ quadrantChart
     Item: [0.82, 0.53]
     LocaleProvider: [0.68, 0.72]
     MotionWrapper: [0.59, 0.87]
-    ClearPressResponder +2 tied: [0.55, 0.86]
-    DirectionProvider +1 tied: [0.46, 0.71]
-    SizeContextProvider: [0.42, 0.90]
-    DisabledContextProvider: [0.42, 0.90]
+    ClearPressResponder +2 tied: [0.55, 0.87]
+    DirectionProvider +1 tied: [0.47, 0.71]
+    SizeContextProvider: [0.43, 0.90]
+    DisabledContextProvider: [0.41, 0.90]
     MainTreeProvider: [0.08, 0.80]
 ```
 
@@ -166,22 +166,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
 | 0.17 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
 | 0.17 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
-| 0.18 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
+| 0.17 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
 | 0.18 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
 | 0.19 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
-| 0.19 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.19 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
 | 0.19 | 8 | [Combobox.LeadingIcon](../leboncoin-spark-web/spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](../leboncoin-spark-web/spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](../leboncoin-spark-web/spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](../leboncoin-spark-web/spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](../leboncoin-spark-web/spark-ui-components-select-leadingicon.md), [SelectGroupProvider](../leboncoin-spark-web/spark-ui-components-selectgroupprovider.md) and 2 more |
+| 0.19 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.20 | 2 | [DateFieldDemo](docs-datefielddemo.md), [TimeFieldDemo](docs-timefielddemo.md) |
 | 0.20 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
 | 0.20 | 1 | [DatePickerDemo](docs-datepickerdemo.md) |
 | 0.20 | 1 | [RootLayout](../tailwindlabs-headlessui/playground-react-rootlayout.md) |
-| 0.21 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
 | 0.21 | 1 | [ComboboxDemoTransition](docs-comboboxdemotransition.md) |
+| 0.21 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
 | 0.21 | 1 | [SliderInAccordionTest](../sveltejs-kit/tests-sliderinaccordiontest.md) |
 | 0.21 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
 | 0.21 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
-| 0.22 | 2 | [DateRangeFieldDemo](docs-daterangefielddemo.md), [TimeRangeFieldDemo](docs-timerangefielddemo.md) |
+| 0.21 | 2 | [DateRangeFieldDemo](docs-daterangefielddemo.md), [TimeRangeFieldDemo](docs-timerangefielddemo.md) |
 | 0.22 | 2 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md), [Carousel.Viewport](../leboncoin-spark-web/spark-ui-components-carousel-viewport.md) |
 | 0.22 | 1 | [CommandWrapper](docs-commandwrapper.md) |
 | 0.22 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
@@ -193,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/raycast/sub-item.svelte`
-- Read on 2026-12-02
-- Fingerprint `05e73cd64cd7`
+- Read on 2026-12-04
+- Fingerprint `bcc32ee762a2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

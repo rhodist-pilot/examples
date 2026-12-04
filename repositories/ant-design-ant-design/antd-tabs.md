@@ -42,9 +42,9 @@ similar:
   - ant-design/ant-design#components/menu/SubMenu.tsx:Menu.SubMenu
   - ant-design/ant-design#components/menu/MenuItem.tsx:Menu.Item
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cca4ae67ea48
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a3777848568b
 ---
 
 # Tabs
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 67%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 80% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,12 +131,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Tabs: [0.93, 0.50] radius: 8, color: #1a7f37
     PurePanel: [0.82, 0.67]
-    LinkBox.Raised: [0.79, 0.62]
-    FormItemInput: [0.63, 0.55]
+    LinkBox.Raised: [0.78, 0.63]
+    FormItemInput: [0.66, 0.55]
     Menu.SubMenu: [0.60, 0.58]
     Menu.Item: [0.57, 0.55]
     Focusable: [0.24, 0.41]
-    TableRootWrapper: [0.13, 0.37]
+    TableRootWrapper: [0.13, 0.39]
     NavigationRail: [0.08, 0.90]
 ```
 
@@ -165,28 +164,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.24 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.24 | 1 | [List.Item](antd-list-item.md) |
-| 0.25 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
+| 0.24 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.25 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
 | 0.25 | 1 | [Select](../leboncoin-spark-web/spark-ui-components-select.md) |
 | 0.25 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
 | 0.25 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.25 | 1 | [Pressable](../adobe-react-spectrum/react-aria-interactions-pressable.md) |
 | 0.25 | 1 | [NzFormItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitem.md) |
-| 0.25 | 1 | [LocaleProvider](antd-localeprovider.md) |
 | 0.25 | 1 | [Menu](../leboncoin-spark-web/spark-ui-components-menu.md) |
+| 0.25 | 1 | [LocaleProvider](antd-localeprovider.md) |
 | 0.26 | 1 | [NzSpaceCompact](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzspacecompact.md) |
-| 0.26 | 1 | [Alert.ErrorBoundary](antd-alert-errorboundary.md) |
+| 0.26 | 11 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md), [NzContent](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcontent.md), [NzFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfooter.md), [NzFormSplit](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformsplit.md) and 5 more |
 | 0.26 | 1 | [Popselect](../tusen-ai-naive-ui/naive-ui-popselect.md) |
-| 0.26 | 10 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md), [NzContent](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcontent.md), [NzFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfooter.md), [NzFormSplit](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformsplit.md) and 4 more |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 10. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 11. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `components/tabs/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `cca4ae67ea48`
+- Read on 2026-12-04
+- Fingerprint `a3777848568b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

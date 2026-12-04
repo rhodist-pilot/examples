@@ -42,9 +42,9 @@ similar:
   - radix-ui/primitives#packages/react/tooltip/src/tooltip.tsx:TooltipPortal
   - ant-design/antd-style#es/factories/createThemeProvider/AntdProvider.js:AntdProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d35e2e02b3d3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0574d6483235
 ---
 
 # RadioGroupItemProvider
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 82% |
 | Performance | 0.05 | 60% | 1 of 2 | 57%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,12 +99,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Runtime dependencies | Performance | 14% | The component depends on few packages at run time. | The component declares 9 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,10 +134,10 @@ quadrantChart
     HoverCardPortal +1 tied: [0.82, 0.10]
     TooltipProvider: [0.81, 0.35]
     TooltipPortal: [0.59, 0.35]
-    AntdProvider +1 tied: [0.24, 0.47]
+    AntdProvider +1 tied: [0.24, 0.48]
     SwitchGroup: [0.17, 0.62]
     PopoverPortal: [0.15, 0.41]
-    CommonGroup: [0.13, 0.84]
+    CommonGroup: [0.13, 0.82]
     AccordionItem: [0.08, 0.53]
 ```
 
@@ -165,13 +159,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [AccordionItem](radix-ui-react-accordion-accordionitem.md) |
 | 0.25 | 3 | [ContextMenuSub](radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](radix-ui-react-menubar-menubarsub.md) |
 | 0.25 | 1 | [AccordionTrigger](radix-ui-react-accordion-accordiontrigger.md) |
-| 0.25 | 1 | [ToggleGroupItem](radix-ui-react-toggle-group-togglegroupitem.md) |
 | 0.25 | 1 | [Item](../framer-motion/framer-motion-item.md) |
+| 0.25 | 1 | [ToggleGroupItem](radix-ui-react-toggle-group-togglegroupitem.md) |
 | 0.26 | 1 | [MenuSection](../tailwindlabs-headlessui/headlessui-react-menusection.md) |
 | 0.26 | 1 | [Group](../framer-motion/framer-motion-group.md) |
 | 0.26 | 1 | [Legend](../tailwindlabs-headlessui/headlessui-react-legend.md) |
-| 0.26 | 1 | [MenuSub](radix-ui-react-menu-menusub.md) |
 | 0.26 | 1 | [Upload.Dragger](../ant-design-ant-design/antd-upload-dragger.md) |
+| 0.26 | 1 | [MenuSub](radix-ui-react-menu-menusub.md) |
 | 0.26 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-react-popovergroup.md) |
 | 0.26 | 1 | [RovingFocusGroup](radix-ui-react-roving-focus-rovingfocusgroup.md) |
 | 0.27 | 1 | [NzTreeVirtualScrollView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreevirtualscrollview.md) |
@@ -191,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/radio-group/src/radio-group.tsx`
-- Read on 2026-12-02
-- Fingerprint `d35e2e02b3d3`
+- Read on 2026-12-04
+- Fingerprint `0574d6483235`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

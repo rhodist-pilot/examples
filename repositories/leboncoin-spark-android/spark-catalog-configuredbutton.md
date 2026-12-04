@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 63.26
+version: 5.1.0
+score: 66.16
 dimensions:
   accessibility: 1
   api-design: 0.8571
@@ -15,16 +15,15 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0
-  token-compliance: 0.1745
+  token-compliance: 0.5382
   versioning: null
-findings: 12
+findings: 11
 failing:
   - boolean-input-hygiene
-  - color-tokens
   - component-description
   - composed-content
   - edge-case-coverage
@@ -42,14 +41,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/buttons/ButtonsExamples.kt:ButtonToggle
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/stepper/internal/IconButton.kt:IconButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f48380e6e524
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1476b7c6c67f
 ---
 
 # ConfiguredButton
 
-[← all components](../../README.md) · 63.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 66.2 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -59,7 +58,7 @@ fingerprint: f48380e6e524
 radar-beta
   title ConfiguredButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ConfiguredButton"]{1.000, 0.174, 0.857, 0.375, 0.000, 0.333, 1.000, 1.000, 1.000, 0.750, 1.000}
+  curve c["ConfiguredButton"]{1.000, 0.538, 0.857, 0.375, 0.000, 0.000, 1.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,13 +67,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 3 of 3 | 100% |
-| Design Token Compliance | 0.12 | 60% | 1 of 4 | 17%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | API Design | 0.10 | 70% | 5 of 6 | 86% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -88,13 +87,12 @@ radar-beta
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
 | Boolean inputs | API Design | 0% | Booleans that describe one choice between states are a single input listing the states. | Replace mutually exclusive boolean inputs with a single enum: isLoading / isEnabled. |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 19 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: style, buttonText, onClick, isLoading, size, intent, isEnabled, icon, iconSide, modifier. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -106,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,11 +132,11 @@ Surface               1 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ButtonContrast](spark-buttoncontrast.md) | — | 90.2 |
-| [ButtonFilled](spark-buttonfilled.md) | — | 92.9 |
-| [ButtonGhost](spark-buttonghost.md) | — | 92.2 |
-| [ButtonOutlined](spark-buttonoutlined.md) | — | 83.3 |
-| [ButtonTinted](spark-buttontinted.md) | — | 90.6 |
+| [ButtonContrast](spark-buttoncontrast.md) | — | 90.5 |
+| [ButtonFilled](spark-buttonfilled.md) | — | 93.2 |
+| [ButtonGhost](spark-buttonghost.md) | — | 92.5 |
+| [ButtonOutlined](spark-buttonoutlined.md) | — | 83.8 |
+| [ButtonTinted](spark-buttontinted.md) | — | 90.9 |
 
 ## How it compares
 
@@ -152,10 +149,10 @@ quadrantChart
     ConfiguredIconButton: [0.82, 0.50]
     ConfiguredRebrandedIconButton: [0.25, 0.36]
     ConfiguredIconToggleButton: [0.17, 0.50]
-    ButtonToggle: [0.16, 0.61]
-    IconButton: [0.16, 0.63]
-    SparkChip: [0.14, 0.77]
-    RouteToRebrandedIconButton: [0.10, 0.78]
+    ButtonToggle: [0.16, 0.55]
+    IconButton: [0.16, 0.73]
+    SparkChip: [0.14, 0.80]
+    RouteToRebrandedIconButton: [0.10, 0.74]
     IconButtonContrast +1 tied: [0.08, 0.90]
 ```
 
@@ -177,18 +174,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 2 | [IconButtonContrast](spark-iconbuttoncontrast.md), [IconButtonGhost](spark-iconbuttonghost.md) |
 | 0.39 | 3 | [IconButtonFilled](spark-iconbuttonfilled.md), [IconButtonOutlined](spark-iconbuttonoutlined.md), [IconButtonTinted](spark-iconbuttontinted.md) |
 | 0.39 | 1 | [TextFieldIconButton](spark-textfieldiconbutton.md) |
-| 0.40 | 1 | [RouteToRebrandedButton](spark-routetorebrandedbutton.md) |
+| 0.39 | 1 | [RouteToRebrandedButton](spark-routetorebrandedbutton.md) |
 | 0.40 | 1 | [ButtonFilled](spark-buttonfilled.md) |
 | 0.40 | 1 | [SparkChipSelectable](spark-sparkchipselectable.md) |
 | 0.41 | 2 | [ButtonContrast](spark-buttoncontrast.md), [ButtonGhost](spark-buttonghost.md) |
-| 0.41 | 1 | [SparkButton](spark-sparkbutton.md) |
 | 0.41 | 1 | [SparkButtonGhost](spark-sparkbuttonghost.md) |
-| 0.41 | 1 | [SparkIconButton](spark-sparkiconbutton.md) |
+| 0.41 | 1 | [SparkButton](spark-sparkbutton.md) |
 | 0.41 | 1 | [SparkButtonContrast](spark-sparkbuttoncontrast.md) |
+| 0.41 | 1 | [SparkIconButton](spark-sparkiconbutton.md) |
 | 0.41 | 2 | [Checkbox](spark-checkbox.md), [Standalone](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
 | 0.41 | 1 | [ConfiguredHighlightedCard](spark-catalog-configuredhighlightedcard.md) |
-| 0.41 | 1 | [ConfigedCheckbox](spark-catalog-configedcheckbox.md) |
-| 0.42 | 1 | [SegmentWrapper](spark-segmentwrapper.md) |
+| 0.41 | 1 | [SegmentWrapper](spark-segmentwrapper.md) |
+| 0.42 | 1 | [ConfigedCheckbox](spark-catalog-configedcheckbox.md) |
 | 0.42 | 1 | [ConfiguredRebrandedButton](spark-catalog-configuredrebrandedbutton.md) |
 | 0.42 | 1 | [ButtonOutlined](spark-buttonoutlined.md) |
 | 0.42 | 1 | [ConfiguredChip](spark-catalog-configuredchip.md) |
@@ -208,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/buttons/ButtonsConfigurator.kt`
-- Read on 2026-12-02
-- Fingerprint `f48380e6e524`
+- Read on 2026-12-04
+- Fingerprint `1476b7c6c67f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

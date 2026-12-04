@@ -44,9 +44,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/carousel-item/carousel-item.ts:WaCarouselItem
   - radix-ui/primitives#packages/react/dropdown-menu/src/dropdown-menu.tsx:DropdownMenuContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d6cc11a6e9bc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 98a6205bb68c
 ---
 
 # MenuGroup
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 32% | Raw bundle is 36253 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -142,9 +136,9 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MenuGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    ButtonGroup: [0.82, 0.56]
-    ChipGroup: [0.65, 0.90]
-    FloatButtonGroup: [0.49, 0.50]
+    ButtonGroup: [0.82, 0.60]
+    ChipGroup: [0.66, 0.90]
+    FloatButtonGroup: [0.50, 0.54]
     WaCarouselItem: [0.24, 0.71]
     DropdownMenuContent: [0.15, 0.76]
     AlertDialogAction +34 tied: [0.08, 0.68]
@@ -157,8 +151,8 @@ quadrantChart
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.16 | 1 | [ButtonGroup](../tusen-ai-naive-ui/naive-ui-buttongroup.md) |
-| 0.18 | 1 | [ChipGroup](../acme-design-system/fixture-feature-vue-indirection-chipgroup.md) |
-| 0.19 | 1 | [FloatButtonGroup](../tusen-ai-naive-ui/naive-ui-floatbuttongroup.md) |
+| 0.17 | 1 | [ChipGroup](../acme-design-system/fixture-feature-vue-indirection-chipgroup.md) |
+| 0.18 | 1 | [FloatButtonGroup](../tusen-ai-naive-ui/naive-ui-floatbuttongroup.md) |
 | 0.20 | 1 | [WaCarouselItem](../shoelace-style-webawesome/awesome-me-webawesome-wacarouselitem.md) |
 | 0.21 | 1 | [DropdownMenuContent](radix-ui-react-dropdown-menu-dropdownmenucontent.md) |
 | 0.21 | 35 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) and 29 more |
@@ -170,7 +164,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `packages/react/menu/src/menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `d6cc11a6e9bc`
+- Read on 2026-12-04
+- Fingerprint `98a6205bb68c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

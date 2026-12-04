@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 61.5
+version: 5.1.0
+score: 59.28
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.6667
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/CornerRadius/Illustration/CornerRadiusIllustrationView.swift:CornerRadiusIllustrationView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Color/ColorItemView.swift:ColorItemShape
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: efa7b36bc7db
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: eadc2d5ba9c2
 ---
 
 # Colors
 
-[← all components](../../README.md) · 61.5 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 59.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: efa7b36bc7db
 radar-beta
   title Colors
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["Colors"]{1.000, 0.500, 0.667, 0.000, 0.333, 0.583, 1.000, 0.375, 1.000}
+  curve c["Colors"]{1.000, 0.500, 0.667, 0.000, 0.000, 0.583, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 6 | 67%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 58%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -125,12 +124,12 @@ quadrantChart
     Colors: [0.93, 0.50] radius: 8, color: #1a7f37
     LabeledSwitchGroupExample: [0.82, 0.54]
     BorderIllustrationView +2 tied: [0.80, 0.90]
-    ColorItemShape: [0.59, 0.89]
-    CheckboxDemo +1 tied: [0.55, 0.43]
-    SwitchDemo: [0.26, 0.45]
-    ToggleDemo: [0.19, 0.43]
-    DismissableLayerBranch: [0.09, 0.67]
-    DateTimePicker: [0.08, 0.56]
+    ColorItemShape: [0.60, 0.89]
+    CheckboxDemo +1 tied: [0.55, 0.47]
+    SwitchDemo: [0.26, 0.49]
+    ToggleDemo: [0.19, 0.47]
+    DismissableLayerBranch: [0.09, 0.70]
+    DateTimePicker: [0.08, 0.59]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -177,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/Color.kt`
-- Read on 2026-12-02
-- Fingerprint `efa7b36bc7db`
+- Read on 2026-12-04
+- Fingerprint `eadc2d5ba9c2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

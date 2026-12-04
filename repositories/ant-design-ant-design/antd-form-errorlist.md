@@ -44,9 +44,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/link-box/LinkBoxRaised.tsx:LinkBox.Raised
   - ant-design/ant-design#components/list/Item.tsx:List.Item
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cb9788ae3bee
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d448324d961f
 ---
 
 # Form.ErrorList
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 5 of 5 | 94% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 21%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -109,7 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,13 +134,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Form.ErrorList: [0.93, 0.50] radius: 8, color: #1a7f37
-    Table.Body: [0.82, 0.52]
+    Table.Body: [0.82, 0.54]
     Form.List: [0.66, 0.48]
     Indicator: [0.38, 0.10]
-    LinkBox.Raised: [0.32, 0.60]
-    List.Item: [0.26, 0.48]
-    PurePanel · antd: [0.19, 0.34]
-    StatusProvider: [0.08, 0.14]
+    LinkBox.Raised: [0.32, 0.63]
+    List.Item: [0.24, 0.48]
+    PurePanel · antd: [0.20, 0.34]
+    StatusProvider: [0.09, 0.14]
     Button.Group: [0.08, 0.57]
 ```
 
@@ -159,13 +158,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.27 | 1 | [List.Item](antd-list-item.md) |
 | 0.28 | 1 | [PurePanel · antd](antd-components-float-button-purepanel-purepanel.md) |
-| 0.29 | 1 | [StatusProvider](antd-statusprovider.md) |
+| 0.28 | 1 | [StatusProvider](antd-statusprovider.md) |
 | 0.29 | 1 | [Button.Group](antd-button-group.md) |
 | 0.29 | 1 | [NzResizeHandles](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzresizehandles.md) |
 | 0.29 | 1 | [PureList · antd](antd-components-notification-purelist-purelist.md) |
 | 0.29 | 1 | [PureList · antd](antd-components-message-purelist-purelist.md) |
-| 0.29 | 1 | [Rate](antd-rate.md) |
 | 0.29 | 1 | [PurePanel · antd](antd-components-popover-purepanel-purepanel.md) |
+| 0.29 | 1 | [Rate](antd-rate.md) |
 | 0.29 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.29 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.29 | 1 | [SubItem](../huntabyte-bits-ui/docs-subitem.md) |
@@ -174,22 +173,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
 | 0.30 | 1 | [FormItemInput](antd-formiteminput.md) |
 | 0.30 | 1 | [Menu.Item](antd-menu-item.md) |
-| 0.30 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
 | 0.30 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
+| 0.30 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
 | 0.30 | 1 | [PurePanel · antd](antd-components-popconfirm-purepanel-purepanel.md) |
 | 0.30 | 1 | [Menu.SubMenu](antd-menu-submenu.md) |
 | 0.30 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.30 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
+| 0.30 | 1 | [MotionContent](antd-motioncontent.md) |
 | 0.30 | 1 | [BackTop](antd-components-float-button-backtop-backtop.md) |
-| 0.31 | 1 | [MotionContent](antd-motioncontent.md) |
 | 0.31 | 1 | [SparkButtonImage](../leboncoin-spark-ios/sparkcomponentbutton-sparkbuttonimage.md) |
 | 0.31 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
+| 0.31 | 2 | [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md), [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md) |
 | 0.31 | 1 | [OverrideProvider](antd-overrideprovider.md) |
 | 0.31 | 1 | [Item · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-raycast-item-item.md) |
-| 0.31 | 2 | [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md), [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md) |
 | 0.31 | 1 | [ConfirmOkBtn](antd-confirmokbtn.md) |
-| 0.31 | 1 | [DemoCodeContainer](../huntabyte-bits-ui/docs-democodecontainer.md) |
 | 0.31 | 1 | [ConfirmCancelBtn](antd-confirmcancelbtn.md) |
+| 0.31 | 1 | [DemoCodeContainer](../huntabyte-bits-ui/docs-democodecontainer.md) |
 | 0.31 | 1 | [Form.Provider](antd-form-provider.md) |
 
 > [!NOTE]
@@ -199,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/form/ErrorList.tsx`
-- Read on 2026-12-02
-- Fingerprint `cb9788ae3bee`
+- Read on 2026-12-04
+- Fingerprint `d448324d961f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

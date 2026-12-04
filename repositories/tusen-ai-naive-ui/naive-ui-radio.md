@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 65.81
+score: 68
 dimensions:
   accessibility: 0.6923
   api-design: 1
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 11
+  versioning: 1
+findings: 10
 failing:
   - changelog
   - component-description
@@ -30,7 +30,6 @@ failing:
   - few-runtime-dependencies
   - form-field-name
   - form-integration
-  - semver-compliance
   - test-existence
   - usage-examples
   - usage-guidance
@@ -41,14 +40,14 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/segmented/segmented-item.component.ts:NzSegmentedItem
   - tusen-ai/naive-ui#src/input/src/WordCount.tsx:WordCount
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5771f830a956
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6e6265b85cad
 ---
 
 # Radio
 
-[← all components](../../README.md) · 65.8 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 68.0 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -58,7 +57,7 @@ fingerprint: 5771f830a956
 radar-beta
   title Radio
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Radio"]{0.692, 1.000, 1.000, 0.200, 0.000, 0.500, 1.000, 1.000, 0.600, 0.333, 1.000}
+  curve c["Radio"]{0.692, 1.000, 1.000, 0.200, 0.000, 0.500, 1.000, 1.000, 0.600, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,11 +72,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -93,7 +92,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -104,9 +102,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,13 +133,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Radio: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioButton: [0.82, 0.54]
-    TableSelectionCheckbox: [0.25, 0.52]
-    NzSkeletonElementImage: [0.23, 0.81]
-    NzSegmentedItem: [0.17, 0.53]
+    RadioButton: [0.82, 0.53]
+    TableSelectionCheckbox: [0.25, 0.48]
+    NzSkeletonElementImage: [0.23, 0.69]
+    NzSegmentedItem: [0.17, 0.46]
     WordCount: [0.16, 0.60]
-    LogLoader: [0.09, 0.22]
-    NzHighlight: [0.08, 0.39]
+    LogLoader: [0.09, 0.27]
+    NzHighlight: [0.08, 0.34]
     Switch: [0.08, 0.10]
 ```
 
@@ -166,33 +162,33 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [DataTable](naive-ui-datatable.md) |
 | 0.32 | 1 | [Datetimerange](naive-ui-datetimerange.md) |
 | 0.32 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
-| 0.33 | 1 | [Month](naive-ui-month.md) |
+| 0.32 | 1 | [Month](naive-ui-month.md) |
 | 0.33 | 1 | [DatePicker](naive-ui-datepicker.md) |
 | 0.33 | 1 | [LogLine](naive-ui-logline.md) |
 | 0.33 | 1 | [AccordionDemoCustomItem](../huntabyte-bits-ui/docs-accordiondemocustomitem.md) |
-| 0.33 | 1 | [Monthrange](naive-ui-monthrange.md) |
 | 0.33 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
-| 0.33 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
+| 0.33 | 1 | [Monthrange](naive-ui-monthrange.md) |
 | 0.33 | 1 | [P](naive-ui-p.md) |
 | 0.33 | 1 | [Datetime](naive-ui-datetime.md) |
 | 0.34 | 1 | [NzBreadCrumbItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbitem.md) |
 | 0.34 | 1 | [Blockquote](naive-ui-blockquote.md) |
 | 0.34 | 1 | [RovingFocusGroupItem](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroupitem.md) |
-| 0.34 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
-| 0.34 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.34 | 1 | [ContextMenuTrigger](../radix-ui-primitives/radix-ui-react-context-menu-contextmenutrigger.md) |
+| 0.34 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.34 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
 | 0.34 | 1 | [Date](naive-ui-date.md) |
 | 0.34 | 1 | [Typography.Paragraph](../ant-design-ant-design/antd-typography-paragraph.md) |
 | 0.34 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.34 | 1 | [Daterange](naive-ui-daterange.md) |
+| 0.34 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.34 | 1 | [GradientText](naive-ui-gradienttext.md) |
 | 0.34 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
-| 0.34 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
-| 0.35 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
+| 0.34 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
+| 0.35 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.35 | 1 | [SegmentedGauge.Label](../leboncoin-spark-web/spark-ui-components-segmentedgauge-label.md) |
 | 0.35 | 1 | [Home](../tailwindlabs-headlessui/playground-react-page-examples-switch-switch-with-pure-tailwind-50fa8f3c-home.md) |
 | 0.35 | 1 | [SliderThumbTrigger](../radix-ui-primitives/radix-ui-react-slider-sliderthumbtrigger.md) |
+| 0.35 | 1 | [Message](naive-ui-message.md) |
 
 > [!NOTE]
 >
@@ -201,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/radio/src/Radio.tsx`
-- Read on 2026-12-02
-- Fingerprint `5771f830a956`
+- Read on 2026-12-04
+- Fingerprint `6e6265b85cad`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

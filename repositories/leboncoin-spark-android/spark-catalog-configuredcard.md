@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 68
+version: 5.1.0
+score: 65.78
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -35,18 +35,18 @@ failing:
 similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/card/CardHighlightedConfigurator.kt:ConfiguredHighlightedCard
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/buttons/RebrandedButtonsConfigurator.kt:ConfiguredRebrandedButton
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipDashed.kt:ChipDashed
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipOutlined.kt:ChipOutlined
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipTinted.kt:ChipTinted
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/modal/ModalConfigurator.kt:MainButton
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/modal/ModalConfigurator.kt:SupportButton
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/tracker/ProgressTracker.kt:ProgressTracker
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 28476f9d7824
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ec02e6cb8dfb
 ---
 
 # ConfiguredCard
 
-[← all components](../../README.md) · 68.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 65.8 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -56,7 +56,7 @@ fingerprint: 28476f9d7824
 radar-beta
   title ConfiguredCard
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["ConfiguredCard"]{1.000, 0.833, 0.375, 0.000, 0.333, 1.000, 1.000, 0.750, 1.000}
+  curve c["ConfiguredCard"]{1.000, 0.833, 0.375, 0.000, 0.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -100,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -118,14 +117,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ConfiguredCard: [0.93, 0.50] radius: 8, color: #1a7f37
-    ConfiguredHighlightedCard: [0.82, 0.54]
-    ConfiguredRebrandedButton: [0.77, 0.51]
-    ChipDashed: [0.74, 0.90]
-    ChipOutlined +1 tied: [0.72, 0.90]
-    MainButton · spark-catalog +1 tied: [0.65, 0.49]
-    ProgressTracker: [0.47, 0.74]
-    NavHostSpark: [0.33, 0.48]
-    FilterDropdownInput: [0.08, 0.33]
+    ConfiguredHighlightedCard: [0.82, 0.57]
+    ConfiguredRebrandedButton: [0.78, 0.53]
+    MainButton · spark-catalog +1 tied: [0.66, 0.48]
+    ProgressTracker: [0.49, 0.90]
+    NavHostSpark: [0.36, 0.47]
+    FilterDropdownInput: [0.12, 0.29]
+    AccordionPanel +1 tied: [0.10, 0.29]
+    MainButton · spark-catalog +1 tied: [0.08, 0.47]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -138,12 +137,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.23 | 1 | [ConfiguredHighlightedCard](spark-catalog-configuredhighlightedcard.md) |
 | 0.23 | 1 | [ConfiguredRebrandedButton](spark-catalog-configuredrebrandedbutton.md) |
-| 0.24 | 1 | [ChipDashed](spark-chipdashed.md) |
-| 0.24 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
 | 0.24 | 2 | [MainButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-supportbutton.md) |
 | 0.25 | 1 | [ProgressTracker](spark-progresstracker.md) |
 | 0.25 | 1 | [NavHostSpark](spark-catalog-navhostspark.md) |
-| 0.27 | 1 | [FilterDropdownInput](../mui-base-ui/base-ui-react-filterdropdowninput.md) |
+| 0.26 | 1 | [FilterDropdownInput](../mui-base-ui/base-ui-react-filterdropdowninput.md) |
 | 0.27 | 2 | [AccordionPanel](../mui-base-ui/base-ui-react-accordionpanel.md), [CollapsiblePanel](../mui-base-ui/base-ui-react-collapsiblepanel.md) |
 | 0.27 | 2 | [MainButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-supportbutton.md) |
 | 0.27 | 1 | [AccordionTrigger](../mui-base-ui/base-ui-react-accordiontrigger.md) |
@@ -152,7 +149,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 2 | [ComboboxTrigger](../mui-base-ui/base-ui-react-comboboxtrigger.md), [SelectTrigger](../mui-base-ui/base-ui-react-selecttrigger.md) |
 | 0.27 | 11 | [ComboboxGroupLabel](../mui-base-ui/base-ui-react-comboboxgrouplabel.md), [DialogDescription](../mui-base-ui/base-ui-react-dialogdescription.md), [DialogTitle](../mui-base-ui/base-ui-react-dialogtitle.md), [FieldDescription](../mui-base-ui/base-ui-react-fielddescription.md), [FieldsetLegend](../mui-base-ui/base-ui-react-fieldsetlegend.md), [FilterDropdownList](../mui-base-ui/base-ui-react-filterdropdownlist.md) and 5 more |
 | 0.27 | 1 | [IconExampleScreen](spark-catalog-iconexamplescreen.md) |
-| 0.28 | 3 | [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md), [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md), [DialogClose](../mui-base-ui/base-ui-react-dialogclose.md) |
+| 0.27 | 5 | [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md), [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md), [DialogClose](../mui-base-ui/base-ui-react-dialogclose.md), [FilterDropdownClear](../mui-base-ui/base-ui-react-filterdropdownclear.md), [PopoverClose](../mui-base-ui/base-ui-react-popoverclose.md) |
+| 0.28 | 1 | [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) |
 
 > [!NOTE]
 >
@@ -161,7 +159,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/card/CardConfigurator.kt`
-- Read on 2026-12-02
-- Fingerprint `28476f9d7824`
+- Read on 2026-12-04
+- Fingerprint `ec02e6cb8dfb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

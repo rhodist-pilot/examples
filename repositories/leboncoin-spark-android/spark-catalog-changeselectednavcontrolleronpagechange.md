@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 60.19
+version: 5.1.0
+score: 58.1
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.2857
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/icons/IconExampleScreen.kt:IconExampleScreen
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/Viewer/FileUploadPreviewPDFViewer.swift:FileUploadPreviewPDFViewer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2ae61767eeb4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8ae2853124b2
 ---
 
 # ChangeSelectedNavControllerOnPageChange
 
-[← all components](../../README.md) · 60.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 58.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -59,7 +59,7 @@ fingerprint: 2ae61767eeb4
 radar-beta
   title ChangeSelectedNavControllerOnPageChange
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ChangeSelectedNavControllerOnPageChange"]{1.000, 0.750, 0.286, 0.000, 0.333, 1.000, 1.000, 0.000, 0.375, 1.000}
+  curve c["ChangeSelectedNavControllerOnPageChange"]{1.000, 0.750, 0.286, 0.000, 0.000, 1.000, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 2 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,9 +129,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ConfiguratorComponentsScreen](spark-catalog-configuratorcomponentsscreen.md) | 59.1 |
-| [IconDemoScreen](spark-catalog-icondemoscreen.md) | 61.7 |
-| [ComponentsScreen](spark-catalog-componentsscreen.md) | 62.1 |
+| [ConfiguratorComponentsScreen](spark-catalog-configuratorcomponentsscreen.md) | 57.1 |
+| [IconDemoScreen](spark-catalog-icondemoscreen.md) | 59.6 |
+| [ComponentsScreen](spark-catalog-componentsscreen.md) | 60.1 |
 
 ## How it compares
 
@@ -143,13 +142,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ChangeSelectedNavControllerOnPageChange: [0.93, 0.50] radius: 8, color: #1a7f37
     MonitorPagerChanges: [0.82, 0.43]
-    FileUploadPreviewImageViewer: [0.52, 0.90]
-    TrackScrollJank: [0.35, 0.43]
-    IconExampleScreen: [0.29, 0.43]
+    FileUploadPreviewImageViewer: [0.54, 0.90]
+    TrackScrollJank: [0.37, 0.44]
+    IconExampleScreen: [0.29, 0.44]
     FileUploadPreviewPDFViewer +2 tied: [0.20, 0.80]
-    LegacyClient +4 tied: [0.13, 0.29]
-    MainButton · spark-catalog +1 tied: [0.11, 0.66]
-    IconDemoScreen: [0.08, 0.54]
+    LegacyClient +4 tied: [0.14, 0.35]
+    MainButton · spark-catalog +1 tied: [0.11, 0.65]
+    StepperAnimateScenario +1 tied: [0.08, 0.38]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -160,26 +159,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.02 | 1 | [MonitorPagerChanges](spark-catalog-monitorpagerchanges.md) |
+| 0.03 | 1 | [MonitorPagerChanges](spark-catalog-monitorpagerchanges.md) |
 | 0.08 | 1 | [FileUploadPreviewImageViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewimageviewer.md) |
 | 0.12 | 1 | [TrackScrollJank](spark-catalog-trackscrolljank.md) |
 | 0.13 | 1 | [IconExampleScreen](spark-catalog-iconexamplescreen.md) |
 | 0.15 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
 | 0.16 | 5 | [LegacyClient](../sveltejs-svelte/svelte-legacyclient.md), [LegacyServer](../sveltejs-svelte/svelte-legacyserver.md), [Migrate](../sveltejs-svelte/svelte-migrate.md), [Print](../sveltejs-svelte/svelte-print.md), [Server](../sveltejs-svelte/svelte-server.md) |
 | 0.17 | 2 | [MainButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-supportbutton.md) |
-| 0.17 | 1 | [IconDemoScreen](spark-catalog-icondemoscreen.md) |
 | 0.17 | 2 | [StepperAnimateScenario](spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](spark-catalog-stepperinputanimatescenario.md) |
-| 0.18 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
-| 0.18 | 2 | [App · next](../vercel-next-js/next-app.md), [App · next](../vercel-next-js/next-app.md) |
+| 0.17 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
+| 0.17 | 2 | [App · next](../vercel-next-js/next-app.md), [App · next](../vercel-next-js/next-app.md) |
+| 0.17 | 1 | [IconDemoScreen](spark-catalog-icondemoscreen.md) |
+| 0.17 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
+| 0.17 | 1 | [CatchAllPage](../tailwindlabs-headlessui/playground-react-catchallpage.md) |
 | 0.18 | 2 | [MainButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-supportbutton.md) |
-| 0.18 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
-| 0.18 | 1 | [CatchAllPage](../tailwindlabs-headlessui/playground-react-catchallpage.md) |
 | 0.18 | 1 | [ConfiguratorComponentScreen](spark-catalog-configuratorcomponentscreen.md) |
 | 0.18 | 1 | [CodeHighlighter](../ant-design-x/ant-design-x-codehighlighter.md) |
-| 0.18 | 1 | [SwitchCardPreviewContent](spark-switchcardpreviewcontent.md) |
 | 0.18 | 1 | [DefaultRenderEmpty](../ant-design-ant-design/antd-defaultrenderempty.md) |
-| 0.19 | 1 | [DropdownMenuDemoTransition](../huntabyte-bits-ui/docs-dropdownmenudemotransition.md) |
+| 0.18 | 1 | [DropdownMenuDemoTransition](../huntabyte-bits-ui/docs-dropdownmenudemotransition.md) |
 | 0.19 | 1 | [TeleportStub](../vuejs-test-utils/vue-test-utils-teleportstub.md) |
+| 0.19 | 1 | [SwitchCardPreviewContent](spark-switchcardpreviewcontent.md) |
 | 0.19 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
 | 0.19 | 1 | [ToggleGroupDemo](../huntabyte-bits-ui/docs-togglegroupdemo.md) |
 | 0.19 | 1 | [BadgeIntentPreview](spark-badgeintentpreview.md) |
@@ -194,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/navigation/AssistContent.kt`
-- Read on 2026-12-02
-- Fingerprint `2ae61767eeb4`
+- Read on 2026-12-04
+- Fingerprint `8ae2853124b2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

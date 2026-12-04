@@ -44,9 +44,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/appbar/TopAppBar.kt:TopAppBarLayout
   - ant-design/ant-design#components/drawer/DrawerPanel.tsx:DrawerPanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a388c6403f1a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fb125f0446b1
 ---
 
 # InfiniteScroll
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 74% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 33%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 44%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -117,7 +117,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -148,14 +147,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     InfiniteScroll: [0.93, 0.50] radius: 8, color: #1a7f37
-    Spin: [0.82, 0.88]
-    Carousel: [0.44, 0.85]
+    Spin: [0.82, 0.87]
+    Carousel: [0.44, 0.84]
     Watermark · antd: [0.33, 0.73]
-    TopAppBarLayout: [0.18, 0.83]
-    DrawerPanel: [0.15, 0.69]
+    TopAppBarLayout: [0.19, 0.79]
+    DrawerPanel: [0.16, 0.68]
     Circle: [0.13, 0.80]
-    Carousel.Slide: [0.09, 0.90]
-    Empty: [0.08, 0.75]
+    Carousel.Slide: [0.10, 0.90]
+    Empty: [0.08, 0.74]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -183,27 +182,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [Line](../ant-design-ant-design/antd-line.md) |
 | 0.41 | 1 | [SparkSegmentedGauge](../leboncoin-spark-android/spark-sparksegmentedgauge.md) |
 | 0.41 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
-| 0.41 | 1 | [Steps](../ant-design-ant-design/antd-components-progress-steps-steps.md) |
+| 0.42 | 1 | [Steps](../ant-design-ant-design/antd-components-progress-steps-steps.md) |
 | 0.42 | 1 | [Badge](../ant-design-ant-design/antd-badge.md) |
 | 0.42 | 1 | [Badge.Ribbon](../ant-design-ant-design/antd-badge-ribbon.md) |
 | 0.42 | 1 | [Space](../ant-design-ant-design/antd-space.md) |
 | 0.42 | 1 | [Meta](../ant-design-ant-design/antd-meta.md) |
-| 0.42 | 1 | [Affix](../ant-design-ant-design/antd-affix.md) |
 | 0.42 | 1 | [SparkBadgedBox](../leboncoin-spark-android/spark-sparkbadgedbox.md) |
+| 0.42 | 1 | [Affix](../ant-design-ant-design/antd-affix.md) |
 | 0.42 | 1 | [FileUploadButton](../leboncoin-spark-android/spark-fileuploadbutton.md) |
 | 0.42 | 1 | [Watermark · naive-ui](../tusen-ai-naive-ui/naive-ui-watermark.md) |
-| 0.43 | 1 | [Card.Meta](../ant-design-ant-design/antd-card-meta.md) |
 | 0.43 | 1 | [LabelledDivider](../leboncoin-spark-android/spark-labelleddivider.md) |
 | 0.43 | 1 | [Transfer.List](../ant-design-ant-design/antd-transfer-list.md) |
-| 0.43 | 1 | [SparkDropdownMenuItem](../leboncoin-spark-android/spark-sparkdropdownmenuitem.md) |
+| 0.43 | 1 | [Card.Meta](../ant-design-ant-design/antd-card-meta.md) |
 | 0.43 | 1 | [SparkToggleLabelledContainer](../leboncoin-spark-android/spark-sparktogglelabelledcontainer.md) |
+| 0.43 | 1 | [SparkDropdownMenuItem](../leboncoin-spark-android/spark-sparkdropdownmenuitem.md) |
 | 0.43 | 1 | [SparkNavigationBar](../leboncoin-spark-android/spark-sparknavigationbar.md) |
 | 0.43 | 1 | [FixedHolder](../react-component-table/rc-component-table-fixedholder.md) |
 | 0.43 | 2 | [ListItem](../leboncoin-spark-android/spark-listitem.md), [SparkListItem](../leboncoin-spark-android/spark-sparklistitem.md) |
 | 0.43 | 1 | [BackTop](../ant-design-ant-design/antd-components-float-button-backtop-backtop.md) |
-| 0.43 | 1 | [PurePanel](../ant-design-ant-design/antd-components-notification-purepanel-purepanel.md) |
-| 0.43 | 1 | [SparkAvatar](../leboncoin-spark-android/spark-sparkavatar.md) |
 | 0.43 | 1 | [BackdropScaffold](../leboncoin-spark-android/spark-catalog-backdropscaffold.md) |
+| 0.43 | 1 | [SparkAvatar](../leboncoin-spark-android/spark-sparkavatar.md) |
+| 0.43 | 1 | [PurePanel](../ant-design-ant-design/antd-components-notification-purepanel-purepanel.md) |
 | 0.43 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
 
 > [!NOTE]
@@ -213,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `a388c6403f1a`
+- Read on 2026-12-04
+- Fingerprint `fb125f0446b1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

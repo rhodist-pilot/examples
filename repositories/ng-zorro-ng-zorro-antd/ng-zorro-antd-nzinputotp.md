@@ -47,9 +47,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/tree/tree-drop-indicator.component.ts:NzTreeDropIndicator
   - NG-ZORRO/ng-zorro-antd#components/upload/upload-btn.component.ts:NzUploadBtn
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 76be3d8a8475
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 273e5113bf14
 ---
 
 # NzInputOtp
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -97,7 +97,7 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzLength, nzSize, disabled, nzStatus, nzFormatter, nzMask. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -124,12 +124,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `components/input/input-otp.component.ts:200` | `unicorn/no-new-array` | error | Do not use `new Array(singleArgument)`. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -158,12 +152,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzInputOtp: [0.93, 0.50] radius: 8, color: #1a7f37
     NzRadioGroup: [0.82, 0.58]
-    NzSiderTrigger: [0.37, 0.61]
-    PasswordToggleFieldInput: [0.27, 0.46]
-    NzTreeDropIndicator: [0.20, 0.60]
-    NzUploadBtn: [0.16, 0.23]
-    RootCmp: [0.09, 0.31]
-    Searchbar: [0.09, 0.39]
+    NzSiderTrigger: [0.36, 0.61]
+    PasswordToggleFieldInput: [0.26, 0.46]
+    NzTreeDropIndicator: [0.19, 0.60]
+    NzUploadBtn: [0.15, 0.31]
+    RootCmp: [0.10, 0.31]
+    Searchbar: [0.10, 0.39]
     NzTextareaCount: [0.08, 0.90]
 ```
 
@@ -187,8 +181,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.35 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
 | 0.35 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
-| 0.35 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
 | 0.35 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
+| 0.35 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
 | 0.35 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.35 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.35 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
@@ -197,14 +191,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [TooltipTrigger](../radix-ui-primitives/radix-ui-react-tooltip-tooltiptrigger.md) |
 | 0.35 | 1 | [NDialogEnvironment](../tusen-ai-naive-ui/naive-ui-ndialogenvironment.md) |
 | 0.35 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
-| 0.36 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
-| 0.36 | 1 | [FormControl](../radix-ui-primitives/radix-ui-react-form-formcontrol.md) |
-| 0.36 | 1 | [NzResizeHandles](ng-zorro-antd-nzresizehandles.md) |
-| 0.36 | 1 | [RadioGroupItemTrigger](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitemtrigger.md) |
+| 0.35 | 1 | [NzResizeHandles](ng-zorro-antd-nzresizehandles.md) |
 | 0.36 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
+| 0.36 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
 | 0.36 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
-| 0.36 | 1 | [FormMessage](../radix-ui-primitives/radix-ui-react-form-formmessage.md) |
+| 0.36 | 1 | [FormControl](../radix-ui-primitives/radix-ui-react-form-formcontrol.md) |
+| 0.36 | 1 | [RadioGroupItemTrigger](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitemtrigger.md) |
 | 0.36 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
+| 0.36 | 1 | [FormMessage](../radix-ui-primitives/radix-ui-react-form-formmessage.md) |
 | 0.36 | 1 | [WebAwesomeFormAssociatedElement](../shoelace-style-webawesome/awesome-me-webawesome-webawesomeformassociatedelement.md) |
 | 0.36 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.36 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
@@ -217,7 +211,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/input/input-otp.component.ts`
-- Read on 2026-12-02
-- Fingerprint `76be3d8a8475`
+- Read on 2026-12-04
+- Fingerprint `273e5113bf14`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

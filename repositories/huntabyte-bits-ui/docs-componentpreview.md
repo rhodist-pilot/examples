@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/raycast/item.svelte:Item
   - ant-design/ant-design#components/form/ErrorList.tsx:Form.ErrorList
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e6b75ecf55b1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 330833aea9eb
 ---
 
 # ComponentPreview
@@ -135,10 +135,10 @@ quadrantChart
     y-axis Low quality --> High quality
     ComponentPreview: [0.93, 0.50] radius: 8, color: #1a7f37
     DemoCodeContainer: [0.82, 0.54]
-    DemoContainer: [0.50, 0.58]
-    ComponentViewable: [0.25, 0.80]
+    DemoContainer: [0.51, 0.58]
+    ComponentViewable: [0.25, 0.79]
     Item · docs: [0.22, 0.50]
-    Form.ErrorList: [0.11, 0.69]
+    Form.ErrorList: [0.11, 0.68]
     BadgedBox: [0.09, 0.89]
     NavigationRail: [0.08, 0.90]
     SubItem: [0.08, 0.50]
@@ -168,21 +168,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [PortalConsumer](bits-ui-portalconsumer.md) |
 | 0.36 | 1 | [WaCallout](../shoelace-style-webawesome/awesome-me-webawesome-wacallout.md) |
 | 0.36 | 1 | [Avatar.Group](../ant-design-ant-design/antd-avatar-group.md) |
+| 0.36 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
 | 0.36 | 1 | [Item · docs](docs-docs-src-lib-components-examples-command-vercel-item-item.md) |
 | 0.36 | 8 | [EmphasizeDim1](../leboncoin-spark-android/spark-core-emphasizedim1.md), [EmphasizeDim2](../leboncoin-spark-android/spark-core-emphasizedim2.md), [EmphasizeDim3](../leboncoin-spark-android/spark-core-emphasizedim3.md), [EmphasizeDim4](../leboncoin-spark-android/spark-core-emphasizedim4.md), [EmphasizeDim5](../leboncoin-spark-android/spark-core-emphasizedim5.md), [EmphasizeDisable](../leboncoin-spark-android/spark-core-emphasizedisable.md) and 2 more |
-| 0.36 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
 | 0.36 | 1 | [Indicator](../ant-design-ant-design/antd-indicator.md) |
+| 0.36 | 1 | [Timeline](../ant-design-ant-design/antd-timeline.md) |
+| 0.36 | 1 | [PermanentDrawerSheet](../leboncoin-spark-android/spark-permanentdrawersheet.md) |
 | 0.36 | 1 | [SparkTenantTheme](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
 | 0.36 | 1 | [Blueprint](docs-blueprint.md) |
-| 0.36 | 1 | [Timeline](../ant-design-ant-design/antd-timeline.md) |
+| 0.36 | 1 | [SnackbarHost](../leboncoin-spark-android/spark-snackbarhost.md) |
 | 0.36 | 1 | [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) |
 | 0.36 | 1 | [List.Item](../ant-design-ant-design/antd-list-item.md) |
-| 0.36 | 1 | [SnackbarHost](../leboncoin-spark-android/spark-snackbarhost.md) |
-| 0.36 | 1 | [PermanentDrawerSheet](../leboncoin-spark-android/spark-permanentdrawersheet.md) |
 | 0.36 | 1 | [StatusProvider](../ant-design-ant-design/antd-statusprovider.md) |
 | 0.36 | 1 | [Row](../ant-design-ant-design/antd-components-descriptions-row-row.md) |
+| 0.36 | 2 | [HorizontalDivider](../leboncoin-spark-android/spark-horizontaldivider.md), [VerticalDivider](../leboncoin-spark-android/spark-verticaldivider.md) |
 | 0.36 | 1 | [Form.List](../ant-design-ant-design/antd-form-list.md) |
-| 0.37 | 2 | [HorizontalDivider](../leboncoin-spark-android/spark-horizontaldivider.md), [VerticalDivider](../leboncoin-spark-android/spark-verticaldivider.md) |
 
 > [!NOTE]
 >
@@ -191,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/component-preview.svelte`
-- Read on 2026-12-02
-- Fingerprint `e6b75ecf55b1`
+- Read on 2026-12-04
+- Fingerprint `330833aea9eb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

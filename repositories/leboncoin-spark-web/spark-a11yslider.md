@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/RatingDisplay.tsx:A11yRatingDisplay
   - leboncoin/spark-web#e2e/a11y/pages/Breadcrumb.tsx:A11yBreadcrumb
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 947fc9185d0c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 213ae715ff08
 ---
 
 # A11ySlider
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -106,12 +106,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 36% | The component delivers 176.8 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 7 elements, nested 6 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -131,10 +125,10 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Slider | `@spark-ui/components/slider` | _not audited_ |
-| [Slider.Control](spark-ui-components-slider-control.md) | `@spark-ui/components/slider` | 71.6 |
-| [Slider.Indicator](spark-ui-components-slider-indicator.md) | `@spark-ui/components/slider` | 71.6 |
-| [Slider.Thumb](spark-ui-components-slider-thumb.md) | `@spark-ui/components/slider` | 76.5 |
-| [Slider.Track](spark-ui-components-slider-track.md) | `@spark-ui/components/slider` | 71.6 |
+| [Slider.Control](spark-ui-components-slider-control.md) | `@spark-ui/components/slider` | 72.4 |
+| [Slider.Indicator](spark-ui-components-slider-indicator.md) | `@spark-ui/components/slider` | 72.4 |
+| [Slider.Thumb](spark-ui-components-slider-thumb.md) | `@spark-ui/components/slider` | 77.2 |
+| [Slider.Track](spark-ui-components-slider-track.md) | `@spark-ui/components/slider` | 72.4 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -150,7 +144,7 @@ quadrantChart
     A11yChip: [0.80, 0.10]
     A11yDivider: [0.77, 0.17]
     A11yRatingDisplay: [0.30, 0.50]
-    A11yBreadcrumb: [0.27, 0.38]
+    A11yBreadcrumb: [0.26, 0.38]
     A11ySwitch: [0.25, 0.38]
     A11yKbd: [0.13, 0.17]
     A11yStepper: [0.08, 0.50]
@@ -208,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Slider.tsx`
-- Read on 2026-12-02
-- Fingerprint `947fc9185d0c`
+- Read on 2026-12-04
+- Fingerprint `213ae715ff08`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 65.15
+version: 5.1.0
+score: 62.93
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.3571
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/tabs/TabsExamples.kt:TabSimpleSample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/tabs/TabsExamples.kt:TabWithBadgeSample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "355193902394"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 053f32d28aed
 ---
 
 # Example
 
-[← all components](../../README.md) · 65.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 62.9 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: "355193902394"
 radar-beta
   title Example
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["Example"]{1.000, 0.750, 0.357, 0.000, 0.333, 1.000, 1.000, 0.375, 1.000}
+  curve c["Example"]{1.000, 0.750, 0.357, 0.000, 0.000, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 2 of 6 | 36%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -116,7 +115,7 @@ TrackScrollJank
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TrackScrollJank](spark-catalog-trackscrolljank.md) | — | 57.5 |
+| [TrackScrollJank](spark-catalog-trackscrolljank.md) | — | 55.4 |
 
 ## How it compares
 
@@ -128,10 +127,10 @@ quadrantChart
     Example: [0.93, 0.50] radius: 8, color: #1a7f37
     IconsTabsSample +4 tied: [0.82, 0.24]
     ConfiguratorComponentScreen: [0.80, 0.51]
-    CheckboxCardImageContentExample: [0.22, 0.45]
-    FileUploadPreviewPDFViewer +2 tied: [0.15, 0.78]
-    AccordionDemoMultiple +2 tied: [0.09, 0.60]
-    BitsConfig: [0.09, 0.12]
+    CheckboxCardImageContentExample: [0.21, 0.44]
+    FileUploadPreviewPDFViewer +2 tied: [0.15, 0.82]
+    BitsConfig: [0.09, 0.20]
+    AccordionDemoMultiple +2 tied: [0.09, 0.68]
     StepperAnimateScenario +1 tied: [0.08, 0.10]
     CustomItemsDropdown · spark-catalog +4 tied: [0.08, 0.24]
 ```
@@ -148,8 +147,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.04 | 1 | [ConfiguratorComponentScreen](spark-catalog-configuratorcomponentscreen.md) |
 | 0.11 | 1 | [CheckboxCardImageContentExample](spark-catalog-checkboxcardimagecontentexample.md) |
 | 0.12 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
-| 0.13 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
 | 0.13 | 1 | [BitsConfig](../huntabyte-bits-ui/bits-ui-bitsconfig.md) |
+| 0.13 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
 | 0.13 | 2 | [StepperAnimateScenario](spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](spark-catalog-stepperinputanimatescenario.md) |
 | 0.13 | 5 | [CustomItemsDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-customitemsdropdown.md), [CustomItemsDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-customitemsdropdown.md), [MultiSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-multiselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-singleselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-singleselectdropdown.md) |
 | 0.13 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
@@ -160,8 +159,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [AspectRatioDemo](../huntabyte-bits-ui/docs-aspectratiodemo.md) |
 | 0.16 | 1 | [DefaultRenderEmpty](../ant-design-ant-design/antd-defaultrenderempty.md) |
 | 0.16 | 1 | [HomeToolbar](../huntabyte-bits-ui/docs-hometoolbar.md) |
-| 0.16 | 1 | [SwitchCardPreviewContent](spark-switchcardpreviewcontent.md) |
 | 0.16 | 1 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md) |
+| 0.17 | 1 | [SwitchCardPreviewContent](spark-switchcardpreviewcontent.md) |
 | 0.17 | 8 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 2 more |
 
 > [!NOTE]
@@ -171,7 +170,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/example/Example.kt`
-- Read on 2026-12-02
-- Fingerprint `355193902394`
+- Read on 2026-12-04
+- Fingerprint `053f32d28aed`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

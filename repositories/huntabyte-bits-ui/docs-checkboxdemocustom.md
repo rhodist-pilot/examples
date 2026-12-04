@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/navigation-menu/components/navigation-menu-viewport.svelte:NavigationMenuViewport
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-thumb.svelte:ScrollAreaThumb
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fd8f2a6f9d3b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 09ebc75fc6f0
 ---
 
 # CheckboxDemoCustom
@@ -175,8 +175,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [Menubar](bits-ui-menubar.md) |
 | 0.22 | 1 | [MenubarMenu](bits-ui-menubarmenu.md) |
 | 0.22 | 1 | [AvatarDemo](docs-avatardemo.md) |
-| 0.22 | 1 | [Collapsible](bits-ui-collapsible.md) |
 | 0.22 | 1 | [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) |
+| 0.22 | 1 | [Collapsible](bits-ui-collapsible.md) |
 | 0.22 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
 | 0.22 | 1 | [NavigationMenuContentImpl](bits-ui-navigationmenucontentimpl.md) |
 | 0.22 | 3 | [ScrollAreaScrollbarAuto](bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](bits-ui-scrollareascrollbarscroll.md) |
@@ -190,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/checkbox-demo-custom.svelte`
-- Read on 2026-12-02
-- Fingerprint `fd8f2a6f9d3b`
+- Read on 2026-12-04
+- Fingerprint `09ebc75fc6f0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

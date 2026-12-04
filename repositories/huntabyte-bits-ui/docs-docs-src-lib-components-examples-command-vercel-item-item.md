@@ -44,9 +44,9 @@ similar:
   - adobe/react-spectrum#src/PressResponder.tsx:ClearPressResponder
   - leboncoin/spark-web#packages/components/src/form-field/FormFieldProvider.tsx:FormFieldProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4e1bed680b72
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 36ff24f7fd93
 ---
 
 # Item
@@ -138,8 +138,8 @@ quadrantChart
     SubItem: [0.82, 0.46]
     LocaleProvider: [0.26, 0.71]
     MotionWrapper: [0.11, 0.87]
-    ClearPressResponder +2 tied: [0.10, 0.85]
-    AccessibleIcon: [0.10, 0.88]
+    ClearPressResponder +2 tied: [0.10, 0.87]
+    AccessibleIcon: [0.09, 0.88]
     DirectionProvider +1 tied: [0.09, 0.69]
     SizeContextProvider: [0.08, 0.90]
     DisabledContextProvider: [0.08, 0.90]
@@ -177,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
 | 0.28 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
 | 0.28 | 2 | [DateRangeFieldDemo](docs-daterangefielddemo.md), [TimeRangeFieldDemo](docs-timerangefielddemo.md) |
-| 0.28 | 1 | [DemoCodeContainer](docs-democodecontainer.md) |
+| 0.28 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 
 > [!NOTE]
 >
@@ -186,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/vercel/item.svelte`
-- Read on 2026-12-02
-- Fingerprint `4e1bed680b72`
+- Read on 2026-12-04
+- Fingerprint `36ff24f7fd93`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

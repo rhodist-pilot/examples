@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 83.59
+version: 5.1.0
+score: 81.37
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.4375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0.86
@@ -37,14 +37,14 @@ similar:
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/tools/modifiers/UsageOverlay.kt:SlotArea
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/divider/Divider.kt:LabelledDivider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b4a74e3582a6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 16596f6b2da3
 ---
 
 # SparkBadgedBox
 
-[← all components](../../README.md) · 83.6 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 81.4 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -54,7 +54,7 @@ fingerprint: b4a74e3582a6
 radar-beta
   title SparkBadgedBox
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["SparkBadgedBox"]{1.000, 0.833, 0.438, 0.860, 0.333, 1.000, 1.000, 1.000, 1.000}
+  curve c["SparkBadgedBox"]{1.000, 0.833, 0.438, 0.860, 0.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -67,9 +67,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 3 of 7 | 44%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -96,7 +96,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -122,7 +121,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [BadgedBox](spark-badgedbox.md) | 86.9 |
+| [BadgedBox](spark-badgedbox.md) | 87.4 |
 
 ## How it compares
 
@@ -134,12 +133,12 @@ quadrantChart
     SparkBadgedBox: [0.93, 0.50] radius: 8, color: #1a7f37
     CatalogTabBar: [0.82, 0.10]
     NavigationBarItemLayout: [0.42, 0.28]
-    Carousel.Slides: [0.36, 0.45]
-    SlotArea: [0.29, 0.21]
-    LabelledDivider: [0.28, 0.46]
+    Carousel.Slides: [0.37, 0.49]
+    SlotArea: [0.29, 0.26]
+    LabelledDivider: [0.29, 0.46]
     BackdropStack: [0.28, 0.18]
-    CardHeading: [0.22, 0.23]
-    BadgedBox: [0.08, 0.54]
+    CardHeading: [0.23, 0.41]
+    BadgedBox: [0.08, 0.58]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -161,8 +160,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 2 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](spark-sparkpermanentnavigationdrawer.md) |
 | 0.21 | 1 | [NavigationRail](spark-navigationrail.md) |
 | 0.21 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
-| 0.21 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.21 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
+| 0.21 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.21 | 2 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md), [Carousel.Viewport](../leboncoin-spark-web/spark-ui-components-carousel-viewport.md) |
 | 0.21 | 1 | [ScenarioShowcase](catalog-scenarioshowcase.md) |
 | 0.21 | 1 | [TabLayout](spark-tablayout.md) |
@@ -176,15 +175,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.23 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
 | 0.23 | 1 | [FadeInFadeOutWithScale](spark-fadeinfadeoutwithscale.md) |
-| 0.23 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.23 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
+| 0.23 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.23 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.23 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
-| 0.24 | 1 | [ScrollingList.Controls](../leboncoin-spark-web/spark-ui-components-scrollinglist-controls.md) |
 | 0.24 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
+| 0.24 | 1 | [ScrollingList.Controls](../leboncoin-spark-web/spark-ui-components-scrollinglist-controls.md) |
 | 0.24 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
-| 0.24 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
 | 0.24 | 1 | [SparkBadge](spark-sparkbadge.md) |
+| 0.24 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
 | 0.24 | 1 | [SparkSegmentedGauge](spark-sparksegmentedgauge.md) |
 
 > [!NOTE]
@@ -194,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/badge/BadgedBox.kt`
-- Read on 2026-12-02
-- Fingerprint `b4a74e3582a6`
+- Read on 2026-12-04
+- Fingerprint `16596f6b2da3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

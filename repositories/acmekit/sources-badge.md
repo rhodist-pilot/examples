@@ -35,15 +35,15 @@ failing:
   - usage-examples
   - usage-guidance
 similar:
-  - leboncoin/spark-ios#Modules/Components/Badge/Sources/Core/View/Deprecated/BadgeUIView.swift:BadgeUIView
   - acme/design-system#installed-pods/Sources/Storefront/PriceTag.swift:PriceTag
   - leboncoin/spark-ios#Modules/Components/Checkbox/Sources/Core/View/UIKit/CheckboxControlUIView.swift:CheckboxControlUIView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Typography/TypographyItemView.swift:TypographyItemView
+  - leboncoin/spark-ios#Modules/Components/Badge/Sources/Core/View/Deprecated/BadgeUIView.swift:BadgeUIView
   - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarMainUIViewDeprecated.swift:ProgressBarMainUIViewDeprecated
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 18cbc2dcf2e1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 31756f730c91
 ---
 
 # Badge
@@ -66,7 +66,7 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 4 of 6 | 74% |
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 2 of 6 | 50%, below threshold |
@@ -80,15 +80,13 @@ radar-beta
 | Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
+| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded border properties with border tokens. |
 | Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -99,12 +97,6 @@ radar-beta
 | Tree-shakability | Performance | 0% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; it is published as a module consumers can import from. Publish it so the build can leave the rest behind. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 
 ## What it renders
 
@@ -131,14 +123,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Badge: [0.93, 0.50] radius: 8, color: #1a7f37
-    BadgeUIView: [0.82, 0.45]
-    PriceTag: [0.59, 0.13]
-    CheckboxControlUIView: [0.28, 0.57]
-    TypographyItemView: [0.15, 0.47]
-    ProgressBarMainUIViewDeprecated: [0.12, 0.89]
-    ButtonUIView: [0.12, 0.67]
-    AvatarLetterState: [0.08, 0.90]
-    SpinnerUIView: [0.08, 0.55]
+    PriceTag: [0.82, 0.36]
+    CheckboxControlUIView: [0.40, 0.51]
+    TypographyItemView: [0.23, 0.55]
+    BadgeUIView: [0.22, 0.44]
+    ProgressBarMainUIViewDeprecated: [0.19, 0.65]
+    AvatarLetterState: [0.14, 0.71]
+    SparkUIDivider: [0.09, 0.76]
+    ContentView: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -149,43 +141,43 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.07 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
 | 0.12 | 1 | [PriceTag](../acme-design-system/installed-pods-sources-storefront-pricetag.md) |
 | 0.19 | 1 | [CheckboxControlUIView](../leboncoin-spark-ios/spark-checkboxcontroluiview.md) |
 | 0.22 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
+| 0.22 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
 | 0.22 | 1 | [ProgressBarMainUIViewDeprecated](../leboncoin-spark-ios/spark-progressbarmainuiviewdeprecated.md) |
-| 0.22 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
 | 0.23 | 1 | [AvatarLetterState](../leboncoin-spark-android/spark-avatarletterstate.md) |
-| 0.23 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
-| 0.24 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
 | 0.24 | 1 | [SparkUIDivider](../leboncoin-spark-ios/spark-sparkuidivider.md) |
 | 0.24 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
 | 0.24 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
 | 0.24 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
 | 0.24 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
-| 0.25 | 1 | [IconUIView](../leboncoin-spark-ios/spark-iconuiview.md) |
 | 0.25 | 1 | [RadioButtonToggleUIView](../leboncoin-spark-ios/spark-radiobuttontoggleuiview.md) |
 | 0.26 | 1 | [SegmentedGaugeSegmentUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentuiview.md) |
+| 0.26 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
 | 0.26 | 1 | [DividerSeparatorUIView](../leboncoin-spark-ios/spark-dividerseparatoruiview.md) |
-| 0.26 | 1 | [RatingDisplayUIView](../leboncoin-spark-ios/spark-ratingdisplayuiview.md) |
 | 0.26 | 2 | [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
 | 0.26 | 1 | [Item](../leboncoin-spark-android/spark-core-item.md) |
-| 0.26 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
 | 0.26 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
-| 0.27 | 1 | [CompanyAvatarPlaceholder](../leboncoin-spark-android/spark-companyavatarplaceholder.md) |
+| 0.26 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
+| 0.26 | 1 | [CompanyAvatarPlaceholder](../leboncoin-spark-android/spark-companyavatarplaceholder.md) |
 | 0.27 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
 | 0.27 | 1 | [ProgressTrackerTrackUIView](../leboncoin-spark-ios/spark-progresstrackertrackuiview.md) |
 | 0.27 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
 | 0.27 | 1 | [RatingStarUIView](../leboncoin-spark-ios/spark-ratingstaruiview.md) |
-| 0.27 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
 | 0.27 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
-| 0.27 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
 | 0.27 | 1 | [ProgressBarContainerUIView](../leboncoin-spark-ios/spark-progressbarcontaineruiview.md) |
-| 0.27 | 1 | [ColorIndicator](../tusen-ai-naive-ui/naive-ui-colorindicator.md) |
-| 0.27 | 1 | [ColorItem](../leboncoin-spark-android/spark-core-coloritem.md) |
+| 0.27 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
+| 0.27 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
 | 0.27 | 1 | [SparkUISpinner](../leboncoin-spark-ios/spark-sparkuispinner.md) |
+| 0.27 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
+| 0.27 | 1 | [ColorItem](../leboncoin-spark-android/spark-core-coloritem.md) |
+| 0.27 | 1 | [ColorIndicator](../tusen-ai-naive-ui/naive-ui-colorindicator.md) |
 | 0.27 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
-| 0.27 | 1 | [SwitchUIView](../leboncoin-spark-ios/spark-switchuiview.md) |
+| 0.27 | 1 | [BenchmarkExampleItem](../leboncoin-spark-android/catalog-benchmarkexampleitem.md) |
+| 0.28 | 1 | [ButtonUIImageView](../leboncoin-spark-ios/spark-buttonuiimageview.md) |
+| 0.28 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
+| 0.28 | 1 | [ButtonGroupLayout](../leboncoin-spark-android/spark-catalog-buttongrouplayout.md) |
 
 > [!NOTE]
 >
@@ -194,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Sources/Badge.swift`
-- Read on 2026-12-02
-- Fingerprint `18cbc2dcf2e1`
+- Read on 2026-12-04
+- Fingerprint `31756f730c91`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

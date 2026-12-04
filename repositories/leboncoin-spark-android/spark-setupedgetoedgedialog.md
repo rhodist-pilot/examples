@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 76.31
+version: 5.1.0
+score: 74.09
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.5
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0.86
@@ -40,14 +40,14 @@ similar:
   - sveltejs/kit#tests/src/tests/utilities/is-using-keyboard/is-using-keyboard-test.svelte:IsUsingKeyboardTest
   - sveltejs/svelte#src/compiler/legacy.js:Legacy
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "9e1130352299"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f4bfd5c862c0
 ---
 
 # SetUpEdgeToEdgeDialog
 
-[← all components](../../README.md) · 76.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 74.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: "9e1130352299"
 radar-beta
   title SetUpEdgeToEdgeDialog
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["SetUpEdgeToEdgeDialog"]{1.000, 0.500, 0.500, 0.860, 0.333, 0.890, 1.000, 0.375, 1.000}
+  curve c["SetUpEdgeToEdgeDialog"]{1.000, 0.500, 0.500, 0.860, 0.000, 0.890, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 6 | 50%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -118,8 +117,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [PhoneLandscapeModalScaffold](spark-phonelandscapemodalscaffold.md) | 67.2 |
-| [PhonePortraitModalScaffold](spark-phoneportraitmodalscaffold.md) | 74.7 |
+| [PhoneLandscapeModalScaffold](spark-phonelandscapemodalscaffold.md) | 66.8 |
+| [PhonePortraitModalScaffold](spark-phoneportraitmodalscaffold.md) | 72.9 |
 
 ## How it compares
 
@@ -129,13 +128,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SetUpEdgeToEdgeDialog: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorSample: [0.82, 0.30]
-    AppCss +8 tied: [0.80, 0.20]
-    DirectiveTestHost +1 tied: [0.72, 0.19]
-    DefaultRenderEmpty: [0.59, 0.44]
-    SwitchCardPreviewContent: [0.56, 0.55]
+    ColorSample: [0.82, 0.29]
+    AppCss +8 tied: [0.80, 0.21]
+    DirectiveTestHost +1 tied: [0.72, 0.20]
+    DefaultRenderEmpty: [0.60, 0.47]
     DraggableCore: [0.54, 0.10]
-    ScrollLock: [0.21, 0.29]
+    SwitchCardPreviewContent: [0.50, 0.57]
+    ScrollLock: [0.20, 0.31]
     BadgeIntentPreview: [0.08, 0.56]
 ```
 
@@ -151,8 +150,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.12 | 9 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 3 more |
 | 0.12 | 2 | [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md), [Src](../sveltejs-language-tools/svelte-check-src.md) |
 | 0.13 | 1 | [DefaultRenderEmpty](../ant-design-ant-design/antd-defaultrenderempty.md) |
-| 0.13 | 1 | [SwitchCardPreviewContent](spark-switchcardpreviewcontent.md) |
 | 0.13 | 1 | [DraggableCore](../react-grid-layout-react-draggable/react-draggable-draggablecore.md) |
+| 0.13 | 1 | [SwitchCardPreviewContent](spark-switchcardpreviewcontent.md) |
 | 0.14 | 1 | [ScrollLock](../huntabyte-bits-ui/bits-ui-scrolllock.md) |
 | 0.14 | 1 | [BadgeIntentPreview](spark-badgeintentpreview.md) |
 | 0.14 | 4 | [MockList](../react-component-virtual-list/rc-component-virtual-list-mocklist.md), [NumberFieldDecrement](../mui-base-ui/base-ui-react-numberfielddecrement.md), [NumberFieldIncrement](../mui-base-ui/base-ui-react-numberfieldincrement.md), [OperationNode](../react-component-tabs/rc-component-tabs-operationnode.md) |
@@ -173,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/dialog/ModalScaffold.kt`
-- Read on 2026-12-02
-- Fingerprint `9e1130352299`
+- Read on 2026-12-04
+- Fingerprint `f4bfd5c862c0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

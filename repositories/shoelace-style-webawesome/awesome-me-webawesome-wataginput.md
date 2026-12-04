@@ -49,9 +49,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/number-input/number-input.ts:WaNumberInput
   - shoelace-style/webawesome#packages/webawesome/src/components/switch/switch.ts:WaSwitch
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cfecf4623b8f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: af8285a63633
 ---
 
 # WaTagInput
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 65%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 60% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -120,12 +120,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 212291 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 40889 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -186,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [WaNumberInput](awesome-me-webawesome-wanumberinput.md) |
 | 0.48 | 1 | [WaSwitch](awesome-me-webawesome-waswitch.md) |
 | 0.48 | 1 | [WaCheckbox](awesome-me-webawesome-wacheckbox.md) |
-| 0.52 | 1 | [WaSelect](awesome-me-webawesome-waselect.md) |
+| 0.51 | 1 | [WaSelect](awesome-me-webawesome-waselect.md) |
 | 0.53 | 1 | [WaSlider](awesome-me-webawesome-waslider.md) |
 | 0.53 | 1 | [WaRadioGroup](awesome-me-webawesome-waradiogroup.md) |
 | 0.55 | 1 | [WaTimeInput](awesome-me-webawesome-watimeinput.md) |
@@ -224,7 +218,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/tag-input/tag-input.ts`
-- Read on 2026-12-02
-- Fingerprint `cfecf4623b8f`
+- Read on 2026-12-04
+- Fingerprint `af8285a63633`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

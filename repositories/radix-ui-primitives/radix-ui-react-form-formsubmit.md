@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/password-toggle-field/src/password-toggle-field.tsx:PasswordToggleFieldInput
   - radix-ui/primitives#packages/react/form/src/form.tsx:FormField
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 26139b7fe053
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bd0a4b55675c
 ---
 
 # FormSubmit
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -115,12 +115,6 @@ radar-beta
 | `packages/react/form/src/form.tsx:74` | `unicorn/no-useless-fallback-in-spread` | error | Empty fallbacks in spreads are unnecessary |
 | `packages/react/form/src/form.tsx:119` | `unicorn/no-useless-fallback-in-spread` | error | Empty fallbacks in spreads are unnecessary |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -153,7 +147,7 @@ quadrantChart
     FormMessage: [0.78, 0.34]
     ToolbarButton: [0.65, 0.54]
     PasswordToggleFieldInput: [0.23, 0.38]
-    FormField: [0.21, 0.42]
+    FormField: [0.22, 0.42]
     ComponentAnatomy: [0.13, 0.10]
     NzListItemAction: [0.09, 0.42]
     AlertDialogAction +32 tied: [0.08, 0.42]
@@ -181,7 +175,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `packages/react/form/src/form.tsx`
-- Read on 2026-12-02
-- Fingerprint `26139b7fe053`
+- Read on 2026-12-04
+- Fingerprint `bd0a4b55675c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

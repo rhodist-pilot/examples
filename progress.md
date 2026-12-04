@@ -2,66 +2,52 @@
 
 [← the audit](README.md)
 
-8140 components are in both reports: 389 scored higher and 231 lower. 19 more are other versions or copies of components counted here, and are not compared on their own. The average score went from 63.7 to 63.6.
+8140 components are in both reports: 962 scored higher and 296 lower. 6 are new. 19 more are other versions or copies of components counted here, and are not compared on their own. The average score went from 63.6 to 63.9. Of that change, +0.3 came from changes to the components in both reports, and 0.0 from components arriving and leaving.
 
 ## Scores
 
-Changes to the components moved 620 scores.
+A contract change moved 315 scores, changes to the components, or to how Rhodist reads them, moved 940 scores and both together moved 3 scores. Rhodist was also updated since the last report, and a new version can read a component differently even when its code has not changed, so a score credited to a component may have moved because of Rhodist.
 
 **Largest falls**
 
 | Component | Repository | Before | After | Moved by |
 | :--- | :--- | ---: | ---: | :--- |
-| [Page](repositories/rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-password-toggle-field-page-page.md) | rhodist-pilot/primitives | 45.1 | 40.4 | component |
-| [Page](repositories/rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-scroll-area-page-page.md) | rhodist-pilot/primitives | 45.1 | 40.4 | component |
-| [Page](repositories/rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slider-page-page.md) | rhodist-pilot/primitives | 43.7 | 39.0 | component |
-| [Page](repositories/rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) | rhodist-pilot/primitives | 58.8 | 54.3 | component |
-| [Page](repositories/rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-portal-page-page.md) | rhodist-pilot/primitives | 43.7 | 39.3 | component |
-| [Page](repositories/rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-alert-dialog-page-page.md) | rhodist-pilot/primitives | 57.5 | 53.1 | component |
-| [Page](repositories/rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) | rhodist-pilot/primitives | 57.5 | 53.1 | component |
-| [Page](repositories/rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-checkbox-page-page.md) | rhodist-pilot/primitives | 57.5 | 53.1 | component |
-| [Page](repositories/rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-collapsible-page-page.md) | rhodist-pilot/primitives | 57.5 | 53.1 | component |
-| [Page](repositories/rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-context-menu-page-page.md) | rhodist-pilot/primitives | 57.5 | 53.1 | component |
+| [A11YLabel](repositories/leboncoin-spark-ios/spark-a11ylabel.md) | leboncoin/spark-ios | 82.0 | 73.7 | component or Rhodist |
+| [ButtonUIView](repositories/leboncoin-spark-ios/spark-buttonuiview.md) | leboncoin/spark-ios | 69.8 | 63.2 | component or Rhodist |
+| [TextEditorUIView](repositories/leboncoin-spark-ios/spark-texteditoruiview.md) | leboncoin/spark-ios | 80.6 | 75.6 | component or Rhodist |
+| [ChipContent](repositories/leboncoin-spark-android/spark-chipcontent.md) | leboncoin/spark-android | 79.4 | 74.6 | component or Rhodist |
+| [SparkUISlider](repositories/leboncoin-spark-ios/spark-sparkuislider.md) | leboncoin/spark-ios | 77.4 | 73.2 | component or Rhodist |
+| [ChipOutlined](repositories/leboncoin-spark-android/spark-chipoutlined.md) | leboncoin/spark-android | 88.6 | 85.0 | component or Rhodist |
+| [ChipTinted](repositories/leboncoin-spark-android/spark-chiptinted.md) | leboncoin/spark-android | 88.6 | 85.0 | component or Rhodist |
+| [SparkUIRatingDisplay](repositories/leboncoin-spark-ios/spark-sparkuiratingdisplay.md) | leboncoin/spark-ios | 76.9 | 73.6 | component or Rhodist |
+| [SparkUIXXX](repositories/leboncoin-spark-ios/spark-claude-skills-spark-component-view-template-uikit-sparkuixxx-sparkuixxx.md) | leboncoin/spark-ios | 76.3 | 73.0 | component or Rhodist |
+| [BadgeUIView](repositories/leboncoin-spark-ios/spark-badgeuiview.md) | leboncoin/spark-ios | 64.7 | 62.0 | component or Rhodist |
 
 **Largest rises**
 
 | Component | Repository | Before | After | Moved by |
 | :--- | :--- | ---: | ---: | :--- |
-| [A11yIcon](repositories/leboncoin-spark-web/spark-a11yicon.md) | leboncoin/spark-web | 54.2 | 57.5 | component |
-| [A11ySkeleton](repositories/leboncoin-spark-web/spark-a11yskeleton.md) | leboncoin/spark-web | 54.2 | 57.5 | component |
-| [A11ySpinner](repositories/leboncoin-spark-web/spark-a11yspinner.md) | leboncoin/spark-web | 54.2 | 57.5 | component |
-| [A11yToast](repositories/leboncoin-spark-web/spark-a11ytoast.md) | leboncoin/spark-web | 54.2 | 57.5 | component |
-| [CarouselImplementation](repositories/leboncoin-spark-web/spark-carouselimplementation.md) | leboncoin/spark-web | 62.8 | 66.1 | component |
-| [ScrollingListImplementation](repositories/leboncoin-spark-web/spark-scrollinglistimplementation.md) | leboncoin/spark-web | 62.8 | 66.1 | component |
-| [A11yAvatar](repositories/leboncoin-spark-web/spark-a11yavatar.md) | leboncoin/spark-web | 53.6 | 56.8 | component |
-| [A11yCheckbox](repositories/leboncoin-spark-web/spark-a11ycheckbox.md) | leboncoin/spark-web | 51.5 | 54.6 | component |
-| [A11yChip](repositories/leboncoin-spark-web/spark-a11ychip.md) | leboncoin/spark-web | 49.8 | 52.9 | component |
-| [A11yDivider](repositories/leboncoin-spark-web/spark-a11ydivider.md) | leboncoin/spark-web | 51.5 | 54.6 | component |
+| [PreviewTheme](repositories/leboncoin-spark-android/spark-core-previewtheme.md) | leboncoin/spark-android | 42.4 | 59.7 | component or Rhodist |
+| [PreviewWrapper](repositories/leboncoin-spark-android/spark-core-previewwrapper.md) | leboncoin/spark-android | 46.0 | 63.2 | component or Rhodist |
+| [TagView](repositories/leboncoin-spark-ios/sparkcomponenttag-tagview.md) | leboncoin/spark-ios | 64.4 | 81.2 | component or Rhodist |
+| [SparkTag](repositories/leboncoin-spark-ios/sparkcomponenttag-sparktag.md) | leboncoin/spark-ios | 63.2 | 79.3 | component or Rhodist |
+| [Elevated](repositories/leboncoin-spark-android/spark-elevated.md) | leboncoin/spark-android | 69.7 | 85.5 | component or Rhodist |
+| [Flat](repositories/leboncoin-spark-android/spark-flat.md) | leboncoin/spark-android | 69.7 | 85.5 | component or Rhodist |
+| [HighlightElevated](repositories/leboncoin-spark-android/spark-highlightelevated.md) | leboncoin/spark-android | 69.7 | 85.5 | component or Rhodist |
+| [HighlightFlat](repositories/leboncoin-spark-android/spark-highlightflat.md) | leboncoin/spark-android | 69.7 | 85.5 | component or Rhodist |
+| [BadgeView](repositories/leboncoin-spark-ios/sparkcomponentbadge-badgeview.md) | leboncoin/spark-ios | 67.4 | 83.1 | component or Rhodist |
+| [SparkStepper](repositories/leboncoin-spark-ios/sparkcomponentstepper-sparkstepper.md) | leboncoin/spark-ios | 61.7 | 77.1 | component or Rhodist |
 
-## Version changes
+## What is new
 
-Components in both reports that the organization's projects now list at a different version, with what each scored before and after.
-
-| Component | Repository | From | To | Before | After |
-| :--- | :--- | :--- | :--- | ---: | ---: |
-| [RefDrawerPopup](repositories/react-component-drawer/rc-component-drawer-refdrawerpopup.md) | react-component/drawer | 1.4.3 | 1.4.4 | 57.6 | 57.6 |
-| [Dropdown](repositories/react-component-dropdown/rc-component-dropdown-dropdown.md) | react-component/dropdown | 2.0.1 | 2.0.2 | 68.7 | 68.7 |
-| [Overlay](repositories/react-component-dropdown/rc-component-dropdown-overlay.md) | react-component/dropdown | 2.0.1 | 2.0.2 | 60.3 | 60.3 |
-| [InputNumber](repositories/react-component-input-number/rc-component-input-number-inputnumber.md) | react-component/input-number | 1.8.0 | 1.8.1 | 68.8 | 68.9 |
-| [Rate](repositories/react-component-rate/rc-component-rate-rate.md) | react-component/rate | 1.0.1 | 1.0.2 | 65.8 | 67.4 |
-| [Star](repositories/react-component-rate/rc-component-rate-star.md) | react-component/rate | 1.0.1 | 1.0.2 | 61.3 | 62.0 |
-| [Switch](repositories/react-component-switch/rc-component-switch-switch.md) | react-component/switch | 1.0.3 | 1.0.4 | 72.5 | 73.7 |
-| [Cell](repositories/react-component-table/rc-component-table-cell.md) | react-component/table | 1.12.0 | 1.12.1 | 61.4 | 61.4 |
-| [FixedHolder](repositories/react-component-table/rc-component-table-fixedholder.md) | react-component/table | 1.12.0 | 1.12.1 | 59.7 | 59.7 |
-| [RenderBlock](repositories/react-component-table/rc-component-table-renderblock.md) | react-component/table | 1.12.0 | 1.12.1 | 57.5 | 57.5 |
-| [ResponseBodyLine](repositories/react-component-table/rc-component-table-responsebodyline.md) | react-component/table | 1.12.0 | 1.12.1 | 60.1 | 60.1 |
-| [ResponseGrid](repositories/react-component-table/rc-component-table-responsegrid.md) | react-component/table | 1.12.0 | 1.12.1 | 51.6 | 51.6 |
-| [StickyScrollBar](repositories/react-component-table/rc-component-table-stickyscrollbar.md) | react-component/table | 1.12.0 | 1.12.1 | 51.8 | 51.8 |
-| [Tooltip](repositories/react-component-tooltip/rc-component-tooltip-tooltip.md) | react-component/tooltip | 1.5.2 | 1.5.3 | 69.1 | 69.1 |
-| [Filler](repositories/react-component-virtual-list/rc-component-virtual-list-filler.md) | react-component/virtual-list | 1.6.0 | 1.6.1 | 60.7 | 60.7 |
-| [List](repositories/react-component-virtual-list/rc-component-virtual-list-list.md) | react-component/virtual-list | 1.6.0 | 1.6.1 | 63.7 | 63.7 |
-| [MockList](repositories/react-component-virtual-list/rc-component-virtual-list-mocklist.md) | react-component/virtual-list | 1.6.0 | 1.6.1 | 70.1 | 70.1 |
-| [ScrollBar](repositories/react-component-virtual-list/rc-component-virtual-list-scrollbar.md) | react-component/virtual-list | 1.6.0 | 1.6.1 | 56.5 | 56.2 |
+| Component | Repository | Score |
+| :--- | :--- | ---: |
+| [HorizontalRadioButtonCardGroupExample](repositories/leboncoin-spark-android/spark-catalog-horizontalradiobuttoncardgroupexample.md) | leboncoin/spark-android | 61.5 |
+| [SwitchCardListExample](repositories/leboncoin-spark-android/spark-catalog-switchcardlistexample.md) | leboncoin/spark-android | 61.5 |
+| [VerticalCheckboxCardGroupExample](repositories/leboncoin-spark-android/spark-catalog-verticalcheckboxcardgroupexample.md) | leboncoin/spark-android | 61.5 |
+| [Indicator](repositories/leboncoin-spark-android/spark-com-adevinta-spark-components-gauge-segmentedgauge-1b7266ed-indicator.md) | leboncoin/spark-android | 73.5 |
+| [SparkFeatureFlagProvider](repositories/leboncoin-spark-android/spark-core-sparkfeatureflagprovider.md) | leboncoin/spark-android | 63.3 |
+| [Label](repositories/leboncoin-spark-android/spark-label.md) | leboncoin/spark-android | 60.4 |
 
 ## Dimensions
 
@@ -74,14 +60,14 @@ Each dimension's average, counting only the components it scored in both reports
 | Resilience & Error Handling | 20% | 20% | 5751 |
 | Internationalization | 41% | 41% | 1697 |
 | API Design | 55% | 55% | 8140 |
-| Performance | 69% | 69% | 8140 |
+| Performance | 69% | 68% | 8140 |
 | Accessibility | 71% | 71% | 4591 |
 | Composition & Integration | 74% | 74% | 8140 |
-| Versioning & Stability | 89% | 89% | 1587 |
 | Code Quality | 96% | 96% | 8140 |
-| Design Token Compliance | 97% | 97% | 8140 |
-| Dependencies | 98% | 97% | 8140 |
+| Dependencies | 97% | 98% | 8140 |
+| Design Token Compliance | 97% | 99% | 8140 |
 | Security | 99% | 99% | 8140 |
+| Versioning & Stability | 88% | 100% | 1483 |
 
 ## Findings
 
@@ -89,10 +75,28 @@ Each check whose results changed, counting only the components in both reports. 
 
 | Finding | Dimension | Failing before | Failing now | No longer failing | Newly failing |
 | :--- | :--- | ---: | ---: | :--- | :--- |
-| Import hygiene | Code Quality | 2099 | 2096 | Rate, Star, Switch | — |
-| Usage examples | Documentation | 7729 | 7728 | Rate | — |
-| Missing required inputs | Resilience & Error Handling | 472 | 473 | — | Switch |
-| Known vulnerabilities | Dependencies | 0 | 230 | — | App, App, App, App, App and 225 more |
+| Peer dependencies | Dependencies | 311 | 0 | Accordion, Accordion.Item, Accordion.ItemContent, Accordion.ItemHeader, Accordion.ItemTrigger and 306 more | — |
+| Semantic versioning | Versioning & Stability | 264 | 1 | A, Add, Affix, Alert, AlphaSlider and 258 more | — |
+| Spacing tokens | Design Token Compliance | 256 | 136 | AllComponentsShowcase, AspectRatio, BadgedBoxIntentPreview, BadgeView, BaseSparkButton and 115 more | — |
+| Color tokens | Design Token Compliance | 151 | 52 | AcmeButton, AlertDialog, BackdropScaffold, BadgeView, BaseSparkButton and 94 more | — |
+| Border tokens | Design Token Compliance | 84 | 40 | AlertDialog, BackdropScaffold, BadgeView, BaseSparkButton, BaseSparkTag and 39 more | — |
+| Typography tokens | Design Token Compliance | 57 | 29 | AccessibleCounterText, AvatarLetterState, BadgeView, BorderItemView, ChipSuggestion and 23 more | — |
+| Style overrides | Composition & Integration | 2745 | 2727 | BadgeUIView, ButtonMainUIView, CheckboxUIView, ChipUIView, FormFieldUIView and 13 more | — |
+| Shadow tokens | Design Token Compliance | 30 | 15 | BackdropScaffold, BaseSparkButton, DropShadowItemView, ExtendedFloatingActionButton, FloatingActionButton and 10 more | — |
+| Usage examples | Documentation | 7728 | 7722 | Card, SparkSwitch, Standalone, Switch, SwitchCardPreviewContent and 1 more | — |
+| Tree-shakability | Performance | 3815 | 3810 | AllComponentsShowcase, BenchmarkExampleItem, BenchmarkIconsGrid, ScenarioShowcase, SingleExampleShowcase | — |
+| Migration tooling | Versioning & Stability | 2 | 1 | SparkIcon | — |
+| Style footprint | Performance | 1 | 0 | Toaster | — |
+| Input documentation | Documentation | 5353 | 5353 | CheckboxUIView | A11YLabel |
+| Theme compatibility | Design Token Compliance | 173 | 174 | — | ChipContent |
+| Composed content | Composition & Integration | 3808 | 3810 | — | ChipOutlined, ChipTinted |
+| Controlled and uncontrolled state | API Design | 272 | 274 | — | ChipOutlined, ChipTinted |
+| Button names | Accessibility | 55 | 58 | — | ChipDashed, ChipOutlined, ChipTinted |
+| Input naming | API Design | 347 | 350 | — | Chip, ChipDashed, ChipSelectable |
+| Input count | API Design | 269 | 273 | — | FormFieldUIView, SparkUIRatingDisplay, SparkUISlider, SparkUIXXX |
+| Input defaults | API Design | 4183 | 4192 | — | A11YLabel, BadgeUIView, ButtonMainUIView, ButtonUIView, IconUIView and 4 more |
+| Boolean inputs | API Design | 33 | 45 | — | ButtonUIView, CheckboxUIView, ChipUIView, FormFieldUIView, SparkUICheckbox and 7 more |
+| Missing optional inputs | Resilience & Error Handling | 3833 | 3847 | — | A11YLabel, BadgeUIView, ButtonUIView, IconUIView, SparkUIChip and 9 more |
 
 ## The last report's closest pairs
 

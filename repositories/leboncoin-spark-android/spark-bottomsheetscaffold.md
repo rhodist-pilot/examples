@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 69.99
+version: 5.1.0
+score: 82.06
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -19,9 +19,9 @@ dimensions:
   resilience: 0.5
   security: 1
   testing: 0.86
-  token-compliance: 0.4
-  versioning: null
-findings: 11
+  token-compliance: 1
+  versioning: 1
+findings: 10
 failing:
   - empty-state-handling
   - error-containment
@@ -30,7 +30,6 @@ failing:
   - locale-aware-formatting
   - pluralization
   - rtl-layout-awareness
-  - spacing-tokens
   - usage-examples
   - usage-guidance
   - visual-regression-baseline
@@ -41,14 +40,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/bottomsheet/BottomSheet.kt:SparkModalBottomSheet
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/menu/DropdownMenu.kt:SparkDropdownMenuItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b6e507e81142
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5699a51ed060
 ---
 
 # BottomSheetScaffold
 
-[← all components](../../README.md) · 70.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 82.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,8 +56,8 @@ fingerprint: b6e507e81142
 ```mermaid
 radar-beta
   title BottomSheetScaffold
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["BottomSheetScaffold"]{0.400, 0.833, 0.757, 0.860, 0.333, 1.000, 1.000, 0.000, 0.500, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["BottomSheetScaffold"]{1.000, 0.833, 0.757, 0.860, 0.333, 1.000, 1.000, 0.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -67,20 +66,20 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 2 | 40%, below threshold |
+| Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 5 of 7 | 76% |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 3 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -93,7 +92,6 @@ radar-beta
 | Locale-aware formatting | Internationalization | 0% | Dates, numbers and currency are formatted for the reader's locale. | Use locale-aware formatting APIs for dates, numbers and currency. A hardcoded format is correct in one locale and wrong in hundreds. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Right-to-left layout | Internationalization | 0% | Every directional style follows the direction of the text. | Replace the 1 physical directional propert(ies) with logical equivalents (inline-start, inline-end), which follow text direction automatically. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Usage examples | Documentation | 33% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 1 of 3 found. |
@@ -104,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -122,7 +119,7 @@ BottomSheetScaffold
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [DragHandle](spark-draghandle.md) | — | 69.6 |
+| [DragHandle](spark-draghandle.md) | — | 80.5 |
 
 ## How it compares
 
@@ -132,14 +129,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     BottomSheetScaffold: [0.93, 0.50] radius: 8, color: #1a7f37
-    Scaffold: [0.82, 0.37]
-    CatalogTabBar: [0.48, 0.10]
-    SparkBadgedBox: [0.40, 0.81]
-    SparkModalBottomSheet: [0.26, 0.35]
-    SparkDropdownMenuItem: [0.22, 0.53]
-    ReversibleHStack: [0.14, 0.48]
-    ListItem +1 tied: [0.10, 0.80]
-    HighlightOutlined: [0.08, 0.40]
+    Scaffold: [0.82, 0.44]
+    CatalogTabBar: [0.47, 0.10]
+    SparkBadgedBox: [0.40, 0.49]
+    SparkModalBottomSheet: [0.23, 0.37]
+    SparkDropdownMenuItem: [0.20, 0.49]
+    ChipContent: [0.15, 0.41]
+    ReversibleHStack: [0.11, 0.48]
+    ListItem +1 tied: [0.08, 0.50]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -152,36 +149,36 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.30 | 1 | [Scaffold](spark-scaffold.md) |
 | 0.31 | 1 | [CatalogTabBar](spark-catalog-catalogtabbar.md) |
-| 0.32 | 1 | [SparkBadgedBox](spark-sparkbadgedbox.md) |
+| 0.31 | 1 | [SparkBadgedBox](spark-sparkbadgedbox.md) |
 | 0.32 | 1 | [SparkModalBottomSheet](spark-sparkmodalbottomsheet.md) |
 | 0.32 | 1 | [SparkDropdownMenuItem](spark-sparkdropdownmenuitem.md) |
+| 0.32 | 1 | [ChipContent](spark-chipcontent.md) |
 | 0.33 | 1 | [ReversibleHStack](../leboncoin-spark-ios/sparkcommon-reversiblehstack.md) |
 | 0.33 | 2 | [ListItem](spark-listitem.md), [SparkListItem](spark-sparklistitem.md) |
-| 0.33 | 1 | [HighlightOutlined](spark-highlightoutlined.md) |
 | 0.33 | 1 | [PreviewTheme · spark-catalog](spark-catalog-previewtheme.md) |
+| 0.33 | 1 | [HighlightOutlined](spark-highlightoutlined.md) |
 | 0.33 | 1 | [BottomAppBar](spark-bottomappbar.md) |
 | 0.33 | 1 | [PhoneLandscapeModalScaffold](spark-phonelandscapemodalscaffold.md) |
-| 0.33 | 1 | [SparkSegmentedGauge](spark-sparksegmentedgauge.md) |
+| 0.34 | 1 | [SparkSegmentedGauge](spark-sparksegmentedgauge.md) |
 | 0.34 | 1 | [TabLayout](spark-tablayout.md) |
 | 0.34 | 1 | [TooltipBox](spark-tooltipbox.md) |
 | 0.34 | 2 | [HighlightElevated](spark-highlightelevated.md), [HighlightFlat](spark-highlightflat.md) |
 | 0.34 | 5 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](spark-sparkpermanentdrawersheet.md) |
-| 0.34 | 1 | [Outlined](spark-outlined.md) |
-| 0.34 | 1 | [SparkBadge](spark-sparkbadge.md) |
 | 0.34 | 1 | [BadgedBox](spark-badgedbox.md) |
-| 0.34 | 2 | [HorizontalDivider](spark-horizontaldivider.md), [VerticalDivider](spark-verticaldivider.md) |
 | 0.34 | 2 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](spark-sparkpermanentnavigationdrawer.md) |
 | 0.34 | 1 | [NavigationRail](spark-navigationrail.md) |
+| 0.34 | 1 | [SparkBadge](spark-sparkbadge.md) |
+| 0.34 | 1 | [Outlined](spark-outlined.md) |
+| 0.34 | 2 | [HorizontalDivider](spark-horizontaldivider.md), [VerticalDivider](spark-verticaldivider.md) |
+| 0.35 | 1 | [NDialog](../tusen-ai-naive-ui/naive-ui-ndialog.md) |
 | 0.35 | 1 | [SparkNavigationBar](spark-sparknavigationbar.md) |
 | 0.35 | 1 | [DialogScaffold](spark-dialogscaffold.md) |
-| 0.35 | 1 | [NDialog](../tusen-ai-naive-ui/naive-ui-ndialog.md) |
-| 0.35 | 1 | [Surface](spark-core-surface.md) |
 | 0.35 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
+| 0.35 | 1 | [Surface](spark-core-surface.md) |
 | 0.35 | 1 | [ModalNavigationDrawer](spark-modalnavigationdrawer.md) |
 | 0.35 | 1 | [DismissibleNavigationDrawer](spark-dismissiblenavigationdrawer.md) |
 | 0.35 | 1 | [PreviewTheme · spark-core](spark-core-previewtheme.md) |
 | 0.35 | 1 | [SparkNavigationRail](spark-sparknavigationrail.md) |
-| 0.36 | 1 | [Elevated](spark-elevated.md) |
 
 > [!NOTE]
 >
@@ -190,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/bottomsheet/scaffold/BottomSheetScaffold.kt`
-- Read on 2026-12-02
-- Fingerprint `b6e507e81142`
+- Read on 2026-12-04
+- Fingerprint `5699a51ed060`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

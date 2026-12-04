@@ -45,9 +45,9 @@ similar:
   - sveltejs/kit#tests/src/tests/accordion/accordion-hidden-until-found-test.svelte:AccordionHiddenUntilFoundTest
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/raycast/sub-item.svelte:SubItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 98afa1a20032
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 19c320a3d878
 ---
 
 # DemoCodeTabs
@@ -146,11 +146,11 @@ Tabs.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Check | `phosphor-svelte/lib/Check` | _not audited_ |
-| [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) | `bits-ui` | 82.4 |
+| [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) | `bits-ui` | 83.2 |
 | [CopySimple](../haruaki07-phosphor-svelte/c/phosphor-svelte-copysimple.md) | `phosphor-svelte/lib/CopySimple` | 57.5 |
-| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 81.0 |
+| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 81.7 |
 | Tabs.Root | `bits-ui` | _not audited_ |
-| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 82.7 |
+| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 83.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -171,8 +171,8 @@ quadrantChart
     y-axis Low quality --> High quality
     DemoCodeTabs: [0.93, 0.50] radius: 8, color: #1a7f37
     DemoCodeContainer: [0.82, 0.33]
-    ThemeSwitcher: [0.57, 0.41]
-    Item · docs: [0.30, 0.23]
+    ThemeSwitcher: [0.58, 0.41]
+    Item · docs: [0.29, 0.23]
     AccordionHiddenUntilFoundTest: [0.20, 0.90]
     SubItem: [0.16, 0.23]
     AccordionMultiHiddenUntilFoundTest: [0.12, 0.90]
@@ -193,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [Item · docs](docs-docs-src-lib-components-examples-command-raycast-item-item.md) |
 | 0.41 | 1 | [AccordionHiddenUntilFoundTest](../sveltejs-kit/tests-accordionhiddenuntilfoundtest.md) |
 | 0.41 | 1 | [SubItem](docs-subitem.md) |
-| 0.42 | 1 | [AccordionMultiHiddenUntilFoundTest](../sveltejs-kit/tests-accordionmultihiddenuntilfoundtest.md) |
+| 0.41 | 1 | [AccordionMultiHiddenUntilFoundTest](../sveltejs-kit/tests-accordionmultihiddenuntilfoundtest.md) |
 | 0.42 | 1 | [CssVarsTable](docs-cssvarstable.md) |
 | 0.42 | 1 | [Item · docs](docs-docs-src-lib-components-examples-command-vercel-item-item.md) |
 | 0.42 | 1 | [PropsTable](docs-propstable.md) |
@@ -202,22 +202,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [Combobox](docs-combobox.md) |
 | 0.42 | 1 | [NavigationMenuTrigger](bits-ui-navigationmenutrigger.md) |
 | 0.42 | 1 | [Dropdown.Trigger](../leboncoin-spark-web/spark-ui-components-dropdown-trigger.md) |
-| 0.42 | 1 | [Tag](../acme-design-system/fixture-feature-unshipped-demo-tag.md) |
 | 0.42 | 1 | [DataAttrsTable](docs-dataattrstable.md) |
+| 0.42 | 1 | [Tag](../acme-design-system/fixture-feature-unshipped-demo-tag.md) |
 | 0.42 | 1 | [AccordionDemo](docs-accordiondemo.md) |
 | 0.42 | 1 | [DialogDemoCustom](docs-dialogdemocustom.md) |
-| 0.42 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
 | 0.42 | 2 | [ComboboxDemo](docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](docs-comboboxdemoautoscrolldelay.md) |
+| 0.42 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
 | 0.42 | 1 | [TooltipDemoSkipDelay](docs-tooltipdemoskipdelay.md) |
-| 0.43 | 1 | [Banner](../vendor-ui-kit/vendor-ui-kit-banner.md) |
+| 0.42 | 1 | [Banner](../vendor-ui-kit/vendor-ui-kit-banner.md) |
 | 0.43 | 1 | [TooltipDemoDelayDuration](docs-tooltipdemodelayduration.md) |
 | 0.43 | 1 | [StatusProvider](../ant-design-ant-design/antd-statusprovider.md) |
 | 0.43 | 1 | [Chip](../acme-design-system/fixture-feature-npm-peers-chip.md) |
 | 0.43 | 1 | [SidebarNavItems](docs-sidebarnavitems.md) |
 | 0.43 | 1 | [ScrollAreaDemoCustom](docs-scrollareademocustom.md) |
 | 0.43 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
-| 0.43 | 1 | [SelectValueLabelPersistTest](../sveltejs-kit/tests-selectvaluelabelpersisttest.md) |
 | 0.43 | 1 | [SidebarNavMainItems](docs-sidebarnavmainitems.md) |
+| 0.43 | 1 | [SelectValueLabelPersistTest](../sveltejs-kit/tests-selectvaluelabelpersisttest.md) |
 | 0.43 | 1 | [TooltipDemoGroup](docs-tooltipdemogroup.md) |
 | 0.43 | 1 | [TooltipDemoControlledTriggerId](docs-tooltipdemocontrolledtriggerid.md) |
 | 0.43 | 1 | [WaTimelineItem](../shoelace-style-webawesome/awesome-me-webawesome-watimelineitem.md) |
@@ -225,7 +225,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [MenuTrigger](bits-ui-menutrigger.md) |
 | 0.44 | 1 | [SelectValueLabelPersistSingleTest](../sveltejs-kit/tests-selectvaluelabelpersistsingletest.md) |
 | 0.44 | 1 | [AlertDialogProvider](../leboncoin-spark-web/spark-ui-components-alertdialogprovider.md) |
-| 0.44 | 1 | [ProgressTracker.StepLabel](../leboncoin-spark-web/spark-ui-components-progresstracker-steplabel.md) |
+| 0.44 | 1 | [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) |
 
 > [!NOTE]
 >
@@ -234,7 +234,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demo-code-tabs.svelte`
-- Read on 2026-12-02
-- Fingerprint `98afa1a20032`
+- Read on 2026-12-04
+- Fingerprint `19c320a3d878`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

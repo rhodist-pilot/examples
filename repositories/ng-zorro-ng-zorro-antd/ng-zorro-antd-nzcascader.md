@@ -50,9 +50,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/upload/upload.component.ts:NzUpload
   - NG-ZORRO/ng-zorro-antd#components/carousel/carousel.component.ts:NzCarousel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8918f5ad3b84
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e632ed447487
 ---
 
 # NzCascader
@@ -82,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 56%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 53% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -134,12 +134,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `components/cascader/cascader.component.ts:779` | `no-unused-expressions` | error | Expected expression to be used |
 | `components/cascader/cascader.component.ts:968` | `no-unused-expressions` | error | Expected expression to be used |
 | `components/cascader/cascader.component.ts:1040` | `no-unused-expressions` | error | Expected expression to be used |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -210,7 +204,7 @@ quadrantChart
     NzTreeSelect: [0.82, 0.55]
     NzTimePicker: [0.47, 0.71]
     NzMention: [0.41, 0.65]
-    NzUpload: [0.19, 0.31]
+    NzUpload: [0.19, 0.42]
     NzCarousel: [0.16, 0.87]
     NzTransferList: [0.13, 0.77]
     NzDatePicker: [0.12, 0.83]
@@ -236,8 +230,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.56 | 1 | [NzDrawer](ng-zorro-antd-nzdrawer.md) |
 | 0.56 | 1 | [NzSelectTopControl](ng-zorro-antd-nzselecttopcontrol.md) |
 | 0.56 | 1 | [NzTimePickerPanel](ng-zorro-antd-nztimepickerpanel.md) |
-| 0.56 | 1 | [NzCard](ng-zorro-antd-nzcard.md) |
 | 0.57 | 1 | [NzTransfer](ng-zorro-antd-nztransfer.md) |
+| 0.57 | 1 | [NzCard](ng-zorro-antd-nzcard.md) |
 | 0.57 | 1 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) |
 | 0.59 | 1 | [NzInputNumber](ng-zorro-antd-nzinputnumber.md) |
 | 0.59 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
@@ -269,7 +263,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/cascader/cascader.component.ts`
-- Read on 2026-12-02
-- Fingerprint `8918f5ad3b84`
+- Read on 2026-12-04
+- Fingerprint `e632ed447487`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

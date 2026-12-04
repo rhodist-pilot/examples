@@ -40,9 +40,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/component-examples/dropdown.tsx:Home
   - react-component/select#es/OptionList.js:RefOptionList
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: abda3f0ddab6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e733974af9c6
 ---
 
 # InternalTable
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 65%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -122,7 +122,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -164,9 +163,9 @@ quadrantChart
     Home · playground-react: [0.74, 0.10]
     Shell: [0.73, 0.13]
     Home · playground-react: [0.55, 0.13]
-    RefOptionList · rc-component/select: [0.27, 0.34]
-    Home · playground-react: [0.19, 0.13]
-    PurePanel: [0.14, 0.42]
+    RefOptionList · rc-component/select: [0.25, 0.34]
+    Home · playground-react: [0.17, 0.13]
+    PurePanel: [0.12, 0.42]
     RawPurePanel: [0.08, 0.39]
 ```
 
@@ -193,8 +192,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [ProgressBarContentViewDeprecated](../leboncoin-spark-ios/sparkcomponentprogressbar-progressbarcontentviewdeprecated.md) |
 | 0.19 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
 | 0.20 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
-| 0.20 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
 | 0.20 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
+| 0.20 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
 | 0.20 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.20 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
 | 0.20 | 1 | [TooltipDemoCustomAnchor](../huntabyte-bits-ui/docs-tooltipdemocustomanchor.md) |
@@ -208,8 +207,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [ContextMenuTrigger](../radix-ui-primitives/radix-ui-react-context-menu-contextmenutrigger.md) |
 | 0.21 | 1 | [RefOptionList · @rc-component/tree-select](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
 | 0.21 | 1 | [PopoverButton](../tailwindlabs-headlessui/headlessui-react-popoverbutton.md) |
-| 0.21 | 1 | [Upload.Dragger](antd-upload-dragger.md) |
 | 0.21 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
+| 0.21 | 1 | [Upload.Dragger](antd-upload-dragger.md) |
 | 0.21 | 1 | [FocusTrap](../tailwindlabs-headlessui/headlessui-react-focustrap.md) |
 | 0.21 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 
@@ -220,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/table/InternalTable.tsx`
-- Read on 2026-12-02
-- Fingerprint `abda3f0ddab6`
+- Read on 2026-12-04
+- Fingerprint `e733974af9c6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

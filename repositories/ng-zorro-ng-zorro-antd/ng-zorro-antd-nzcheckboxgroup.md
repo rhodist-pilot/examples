@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/space/space.component.ts:NzSpace
   - NG-ZORRO/ng-zorro-antd#components/list/list-item-cell.ts:NzListItemExtra
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6835a399b08e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3567ad4542e6
 ---
 
 # NzCheckboxGroup
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -113,12 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 3% | Raw bundle is 45114 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Dependency weight | Performance | 54% | The component delivers 84.8 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -148,11 +142,11 @@ quadrantChart
     NzFormLabel: [0.82, 0.10]
     NzRadioGroup: [0.70, 0.33]
     NzTreeNodeIndents: [0.42, 0.24]
-    NzSpace: [0.38, 0.19]
+    NzSpace: [0.39, 0.19]
     NzListItemExtra: [0.22, 0.27]
     NzRibbon: [0.17, 0.44]
+    NzBadgeSup: [0.09, 0.27]
     NzAnchorLink: [0.08, 0.43]
-    NzBadgeSup: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,27 +163,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.27 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
 | 0.28 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
-| 0.28 | 1 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) |
 | 0.28 | 1 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) |
+| 0.28 | 1 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) |
 | 0.29 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.29 | 1 | [NzTreeIndent](ng-zorro-antd-nztreeindent.md) |
-| 0.29 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-vue-dialogpanel.md) |
 | 0.29 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
+| 0.29 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-vue-dialogpanel.md) |
 | 0.30 | 1 | [NzTreeNodeBuiltinCheckbox](ng-zorro-antd-nztreenodebuiltincheckbox.md) |
-| 0.30 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
 | 0.30 | 2 | [NzTabAddButton](ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](ng-zorro-antd-nztabclosebutton.md) |
+| 0.30 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
 | 0.30 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
 | 0.30 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
 | 0.30 | 1 | [NzTreeNodeOption](ng-zorro-antd-nztreenodeoption.md) |
 | 0.30 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
 | 0.30 | 11 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 5 more |
 | 0.30 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
-| 0.30 | 2 | [ComboboxLabel](../tailwindlabs-headlessui/headlessui-vue-comboboxlabel.md), [ListboxLabel](../tailwindlabs-headlessui/headlessui-vue-listboxlabel.md) |
 | 0.30 | 1 | [NzMenuItem](ng-zorro-antd-nzmenuitem.md) |
+| 0.30 | 2 | [ComboboxLabel](../tailwindlabs-headlessui/headlessui-vue-comboboxlabel.md), [ListboxLabel](../tailwindlabs-headlessui/headlessui-vue-listboxlabel.md) |
 | 0.30 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
 | 0.30 | 1 | [NzOptionItemGroup](ng-zorro-antd-nzoptionitemgroup.md) |
-| 0.30 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.30 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
+| 0.30 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 
 > [!NOTE]
 >
@@ -198,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/checkbox/checkbox-group.component.ts`
-- Read on 2026-12-02
-- Fingerprint `6835a399b08e`
+- Read on 2026-12-04
+- Fingerprint `3567ad4542e6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

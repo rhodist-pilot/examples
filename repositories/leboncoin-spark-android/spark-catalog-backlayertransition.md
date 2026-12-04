@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 56.97
+version: 5.1.0
+score: 54.89
 dimensions:
   accessibility: null
   api-design: 0.6
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.2857
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -44,14 +44,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/command-wrapper.svelte:CommandWrapper
   - leboncoin/spark-web#documentation/components/AnimatedHero.tsx:AnimatedButtons
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 24a6e78f4f98
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4c2267666591
 ---
 
 # BackLayerTransition
 
-[← all components](../../README.md) · 57.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 54.9 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -61,7 +61,7 @@ fingerprint: 24a6e78f4f98
 radar-beta
   title BackLayerTransition
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["BackLayerTransition"]{1.000, 0.600, 0.286, 0.000, 0.333, 0.772, 1.000, 0.000, 0.625, 1.000}
+  curve c["BackLayerTransition"]{1.000, 0.600, 0.286, 0.000, 0.000, 0.772, 1.000, 0.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 77% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -110,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,13 +133,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     BackLayerTransition: [0.93, 0.50] radius: 8, color: #1a7f37
-    NavigationBarItemLayout: [0.82, 0.64]
+    NavigationBarItemLayout: [0.82, 0.63]
     BackdropStack: [0.45, 0.52]
     ScrollingList.Controls: [0.37, 0.90]
-    CommandWrapper: [0.36, 0.67]
-    AnimatedButtons +1 tied: [0.34, 0.71]
+    CommandWrapper: [0.35, 0.68]
+    AnimatedButtons +1 tied: [0.34, 0.72]
     Skeleton.Node: [0.15, 0.81]
-    SlotArea: [0.14, 0.56]
+    SlotArea: [0.15, 0.61]
     AccessibleIcon: [0.08, 0.79]
 ```
 
@@ -164,7 +163,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.23 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.23 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
-| 0.23 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
+| 0.24 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
 | 0.24 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
 | 0.24 | 1 | [FadeInFadeOutWithScale](spark-fadeinfadeoutwithscale.md) |
 | 0.25 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
@@ -176,9 +175,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
 | 0.26 | 1 | [SparkTenantTheme](spark-catalog-sparktenanttheme.md) |
 | 0.26 | 1 | [LabelledDivider](spark-labelleddivider.md) |
-| 0.26 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
-| 0.26 | 1 | [CardHeading](spark-cardheading.md) |
 | 0.26 | 1 | [DismissibleNavigationDrawer](spark-dismissiblenavigationdrawer.md) |
+| 0.26 | 1 | [CardHeading](spark-cardheading.md) |
+| 0.26 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.26 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
 | 0.26 | 1 | [DemoContainer](../huntabyte-bits-ui/docs-democontainer.md) |
 | 0.26 | 1 | [Logo](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-logo-logo.md) |
@@ -190,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/Backdrop.kt`
-- Read on 2026-12-02
-- Fingerprint `24a6e78f4f98`
+- Read on 2026-12-04
+- Fingerprint `4c2267666591`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

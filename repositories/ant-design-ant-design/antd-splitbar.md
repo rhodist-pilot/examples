@@ -44,11 +44,11 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/date-picker/calendar-footer.component.ts:CalendarFooter
   - ant-design/ant-design#components/popconfirm/PurePanel.tsx:Overlay
   - shoelace-style/webawesome#packages/webawesome/src/components/zoomable-frame/zoomable-frame.ts:WaZoomableFrame
-  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/toggles/CheckboxConfigurator.kt:ConfigedCheckbox
+  - leboncoin/spark-ios#Modules/Components/Slider/Sources/Core/View/UIKit/SparkUISlider.swift:SparkUISlider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: acaf4e252a60
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a9044684f880
 ---
 
 # SplitBar
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 67%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 60% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 83% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -120,7 +120,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -153,10 +152,10 @@ quadrantChart
     CalendarFooter: [0.33, 0.86]
     Overlay: [0.22, 0.37]
     WaZoomableFrame: [0.21, 0.61]
-    ConfigedCheckbox: [0.09, 0.46]
-    Chip: [0.08, 0.76]
+    SparkUISlider: [0.18, 0.55]
+    Chip: [0.08, 0.78]
     Banner · fixture/feature-rhodist-ignore: [0.08, 0.90]
-    ConfiguredIconButton: [0.08, 0.22]
+    ConfigedCheckbox: [0.08, 0.40]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -171,24 +170,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.53 | 1 | [CalendarFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-calendarfooter.md) |
 | 0.54 | 1 | [Overlay](antd-components-popconfirm-purepanel-overlay.md) |
 | 0.54 | 1 | [WaZoomableFrame](../shoelace-style-webawesome/awesome-me-webawesome-wazoomableframe.md) |
-| 0.56 | 1 | [ConfigedCheckbox](../leboncoin-spark-android/spark-catalog-configedcheckbox.md) |
+| 0.55 | 1 | [SparkUISlider](../leboncoin-spark-ios/spark-sparkuislider.md) |
 | 0.56 | 1 | [Chip](../acme-design-system/fixture-feature-npm-peers-chip.md) |
 | 0.56 | 1 | [Banner · @fixture/feature-rhodist-ignore](../acme-design-system/fixture-feature-rhodist-ignore-banner.md) |
+| 0.56 | 1 | [ConfigedCheckbox](../leboncoin-spark-android/spark-catalog-configedcheckbox.md) |
 | 0.56 | 1 | [ConfiguredIconButton](../leboncoin-spark-android/spark-catalog-configurediconbutton.md) |
 | 0.56 | 1 | [CopyBtn](antd-copybtn.md) |
 | 0.56 | 1 | [ColorInput](antd-colorinput.md) |
 | 0.56 | 1 | [CheckboxStates](../leboncoin-spark-android/spark-checkboxstates.md) |
+| 0.56 | 1 | [SparkUICheckbox](../leboncoin-spark-ios/spark-sparkuicheckbox.md) |
+| 0.56 | 1 | [FormFieldUIView](../leboncoin-spark-ios/spark-formfielduiview.md) |
 | 0.56 | 1 | [CustomStepper](../leboncoin-spark-android/spark-catalog-customstepper.md) |
-| 0.56 | 1 | [ConfiguredButton](../leboncoin-spark-android/spark-catalog-configuredbutton.md) |
+| 0.56 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
 | 0.56 | 1 | [Alert](../acme-design-system/fixture-feature-vue-jsx-alert.md) |
+| 0.56 | 1 | [SwitchUIView](../leboncoin-spark-ios/spark-switchuiview.md) |
+| 0.56 | 1 | [ConfiguredButton](../leboncoin-spark-android/spark-catalog-configuredbutton.md) |
 | 0.57 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
-| 0.57 | 1 | [CalendarHeader](antd-calendarheader.md) |
 | 0.57 | 1 | [TableColumnHeader](../leboncoin-spark-web/spark-ui-components-tablecolumnheader.md) |
-| 0.57 | 1 | [Editable](antd-editable.md) |
+| 0.57 | 1 | [CalendarHeader](antd-calendarheader.md) |
 | 0.57 | 1 | [DocPageHeader](../huntabyte-bits-ui/docs-docpageheader.md) |
+| 0.57 | 1 | [Editable](antd-editable.md) |
 | 0.57 | 1 | [Banner · @fixture/feature-markdown-outliers](../acme-design-system/fixture-feature-markdown-outliers-banner.md) |
 | 0.57 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
-| 0.57 | 1 | [SparkUISlider](../leboncoin-spark-ios/spark-sparkuislider.md) |
+| 0.57 | 1 | [SparkUISwitch](../leboncoin-spark-ios/spark-sparkuiswitch.md) |
+| 0.57 | 1 | [TextLinkUIView](../leboncoin-spark-ios/spark-textlinkuiview.md) |
 | 0.57 | 1 | [ConfiguratorComponentMenu](../leboncoin-spark-android/spark-catalog-configuratorcomponentmenu.md) |
 | 0.57 | 1 | [ColorTrigger](antd-colortrigger.md) |
 | 0.57 | 1 | [Progress](antd-components-image-progress-progress.md) |
@@ -198,20 +203,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.58 | 1 | [BackTop](antd-components-back-top-index-backtop.md) |
 | 0.58 | 1 | [NzTreeNodeTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodetitle.md) |
 | 0.58 | 1 | [ConfiguredRadioButton](../leboncoin-spark-android/spark-catalog-configuredradiobutton.md) |
-| 0.58 | 1 | [IconButton](../leboncoin-spark-android/spark-spark-components-stepper-internal-iconbutton-80c85e91-iconbutton.md) |
 | 0.58 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
-| 0.58 | 1 | [CloseIconButton](../leboncoin-spark-android/spark-kotlin-com-adevinta-spark-components-chips-chip-46e1f63c-closeiconbutton.md) |
-| 0.58 | 1 | [NzCollapsePanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapsepanel.md) |
+| 0.58 | 1 | [IconButton](../leboncoin-spark-android/spark-spark-components-stepper-internal-iconbutton-80c85e91-iconbutton.md) |
 | 0.58 | 1 | [Tag](../acme-design-system/fixture-feature-unshipped-demo-tag.md) |
-| 0.58 | 1 | [Toast](../acme-design-system/fixture-feature-vue-imported-props-toast.md) |
-| 0.58 | 1 | [ButtonToggle](../leboncoin-spark-android/spark-catalog-buttontoggle.md) |
-| 0.58 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
-| 0.58 | 1 | [DateHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-dateheader.md) |
 
 ## Where these numbers came from
 
 - Source: `components/splitter/SplitBar.tsx`
-- Read on 2026-12-02
-- Fingerprint `acaf4e252a60`
+- Read on 2026-12-04
+- Fingerprint `a9044684f880`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

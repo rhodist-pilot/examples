@@ -44,9 +44,9 @@ similar:
   - theKashey/react-remove-scroll#dist/es2019/UI.js:RemoveScroll
   - react-component/progress#es/Circle/PtgCircle.js:PtgCircle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dc95ec31f469
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7fdfd0314b38
 ---
 
 # Think
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 76% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -110,16 +110,14 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
-| Dependency weight | Performance | 30% | The component delivers 228.1 KB of code from outside its repository, most of it from @ant-design/cssinjs, @rc-component/util, @rc-component/motion. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Dependency weight | Performance | 30% | The component delivers 228.2 KB of code from outside its repository, most of it from @ant-design/cssinjs, @rc-component/util, @rc-component/motion. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -159,10 +157,10 @@ quadrantChart
     y-axis Low quality --> High quality
     Think: [0.93, 0.50] radius: 8, color: #1a7f37
     Sources: [0.82, 0.50]
-    FixedHolder: [0.46, 0.56]
-    ThoughtChain: [0.36, 0.53]
+    FixedHolder: [0.45, 0.56]
+    ThoughtChain: [0.37, 0.53]
     RemoveScroll: [0.20, 0.90]
-    PtgCircle: [0.19, 0.62]
+    PtgCircle: [0.20, 0.62]
     CollapsePanel: [0.19, 0.64]
     PanelContent: [0.17, 0.51]
     ThoughtChain.Item: [0.08, 0.47]
@@ -184,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) |
 | 0.27 | 1 | [PanelContent](../react-component-collapse/rc-component-collapse-panelcontent.md) |
 | 0.28 | 1 | [ThoughtChain.Item](ant-design-x-thoughtchain-item.md) |
-| 0.29 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
+| 0.28 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
 | 0.29 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
 | 0.29 | 1 | [QRCode](../ant-design-ant-design/antd-qrcode.md) |
 | 0.30 | 1 | [Filler](../react-component-virtual-list/rc-component-virtual-list-filler.md) |
@@ -206,8 +204,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
 | 0.32 | 1 | [Mermaid](ant-design-x-mermaid.md) |
 | 0.32 | 1 | [FloatingPortalLite](../mui-base-ui/base-ui-react-floatingportallite.md) |
-| 0.33 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
 | 0.33 | 1 | [Welcome](ant-design-x-welcome.md) |
+| 0.33 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
 | 0.33 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
 | 0.33 | 1 | [SilentUploader](ant-design-x-silentuploader.md) |
 | 0.33 | 1 | [SelectPopup](../mui-base-ui/base-ui-react-selectpopup.md) |
@@ -221,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/think/Think.js`
-- Read on 2026-12-02
-- Fingerprint `dc95ec31f469`
+- Read on 2026-12-04
+- Fingerprint `7fdfd0314b38`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

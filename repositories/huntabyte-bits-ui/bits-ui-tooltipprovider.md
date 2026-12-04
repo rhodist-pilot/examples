@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu.svelte:Menu
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/dismissible-layer/dismissible-layer.svelte:DismissibleLayer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 83534c608ba0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7999932ab4a0
 ---
 
 # TooltipProvider
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 86% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -98,12 +98,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -125,12 +119,12 @@ quadrantChart
     y-axis Low quality --> High quality
     TooltipProvider: [0.93, 0.50] radius: 8, color: #1a7f37
     Portal: [0.82, 0.10]
-    IconContext: [0.53, 0.21]
-    LinkPreview: [0.52, 0.46]
-    Menu: [0.49, 0.40]
+    IconContext: [0.54, 0.21]
+    LinkPreview: [0.51, 0.46]
+    Menu: [0.48, 0.40]
     DismissibleLayer: [0.44, 0.38]
     TextSelectionLayer: [0.30, 0.35]
-    ContextMenu: [0.13, 0.35]
+    ContextMenu: [0.12, 0.35]
     AlertDialog +1 tied: [0.08, 0.42]
 ```
 
@@ -143,7 +137,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.12 | 1 | [Portal](bits-ui-portal.md) |
-| 0.13 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
+| 0.12 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
 | 0.13 | 1 | [LinkPreview](bits-ui-linkpreview.md) |
 | 0.13 | 1 | [Menu](bits-ui-menu.md) |
 | 0.13 | 1 | [DismissibleLayer](bits-ui-dismissiblelayer.md) |
@@ -158,13 +152,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [ScrollLock](bits-ui-scrolllock.md) |
 | 0.17 | 1 | [FloatingLayerContent](bits-ui-floatinglayercontent.md) |
 | 0.18 | 1 | [ScrollArea](docs-scrollarea.md) |
-| 0.18 | 1 | [FloatingLayer](bits-ui-floatinglayer.md) |
 | 0.18 | 1 | [Blueprint](docs-blueprint.md) |
-| 0.18 | 1 | [PresenceLayer](bits-ui-presencelayer.md) |
+| 0.18 | 1 | [FloatingLayer](bits-ui-floatinglayer.md) |
 | 0.18 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
+| 0.18 | 1 | [PresenceLayer](bits-ui-presencelayer.md) |
 | 0.18 | 1 | [SparkUIProgressBarIndeterminate](../leboncoin-spark-ios/spark-sparkuiprogressbarindeterminate.md) |
 | 0.18 | 3 | [AccordionDemoMultiple](docs-accordiondemomultiple.md), [AccordionDemoSingle](docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
-| 0.19 | 1 | [ButtonDemo](docs-buttondemo.md) |
+| 0.18 | 1 | [ButtonDemo](docs-buttondemo.md) |
 | 0.19 | 1 | [PortalConsumer](bits-ui-portalconsumer.md) |
 | 0.19 | 1 | [SparkTenantTheme](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
 | 0.19 | 1 | [Tooltip](bits-ui-tooltip.md) |
@@ -183,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/tooltip/components/tooltip-provider.svelte`
-- Read on 2026-12-02
-- Fingerprint `83534c608ba0`
+- Read on 2026-12-04
+- Fingerprint `7999932ab4a0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

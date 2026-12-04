@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/skeleton/SkeletonItem.tsx:Skeleton.Rectangle
   - ant-design/ant-design#components/rate/index.tsx:Rate
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5805b0b5a01b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6a23b300ea9c
 ---
 
 # Form.List
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -107,7 +107,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,14 +132,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Form.List: [0.93, 0.50] radius: 8, color: #1a7f37
-    Table.Body: [0.82, 0.55]
+    Table.Body: [0.82, 0.57]
     NzResizeHandles: [0.59, 0.43]
-    Skeleton.Circle: [0.20, 0.74]
-    Skeleton.Rectangle: [0.19, 0.66]
-    Rate: [0.16, 0.30]
-    Slider.Value: [0.16, 0.66]
-    Form.ErrorList: [0.10, 0.53]
-    StatusProvider: [0.08, 0.10]
+    Skeleton.Circle: [0.17, 0.77]
+    Skeleton.Rectangle: [0.17, 0.68]
+    Rate: [0.14, 0.30]
+    Slider.Value: [0.14, 0.68]
+    StatusProvider: [0.09, 0.10]
+    Form.ErrorList: [0.08, 0.53]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -157,30 +156,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [Skeleton.Rectangle](../leboncoin-spark-web/spark-ui-components-skeleton-rectangle.md) |
 | 0.24 | 1 | [Rate](antd-rate.md) |
 | 0.24 | 1 | [Slider.Value](../leboncoin-spark-web/spark-ui-components-slider-value.md) |
-| 0.24 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
 | 0.24 | 1 | [StatusProvider](antd-statusprovider.md) |
+| 0.24 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
 | 0.24 | 1 | [PurePanel · antd](antd-components-float-button-purepanel-purepanel.md) |
+| 0.24 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.25 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
-| 0.25 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.25 | 1 | [PurePanel · antd](antd-components-popover-purepanel-purepanel.md) |
 | 0.25 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.25 | 1 | [NzTableTitleFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabletitlefooter.md) |
 | 0.25 | 1 | [NzOptionItemGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptionitemgroup.md) |
 | 0.25 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.25 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
-| 0.25 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
 | 0.25 | 2 | [NzTabAddButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabclosebutton.md) |
+| 0.25 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
 | 0.26 | 1 | [MotionContent](antd-motioncontent.md) |
 | 0.26 | 2 | [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md), [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md) |
 | 0.26 | 1 | [TableCaption](../huntabyte-bits-ui/docs-tablecaption.md) |
 | 0.26 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
 | 0.26 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
 | 0.26 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
-| 0.26 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-vue-dialogpanel.md) |
 | 0.26 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
-| 0.27 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
-| 0.27 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
-| 0.27 | 1 | [PurePanel · antd](antd-components-tour-purepanel-purepanel.md) |
+| 0.26 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-vue-dialogpanel.md) |
+| 0.26 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
+| 0.26 | 1 | [PurePanel · antd](antd-components-tour-purepanel-purepanel.md) |
+| 0.26 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.27 | 1 | [RatingGroupDemoCustom](../huntabyte-bits-ui/docs-ratinggroupdemocustom.md) |
 | 0.27 | 3 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md) |
 
@@ -191,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/form/FormList.tsx`
-- Read on 2026-12-02
-- Fingerprint `5805b0b5a01b`
+- Read on 2026-12-04
+- Fingerprint `6a23b300ea9c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

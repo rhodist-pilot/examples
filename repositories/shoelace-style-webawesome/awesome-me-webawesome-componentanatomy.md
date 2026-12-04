@@ -43,9 +43,9 @@ similar:
   - ant-design/x#es/code-highlighter/CodeHighlighter.js:CodeHighlighter
   - floating-ui/floating-ui#dist/floating-ui.react.mjs:CompositeItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2b26d584f5e5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 95c7c19f5961
 ---
 
 # ComponentAnatomy
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 50% |
 | Composition & Integration | 0.03 | 50% | 1 of 2 · 1 could not be checked | 50% |
@@ -117,7 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,12 +137,12 @@ quadrantChart
     y-axis Low quality --> High quality
     ComponentAnatomy: [0.93, 0.50] radius: 8, color: #1a7f37
     Dist · vitejs/plugin-vue +1 tied: [0.82, 0.47]
-    LoadingBar: [0.52, 0.56]
+    LoadingBar: [0.53, 0.56]
     CodeHighlighter: [0.38, 0.67]
-    CompositeItem: [0.27, 0.49]
+    CompositeItem: [0.28, 0.49]
     AcmeElement: [0.23, 0.85]
-    MyCustomElement: [0.16, 0.48]
-    AcmeFormElement: [0.09, 0.90]
+    MyCustomElement: [0.17, 0.48]
+    AcmeFormElement: [0.10, 0.90]
     LegacyClient +4 tied: [0.08, 0.38]
 ```
 
@@ -166,20 +165,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [ContextMenuTrigger](../mui-base-ui/base-ui-react-contextmenutrigger.md) |
 | 0.15 | 1 | [RenderSorter](../tusen-ai-naive-ui/naive-ui-rendersorter.md) |
 | 0.15 | 1 | [NzListItemAction](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemaction.md) |
-| 0.16 | 1 | [MenuMask](../tusen-ai-naive-ui/naive-ui-menumask.md) |
 | 0.16 | 2 | [MainButton · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-mainbutton.md), [SupportButton · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-supportbutton.md) |
+| 0.16 | 1 | [MenuMask](../tusen-ai-naive-ui/naive-ui-menumask.md) |
 | 0.16 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
+| 0.16 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
 | 0.16 | 1 | [TeleportStub](../vuejs-test-utils/vue-test-utils-teleportstub.md) |
-| 0.17 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
 | 0.17 | 4 | [MockList](../react-component-virtual-list/rc-component-virtual-list-mocklist.md), [NumberFieldDecrement](../mui-base-ui/base-ui-react-numberfielddecrement.md), [NumberFieldIncrement](../mui-base-ui/base-ui-react-numberfieldincrement.md), [OperationNode](../react-component-tabs/rc-component-tabs-operationnode.md) |
 | 0.17 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
 | 0.17 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
-| 0.17 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
 | 0.17 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
-| 0.18 | 2 | [MainButton · spark-catalog](../leboncoin-spark-android/spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md), [SupportButton · spark-catalog](../leboncoin-spark-android/spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-supportbutton.md) |
+| 0.17 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
+| 0.17 | 2 | [MainButton · spark-catalog](../leboncoin-spark-android/spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md), [SupportButton · spark-catalog](../leboncoin-spark-android/spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-supportbutton.md) |
 | 0.18 | 1 | [FileUploadPreviewImageViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewimageviewer.md) |
-| 0.18 | 2 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](../huntabyte-bits-ui/bits-ui-scrollareascrollbary.md) |
 | 0.18 | 1 | [WebAwesomeFormAssociatedElement](awesome-me-webawesome-webawesomeformassociatedelement.md) |
+| 0.18 | 2 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](../huntabyte-bits-ui/bits-ui-scrollareascrollbary.md) |
 | 0.18 | 2 | [CheckboxInput](../huntabyte-bits-ui/bits-ui-checkboxinput.md), [DateFieldHiddenInput](../huntabyte-bits-ui/bits-ui-datefieldhiddeninput.md) |
 
 > [!NOTE]
@@ -189,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/docs/assets/scripts/component-anatomy.js`
-- Read on 2026-12-02
-- Fingerprint `2b26d584f5e5`
+- Read on 2026-12-04
+- Fingerprint `95c7c19f5961`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

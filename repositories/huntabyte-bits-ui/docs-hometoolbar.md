@@ -41,9 +41,9 @@ similar:
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-popover-test.svelte:TooltipPopoverTest
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-nested-test.svelte:ContextMenuNestedTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 824922755c5e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 54a04e56b5e9
 ---
 
 # HomeToolbar
@@ -173,13 +173,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.10 | 3 | [AccordionDemoMultiple](docs-accordiondemomultiple.md), [AccordionDemoSingle](docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
 | 0.10 | 1 | [DialogBodyPointerTest](../sveltejs-kit/tests-dialogbodypointertest.md) |
 | 0.10 | 1 | [ButtonDemo](docs-buttondemo.md) |
-| 0.11 | 1 | [ContextMenuTooltipTest](../sveltejs-kit/tests-contextmenutooltiptest.md) |
 | 0.11 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
+| 0.11 | 1 | [ContextMenuTooltipTest](../sveltejs-kit/tests-contextmenutooltiptest.md) |
 | 0.11 | 1 | [ContextMenuNestedSubmenuTest](../sveltejs-kit/tests-contextmenunestedsubmenutest.md) |
 | 0.11 | 2 | [ContextMenuDemoTransition](docs-contextmenudemotransition.md), [TooltipDemo](docs-tooltipdemo.md) |
 | 0.11 | 1 | [LinkPreviewDemoTransition](docs-linkpreviewdemotransition.md) |
-| 0.11 | 1 | [AspectRatioDemo](docs-aspectratiodemo.md) |
 | 0.11 | 1 | [LightSwitch](docs-lightswitch.md) |
+| 0.11 | 1 | [AspectRatioDemo](docs-aspectratiodemo.md) |
 | 0.12 | 1 | [AvatarDemo](docs-avatardemo.md) |
 | 0.12 | 1 | [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) |
 | 0.12 | 1 | [AccordionTestIsolated](../sveltejs-kit/tests-accordiontestisolated.md) |
@@ -196,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/homepage/home-toolbar.svelte`
-- Read on 2026-12-02
-- Fingerprint `824922755c5e`
+- Read on 2026-12-04
+- Fingerprint `54a04e56b5e9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

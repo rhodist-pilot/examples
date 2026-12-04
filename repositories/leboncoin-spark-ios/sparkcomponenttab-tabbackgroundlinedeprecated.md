@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 71.67
+score: 82.72
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -19,11 +19,10 @@ dimensions:
   resilience: null
   security: 1
   testing: 0.88
-  token-compliance: 0.4286
-  versioning: 1
-findings: 8
+  token-compliance: 1
+  versioning: null
+findings: 7
 failing:
-  - color-tokens
   - component-description
   - composed-content
   - edge-case-coverage
@@ -38,14 +37,14 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Color/ColorItemView.swift:ColorItemShape
   - radix-ui/primitives#packages/react/aspect-ratio/src/aspect-ratio.tsx:AspectRatio
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 855aaaf0a399
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ef0df1dad1e4
 ---
 
 # TabBackgroundLineDeprecated
 
-[← all components](../../README.md) · 71.7 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 82.7 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -54,8 +53,8 @@ fingerprint: 855aaaf0a399
 ```mermaid
 radar-beta
   title TabBackgroundLineDeprecated
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["TabBackgroundLineDeprecated"]{0.429, 0.750, 0.286, 0.880, 1.000, 1.000, 1.000, 0.375, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
+  curve c["TabBackgroundLineDeprecated"]{1.000, 0.750, 0.286, 0.880, 1.000, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -63,29 +62,26 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 2 of 3 | 43%, below threshold |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
+| Design Token Compliance | 0.16 | 60% | 3 of 3 | 100% |
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+4 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
@@ -93,13 +89,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -119,8 +108,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TabApportionsSizeViewDeprecated](sparkcomponenttab-tabapportionssizeviewdeprecated.md) | 81.7 |
-| [TabEqualSizeViewDeprecated](sparkcomponenttab-tabequalsizeviewdeprecated.md) | 81.7 |
+| [TabApportionsSizeViewDeprecated](sparkcomponenttab-tabapportionssizeviewdeprecated.md) | 80.9 |
+| [TabEqualSizeViewDeprecated](sparkcomponenttab-tabequalsizeviewdeprecated.md) | 80.9 |
 
 ## How it compares
 
@@ -130,14 +119,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TabBackgroundLineDeprecated: [0.93, 0.50] radius: 8, color: #1a7f37
-    OnlineIndicator: [0.82, 0.73]
-    ProgressTrackerTrackUIView: [0.67, 0.29]
-    CardHeading: [0.32, 0.22]
-    ColorItemShape: [0.20, 0.88]
-    AspectRatio: [0.19, 0.40]
-    CompanyAvatarPlaceholder: [0.19, 0.70]
-    BorderIllustrationView +2 tied: [0.09, 0.90]
-    LabeledSwitchGroupExample: [0.08, 0.25]
+    OnlineIndicator: [0.82, 0.39]
+    ProgressTrackerTrackUIView: [0.67, 0.14]
+    CardHeading: [0.31, 0.35]
+    ColorItemShape: [0.20, 0.51]
+    AspectRatio: [0.20, 0.46]
+    CompanyAvatarPlaceholder: [0.17, 0.44]
+    BorderIllustrationView +2 tied: [0.09, 0.52]
+    LabeledSwitchGroupExample: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -157,29 +146,28 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 3 | [BorderIllustrationView](sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](sparkdemo-cornerradiusillustrationview.md) |
 | 0.22 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
 | 0.23 | 1 | [BorderItemView](sparkdemo-borderitemview.md) |
-| 0.23 | 1 | [SpinnerUIView](spark-spinneruiview.md) |
-| 0.23 | 1 | [DimItemView](sparkdemo-dimitemview.md) |
 | 0.23 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
+| 0.23 | 1 | [DimItemView](sparkdemo-dimitemview.md) |
 | 0.23 | 1 | [LayoutSpacingItemView](sparkdemo-layoutspacingitemview.md) |
 | 0.23 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
-| 0.23 | 1 | [TypographyItemView](sparkdemo-typographyitemview.md) |
 | 0.23 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.23 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
-| 0.24 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
+| 0.23 | 1 | [TypographyItemView](sparkdemo-typographyitemview.md) |
+| 0.23 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.24 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
 | 0.24 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
 | 0.24 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.24 | 1 | [ProgressBarMainUIViewDeprecated](spark-progressbarmainuiviewdeprecated.md) |
 | 0.24 | 1 | [Steps](../ant-design-ant-design/antd-components-progress-steps-steps.md) |
 | 0.25 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
-| 0.25 | 1 | [RadioButtonToggleUIView](spark-radiobuttontoggleuiview.md) |
 | 0.25 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
+| 0.25 | 1 | [RadioButtonToggleUIView](spark-radiobuttontoggleuiview.md) |
 | 0.25 | 1 | [SingleExampleShowcase](../leboncoin-spark-android/catalog-singleexampleshowcase.md) |
-| 0.25 | 1 | [AvatarLetterState](../leboncoin-spark-android/spark-avatarletterstate.md) |
 | 0.25 | 1 | [ProgressBarContentViewDeprecated](sparkcomponentprogressbar-progressbarcontentviewdeprecated.md) |
+| 0.25 | 1 | [AvatarLetterState](../leboncoin-spark-android/spark-avatarletterstate.md) |
 | 0.25 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
 | 0.25 | 3 | [CssVariableValue](../leboncoin-spark-web/spark-cssvariablevalue.md), [CssVariableValueFirst](../leboncoin-spark-web/spark-cssvariablevaluefirst.md), [SpacingValue](../leboncoin-spark-web/spark-spacingvalue.md) |
-| 0.25 | 1 | [SparkHStack](sparkcommon-sparkhstack.md) |
+| 0.25 | 2 | [SparkHStack](sparkcommon-sparkhstack.md), [SparkLazyHStack](sparkcommon-sparklazyhstack.md) |
 
 > [!NOTE]
 >
@@ -188,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Tab/Sources/Core/View/Deprecated/SwiftUI/TabBackgroundLineDeprecated.swift`
-- Read on 2026-12-02
-- Fingerprint `855aaaf0a399`
+- Read on 2026-12-04
+- Fingerprint `ef0df1dad1e4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

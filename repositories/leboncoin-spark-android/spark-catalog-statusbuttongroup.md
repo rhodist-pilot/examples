@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 63
+version: 5.1.0
+score: 60.86
 dimensions:
   accessibility: null
   api-design: 0.8
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.4375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 0.5
   security: 1
   testing: 0
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/icons/IconDemoScreen.kt:MonitorPagerChanges
   - sveltejs/svelte#src/legacy/legacy-client.js:LegacyClient
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 35f8a1a27f51
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b2845f4f8335
 ---
 
 # StatusButtonGroup
 
-[← all components](../../README.md) · 63.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 60.9 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -59,7 +59,7 @@ fingerprint: 35f8a1a27f51
 radar-beta
   title StatusButtonGroup
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["StatusButtonGroup"]{1.000, 0.800, 0.438, 0.000, 0.333, 0.965, 1.000, 0.500, 0.375, 1.000}
+  curve c["StatusButtonGroup"]{1.000, 0.800, 0.438, 0.000, 0.000, 0.965, 1.000, 0.500, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 3 of 7 | 44%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 97% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,13 +132,13 @@ quadrantChart
     y-axis Low quality --> High quality
     StatusButtonGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     FileUploadPreviewImageViewer: [0.82, 0.90]
-    ChangeSelectedNavControllerOnPageChange: [0.55, 0.42]
-    TrackScrollJank: [0.47, 0.34]
-    MonitorPagerChanges: [0.40, 0.33]
-    LegacyClient +4 tied: [0.24, 0.16]
+    ChangeSelectedNavControllerOnPageChange: [0.57, 0.43]
+    TrackScrollJank: [0.48, 0.35]
+    MonitorPagerChanges: [0.39, 0.34]
+    LegacyClient +4 tied: [0.24, 0.24]
     FileUploadPreviewPDFViewer +2 tied: [0.17, 0.78]
-    StepperAnimateScenario +1 tied: [0.09, 0.25]
-    RepeatOnLongPress: [0.08, 0.75]
+    StepperAnimateScenario +1 tied: [0.10, 0.28]
+    AccordionDemoMultiple +2 tied: [0.08, 0.68]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -157,12 +156,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 5 | [LegacyClient](../sveltejs-svelte/svelte-legacyclient.md), [LegacyServer](../sveltejs-svelte/svelte-legacyserver.md), [Migrate](../sveltejs-svelte/svelte-migrate.md), [Print](../sveltejs-svelte/svelte-print.md), [Server](../sveltejs-svelte/svelte-server.md) |
 | 0.24 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
 | 0.24 | 2 | [StepperAnimateScenario](spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](spark-catalog-stepperinputanimatescenario.md) |
-| 0.24 | 1 | [RepeatOnLongPress](spark-repeatonlongpress.md) |
 | 0.24 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
+| 0.24 | 1 | [RepeatOnLongPress](spark-repeatonlongpress.md) |
 | 0.24 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
 | 0.25 | 1 | [CatchAllPage](../tailwindlabs-headlessui/playground-react-catchallpage.md) |
-| 0.25 | 1 | [CodeHighlighter](../ant-design-x/ant-design-x-codehighlighter.md) |
 | 0.25 | 2 | [App · next](../vercel-next-js/next-app.md), [App · next](../vercel-next-js/next-app.md) |
+| 0.25 | 1 | [CodeHighlighter](../ant-design-x/ant-design-x-codehighlighter.md) |
 | 0.25 | 1 | [DropdownMenuDemoTransition](../huntabyte-bits-ui/docs-dropdownmenudemotransition.md) |
 | 0.25 | 1 | [TeleportStub](../vuejs-test-utils/vue-test-utils-teleportstub.md) |
 | 0.25 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
@@ -185,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/stepper/StepperConfigurator.kt`
-- Read on 2026-12-02
-- Fingerprint `35f8a1a27f51`
+- Read on 2026-12-04
+- Fingerprint `b2845f4f8335`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - wobsoriano/svelte-sonner#dist/icons/CloseIcon.svelte:CloseIcon
   - wobsoriano/svelte-sonner#dist/icons/WarningIcon.svelte:WarningIcon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6a0585b53212
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c273326b01f0
 ---
 
 # Stackblitz
@@ -132,7 +132,7 @@ quadrantChart
     ErrorIcon +2 tied: [0.82, 0.63]
     CloseIcon +1 tied: [0.80, 0.59]
     XCom: [0.46, 0.50]
-    PanelArrow: [0.34, 0.90]
+    PanelArrow: [0.35, 0.90]
     Claude +1 tied: [0.24, 0.36]
     AcademicCapIcon +30 tied: [0.08, 0.66]
 ```
@@ -157,7 +157,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/icons/stackblitz.svelte`
-- Read on 2026-12-02
-- Fingerprint `6a0585b53212`
+- Read on 2026-12-04
+- Fingerprint `c273326b01f0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

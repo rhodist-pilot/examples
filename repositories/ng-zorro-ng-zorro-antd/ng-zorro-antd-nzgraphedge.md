@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/tabs/tab-close-button.component.ts:NzTabCloseButton
   - NG-ZORRO/ng-zorro-antd#components/layout/layout.component.ts:NzLayout
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a6c9bc2f893b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9c5c47d69bf4
 ---
 
 # NzGraphEdge
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -103,12 +103,6 @@ radar-beta
 | Unsafe URLs | Security | 0% | Every dynamic value placed in a URL is validated first. | Validate or sanitize dynamic values interpolated into URL-position attributes (href, src, action). Unsanitized URLs enable open redirects and injection. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -142,11 +136,11 @@ quadrantChart
     NzGraphEdge: [0.93, 0.50] radius: 8, color: #1a7f37
     NzGraphNode: [0.82, 0.49]
     Accordion: [0.34, 0.50]
-    NzTabAddButton +1 tied: [0.25, 0.90]
-    NzLayout: [0.22, 0.73]
-    NzOptionItemGroup: [0.16, 0.80]
-    Menu: [0.15, 0.76]
-    NzTableTitleFooter: [0.15, 0.76]
+    NzTabAddButton +1 tied: [0.26, 0.90]
+    NzLayout: [0.24, 0.73]
+    NzOptionItemGroup: [0.17, 0.80]
+    Menu: [0.16, 0.76]
+    NzTableTitleFooter: [0.16, 0.76]
     RadioGroupItem: [0.08, 0.69]
 ```
 
@@ -167,21 +161,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
 | 0.20 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
 | 0.20 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
-| 0.20 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.20 | 1 | [Form](../ant-design-compatible/ant-design-compatible-form.md) |
+| 0.20 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.20 | 1 | [Skeleton.Circle](../leboncoin-spark-web/spark-ui-components-skeleton-circle.md) |
 | 0.20 | 1 | [Skeleton.Rectangle](../leboncoin-spark-web/spark-ui-components-skeleton-rectangle.md) |
-| 0.20 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.20 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
+| 0.20 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.21 | 1 | [Tooltip · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
 | 0.21 | 1 | [AlertDialog](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.21 | 1 | [Tooltip · antd](../ant-design-ant-design/antd-tooltip.md) |
-| 0.21 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
 | 0.21 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.21 | 1 | [TextareaGroup](../leboncoin-spark-web/spark-ui-components-textareagroup.md) |
-| 0.21 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
-| 0.21 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
+| 0.21 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
 | 0.21 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
+| 0.21 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
+| 0.21 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
 | 0.22 | 1 | [NzEmptySimple](ng-zorro-antd-nzemptysimple.md) |
 | 0.22 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
 | 0.22 | 1 | [LinkBox](../leboncoin-spark-web/spark-ui-components-linkbox.md) |
@@ -200,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/graph/graph-edge.component.ts`
-- Read on 2026-12-02
-- Fingerprint `a6c9bc2f893b`
+- Read on 2026-12-04
+- Fingerprint `9c5c47d69bf4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 77.84
+version: 5.1.0
+score: 90.02
 dimensions:
   accessibility: 1
   api-design: 1
@@ -19,11 +19,10 @@ dimensions:
   resilience: 1
   security: 1
   testing: 0.86
-  token-compliance: 0.3333
-  versioning: null
-findings: 6
+  token-compliance: 1
+  versioning: 1
+findings: 5
 failing:
-  - color-tokens
   - composed-content
   - few-runtime-dependencies
   - input-documentation
@@ -36,14 +35,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/LinearProgressIndicator.kt:LinearProgressIndicatorIndeterminate
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/Spinner.kt:Spinner
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 42113b45f796
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e532e47839ad
 ---
 
 # TextFieldIcon
 
-[← all components](../../README.md) · 77.8 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 90.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -52,8 +51,8 @@ fingerprint: 42113b45f796
 ```mermaid
 radar-beta
   title TextFieldIcon
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["TextFieldIcon"]{1.000, 0.333, 1.000, 0.688, 0.860, 0.333, 0.951, 1.000, 1.000, 0.750, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["TextFieldIcon"]{1.000, 1.000, 1.000, 0.688, 0.860, 0.333, 0.951, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -62,26 +61,25 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | 1 of 1 | 100% |
-| Design Token Compliance | 0.16 | 60% | 1 of 2 | 33%, below threshold |
+| Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 5 of 7 | 69%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: icon, contentDescription, modifier. |
@@ -94,7 +92,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -118,8 +115,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ChipSuggestion](spark-catalog-chipsuggestion.md) | 45.0 |
-| [TextFieldWithIcon](spark-catalog-textfieldwithicon.md) | 55.2 |
+| [ChipSuggestion](spark-catalog-chipsuggestion.md) | 48.2 |
+| [TextFieldWithIcon](spark-catalog-textfieldwithicon.md) | 53.3 |
 
 ## How it compares
 
@@ -129,13 +126,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TextFieldIcon: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkCircularProgressIndicator: [0.82, 0.74]
-    SparkSpinner: [0.49, 0.35]
-    SparkLinearProgressIndicator: [0.33, 0.77]
-    LinearProgressIndicatorIndeterminate: [0.27, 0.90]
-    Spinner: [0.26, 0.90]
-    ProgressbarIndeterminate: [0.16, 0.87]
-    LinearProgressIndicator: [0.13, 0.90]
+    SparkCircularProgressIndicator: [0.82, 0.18]
+    SparkSpinner: [0.50, 0.34]
+    SparkLinearProgressIndicator: [0.33, 0.22]
+    LinearProgressIndicatorIndeterminate: [0.27, 0.45]
+    Spinner: [0.26, 0.45]
+    ProgressbarIndeterminate: [0.16, 0.42]
+    LinearProgressIndicator: [0.13, 0.45]
     SparkProgressbar: [0.08, 0.10]
 ```
 
@@ -163,25 +160,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [Icon](spark-core-icon.md) |
 | 0.28 | 1 | [Spacer](spark-core-spacer.md) |
 | 0.28 | 1 | [SparkTag](spark-sparktag.md) |
-| 0.29 | 1 | [Img](../huntabyte-bits-ui/docs-img.md) |
+| 0.28 | 1 | [Img](../huntabyte-bits-ui/docs-img.md) |
 | 0.29 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.29 | 1 | [SpinnerPreview](spark-spinnerpreview.md) |
-| 0.30 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
+| 0.29 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
 | 0.30 | 1 | [FileUploadPreviewWebViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewwebviewer.md) |
-| 0.30 | 1 | [Badge](spark-badge.md) |
 | 0.30 | 1 | [NavProgressBar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-navprogressbar.md) |
+| 0.30 | 1 | [Badge](spark-badge.md) |
+| 0.30 | 1 | [UIControlStateImageView](../leboncoin-spark-ios/spark-uicontrolstateimageview.md) |
 | 0.30 | 1 | [ButtonImageView](../leboncoin-spark-ios/sparkcomponentbutton-buttonimageview.md) |
-| 0.30 | 1 | [ChipDashed](spark-chipdashed.md) |
-| 0.31 | 1 | [AspectRatioDemo](../huntabyte-bits-ui/docs-aspectratiodemo.md) |
+| 0.30 | 1 | [AspectRatioDemo](../huntabyte-bits-ui/docs-aspectratiodemo.md) |
 | 0.31 | 1 | [RatingFull](spark-ratingfull.md) |
 | 0.31 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
-| 0.31 | 1 | [UIControlStateImageView](../leboncoin-spark-ios/spark-uicontrolstateimageview.md) |
-| 0.31 | 1 | [AvatarImage](../radix-ui-primitives/radix-ui-react-avatar-avatarimage.md) |
 | 0.31 | 1 | [Meter.Track](../leboncoin-spark-web/spark-ui-components-meter-track.md) |
+| 0.31 | 1 | [AvatarImage](../radix-ui-primitives/radix-ui-react-avatar-avatarimage.md) |
 | 0.31 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
-| 0.31 | 1 | [PreviewFileIcon](spark-previewfileicon.md) |
 | 0.31 | 1 | [PopoverContent](../huntabyte-bits-ui/docs-popovercontent.md) |
-| 0.31 | 1 | [PropsBindableBadge](../huntabyte-bits-ui/docs-propsbindablebadge.md) |
+| 0.31 | 1 | [PreviewFileIcon](spark-previewfileicon.md) |
+| 0.31 | 2 | [PropsBindableBadge](../huntabyte-bits-ui/docs-propsbindablebadge.md), [PropsRequiredBadge](../huntabyte-bits-ui/docs-propsrequiredbadge.md) |
 
 > [!NOTE]
 >
@@ -190,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/textfields/AddonScope.kt`
-- Read on 2026-12-02
-- Fingerprint `42113b45f796`
+- Read on 2026-12-04
+- Fingerprint `e532e47839ad`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

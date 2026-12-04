@@ -50,9 +50,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/slider/slider.component.ts:NzSlider
   - NG-ZORRO/ng-zorro-antd#components/select/option-item.component.ts:NzOptionItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a6833fe6ac1c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e42ac691639c
 ---
 
 # NzTree
@@ -82,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 77% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 36%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -102,7 +102,7 @@ radar-beta
 | Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 40 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzShowIcon, nzHideUnMatched, nzBlockNode, nzExpandAll, nzSelectMode, nzCheckStrictly, nzShowExpand, nzShowLine, nzCheckable, nzAsyncData, nzDraggable, nzMultiple, nzExpandedIcon, nzVirtualItemSize, nzVirtualMaxBufferPx, nzVirtualMinBufferPx, nzVirtualHeight, nzTreeTemplate, nzBeforeDrop, nzData, nzExpandedKeys, nzSelectedKeys, nzCheckedKeys, nzSearchValue, nzSearchFunc, onNzExpandedKeysChange, onNzSelectedKeysChange, onNzCheckedKeysChange, onNzSearchValueChange, onNzClick, onNzDblClick, onNzContextMenu, onNzCheckboxChange, onNzExpandChange, onNzOnDragStart, onNzOnDragEnter, onNzOnDragOver, onNzOnDragLeave, onNzOnDrop, onNzOnDragEnd. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -122,12 +122,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 142802 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 52% | Gzipped bundle is 20092 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -169,7 +163,7 @@ quadrantChart
     NzTree: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTreeNodeBuiltin: [0.82, 0.36]
     NzColorPicker: [0.22, 0.66]
-    NzUpload: [0.21, 0.34]
+    NzUpload: [0.21, 0.48]
     NzSlider: [0.20, 0.36]
     NzOptionItem: [0.17, 0.43]
     NzPagination: [0.10, 0.61]
@@ -205,8 +199,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.62 | 1 | [NzSplitter](ng-zorro-antd-nzsplitter.md) |
 | 0.62 | 1 | [NzSelectTopControl](ng-zorro-antd-nzselecttopcontrol.md) |
 | 0.62 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
-| 0.62 | 1 | [NzTreeSelect](ng-zorro-antd-nztreeselect.md) |
 | 0.62 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
+| 0.62 | 1 | [NzTreeSelect](ng-zorro-antd-nztreeselect.md) |
 | 0.62 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
 | 0.62 | 1 | [NzOptionContainer](ng-zorro-antd-nzoptioncontainer.md) |
 | 0.62 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
@@ -217,10 +211,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.63 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.63 | 1 | [NzCheckbox](ng-zorro-antd-nzcheckbox.md) |
 | 0.63 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
-| 0.63 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.63 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
-| 0.63 | 1 | [NzInputOtp](ng-zorro-antd-nzinputotp.md) |
+| 0.63 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.63 | 1 | [NzRate](ng-zorro-antd-nzrate.md) |
+| 0.63 | 1 | [NzInputOtp](ng-zorro-antd-nzinputotp.md) |
 | 0.63 | 1 | [NzTypography](ng-zorro-antd-nztypography.md) |
 | 0.63 | 1 | [NzDrawer](ng-zorro-antd-nzdrawer.md) |
 | 0.63 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
@@ -229,7 +223,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tree/tree.component.ts`
-- Read on 2026-12-02
-- Fingerprint `a6833fe6ac1c`
+- Read on 2026-12-04
+- Fingerprint `e42ac691639c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

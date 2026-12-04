@@ -49,9 +49,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/check-list/check-list.component.ts:NzCheckList
   - NG-ZORRO/ng-zorro-antd#components/select/select-top-control.component.ts:NzSelectTopControl
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 52af22c051b7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1a5e5daf85d4
 ---
 
 # NzOptionItem
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 37%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 37%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -114,12 +114,6 @@ radar-beta
 | Input count | API Design | 50% | The component takes few enough inputs to be understood at a glance. | The component takes 15 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 3 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -148,9 +142,9 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzOptionItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzUpload: [0.82, 0.46]
-    NzPagination: [0.73, 0.58]
-    NzOptionContainer: [0.52, 0.61]
+    NzUpload: [0.82, 0.52]
+    NzPagination: [0.72, 0.58]
+    NzOptionContainer: [0.51, 0.61]
     NzCheckList: [0.37, 0.72]
     NzSelectTopControl: [0.23, 0.54]
     NzColorPicker: [0.22, 0.61]
@@ -181,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [NzSplitter](ng-zorro-antd-nzsplitter.md) |
 | 0.40 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
 | 0.40 | 1 | [NzGraph](ng-zorro-antd-nzgraph.md) |
-| 0.41 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
+| 0.40 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
 | 0.41 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
 | 0.41 | 1 | [Slider](ng-zorro-antd-slider.md) |
 | 0.41 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
@@ -210,7 +204,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/select/option-item.component.ts`
-- Read on 2026-12-02
-- Fingerprint `52af22c051b7`
+- Read on 2026-12-04
+- Fingerprint `1a5e5daf85d4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

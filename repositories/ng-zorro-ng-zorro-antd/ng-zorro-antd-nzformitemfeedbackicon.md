@@ -42,9 +42,9 @@ similar:
   - mui/base-ui#popover/portal/PopoverPortal.mjs:PopoverPortal
   - mui/base-ui#preview-card/portal/PreviewCardPortal.mjs:PreviewCardPortal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ce657cd4aa5a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 11e18272ed8a
 ---
 
 # NzFormItemFeedbackIcon
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 47% | Raw bundle is 31533 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 1 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -143,10 +137,10 @@ quadrantChart
     ComboboxPortal +5 tied: [0.82, 0.35]
     NzGraphDefs: [0.79, 0.48]
     RadioButton: [0.61, 0.43]
-    TsConfigProvider: [0.39, 0.24]
-    FormItemCol +3 tied: [0.36, 0.34]
+    TsConfigProvider: [0.39, 0.29]
+    FormItemCol +3 tied: [0.36, 0.39]
     ImageIcon: [0.22, 0.10]
-    FilterButton: [0.12, 0.21]
+    FilterButton: [0.12, 0.27]
     DialogPortal: [0.08, 0.26]
 ```
 
@@ -159,15 +153,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.04 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
-| 0.05 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
+| 0.04 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
 | 0.05 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.05 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
-| 0.06 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
+| 0.05 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
 | 0.06 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
 | 0.06 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.06 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.06 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
-| 0.07 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
+| 0.06 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
 | 0.07 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.08 | 1 | [NzEmptySimple](ng-zorro-antd-nzemptysimple.md) |
 | 0.08 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
@@ -177,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.10 | 1 | [NzEmptyDefault](ng-zorro-antd-nzemptydefault.md) |
 | 0.10 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
 | 0.10 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
-| 0.11 | 2 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](../leboncoin-spark-web/spark-ui-components-carousel-prevbutton.md) |
+| 0.10 | 2 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](../leboncoin-spark-web/spark-ui-components-carousel-prevbutton.md) |
 | 0.11 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
 | 0.11 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
 | 0.11 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
@@ -193,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/core/form/nz-form-item-feedback-icon.component.ts`
-- Read on 2026-12-02
-- Fingerprint `ce657cd4aa5a`
+- Read on 2026-12-04
+- Fingerprint `11e18272ed8a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

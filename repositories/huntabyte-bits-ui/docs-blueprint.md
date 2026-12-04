@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo-multiple.svelte:AccordionDemoMultiple
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo-single.svelte:AccordionDemoSingle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0f8fe37ffece
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f95055a7a076
 ---
 
 # Blueprint
@@ -118,10 +118,10 @@ quadrantChart
     Blueprint: [0.93, 0.50] radius: 8, color: #1a7f37
     IconContext: [0.82, 0.36]
     Portal: [0.76, 0.33]
-    SparkUIProgressBarIndeterminate: [0.25, 0.90]
-    AccordionDemoMultiple +2 tied: [0.23, 0.53]
-    FileUploadPreviewPDFViewer +2 tied: [0.22, 0.61]
-    ButtonDemo: [0.21, 0.38]
+    SparkUIProgressBarIndeterminate: [0.24, 0.90]
+    AccordionDemoMultiple +2 tied: [0.22, 0.53]
+    FileUploadPreviewPDFViewer +2 tied: [0.22, 0.59]
+    ButtonDemo: [0.20, 0.38]
     PortalConsumer: [0.14, 0.56]
     FloatingLayer: [0.08, 0.56]
 ```
@@ -146,8 +146,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](docs-popoverdemotransition.md) |
 | 0.18 | 1 | [BitsConfig](bits-ui-bitsconfig.md) |
 | 0.18 | 1 | [ToggleGroupDemo](docs-togglegroupdemo.md) |
-| 0.18 | 1 | [NDialogProvider](../tusen-ai-naive-ui/naive-ui-ndialogprovider.md) |
 | 0.18 | 8 | [EmphasizeDim1](../leboncoin-spark-android/spark-core-emphasizedim1.md), [EmphasizeDim2](../leboncoin-spark-android/spark-core-emphasizedim2.md), [EmphasizeDim3](../leboncoin-spark-android/spark-core-emphasizedim3.md), [EmphasizeDim4](../leboncoin-spark-android/spark-core-emphasizedim4.md), [EmphasizeDim5](../leboncoin-spark-android/spark-core-emphasizedim5.md), [EmphasizeDisable](../leboncoin-spark-android/spark-core-emphasizedisable.md) and 2 more |
+| 0.18 | 1 | [NDialogProvider](../tusen-ai-naive-ui/naive-ui-ndialogprovider.md) |
 | 0.18 | 1 | [SparkTenantTheme](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
 | 0.18 | 1 | [TooltipProvider](bits-ui-tooltipprovider.md) |
 | 0.18 | 1 | [FloatingLayerAnchor](bits-ui-floatinglayeranchor.md) |
@@ -155,8 +155,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [NzCardTab](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcardtab.md) |
 | 0.18 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
 | 0.18 | 1 | [EscapeLayer](bits-ui-escapelayer.md) |
-| 0.19 | 2 | [MenuSub](bits-ui-menusub.md), [Popover](bits-ui-popover.md) |
-| 0.19 | 1 | [TooltipDemoTransition](docs-tooltipdemotransition.md) |
+| 0.18 | 2 | [MenuSub](bits-ui-menusub.md), [Popover](bits-ui-popover.md) |
+| 0.18 | 1 | [TooltipDemoTransition](docs-tooltipdemotransition.md) |
 | 0.19 | 2 | [MemoChildren](../react-component-dialog/rc-component-dialog-memochildren.md), [PopupContent](../react-component-trigger/rc-component-trigger-popupcontent.md) |
 | 0.19 | 1 | [ButtonUISpinner](../leboncoin-spark-ios/spark-buttonuispinner.md) |
 
@@ -167,7 +167,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/markdown/blueprint.svelte`
-- Read on 2026-12-02
-- Fingerprint `0f8fe37ffece`
+- Read on 2026-12-04
+- Fingerprint `f95055a7a076`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

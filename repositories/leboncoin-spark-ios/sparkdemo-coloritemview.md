@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 73.26
+score: 72.24
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.92
   token-compliance: 0.6594
-  versioning: 1
+  versioning: null
 findings: 9
 failing:
   - component-description
@@ -39,14 +39,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:PulseShapesExample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:PulseTimingExample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2b2269407f09
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ba943faa0383
 ---
 
 # ColorItemView
 
-[← all components](../../README.md) · 73.3 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 72.2 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -55,8 +55,8 @@ fingerprint: 2b2269407f09
 ```mermaid
 radar-beta
   title ColorItemView
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["ColorItemView"]{0.659, 0.750, 0.286, 0.920, 1.000, 1.000, 1.000, 0.000, 0.375, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
+  curve c["ColorItemView"]{0.659, 0.750, 0.286, 0.920, 1.000, 1.000, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -64,23 +64,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 4 of 5 | 66% |
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -93,15 +91,8 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
-| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from one. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
+| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,7 +117,7 @@ VStack                2 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ColorItemShape](sparkdemo-coloritemshape.md) | — | 84.0 |
+| [ColorItemShape](sparkdemo-coloritemshape.md) | — | 83.4 |
 
 ## What is built on it
 
@@ -134,7 +125,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ColorSectionView](sparkdemo-colorsectionview.md) | 66.2 |
+| [ColorSectionView](sparkdemo-colorsectionview.md) | 66.9 |
 
 ## How it compares
 
@@ -144,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ColorItemView: [0.93, 0.50] radius: 8, color: #1a7f37
-    BenchmarkExampleItem: [0.82, 0.11]
-    BasicPulseExample: [0.44, 0.12]
-    PulseColorsExample +2 tied: [0.42, 0.10]
-    ShakePresetsExample: [0.41, 0.10]
-    CardContent · spark-catalog +1 tied: [0.36, 0.26]
-    WipIllustration: [0.28, 0.28]
-    DimItemView: [0.09, 0.36]
-    LayoutSpacingItemView: [0.08, 0.36]
+    BenchmarkExampleItem: [0.82, 0.12]
+    BasicPulseExample: [0.44, 0.10]
+    PulseColorsExample +2 tied: [0.41, 0.10]
+    ShakePresetsExample: [0.40, 0.10]
+    CardContent · spark-catalog +1 tied: [0.37, 0.32]
+    WipIllustration: [0.27, 0.35]
+    DimItemView: [0.09, 0.43]
+    LayoutSpacingItemView: [0.08, 0.43]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -188,8 +179,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 2 | [CustomColorsExample](../leboncoin-spark-android/spark-catalog-customcolorsexample.md), [ThreeSegmentTypesExample](../leboncoin-spark-android/spark-catalog-threesegmenttypesexample.md) |
 | 0.20 | 1 | [CounterBasicExample](../leboncoin-spark-android/spark-catalog-counterbasicexample.md) |
 | 0.21 | 1 | [ColorItem](../leboncoin-spark-android/spark-core-coloritem.md) |
-| 0.21 | 1 | [ProgressTrackerIndicatorView](sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
 | 0.21 | 1 | [TextContent · spark-catalog](../leboncoin-spark-android/spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-textcontent.md) |
+| 0.21 | 1 | [ProgressTrackerIndicatorView](sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
 | 0.21 | 1 | [TextContent · spark-catalog](../leboncoin-spark-android/spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-textcontent.md) |
 | 0.21 | 1 | [InputOTPSlot](sparkcomponentinputotp-inputotpslot.md) |
 | 0.21 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-password-toggle-field-page-page.md) |
@@ -204,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Demo/Sources/Core/Scene/Other/Theme/Color/ColorItemView.swift`
-- Read on 2026-12-02
-- Fingerprint `2b2269407f09`
+- Read on 2026-12-04
+- Fingerprint `ba943faa0383`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

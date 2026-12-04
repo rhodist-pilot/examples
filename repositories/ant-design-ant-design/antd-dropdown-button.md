@@ -42,9 +42,9 @@ similar:
   - ant-design/ant-design#components/breadcrumb/BreadcrumbItem.tsx:InternalBreadcrumbItem
   - ant-design/ant-design#components/tag/index.tsx:Tag
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fa3902f78612
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6253621a3ba1
 ---
 
 # Dropdown.Button
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 65% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 36%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,8 +131,8 @@ quadrantChart
     y-axis Low quality --> High quality
     Dropdown.Button: [0.93, 0.50] radius: 8, color: #1a7f37
     Breadcrumb.Item: [0.82, 0.39]
-    OverrideProvider: [0.79, 0.10]
-    BackTop: [0.37, 0.13]
+    OverrideProvider: [0.80, 0.10]
+    BackTop: [0.36, 0.13]
     InternalBreadcrumbItem: [0.20, 0.39]
     Tag: [0.18, 0.20]
     Announce: [0.14, 0.77]
@@ -158,32 +157,32 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [FormItemInput](antd-formiteminput.md) |
 | 0.34 | 1 | [InputNumber](antd-inputnumber.md) |
 | 0.34 | 1 | [Tabs](antd-tabs.md) |
-| 0.35 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
 | 0.35 | 1 | [Input.Search](antd-input-search.md) |
-| 0.35 | 1 | [CollapsePanel](antd-collapsepanel.md) |
+| 0.35 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
 | 0.35 | 1 | [FileUpload.Trigger](../leboncoin-spark-web/spark-ui-components-fileupload-trigger.md) |
+| 0.35 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.35 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.36 | 2 | [Stepper.DecrementButton](../leboncoin-spark-web/spark-ui-components-stepper-decrementbutton.md), [Stepper.IncrementButton](../leboncoin-spark-web/spark-ui-components-stepper-incrementbutton.md) |
-| 0.36 | 1 | [Suffix](../tusen-ai-naive-ui/naive-ui-suffix.md) |
 | 0.36 | 1 | [TabsButton](../tusen-ai-naive-ui/naive-ui-tabsbutton.md) |
-| 0.36 | 1 | [Collapse](antd-collapse.md) |
-| 0.36 | 3 | [Combobox.Group](../leboncoin-spark-web/spark-ui-components-combobox-group.md), [Dropdown.Group](../leboncoin-spark-web/spark-ui-components-dropdown-group.md), [Select.Group](../leboncoin-spark-web/spark-ui-components-select-group.md) |
+| 0.36 | 1 | [Suffix](../tusen-ai-naive-ui/naive-ui-suffix.md) |
 | 0.36 | 1 | [Menu.Item](antd-menu-item.md) |
+| 0.36 | 3 | [Combobox.Group](../leboncoin-spark-web/spark-ui-components-combobox-group.md), [Dropdown.Group](../leboncoin-spark-web/spark-ui-components-dropdown-group.md), [Select.Group](../leboncoin-spark-web/spark-ui-components-select-group.md) |
+| 0.36 | 1 | [Collapse](antd-collapse.md) |
 | 0.36 | 1 | [FormItemLabel](antd-formitemlabel.md) |
-| 0.36 | 1 | [NoFormStyle](antd-noformstyle.md) |
-| 0.36 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
 | 0.36 | 1 | [PurePanel](antd-components-popover-purepanel-purepanel.md) |
+| 0.36 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
+| 0.36 | 1 | [NoFormStyle](antd-noformstyle.md) |
 | 0.37 | 1 | [Button.Group](antd-button-group.md) |
 | 0.37 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
-| 0.37 | 1 | [ButtonSingleSelect](../leboncoin-spark-android/spark-buttonsingleselect.md) |
-| 0.37 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
-| 0.37 | 1 | [ScrollNumber](antd-scrollnumber.md) |
-| 0.37 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.37 | 2 | [Meter.Label](../leboncoin-spark-web/spark-ui-components-meter-label.md), [Progress.Label](../leboncoin-spark-web/spark-ui-components-progress-label.md) |
+| 0.37 | 1 | [ScrollNumber](antd-scrollnumber.md) |
+| 0.37 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
+| 0.37 | 1 | [ButtonSingleSelect](../leboncoin-spark-android/spark-buttonsingleselect.md) |
+| 0.37 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.37 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
 | 0.37 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
-| 0.37 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.37 | 1 | [Menu.SubMenu](antd-menu-submenu.md) |
+| 0.37 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.37 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 
 > [!NOTE]
@@ -193,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/dropdown/dropdown-button.tsx`
-- Read on 2026-12-02
-- Fingerprint `fa3902f78612`
+- Read on 2026-12-04
+- Fingerprint `6253621a3ba1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

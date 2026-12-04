@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/menu/menu-item.component.ts:NzMenuItem
   - NG-ZORRO/ng-zorro-antd#components/spin/spin.component.ts:NzSpin
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 75839cc2990e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a53612084a9f
 ---
 
 # NzButton
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 55% | Raw bundle is 58467 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -169,36 +163,36 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.37 | 1 | [NzRadio](ng-zorro-antd-nzradio.md) |
 | 0.38 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
-| 0.39 | 1 | [NzModalClose](ng-zorro-antd-nzmodalclose.md) |
+| 0.38 | 1 | [NzModalClose](ng-zorro-antd-nzmodalclose.md) |
 | 0.39 | 1 | [SparkUIChip](../leboncoin-spark-ios/spark-sparkuichip.md) |
 | 0.40 | 1 | [SparkUICard](../leboncoin-spark-ios/spark-sparkuicard.md) |
+| 0.40 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
 | 0.40 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.40 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
-| 0.41 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
 | 0.41 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
-| 0.41 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.41 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
 | 0.41 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
+| 0.41 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.41 | 1 | [NzEmpty](ng-zorro-antd-nzempty.md) |
-| 0.41 | 2 | [SparkUITab](../leboncoin-spark-ios/spark-sparkuitab.md), [SparkUIXXX](../leboncoin-spark-ios/spark-snapshots-testing-template-code-sparkuixxx-5040afc4-sparkuixxx.md) |
 | 0.41 | 1 | [NzCheckboxGroup](ng-zorro-antd-nzcheckboxgroup.md) |
+| 0.41 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
 | 0.41 | 1 | [CheckboxGroupUIView](../leboncoin-spark-ios/spark-checkboxgroupuiview.md) |
 | 0.41 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.42 | 1 | [NzCheckbox](ng-zorro-antd-nzcheckbox.md) |
 | 0.42 | 1 | [NzPageHeader](ng-zorro-antd-nzpageheader.md) |
 | 0.42 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
-| 0.42 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
+| 0.42 | 2 | [SparkUITab](../leboncoin-spark-ios/spark-sparkuitab.md), [SparkUIXXX](../leboncoin-spark-ios/spark-snapshots-testing-template-code-sparkuixxx-5040afc4-sparkuixxx.md) |
 | 0.42 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
+| 0.42 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.42 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
 | 0.42 | 2 | [DialogClose](../radix-ui-primitives/radix-ui-react-dialog-dialogclose.md), [PopoverClose](../radix-ui-primitives/radix-ui-react-popover-popoverclose.md) |
-| 0.42 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
 | 0.42 | 1 | [NzTextCopy](ng-zorro-antd-nztextcopy.md) |
 | 0.42 | 1 | [NzTreeNodeCheckbox](ng-zorro-antd-nztreenodecheckbox.md) |
-| 0.42 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
-| 0.42 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
-| 0.42 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
+| 0.42 | 1 | [SparkUICheckbox](../leboncoin-spark-ios/spark-sparkuicheckbox.md) |
+| 0.42 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
 | 0.42 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
-| 0.43 | 1 | [RouterLink](../vuejs-router/vue-router-routerlink.md) |
+| 0.42 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
+| 0.42 | 1 | [RouterLink](../vuejs-router/vue-router-routerlink.md) |
 
 > [!NOTE]
 >
@@ -207,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/button/button.component.ts`
-- Read on 2026-12-02
-- Fingerprint `75839cc2990e`
+- Read on 2026-12-04
+- Fingerprint `a53612084a9f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

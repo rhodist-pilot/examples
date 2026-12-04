@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 84.97
+version: 5.1.0
+score: 86.41
 dimensions:
   accessibility: 1
   api-design: 0.9107
@@ -15,37 +15,36 @@ dimensions:
   dependencies: 1
   documentation: 0.7625
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.8923
-  token-compliance: 0.4933
+  token-compliance: 0.7433
   versioning: null
-findings: 8
+findings: 7
 failing:
   - few-runtime-dependencies
   - input-naming
   - shadow-tokens
-  - spacing-tokens
   - theme-compatibility
   - usage-examples
   - usage-guidance
   - visual-regression-baseline
 similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/buttons/ButtonUnderlined.kt:SparkButtonUnderlined
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/buttons/ButtonGhost.kt:SparkButtonGhost
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/buttons/ButtonSuccess.kt:SparkButtonSuccess
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/buttons/ButtonGhost.kt:SparkButtonGhost
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/buttons/ButtonTertiary.kt:SparkButtonTertiary
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/buttons/ButtonPrimary.kt:SparkButtonPrimary
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bfe12ec2983c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4bf2f2077e67
 ---
 
 # SparkButtonText
 
-[← all components](../../README.md) · 85.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 86.4 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -55,7 +54,7 @@ fingerprint: bfe12ec2983c
 radar-beta
   title SparkButtonText
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SparkButtonText"]{1.000, 0.493, 0.911, 0.762, 0.892, 0.333, 1.000, 1.000, 1.000, 1.000, 1.000}
+  curve c["SparkButtonText"]{1.000, 0.743, 0.911, 0.762, 0.892, 0.000, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -64,13 +63,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 3 of 3 | 100% |
-| Design Token Compliance | 0.12 | 60% | 3 of 6 | 49%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 4 of 6 | 74% |
 | API Design | 0.10 | 70% | 5 of 6 | 91% |
 | Documentation | 0.10 | 70% | 5 of 7 | 76% |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -84,8 +83,7 @@ radar-beta
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
-| Shadow tokens | Design Token Compliance | 0% | Every shadow value that a design token could carry comes from one. | Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Shadow tokens | Design Token Compliance | 0% | Every shadow value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Usage examples | Documentation | 33% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 1 of 3 found. |
@@ -98,7 +96,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -117,7 +114,7 @@ BaseSparkButton  clickable  ·  disabled="(dynamic)"  ·  3 styles, 1 hardcoded
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [BaseSparkButton](spark-basesparkbutton.md) | — | 74.2 |
+| [BaseSparkButton](spark-basesparkbutton.md) | — | 81.3 |
 
 ## Measures the same as
 
@@ -135,13 +132,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkButtonText +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkButtonGhost: [0.82, 0.69]
-    SparkButtonSuccess: [0.81, 0.51]
-    SparkButtonTertiary: [0.80, 0.65]
-    SparkButtonPrimary +1 tied: [0.41, 0.86]
-    SparkButtonDanger: [0.41, 0.51]
-    SparkButtonAi: [0.41, 0.76]
-    SparkButtonBoost: [0.09, 0.67]
+    SparkButtonSuccess: [0.82, 0.20]
+    SparkButtonGhost: [0.82, 0.90]
+    SparkButtonTertiary: [0.81, 0.46]
+    SparkButtonPrimary +1 tied: [0.42, 0.82]
+    SparkButtonDanger: [0.41, 0.20]
+    SparkButtonAi: [0.41, 0.64]
+    SparkButtonBoost: [0.09, 0.50]
     SparkButtonContrast: [0.08, 0.90]
 ```
 
@@ -154,8 +151,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.00 | 1 | [SparkButtonUnderlined](spark-sparkbuttonunderlined.md) |
-| 0.12 | 1 | [SparkButtonGhost](spark-sparkbuttonghost.md) |
 | 0.12 | 1 | [SparkButtonSuccess](spark-sparkbuttonsuccess.md) |
+| 0.12 | 1 | [SparkButtonGhost](spark-sparkbuttonghost.md) |
 | 0.12 | 1 | [SparkButtonTertiary](spark-sparkbuttontertiary.md) |
 | 0.17 | 2 | [SparkButtonPrimary](spark-sparkbuttonprimary.md), [SparkButtonSecondary](spark-sparkbuttonsecondary.md) |
 | 0.17 | 1 | [SparkButtonDanger](spark-sparkbuttondanger.md) |
@@ -180,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [Card](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-card.md) |
 | 0.32 | 1 | [Tab](spark-tab.md) |
 | 0.32 | 1 | [CheckboxLabelled](spark-checkboxlabelled.md) |
-| 0.34 | 2 | [FloatingActionButton](spark-floatingactionbutton.md), [SmallFloatingActionButton](spark-smallfloatingactionbutton.md) |
+| 0.33 | 2 | [FloatingActionButton](spark-floatingactionbutton.md), [SmallFloatingActionButton](spark-smallfloatingactionbutton.md) |
 | 0.34 | 1 | [NavigationDrawerItem](spark-navigationdraweritem.md) |
 | 0.34 | 1 | [LargeFloatingActionButton](spark-largefloatingactionbutton.md) |
 | 0.34 | 1 | [SparkChip](spark-sparkchip.md) |
@@ -193,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/buttons/ButtonText.kt`
-- Read on 2026-12-02
-- Fingerprint `bfe12ec2983c`
+- Read on 2026-12-04
+- Fingerprint `4bf2f2077e67`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

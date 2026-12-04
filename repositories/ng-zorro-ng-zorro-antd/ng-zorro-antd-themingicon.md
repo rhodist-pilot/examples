@@ -39,9 +39,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/graph/graph-minimap.component.ts:NzGraphMinimap
   - NG-ZORRO/ng-zorro-antd#components/empty/partial/default.ts:NzEmptyDefault
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ccf25e65b579
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5a46b43da25f
 ---
 
 # ThemingIcon
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -93,12 +93,6 @@ radar-beta
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,14 +126,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ThemingIcon: [0.93, 0.50] radius: 8, color: #1a7f37
-    Loading: [0.82, 0.54]
-    NzEmptySimple: [0.76, 0.42]
-    Sparkline: [0.73, 0.24]
-    NzGraphMinimap: [0.70, 0.83]
-    NzEmptyDefault: [0.57, 0.42]
-    DialogPortal: [0.32, 0.11]
-    NzGraphDefs: [0.13, 0.90]
-    Carousel.NextButton +1 tied: [0.08, 0.59]
+    Loading: [0.82, 0.71]
+    NzEmptySimple: [0.74, 0.42]
+    Sparkline: [0.72, 0.24]
+    NzGraphMinimap: [0.69, 0.83]
+    NzEmptyDefault: [0.56, 0.42]
+    DialogPortal: [0.31, 0.11]
+    NzGraphDefs: [0.12, 0.90]
+    Carousel.NextButton +1 tied: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -177,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `scripts/site/doc/app/fixed-widgets/theming-icon.ts`
-- Read on 2026-12-02
-- Fingerprint `ccf25e65b579`
+- Read on 2026-12-04
+- Fingerprint `5a46b43da25f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

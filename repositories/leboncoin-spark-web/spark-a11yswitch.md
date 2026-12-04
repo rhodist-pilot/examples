@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Badge.tsx:A11yBadge
   - leboncoin/spark-web#e2e/a11y/pages/Pagination.tsx:A11yPagination
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 72b6e5bb7f20
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b61eccf8784a
 ---
 
 # A11ySwitch
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -107,12 +107,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 54% | The component delivers 85.6 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -150,7 +144,7 @@ quadrantChart
     A11yTag: [0.63, 0.20]
     A11yStepper: [0.34, 0.67]
     A11yBadge: [0.32, 0.26]
-    A11yPagination: [0.32, 0.50]
+    A11yPagination: [0.31, 0.50]
     A11yCheckbox: [0.19, 0.20]
     A11yChip: [0.09, 0.10]
     A11yDivider: [0.08, 0.20]
@@ -172,7 +166,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.11 | 1 | [A11yCheckbox](spark-a11ycheckbox.md) |
 | 0.11 | 1 | [A11yChip](spark-a11ychip.md) |
 | 0.12 | 1 | [A11yDivider](spark-a11ydivider.md) |
-| 0.13 | 1 | [A11yToast](spark-a11ytoast.md) |
+| 0.12 | 1 | [A11yToast](spark-a11ytoast.md) |
 | 0.14 | 1 | [A11yBreadcrumb](spark-a11ybreadcrumb.md) |
 | 0.14 | 1 | [A11ySpinner](spark-a11yspinner.md) |
 | 0.14 | 1 | [A11ySkeleton](spark-a11yskeleton.md) |
@@ -200,8 +194,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [PortalDemo](../huntabyte-bits-ui/docs-portaldemo.md) |
 | 0.21 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](spark-ui-components-ratingdisplayprovider.md) |
 | 0.21 | 1 | [A11yVisuallyHidden](spark-a11yvisuallyhidden.md) |
-| 0.21 | 1 | [A11yInputOTP](spark-a11yinputotp.md) |
 | 0.21 | 1 | [AvatarDemo](../huntabyte-bits-ui/docs-avatardemo.md) |
+| 0.21 | 1 | [A11yInputOTP](spark-a11yinputotp.md) |
 | 0.22 | 1 | [ContextMenuDemoTransition](../huntabyte-bits-ui/docs-contextmenudemotransition.md) |
 
 > [!NOTE]
@@ -211,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Switch.tsx`
-- Read on 2026-12-02
-- Fingerprint `72b6e5bb7f20`
+- Read on 2026-12-04
+- Fingerprint `b61eccf8784a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

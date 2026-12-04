@@ -43,9 +43,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dropdown-menu/dropdown-menu-shadow-test.svelte:DropdownMenuShadowTest
   - sveltejs/kit#tests/src/tests/tabs/tabs-nested-test.svelte:TabsNestedTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 290b3a8f335b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ac0d05fa23af
 ---
 
 # BitsConfigDirectionTest
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -101,12 +101,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -177,13 +171,13 @@ BitsConfig
 | Menubar.Root | `bits-ui` | _not audited_ |
 | Menubar.Trigger | `bits-ui` | _not audited_ |
 | NavigationMenu.Root | `bits-ui` | _not audited_ |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.0 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 72.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 76.6 |
 | ScrollArea.Root | `bits-ui` | _not audited_ |
 | Slider.Root | `bits-ui` | _not audited_ |
-| [Slider.Thumb](../leboncoin-spark-web/spark-ui-components-slider-thumb.md) | `bits-ui` | 76.5 |
+| [Slider.Thumb](../leboncoin-spark-web/spark-ui-components-slider-thumb.md) | `bits-ui` | 77.2 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -196,13 +190,13 @@ quadrantChart
     y-axis Low quality --> High quality
     BitsConfigDirectionTest: [0.93, 0.50] radius: 8, color: #1a7f37
     PopoverSiblingsTest: [0.82, 0.50]
-    SsrIdsTest: [0.72, 0.31]
-    AccordionNestedTest: [0.35, 0.47]
-    DropdownMenuShadowTest: [0.24, 0.62]
-    TabsNestedTest: [0.15, 0.44]
-    DialogBodyPointerTest: [0.13, 0.74]
-    ContextMenuNestedSubmenuTest: [0.10, 0.47]
-    SubCommand: [0.08, 0.10]
+    SsrIdsTest: [0.73, 0.19]
+    AccordionNestedTest: [0.36, 0.45]
+    DropdownMenuShadowTest: [0.23, 0.69]
+    TabsNestedTest: [0.17, 0.41]
+    DialogBodyPointerTest: [0.15, 0.90]
+    ContextMenuNestedSubmenuTest: [0.12, 0.45]
+    ContextMenuTooltipTest: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -220,12 +214,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [TabsNestedTest](tests-tabsnestedtest.md) |
 | 0.20 | 1 | [DialogBodyPointerTest](tests-dialogbodypointertest.md) |
 | 0.20 | 1 | [ContextMenuNestedSubmenuTest](tests-contextmenunestedsubmenutest.md) |
-| 0.20 | 1 | [SubCommand](../huntabyte-bits-ui/docs-subcommand.md) |
 | 0.20 | 1 | [ContextMenuTooltipTest](tests-contextmenutooltiptest.md) |
-| 0.21 | 1 | [Home](../huntabyte-bits-ui/docs-home.md) |
+| 0.20 | 1 | [SubCommand](../huntabyte-bits-ui/docs-subcommand.md) |
+| 0.20 | 1 | [Home](../huntabyte-bits-ui/docs-home.md) |
 | 0.21 | 1 | [MenubarNestedTest](tests-menubarnestedtest.md) |
-| 0.22 | 1 | [CommandDemoDialog](../huntabyte-bits-ui/docs-commanddemodialog.md) |
-| 0.22 | 1 | [CommandDemo](../huntabyte-bits-ui/docs-commanddemo.md) |
+| 0.21 | 1 | [CommandDemoDialog](../huntabyte-bits-ui/docs-commanddemodialog.md) |
+| 0.21 | 1 | [CommandDemo](../huntabyte-bits-ui/docs-commanddemo.md) |
 | 0.23 | 1 | [AlertDialogDemo](../huntabyte-bits-ui/docs-alertdialogdemo.md) |
 | 0.23 | 4 | [PopoverMultipleTriggersTest](tests-popovermultipletriggerstest.md), [RadioGroupNestedTest](tests-radiogroupnestedtest.md), [ToggleGroupNestedTest](tests-togglegroupnestedtest.md), [ToolbarNestedTest](tests-toolbarnestedtest.md) |
 | 0.23 | 1 | [TooltipPopoverTest](tests-tooltippopovertest.md) |
@@ -233,18 +227,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [ContextMenuNestedTest](tests-contextmenunestedtest.md) |
 | 0.24 | 1 | [CommandScrollTest](tests-commandscrolltest.md) |
 | 0.24 | 1 | [MenubarDemo](../huntabyte-bits-ui/docs-menubardemo.md) |
-| 0.25 | 2 | [CommandGridTest](tests-commandgridtest.md), [CommandTest](tests-commandtest.md) |
+| 0.24 | 2 | [CommandGridTest](tests-commandgridtest.md), [CommandTest](tests-commandtest.md) |
 | 0.25 | 1 | [HomeToolbar](../huntabyte-bits-ui/docs-hometoolbar.md) |
 | 0.25 | 1 | [TooltipTriggerTeardownTest](tests-tooltiptriggerteardowntest.md) |
 | 0.25 | 1 | [MenubarMenuTest](tests-menubarmenutest.md) |
 | 0.25 | 3 | [RadioGroupDemo](../huntabyte-bits-ui/docs-radiogroupdemo.md), [RadioGroupDemoDisabled](../huntabyte-bits-ui/docs-radiogroupdemodisabled.md), [RadioGroupDemoReadonly](../huntabyte-bits-ui/docs-radiogroupdemoreadonly.md) |
-| 0.26 | 1 | [TooltipDemoTransition](../huntabyte-bits-ui/docs-tooltipdemotransition.md) |
-| 0.26 | 2 | [DialogOpenOnMountTest](tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
-| 0.26 | 1 | [DataAttrsValueContentMobile](../huntabyte-bits-ui/docs-dataattrsvaluecontentmobile.md) |
+| 0.25 | 1 | [TooltipDemoTransition](../huntabyte-bits-ui/docs-tooltipdemotransition.md) |
+| 0.25 | 2 | [DialogOpenOnMountTest](tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
 | 0.26 | 1 | [DialogIntegrationTest](tests-dialogintegrationtest.md) |
 | 0.26 | 1 | [LinkPreviewDemoTransition](../huntabyte-bits-ui/docs-linkpreviewdemotransition.md) |
 | 0.26 | 1 | [ToggleGroupDemo](../huntabyte-bits-ui/docs-togglegroupdemo.md) |
 | 0.26 | 1 | [DialogDemoNested](../huntabyte-bits-ui/docs-dialogdemonested.md) |
+| 0.26 | 1 | [DataAttrsValueContentMobile](../huntabyte-bits-ui/docs-dataattrsvaluecontentmobile.md) |
 | 0.26 | 1 | [DropdownMenuDemoNested](../huntabyte-bits-ui/docs-dropdownmenudemonested.md) |
 
 > [!NOTE]
@@ -254,7 +248,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/utilities/bits-config/bits-config-direction-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `290b3a8f335b`
+- Read on 2026-12-04
+- Fingerprint `ac0d05fa23af`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

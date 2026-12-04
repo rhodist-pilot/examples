@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/homepage/home-slider.svelte:HomeSlider
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-multiple.svelte:SliderDemoMultiple
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b4441bafd4fb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d759239d870a
 ---
 
 # ColorPresets
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -113,7 +113,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,12 +146,12 @@ quadrantChart
     y-axis Low quality --> High quality
     ColorPresets: [0.93, 0.50] radius: 8, color: #1a7f37
     FilterSearch: [0.82, 0.57]
-    ColorHsbInput +1 tied: [0.71, 0.60]
-    HomeSlider: [0.61, 0.59]
-    SliderDemoMultiple +3 tied: [0.28, 0.48]
+    ColorHsbInput +1 tied: [0.70, 0.60]
+    HomeSlider: [0.62, 0.59]
+    SliderDemoMultiple +3 tied: [0.29, 0.48]
     DotsIndicatorDot: [0.22, 0.90]
-    Combobox.SelectedItems: [0.13, 0.73]
-    RawPurePanel: [0.11, 0.77]
+    Combobox.SelectedItems: [0.13, 0.74]
+    RawPurePanel: [0.10, 0.77]
     Home · playground-react +2 tied: [0.08, 0.34]
 ```
 
@@ -167,11 +166,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [FilterSearch](antd-filtersearch.md) |
 | 0.28 | 2 | [ColorHsbInput](antd-colorhsbinput.md), [ColorRgbInput](antd-colorrgbinput.md) |
 | 0.28 | 1 | [HomeSlider](../huntabyte-bits-ui/docs-homeslider.md) |
-| 0.30 | 4 | [SliderDemoMultiple](../huntabyte-bits-ui/docs-sliderdemomultiple.md), [SliderDemoThumbLabels](../huntabyte-bits-ui/docs-sliderdemothumblabels.md), [SliderDemoTickLabels](../huntabyte-bits-ui/docs-sliderdemoticklabels.md), [SliderDemoTicks](../huntabyte-bits-ui/docs-sliderdemoticks.md) |
+| 0.29 | 4 | [SliderDemoMultiple](../huntabyte-bits-ui/docs-sliderdemomultiple.md), [SliderDemoThumbLabels](../huntabyte-bits-ui/docs-sliderdemothumblabels.md), [SliderDemoTickLabels](../huntabyte-bits-ui/docs-sliderdemoticklabels.md), [SliderDemoTicks](../huntabyte-bits-ui/docs-sliderdemoticks.md) |
 | 0.30 | 1 | [DotsIndicatorDot](../leboncoin-spark-ios/sparkcomponentdotsindicator-dotsindicatordot.md) |
 | 0.30 | 1 | [Combobox.SelectedItems](../leboncoin-spark-web/spark-ui-components-combobox-selecteditems.md) |
 | 0.30 | 1 | [RawPurePanel](antd-rawpurepanel.md) |
-| 0.31 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
+| 0.30 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.31 | 1 | [PurePanel](antd-components-tooltip-purepanel-purepanel.md) |
 | 0.31 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.31 | 1 | [TransferHeader](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
@@ -180,8 +179,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
 | 0.31 | 1 | [NzMessageContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) |
 | 0.31 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
-| 0.31 | 1 | [SliderDemoCustomSteps](../huntabyte-bits-ui/docs-sliderdemocustomsteps.md) |
 | 0.31 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
+| 0.31 | 1 | [SliderDemoCustomSteps](../huntabyte-bits-ui/docs-sliderdemocustomsteps.md) |
 | 0.31 | 1 | [ContextMenuRapidTest](../sveltejs-kit/tests-contextmenurapidtest.md) |
 | 0.32 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.32 | 1 | [ComponentDecisionTree](../leboncoin-spark-web/spark-componentdecisiontree.md) |
@@ -198,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/color-picker/components/ColorPresets.tsx`
-- Read on 2026-12-02
-- Fingerprint `b4441bafd4fb`
+- Read on 2026-12-04
+- Fingerprint `d759239d870a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - react-component/steps#es/StepIcon.js:StepIcon
   - mui/base-ui#tabs/indicator/TabsIndicator.mjs:TabsIndicator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c60f89d42725
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: de93a0440cd5
 ---
 
 # PanelContent
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 30%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -102,9 +102,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,11 +128,11 @@ quadrantChart
     PanelContent: [0.93, 0.50] radius: 8, color: #1a7f37
     InternalPanel: [0.82, 0.88]
     Flex: [0.47, 0.90]
-    GroupHeaderWithRef: [0.43, 0.56]
+    GroupHeaderWithRef: [0.44, 0.56]
     StepIcon: [0.40, 0.64]
     TabsIndicator: [0.25, 0.77]
-    PtgCircle: [0.24, 0.60]
-    FloatingPortalLite: [0.09, 0.61]
+    PtgCircle: [0.25, 0.60]
+    FloatingPortalLite: [0.08, 0.61]
     Content: [0.08, 0.68]
 ```
 
@@ -155,8 +153,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [FloatingPortalLite](../mui-base-ui/base-ui-react-floatingportallite.md) |
 | 0.20 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
 | 0.20 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
-| 0.20 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.20 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2019-ui-removescroll.md) |
+| 0.20 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.21 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.22 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
 | 0.22 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
@@ -182,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.25 | 1 | [SelectPopup](../mui-base-ui/base-ui-react-selectpopup.md) |
 | 0.25 | 1 | [NavigationMenuViewport](../mui-base-ui/base-ui-react-navigationmenuviewport.md) |
-| 0.26 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
+| 0.25 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
 | 0.26 | 1 | [Panel](../xyflow-xyflow/xyflow-react-panel.md) |
 
 > [!NOTE]
@@ -192,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/PanelContent.js`
-- Read on 2026-12-02
-- Fingerprint `c60f89d42725`
+- Read on 2026-12-04
+- Fingerprint `de93a0440cd5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

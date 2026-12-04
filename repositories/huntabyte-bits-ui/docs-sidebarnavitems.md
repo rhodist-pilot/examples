@@ -47,9 +47,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/rating-group-demo-rtl.svelte:RatingGroupDemoRtl
   - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo.svelte:MeterDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 050385781fbb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fa68e2edbae2
 ---
 
 # SidebarNavItems
@@ -156,7 +156,7 @@ quadrantChart
     ThemeSwitcher: [0.11, 0.50]
     TooltipDemoDelayDuration: [0.10, 0.13]
     ProgressDemo: [0.09, 0.24]
-    InputOTPSlot: [0.08, 0.87]
+    InputOTPSlot: [0.08, 0.83]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -171,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [CalendarDemoPresets](docs-calendardemopresets.md) |
 | 0.24 | 2 | [RatingGroupDemoNoHover](docs-ratinggroupdemonohover.md), [RatingGroupDemoRtl](docs-ratinggroupdemortl.md) |
 | 0.24 | 1 | [MeterDemo](docs-meterdemo.md) |
-| 0.25 | 1 | [ThemeSwitcher](docs-themeswitcher.md) |
+| 0.24 | 1 | [ThemeSwitcher](docs-themeswitcher.md) |
 | 0.25 | 1 | [TooltipDemoDelayDuration](docs-tooltipdemodelayduration.md) |
 | 0.25 | 1 | [ProgressDemo](docs-progressdemo.md) |
 | 0.25 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
@@ -188,11 +188,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
 | 0.27 | 1 | [TooltipDemoSkipDelay](docs-tooltipdemoskipdelay.md) |
 | 0.27 | 1 | [DataAttrsTable](docs-dataattrstable.md) |
-| 0.27 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
 | 0.27 | 4 | [SliderDemoMultiple](docs-sliderdemomultiple.md), [SliderDemoThumbLabels](docs-sliderdemothumblabels.md), [SliderDemoTickLabels](docs-sliderdemoticklabels.md), [SliderDemoTicks](docs-sliderdemoticks.md) |
+| 0.27 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
 | 0.27 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
-| 0.27 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
 | 0.27 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) |
+| 0.27 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
 | 0.27 | 1 | [PriceLevelExample](../leboncoin-spark-android/spark-catalog-pricelevelexample.md) |
 | 0.27 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.27 | 1 | [SingleRowExample](../leboncoin-spark-android/spark-catalog-singlerowexample.md) |
@@ -206,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/navigation/sidebar-nav-items.svelte`
-- Read on 2026-12-02
-- Fingerprint `050385781fbb`
+- Read on 2026-12-04
+- Fingerprint `fa68e2edbae2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

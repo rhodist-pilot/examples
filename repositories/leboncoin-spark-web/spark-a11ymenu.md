@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Dropdown.tsx:A11yDropdown
   - leboncoin/spark-web#e2e/a11y/pages/Tabs.tsx:A11yTabs
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1349ffd8b741
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4ac83670e535
 ---
 
 # A11yMenu
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 12% | The component delivers 751.5 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, @floating-ui/core. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -183,20 +177,20 @@ section
 | :--- | :--- | ---: |
 | Button | `@spark-ui/components/button` | _not audited_ |
 | Menu | `@spark-ui/components/menu` | _not audited_ |
-| [Menu.CheckboxItem](spark-ui-components-menu-checkboxitem.md) | `@spark-ui/components/menu` | 83.0 |
-| [Menu.Group](spark-ui-components-menu-group.md) | `@spark-ui/components/menu` | 78.5 |
-| [Menu.GroupLabel](spark-ui-components-menu-grouplabel.md) | `@spark-ui/components/menu` | 80.9 |
+| [Menu.CheckboxItem](spark-ui-components-menu-checkboxitem.md) | `@spark-ui/components/menu` | 83.8 |
+| [Menu.Group](spark-ui-components-menu-group.md) | `@spark-ui/components/menu` | 79.2 |
+| [Menu.GroupLabel](spark-ui-components-menu-grouplabel.md) | `@spark-ui/components/menu` | 81.6 |
 | Menu.Item | `@spark-ui/components/menu` | _not audited_ |
-| [Menu.LinkItem](spark-ui-components-menu-linkitem.md) | `@spark-ui/components/menu` | 82.9 |
-| [Menu.Popup](spark-ui-components-menu-popup.md) | `@spark-ui/components/menu` | 80.9 |
-| [Menu.Portal](spark-ui-components-menu-portal.md) | `@spark-ui/components/menu` | 81.5 |
-| [Menu.Positioner](spark-ui-components-menu-positioner.md) | `@spark-ui/components/menu` | 78.5 |
-| [Menu.RadioGroup](spark-ui-components-menu-radiogroup.md) | `@spark-ui/components/menu` | 81.5 |
-| [Menu.RadioItem](spark-ui-components-menu-radioitem.md) | `@spark-ui/components/menu` | 83.0 |
-| [Menu.Separator](spark-ui-components-menu-separator.md) | `@spark-ui/components/menu` | 77.4 |
-| [Menu.Submenu](spark-ui-components-menu-submenu.md) | `@spark-ui/components/menu` | 83.8 |
-| [Menu.SubmenuTrigger](spark-ui-components-menu-submenutrigger.md) | `@spark-ui/components/menu` | 80.9 |
-| [Menu.Trigger](spark-ui-components-menu-trigger.md) | `@spark-ui/components/menu` | 83.0 |
+| [Menu.LinkItem](spark-ui-components-menu-linkitem.md) | `@spark-ui/components/menu` | 83.5 |
+| [Menu.Popup](spark-ui-components-menu-popup.md) | `@spark-ui/components/menu` | 81.6 |
+| [Menu.Portal](spark-ui-components-menu-portal.md) | `@spark-ui/components/menu` | 82.3 |
+| [Menu.Positioner](spark-ui-components-menu-positioner.md) | `@spark-ui/components/menu` | 79.2 |
+| [Menu.RadioGroup](spark-ui-components-menu-radiogroup.md) | `@spark-ui/components/menu` | 82.3 |
+| [Menu.RadioItem](spark-ui-components-menu-radioitem.md) | `@spark-ui/components/menu` | 83.8 |
+| [Menu.Separator](spark-ui-components-menu-separator.md) | `@spark-ui/components/menu` | 78.2 |
+| [Menu.Submenu](spark-ui-components-menu-submenu.md) | `@spark-ui/components/menu` | 84.6 |
+| [Menu.SubmenuTrigger](spark-ui-components-menu-submenutrigger.md) | `@spark-ui/components/menu` | 81.6 |
+| [Menu.Trigger](spark-ui-components-menu-trigger.md) | `@spark-ui/components/menu` | 83.8 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -210,7 +204,7 @@ quadrantChart
     A11yMenu: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yRadioGroup: [0.82, 0.65]
     A11yAlertDialog: [0.61, 0.50]
-    A11yBreadcrumb: [0.31, 0.90]
+    A11yBreadcrumb: [0.30, 0.90]
     A11yDropdown: [0.28, 0.90]
     A11yTabs: [0.28, 0.65]
     A11yFormField: [0.23, 0.65]
@@ -270,7 +264,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `1349ffd8b741`
+- Read on 2026-12-04
+- Fingerprint `4ac83670e535`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

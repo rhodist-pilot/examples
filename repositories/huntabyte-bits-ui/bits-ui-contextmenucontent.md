@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-sub-content-static.svelte:MenuSubContentStatic
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/popover/components/popover-content.svelte:PopoverContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f009c07d8c78
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b92ea8e657a2
 ---
 
 # ContextMenuContent
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 47% | The component delivers 111.4 KB of code from outside its repository, most of it from runed, tabbable, svelte-toolbelt. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -150,7 +144,7 @@ quadrantChart
     y-axis Low quality --> High quality
     ContextMenuContent +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     TooltipContent: [0.82, 0.42]
-    MenuSubContentStatic: [0.81, 0.51]
+    MenuSubContentStatic: [0.82, 0.51]
     PopoverContent: [0.64, 0.51]
     ContextMenuContentStatic +2 tied: [0.44, 0.51]
     DropdownMenuContentStatic +3 tied: [0.30, 0.50]
@@ -193,8 +187,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [ScrollAreaThumb](bits-ui-scrollareathumb.md) |
 | 0.24 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
 | 0.24 | 1 | [TextSelectionLayer](bits-ui-textselectionlayer.md) |
-| 0.24 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.24 | 1 | [MenuRadioItem](bits-ui-menuradioitem.md) |
+| 0.24 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.24 | 1 | [NavigationMenuPositioner](../mui-base-ui/base-ui-react-navigationmenupositioner.md) |
 | 0.25 | 1 | [NavigationMenuIndicator](bits-ui-navigationmenuindicator.md) |
 | 0.25 | 1 | [RatingGroup](bits-ui-ratinggroup.md) |
@@ -207,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/context-menu/components/context-menu-content.svelte`
-- Read on 2026-12-02
-- Fingerprint `f009c07d8c78`
+- Read on 2026-12-04
+- Fingerprint `b92ea8e657a2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

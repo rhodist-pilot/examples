@@ -44,9 +44,9 @@ similar:
   - tusen-ai/naive-ui#src/dropdown/src/DropdownRenderOption.tsx:DropdownRenderOption
   - tusen-ai/naive-ui#src/layout/src/LayoutFooter.tsx:LayoutFooter
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9600e9f62c41
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 65034954687b
 ---
 
 # FocusScope
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 20%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,12 +104,6 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 40% | Every optional input can be left out without breaking the component. | Add defensive access for the 3 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Input defaults | API Design | 67% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -134,14 +128,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FocusScope: [0.93, 0.50] radius: 8, color: #1a7f37
-    Separator: [0.82, 0.84]
-    NzMessageContainer: [0.71, 0.35]
-    DatePicker: [0.31, 0.27]
-    DropdownRenderOption: [0.23, 0.10]
-    LayoutFooter: [0.19, 0.40]
-    MenuDivider: [0.14, 0.38]
-    KeyCaster: [0.09, 0.14]
-    Col: [0.08, 0.29]
+    Separator: [0.82, 0.88]
+    NzMessageContainer: [0.70, 0.33]
+    DatePicker: [0.31, 0.31]
+    DropdownRenderOption: [0.24, 0.12]
+    LayoutFooter: [0.18, 0.46]
+    MenuDivider: [0.14, 0.44]
+    KeyCaster: [0.09, 0.10]
+    Col: [0.08, 0.33]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,19 +163,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 | 0.36 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.36 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
-| 0.36 | 1 | [PopoverHideWhenDetachedTest](../sveltejs-kit/tests-popoverhidewhendetachedtest.md) |
 | 0.36 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
+| 0.36 | 1 | [PopoverHideWhenDetachedTest](../sveltejs-kit/tests-popoverhidewhendetachedtest.md) |
 | 0.36 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.36 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
 | 0.37 | 1 | [FocusDetector](../tusen-ai-naive-ui/naive-ui-focusdetector.md) |
 | 0.37 | 1 | [NzResizeHandles](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzresizehandles.md) |
 | 0.37 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.37 | 1 | [ToggleBar](../tusen-ai-naive-ui/naive-ui-togglebar.md) |
-| 0.37 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.37 | 1 | [ColorPickerSwatches](../tusen-ai-naive-ui/naive-ui-colorpickerswatches.md) |
+| 0.37 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
+| 0.37 | 1 | [Autofill](../leboncoin-spark-android/spark-core-autofill.md) |
 | 0.37 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
 | 0.37 | 1 | [DismissableLayerBranch](radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
-| 0.37 | 1 | [Autofill](../leboncoin-spark-android/spark-core-autofill.md) |
 | 0.37 | 1 | [NzNotificationContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nznotificationcontainer.md) |
 | 0.37 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
 | 0.37 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
@@ -194,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/focus-scope/src/focus-scope.tsx`
-- Read on 2026-12-02
-- Fingerprint `9600e9f62c41`
+- Read on 2026-12-04
+- Fingerprint `65034954687b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

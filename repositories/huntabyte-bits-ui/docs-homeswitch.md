@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/input-otp/InputOTPSeparator.tsx:InputOTP.Separator
   - leboncoin/spark-web#packages/components/src/input-otp/InputOTPGroup.tsx:InputOTP.Group
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2d834b1478e9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2abac8b24a43
 ---
 
 # HomeSwitch
@@ -139,14 +139,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     HomeSwitch: [0.93, 0.50] radius: 8, color: #1a7f37
-    SwitchDemoCustom: [0.82, 0.33]
-    CheckboxDemoCustom: [0.79, 0.31]
-    Stepper.Input: [0.32, 0.71]
+    SwitchDemoCustom: [0.82, 0.34]
+    CheckboxDemoCustom: [0.79, 0.32]
+    Stepper.Input: [0.32, 0.72]
     InputOTP.Separator: [0.31, 0.87]
     InputOTP.Group: [0.19, 0.90]
-    Col: [0.15, 0.49]
-    AccordionDemoCustom: [0.12, 0.31]
-    DropdownRenderOption: [0.08, 0.29]
+    Col: [0.15, 0.55]
+    AccordionDemoCustom: [0.12, 0.32]
+    DropdownRenderOption: [0.08, 0.37]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -173,8 +173,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.22 | 1 | [ToggleDemo](docs-toggledemo.md) |
 | 0.22 | 1 | [Steps](docs-steps.md) |
-| 0.22 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.22 | 1 | [TooltipDemoCustom](docs-tooltipdemocustom.md) |
+| 0.22 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.22 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 | 0.22 | 1 | [AspectRatio](bits-ui-aspectratio.md) |
 | 0.22 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
@@ -183,8 +183,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.22 | 1 | [TooltipDemoCustomAnchor](docs-tooltipdemocustomanchor.md) |
 | 0.22 | 2 | [InputGroup.LeadingAddon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingaddon.md), [InputGroup.TrailingAddon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingaddon.md) |
-| 0.22 | 1 | [AlertDescription](docs-alertdescription.md) |
 | 0.22 | 1 | [PreviewSwitch](docs-previewswitch.md) |
+| 0.22 | 1 | [AlertDescription](docs-alertdescription.md) |
 | 0.23 | 3 | [DatePickerContent](bits-ui-datepickercontent.md), [DatePickerContentStatic](bits-ui-datepickercontentstatic.md), [FloatingLayerArrow](bits-ui-floatinglayerarrow.md) |
 | 0.23 | 1 | [ScrollAreaThumb](bits-ui-scrollareathumb.md) |
 | 0.23 | 3 | [MenuArrow](bits-ui-menuarrow.md), [PopoverArrow](bits-ui-popoverarrow.md), [TooltipArrow](bits-ui-tooltiparrow.md) |
@@ -199,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/homepage/home-switch.svelte`
-- Read on 2026-12-02
-- Fingerprint `2d834b1478e9`
+- Read on 2026-12-04
+- Fingerprint `2abac8b24a43`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

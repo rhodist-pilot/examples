@@ -44,9 +44,9 @@ similar:
   - ant-design/x#es/sender/components/SlotTextArea.js:SlotTextArea
   - tailwindlabs/headlessui#playgrounds/react/page-examples/menu/multiple-elements.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cb281a8fa040
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2ad72b1d9623
 ---
 
 # Searchbar
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -95,7 +95,7 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: onFocusChange. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -103,12 +103,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -136,14 +130,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Searchbar: [0.93, 0.50] radius: 8, color: #1a7f37
-    DatePicker: [0.82, 0.40]
-    Month: [0.56, 0.42]
-    TreeNode: [0.33, 0.24]
+    DatePicker: [0.82, 0.47]
+    Month: [0.56, 0.49]
+    TreeNode: [0.33, 0.30]
     SlotTextArea: [0.27, 0.41]
-    Home · playground-react: [0.27, 0.10]
-    UploadTrigger: [0.21, 0.49]
-    Monthrange: [0.10, 0.21]
-    Datetime: [0.08, 0.51]
+    Home · playground-react: [0.26, 0.10]
+    UploadTrigger: [0.21, 0.55]
+    Monthrange: [0.10, 0.27]
+    Datetime: [0.08, 0.57]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,7 +153,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
 | 0.28 | 1 | [SlotTextArea](../ant-design-x/ant-design-x-slottextarea.md) |
 | 0.28 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-multiple-elements-home.md) |
-| 0.29 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
+| 0.28 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
 | 0.29 | 1 | [Monthrange](../tusen-ai-naive-ui/naive-ui-monthrange.md) |
 | 0.29 | 1 | [Datetime](../tusen-ai-naive-ui/naive-ui-datetime.md) |
 | 0.30 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
@@ -177,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
 | 0.31 | 1 | [ColorPreview](../tusen-ai-naive-ui/naive-ui-colorpreview.md) |
 | 0.31 | 1 | [PanelPicker](../ant-design-ant-design/antd-panelpicker.md) |
-| 0.32 | 2 | [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md), [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) |
+| 0.31 | 2 | [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md), [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) |
 | 0.32 | 2 | [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md), [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) |
 | 0.32 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.32 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
@@ -185,9 +179,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [NzMessageContainer](ng-zorro-antd-nzmessagecontainer.md) |
 | 0.32 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
 | 0.32 | 1 | [Stepper.Input](../leboncoin-spark-web/spark-ui-components-stepper-input.md) |
-| 0.32 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
-| 0.32 | 1 | [DataTable](../tusen-ai-naive-ui/naive-ui-datatable.md) |
 | 0.32 | 1 | [NzListItemMetaAvatar](ng-zorro-antd-nzlistitemmetaavatar.md) |
+| 0.32 | 1 | [DataTable](../tusen-ai-naive-ui/naive-ui-datatable.md) |
+| 0.32 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
 | 0.32 | 1 | [ToggleButton](../tusen-ai-naive-ui/naive-ui-togglebutton.md) |
 | 0.32 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.32 | 1 | [WaMarkdown](../shoelace-style-webawesome/awesome-me-webawesome-wamarkdown.md) |
@@ -199,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `scripts/site/doc/app/header/searchbar.component.ts`
-- Read on 2026-12-02
-- Fingerprint `cb281a8fa040`
+- Read on 2026-12-04
+- Fingerprint `2ad72b1d9623`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

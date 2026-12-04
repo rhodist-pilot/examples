@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/carousel/CarouselViewport.tsx:Carousel.Viewport
   - rhodist-pilot/primitives#apps/ssr-testing/app/primitive-merge/providers.tsx:Providers
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0a26125a8d3e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7961f6d5977c
 ---
 
 # Logo
@@ -121,12 +121,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Logo: [0.93, 0.50] radius: 8, color: #1a7f37
     Skeleton.Node: [0.82, 0.61]
-    CommandWrapper: [0.79, 0.41]
-    AnimatedButtons +1 tied: [0.65, 0.47]
-    Providers: [0.40, 0.10]
-    Avatar.Placeholder: [0.21, 0.59]
-    Carousel.Controls: [0.13, 0.69]
-    NavigationBarItemLayout: [0.11, 0.37]
+    CommandWrapper: [0.80, 0.41]
+    AnimatedButtons +1 tied: [0.65, 0.48]
+    Providers: [0.41, 0.10]
+    Avatar.Placeholder: [0.21, 0.60]
+    Carousel.Controls: [0.13, 0.71]
+    NavigationBarItemLayout: [0.11, 0.32]
     AccessibleIcon: [0.08, 0.59]
 ```
 
@@ -153,7 +153,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
 | 0.22 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
 | 0.22 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
-| 0.23 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
+| 0.22 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
 | 0.23 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
 | 0.23 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.23 | 1 | [HoistFormFields](../tailwindlabs-headlessui/headlessui-react-hoistformfields.md) |
@@ -161,10 +161,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [ScrollingList.Controls](../leboncoin-spark-web/spark-ui-components-scrollinglist-controls.md) |
 | 0.23 | 1 | [CardToggle](docs-cardtoggle.md) |
 | 0.23 | 1 | [StackblitzDemoLayout](docs-stackblitzdemolayout.md) |
-| 0.23 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.23 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
-| 0.24 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
+| 0.23 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.24 | 1 | [PortalConsumer](bits-ui-portalconsumer.md) |
+| 0.24 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.24 | 1 | [AlertDescription](docs-alertdescription.md) |
 | 0.24 | 1 | [FloatingLayer](bits-ui-floatinglayer.md) |
 | 0.24 | 1 | [SwitchDemo](docs-switchdemo.md) |
@@ -182,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/logo.svelte`
-- Read on 2026-12-02
-- Fingerprint `0a26125a8d3e`
+- Read on 2026-12-04
+- Fingerprint `7961f6d5977c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

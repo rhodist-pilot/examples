@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/border-beam/BorderBeamEffect.tsx:BorderBeamEffect
   - ant-design/ant-design#components/popconfirm/PurePanel.tsx:PurePanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b68cffb280d4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4bafb2d22351
 ---
 
 # DefaultLoadingIcon
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -116,7 +116,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -143,12 +142,12 @@ quadrantChart
     y-axis Low quality --> High quality
     DefaultLoadingIcon: [0.93, 0.50] radius: 8, color: #1a7f37
     Menu.Divider: [0.82, 0.71]
-    Rect: [0.79, 0.40]
-    Table.Cell: [0.68, 0.67]
-    BorderBeamEffect: [0.64, 0.54]
+    Rect: [0.79, 0.52]
+    Table.Cell: [0.69, 0.72]
+    BorderBeamEffect: [0.65, 0.54]
     PurePanel · antd: [0.62, 0.40]
-    ConfirmDialogWrapper: [0.33, 0.90]
-    Image.PreviewGroup: [0.10, 0.37]
+    ConfirmDialogWrapper: [0.35, 0.90]
+    Image.PreviewGroup: [0.11, 0.37]
     PurePanel · antd: [0.08, 0.65]
 ```
 
@@ -168,28 +167,28 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) |
 | 0.24 | 1 | [Image.PreviewGroup](antd-image-previewgroup.md) |
 | 0.24 | 1 | [PurePanel · antd](antd-components-modal-purepanel-purepanel.md) |
-| 0.25 | 1 | [Skeleton.Circle](../leboncoin-spark-web/spark-ui-components-skeleton-circle.md) |
+| 0.24 | 1 | [Skeleton.Circle](../leboncoin-spark-web/spark-ui-components-skeleton-circle.md) |
 | 0.25 | 1 | [Skeleton.Rectangle](../leboncoin-spark-web/spark-ui-components-skeleton-rectangle.md) |
-| 0.25 | 1 | [ProgressbarIndeterminate](../leboncoin-spark-android/spark-progressbarindeterminate.md) |
 | 0.25 | 1 | [LoadingButton](../ant-design-x/ant-design-x-loadingbutton.md) |
+| 0.25 | 1 | [ProgressbarIndeterminate](../leboncoin-spark-android/spark-progressbarindeterminate.md) |
 | 0.25 | 5 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingicon.md) |
 | 0.25 | 5 | [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md), [ComboboxChip](../mui-base-ui/base-ui-react-comboboxchip.md), [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md), [MenuGroupPlain](../mui-base-ui/base-ui-react-menugroupplain.md), [SelectGroup](../mui-base-ui/base-ui-react-selectgroup.md) |
-| 0.25 | 1 | [Table.Header](../leboncoin-spark-web/spark-ui-components-table-header.md) |
 | 0.25 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
 | 0.25 | 2 | [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md), [ToolbarGroup](../mui-base-ui/base-ui-react-toolbargroup.md) |
+| 0.25 | 1 | [Table.Header](../leboncoin-spark-web/spark-ui-components-table-header.md) |
 | 0.25 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
 | 0.25 | 1 | [ToolbarLink](../mui-base-ui/base-ui-react-toolbarlink.md) |
 | 0.25 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
 | 0.25 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
 | 0.25 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
 | 0.25 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
-| 0.25 | 1 | [Indicator](antd-indicator.md) |
 | 0.25 | 1 | [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) |
+| 0.25 | 1 | [Indicator](antd-indicator.md) |
 | 0.25 | 2 | [NavigationMenuLink](../mui-base-ui/base-ui-react-navigationmenulink.md), [ToolbarInput](../mui-base-ui/base-ui-react-toolbarinput.md) |
 | 0.25 | 1 | [Form.Provider](antd-form-provider.md) |
 | 0.25 | 1 | [TabsList](../mui-base-ui/base-ui-react-tabslist.md) |
 | 0.25 | 1 | [Progressbar](../leboncoin-spark-android/spark-progressbar.md) |
-| 0.26 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
+| 0.25 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
 
 > [!NOTE]
 >
@@ -198,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/button/DefaultLoadingIcon.tsx`
-- Read on 2026-12-02
-- Fingerprint `b68cffb280d4`
+- Read on 2026-12-04
+- Fingerprint `4bafb2d22351`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

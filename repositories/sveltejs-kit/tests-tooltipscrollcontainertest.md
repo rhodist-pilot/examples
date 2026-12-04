@@ -37,13 +37,13 @@ failing:
 similar:
   - sveltejs/kit#tests/src/tests/dialog/dialog-shadow-field-test.svelte:DialogShadowFieldTest
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/prop-copy.svelte:PropCopy
-  - sveltejs/kit#tests/src/tests/tooltip/tooltip-trigger-teardown-test.svelte:TooltipTriggerTeardownTest
   - sveltejs/kit#tests/src/tests/dialog/dialog-shadow-root-test.svelte:DialogShadowRootTest
+  - sveltejs/kit#tests/src/tests/tooltip/tooltip-trigger-teardown-test.svelte:TooltipTriggerTeardownTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/link-preview-demo-transition.svelte:LinkPreviewDemoTransition
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e303b981e3ce
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 39f31c098b79
 ---
 
 # TooltipScrollContainerTest
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -97,12 +97,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,8 +141,8 @@ quadrantChart
     TooltipScrollContainerTest: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogShadowFieldTest: [0.82, 0.52]
     PropCopy: [0.40, 0.29]
-    TooltipTriggerTeardownTest: [0.32, 0.50]
-    DialogShadowRootTest: [0.31, 0.58]
+    DialogShadowRootTest: [0.32, 0.58]
+    TooltipTriggerTeardownTest: [0.31, 0.50]
     LinkPreviewDemoTransition: [0.15, 0.10]
     AlertDialogDemo: [0.15, 0.12]
     ContextMenuDemoTransition +1 tied: [0.11, 0.10]
@@ -165,8 +159,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.12 | 1 | [DialogShadowFieldTest](tests-dialogshadowfieldtest.md) |
 | 0.15 | 1 | [PropCopy](../huntabyte-bits-ui/docs-propcopy.md) |
-| 0.15 | 1 | [TooltipTriggerTeardownTest](tests-tooltiptriggerteardowntest.md) |
 | 0.15 | 1 | [DialogShadowRootTest](tests-dialogshadowroottest.md) |
+| 0.15 | 1 | [TooltipTriggerTeardownTest](tests-tooltiptriggerteardowntest.md) |
 | 0.16 | 1 | [LinkPreviewDemoTransition](../huntabyte-bits-ui/docs-linkpreviewdemotransition.md) |
 | 0.16 | 1 | [AlertDialogDemo](../huntabyte-bits-ui/docs-alertdialogdemo.md) |
 | 0.16 | 2 | [ContextMenuDemoTransition](../huntabyte-bits-ui/docs-contextmenudemotransition.md), [TooltipDemo](../huntabyte-bits-ui/docs-tooltipdemo.md) |
@@ -179,8 +173,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [CollapsibleReplacementTest](tests-collapsiblereplacementtest.md) |
 | 0.19 | 1 | [TooltipSafePolygonIntermediateTargetTest](tests-tooltipsafepolygonintermediatetargettest.md) |
 | 0.20 | 1 | [DropdownMenuTooltipTriggerTest](tests-dropdownmenutooltiptriggertest.md) |
-| 0.20 | 1 | [CollapsibleDemoTransitions](../huntabyte-bits-ui/docs-collapsibledemotransitions.md) |
 | 0.20 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
+| 0.20 | 1 | [CollapsibleDemoTransitions](../huntabyte-bits-ui/docs-collapsibledemotransitions.md) |
 | 0.20 | 1 | [CollapsibleDemo](../huntabyte-bits-ui/docs-collapsibledemo.md) |
 | 0.20 | 1 | [DialogTooltipTest](tests-dialogtooltiptest.md) |
 | 0.20 | 1 | [TooltipDemoCustomAnchor](../huntabyte-bits-ui/docs-tooltipdemocustomanchor.md) |
@@ -208,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/tooltip/tooltip-scroll-container-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `e303b981e3ce`
+- Read on 2026-12-04
+- Fingerprint `39f31c098b79`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,9 +6,9 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 79.99
+score: 80.89
 dimensions:
-  accessibility: 0.6923
+  accessibility: 0.75
   api-design: 0.6429
   code-quality: 1
   composition: 1
@@ -38,14 +38,14 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/ColorSchemeConfigurationItemView.swift:ColorSchemeConfigurationItemView
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/FileUploadPreviewFileViewer.swift:FileUploadPreviewFileViewer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fa1ed5aec62c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ea55cafdd286
 ---
 
 # SparkToggle
 
-[← all components](../../README.md) · 80.0 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 80.9 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -55,7 +55,7 @@ fingerprint: fa1ed5aec62c
 radar-beta
   title SparkToggle
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["SparkToggle"]{0.692, 1.000, 0.643, 0.786, 0.677, 1.000, 1.000, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["SparkToggle"]{0.750, 1.000, 0.643, 0.786, 0.677, 1.000, 1.000, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -63,14 +63,14 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 3 of 4 · 1 could not be checked | 69%, below threshold |
+| Accessibility | 0.15 | 80% | 4 of 5 | 75%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 3 of 6 | 64%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 3 of 5 | 68% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 4 of 4 | 100% |
@@ -91,13 +91,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -125,13 +118,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SparkToggle: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkRadioButton: [0.82, 0.52]
-    SparkCheckbox: [0.81, 0.51]
-    ToggleConfigurationItemView: [0.26, 0.47]
-    ColorSchemeConfigurationItemView: [0.09, 0.61]
-    FileUploadPreviewFileViewer: [0.09, 0.19]
-    OptionalEnumConfigurationItemView: [0.08, 0.36]
-    EnumConfigurationItemView: [0.08, 0.40]
-    SparkFileUploadDropzone: [0.08, 0.10]
+    SparkCheckbox: [0.81, 0.52]
+    ToggleConfigurationItemView: [0.27, 0.42]
+    ColorSchemeConfigurationItemView: [0.09, 0.59]
+    FileUploadPreviewFileViewer: [0.09, 0.10]
+    OptionalEnumConfigurationItemView: [0.08, 0.30]
+    EnumConfigurationItemView: [0.08, 0.34]
+    SparkFileUploadDropzone: [0.08, 0.23]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -144,7 +137,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.06 | 1 | [SparkRadioButton](sparkcomponentselectioncontrols-sparkradiobutton.md) |
 | 0.06 | 1 | [SparkCheckbox](sparkcomponentselectioncontrols-sparkcheckbox.md) |
-| 0.30 | 1 | [ToggleConfigurationItemView](sparkdemo-toggleconfigurationitemview.md) |
+| 0.29 | 1 | [ToggleConfigurationItemView](sparkdemo-toggleconfigurationitemview.md) |
 | 0.37 | 1 | [ColorSchemeConfigurationItemView](sparkdemo-colorschemeconfigurationitemview.md) |
 | 0.37 | 1 | [FileUploadPreviewFileViewer](sparkcomponentfileupload-fileuploadpreviewfileviewer.md) |
 | 0.37 | 1 | [OptionalEnumConfigurationItemView](sparkdemo-optionalenumconfigurationitemview.md) |
@@ -162,8 +155,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [TextField](sparkdemo-textfield.md) |
 | 0.39 | 2 | [Combobox.ItemIndicator](../leboncoin-spark-web/spark-ui-components-combobox-itemindicator.md), [Dropdown.ItemIndicator](../leboncoin-spark-web/spark-ui-components-dropdown-itemindicator.md) |
 | 0.39 | 1 | [SparkCompanyAvatar](sparkcomponentavatar-sparkcompanyavatar.md) |
-| 0.39 | 1 | [TextareaGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-textareagroup-clearbutton.md) |
 | 0.39 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
+| 0.39 | 1 | [TextareaGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-textareagroup-clearbutton.md) |
 | 0.39 | 1 | [ThemeConfigurationItemView](sparkdemo-themeconfigurationitemview.md) |
 | 0.39 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.39 | 1 | [FormControl](../radix-ui-primitives/radix-ui-react-form-formcontrol.md) |
@@ -173,11 +166,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [Popover.CloseButton](../leboncoin-spark-web/spark-ui-components-popover-closebutton.md) |
 | 0.40 | 2 | [Combobox.Label](../leboncoin-spark-web/spark-ui-components-combobox-label.md), [Dropdown.Label](../leboncoin-spark-web/spark-ui-components-dropdown-label.md) |
 | 0.40 | 1 | [CommandInput](../huntabyte-bits-ui/bits-ui-commandinput.md) |
-| 0.40 | 1 | [Dropdown.Divider](../leboncoin-spark-web/spark-ui-components-dropdown-divider.md) |
 | 0.40 | 1 | [FileUploadFilesConfigurationView](sparkdemo-fileuploadfilesconfigurationview.md) |
+| 0.40 | 1 | [Dropdown.Divider](../leboncoin-spark-web/spark-ui-components-dropdown-divider.md) |
 | 0.40 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.40 | 1 | [Drawer.Body](../leboncoin-spark-web/spark-ui-components-drawer-body.md) |
-| 0.41 | 1 | [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) |
+| 0.40 | 1 | [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) |
 
 > [!NOTE]
 >
@@ -186,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/SelectionControls/Sources/Core/Components/Toggle/View/SwiftUI/SparkToggle.swift`
-- Read on 2026-12-02
-- Fingerprint `fa1ed5aec62c`
+- Read on 2026-12-04
+- Fingerprint `ea55cafdd286`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

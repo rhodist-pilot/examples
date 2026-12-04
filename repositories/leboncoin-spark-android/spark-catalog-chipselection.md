@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 54.47
+version: 5.1.0
+score: 58.94
 dimensions:
   accessibility: 0.8667
   api-design: 0.5
@@ -15,15 +15,14 @@ dimensions:
   dependencies: 1
   documentation: 0.6667
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
-  token-compliance: 0.5
+  token-compliance: 1
   versioning: null
-findings: 14
+findings: 13
 failing:
-  - color-tokens
   - component-description
   - composed-content
   - controlled-uncontrolled-support
@@ -44,14 +43,14 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Border/BorderItemView.swift:BorderItemView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Dims/DimItemView.swift:DimItemView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e7ed9f75fb23
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 136a40bf5d30
 ---
 
 # ChipSelection
 
-[← all components](../../README.md) · 54.5 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 58.9 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -61,7 +60,7 @@ fingerprint: e7ed9f75fb23
 radar-beta
   title ChipSelection
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ChipSelection"]{0.867, 0.500, 0.500, 0.667, 0.000, 0.333, 0.954, 1.000, 0.000, 0.000, 0.375, 1.000}
+  curve c["ChipSelection"]{0.867, 1.000, 0.500, 0.667, 0.000, 0.000, 0.954, 1.000, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,13 +69,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 4 of 5 | 87% |
-| Design Token Compliance | 0.12 | 60% | 2 of 3 | 50%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 3 of 3 | 100% |
 | API Design | 0.10 | 70% | 1 of 3 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 6 | 67%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -89,7 +88,6 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
@@ -110,7 +108,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,7 +130,7 @@ Box
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ChipSelectable](spark-chipselectable.md) | — | 89.7 |
+| [ChipSelectable](spark-chipselectable.md) | — | 89.9 |
 
 ## How it compares
 
@@ -143,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ChipSelection: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioButtonContentSideExample: [0.82, 0.60]
-    ProgressTrackerIndicatorView: [0.37, 0.59]
-    LayoutSpacingItemView: [0.26, 0.71]
-    BorderItemView: [0.25, 0.71]
-    DimItemView: [0.22, 0.71]
-    BadgedBoxIntentPreview: [0.17, 0.82]
-    TypographyItemView: [0.17, 0.71]
-    AvatarLetterState: [0.08, 0.90]
+    RadioButtonContentSideExample: [0.82, 0.63]
+    ProgressTrackerIndicatorView: [0.38, 0.74]
+    LayoutSpacingItemView: [0.25, 0.69]
+    BorderItemView: [0.25, 0.69]
+    DimItemView: [0.22, 0.69]
+    BadgedBoxIntentPreview: [0.18, 0.90]
+    TypographyItemView: [0.17, 0.69]
+    AvatarLetterState: [0.08, 0.86]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -170,12 +167,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.35 | 1 | [AvatarLetterState](spark-avatarletterstate.md) |
 | 0.35 | 2 | [ImageContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-imagecontent.md), [ImageContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-imagecontent.md) |
+| 0.36 | 1 | [ShakeRetriggerExample](spark-catalog-shakeretriggerexample.md) |
 | 0.36 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
 | 0.36 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
-| 0.36 | 1 | [ShakeRetriggerExample](spark-catalog-shakeretriggerexample.md) |
 | 0.36 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
 | 0.36 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
-| 0.36 | 1 | [SwitchUIView](../leboncoin-spark-ios/spark-switchuiview.md) |
 | 0.36 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.36 | 2 | [MultipleFilesConcatenatedExample](spark-catalog-multiplefilesconcatenatedexample.md), [MultipleFilesReplacedExample](spark-catalog-multiplefilesreplacedexample.md) |
 | 0.36 | 1 | [CompanyAvatarPlaceholder](spark-companyavatarplaceholder.md) |
@@ -185,7 +181,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [ProgressDemo](../huntabyte-bits-ui/docs-progressdemo.md) |
 | 0.37 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
 | 0.37 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
-| 0.37 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
 | 0.37 | 1 | [CardSound](../huntabyte-bits-ui/docs-cardsound.md) |
 | 0.37 | 1 | [ProgressTrackerTrackUIView](../leboncoin-spark-ios/spark-progresstrackertrackuiview.md) |
 | 0.37 | 1 | [Tab](../tusen-ai-naive-ui/naive-ui-tab.md) |
@@ -196,6 +191,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 2 | [DataAttrsValueContent](../huntabyte-bits-ui/docs-dataattrsvaluecontent.md), [PropsTypeContent](../huntabyte-bits-ui/docs-propstypecontent.md) |
 | 0.38 | 1 | [NavigationMenuTrigger](../mui-base-ui/base-ui-react-navigationmenutrigger.md) |
 | 0.38 | 1 | [EnergyRatingExample](spark-catalog-energyratingexample.md) |
+| 0.38 | 1 | [CounterComponentsExample](spark-catalog-countercomponentsexample.md) |
+| 0.38 | 1 | [FilterExample](spark-catalog-filterexample.md) |
 
 > [!NOTE]
 >
@@ -204,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/chips/ChipsExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `e7ed9f75fb23`
+- Read on 2026-12-04
+- Fingerprint `136a40bf5d30`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

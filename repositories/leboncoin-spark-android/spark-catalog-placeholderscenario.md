@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 42.74
+version: 5.1.0
+score: 52.66
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.1
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
-  token-compliance: 0.4
+  token-compliance: 1
   versioning: null
-findings: 13
+findings: 12
 failing:
   - component-description
   - composed-content
@@ -30,7 +30,6 @@ failing:
   - error-containment
   - few-runtime-dependencies
   - loading-state-handling
-  - spacing-tokens
   - state-coverage
   - style-overrides
   - test-existence
@@ -40,17 +39,17 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/scenarios/components/StepperScenarios.kt:StepperAnimateScenario
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/scenarios/components/StepperScenarios.kt:StepperInputAnimateScenario
   - leboncoin/spark-android#spark/src/samples/kotlin/com/adevinta/spark/samples/components/combobox/ComboBoxSamples.kt:SingleChoiceComboBoxFilteringSample
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/toggles/RadioButtonExamples.kt:HorizontalRadioButtonCardGroupExample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/toggles/RadioButtonExamples.kt:RadioButtonCardWithoutToggleExample
-  - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/FileUpload/All/FileUploadComponentView.swift:FileUploadComponentView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2fc2c5224e22
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fe56f2744327
 ---
 
 # PlaceholderScenario
 
-[← all components](../../README.md) · 42.7 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 52.7 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -60,7 +59,7 @@ fingerprint: 2fc2c5224e22
 radar-beta
   title PlaceholderScenario
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["PlaceholderScenario"]{0.400, 0.500, 0.100, 0.000, 0.333, 1.000, 1.000, 0.000, 0.375, 1.000}
+  curve c["PlaceholderScenario"]{1.000, 0.500, 0.100, 0.000, 0.000, 1.000, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,13 +68,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 2 | 40%, below threshold |
+| Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -95,7 +94,6 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 19 runtime dependencies against a threshold of 3. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -108,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,14 +132,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PlaceholderScenario: [0.93, 0.50] radius: 8, color: #1a7f37
-    StepperAnimateScenario +1 tied: [0.82, 0.63]
-    SingleChoiceComboBoxFilteringSample: [0.59, 0.77]
-    RadioButtonCardWithoutToggleExample: [0.56, 0.59]
+    StepperAnimateScenario +1 tied: [0.82, 0.50]
+    SingleChoiceComboBoxFilteringSample: [0.60, 0.71]
+    HorizontalRadioButtonCardGroupExample +3 tied: [0.56, 0.62]
     FileUploadComponentView: [0.30, 0.90]
-    MultiChoiceComboBoxSample +1 tied: [0.15, 0.79]
-    IconsTabsSample +4 tied: [0.14, 0.67]
-    AppIcon: [0.11, 0.59]
-    FileUploadPreviewImageViewer: [0.08, 0.86]
+    MultiChoiceComboBoxSample +1 tied: [0.14, 0.74]
+    IconsTabsSample +4 tied: [0.13, 0.55]
+    AppIcon: [0.10, 0.45]
+    FileUploadPreviewImageViewer: [0.08, 0.80]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -155,7 +152,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.19 | 2 | [StepperAnimateScenario](spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](spark-catalog-stepperinputanimatescenario.md) |
 | 0.20 | 1 | [SingleChoiceComboBoxFilteringSample](spark-singlechoicecomboboxfilteringsample.md) |
-| 0.20 | 1 | [RadioButtonCardWithoutToggleExample](spark-catalog-radiobuttoncardwithouttoggleexample.md) |
+| 0.20 | 4 | [HorizontalRadioButtonCardGroupExample](spark-catalog-horizontalradiobuttoncardgroupexample.md), [RadioButtonCardWithoutToggleExample](spark-catalog-radiobuttoncardwithouttoggleexample.md), [SwitchCardListExample](spark-catalog-switchcardlistexample.md), [VerticalCheckboxCardGroupExample](spark-catalog-verticalcheckboxcardgroupexample.md) |
 | 0.22 | 1 | [FileUploadComponentView](../leboncoin-spark-ios/sparkdemo-fileuploadcomponentview.md) |
 | 0.23 | 2 | [MultiChoiceComboBoxSample](spark-multichoicecomboboxsample.md), [SingleChoiceComboBoxSample](spark-singlechoicecomboboxsample.md) |
 | 0.23 | 5 | [IconsTabsSample](spark-catalog-iconstabssample.md), [MultiSelectDropdown](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-multiselectdropdown.md), [ScrollableTabsSample](spark-catalog-scrollabletabssample.md), [TabSimpleSample](spark-catalog-tabsimplesample.md), [TabWithBadgeSample](spark-catalog-tabwithbadgesample.md) |
@@ -167,8 +164,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [RatingInputSample](spark-catalog-ratinginputsample.md) |
 | 0.24 | 2 | [LabeledCheckboxGroupExample](spark-catalog-labeledcheckboxgroupexample.md), [LabeledRadioButtonGroupExample](spark-catalog-labeledradiobuttongroupexample.md) |
 | 0.24 | 1 | [FileUploadPreviewGroupComponentView](../leboncoin-spark-ios/sparkdemo-fileuploadpreviewgroupcomponentview.md) |
-| 0.24 | 1 | [AllComponentsShowcase](catalog-allcomponentsshowcase.md) |
 | 0.24 | 1 | [ConfiguratorComponentScreen](spark-catalog-configuratorcomponentscreen.md) |
+| 0.24 | 1 | [AllComponentsShowcase](catalog-allcomponentsshowcase.md) |
 | 0.24 | 1 | [LightSwitch](../huntabyte-bits-ui/docs-lightswitch.md) |
 | 0.24 | 1 | [AvatarDemo](../huntabyte-bits-ui/docs-avatardemo.md) |
 | 0.24 | 1 | [RatingFull](spark-catalog-ratingfull.md) |
@@ -177,10 +174,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [TrackScrollJank](spark-catalog-trackscrolljank.md) |
 | 0.25 | 1 | [BenchmarkIconsGrid](catalog-benchmarkiconsgrid.md) |
 | 0.25 | 2 | [ContextMenuDemoTransition](../huntabyte-bits-ui/docs-contextmenudemotransition.md), [TooltipDemo](../huntabyte-bits-ui/docs-tooltipdemo.md) |
+| 0.25 | 1 | [SingleExampleShowcase](catalog-singleexampleshowcase.md) |
 | 0.26 | 1 | [CatchAllPage](../tailwindlabs-headlessui/playground-react-catchallpage.md) |
-| 0.26 | 1 | [SingleExampleShowcase](catalog-singleexampleshowcase.md) |
-| 0.26 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
-| 0.26 | 2 | [CustomItemsDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-customitemsdropdown.md), [CustomItemsDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-customitemsdropdown.md) |
+| 0.26 | 1 | [ChangeSelectedNavControllerOnPageChange](spark-catalog-changeselectednavcontrolleronpagechange.md) |
+| 0.26 | 1 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md) |
 
 > [!NOTE]
 >
@@ -189,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/scenarios/components/PlaceholderScenarios.kt`
-- Read on 2026-12-02
-- Fingerprint `2fc2c5224e22`
+- Read on 2026-12-04
+- Fingerprint `fe56f2744327`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

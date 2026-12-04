@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 76.34
+score: 76.99
 dimensions:
   accessibility: 1
   api-design: 0.6667
   code-quality: 1
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 0
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - edge-case-coverage
@@ -29,7 +29,6 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - input-documentation
-  - peer-dependency-correctness
   - small-dependency-tree
   - translatable-text
   - tree-shakability
@@ -41,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/circular-meter/CircularMeterContent.tsx:CircularMeter.Content
   - leboncoin/spark-web#packages/components/src/carousel/CarouselSlide.tsx:Carousel.Slide
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ecba9bb8ac0d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4612c64d9418
 ---
 
 # Avatar.Placeholder
 
-[← all components](../../README.md) · 76.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: ecba9bb8ac0d
 radar-beta
   title Avatar.Placeholder
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Avatar.Placeholder"]{1.000, 1.000, 0.667, 0.563, 0.740, 0.167, 1.000, 0.792, 0.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["Avatar.Placeholder"]{1.000, 1.000, 0.667, 0.563, 0.740, 0.167, 1.000, 0.882, 0.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -92,15 +91,16 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, disabled, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -132,12 +132,12 @@ quadrantChart
     Avatar.Placeholder: [0.93, 0.50] radius: 8, color: #1a7f37
     Carousel.Slides: [0.82, 0.56]
     Carousel.Controls: [0.53, 0.59]
-    Icon: [0.40, 0.51]
-    CircularMeter.Content: [0.35, 0.41]
-    Carousel.Slide: [0.33, 0.58]
-    Carousel.PagePicker: [0.23, 0.38]
-    AlertDescription: [0.12, 0.10]
-    SlotArea: [0.08, 0.21]
+    Icon: [0.39, 0.51]
+    CircularMeter.Content: [0.34, 0.42]
+    Carousel.Slide: [0.32, 0.57]
+    Carousel.PagePicker: [0.22, 0.39]
+    AlertDescription: [0.11, 0.10]
+    SlotArea: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -156,29 +156,29 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [Carousel.PagePicker](spark-ui-components-carousel-pagepicker.md) |
 | 0.17 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
 | 0.17 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
+| 0.17 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
 | 0.17 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
-| 0.18 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
 | 0.18 | 2 | [Slider.MaxValue](spark-ui-components-slider-maxvalue.md), [Slider.MinValue](spark-ui-components-slider-minvalue.md) |
 | 0.18 | 2 | [AnimatedButtons](spark-animatedbuttons.md), [Carousel.Viewport](spark-ui-components-carousel-viewport.md) |
 | 0.18 | 1 | [ScrollingList.Controls](spark-ui-components-scrollinglist-controls.md) |
 | 0.18 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
 | 0.18 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
-| 0.18 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.18 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
+| 0.18 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.18 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
-| 0.19 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.19 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
+| 0.19 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.19 | 1 | [NavigationBarItemLayout](../leboncoin-spark-android/spark-catalog-navigationbaritemlayout.md) |
 | 0.19 | 1 | [PurePanel](../ant-design-ant-design/antd-components-message-purepanel-purepanel.md) |
 | 0.19 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
 | 0.19 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
 | 0.19 | 1 | [InputOTP.Separator](spark-ui-components-inputotp-separator.md) |
-| 0.20 | 1 | [Logo](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-logo-logo.md) |
 | 0.20 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
+| 0.20 | 1 | [Logo](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-logo-logo.md) |
 | 0.20 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
-| 0.20 | 1 | [Overlay](../ant-design-ant-design/antd-components-popover-purepanel-overlay.md) |
 | 0.20 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.20 | 2 | [FileUpload.Context](spark-ui-components-fileupload-context.md), [FormField.Control](spark-ui-components-formfield-control.md) |
+| 0.20 | 1 | [Overlay](../ant-design-ant-design/antd-components-popover-purepanel-overlay.md) |
 | 0.20 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.20 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
 
@@ -189,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/avatar/AvatarPlaceholder.tsx`
-- Read on 2026-12-02
-- Fingerprint `ecba9bb8ac0d`
+- Read on 2026-12-04
+- Fingerprint `4612c64d9418`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

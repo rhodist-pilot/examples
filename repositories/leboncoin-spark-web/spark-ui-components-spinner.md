@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 69.47
+score: 70.12
 dimensions:
   accessibility: 0.75
   api-design: 0.6
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.8125
   i18n: 0.5
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.4
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 13
 failing:
   - accessibility-tests
   - component-description
@@ -32,7 +32,6 @@ failing:
   - import-hygiene
   - input-defaults
   - null-tolerance
-  - peer-dependency-correctness
   - semantic-elements
   - small-dependency-tree
   - tree-shakability
@@ -44,14 +43,14 @@ similar:
   - ant-design/ant-design#components/tour/PurePanel.tsx:PurePanel
   - leboncoin/spark-web#packages/components/src/menu/MenuSeparator.tsx:Menu.Separator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 180a611ed677
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2c204c5cc0b5
 ---
 
 # Spinner
 
-[← all components](../../README.md) · 69.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 70.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +60,7 @@ fingerprint: 180a611ed677
 radar-beta
   title Spinner
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Spinner"]{0.750, 1.000, 0.600, 0.813, 0.400, 0.167, 0.917, 0.792, 0.500, 0.000, 0.750, 1.000, 1.000}
+  curve c["Spinner"]{0.750, 1.000, 0.600, 0.813, 0.400, 0.167, 0.917, 0.882, 0.500, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -97,16 +96,17 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -121,7 +121,7 @@ span               text from computed  ·  role="status"
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [VisuallyHidden](spark-ui-components-visuallyhidden.md) | `../visually-hidden` | 62.6 |
+| [VisuallyHidden](spark-ui-components-visuallyhidden.md) | `../visually-hidden` | 66.5 |
 
 ## What is built on it
 
@@ -129,7 +129,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Combobox.Items](spark-ui-components-combobox-items.md) | 74.8 |
+| [Combobox.Items](spark-ui-components-combobox-items.md) | 75.4 |
 
 ## How it compares
 
@@ -141,12 +141,12 @@ quadrantChart
     Spinner: [0.93, 0.50] radius: 8, color: #1a7f37
     Avatar.OnlineBadge: [0.82, 0.90]
     Carousel.NextButton +1 tied: [0.22, 0.53]
-    PurePanel: [0.18, 0.78]
+    PurePanel: [0.18, 0.75]
     Menu.Separator: [0.17, 0.78]
-    CheckboxLabel: [0.14, 0.71]
-    DialogPortal: [0.09, 0.32]
+    CheckboxLabel: [0.14, 0.72]
+    DialogPortal: [0.09, 0.29]
     Progress.Track: [0.09, 0.41]
-    SelectionMenu: [0.08, 0.41]
+    SelectionMenu: [0.08, 0.48]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -174,8 +174,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.23 | 2 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](../huntabyte-bits-ui/bits-ui-scrollareascrollbary.md) |
 | 0.23 | 1 | [NzGraphDefs](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphdefs.md) |
-| 0.23 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.23 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
+| 0.23 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.23 | 3 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](../huntabyte-bits-ui/bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](../huntabyte-bits-ui/bits-ui-scrollareascrollbarscroll.md) |
 | 0.23 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
 | 0.23 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
@@ -187,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/spinner/Spinner.tsx`
-- Read on 2026-12-02
-- Fingerprint `180a611ed677`
+- Read on 2026-12-04
+- Fingerprint `2c204c5cc0b5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

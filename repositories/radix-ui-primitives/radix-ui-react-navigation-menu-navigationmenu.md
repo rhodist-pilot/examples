@@ -44,9 +44,9 @@ similar:
   - radix-ui/primitives#packages/react/navigation-menu/src/navigation-menu.tsx:NavigationMenuIndicator
   - radix-ui/primitives#packages/react/navigation-menu/src/navigation-menu.tsx:NavigationMenuViewport
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bc8f33332b12
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e19efe0b4e9d
 ---
 
 # NavigationMenu
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -119,12 +119,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `packages/react/navigation-menu/src/navigation-menu.tsx:771` | `react/set-state-in-effect` | error | Calling setState synchronously within an effect can trigger cascading renders |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -180,19 +174,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [NavigationMenuSub](radix-ui-react-navigation-menu-navigationmenusub.md) |
 | 0.23 | 1 | [SelectArrow](radix-ui-react-select-selectarrow.md) |
 | 0.23 | 1 | [SelectContent](radix-ui-react-select-selectcontent.md) |
-| 0.24 | 3 | [Checkbox](radix-ui-react-checkbox-checkbox.md), [Radio](radix-ui-react-radio-group-radio.md), [Switch](radix-ui-react-switch-switch.md) |
+| 0.23 | 3 | [Checkbox](radix-ui-react-checkbox-checkbox.md), [Radio](radix-ui-react-radio-group-radio.md), [Switch](radix-ui-react-switch-switch.md) |
 | 0.24 | 1 | [Portal](../tailwindlabs-headlessui/headlessui-react-portal.md) |
 | 0.24 | 1 | [NavigationMenuItem](radix-ui-react-navigation-menu-navigationmenuitem.md) |
 | 0.24 | 1 | [SelectPortal](radix-ui-react-select-selectportal.md) |
 | 0.25 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
-| 0.25 | 1 | [Slider](radix-ui-react-slider-slider.md) |
 | 0.25 | 1 | [RadioGroupItem](radix-ui-react-radio-group-radiogroupitem.md) |
+| 0.25 | 1 | [Slider](radix-ui-react-slider-slider.md) |
 | 0.25 | 1 | [Accordion](radix-ui-react-accordion-accordion.md) |
 | 0.25 | 1 | [Avatar](radix-ui-react-avatar-avatar.md) |
 | 0.25 | 1 | [SelectGroup](radix-ui-react-select-selectgroup.md) |
-| 0.26 | 1 | [Menu](../tailwindlabs-headlessui/headlessui-react-menu.md) |
-| 0.26 | 2 | [SelectScrollDownButton](radix-ui-react-select-selectscrolldownbutton.md), [SelectScrollUpButton](radix-ui-react-select-selectscrollupbutton.md) |
+| 0.25 | 1 | [Menu](../tailwindlabs-headlessui/headlessui-react-menu.md) |
 | 0.26 | 1 | [Dialog](../tailwindlabs-headlessui/headlessui-react-dialog.md) |
+| 0.26 | 2 | [SelectScrollDownButton](radix-ui-react-select-selectscrolldownbutton.md), [SelectScrollUpButton](radix-ui-react-select-selectscrollupbutton.md) |
 | 0.26 | 1 | [Popper](radix-ui-react-popper-popper.md) |
 | 0.26 | 1 | [AlertDialog](radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.26 | 1 | [Collapsible](radix-ui-react-collapsible-collapsible.md) |
@@ -213,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/navigation-menu/src/navigation-menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `bc8f33332b12`
+- Read on 2026-12-04
+- Fingerprint `e19efe0b4e9d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

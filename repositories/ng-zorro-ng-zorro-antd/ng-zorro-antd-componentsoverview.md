@@ -54,9 +54,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Popover.tsx:A11yPopover
   - leboncoin/spark-web#e2e/a11y/pages/Drawer.tsx:A11yDrawer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fec6977fd883
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 82002266b5cf
 ---
 
 # ComponentsOverview
@@ -84,9 +84,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 3 | 16%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -99,36 +99,30 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
+| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded border properties with border tokens. |
+| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Empty state | Resilience & Error Handling | 0% | The component shows something meaningful when it has no data. | Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Shadow tokens | Design Token Compliance | 0% | Every shadow value that a design token could carry comes from one. | Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Shadow tokens | Design Token Compliance | 0% | Every shadow value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
-| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from one. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
+| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Unsafe URLs | Security | 0% | Every dynamic value placed in a URL is validated first. | Validate or sanitize dynamic values interpolated into URL-position attributes (href, src, action). Unsanitized URLs enable open redirects and injection. |
 | Translatable text | Internationalization | 29% | Every piece of text the component shows can be translated. | Wrap the 4 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Hardcoded values | Design Token Compliance | 40% | The component's styles carry few values that a token change cannot reach. | Reduce the total hardcoded style values (15 found). Each one is a value that cannot respond to a token change. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 11 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -192,7 +186,7 @@ quadrantChart
     ComponentsOverview: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yLinkBox: [0.82, 0.90]
     A11yAccordion: [0.71, 0.90]
-    Header: [0.71, 0.83]
+    Header: [0.68, 0.83]
     A11yPopover: [0.34, 0.68]
     A11yDrawer: [0.33, 0.68]
     A11yCollapsible: [0.31, 0.90]
@@ -216,15 +210,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [A11yCollapsible](../leboncoin-spark-web/spark-a11ycollapsible.md) |
 | 0.40 | 1 | [A11yFileUpload](../leboncoin-spark-web/spark-a11yfileupload.md) |
 | 0.40 | 1 | [A11yTabs](../leboncoin-spark-web/spark-a11ytabs.md) |
-| 0.41 | 1 | [Footer](ng-zorro-antd-footer.md) |
-| 0.41 | 1 | [MultipleElements · playground-vue](../tailwindlabs-headlessui/playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) |
+| 0.40 | 1 | [Footer](ng-zorro-antd-footer.md) |
+| 0.40 | 1 | [MultipleElements · playground-vue](../tailwindlabs-headlessui/playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) |
 | 0.41 | 1 | [A11yProgress](../leboncoin-spark-web/spark-a11yprogress.md) |
 | 0.41 | 1 | [NavBottom](ng-zorro-antd-navbottom.md) |
 | 0.41 | 1 | [DialogDemo](../huntabyte-bits-ui/docs-dialogdemo.md) |
 | 0.41 | 2 | [AvatarDemoLinkPreview](../huntabyte-bits-ui/docs-avatardemolinkpreview.md), [LinkPreviewDemo](../huntabyte-bits-ui/docs-linkpreviewdemo.md) |
 | 0.41 | 1 | [App](ng-zorro-antd-app.md) |
-| 0.42 | 1 | [A11yDropdown](../leboncoin-spark-web/spark-a11ydropdown.md) |
-| 0.42 | 3 | [ComboboxCountries](../tailwindlabs-headlessui/playground-vue-comboboxcountries.md), [ComboboxOpenOnFocus](../tailwindlabs-headlessui/playground-vue-comboboxopenonfocus.md), [ComboboxWithPureTailwind](../tailwindlabs-headlessui/playground-vue-comboboxwithpuretailwind.md) |
+| 0.41 | 1 | [A11yDropdown](../leboncoin-spark-web/spark-a11ydropdown.md) |
+| 0.41 | 3 | [ComboboxCountries](../tailwindlabs-headlessui/playground-vue-comboboxcountries.md), [ComboboxOpenOnFocus](../tailwindlabs-headlessui/playground-vue-comboboxopenonfocus.md), [ComboboxWithPureTailwind](../tailwindlabs-headlessui/playground-vue-comboboxwithpuretailwind.md) |
 | 0.42 | 1 | [A11yTextLink](../leboncoin-spark-web/spark-a11ytextlink.md) |
 | 0.42 | 1 | [A11yFormField](../leboncoin-spark-web/spark-a11yformfield.md) |
 | 0.42 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-portal-page-page.md) |
@@ -232,7 +226,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [ComponentMeta](ng-zorro-antd-componentmeta.md) |
 | 0.42 | 1 | [PopoverDemoHover](../huntabyte-bits-ui/docs-popoverdemohover.md) |
 | 0.42 | 1 | [TooltipDemoSkipDelay](../huntabyte-bits-ui/docs-tooltipdemoskipdelay.md) |
-| 0.43 | 1 | [A11yCheckbox](../leboncoin-spark-web/spark-a11ycheckbox.md) |
+| 0.42 | 1 | [A11yCheckbox](../leboncoin-spark-web/spark-a11ycheckbox.md) |
 | 0.43 | 1 | [A11yProgressTracker](../leboncoin-spark-web/spark-a11yprogresstracker.md) |
 | 0.43 | 1 | [SimpleTabs](../tailwindlabs-headlessui/playground-vue-simpletabs.md) |
 | 0.43 | 1 | [MultipleElements · playground-vue](../tailwindlabs-headlessui/playground-vue-playgrounds-vue-src-components-menu-multiple-elements-multipleelements.md) |
@@ -240,8 +234,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [CardAir](../huntabyte-bits-ui/docs-cardair.md) |
 | 0.43 | 1 | [A11yRadioGroup](../leboncoin-spark-web/spark-a11yradiogroup.md) |
 | 0.43 | 1 | [A11yCard](../leboncoin-spark-web/spark-a11ycard.md) |
-| 0.43 | 1 | [A11yCircularMeter](../leboncoin-spark-web/spark-a11ycircularmeter.md) |
 | 0.43 | 1 | [Home](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) |
+| 0.43 | 1 | [A11yCircularMeter](../leboncoin-spark-web/spark-a11ycircularmeter.md) |
 | 0.43 | 1 | [ThemeEditor](../ant-design-antd-token-previewer/antd-token-previewer-themeeditor.md) |
 | 0.43 | 1 | [A11ySelect](../leboncoin-spark-web/spark-a11yselect.md) |
 | 0.43 | 1 | [CommandPaletteWithGroups](../tailwindlabs-headlessui/playground-vue-commandpalettewithgroups.md) |
@@ -253,7 +247,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `scripts/site/doc/app/components-overview/components-overview.component.ts`
-- Read on 2026-12-02
-- Fingerprint `fec6977fd883`
+- Read on 2026-12-04
+- Fingerprint `82002266b5cf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

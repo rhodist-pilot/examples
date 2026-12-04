@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 68.75
+score: 76.25
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -19,12 +19,11 @@ dimensions:
   resilience: 1
   security: 1
   testing: 0.54
-  token-compliance: 0.2133
+  token-compliance: 0.6022
   versioning: 1
-findings: 10
+findings: 9
 failing:
   - accessibility-tests
-  - border-tokens
   - component-description
   - composed-content
   - edge-case-coverage
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-ios#Modules/Components/TextInput/Sources/Core/TextField/View/SwiftUI/Deprecated/TextFieldView.swift:TextFieldView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Display/View/SwiftUI/ComponentDisplayView.swift:ComponentDisplayView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3d2df1deab04
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: "855603629752"
 ---
 
 # TextFieldAddons
 
-[← all components](../../README.md) · 68.8 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 76.3 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +56,7 @@ fingerprint: 3d2df1deab04
 radar-beta
   title TextFieldAddons
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["TextFieldAddons"]{0.213, 0.833, 0.571, 0.540, 1.000, 1.000, 1.000, 1.000, 0.375, 1.000, 1.000}
+  curve c["TextFieldAddons"]{0.602, 0.833, 0.571, 0.540, 1.000, 1.000, 1.000, 1.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -65,45 +64,35 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 4 | 21%, below threshold |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
+| Design Token Compliance | 0.16 | 60% | 2 of 4 | 60% |
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 4 of 6 | 57%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
 | Accessibility tests | Testing | 0% | The component's tests assert that it is accessible. | Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: text (ref). |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Spacing tokens | Design Token Compliance | 50% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 
 ## What it renders
 
@@ -138,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TextFieldAddons: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioButtonGroupView: [0.82, 0.39]
-    SparkTab: [0.47, 0.74]
-    RadioButtonView: [0.43, 0.89]
-    TextFieldView: [0.27, 0.55]
-    ComponentDisplayView: [0.23, 0.82]
-    TagView: [0.18, 0.40]
-    SnackbarView: [0.14, 0.39]
-    ProgressBarView: [0.08, 0.90]
+    RadioButtonGroupView: [0.82, 0.16]
+    SparkTab: [0.47, 0.90]
+    RadioButtonView: [0.43, 0.77]
+    TextFieldView: [0.27, 0.35]
+    ComponentDisplayView: [0.23, 0.67]
+    TagView: [0.18, 0.64]
+    SnackbarView: [0.14, 0.43]
+    ProgressBarView: [0.08, 0.79]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,13 +158,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [SparkSegmentedGauge](sparkcomponentsegmentedgauge-sparksegmentedgauge.md) |
 | 0.41 | 1 | [SwitchView](sparkcomponentswitch-switchview.md) |
 | 0.42 | 1 | [TabSingleItemDeprecated](sparkcomponenttab-tabsingleitemdeprecated.md) |
+| 0.42 | 1 | [SparkSlider](sparkcomponentslider-sparkslider.md) |
 | 0.42 | 1 | [SparkFileUploadButton](sparkcomponentfileupload-sparkfileuploadbutton.md) |
 | 0.42 | 1 | [TextFieldSideView](sparkdemo-textfieldsideview.md) |
 | 0.42 | 1 | [TextFieldCommonConfigurationView](sparkdemo-textfieldcommonconfigurationview.md) |
-| 0.42 | 1 | [SparkSlider](sparkcomponentslider-sparkslider.md) |
 | 0.42 | 1 | [SparkDivider](sparkcomponentdivider-sparkdivider.md) |
 | 0.42 | 1 | [SparkCard](sparkcomponentcard-sparkcard.md) |
-| 0.43 | 1 | [SparkSegmentedControlItemRenderer](sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemrenderer.md) |
+| 0.42 | 1 | [SparkSegmentedControlItemRenderer](sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemrenderer.md) |
 | 0.43 | 1 | [PopoverViewDeprecated](sparkcomponentpopover-popoverviewdeprecated.md) |
 | 0.43 | 1 | [SparkTag](sparkcomponenttag-sparktag.md) |
 | 0.43 | 2 | [SparkSegmentedControlItemAccessibilityRenderer](sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemaccessibilityrenderer.md), [SparkTabItemAccessibilityRenderer](sparkcomponenttab-sparktabitemaccessibilityrenderer.md) |
@@ -188,11 +177,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [ProgressBarContentViewDeprecated](sparkcomponentprogressbar-progressbarcontentviewdeprecated.md) |
 | 0.44 | 1 | [RatingDisplayStar](../leboncoin-spark-web/spark-ui-components-ratingdisplaystar.md) |
 | 0.44 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-tabs-tabspopoverabstraction-popover.md) |
-| 0.44 | 1 | [SparkSpinner](sparkcomponentspinner-sparkspinner.md) |
 | 0.44 | 1 | [SparkAdaptiveStack](sparkcommon-sparkadaptivestack.md) |
+| 0.44 | 1 | [SparkSpinner](sparkcomponentspinner-sparkspinner.md) |
 | 0.44 | 1 | [FilterDropdown](../ant-design-ant-design/antd-filterdropdown.md) |
 | 0.44 | 1 | [FilterSearch](../ant-design-ant-design/antd-filtersearch.md) |
-| 0.45 | 1 | [Tag](../acme-design-system/acmetag-tag.md) |
+| 0.44 | 1 | [Indicator](../leboncoin-spark-android/spark-com-adevinta-spark-components-gauge-segmentedgauge-1b7266ed-indicator.md) |
 
 > [!NOTE]
 >
@@ -201,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/TextInput/Sources/Core/TextField/Addons/View/SwiftUI/Deprecated/TextFieldAddons.swift`
-- Read on 2026-12-02
-- Fingerprint `3d2df1deab04`
+- Read on 2026-12-04
+- Fingerprint `855603629752`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

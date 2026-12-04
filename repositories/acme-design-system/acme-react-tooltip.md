@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/TableBulkBar.tsx:Table.BulkBarSelectedCount
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Toast/ToastView.swift:ToastView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 055e6fbd5d04
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2a669809da5f
 ---
 
 # Tooltip
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 2 of 6 | 36%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 3 of 3 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -97,12 +97,6 @@ radar-beta
 | Token resolution safety | Design Token Compliance | 0% | Every token the component references renders something sensible if the token is missing. | 8 token references are resolved by name while the component runs and have nothing to fall back on. Give them a fallback value, or reference the token through something the build resolves, so a renamed token cannot silently render the wrong thing. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,13 +126,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Tooltip: [0.93, 0.50] radius: 8, color: #1a7f37
     Badge · acme/react: [0.82, 0.10]
-    CartBadge: [0.64, 0.38]
-    ProgressTracker.StepLabel: [0.48, 0.69]
-    Table.BulkBarSelectedCount: [0.20, 0.68]
-    ToastView: [0.15, 0.38]
-    TextComposable · spark-catalog: [0.12, 0.43]
+    CartBadge: [0.65, 0.38]
+    ProgressTracker.StepLabel: [0.51, 0.71]
+    Table.BulkBarSelectedCount: [0.23, 0.70]
+    ToastView: [0.17, 0.42]
+    TextComposable · spark-catalog: [0.12, 0.39]
     Avatar: [0.09, 0.14]
-    AvatarLetterState: [0.08, 0.59]
+    AvatarLetterState: [0.08, 0.65]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -155,37 +149,36 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [Table.BulkBarSelectedCount](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectedcount.md) |
 | 0.32 | 1 | [ToastView](../leboncoin-spark-ios/sparkdemo-toastview.md) |
 | 0.32 | 1 | [TextComposable · spark-catalog](../leboncoin-spark-android/spark-catalog-textcomposable.md) |
-| 0.32 | 1 | [Avatar](acme-react-avatar.md) |
+| 0.33 | 1 | [Avatar](acme-react-avatar.md) |
 | 0.33 | 1 | [AvatarLetterState](../leboncoin-spark-android/spark-avatarletterstate.md) |
 | 0.33 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
 | 0.33 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
-| 0.33 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
 | 0.33 | 1 | [ProgressTracker.StepIndicator](../leboncoin-spark-web/spark-ui-components-progresstracker-stepindicator.md) |
+| 0.33 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
 | 0.33 | 1 | [TextComposable · spark](../leboncoin-spark-android/spark-textcomposable.md) |
-| 0.33 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
 | 0.33 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
 | 0.33 | 1 | [Badge · AcmeKit](../acmekit/sources-badge.md) |
-| 0.33 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
-| 0.33 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
 | 0.33 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.34 | 1 | [CardHeading](../leboncoin-spark-android/spark-cardheading.md) |
 | 0.34 | 1 | [PriceTag](installed-pods-sources-storefront-pricetag.md) |
 | 0.34 | 1 | [IconWrapper](../ant-design-ant-design/antd-iconwrapper.md) |
-| 0.34 | 3 | [CardTexts · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-toggles-checkboxexamples-cec96b75-cardtexts.md), [CardTexts · spark-catalog](../leboncoin-spark-android/spark-catalog-examples-samples-toggles-radiobuttonexamples-dc630b69-cardtexts.md), [CardTexts · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-toggles-switchexamples-3c179788-cardtexts.md) |
+| 0.35 | 3 | [CardTexts · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-toggles-checkboxexamples-cec96b75-cardtexts.md), [CardTexts · spark-catalog](../leboncoin-spark-android/spark-catalog-examples-samples-toggles-radiobuttonexamples-dc630b69-cardtexts.md), [CardTexts · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-toggles-switchexamples-3c179788-cardtexts.md) |
+| 0.35 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
 | 0.35 | 1 | [Badge · @fixture/feature-react-wrapper](fixture-feature-react-wrapper-badge.md) |
 | 0.36 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
-| 0.36 | 2 | [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
+| 0.36 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
 | 0.36 | 1 | [Field](fixture-feature-react-composition-field.md) |
 | 0.36 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
+| 0.36 | 2 | [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
 | 0.36 | 1 | [Chip](fixture-feature-npm-peers-chip.md) |
 | 0.36 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.36 | 1 | [Dropdown.ItemText](../leboncoin-spark-web/spark-ui-components-dropdown-itemtext.md) |
 | 0.36 | 1 | [AnimatedHero](../leboncoin-spark-web/spark-animatedhero.md) |
+| 0.36 | 1 | [VerticalAlignmentExample](../leboncoin-spark-android/spark-catalog-verticalalignmentexample.md) |
 | 0.36 | 1 | [ScenarioShowcase](../leboncoin-spark-android/catalog-scenarioshowcase.md) |
-| 0.37 | 1 | [VerticalAlignmentExample](../leboncoin-spark-android/spark-catalog-verticalalignmentexample.md) |
-| 0.37 | 1 | [Indent](../react-component-tree/rc-component-tree-indent.md) |
-| 0.37 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
-| 0.37 | 1 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md) |
+| 0.36 | 1 | [Indent](../react-component-tree/rc-component-tree-indent.md) |
+| 0.36 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
+| 0.37 | 2 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md) |
 
 > [!NOTE]
 >
@@ -194,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/Tooltip/Tooltip.tsx`
-- Read on 2026-12-02
-- Fingerprint `055e6fbd5d04`
+- Read on 2026-12-04
+- Fingerprint `2a669809da5f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

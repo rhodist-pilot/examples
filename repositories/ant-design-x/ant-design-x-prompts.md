@@ -40,12 +40,12 @@ similar:
   - mui/base-ui#combobox/positioner/ComboboxPositioner.mjs:ComboboxPositioner
   - ant-design/x#es/bubble/System.js:ForwardSystemBubble
   - mui/base-ui#popover/positioner/PopoverPositioner.mjs:PopoverPositioner
-  - mui/base-ui#select/positioner/SelectPositioner.mjs:SelectPositioner
   - ant-design/ant-design#components/tour/index.tsx:Tour
+  - mui/base-ui#select/positioner/SelectPositioner.mjs:SelectPositioner
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0473bcda1e54
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 770467411d5a
 ---
 
 # Prompts
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 87% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 73% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -110,7 +110,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
-| Dependency weight | Performance | 32% | The component delivers 211.8 KB of code from outside its repository, most of it from @ant-design/cssinjs, @rc-component/util, @rc-component/motion. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Dependency weight | Performance | 32% | The component delivers 211.9 KB of code from outside its repository, most of it from @ant-design/cssinjs, @rc-component/util, @rc-component/motion. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
@@ -118,9 +118,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,8 +147,8 @@ quadrantChart
     ComboboxPositioner: [0.82, 0.58]
     ForwardSystemBubble: [0.74, 0.61]
     PopoverPositioner: [0.72, 0.64]
-    SelectPositioner: [0.50, 0.53]
-    Tour: [0.50, 0.90]
+    Tour: [0.49, 0.90]
+    SelectPositioner: [0.49, 0.53]
     ForwardDividerBubble: [0.44, 0.61]
     Content: [0.10, 0.45]
     VirtualListWithRef: [0.08, 0.43]
@@ -167,8 +165,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
 | 0.16 | 1 | [ForwardSystemBubble](ant-design-x-forwardsystembubble.md) |
 | 0.16 | 1 | [PopoverPositioner](../mui-base-ui/base-ui-react-popoverpositioner.md) |
-| 0.17 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
 | 0.17 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
+| 0.17 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
 | 0.17 | 1 | [ForwardDividerBubble](ant-design-x-forwarddividerbubble.md) |
 | 0.18 | 1 | [Content](../react-component-dialog/rc-component-dialog-content.md) |
 | 0.19 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
@@ -178,14 +176,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
 | 0.20 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.20 | 1 | [Menubar](../mui-base-ui/base-ui-react-menubar.md) |
-| 0.20 | 1 | [Welcome](ant-design-x-welcome.md) |
 | 0.20 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
+| 0.20 | 1 | [Welcome](ant-design-x-welcome.md) |
 | 0.20 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
 | 0.20 | 2 | [NavigationMenuLink](../mui-base-ui/base-ui-react-navigationmenulink.md), [ToolbarInput](../mui-base-ui/base-ui-react-toolbarinput.md) |
 | 0.20 | 1 | [TabsList](../mui-base-ui/base-ui-react-tabslist.md) |
 | 0.21 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
-| 0.21 | 1 | [Toggle](../mui-base-ui/base-ui-react-toggle.md) |
 | 0.21 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
+| 0.21 | 1 | [Toggle](../mui-base-ui/base-ui-react-toggle.md) |
 | 0.21 | 2 | [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md), [ToolbarGroup](../mui-base-ui/base-ui-react-toolbargroup.md) |
 | 0.21 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
 | 0.22 | 1 | [MenuPopupPlain](../mui-base-ui/base-ui-react-menupopupplain.md) |
@@ -205,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/prompts/index.js`
-- Read on 2026-12-02
-- Fingerprint `0473bcda1e54`
+- Read on 2026-12-04
+- Fingerprint `770467411d5a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Divider/Sources/Core/View/SwiftUI/SparkDivider.swift:SparkDivider
   - leboncoin/spark-ios#Modules/Components/Tag/Sources/Core/View/SwiftUI/SparkTag.swift:SparkTag
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7706b24c4ec3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 58e6b4bf593e
 ---
 
 # SparkButton
@@ -65,23 +65,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.15 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 3 of 7 | 51%, below threshold |
 | Documentation | 0.10 | 70% | 6 of 7 | 88% |
 | Testing | 0.12 | 60% | 2 of 5 | 42%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 97% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 31%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -97,13 +95,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Input count | API Design | 30% | The component takes few enough inputs to be understood at a glance. | The component takes 17 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Usage examples | Documentation | 33% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 1 of 3 found. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,14 +120,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    ChipView: [0.82, 0.38]
-    TextLinkView: [0.78, 0.40]
-    SparkCard: [0.66, 0.51]
-    SparkDivider: [0.40, 0.56]
-    SparkTag: [0.38, 0.10]
-    AccessibleAnimationModifier: [0.35, 0.42]
-    ConfigurationItemView +1 tied: [0.29, 0.68]
-    RatingDisplayView: [0.08, 0.81]
+    ChipView: [0.82, 0.34]
+    TextLinkView: [0.78, 0.36]
+    SparkCard: [0.66, 0.52]
+    SparkDivider: [0.41, 0.58]
+    SparkTag: [0.39, 0.50]
+    AccessibleAnimationModifier: [0.35, 0.36]
+    ConfigurationItemView +1 tied: [0.30, 0.72]
+    RatingDisplayView: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -161,10 +152,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [SparkChip](sparkcomponentchip-sparkchip.md) |
 | 0.42 | 1 | [IconView](sparkcomponenticon-iconview.md) |
 | 0.42 | 1 | [Snackbar](sparkcomponentsnackbar-snackbar.md) |
-| 0.42 | 1 | [Avatar.Group](../ant-design-ant-design/antd-avatar-group.md) |
-| 0.43 | 1 | [TextField](../leboncoin-spark-android/spark-textfield.md) |
+| 0.43 | 1 | [Avatar.Group](../ant-design-ant-design/antd-avatar-group.md) |
 | 0.43 | 1 | [NzSubmenuNoneInlineChild](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenunoneinlinechild.md) |
 | 0.43 | 1 | [TabGroup](../leboncoin-spark-android/spark-tabgroup.md) |
+| 0.43 | 1 | [TextField](../leboncoin-spark-android/spark-textfield.md) |
 | 0.43 | 1 | [RadioButtonView](sparkcomponentradiobutton-radiobuttonview.md) |
 | 0.43 | 1 | [SparkAdaptiveStack](sparkcommon-sparkadaptivestack.md) |
 | 0.43 | 1 | [DividerView](sparkcomponentdivider-dividerview.md) |
@@ -175,16 +166,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
 | 0.44 | 1 | [DemoContainer](../huntabyte-bits-ui/docs-democontainer.md) |
 | 0.44 | 1 | [SparkAvatar](../leboncoin-spark-android/spark-sparkavatar.md) |
-| 0.44 | 1 | [SparkTextField](sparkcomponenttextinput-sparktextfield.md) |
 | 0.44 | 1 | [SparkTabGroup](../leboncoin-spark-android/spark-sparktabgroup.md) |
+| 0.44 | 1 | [SparkTextField](sparkcomponenttextinput-sparktextfield.md) |
 | 0.44 | 1 | [RatingSimple](../leboncoin-spark-android/spark-ratingsimple.md) |
 | 0.44 | 1 | [NzSliderHandle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderhandle.md) |
 | 0.44 | 1 | [SparkRatingDisplay](sparkcomponentrating-sparkratingdisplay.md) |
-| 0.45 | 1 | [AnimatedNullableVisibility](../leboncoin-spark-android/spark-catalog-animatednullablevisibility.md) |
+| 0.44 | 1 | [AnimatedNullableVisibility](../leboncoin-spark-android/spark-catalog-animatednullablevisibility.md) |
 | 0.45 | 1 | [Skeleton](../tusen-ai-naive-ui/naive-ui-skeleton.md) |
-| 0.45 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.45 | 1 | [RatingSimpleLarge](../leboncoin-spark-android/spark-ratingsimplelarge.md) |
-| 0.45 | 1 | [WaFormatDate](../shoelace-style-webawesome/awesome-me-webawesome-waformatdate.md) |
+| 0.45 | 1 | [SparkFeatureFlagProvider](../leboncoin-spark-android/spark-core-sparkfeatureflagprovider.md) |
+| 0.45 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.45 | 1 | [Segmented](../ant-design-ant-design/antd-segmented.md) |
 
 > [!NOTE]
@@ -194,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Button/Sources/Core/View/SwiftUI/SparkButton.swift`
-- Read on 2026-12-02
-- Fingerprint `7706b24c4ec3`
+- Read on 2026-12-04
+- Fingerprint `58e6b4bf593e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

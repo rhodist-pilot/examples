@@ -46,9 +46,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dialog/dialog-test.svelte:DialogTest
   - sveltejs/kit#tests/src/tests/alert-dialog/alert-dialog-test.svelte:AlertDialogTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 345b6ecbd485
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8c3db4557c3a
 ---
 
 # PopoverHoverTest
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -107,12 +107,6 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 33% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -146,10 +140,10 @@ main
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Popover.Close | `bits-ui` | _not audited_ |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.0 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 72.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 76.6 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -167,7 +161,7 @@ quadrantChart
     DialogTest: [0.41, 0.90]
     AlertDialogTest: [0.38, 0.90]
     TooltipSingletonEdgeTest: [0.22, 0.69]
-    TooltipSingletonControlledTest: [0.14, 0.69]
+    TooltipSingletonControlledTest: [0.15, 0.69]
     PopoverOverlayTest: [0.08, 0.71]
 ```
 
@@ -194,8 +188,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [LinkPreviewTest](tests-linkpreviewtest.md) |
 | 0.24 | 1 | [TooltipForceMountTest](tests-tooltipforcemounttest.md) |
 | 0.25 | 2 | [AlertDialogForceMountTest](tests-alertdialogforcemounttest.md), [DialogForceMountTest](tests-dialogforcemounttest.md) |
-| 0.25 | 1 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) |
 | 0.25 | 2 | [ContextMenuForceMountTest](tests-contextmenuforcemounttest.md), [DropdownMenuForceMountTest](tests-dropdownmenuforcemounttest.md) |
+| 0.25 | 1 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) |
 | 0.26 | 1 | [DatePickerTest](tests-datepickertest.md) |
 | 0.26 | 1 | [SelectTest](tests-selecttest.md) |
 | 0.26 | 1 | [DateRangePickerTest](tests-daterangepickertest.md) |
@@ -214,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [ComboboxForceMountTest](tests-comboboxforcemounttest.md) |
 | 0.28 | 1 | [DropdownMenuTooltipTriggerTest](tests-dropdownmenutooltiptriggertest.md) |
 | 0.28 | 1 | [TabsTest](tests-tabstest.md) |
-| 0.29 | 1 | [TooltipSafePolygonIntermediateTargetTest](tests-tooltipsafepolygonintermediatetargettest.md) |
+| 0.28 | 1 | [TooltipSafePolygonIntermediateTargetTest](tests-tooltipsafepolygonintermediatetargettest.md) |
 
 > [!NOTE]
 >
@@ -223,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/popover/popover-hover-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `345b6ecbd485`
+- Read on 2026-12-04
+- Fingerprint `8c3db4557c3a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

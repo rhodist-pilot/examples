@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 84.94
+score: 84.37
 dimensions:
   accessibility: null
   api-design: 1
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.92
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 4
 failing:
   - component-description
@@ -34,14 +34,14 @@ similar:
   - radix-ui/primitives#packages/react/dismissable-layer/src/dismissable-layer.tsx:DismissableLayerBranch
   - leboncoin/spark-ios#Modules/Components/Rating/Sources/Core/Common/View/UIKit/RatingStarUIView.swift:RatingStarUIView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4fc509eb0a95
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9f988f4e1669
 ---
 
 # FormFieldDynamicUIView
 
-[← all components](../../README.md) · 84.9 · uikit · leboncoin/spark-ios
+[← all components](../../README.md) · 84.4 · uikit · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -50,8 +50,8 @@ fingerprint: 4fc509eb0a95
 ```mermaid
 radar-beta
   title FormFieldDynamicUIView
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["FormFieldDynamicUIView"]{1.000, 1.000, 0.400, 0.920, 1.000, 0.967, 1.000, 0.000, 0.625, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
+  curve c["FormFieldDynamicUIView"]{1.000, 1.000, 0.400, 0.920, 1.000, 0.967, 1.000, 0.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -59,23 +59,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 3 of 5 | 40%, below threshold |
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 97% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -85,13 +83,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -114,14 +105,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FormFieldDynamicUIView: [0.93, 0.50] radius: 8, color: #1a7f37
-    ButtonUIImageView: [0.82, 0.27]
-    DividerSeparatorUIView: [0.81, 0.41]
-    Frozen: [0.65, 0.14]
-    DismissableLayerBranch: [0.60, 0.28]
+    ButtonUIImageView: [0.82, 0.26]
+    DividerSeparatorUIView: [0.81, 0.40]
+    Frozen: [0.67, 0.14]
+    DismissableLayerBranch: [0.60, 0.29]
     RatingStarUIView: [0.54, 0.35]
-    Overlay: [0.19, 0.10]
-    A +3 tied: [0.13, 0.24]
-    InputGroupLabel: [0.08, 0.11]
+    Overlay: [0.20, 0.10]
+    A +3 tied: [0.13, 0.28]
+    InputGroupLabel: [0.08, 0.15]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -149,7 +140,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
 | 0.13 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.13 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
-| 0.13 | 1 | [SpinnerUIView](spark-spinneruiview.md) |
 | 0.13 | 1 | [ColorItemShape](sparkdemo-coloritemshape.md) |
 | 0.13 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.14 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
@@ -164,6 +154,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.15 | 1 | [ProgressBarMainUIViewDeprecated](spark-progressbarmainuiviewdeprecated.md) |
 | 0.15 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
+| 0.15 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
 
 > [!NOTE]
 >
@@ -172,7 +163,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Demo/Sources/Core/Scene/Components/Components/FormField/Integration/FormFieldComponentUIView.swift`
-- Read on 2026-12-02
-- Fingerprint `4fc509eb0a95`
+- Read on 2026-12-04
+- Fingerprint `9f988f4e1669`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

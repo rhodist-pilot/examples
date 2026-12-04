@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/form/FormItem/index.tsx:Form.Item
   - ant-design/ant-design#components/collapse/Collapse.tsx:Collapse
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4712c3e771af
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ba7050a3acb8
 ---
 
 # Form
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 26%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -110,7 +110,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,11 +148,11 @@ quadrantChart
     y-axis Low quality --> High quality
     Form: [0.93, 0.50] radius: 8, color: #1a7f37
     Segmented: [0.82, 0.47]
-    Listy: [0.57, 0.38]
+    Listy: [0.58, 0.38]
     Base: [0.32, 0.10]
-    Form.Item: [0.19, 0.12]
-    Collapse: [0.15, 0.49]
-    NzBadge: [0.11, 0.41]
+    Form.Item: [0.20, 0.12]
+    Collapse: [0.17, 0.49]
+    NzBadge: [0.12, 0.41]
     NzGraphEdge: [0.08, 0.34]
     Skeleton: [0.08, 0.56]
 ```
@@ -173,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [Collapse](antd-collapse.md) |
 | 0.33 | 1 | [NzBadge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbadge.md) |
 | 0.33 | 1 | [NzGraphEdge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphedge.md) |
-| 0.33 | 1 | [Skeleton](antd-skeleton.md) |
+| 0.34 | 1 | [Skeleton](antd-skeleton.md) |
 | 0.34 | 1 | [Tooltip · antd](antd-tooltip.md) |
 | 0.34 | 1 | [InputNumber](antd-inputnumber.md) |
 | 0.34 | 1 | [Image](antd-image.md) |
@@ -188,21 +187,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [Popover](../tailwindlabs-headlessui/headlessui-react-popover.md) |
 | 0.36 | 1 | [Drawer](antd-drawer.md) |
 | 0.37 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
-| 0.37 | 1 | [NzTreeNodeSwitcher](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.37 | 1 | [List](antd-list.md) |
+| 0.37 | 1 | [NzTreeNodeSwitcher](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.37 | 1 | [ConfigProvider](antd-configprovider.md) |
 | 0.37 | 1 | [DefaultLoadingIcon](antd-defaultloadingicon.md) |
-| 0.37 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.37 | 1 | [NzStatistic](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatistic.md) |
+| 0.37 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.37 | 1 | [PurePanel](antd-components-modal-purepanel-purepanel.md) |
 | 0.37 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
-| 0.37 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
 | 0.37 | 1 | [NzTreeNodeTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodetitle.md) |
+| 0.37 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
 | 0.37 | 1 | [AlertDialog](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.37 | 1 | [TreeSelect](antd-treeselect.md) |
 | 0.37 | 1 | [NzGraphNode](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphnode.md) |
-| 0.37 | 1 | [Toolbar](../radix-ui-primitives/radix-ui-react-toolbar-toolbar.md) |
-| 0.37 | 1 | [Row](antd-components-grid-row-row.md) |
+| 0.38 | 1 | [Toolbar](../radix-ui-primitives/radix-ui-react-toolbar-toolbar.md) |
+| 0.38 | 1 | [Row](antd-components-grid-row-row.md) |
 | 0.38 | 1 | [Menubar · @base-ui/react](../mui-base-ui/base-ui-react-menubar.md) |
 | 0.38 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
 | 0.38 | 1 | [NzTreeView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
@@ -210,7 +209,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/form/Form.tsx`
-- Read on 2026-12-02
-- Fingerprint `4712c3e771af`
+- Read on 2026-12-04
+- Fingerprint `ba7050a3acb8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

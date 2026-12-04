@@ -42,9 +42,9 @@ similar:
   - mui/base-ui#menu/positioner/MenuPositioner.mjs:MenuPositioner
   - vendor/chart-kit#dist/index.js:Sparkline
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a7328523a431
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c48d40d08caa
 ---
 
 # QRCodeSVG
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -113,9 +113,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -160,7 +158,7 @@ quadrantChart
     MenuPositioner: [0.16, 0.37]
     Sparkline: [0.12, 0.52]
     NavigationMenuPositioner: [0.09, 0.54]
-    RadioGroupOption: [0.08, 0.90]
+    RadioGroupOption: [0.09, 0.90]
     TooltipPositioner: [0.08, 0.52]
 ```
 
@@ -186,25 +184,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 | 0.25 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
 | 0.25 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
-| 0.26 | 2 | [MeterRoot](../mui-base-ui/base-ui-react-meterroot.md), [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) |
+| 0.25 | 2 | [MeterRoot](../mui-base-ui/base-ui-react-meterroot.md), [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) |
 | 0.26 | 1 | [Menubar](../mui-base-ui/base-ui-react-menubar.md) |
-| 0.26 | 1 | [ForwardDividerBubble](../ant-design-x/ant-design-x-forwarddividerbubble.md) |
 | 0.26 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
+| 0.26 | 1 | [ForwardDividerBubble](../ant-design-x/ant-design-x-forwarddividerbubble.md) |
 | 0.26 | 1 | [Loading](../tusen-ai-naive-ui/naive-ui-loading.md) |
 | 0.26 | 1 | [PopperLayerForceMount](../huntabyte-bits-ui/bits-ui-popperlayerforcemount.md) |
 | 0.26 | 1 | [ListboxOptions](../tailwindlabs-headlessui/headlessui-react-listboxoptions.md) |
 | 0.26 | 1 | [NavigationMenuItem](../mui-base-ui/base-ui-react-navigationmenuitem.md) |
 | 0.26 | 1 | [MenuItems](../tailwindlabs-headlessui/headlessui-react-menuitems.md) |
 | 0.26 | 1 | [Welcome](../ant-design-x/ant-design-x-welcome.md) |
-| 0.27 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
+| 0.26 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
 | 0.27 | 1 | [ThemingIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-themingicon.md) |
 | 0.27 | 1 | [Toggle](../mui-base-ui/base-ui-react-toggle.md) |
 | 0.27 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
 | 0.27 | 1 | [Img](../huntabyte-bits-ui/docs-img.md) |
 | 0.27 | 1 | [TabsTab](../mui-base-ui/base-ui-react-tabstab.md) |
-| 0.27 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
 | 0.27 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.27 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
+| 0.27 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
 | 0.27 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
 | 0.27 | 1 | [RawOptionList](../react-component-cascader/rc-component-cascader-rawoptionlist.md) |
 | 0.27 | 1 | [NzSubmenuInlineChild](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenuinlinechild.md) |
@@ -219,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/QRCodeSVG.js`
-- Read on 2026-12-02
-- Fingerprint `a7328523a431`
+- Read on 2026-12-04
+- Fingerprint `c48d40d08caa`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

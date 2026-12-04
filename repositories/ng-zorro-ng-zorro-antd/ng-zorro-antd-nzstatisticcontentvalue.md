@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/data-table/src/HeaderButton/SortButton.tsx:SortButton
   - mui/base-ui#toast/positioner/ToastPositioner.mjs:ToastPositioner
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f0ba6e1cf193
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a41f42f3b22a
 ---
 
 # NzStatisticContentValue
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -101,12 +101,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,10 +129,10 @@ quadrantChart
     y-axis Low quality --> High quality
     NzStatisticContentValue: [0.93, 0.50] radius: 8, color: #1a7f37
     MenuItemIndicator: [0.82, 0.10]
-    NzFormItemFeedbackIcon: [0.56, 0.67]
-    DialogPortal: [0.37, 0.37]
+    NzFormItemFeedbackIcon: [0.55, 0.67]
+    DialogPortal: [0.39, 0.37]
     SortButton: [0.15, 0.14]
-    ToastPositioner: [0.11, 0.28]
+    ToastPositioner: [0.12, 0.28]
     RadioButton: [0.09, 0.58]
     ComboboxPortal +5 tied: [0.08, 0.48]
     NzTreeNodeBuiltinCheckbox: [0.08, 0.45]
@@ -171,16 +165,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.19 | 1 | [NzSkeletonElementImage](ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.19 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
-| 0.19 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
 | 0.19 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
+| 0.19 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
 | 0.19 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
 | 0.19 | 1 | [NzEmptyDefault](ng-zorro-antd-nzemptydefault.md) |
-| 0.20 | 1 | [OneTimePasswordFieldInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
-| 0.20 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
-| 0.20 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
+| 0.19 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
 | 0.20 | 2 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](../leboncoin-spark-web/spark-ui-components-carousel-prevbutton.md) |
-| 0.20 | 1 | [RovingFocusGroupItem](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroupitem.md) |
+| 0.20 | 1 | [OneTimePasswordFieldInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
 | 0.20 | 1 | [Typography.Paragraph](../ant-design-ant-design/antd-typography-paragraph.md) |
+| 0.20 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
+| 0.20 | 1 | [RovingFocusGroupItem](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroupitem.md) |
 | 0.20 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
 | 0.20 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
 
@@ -191,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/statistic/statistic-content-value.component.ts`
-- Read on 2026-12-02
-- Fingerprint `f0ba6e1cf193`
+- Read on 2026-12-04
+- Fingerprint `a41f42f3b22a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

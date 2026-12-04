@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/page-header/page-header.component.ts:NzPageHeader
   - NG-ZORRO/ng-zorro-antd#components/select/select-top-control.component.ts:NzSelectTopControl
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 12f8ff0004e0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9a3a19b4777b
 ---
 
 # NzMention
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 82% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 60% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -119,12 +119,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 147803 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 27% | Gzipped bundle is 25200 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 35% | The component delivers 181.9 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -170,14 +164,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzMention: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzUpload: [0.82, 0.10]
-    NzCarousel: [0.78, 0.76]
-    NzTransfer: [0.45, 0.81]
-    NzPageHeader: [0.39, 0.49]
-    NzSelectTopControl: [0.23, 0.25]
-    NzColorPicker: [0.17, 0.39]
-    NzSubMenu: [0.11, 0.79]
-    NzOptionItem: [0.08, 0.18]
+    NzUpload: [0.82, 0.16]
+    NzCarousel: [0.78, 0.82]
+    NzTransfer: [0.44, 0.89]
+    NzPageHeader: [0.39, 0.48]
+    NzSelectTopControl: [0.23, 0.19]
+    NzColorPicker: [0.17, 0.36]
+    NzSubMenu: [0.11, 0.87]
+    NzOptionItem: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -212,27 +206,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.54 | 1 | [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) |
 | 0.54 | 1 | [NzPagination](ng-zorro-antd-nzpagination.md) |
 | 0.54 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
-| 0.55 | 1 | [NzCollapsePanel](ng-zorro-antd-nzcollapsepanel.md) |
-| 0.55 | 1 | [NzSegmented](ng-zorro-antd-nzsegmented.md) |
+| 0.54 | 1 | [NzCollapsePanel](ng-zorro-antd-nzcollapsepanel.md) |
 | 0.55 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
+| 0.55 | 1 | [NzSegmented](ng-zorro-antd-nzsegmented.md) |
 | 0.55 | 1 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) |
 | 0.55 | 1 | [NzTransferList](ng-zorro-antd-nztransferlist.md) |
 | 0.55 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
 | 0.55 | 1 | [NzInputWrapper](ng-zorro-antd-nzinputwrapper.md) |
-| 0.55 | 1 | [NzTreeSelect](ng-zorro-antd-nztreeselect.md) |
 | 0.55 | 1 | [NzTableSelection](ng-zorro-antd-nztableselection.md) |
+| 0.55 | 1 | [NzTreeSelect](ng-zorro-antd-nztreeselect.md) |
 | 0.55 | 1 | [NzAnchor](ng-zorro-antd-nzanchor.md) |
+| 0.55 | 1 | [NzTabNavOperation](ng-zorro-antd-nztabnavoperation.md) |
 | 0.55 | 1 | [NzListItem](ng-zorro-antd-nzlistitem.md) |
 | 0.55 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
-| 0.55 | 1 | [NzTabNavOperation](ng-zorro-antd-nztabnavoperation.md) |
-| 0.55 | 1 | [NzTypography](ng-zorro-antd-nztypography.md) |
 | 0.55 | 1 | [NzTable](ng-zorro-antd-nztable.md) |
+| 0.55 | 1 | [NzTypography](ng-zorro-antd-nztypography.md) |
 | 0.55 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 
 ## Where these numbers came from
 
 - Source: `components/mention/mention.component.ts`
-- Read on 2026-12-02
-- Fingerprint `12f8ff0004e0`
+- Read on 2026-12-04
+- Fingerprint `9a3a19b4777b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

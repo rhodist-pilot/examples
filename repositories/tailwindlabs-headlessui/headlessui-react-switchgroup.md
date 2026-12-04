@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/legend/legend.tsx:Legend
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/popover/popover.tsx:PopoverGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bce1f99133e4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9ffa9e3bd180
 ---
 
 # SwitchGroup
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -109,7 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,12 +136,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SwitchGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    CommonGroup: [0.82, 0.63]
-    ToggleGroupItem: [0.56, 0.45]
+    CommonGroup: [0.82, 0.62]
+    ToggleGroupItem: [0.57, 0.45]
     MenuSection: [0.45, 0.56]
     Legend: [0.42, 0.39]
     PopoverGroup: [0.37, 0.51]
-    RovingFocusGroup: [0.24, 0.16]
+    RovingFocusGroup: [0.25, 0.16]
     Page · repo/ssr-testing +1 tied: [0.08, 0.10]
     Page · repo/ssr-testing: [0.08, 0.10]
 ```
@@ -176,12 +175,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
 | 0.14 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
 | 0.14 | 3 | [TextareaGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-leadingicon.md), [TextareaGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-trailingicon.md), [Upload](../react-component-upload/rc-component-upload-upload.md) |
+| 0.14 | 1 | [DialogPortal](../radix-ui-primitives/radix-ui-react-dialog-dialogportal.md) |
 | 0.14 | 2 | [Field](headlessui-react-field.md), [Fieldset](headlessui-react-fieldset.md) |
 | 0.14 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-tooltip-page-page.md) |
-| 0.14 | 1 | [DialogPortal](../radix-ui-primitives/radix-ui-react-dialog-dialogportal.md) |
+| 0.15 | 1 | [OneTimePasswordFieldInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
 | 0.15 | 4 | [CarouselImplementation](../leboncoin-spark-web/spark-carouselimplementation.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [ScrollingListImplementation](../leboncoin-spark-web/spark-scrollinglistimplementation.md) |
 | 0.15 | 1 | [MenuItem](headlessui-react-menuitem.md) |
-| 0.15 | 1 | [OneTimePasswordFieldInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
 
 > [!NOTE]
 >
@@ -190,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/switch/switch.tsx`
-- Read on 2026-12-02
-- Fingerprint `bce1f99133e4`
+- Read on 2026-12-04
+- Fingerprint `9ffa9e3bd180`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

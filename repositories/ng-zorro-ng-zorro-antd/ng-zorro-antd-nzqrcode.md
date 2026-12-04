@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/divider/divider.component.ts:NzDivider
   - NG-ZORRO/ng-zorro-antd#components/statistic/statistic.component.ts:NzStatistic
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a0ad64d98cba
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6857a88ec7b6
 ---
 
 # NzQRCode
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 185469 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 10% | Gzipped bundle is 28596 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -158,11 +152,11 @@ quadrantChart
     NzAlert: [0.82, 0.56]
     NzCascaderOption: [0.30, 0.31]
     NzHashCode: [0.28, 0.16]
-    NzDivider: [0.26, 0.29]
+    NzDivider: [0.25, 0.29]
     NzStatistic: [0.23, 0.23]
-    NzProgress: [0.11, 0.10]
-    WaStep: [0.10, 0.47]
-    NzCheckList: [0.08, 0.26]
+    NzProgress: [0.10, 0.10]
+    WaStep: [0.09, 0.47]
+    ScrollingList: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -180,8 +174,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
 | 0.42 | 1 | [NzProgress](ng-zorro-antd-nzprogress.md) |
 | 0.42 | 1 | [WaStep](../shoelace-style-webawesome/awesome-me-webawesome-wastep.md) |
+| 0.42 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
 | 0.43 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
-| 0.43 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
 | 0.43 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
 | 0.43 | 1 | [ProgressTracker](../leboncoin-spark-web/spark-ui-components-progresstracker.md) |
 | 0.43 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
@@ -189,8 +183,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
 | 0.44 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.44 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
-| 0.45 | 1 | [NzTreeNodeTitle](ng-zorro-antd-nztreenodetitle.md) |
 | 0.45 | 1 | [WaPopup](../shoelace-style-webawesome/awesome-me-webawesome-wapopup.md) |
+| 0.45 | 1 | [NzTreeNodeTitle](ng-zorro-antd-nztreenodetitle.md) |
 | 0.45 | 1 | [NzCard](ng-zorro-antd-nzcard.md) |
 | 0.45 | 1 | [WaQrCode](../shoelace-style-webawesome/awesome-me-webawesome-waqrcode.md) |
 | 0.45 | 1 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) |
@@ -211,13 +205,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.47 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.47 | 1 | [NzSubmenuNoneInlineChild](ng-zorro-antd-nzsubmenunoneinlinechild.md) |
 | 0.47 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
-| 0.47 | 1 | [NzEmpty](ng-zorro-antd-nzempty.md) |
 | 0.47 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
+| 0.47 | 1 | [NzEmpty](ng-zorro-antd-nzempty.md) |
 
 ## Where these numbers came from
 
 - Source: `components/qr-code/qrcode.component.ts`
-- Read on 2026-12-02
-- Fingerprint `a0ad64d98cba`
+- Read on 2026-12-04
+- Fingerprint `6857a88ec7b6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/theme-switcher.svelte:ThemeSwitcher
   - sveltejs/kit#tests/src/tests/radio-group/radio-group-test.svelte:RadioGroupTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1c39a8ede9e9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7210543ff0d3
 ---
 
 # RadioGroupFormResetTest
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -105,12 +105,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,11 +143,11 @@ quadrantChart
     RadioGroupFormResetTest: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogShadowRootTest: [0.82, 0.52]
     TooltipDemoControlledTriggerId: [0.65, 0.19]
-    TabsTest: [0.63, 0.38]
-    ThemeSwitcher: [0.45, 0.23]
+    TabsTest: [0.62, 0.38]
+    ThemeSwitcher: [0.46, 0.23]
     RadioGroupTest: [0.36, 0.40]
     TooltipScrollContainerTest: [0.21, 0.45]
-    ConditionalPortal: [0.10, 0.10]
+    ConditionalPortal: [0.11, 0.10]
     TooltipTriggerTeardownTest: [0.08, 0.45]
 ```
 
@@ -174,8 +168,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.30 | 1 | [TooltipTriggerTeardownTest](tests-tooltiptriggerteardowntest.md) |
 | 0.30 | 1 | [CollapsibleReplacementTest](tests-collapsiblereplacementtest.md) |
-| 0.31 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
 | 0.31 | 1 | [TooltipTriggerDetachTest](tests-tooltiptriggerdetachtest.md) |
+| 0.31 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
 | 0.31 | 1 | [TooltipDemoDelayDuration](../huntabyte-bits-ui/docs-tooltipdemodelayduration.md) |
 | 0.31 | 1 | [CollapsibleTest](tests-collapsibletest.md) |
 | 0.31 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
@@ -186,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [AccordionDemo](../huntabyte-bits-ui/docs-accordiondemo.md) |
 | 0.31 | 1 | [AccordionDemoTransitions](../huntabyte-bits-ui/docs-accordiondemotransitions.md) |
 | 0.31 | 1 | [RatingGroupTest](tests-ratinggrouptest.md) |
-| 0.32 | 1 | [AccordionSingleTestControlled](tests-accordionsingletestcontrolled.md) |
+| 0.31 | 1 | [AccordionSingleTestControlled](tests-accordionsingletestcontrolled.md) |
 | 0.32 | 1 | [NavigationMenuForceMountTest](tests-navigationmenuforcemounttest.md) |
 | 0.32 | 2 | [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) |
 | 0.32 | 2 | [ToggleGroupMultiTest](tests-togglegroupmultitest.md), [ToggleGroupTest](tests-togglegrouptest.md) |
@@ -197,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [TooltipDemoSkipDelay](../huntabyte-bits-ui/docs-tooltipdemoskipdelay.md) |
 | 0.32 | 1 | [TooltipSafePolygonIntermediateTargetTest](tests-tooltipsafepolygonintermediatetargettest.md) |
 | 0.32 | 1 | [TooltipSingletonEdgeTest](tests-tooltipsingletonedgetest.md) |
-| 0.33 | 1 | [TooltipSingletonControlledTest](tests-tooltipsingletoncontrolledtest.md) |
+| 0.32 | 1 | [TooltipSingletonControlledTest](tests-tooltipsingletoncontrolledtest.md) |
 | 0.33 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
 | 0.33 | 1 | [CssVarsTable](../huntabyte-bits-ui/docs-cssvarstable.md) |
 | 0.33 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/radio-group/radio-group-form-reset-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `1c39a8ede9e9`
+- Read on 2026-12-04
+- Fingerprint `7210543ff0d3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

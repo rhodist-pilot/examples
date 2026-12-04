@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 71.11
+score: 81
 dimensions:
   accessibility: 1
   api-design: 0.5389
@@ -19,9 +19,9 @@ dimensions:
   resilience: 0.1
   security: 1
   testing: 0.92
-  token-compliance: 0.4
+  token-compliance: 1
   versioning: 1
-findings: 10
+findings: 9
 failing:
   - element-access
   - empty-state-handling
@@ -31,7 +31,6 @@ failing:
   - input-naming
   - null-tolerance
   - pluralization
-  - spacing-tokens
   - usage-examples
 similar:
   - leboncoin/spark-ios#Modules/Components/Card/Sources/Core/Template/AwarenessCard/View/SparkAwarenessCard.swift:SparkAwarenessCard
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-ios#Modules/Common/Sources/Core/View/Stack/SwiftUI/ReversibleHStack.swift:ReversibleHStack
   - huntabyte/bits-ui#docs/src/lib/components/component-preview.svelte:ComponentPreview
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e2288697a733
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 42d03b59afee
 ---
 
 # SparkRatingDisplay
 
-[← all components](../../README.md) · 71.1 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 81.0 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +56,7 @@ fingerprint: e2288697a733
 radar-beta
   title SparkRatingDisplay
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SparkRatingDisplay"]{1.000, 0.400, 0.539, 0.578, 0.920, 1.000, 0.983, 1.000, 0.000, 0.100, 1.000, 1.000, 1.000}
+  curve c["SparkRatingDisplay"]{1.000, 1.000, 0.539, 0.578, 0.920, 1.000, 0.983, 1.000, 0.000, 0.100, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -65,14 +64,14 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 of 1 · 1 could not be checked | 100% |
-| Design Token Compliance | 0.16 | 60% | 1 of 2 | 40%, below threshold |
+| Accessibility | 0.10 | 80% | 1 of 1 | 100% |
+| Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 2 of 5 | 54%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 6 | 58%, below threshold |
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 10%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -88,18 +87,10 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: additionalLabel (slot), countLabel (slot), label (slot), valueLabel (slot). |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Missing optional inputs | Resilience & Error Handling | 20% | Every optional input can be left out without breaking the component. | Add defensive access for the 8 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Input documentation | Documentation | 27% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: additionalLabel, additionalText, countLabel, countText, label, text, valueLabel, valueText. |
 | Input defaults | API Design | 33% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -125,8 +116,8 @@ SparkHStack              accessibilityElement="combine"  ·  accessibilityIdenti
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [RatingStarView](sparkcomponentrating-ratingstarview.md) | — | 84.0 |
-| [SparkHStack](sparkcommon-sparkhstack.md) | — | 69.5 |
+| [RatingStarView](sparkcomponentrating-ratingstarview.md) | — | 83.4 |
+| [SparkHStack](sparkcommon-sparkhstack.md) | — | 81.1 |
 
 ## How it compares
 
@@ -136,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkRatingDisplay: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkAwarenessCard: [0.82, 0.34]
-    SparkCircularMeter: [0.69, 0.73]
-    SparkTag: [0.29, 0.23]
-    ReversibleHStack: [0.23, 0.44]
+    SparkAwarenessCard: [0.82, 0.47]
+    SparkCircularMeter: [0.69, 0.51]
+    SparkTag: [0.29, 0.47]
+    ReversibleHStack: [0.23, 0.50]
     ComponentPreview: [0.22, 0.10]
-    SparkDivider: [0.21, 0.86]
-    DemoCodeContainer: [0.17, 0.19]
-    DemoContainer: [0.08, 0.30]
+    SparkDivider: [0.21, 0.51]
+    DemoCodeContainer: [0.17, 0.15]
+    DemoContainer: [0.08, 0.21]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -172,8 +163,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [RatingDisplayView](sparkcomponentrating-ratingdisplayview.md) |
 | 0.42 | 1 | [PurePanel](../ant-design-ant-design/antd-components-notification-purepanel-purepanel.md) |
 | 0.42 | 2 | [ConfigurationItemView](sparkdemo-configurationitemview.md), [ItemConfigurationView](sparkdemo-itemconfigurationview.md) |
-| 0.43 | 1 | [Skeleton.Line](../leboncoin-spark-web/spark-ui-components-skeleton-line.md) |
 | 0.43 | 1 | [FormItemInput](../ant-design-ant-design/antd-formiteminput.md) |
+| 0.43 | 1 | [Skeleton.Line](../leboncoin-spark-web/spark-ui-components-skeleton-line.md) |
 | 0.43 | 1 | [Item](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-item-item.md) |
 | 0.43 | 1 | [PreviewTheme](../leboncoin-spark-android/spark-catalog-previewtheme.md) |
 | 0.44 | 1 | [Indicator](../ant-design-ant-design/antd-indicator.md) |
@@ -185,10 +176,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [SparkSegmentedControl](sparkcomponentsegmentedcontrol-sparksegmentedcontrol.md) |
 | 0.44 | 1 | [Menu.Item](../ant-design-ant-design/antd-menu-item.md) |
 | 0.44 | 1 | [SparkTabItem](sparkcomponenttab-sparktabitem.md) |
-| 0.44 | 1 | [WaQrCode](../shoelace-style-webawesome/awesome-me-webawesome-waqrcode.md) |
 | 0.44 | 1 | [SparkButton](sparkcomponentbutton-sparkbutton.md) |
+| 0.44 | 1 | [WaQrCode](../shoelace-style-webawesome/awesome-me-webawesome-waqrcode.md) |
 | 0.44 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
-| 0.44 | 1 | [SparkDotsIndicator](sparkcomponentdotsindicator-sparkdotsindicator.md) |
+| 0.45 | 1 | [SparkDotsIndicator](sparkcomponentdotsindicator-sparkdotsindicator.md) |
 | 0.45 | 1 | [SnackbarView](sparkcomponentsnackbar-snackbarview.md) |
 | 0.45 | 1 | [ScrollingList.Items](../leboncoin-spark-web/spark-ui-components-scrollinglist-items.md) |
 
@@ -199,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Rating/Sources/Core/Display/View/SwiftUI/SparkRatingDisplay.swift`
-- Read on 2026-12-02
-- Fingerprint `e2288697a733`
+- Read on 2026-12-04
+- Fingerprint `42d03b59afee`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

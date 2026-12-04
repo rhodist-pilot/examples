@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-scrollbar-y.svelte:ScrollAreaScrollbarY
   - storybookjs/storybook#svelte/HOC.svelte:HOC
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e5decda7dbba
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 83973b473640
 ---
 
 # PopoverContent
@@ -124,7 +124,7 @@ Popover.Content
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.0 |
 
 ## How it compares
 
@@ -141,7 +141,7 @@ quadrantChart
     CheckboxInput +5 tied: [0.48, 0.67]
     MenubarMenu: [0.46, 0.60]
     RangeCalendarSpreadPropsTest: [0.39, 0.90]
-    Spacer: [0.08, 0.80]
+    Spacer: [0.08, 0.82]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,7 +154,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.02 | 2 | [PropsBindableBadge](docs-propsbindablebadge.md), [PropsRequiredBadge](docs-propsrequiredbadge.md) |
 | 0.06 | 2 | [ScrollAreaScrollbarX](bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](bits-ui-scrollareascrollbary.md) |
-| 0.07 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
+| 0.06 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.07 | 3 | [ScrollAreaScrollbarAuto](bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](bits-ui-scrollareascrollbarscroll.md) |
 | 0.07 | 6 | [CheckboxInput](bits-ui-checkboxinput.md), [DateFieldHiddenInput](bits-ui-datefieldhiddeninput.md), [RadioGroupInput](bits-ui-radiogroupinput.md), [RatingGroupInput](bits-ui-ratinggroupinput.md), [SwitchInput](bits-ui-switchinput.md), [TimeFieldHiddenInput](bits-ui-timefieldhiddeninput.md) |
 | 0.07 | 1 | [MenubarMenu](bits-ui-menubarmenu.md) |
@@ -181,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/ui/popover/popover-content.svelte`
-- Read on 2026-12-02
-- Fingerprint `e5decda7dbba`
+- Read on 2026-12-04
+- Fingerprint `83973b473640`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -47,9 +47,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/transfer/transfer-list.component.ts:NzTransferList
   - NG-ZORRO/ng-zorro-antd#components/check-list/check-list-content.component.ts:NzCheckListContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3a7dbb0d3fe9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9f812dfcc7ba
 ---
 
 # NzTransfer
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 30%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -116,12 +116,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 226662 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 35658 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -169,14 +163,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzTransfer: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTableFilter: [0.82, 0.35]
+    NzTableFilter: [0.82, 0.31]
     NzUpload: [0.59, 0.10]
-    NzCarousel: [0.44, 0.47]
-    NzTransferList: [0.36, 0.41]
-    NzCheckListContent: [0.29, 0.40]
-    NzHashCode: [0.12, 0.26]
-    NzUploadList: [0.12, 0.45]
-    NzColorPicker: [0.08, 0.26]
+    NzCarousel: [0.44, 0.46]
+    NzTransferList: [0.36, 0.39]
+    NzCheckListContent: [0.29, 0.38]
+    NzUploadList: [0.12, 0.44]
+    NzHashCode: [0.12, 0.21]
+    NzColorPicker: [0.08, 0.21]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -192,19 +186,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [NzCarousel](ng-zorro-antd-nzcarousel.md) |
 | 0.46 | 1 | [NzTransferList](ng-zorro-antd-nztransferlist.md) |
 | 0.46 | 1 | [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) |
-| 0.47 | 1 | [NzHashCode](ng-zorro-antd-nzhashcode.md) |
 | 0.47 | 1 | [NzUploadList](ng-zorro-antd-nzuploadlist.md) |
+| 0.47 | 1 | [NzHashCode](ng-zorro-antd-nzhashcode.md) |
 | 0.47 | 1 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) |
 | 0.48 | 1 | [NzTimePickerPanel](ng-zorro-antd-nztimepickerpanel.md) |
 | 0.48 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
-| 0.48 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
+| 0.49 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.49 | 1 | [NzMention](ng-zorro-antd-nzmention.md) |
 | 0.49 | 1 | [NzModalFooter](ng-zorro-antd-nzmodalfooter.md) |
 | 0.49 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.49 | 1 | [NzTabs](ng-zorro-antd-nztabs.md) |
 | 0.49 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.49 | 1 | [NzCheckbox](ng-zorro-antd-nzcheckbox.md) |
-| 0.49 | 1 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) |
+| 0.50 | 1 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) |
 | 0.50 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
 | 0.50 | 1 | [NzInputNumber](ng-zorro-antd-nzinputnumber.md) |
 | 0.50 | 1 | [NzPaginationItem](ng-zorro-antd-nzpaginationitem.md) |
@@ -213,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.50 | 1 | [NzTypography](ng-zorro-antd-nztypography.md) |
 | 0.50 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.50 | 1 | [NzPageHeader](ng-zorro-antd-nzpageheader.md) |
-| 0.50 | 1 | [NzInputWrapper](ng-zorro-antd-nzinputwrapper.md) |
+| 0.51 | 1 | [NzInputWrapper](ng-zorro-antd-nzinputwrapper.md) |
 | 0.51 | 1 | [NzDrawer](ng-zorro-antd-nzdrawer.md) |
 | 0.51 | 1 | [NzTimePicker](ng-zorro-antd-nztimepicker.md) |
 | 0.51 | 1 | [NzSelectTopControl](ng-zorro-antd-nzselecttopcontrol.md) |
@@ -231,7 +225,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/transfer/transfer.component.ts`
-- Read on 2026-12-02
-- Fingerprint `3a7dbb0d3fe9`
+- Read on 2026-12-04
+- Fingerprint `9f812dfcc7ba`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

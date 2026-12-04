@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 65.62
+score: 66.39
 dimensions:
   accessibility: null
   api-design: 0.8
   code-quality: 1
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.1429
   i18n: 1
   performance: 0.1667
@@ -21,14 +21,13 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - edge-case-coverage
   - element-access
   - few-runtime-dependencies
   - input-documentation
-  - peer-dependency-correctness
   - small-dependency-tree
   - state-coverage
   - test-existence
@@ -41,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/Dropdown.tsx:Dropdown
   - leboncoin/spark-web#packages/components/src/menu/MenuSubmenu.tsx:Menu.Submenu
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 04df58981a7b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 097de4d0c22f
 ---
 
 # TableRootWrapper
 
-[← all components](../../README.md) · 65.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 66.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 04df58981a7b
 radar-beta
   title TableRootWrapper
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["TableRootWrapper"]{1.000, 0.800, 0.143, 0.000, 0.167, 1.000, 0.792, 1.000, 1.000, 1.000, 1.000}
+  curve c["TableRootWrapper"]{1.000, 0.800, 0.143, 0.000, 0.167, 1.000, 0.882, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -96,16 +95,22 @@ radar-beta
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,13 +139,13 @@ quadrantChart
     y-axis Low quality --> High quality
     TableRootWrapper: [0.93, 0.50] radius: 8, color: #1a7f37
     Menu: [0.82, 0.86]
-    Carousel: [0.52, 0.64]
+    Carousel: [0.53, 0.64]
     Combobox +1 tied: [0.48, 0.60]
     Menu.Submenu: [0.35, 0.90]
-    Pagination: [0.25, 0.68]
-    Popover: [0.09, 0.84]
-    NzLayout: [0.09, 0.70]
-    PressResponder: [0.08, 0.62]
+    Pagination: [0.27, 0.68]
+    Popover: [0.11, 0.84]
+    NzLayout: [0.10, 0.68]
+    PressResponder: [0.08, 0.61]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -164,7 +169,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 3 | [Combobox.Portal](spark-ui-components-combobox-portal.md), [Dropdown.Portal](spark-ui-components-dropdown-portal.md), [Popover.Portal](spark-ui-components-popover-portal.md) |
 | 0.20 | 1 | [Table.BulkBar](spark-ui-components-table-bulkbar.md) |
 | 0.20 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
-| 0.21 | 2 | [CircularMeter.Value](spark-ui-components-circularmeter-value.md), [Progress.Value](spark-ui-components-progress-value.md) |
+| 0.20 | 2 | [CircularMeter.Value](spark-ui-components-circularmeter-value.md), [Progress.Value](spark-ui-components-progress-value.md) |
 | 0.21 | 1 | [Meter.Value](spark-ui-components-meter-value.md) |
 | 0.21 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](spark-ui-components-formfieldprovider.md), [RadioGroupProvider](spark-ui-components-radiogroupprovider.md) |
 | 0.21 | 1 | [InputIcon](spark-ui-components-inputicon.md) |
@@ -185,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/table/internal/TableRootWrapper.tsx`
-- Read on 2026-12-02
-- Fingerprint `04df58981a7b`
+- Read on 2026-12-04
+- Fingerprint `097de4d0c22f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

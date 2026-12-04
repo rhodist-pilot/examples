@@ -46,9 +46,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/pagination/pagination-simple.component.ts:NzPaginationSimple
   - NG-ZORRO/ng-zorro-antd#components/pagination/pagination-default.component.ts:NzPaginationDefault
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e42c91bf3c5e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0e43e056261e
 ---
 
 # NzTabNavOperation
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -114,12 +114,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 129433 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 55% | Gzipped bundle is 19436 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -160,9 +154,9 @@ quadrantChart
     NzCronExpressionPreview: [0.82, 0.32]
     FixedWidgets: [0.55, 0.54]
     NzTableSelection: [0.28, 0.37]
-    NzPaginationSimple: [0.19, 0.50]
-    NzPaginationDefault: [0.17, 0.33]
-    CalendarFooter: [0.16, 0.90]
+    NzPaginationSimple: [0.20, 0.50]
+    NzPaginationDefault: [0.19, 0.33]
+    CalendarFooter: [0.17, 0.90]
     NzSelectItem: [0.14, 0.35]
     InternalMenu: [0.08, 0.41]
 ```
@@ -179,7 +173,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [FixedWidgets](ng-zorro-antd-fixedwidgets.md) |
 | 0.43 | 1 | [NzTableSelection](ng-zorro-antd-nztableselection.md) |
 | 0.43 | 1 | [NzPaginationSimple](ng-zorro-antd-nzpaginationsimple.md) |
-| 0.44 | 1 | [NzPaginationDefault](ng-zorro-antd-nzpaginationdefault.md) |
+| 0.43 | 1 | [NzPaginationDefault](ng-zorro-antd-nzpaginationdefault.md) |
 | 0.44 | 1 | [CalendarFooter](ng-zorro-antd-calendarfooter.md) |
 | 0.44 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.44 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
@@ -187,33 +181,33 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [NzSelectClear](ng-zorro-antd-nzselectclear.md) |
 | 0.45 | 1 | [NgAntdColorPreset](ng-zorro-antd-ngantdcolorpreset.md) |
 | 0.45 | 1 | [NzTreeIndent](ng-zorro-antd-nztreeindent.md) |
-| 0.46 | 1 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) |
+| 0.45 | 1 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) |
 | 0.46 | 1 | [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) |
+| 0.46 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.46 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.46 | 1 | [Chip](../acme-design-system/fixture-feature-vue-indirection-chip.md) |
-| 0.46 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.47 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
 | 0.47 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
 | 0.47 | 1 | [NzResizeHandles](ng-zorro-antd-nzresizehandles.md) |
-| 0.47 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
 | 0.47 | 1 | [NzPaginationOptions](ng-zorro-antd-nzpaginationoptions.md) |
-| 0.47 | 2 | [ToggleGroupMultiTest](../sveltejs-kit/tests-togglegroupmultitest.md), [ToggleGroupTest](../sveltejs-kit/tests-togglegrouptest.md) |
 | 0.47 | 1 | [Form.List](../ant-design-ant-design/antd-form-list.md) |
+| 0.47 | 2 | [ToggleGroupMultiTest](../sveltejs-kit/tests-togglegroupmultitest.md), [ToggleGroupTest](../sveltejs-kit/tests-togglegrouptest.md) |
 | 0.47 | 1 | [Picker](ng-zorro-antd-picker.md) |
 | 0.47 | 1 | [MenubarTest](../sveltejs-kit/tests-menubartest.md) |
 | 0.47 | 1 | [NgAntdColorBlock](ng-zorro-antd-ngantdcolorblock.md) |
 | 0.47 | 1 | [ContributorsList](ng-zorro-antd-contributorslist.md) |
 | 0.47 | 1 | [CarouselArrow](../tusen-ai-naive-ui/naive-ui-carouselarrow.md) |
-| 0.47 | 1 | [RatingGroupTest](../sveltejs-kit/tests-ratinggrouptest.md) |
 | 0.47 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
-| 0.47 | 1 | [TooltipTrigger](../radix-ui-primitives/radix-ui-react-tooltip-tooltiptrigger.md) |
 | 0.47 | 1 | [TocTree](../huntabyte-bits-ui/docs-toctree.md) |
+| 0.47 | 1 | [TooltipTrigger](../radix-ui-primitives/radix-ui-react-tooltip-tooltiptrigger.md) |
+| 0.47 | 1 | [RatingGroupTest](../sveltejs-kit/tests-ratinggrouptest.md) |
 | 0.47 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
 | 0.47 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
 | 0.47 | 1 | [GithubButton](ng-zorro-antd-githubbutton.md) |
 | 0.47 | 1 | [Banner](../acme-design-system/fixture-feature-rhodist-ignore-banner.md) |
 | 0.47 | 1 | [NzCountdown](ng-zorro-antd-nzcountdown.md) |
-| 0.47 | 1 | [NzImagePreview](ng-zorro-antd-nzimagepreview.md) |
 | 0.47 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
+| 0.47 | 1 | [NzImagePreview](ng-zorro-antd-nzimagepreview.md) |
 
 > [!NOTE]
 >
@@ -222,7 +216,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tabs/tab-nav-operation.component.ts`
-- Read on 2026-12-02
-- Fingerprint `e42c91bf3c5e`
+- Read on 2026-12-04
+- Fingerprint `0e43e056261e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

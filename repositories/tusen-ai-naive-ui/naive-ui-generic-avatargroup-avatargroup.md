@@ -38,9 +38,9 @@ similar:
   - ant-design/ant-design#components/typography/Link.tsx:Typography.Link
   - NG-ZORRO/ng-zorro-antd#components/menu/menu-group.component.ts:NzMenuGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2ff00e8e9df4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 516b03d72984
 ---
 
 # AvatarGroup
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -97,9 +97,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,12 +126,12 @@ quadrantChart
     y-axis Low quality --> High quality
     AvatarGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     Upload.Dragger: [0.82, 0.74]
-    NzTreeVirtualScrollView: [0.47, 0.42]
-    Typography.Paragraph: [0.32, 0.90]
-    Typography.Link: [0.23, 0.67]
-    NzMenuGroup: [0.16, 0.48]
+    NzTreeVirtualScrollView: [0.46, 0.42]
+    Typography.Paragraph: [0.31, 0.90]
+    Typography.Link: [0.22, 0.67]
+    NzMenuGroup: [0.15, 0.48]
     AlertDialogContent: [0.13, 0.75]
-    Fieldset: [0.11, 0.75]
+    Fieldset: [0.10, 0.75]
     ToolbarToggleItem: [0.08, 0.60]
 ```
 
@@ -153,11 +151,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [AlertDialogContent](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcontent.md) |
 | 0.19 | 1 | [Fieldset](../tailwindlabs-headlessui/headlessui-react-fieldset.md) |
 | 0.19 | 1 | [ToolbarToggleItem](../radix-ui-primitives/radix-ui-react-toolbar-toolbartoggleitem.md) |
-| 0.19 | 1 | [MenuItem](../tailwindlabs-headlessui/headlessui-react-menuitem.md) |
 | 0.19 | 1 | [OneTimePasswordFieldInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
+| 0.19 | 1 | [MenuItem](../tailwindlabs-headlessui/headlessui-react-menuitem.md) |
 | 0.19 | 2 | [HoverCardContent](../radix-ui-primitives/radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](../radix-ui-primitives/radix-ui-react-menu-menuradiogroup.md) |
 | 0.19 | 4 | [Menu.Group](../leboncoin-spark-web/spark-ui-components-menu-group.md), [Menu.Portal](../leboncoin-spark-web/spark-ui-components-menu-portal.md), [Menu.Positioner](../leboncoin-spark-web/spark-ui-components-menu-positioner.md), [Menu.RadioGroup](../leboncoin-spark-web/spark-ui-components-menu-radiogroup.md) |
-| 0.20 | 24 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 18 more |
+| 0.19 | 24 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 18 more |
 
 > [!NOTE]
 >
@@ -166,7 +164,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `generic/AvatarGroup.vue`
-- Read on 2026-12-02
-- Fingerprint `2ff00e8e9df4`
+- Read on 2026-12-04
+- Fingerprint `516b03d72984`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

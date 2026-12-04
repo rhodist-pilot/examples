@@ -39,9 +39,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerAccessibilityUIControl.swift:ProgressTrackerAccessibilityUIControl
   - tailwindlabs/headlessui#playgrounds/vue/src/components/Button.vue:Button
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 32635f7a582f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ae0917c7e3cd
 ---
 
 # Toggle
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -93,12 +93,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,10 +123,10 @@ quadrantChart
     y-axis Low quality --> High quality
     Toggle: [0.93, 0.50] radius: 8, color: #1a7f37
     Button · playground-react: [0.82, 0.10]
-    CopyCodeButton: [0.58, 0.22]
+    CopyCodeButton: [0.57, 0.22]
     AddButton: [0.54, 0.21]
-    ProgressTrackerAccessibilityUIControl: [0.31, 0.39]
-    Button · playground-vue: [0.25, 0.25]
+    ProgressTrackerAccessibilityUIControl: [0.31, 0.40]
+    Button · playground-vue: [0.24, 0.25]
     Button · docs: [0.22, 0.26]
     NzTextCopy: [0.11, 0.32]
     DialogClose +1 tied: [0.08, 0.34]
@@ -157,32 +151,32 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
 | 0.29 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
 | 0.30 | 1 | [CollapsibleTrigger](radix-ui-react-collapsible-collapsibletrigger.md) |
-| 0.30 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
 | 0.30 | 1 | [UpNavigationIcon](../leboncoin-spark-android/spark-upnavigationicon.md) |
 | 0.30 | 1 | [Combobox.ClearButton](../leboncoin-spark-web/spark-ui-components-combobox-clearbutton.md) |
 | 0.30 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
-| 0.30 | 1 | [SparkUICard](../leboncoin-spark-ios/spark-sparkuicard.md) |
-| 0.31 | 2 | [DialogTrigger](radix-ui-react-dialog-dialogtrigger.md), [PopoverTrigger](radix-ui-react-popover-popovertrigger.md) |
-| 0.31 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
-| 0.31 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
+| 0.30 | 2 | [DialogTrigger](radix-ui-react-dialog-dialogtrigger.md), [PopoverTrigger](radix-ui-react-popover-popovertrigger.md) |
+| 0.31 | 1 | [SparkUICard](../leboncoin-spark-ios/spark-sparkuicard.md) |
 | 0.32 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
 | 0.32 | 1 | [Button · antd](../ant-design-ant-design/antd-button.md) |
 | 0.32 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
 | 0.32 | 1 | [PasswordToggleFieldToggle](radix-ui-react-password-toggle-field-passwordtogglefieldtoggle.md) |
 | 0.32 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
-| 0.32 | 1 | [Input](../tailwindlabs-headlessui/playground-react-input.md) |
 | 0.32 | 1 | [OneTimePasswordFieldHiddenInput](radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
+| 0.32 | 1 | [Input](../tailwindlabs-headlessui/playground-react-input.md) |
 | 0.32 | 1 | [CollapsibleReplacementTest](../sveltejs-kit/tests-collapsiblereplacementtest.md) |
 | 0.32 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.33 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
 | 0.33 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
 | 0.33 | 1 | [CarouselArrow](../tusen-ai-naive-ui/naive-ui-carouselarrow.md) |
 | 0.33 | 1 | [TextFieldClearButton](../leboncoin-spark-ios/sparkcomponenttextinput-textfieldclearbutton.md) |
-| 0.33 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
 | 0.33 | 1 | [FormSubmit](radix-ui-react-form-formsubmit.md) |
-| 0.33 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
-| 0.33 | 2 | [MeterTest](../sveltejs-kit/tests-metertest.md), [ProgressTest](../sveltejs-kit/tests-progresstest.md) |
-| 0.34 | 1 | [SparkUICheckbox](../leboncoin-spark-ios/spark-sparkuicheckbox.md) |
+| 0.33 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
+| 0.34 | 2 | [MeterTest](../sveltejs-kit/tests-metertest.md), [ProgressTest](../sveltejs-kit/tests-progresstest.md) |
+| 0.34 | 1 | [MenuTrigger](../acme-design-system/fixture-feature-barrel-compound-menutrigger.md) |
+| 0.34 | 1 | [TabItemViewDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabitemviewdeprecated.md) |
+| 0.34 | 1 | [ToggleTest](../sveltejs-kit/tests-toggletest.md) |
+| 0.34 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
+| 0.34 | 1 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md) |
 
 > [!NOTE]
 >
@@ -191,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/toggle/src/toggle.tsx`
-- Read on 2026-12-02
-- Fingerprint `32635f7a582f`
+- Read on 2026-12-04
+- Fingerprint `ae0917c7e3cd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

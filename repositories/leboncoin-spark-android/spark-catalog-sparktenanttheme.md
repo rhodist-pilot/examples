@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 61.23
+version: 5.1.0
+score: 59.01
 dimensions:
   accessibility: null
   api-design: 0.6667
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/ContentColor.kt:EmphasizeDim4
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/ContentColor.kt:EmphasizeDim5
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 918328297f43
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1d7d199346bd
 ---
 
 # SparkTenantTheme
 
-[← all components](../../README.md) · 61.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 59.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -58,7 +58,7 @@ fingerprint: 918328297f43
 radar-beta
   title SparkTenantTheme
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["SparkTenantTheme"]{1.000, 0.667, 0.071, 0.000, 0.333, 1.000, 1.000, 0.625, 1.000}
+  curve c["SparkTenantTheme"]{1.000, 0.667, 0.071, 0.000, 0.000, 1.000, 1.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -118,7 +117,7 @@ SparkTheme
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [SparkTheme](spark-core-sparktheme.md) | — | 69.8 |
+| [SparkTheme](spark-core-sparktheme.md) | — | 71.0 |
 
 ## How it compares
 
@@ -128,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkTenantTheme · spark-catalog: [0.93, 0.50] radius: 8, color: #1a7f37
-    EmphasizeDim1 +7 tied: [0.82, 0.60]
-    FloatingLayer: [0.76, 0.71]
-    PortalConsumer: [0.64, 0.70]
-    IconToggleButtonSample +1 tied: [0.30, 0.48]
-    SparkTenantTheme · spark-core: [0.25, 0.50]
-    SectionHeadline: [0.13, 0.90]
-    ForcePortalRoot: [0.11, 0.67]
-    IconContext: [0.08, 0.41]
+    EmphasizeDim1 +7 tied: [0.82, 0.69]
+    FloatingLayer: [0.76, 0.76]
+    PortalConsumer: [0.63, 0.75]
+    SparkFeatureFlagProvider: [0.36, 0.61]
+    IconToggleButtonSample +1 tied: [0.28, 0.48]
+    SparkTenantTheme · spark-core: [0.23, 0.50]
+    SectionHeadline: [0.10, 0.90]
+    ForcePortalRoot: [0.08, 0.73]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -149,6 +148,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.05 | 8 | [EmphasizeDim1](spark-core-emphasizedim1.md), [EmphasizeDim2](spark-core-emphasizedim2.md), [EmphasizeDim3](spark-core-emphasizedim3.md), [EmphasizeDim4](spark-core-emphasizedim4.md), [EmphasizeDim5](spark-core-emphasizedim5.md), [EmphasizeDisable](spark-core-emphasizedisable.md) and 2 more |
 | 0.06 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
 | 0.07 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
+| 0.10 | 1 | [SparkFeatureFlagProvider](spark-core-sparkfeatureflagprovider.md) |
 | 0.11 | 2 | [IconToggleButtonSample](spark-catalog-icontogglebuttonsample.md), [TagSample](spark-catalog-tagsample.md) |
 | 0.12 | 1 | [SparkTenantTheme · spark-core](spark-core-sparktenanttheme.md) |
 | 0.13 | 1 | [SectionHeadline](spark-sectionheadline.md) |
@@ -157,17 +157,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 2 | [MemoChildren](../react-component-dialog/rc-component-dialog-memochildren.md), [PopupContent](../react-component-trigger/rc-component-trigger-popupcontent.md) |
 | 0.14 | 1 | [Portal](../huntabyte-bits-ui/bits-ui-portal.md) |
 | 0.15 | 1 | [ContextIsolator](../ant-design-ant-design/antd-contextisolator.md) |
-| 0.16 | 1 | [SparkUIProgressBarIndeterminate](../leboncoin-spark-ios/spark-sparkuiprogressbarindeterminate.md) |
-| 0.16 | 1 | [Menu.Item](../ant-design-ant-design/antd-menu-item.md) |
+| 0.15 | 1 | [SparkUIProgressBarIndeterminate](../leboncoin-spark-ios/spark-sparkuiprogressbarindeterminate.md) |
 | 0.16 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
+| 0.16 | 1 | [Menu.Item](../ant-design-ant-design/antd-menu-item.md) |
 | 0.16 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
-| 0.16 | 2 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](spark-sparkpermanentnavigationdrawer.md) |
 | 0.16 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
+| 0.16 | 2 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](spark-sparkpermanentnavigationdrawer.md) |
 | 0.16 | 1 | [NavigationRail](spark-navigationrail.md) |
 | 0.16 | 1 | [BadgedBox](spark-badgedbox.md) |
 | 0.16 | 1 | [Menu.SubMenu](../ant-design-ant-design/antd-menu-submenu.md) |
 | 0.17 | 4 | [ButtonSample](spark-catalog-buttonsample.md), [IconButtonSample](spark-catalog-iconbuttonsample.md), [RebrandedButtonSample](spark-catalog-rebrandedbuttonsample.md), [RebrandedIconButtonSample](spark-catalog-rebrandediconbuttonsample.md) |
-| 0.17 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
+| 0.17 | 1 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md) |
 
 > [!NOTE]
 >
@@ -176,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/util/Previews.kt`
-- Read on 2026-12-02
-- Fingerprint `918328297f43`
+- Read on 2026-12-04
+- Fingerprint `1d7d199346bd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

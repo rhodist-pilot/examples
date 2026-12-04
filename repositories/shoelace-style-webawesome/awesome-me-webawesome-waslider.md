@@ -50,9 +50,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/color-picker/color-picker.ts:WaColorPicker
   - shoelace-style/webawesome#packages/webawesome/src/components/radio-group/radio-group.ts:WaRadioGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 451758a99080
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 89c0cc51a952
 ---
 
 # WaSlider
@@ -82,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 53%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 4 of 4 | 100% |
@@ -132,12 +132,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | :--- | :--- |
 | `packages/webawesome/src/components/slider/slider.ts:144` | `no-constant-binary-expression` | error | Unexpected constant nullishness on the left-hand side of a "??" expression |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 5 elements, nested 3 deep: 2 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -166,7 +160,7 @@ quadrantChart
     WaSwitch: [0.71, 0.89]
     WaKnownDate: [0.58, 0.90]
     WaColorPicker: [0.57, 0.29]
-    WaRadioGroup: [0.42, 0.73]
+    WaRadioGroup: [0.41, 0.73]
     WaRating: [0.39, 0.55]
     WaOtpInput: [0.13, 0.69]
     WaCheckbox: [0.08, 0.71]
@@ -195,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.55 | 1 | [WaCounter](awesome-me-webawesome-wacounter.md) |
 | 0.55 | 1 | [WaButton](awesome-me-webawesome-wabutton.md) |
 | 0.55 | 1 | [WaSplitPanel](awesome-me-webawesome-wasplitpanel.md) |
-| 0.56 | 1 | [SparkNudger](../leboncoin-spark-android/spark-sparknudger.md) |
+| 0.55 | 1 | [SparkNudger](../leboncoin-spark-android/spark-sparknudger.md) |
 | 0.56 | 1 | [WaTooltip](awesome-me-webawesome-watooltip.md) |
 | 0.56 | 1 | [WaZoomableFrame](awesome-me-webawesome-wazoomableframe.md) |
 | 0.56 | 1 | [ConfiguredIconButton](../leboncoin-spark-android/spark-catalog-configurediconbutton.md) |
@@ -211,14 +205,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.58 | 1 | [WaNumberTicker](awesome-me-webawesome-wanumberticker.md) |
 | 0.58 | 1 | [WaTabGroup](awesome-me-webawesome-watabgroup.md) |
 | 0.59 | 1 | [WaIcon](awesome-me-webawesome-waicon.md) |
-| 0.59 | 1 | [WaInclude](awesome-me-webawesome-wainclude.md) |
 | 0.59 | 1 | [CustomStepper](../leboncoin-spark-android/spark-catalog-customstepper.md) |
+| 0.59 | 1 | [WaInclude](awesome-me-webawesome-wainclude.md) |
 | 0.59 | 1 | [Group](../ant-design-ant-design/antd-components-radio-group-group.md) |
 | 0.59 | 2 | [InputForm](../leboncoin-spark-android/spark-inputform.md), [NudgerForm](../leboncoin-spark-android/spark-nudgerform.md) |
 | 0.59 | 1 | [Watermark](../tusen-ai-naive-ui/naive-ui-watermark.md) |
 | 0.59 | 1 | [Progress](../tusen-ai-naive-ui/naive-ui-progress.md) |
 | 0.59 | 1 | [ButtonToggle](../leboncoin-spark-android/spark-catalog-buttontoggle.md) |
-| 0.60 | 1 | [FormItem](../tusen-ai-naive-ui/naive-ui-formitem.md) |
+| 0.60 | 1 | [ColorInput](../ant-design-ant-design/antd-colorinput.md) |
 
 > [!NOTE]
 >
@@ -227,7 +221,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/slider/slider.ts`
-- Read on 2026-12-02
-- Fingerprint `451758a99080`
+- Read on 2026-12-04
+- Fingerprint `89c0cc51a952`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

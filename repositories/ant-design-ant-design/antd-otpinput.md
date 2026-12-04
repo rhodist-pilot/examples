@@ -40,12 +40,12 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/select/select-item.component.ts:NzSelectItem
   - ant-design/ant-design#components/statistic/Timer.tsx:StatisticTimer
   - ant-design/ant-design#components/table/hooks/useFilter/FilterWrapper.tsx:FilterDropdownMenuWrapper
-  - mui/base-ui#utils/InternalBackdrop.mjs:InternalBackdrop
   - NG-ZORRO/ng-zorro-antd#components/cascader/cascader-option.component.ts:NzCascaderOption
+  - mui/base-ui#utils/InternalBackdrop.mjs:InternalBackdrop
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ab4d72fcb39f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2e52e0ba696d
 ---
 
 # OTPInput
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,13 +139,13 @@ quadrantChart
     y-axis Low quality --> High quality
     OTPInput: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSelectItem: [0.82, 0.50]
-    StatisticTimer: [0.50, 0.79]
+    StatisticTimer: [0.49, 0.79]
     FilterDropdownMenuWrapper: [0.36, 0.44]
+    NzCascaderOption: [0.31, 0.60]
     InternalBackdrop: [0.31, 0.47]
-    NzCascaderOption: [0.28, 0.60]
-    Alert: [0.14, 0.90]
-    NzSubMenuTitle: [0.09, 0.58]
-    Countdown: [0.08, 0.56]
+    Alert: [0.13, 0.90]
+    NzSubMenuTitle: [0.10, 0.58]
+    HookModal: [0.08, 0.40]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -160,25 +159,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [NzSelectItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectitem.md) |
 | 0.40 | 1 | [StatisticTimer](antd-statistictimer.md) |
 | 0.40 | 1 | [FilterDropdownMenuWrapper](antd-filterdropdownmenuwrapper.md) |
-| 0.41 | 1 | [InternalBackdrop](../mui-base-ui/base-ui-react-internalbackdrop.md) |
 | 0.41 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
+| 0.41 | 1 | [InternalBackdrop](../mui-base-ui/base-ui-react-internalbackdrop.md) |
 | 0.41 | 1 | [Alert](../acme-design-system/fixture-feature-vue-jsx-alert.md) |
 | 0.41 | 1 | [NzSubMenuTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenutitle.md) |
-| 0.41 | 1 | [Countdown](antd-countdown.md) |
 | 0.41 | 1 | [HookModal](antd-hookmodal.md) |
+| 0.41 | 1 | [Countdown](antd-countdown.md) |
 | 0.41 | 1 | [InternalMenu](antd-internalmenu.md) |
 | 0.42 | 1 | [Banner](../acme-design-system/fixture-feature-rhodist-ignore-banner.md) |
 | 0.42 | 1 | [MenuOptionContent](../tusen-ai-naive-ui/naive-ui-menuoptioncontent.md) |
 | 0.42 | 1 | [NzAnchorLink](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzanchorlink.md) |
 | 0.42 | 1 | [Chip](../acme-design-system/fixture-feature-vue-indirection-chip.md) |
 | 0.42 | 1 | [NzCountdown](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcountdown.md) |
-| 0.42 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
 | 0.42 | 1 | [NzColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcolorblock.md) |
 | 0.42 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
+| 0.42 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
 | 0.42 | 1 | [TabGroup](../tailwindlabs-headlessui/headlessui-react-tabgroup.md) |
+| 0.42 | 1 | [RovingFocusGroupItem](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroupitem.md) |
 | 0.42 | 1 | [FocusSentinel](../tailwindlabs-headlessui/headlessui-react-focussentinel.md) |
 | 0.42 | 2 | [NzTabAddButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabclosebutton.md) |
-| 0.42 | 1 | [RovingFocusGroupItem](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroupitem.md) |
 | 0.43 | 1 | [NzTextareaCount](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztextareacount.md) |
 | 0.43 | 1 | [GithubButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-githubbutton.md) |
 | 0.43 | 1 | [Element](../tusen-ai-naive-ui/naive-ui-element.md) |
@@ -189,12 +188,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [NzTreeNodeCheckbox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodecheckbox.md) |
 | 0.44 | 1 | [Typography.Text](antd-typography-text.md) |
 | 0.44 | 1 | [Skeleton.Circle](../leboncoin-spark-web/spark-ui-components-skeleton-circle.md) |
-| 0.44 | 1 | [Skeleton.Rectangle](../leboncoin-spark-web/spark-ui-components-skeleton-rectangle.md) |
-| 0.44 | 1 | [InputOTP.Slot](../leboncoin-spark-web/spark-ui-components-inputotp-slot.md) |
 | 0.44 | 1 | [TransferHeader](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
-| 0.44 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
+| 0.44 | 1 | [Skeleton.Rectangle](../leboncoin-spark-web/spark-ui-components-skeleton-rectangle.md) |
 | 0.44 | 1 | [MenuItemIndicator](../radix-ui-primitives/radix-ui-react-menu-menuitemindicator.md) |
+| 0.44 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
 | 0.44 | 1 | [Picker](../ng-zorro-ng-zorro-antd/ng-zorro-antd-picker.md) |
+| 0.44 | 1 | [InputOTP.Slot](../leboncoin-spark-web/spark-ui-components-inputotp-slot.md) |
 | 0.44 | 1 | [SortButton](../tusen-ai-naive-ui/naive-ui-sortbutton.md) |
 
 > [!NOTE]
@@ -204,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/input/OTP/OTPInput.tsx`
-- Read on 2026-12-02
-- Fingerprint `ab4d72fcb39f`
+- Read on 2026-12-04
+- Fingerprint `2e52e0ba696d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

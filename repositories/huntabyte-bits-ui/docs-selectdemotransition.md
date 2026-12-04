@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-singleton-force-mount.svelte:TooltipDemoSingletonForceMount
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-tether-registry-test.svelte:TooltipTetherRegistryTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cfaeaac7e138
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f1adaf45fb36
 ---
 
 # SelectDemoTransition
@@ -127,8 +127,8 @@ Select.Root
 | Select.Content | `bits-ui` | _not audited_ |
 | Select.Portal | `bits-ui` | _not audited_ |
 | Select.Root | `bits-ui` | _not audited_ |
-| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 75.9 |
-| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `bits-ui` | 73.5 |
+| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 76.7 |
+| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `bits-ui` | 74.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -144,7 +144,7 @@ quadrantChart
     DateField +2 tied: [0.82, 0.52]
     TooltipTetherRegistryTest: [0.63, 0.87]
     SelectDemo +3 tied: [0.51, 0.50]
-    CalendarDemo +6 tied: [0.51, 0.50]
+    CalendarDemo +6 tied: [0.50, 0.50]
     Projects: [0.45, 0.52]
     AccordionSingleForceMountTest: [0.12, 0.90]
     ComboboxDemoTransition: [0.08, 0.50]
@@ -190,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/select-demo-transition.svelte`
-- Read on 2026-12-02
-- Fingerprint `cfaeaac7e138`
+- Read on 2026-12-04
+- Fingerprint `f1adaf45fb36`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

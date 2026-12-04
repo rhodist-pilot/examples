@@ -42,9 +42,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/tabs/tabs.ts:TabPanel
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/dialog/dialog.ts:DialogPanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 19b4304fd650
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f3059679da95
 ---
 
 # PopoverPanel
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 59%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 25%, below threshold |
@@ -115,7 +115,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -177,10 +176,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [DialogOverlay](headlessui-vue-dialogoverlay.md) |
 | 0.23 | 1 | [Hidden](headlessui-vue-hidden.md) |
 | 0.23 | 1 | [CollapseTransition](../tusen-ai-naive-ui/naive-ui-collapsetransition.md) |
-| 0.24 | 1 | [DisclosureButton](headlessui-vue-disclosurebutton.md) |
 | 0.24 | 2 | [ComboboxLabel](headlessui-vue-comboboxlabel.md), [ListboxLabel](headlessui-vue-listboxlabel.md) |
+| 0.24 | 1 | [DisclosureButton](headlessui-vue-disclosurebutton.md) |
 | 0.24 | 2 | [RadioLabel](../leboncoin-spark-web/spark-ui-components-radiolabel.md), [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) |
-| 0.25 | 1 | [Skeleton](../tusen-ai-naive-ui/naive-ui-skeleton.md) |
+| 0.24 | 1 | [Skeleton](../tusen-ai-naive-ui/naive-ui-skeleton.md) |
 | 0.25 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.25 | 1 | [DisclosurePanel](headlessui-vue-disclosurepanel.md) |
 | 0.25 | 1 | [Popover](../tusen-ai-naive-ui/naive-ui-popover.md) |
@@ -188,19 +187,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [Dropdown](../tusen-ai-naive-ui/naive-ui-dropdown.md) |
 | 0.26 | 1 | [Label](headlessui-vue-label.md) |
 | 0.26 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
-| 0.26 | 1 | [NIcon](../tusen-ai-naive-ui/naive-ui-nicon.md) |
 | 0.26 | 2 | [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md), [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) |
+| 0.26 | 1 | [NIcon](../tusen-ai-naive-ui/naive-ui-nicon.md) |
 | 0.26 | 1 | [NzTableTitleFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabletitlefooter.md) |
 | 0.26 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.26 | 1 | [Popselect](../tusen-ai-naive-ui/naive-ui-popselect.md) |
 | 0.26 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.26 | 1 | [LinkBox.Link](../leboncoin-spark-web/spark-ui-components-linkbox-link.md) |
 | 0.26 | 1 | [Ellipsis](../tusen-ai-naive-ui/naive-ui-ellipsis.md) |
-| 0.27 | 1 | [NzOptionItemGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptionitemgroup.md) |
-| 0.27 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
-| 0.27 | 1 | [ForcePortalRoot](headlessui-vue-forceportalroot.md) |
-| 0.27 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
+| 0.26 | 1 | [NzOptionItemGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptionitemgroup.md) |
 | 0.27 | 1 | [SwitcherIconCom](../ant-design-ant-design/antd-switchericoncom.md) |
+| 0.27 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
+| 0.27 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
+| 0.27 | 1 | [ForcePortalRoot](headlessui-vue-forceportalroot.md) |
 | 0.27 | 1 | [MultipleContent](../react-component-select/rc-component-select-multiplecontent.md) |
 
 > [!NOTE]
@@ -210,7 +209,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/popover/popover.ts`
-- Read on 2026-12-02
-- Fingerprint `19b4304fd650`
+- Read on 2026-12-04
+- Fingerprint `f3059679da95`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

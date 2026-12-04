@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/anchor/anchor-link.component.ts:NzAnchorLink
   - NG-ZORRO/ng-zorro-antd#components/float-button/float-button-group.component.ts:NzFloatButtonGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 35585aa0ac00
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ad679f33df16
 ---
 
 # NzSubMenuTitle
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -99,12 +99,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -141,11 +135,11 @@ quadrantChart
     NzSubMenuTitle: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSelectItem: [0.82, 0.28]
     NzCascaderOption: [0.69, 0.53]
-    NzSelectClear: [0.20, 0.26]
-    NzAnchorLink: [0.19, 0.69]
-    NzFloatButtonGroup: [0.12, 0.61]
-    NzFormLabel: [0.12, 0.18]
-    NzMenuItem: [0.10, 0.10]
+    NzSelectClear: [0.21, 0.26]
+    NzAnchorLink: [0.20, 0.69]
+    NzFloatButtonGroup: [0.13, 0.61]
+    NzFormLabel: [0.13, 0.18]
+    NzMenuItem: [0.11, 0.10]
     NzFloatButtonTop: [0.08, 0.22]
 ```
 
@@ -169,7 +163,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.37 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.37 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
-| 0.38 | 1 | [Input.Password](../ant-design-ant-design/antd-input-password.md) |
+| 0.37 | 1 | [Input.Password](../ant-design-ant-design/antd-input-password.md) |
 | 0.38 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
 | 0.38 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.38 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
@@ -185,23 +179,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.39 | 1 | [NzTreeNodeOption](ng-zorro-antd-nztreenodeoption.md) |
 | 0.39 | 1 | [Picker](ng-zorro-antd-picker.md) |
-| 0.39 | 1 | [BackTop](../ant-design-ant-design/antd-components-float-button-backtop-backtop.md) |
 | 0.39 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
+| 0.39 | 1 | [BackTop](../ant-design-ant-design/antd-components-float-button-backtop-backtop.md) |
 | 0.39 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.39 | 1 | [NzTreeNodeCheckbox](ng-zorro-antd-nztreenodecheckbox.md) |
-| 0.40 | 1 | [NzTdAddOn](ng-zorro-antd-nztdaddon.md) |
-| 0.40 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
+| 0.39 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
+| 0.39 | 1 | [NzTdAddOn](ng-zorro-antd-nztdaddon.md) |
 | 0.40 | 1 | [NzFilterTrigger](ng-zorro-antd-nzfiltertrigger.md) |
 | 0.40 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
-| 0.40 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.40 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
-| 0.40 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
+| 0.40 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.40 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
+| 0.40 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 
 ## Where these numbers came from
 
 - Source: `components/menu/submenu-title.component.ts`
-- Read on 2026-12-02
-- Fingerprint `35585aa0ac00`
+- Read on 2026-12-04
+- Fingerprint `ad679f33df16`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

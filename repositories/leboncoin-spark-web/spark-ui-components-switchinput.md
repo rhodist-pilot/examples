@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 82.07
+score: 82.7
 dimensions:
   accessibility: 1
   api-design: 0.6698
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.8125
   i18n: 0.6667
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - edge-case-coverage
@@ -31,7 +31,6 @@ failing:
   - input-defaults
   - input-naming
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -42,14 +41,14 @@ similar:
   - leboncoin/spark-web#e2e/components/form/fields/DropdownField.tsx:DropdownField
   - leboncoin/spark-web#e2e/components/form/fields/InputField.tsx:InputField
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f29099ae3c0f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0de41980bae0
 ---
 
 # SwitchInput
 
-[← all components](../../README.md) · 82.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 82.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: f29099ae3c0f
 radar-beta
   title SwitchInput
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SwitchInput"]{1.000, 1.000, 0.670, 0.813, 0.800, 0.167, 0.917, 0.792, 0.667, 0.455, 1.000, 1.000, 1.000}
+  curve c["SwitchInput"]{1.000, 1.000, 0.670, 0.813, 0.800, 0.167, 0.917, 0.882, 0.667, 0.455, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 45%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -91,18 +90,19 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Input defaults | API Design | 13% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Input naming | API Design | 33% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: checkedIcon (slot), uncheckedIcon (slot). |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Missing optional inputs | Resilience & Error Handling | 45% | Every optional input can be left out without breaking the component. | Add defensive access for the 6 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 5 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -122,7 +122,7 @@ BaseSwitch.Root         aria-required="(dynamic)"  ·  aria-invalid="(dynamic)" 
 | :--- | :--- | ---: |
 | BaseSwitch.Root | `@base-ui/react/switch` | _not audited_ |
 | BaseSwitch.Thumb | `@base-ui/react/switch` | _not audited_ |
-| [Slot](spark-ui-components-slot.md) | `../slot` | 75.3 |
+| [Slot](spark-ui-components-slot.md) | `../slot` | 76.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -136,11 +136,11 @@ quadrantChart
     SwitchInput: [0.93, 0.50] radius: 8, color: #1a7f37
     CheckboxInput: [0.82, 0.42]
     MenuCheckboxItem: [0.23, 0.28]
-    FormItemLabel: [0.20, 0.39]
+    FormItemLabel: [0.20, 0.38]
     DropdownField: [0.18, 0.10]
     InputField: [0.14, 0.10]
-    OverrideProvider: [0.10, 0.38]
-    Card: [0.08, 0.62]
+    OverrideProvider: [0.09, 0.37]
+    Card: [0.09, 0.62]
     Drawer · spark-ui/components: [0.08, 0.45]
 ```
 
@@ -161,31 +161,31 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [Card](../leboncoin-spark-android/spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-card.md) |
 | 0.44 | 1 | [Drawer · @spark-ui/components](spark-ui-components-drawer.md) |
 | 0.44 | 1 | [ScrollNumber](../ant-design-ant-design/antd-scrollnumber.md) |
-| 0.45 | 1 | [IconToggleButton](../leboncoin-spark-android/spark-icontogglebutton.md) |
+| 0.44 | 1 | [IconToggleButton](../leboncoin-spark-android/spark-icontogglebutton.md) |
 | 0.45 | 1 | [Dialog](spark-ui-components-dialog.md) |
-| 0.45 | 1 | [LinkBox.Raised](spark-ui-components-linkbox-raised.md) |
 | 0.45 | 1 | [Menu.Item](../ant-design-ant-design/antd-menu-item.md) |
-| 0.45 | 1 | [NzSubmenuInlineChild](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenuinlinechild.md) |
+| 0.45 | 1 | [LinkBox.Raised](spark-ui-components-linkbox-raised.md) |
 | 0.45 | 1 | [FormItemInput](../ant-design-ant-design/antd-formiteminput.md) |
-| 0.45 | 1 | [Menu.Submenu](spark-ui-components-menu-submenu.md) |
+| 0.45 | 1 | [NzSubmenuInlineChild](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenuinlinechild.md) |
 | 0.45 | 1 | [Cell](../ant-design-ant-design/antd-cell.md) |
-| 0.45 | 2 | [RadioLabel](spark-ui-components-radiolabel.md), [SwitchLabel](spark-ui-components-switchlabel.md) |
+| 0.45 | 1 | [Menu.Submenu](spark-ui-components-menu-submenu.md) |
 | 0.45 | 1 | [Drawer · antd](../ant-design-ant-design/antd-drawer.md) |
+| 0.45 | 2 | [RadioLabel](spark-ui-components-radiolabel.md), [SwitchLabel](spark-ui-components-switchlabel.md) |
 | 0.45 | 1 | [PurePanel](../ant-design-ant-design/antd-components-popover-purepanel-purepanel.md) |
-| 0.45 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.45 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
+| 0.45 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
+| 0.45 | 1 | [Menu.SubMenu](../ant-design-ant-design/antd-menu-submenu.md) |
 | 0.46 | 1 | [Text](../tusen-ai-naive-ui/naive-ui-text.md) |
-| 0.46 | 1 | [Menu.SubMenu](../ant-design-ant-design/antd-menu-submenu.md) |
-| 0.46 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.46 | 1 | [ToastProvider](spark-ui-components-toastprovider.md) |
+| 0.46 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
+| 0.46 | 1 | [NzTreeNodeBuiltinCheckbox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodebuiltincheckbox.md) |
 | 0.46 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
 | 0.46 | 1 | [Tabs.Trigger](spark-ui-components-tabs-trigger.md) |
-| 0.46 | 1 | [NzTreeNodeBuiltinCheckbox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodebuiltincheckbox.md) |
 | 0.46 | 1 | [Tabs](../ant-design-ant-design/antd-tabs.md) |
 | 0.46 | 1 | [SelectProvider](spark-ui-components-selectprovider.md) |
 | 0.46 | 1 | [Button.Group](../ant-design-ant-design/antd-button-group.md) |
-| 0.46 | 1 | [Avatar.Action](spark-ui-components-avatar-action.md) |
 | 0.46 | 2 | [FilledIconToggleButton](../leboncoin-spark-android/spark-filledicontogglebutton.md), [FilledTonalIconToggleButton](../leboncoin-spark-android/spark-filledtonalicontogglebutton.md) |
+| 0.46 | 1 | [Avatar.Action](spark-ui-components-avatar-action.md) |
 | 0.46 | 1 | [CollapsePanel](../ant-design-ant-design/antd-collapsepanel.md) |
 | 0.46 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.46 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
@@ -197,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/switch/SwitchInput.tsx`
-- Read on 2026-12-02
-- Fingerprint `f29099ae3c0f`
+- Read on 2026-12-04
+- Fingerprint `0de41980bae0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

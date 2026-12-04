@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/collapse/Collapse.tsx:Collapse
   - ant-design/ant-design#components/input-number/index.tsx:InputNumber
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e84c16f73d26
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c122db128eee
 ---
 
 # Popconfirm
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 68% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 27%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -108,7 +108,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,13 +133,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Popconfirm: [0.93, 0.50] radius: 8, color: #1a7f37
     Popover: [0.82, 0.48]
-    TreeSelect: [0.60, 0.43]
-    Layout.Sider: [0.55, 0.64]
-    Collapse: [0.50, 0.60]
-    InputNumber: [0.35, 0.50]
-    Breadcrumb.Item: [0.32, 0.51]
-    CollapsePanel: [0.08, 0.58]
+    TreeSelect: [0.56, 0.43]
+    Layout.Sider: [0.53, 0.64]
+    Collapse: [0.47, 0.60]
+    InputNumber: [0.34, 0.50]
+    Breadcrumb.Item: [0.31, 0.51]
     DrawerPanel: [0.08, 0.10]
+    CollapsePanel: [0.08, 0.58]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -157,9 +156,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [Collapse](antd-collapse.md) |
 | 0.40 | 1 | [InputNumber](antd-inputnumber.md) |
 | 0.40 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
-| 0.41 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.41 | 1 | [DrawerPanel](antd-drawerpanel.md) |
-| 0.42 | 1 | [OverrideProvider](antd-overrideprovider.md) |
+| 0.41 | 1 | [CollapsePanel](antd-collapsepanel.md) |
+| 0.41 | 1 | [OverrideProvider](antd-overrideprovider.md) |
 | 0.42 | 1 | [Dropdown.Button](antd-dropdown-button.md) |
 | 0.42 | 1 | [FloatButtonGroup](antd-floatbuttongroup.md) |
 | 0.42 | 1 | [Watermark](antd-watermark.md) |
@@ -169,24 +168,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [Alert](antd-alert.md) |
 | 0.43 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
 | 0.43 | 1 | [Affix](antd-affix.md) |
-| 0.43 | 1 | [Tag](antd-tag.md) |
-| 0.43 | 1 | [Result](antd-result.md) |
 | 0.43 | 1 | [ConfirmCancelBtn](antd-confirmcancelbtn.md) |
+| 0.43 | 1 | [Result](antd-result.md) |
+| 0.43 | 1 | [Tag](antd-tag.md) |
 | 0.44 | 1 | [PaginationProvider](../leboncoin-spark-web/spark-ui-components-paginationprovider.md) |
-| 0.44 | 1 | [Cascader](antd-cascader.md) |
 | 0.44 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
-| 0.44 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.44 | 1 | [ConfirmOkBtn](antd-confirmokbtn.md) |
+| 0.44 | 1 | [Cascader](antd-cascader.md) |
+| 0.44 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.44 | 1 | [InternalBreadcrumbItem](antd-internalbreadcrumbitem.md) |
-| 0.44 | 1 | [Badge](antd-badge.md) |
 | 0.44 | 1 | [Button.Group](antd-button-group.md) |
 | 0.44 | 1 | [HookModal](antd-hookmodal.md) |
 | 0.44 | 1 | [PurePanel](antd-components-notification-purepanel-purepanel.md) |
+| 0.44 | 1 | [Badge](antd-badge.md) |
 | 0.44 | 1 | [Empty](antd-components-empty-index-empty.md) |
 | 0.44 | 1 | [NzFloatButtonGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfloatbuttongroup.md) |
-| 0.44 | 1 | [List](antd-list.md) |
-| 0.45 | 1 | [Carousel](antd-carousel.md) |
+| 0.45 | 1 | [List](antd-list.md) |
 | 0.45 | 1 | [Card.Meta](antd-card-meta.md) |
+| 0.45 | 1 | [Carousel](antd-carousel.md) |
 | 0.45 | 1 | [NoFormStyle](antd-noformstyle.md) |
 | 0.45 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
 | 0.45 | 1 | [Dropdown](antd-dropdown.md) |
@@ -195,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/popconfirm/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `e84c16f73d26`
+- Read on 2026-12-04
+- Fingerprint `c122db128eee`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

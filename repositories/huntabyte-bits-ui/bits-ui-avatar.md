@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/toolbar/components/toolbar-group.svelte:ToolbarGroup
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menubar/components/menubar.svelte:Menubar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 569a19d48fd5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a783910ded86
 ---
 
 # Avatar
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 43%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 55% | The component delivers 83.2 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -139,13 +133,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Avatar: [0.93, 0.50] radius: 8, color: #1a7f37
     NavigationMenuSub: [0.82, 0.71]
-    MenuCheckboxGroup +1 tied: [0.81, 0.60]
-    ToolbarGroup: [0.81, 0.42]
+    MenuCheckboxGroup +2 tied: [0.81, 0.54]
     Menubar: [0.74, 0.60]
-    Collapsible: [0.59, 0.79]
-    CheckboxGroup: [0.43, 0.31]
-    Accordion: [0.32, 0.60]
-    Tabs: [0.08, 0.90]
+    Collapsible: [0.60, 0.79]
+    CheckboxGroup: [0.44, 0.31]
+    Accordion: [0.33, 0.60]
+    Tabs: [0.09, 0.90]
+    ToggleGroup: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -157,8 +151,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.02 | 1 | [NavigationMenuSub](bits-ui-navigationmenusub.md) |
-| 0.02 | 2 | [MenuCheckboxGroup](bits-ui-menucheckboxgroup.md), [MenuRadioGroup](bits-ui-menuradiogroup.md) |
-| 0.02 | 1 | [ToolbarGroup](bits-ui-toolbargroup.md) |
+| 0.02 | 3 | [MenuCheckboxGroup](bits-ui-menucheckboxgroup.md), [MenuRadioGroup](bits-ui-menuradiogroup.md), [ToolbarGroup](bits-ui-toolbargroup.md) |
 | 0.02 | 1 | [Menubar](bits-ui-menubar.md) |
 | 0.04 | 1 | [Collapsible](bits-ui-collapsible.md) |
 | 0.05 | 1 | [CheckboxGroup](bits-ui-checkboxgroup.md) |
@@ -170,8 +163,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.12 | 1 | [ScrollArea](bits-ui-scrollarea.md) |
 | 0.12 | 3 | [MenuItem](bits-ui-menuitem.md), [Meter](bits-ui-meter.md), [Progress](bits-ui-progress.md) |
 | 0.12 | 5 | [AccordionContent](bits-ui-accordioncontent.md), [CollapsibleContent](bits-ui-collapsiblecontent.md), [CommandGroup](bits-ui-commandgroup.md), [Separator](bits-ui-separator.md), [Toolbar](bits-ui-toolbar.md) |
-| 0.12 | 4 | [AccordionItem](bits-ui-accordionitem.md), [MenuRadioItem](bits-ui-menuradioitem.md), [RatingGroupItem](bits-ui-ratinggroupitem.md), [TabsContent](bits-ui-tabscontent.md) |
 | 0.12 | 1 | [RadioGroup](bits-ui-radiogroup.md) |
+| 0.12 | 4 | [AccordionItem](bits-ui-accordionitem.md), [MenuRadioItem](bits-ui-menuradioitem.md), [RatingGroupItem](bits-ui-ratinggroupitem.md), [TabsContent](bits-ui-tabscontent.md) |
 | 0.12 | 2 | [DateRangeFieldInput](bits-ui-daterangefieldinput.md), [TimeRangeFieldInput](bits-ui-timerangefieldinput.md) |
 | 0.13 | 3 | [AccordionHeader](bits-ui-accordionheader.md), [CommandLoading](bits-ui-commandloading.md), [DialogTitle](bits-ui-dialogtitle.md) |
 | 0.13 | 4 | [CommandEmpty](bits-ui-commandempty.md), [CommandSeparator](bits-ui-commandseparator.md), [DialogOverlay](bits-ui-dialogoverlay.md), [PopoverOverlay](bits-ui-popoveroverlay.md) |
@@ -186,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/avatar/components/avatar.svelte`
-- Read on 2026-12-02
-- Fingerprint `569a19d48fd5`
+- Read on 2026-12-04
+- Fingerprint `a783910ded86`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -42,9 +42,9 @@ similar:
   - ant-design/ant-design#components/popconfirm/PurePanel.tsx:PurePanel
   - leboncoin/spark-web#packages/components/src/table/TableHeader.tsx:Table.Header
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 80ac77126448
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0efc10250e95
 ---
 
 # Listy
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 17%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,12 +130,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Listy: [0.93, 0.50] radius: 8, color: #1a7f37
-    PurePanel · antd: [0.82, 0.67]
-    Segmented: [0.79, 0.82]
-    Menu.Divider: [0.45, 0.75]
-    PurePanel · antd: [0.37, 0.37]
-    Table.Header: [0.35, 0.90]
-    Input.TextArea: [0.31, 0.87]
+    PurePanel · antd: [0.82, 0.65]
+    Segmented: [0.82, 0.78]
+    Menu.Divider: [0.44, 0.72]
+    PurePanel · antd: [0.37, 0.38]
+    Table.Header: [0.34, 0.90]
+    Input.TextArea: [0.32, 0.83]
     AlertDialogAction +33 tied: [0.08, 0.52]
 ```
 
@@ -161,7 +160,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `components/listy/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `80ac77126448`
+- Read on 2026-12-04
+- Fingerprint `0efc10250e95`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

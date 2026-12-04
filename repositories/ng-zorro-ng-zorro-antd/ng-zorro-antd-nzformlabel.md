@@ -46,9 +46,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/anchor/anchor-link.component.ts:NzAnchorLink
   - NG-ZORRO/ng-zorro-antd#components/statistic/statistic-content-value.component.ts:NzStatisticContentValue
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 91e65dd5c886
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0313bad26792
 ---
 
 # NzFormLabel
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 7%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 148718 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 23238 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 4 deep: 0 interactive, 3 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -155,12 +149,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzFormLabel: [0.93, 0.50] radius: 8, color: #1a7f37
     NzFormControl: [0.82, 0.60]
-    NzCheckboxGroup: [0.76, 0.87]
-    NzRibbon: [0.42, 0.81]
-    NzAnchorLink: [0.39, 0.80]
-    NzStatisticContentValue: [0.37, 0.61]
+    NzCheckboxGroup: [0.78, 0.87]
+    NzRibbon: [0.43, 0.81]
+    NzAnchorLink: [0.40, 0.80]
+    NzStatisticContentValue: [0.36, 0.61]
     NzTreeNodeBuiltinCheckbox: [0.16, 0.55]
-    NzListItemExtra: [0.09, 0.66]
+    NzListItemExtra: [0.10, 0.66]
     Row: [0.08, 0.90]
 ```
 
@@ -182,24 +176,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.25 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.26 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
-| 0.26 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.26 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
-| 0.27 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
+| 0.26 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
+| 0.26 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
 | 0.27 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
 | 0.27 | 1 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) |
 | 0.27 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
 | 0.27 | 1 | [FooterItem](ng-zorro-antd-footeritem.md) |
 | 0.27 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.27 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
-| 0.27 | 1 | [FormItemLabel](../ant-design-ant-design/antd-formitemlabel.md) |
 | 0.27 | 1 | [NzSplitterPanel](ng-zorro-antd-nzsplitterpanel.md) |
 | 0.27 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.27 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
-| 0.28 | 2 | [NzTabAddButton](ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](ng-zorro-antd-nztabclosebutton.md) |
+| 0.27 | 1 | [FormItemLabel](../ant-design-ant-design/antd-formitemlabel.md) |
+| 0.27 | 2 | [NzTabAddButton](ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](ng-zorro-antd-nztabclosebutton.md) |
 | 0.28 | 1 | [NzTreeNodeOption](ng-zorro-antd-nztreenodeoption.md) |
 | 0.28 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.28 | 11 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 5 more |
-| 0.28 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
+| 0.28 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
 
 > [!NOTE]
 >
@@ -208,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/form/form-label.component.ts`
-- Read on 2026-12-02
-- Fingerprint `91e65dd5c886`
+- Read on 2026-12-04
+- Fingerprint `0313bad26792`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

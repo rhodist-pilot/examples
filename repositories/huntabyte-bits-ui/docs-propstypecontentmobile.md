@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-tether.svelte:TooltipDemoTether
   - huntabyte/bits-ui#docs/src/lib/components/demos/toolbar-demo.svelte:ToolbarDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 64eae9fc8e74
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6b3901a256c7
 ---
 
 # PropsTypeContentMobile
@@ -144,7 +144,7 @@ Popover.Root
 | Code | `#lib/components/markdown/code.svelte` | _not audited_ |
 | [Info](../haruaki07-phosphor-svelte/i/phosphor-svelte-info.md) | `phosphor-svelte/lib/Info` | 57.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 76.6 |
 | PopoverContent | `#lib/components/ui/popover/popover-content.svelte` | _not audited_ |
 | [PropsBindableBadge](docs-propsbindablebadge.md) | `./props-bindable-badge.svelte` | 51.9 |
 | [PropsRequiredBadge](docs-propsrequiredbadge.md) | `./props-required-badge.svelte` | 51.9 |
@@ -170,12 +170,12 @@ quadrantChart
     y-axis Low quality --> High quality
     PropsTypeContentMobile: [0.93, 0.50] radius: 8, color: #1a7f37
     DataAttrsValueContentMobile: [0.82, 0.60]
-    DialogTooltipTest: [0.59, 0.90]
+    DialogTooltipTest: [0.58, 0.90]
     DialogDemoNested: [0.57, 0.54]
     TooltipDemoTether: [0.53, 0.56]
     ToolbarDemo: [0.37, 0.54]
     CssVarsDetailsMobile: [0.30, 0.73]
-    Toc: [0.12, 0.63]
+    Toc: [0.13, 0.63]
     PopoverDemoHover: [0.08, 0.67]
 ```
 
@@ -228,7 +228,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/api-ref/props/props-type-content-mobile.svelte`
-- Read on 2026-12-02
-- Fingerprint `64eae9fc8e74`
+- Read on 2026-12-04
+- Fingerprint `6b3901a256c7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

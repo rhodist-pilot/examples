@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-vertical.svelte:SliderDemoVertical
   - huntabyte/bits-ui#docs/src/lib/components/icons/switch-off.svelte:SwitchOff
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: efb71a34a80e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1dcdacbcea0a
 ---
 
 # MeterDemo
@@ -133,12 +133,12 @@ quadrantChart
     y-axis Low quality --> High quality
     MeterDemo: [0.93, 0.50] radius: 8, color: #1a7f37
     ProgressDemo: [0.82, 0.48]
-    InputOTPSlot: [0.76, 0.83]
-    SliderDemo +1 tied: [0.67, 0.56]
-    SwitchOff +1 tied: [0.63, 0.57]
-    CustomPortalContainer: [0.43, 0.38]
-    CalendarDemoPresets: [0.11, 0.41]
-    DataAttrsValueContent +1 tied: [0.08, 0.65]
+    InputOTPSlot: [0.76, 0.85]
+    SliderDemo +1 tied: [0.67, 0.57]
+    SwitchOff +1 tied: [0.63, 0.58]
+    CustomPortalContainer: [0.43, 0.37]
+    CalendarDemoPresets: [0.11, 0.39]
+    DataAttrsValueContent +1 tied: [0.09, 0.67]
     FilterExample: [0.08, 0.10]
 ```
 
@@ -164,8 +164,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [MultiRowExample](../leboncoin-spark-android/spark-catalog-multirowexample.md) |
 | 0.14 | 1 | [ToggleDemo](docs-toggledemo.md) |
 | 0.14 | 1 | [EnergyRatingExample](../leboncoin-spark-android/spark-catalog-energyratingexample.md) |
-| 0.14 | 1 | [RatingSimpleSample](../leboncoin-spark-android/spark-catalog-ratingsimplesample.md) |
 | 0.14 | 1 | [SwitchDemo](docs-switchdemo.md) |
+| 0.14 | 1 | [RatingSimpleSample](../leboncoin-spark-android/spark-catalog-ratingsimplesample.md) |
 | 0.14 | 2 | [CustomColorsExample](../leboncoin-spark-android/spark-catalog-customcolorsexample.md), [ThreeSegmentTypesExample](../leboncoin-spark-android/spark-catalog-threesegmenttypesexample.md) |
 | 0.14 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.14 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
@@ -180,10 +180,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.16 | 1 | [ContentTypesExample](../leboncoin-spark-android/spark-catalog-contenttypesexample.md) |
 | 0.16 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
-| 0.16 | 1 | [FiveSegmentTypesExample](../leboncoin-spark-android/spark-catalog-fivesegmenttypesexample.md) |
 | 0.16 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
-| 0.16 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
+| 0.16 | 1 | [FiveSegmentTypesExample](../leboncoin-spark-android/spark-catalog-fivesegmenttypesexample.md) |
 | 0.16 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
+| 0.16 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 
 > [!NOTE]
 >
@@ -192,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/meter-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `efb71a34a80e`
+- Read on 2026-12-04
+- Fingerprint `1dcdacbcea0a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

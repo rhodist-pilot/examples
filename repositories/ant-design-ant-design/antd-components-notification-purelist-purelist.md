@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/ComponentsScreen.kt:ComponentsListScreen
   - ant-design/ant-design#components/modal/ConfirmDialog.tsx:ConfirmDialogWrapper
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a2a684e19058
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1223e17fe9bf
 ---
 
 # PureList
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 17%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -112,7 +112,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,14 +137,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PureList · antd: [0.93, 0.50] radius: 8, color: #1a7f37
-    PureList · antd: [0.82, 0.36]
-    PurePanel · antd: [0.42, 0.43]
-    PurePanel · antd: [0.20, 0.58]
+    PureList · antd: [0.82, 0.38]
+    PurePanel · antd: [0.41, 0.43]
+    PurePanel · antd: [0.20, 0.57]
     ComponentsListScreen: [0.19, 0.10]
-    ConfirmDialogWrapper: [0.15, 0.72]
-    ConfiguratorComponentsScreen: [0.15, 0.16]
+    ConfirmDialogWrapper: [0.15, 0.69]
+    ConfiguratorComponentsScreen: [0.14, 0.15]
     NzResizeHandles: [0.13, 0.50]
-    Image.PreviewGroup: [0.08, 0.42]
+    Image.PreviewGroup: [0.08, 0.43]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -161,13 +160,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [PurePanel · antd](antd-components-modal-purepanel-purepanel.md) |
 | 0.20 | 1 | [ComponentsListScreen](../leboncoin-spark-android/spark-catalog-spark-catalog-configurator-componentsscreen-b250e923-componentslistscreen.md) |
 | 0.21 | 1 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) |
-| 0.21 | 1 | [ConfiguratorComponentsScreen](../leboncoin-spark-android/spark-catalog-configuratorcomponentsscreen.md) |
+| 0.22 | 1 | [ConfiguratorComponentsScreen](../leboncoin-spark-android/spark-catalog-configuratorcomponentsscreen.md) |
 | 0.22 | 1 | [NzResizeHandles](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzresizehandles.md) |
 | 0.23 | 1 | [Image.PreviewGroup](antd-image-previewgroup.md) |
 | 0.24 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
-| 0.25 | 1 | [ComponentsScreen](../leboncoin-spark-android/spark-catalog-componentsscreen.md) |
 | 0.25 | 1 | [LoadingButton](../ant-design-x/ant-design-x-loadingbutton.md) |
 | 0.25 | 5 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingicon.md) |
+| 0.25 | 1 | [ComponentsScreen](../leboncoin-spark-android/spark-catalog-componentsscreen.md) |
 | 0.25 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
 | 0.25 | 1 | [Rate](antd-rate.md) |
 | 0.25 | 1 | [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) |
@@ -178,14 +177,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) |
 | 0.25 | 2 | [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md), [ToolbarGroup](../mui-base-ui/base-ui-react-toolbargroup.md) |
 | 0.25 | 1 | [PurePanel · antd](antd-components-popconfirm-purepanel-purepanel.md) |
-| 0.26 | 2 | [NavigationMenuLink](../mui-base-ui/base-ui-react-navigationmenulink.md), [ToolbarInput](../mui-base-ui/base-ui-react-toolbarinput.md) |
+| 0.25 | 2 | [NavigationMenuLink](../mui-base-ui/base-ui-react-navigationmenulink.md), [ToolbarInput](../mui-base-ui/base-ui-react-toolbarinput.md) |
 | 0.26 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
 | 0.26 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
-| 0.26 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
 | 0.26 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
+| 0.26 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
+| 0.26 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.26 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
 | 0.26 | 1 | [TabsList](../mui-base-ui/base-ui-react-tabslist.md) |
-| 0.26 | 1 | [Menu.Divider](antd-menu-divider.md) |
 
 > [!NOTE]
 >
@@ -194,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/notification/PureList.tsx`
-- Read on 2026-12-02
-- Fingerprint `a2a684e19058`
+- Read on 2026-12-04
+- Fingerprint `1223e17fe9bf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

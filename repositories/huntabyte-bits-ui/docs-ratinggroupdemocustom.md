@@ -45,9 +45,9 @@ similar:
   - sveltejs/kit#tests/src/tests/date-range-picker/date-range-picker-spread-props-test.svelte:DateRangePickerSpreadPropsTest
   - sveltejs/kit#tests/src/tests/time-range-field/time-range-field-spread-props-test.svelte:TimeRangeFieldSpreadPropsTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3693a5328dd0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5c9ba2516749
 ---
 
 # RatingGroupDemoCustom
@@ -133,7 +133,7 @@ quadrantChart
     DatePickerSpreadPropsTest +1 tied: [0.82, 0.85]
     DateRangeFieldSpreadPropsTest +2 tied: [0.79, 0.82]
     AccordionMultiTest +1 tied: [0.18, 0.90]
-    CalendarDemo +6 tied: [0.17, 0.39]
+    CalendarDemo +6 tied: [0.16, 0.39]
     Projects: [0.14, 0.42]
     DateField +2 tied: [0.13, 0.41]
     ScrollAreaScrollbarAuto +2 tied: [0.09, 0.74]
@@ -175,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/rating-group-demo-custom.svelte`
-- Read on 2026-12-02
-- Fingerprint `3693a5328dd0`
+- Read on 2026-12-04
+- Fingerprint `5c9ba2516749`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

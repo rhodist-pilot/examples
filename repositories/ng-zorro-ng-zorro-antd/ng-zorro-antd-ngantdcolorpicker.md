@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-web#e2e/components/form/fields/DropdownMultipleField.tsx:DropdownMultipleField
   - ant-design/ant-design#components/color-picker/components/ColorPresets.tsx:ColorPresets
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 16e12f5ffe1e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 73fe7f70be33
 ---
 
 # NgAntdColorPicker
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 44%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -113,12 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 93351 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -165,7 +159,7 @@ quadrantChart
     NgAntdColorPreset: [0.31, 0.48]
     DropdownMultipleField: [0.16, 0.10]
     ColorPresets: [0.12, 0.21]
-    NzTableSelection: [0.10, 0.48]
+    NzTableSelection: [0.11, 0.48]
     NzTableInnerDefault: [0.10, 0.49]
     NzTableSorters: [0.08, 0.33]
 ```
@@ -183,49 +177,46 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [NgAntdColorPreset](ng-zorro-antd-ngantdcolorpreset.md) |
 | 0.40 | 1 | [DropdownMultipleField](../leboncoin-spark-web/spark-dropdownmultiplefield.md) |
 | 0.41 | 1 | [ColorPresets](../ant-design-ant-design/antd-colorpresets.md) |
-| 0.42 | 1 | [NzTableSelection](ng-zorro-antd-nztableselection.md) |
+| 0.41 | 1 | [NzTableSelection](ng-zorro-antd-nztableselection.md) |
 | 0.42 | 1 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) |
 | 0.42 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
-| 0.43 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
-| 0.43 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
+| 0.42 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
 | 0.43 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
+| 0.43 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
 | 0.43 | 1 | [NzSubmenuNoneInlineChild](ng-zorro-antd-nzsubmenunoneinlinechild.md) |
 | 0.43 | 1 | [DropdownField](../leboncoin-spark-web/spark-dropdownfield.md) |
 | 0.44 | 1 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) |
 | 0.44 | 1 | [NzPaginationDefault](ng-zorro-antd-nzpaginationdefault.md) |
-| 0.44 | 1 | [InnerPopup](ng-zorro-antd-innerpopup.md) |
 | 0.44 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
+| 0.44 | 1 | [InnerPopup](ng-zorro-antd-innerpopup.md) |
 | 0.44 | 1 | [TabsRoot](../mui-base-ui/base-ui-react-tabsroot.md) |
-| 0.44 | 1 | [NzOptionContainer](ng-zorro-antd-nzoptioncontainer.md) |
 | 0.44 | 1 | [ToggleGroup](../mui-base-ui/base-ui-react-togglegroup.md) |
+| 0.44 | 1 | [NzOptionContainer](ng-zorro-antd-nzoptioncontainer.md) |
+| 0.44 | 1 | [Group](../ant-design-ant-design/antd-components-checkbox-group-group.md) |
+| 0.44 | 1 | [CheckboxGroup](../leboncoin-spark-web/spark-ui-components-checkboxgroup.md) |
 | 0.44 | 1 | [Drawer · antd](../ant-design-ant-design/antd-drawer.md) |
 | 0.44 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
-| 0.44 | 1 | [CheckboxGroup](../leboncoin-spark-web/spark-ui-components-checkboxgroup.md) |
-| 0.44 | 1 | [Group](../ant-design-ant-design/antd-components-checkbox-group-group.md) |
 | 0.44 | 1 | [Drawer · @spark-ui/components](../leboncoin-spark-web/spark-ui-components-drawer.md) |
-| 0.45 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
+| 0.44 | 1 | [Dialog](../leboncoin-spark-web/spark-ui-components-dialog.md) |
+| 0.44 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
 | 0.45 | 1 | [Transfer.Operation](../ant-design-ant-design/antd-transfer-operation.md) |
-| 0.45 | 1 | [Dialog](../leboncoin-spark-web/spark-ui-components-dialog.md) |
 | 0.45 | 1 | [MenuCheckboxItem](../mui-base-ui/base-ui-react-menucheckboxitem.md) |
 | 0.45 | 1 | [CollapsibleRoot](../mui-base-ui/base-ui-react-collapsibleroot.md) |
 | 0.45 | 1 | [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) |
+| 0.45 | 1 | [Checkbox](../tailwindlabs-headlessui/headlessui-react-checkbox.md) |
 | 0.45 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.45 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.45 | 1 | [NgAntdColorBlock](ng-zorro-antd-ngantdcolorblock.md) |
-| 0.45 | 1 | [Checkbox](../tailwindlabs-headlessui/headlessui-react-checkbox.md) |
+| 0.45 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
 | 0.45 | 1 | [GradientColorSlider](../ant-design-ant-design/antd-gradientcolorslider.md) |
 | 0.45 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
-| 0.45 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
-| 0.45 | 2 | [IconToggleButtonContrast](../leboncoin-spark-android/spark-icontogglebuttoncontrast.md), [IconToggleButtonFilled](../leboncoin-spark-android/spark-icontogglebuttonfilled.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+| 0.45 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
+| 0.45 | 1 | [NzSelectTopControl](ng-zorro-antd-nzselecttopcontrol.md) |
 
 ## Where these numbers came from
 
 - Source: `components/color-picker/src/ng-antd-color-picker.component.ts`
-- Read on 2026-12-02
-- Fingerprint `16e12f5ffe1e`
+- Read on 2026-12-04
+- Fingerprint `73fe7f70be33`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

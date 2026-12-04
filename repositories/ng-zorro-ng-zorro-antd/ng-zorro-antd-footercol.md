@@ -39,9 +39,9 @@ similar:
   - tusen-ai/naive-ui#src/input/src/InputGroupLabel.tsx:InputGroupLabel
   - tusen-ai/naive-ui#src/typography/src/a.tsx:A
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1e9d344f5f43
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b773ed05dfc6
 ---
 
 # FooterCol
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -102,12 +102,6 @@ radar-beta
 | :--- | :--- | :--- | :--- |
 | `scripts/site/doc/app/footer/footer-col.component.ts:1` | `no-unused-vars` | error | Identifier 'Input' is imported but never used. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -132,12 +126,12 @@ quadrantChart
     FooterCol: [0.93, 0.50] radius: 8, color: #1a7f37
     NzListItemMetaDescription: [0.82, 0.82]
     NzDropdownMenu: [0.74, 0.82]
-    NzListItemMetaAvatar: [0.55, 0.57]
-    InputGroupLabel: [0.45, 0.30]
-    A +3 tied: [0.41, 0.58]
+    NzListItemMetaAvatar: [0.54, 0.57]
+    InputGroupLabel: [0.45, 0.38]
+    A +3 tied: [0.41, 0.68]
     Steps: [0.35, 0.10]
-    Row: [0.21, 0.57]
-    UploadFileList: [0.08, 0.58]
+    Row: [0.21, 0.66]
+    UploadFileList: [0.08, 0.68]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -156,28 +150,28 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
 | 0.17 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
 | 0.17 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
-| 0.17 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.17 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
+| 0.17 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.18 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.18 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.18 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.18 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
 | 0.19 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.19 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
-| 0.19 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
 | 0.19 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
+| 0.19 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
 | 0.19 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 | 0.19 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.20 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.20 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
-| 0.20 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.20 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
+| 0.20 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.20 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.20 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
 | 0.20 | 1 | [ButtonUIImageView](../leboncoin-spark-ios/spark-buttonuiimageview.md) |
 | 0.20 | 1 | [RatingStarUIView](../leboncoin-spark-ios/spark-ratingstaruiview.md) |
-| 0.21 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.21 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
+| 0.21 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.21 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
 | 0.21 | 2 | [Table · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-markdown-table-table.md), [Table · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-table-table-table.md) |
 | 0.21 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
@@ -191,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `scripts/site/doc/app/footer/footer-col.component.ts`
-- Read on 2026-12-02
-- Fingerprint `1e9d344f5f43`
+- Read on 2026-12-04
+- Fingerprint `b773ed05dfc6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

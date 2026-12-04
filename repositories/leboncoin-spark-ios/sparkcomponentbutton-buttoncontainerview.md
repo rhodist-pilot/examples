@@ -6,9 +6,9 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 64.45
+score: 74.52
 dimensions:
-  accessibility: 0.75
+  accessibility: 0.7895
   api-design: 0.5
   code-quality: 1
   composition: 0.75
@@ -19,19 +19,17 @@ dimensions:
   resilience: null
   security: 1
   testing: 0.4154
-  token-compliance: 0.2222
-  versioning: 1
-findings: 10
+  token-compliance: 1
+  versioning: null
+findings: 8
 failing:
   - accessibility-tests
   - button-name
-  - color-tokens
   - component-description
   - composed-content
   - edge-case-coverage
   - element-access
   - interaction-tests
-  - spacing-tokens
   - usage-examples
 similar:
   - radix-ui/primitives#packages/react/collapsible/src/collapsible.tsx:CollapsibleTrigger
@@ -40,14 +38,14 @@ similar:
   - radix-ui/primitives#packages/react/checkbox/src/checkbox.tsx:CheckboxBubbleInput
   - radix-ui/primitives#packages/react/radio-group/src/radio.tsx:RadioBubbleInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: de4a97f0f564
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fbf51cb7edcf
 ---
 
 # ButtonContainerView
 
-[← all components](../../README.md) · 64.5 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 74.5 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,8 +54,8 @@ fingerprint: de4a97f0f564
 ```mermaid
 radar-beta
   title ButtonContainerView
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["ButtonContainerView"]{0.750, 0.222, 0.500, 0.400, 0.415, 1.000, 1.000, 1.000, 0.750, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
+  curve c["ButtonContainerView"]{0.789, 1.000, 0.500, 0.400, 0.415, 1.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -65,21 +63,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 4 of 5 · 1 could not be checked | 75%, below threshold |
-| Design Token Compliance | 0.12 | 60% | 1 of 3 | 22%, below threshold |
+| Accessibility | 0.15 | 80% | 5 of 6 | 79%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 3 of 3 | 100% |
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 5 | 40%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 42%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -87,21 +85,12 @@ radar-beta
 | :--- | :--- | ---: | :--- | :--- |
 | Accessibility tests | Testing | 0% | The component's tests assert that it is accessible. | Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. |
 | Button names | Accessibility | 0% | Every button has a name assistive technology can announce. | Give every button a name assistive technology can announce: visible text, a labeling attribute, or a labeling relationship. An icon-only button needs a label of its own. |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ButtonContainerView: [0.93, 0.50] radius: 8, color: #1a7f37
-    CollapsibleTrigger: [0.82, 0.90]
-    TabItemViewDeprecated: [0.76, 0.73]
-    CopyCodeButton: [0.27, 0.43]
-    CheckboxBubbleInput +2 tied: [0.24, 0.39]
-    TextFieldClearButton: [0.20, 0.47]
-    AddButton: [0.17, 0.41]
-    DialogTrigger +1 tied: [0.13, 0.85]
-    DialogClose +1 tied: [0.08, 0.81]
+    CollapsibleTrigger: [0.82, 0.47]
+    TabItemViewDeprecated: [0.76, 0.64]
+    CopyCodeButton: [0.27, 0.13]
+    CheckboxBubbleInput +2 tied: [0.23, 0.10]
+    TextFieldClearButton: [0.20, 0.14]
+    AddButton: [0.17, 0.11]
+    DialogTrigger +1 tied: [0.13, 0.43]
+    DialogClose +1 tied: [0.08, 0.41]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -164,31 +153,31 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
 | 0.32 | 2 | [DialogTrigger](../radix-ui-primitives/radix-ui-react-dialog-dialogtrigger.md), [PopoverTrigger](../radix-ui-primitives/radix-ui-react-popover-popovertrigger.md) |
 | 0.32 | 2 | [DialogClose](../radix-ui-primitives/radix-ui-react-dialog-dialogclose.md), [PopoverClose](../radix-ui-primitives/radix-ui-react-popover-popoverclose.md) |
-| 0.33 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
+| 0.32 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
 | 0.33 | 1 | [PasswordToggleFieldToggle](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldtoggle.md) |
 | 0.33 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
 | 0.33 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
 | 0.34 | 1 | [RadioTrigger](../radix-ui-primitives/radix-ui-react-radio-group-radiotrigger.md) |
 | 0.34 | 1 | [ProgressTrackerAccessibilityUIControl](spark-progresstrackeraccessibilityuicontrol.md) |
 | 0.34 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
-| 0.34 | 1 | [TextFieldAddonsUIView](spark-textfieldaddonsuiview.md) |
-| 0.34 | 2 | [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-linkbutton.md), [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-linkbutton.md) |
 | 0.34 | 1 | [MenuItem](../radix-ui-primitives/radix-ui-react-menu-menuitem.md) |
-| 0.34 | 1 | [Button · @fixture/feature-react-composition](../acme-design-system/fixture-feature-react-composition-button.md) |
 | 0.34 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
-| 0.34 | 1 | [ProgressTrackerUIControl](spark-progresstrackeruicontrol.md) |
+| 0.34 | 2 | [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-linkbutton.md), [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-linkbutton.md) |
+| 0.34 | 1 | [Button · @fixture/feature-react-composition](../acme-design-system/fixture-feature-react-composition-button.md) |
+| 0.34 | 1 | [Button · antd](../ant-design-ant-design/antd-button.md) |
 | 0.35 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
-| 0.35 | 1 | [Button · antd](../ant-design-ant-design/antd-button.md) |
 | 0.35 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
 | 0.35 | 1 | [FormControl](../radix-ui-primitives/radix-ui-react-form-formcontrol.md) |
-| 0.35 | 1 | [ButtonMainUIView](spark-buttonmainuiview.md) |
 | 0.35 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
+| 0.35 | 1 | [TextFieldAddonsUIView](spark-textfieldaddonsuiview.md) |
 | 0.35 | 1 | [SwitchTrigger](../radix-ui-primitives/radix-ui-react-switch-switchtrigger.md) |
 | 0.35 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
 | 0.35 | 1 | [Avatar](sparkcomponentavatar-avatar.md) |
-| 0.35 | 1 | [TabUIView](spark-tabuiview.md) |
 | 0.35 | 1 | [SliderHandleUIControlDeprecated](spark-sliderhandleuicontroldeprecated.md) |
-| 0.36 | 1 | [SparkUICard](spark-sparkuicard.md) |
+| 0.36 | 1 | [RovingFocusToggle](../rhodist-pilot-primitives/repo-ssr-testing-rovingfocustoggle.md) |
+| 0.36 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
+| 0.36 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
+| 0.36 | 1 | [TooltipTrigger](../radix-ui-primitives/radix-ui-react-tooltip-tooltiptrigger.md) |
 
 > [!NOTE]
 >
@@ -197,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Button/Sources/Core/View/Deprecated/SwiftUI/Internal/ButtonContainerView.swift`
-- Read on 2026-12-02
-- Fingerprint `de4a97f0f564`
+- Read on 2026-12-04
+- Fingerprint `fbf51cb7edcf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

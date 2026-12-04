@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/codebox/highlight.component.ts:NzHighlight
   - tusen-ai/naive-ui#src/_internal/slot-machine/src/SlotMachineNumber.tsx:SlotMachineNumber
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 777754a77446
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3d000619ac14
 ---
 
 # PriceTag
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 2 | 78% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -102,9 +102,7 @@ radar-beta
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,13 +131,13 @@ quadrantChart
     y-axis Low quality --> High quality
     PriceTag · fixture/installed-storefront: [0.93, 0.50] radius: 8, color: #1a7f37
     SingleNumber: [0.82, 0.68]
-    DirectionProbe: [0.73, 0.54]
-    Progress: [0.48, 0.27]
-    NzHighlight: [0.21, 0.10]
-    SlotMachineNumber: [0.19, 0.15]
-    LogLine: [0.15, 0.36]
-    StatisticNumber: [0.10, 0.61]
-    NzSkeletonElementImage: [0.08, 0.65]
+    DirectionProbe: [0.74, 0.54]
+    Progress: [0.46, 0.27]
+    NzHighlight: [0.19, 0.10]
+    SlotMachineNumber: [0.17, 0.27]
+    LogLine: [0.12, 0.47]
+    StatisticNumber: [0.09, 0.61]
+    A11YLabel: [0.08, 0.61]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -156,30 +154,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.23 | 1 | [SlotMachineNumber](../tusen-ai-naive-ui/naive-ui-slotmachinenumber.md) |
 | 0.23 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
-| 0.24 | 1 | [StatisticNumber](../ant-design-ant-design/antd-statisticnumber.md) |
-| 0.24 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
+| 0.23 | 1 | [StatisticNumber](../ant-design-ant-design/antd-statisticnumber.md) |
+| 0.23 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
+| 0.23 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.24 | 1 | [TableSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableselectioncheckbox.md) |
 | 0.25 | 1 | [Indent](../react-component-tree/rc-component-tree-indent.md) |
 | 0.25 | 1 | [Table.BulkBarSelectedCount](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectedcount.md) |
-| 0.25 | 1 | [SlotMachine](../tusen-ai-naive-ui/naive-ui-slotmachine.md) |
 | 0.25 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
+| 0.25 | 1 | [SlotMachine](../tusen-ai-naive-ui/naive-ui-slotmachine.md) |
 | 0.25 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
 | 0.25 | 6 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote · docs](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P · docs](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
 | 0.25 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.26 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
-| 0.26 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.26 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
 | 0.26 | 1 | [Cell](../tusen-ai-naive-ui/naive-ui-cell.md) |
 | 0.26 | 1 | [TextComposable](../leboncoin-spark-android/spark-catalog-textcomposable.md) |
-| 0.26 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
-| 0.26 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
 | 0.26 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
+| 0.26 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
+| 0.27 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
 | 0.27 | 1 | [Callout](../huntabyte-bits-ui/docs-callout.md) |
 | 0.27 | 1 | [IconWrapper](../ant-design-ant-design/antd-iconwrapper.md) |
 | 0.27 | 1 | [P · naive-ui](../tusen-ai-naive-ui/naive-ui-p.md) |
 | 0.27 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
 | 0.27 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
-| 0.28 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
+| 0.27 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.28 | 1 | [Menu.Divider](../ant-design-ant-design/antd-menu-divider.md) |
 | 0.28 | 1 | [PurePanel](../ant-design-ant-design/antd-components-popconfirm-purepanel-purepanel.md) |
 | 0.28 | 1 | [PriceTag · @acme/storefront](acme-storefront-pricetag.md) |
@@ -191,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `installed-storefront/src/PriceTag/PriceTag.tsx`
-- Read on 2026-12-02
-- Fingerprint `777754a77446`
+- Read on 2026-12-04
+- Fingerprint `3d000619ac14`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

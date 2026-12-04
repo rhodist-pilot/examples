@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 58.28
+version: 5.1.0
+score: 60.11
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,11 +15,11 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
-  token-compliance: 0.365
+  token-compliance: 0.615
   versioning: null
 findings: 10
 failing:
@@ -34,20 +34,20 @@ failing:
   - usage-examples
   - usage-guidance
 similar:
+  - leboncoin/spark-ios#Modules/Components/Spinner/Sources/Core/View/Deprecated/SpinnerUIView.swift:SpinnerUIView
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/components/spacer/Spacers.kt:Spacer
   - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Single/View/UIKit/Container/ProgressBarContainerUIView.swift:ProgressBarContainerUIView
-  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/ComponentsScreen.kt:ConfiguratorComponentsScreen
   - leboncoin/spark-ios#Modules/Components/Spinner/Sources/Core/View/SparkUISpinner.swift:SparkUISpinner
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/LinearProgressIndicator.kt:SparkLinearProgressIndicator
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/ComponentsScreen.kt:ConfiguratorComponentsScreen
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ebb2a57c9229
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4ee00c7507d2
 ---
 
 # CatalogTabs
 
-[← all components](../../README.md) · 58.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 60.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: ebb2a57c9229
 radar-beta
   title CatalogTabs
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["CatalogTabs"]{0.365, 1.000, 0.375, 0.000, 0.333, 1.000, 1.000, 0.750, 1.000}
+  curve c["CatalogTabs"]{0.615, 1.000, 0.375, 0.000, 0.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -66,13 +66,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.12 | 60% | 1 of 3 | 37%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 1 of 3 | 62% |
 | API Design | 0.10 | 70% | 5 of 5 | 100% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -85,7 +85,6 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
@@ -94,6 +93,7 @@ radar-beta
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Usage examples | Documentation | 33% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 1 of 3 found. |
+| Color tokens | Design Token Compliance | 50% | Every color value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Theme compatibility | Design Token Compliance | 50% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
 
 ## Could not be checked
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,7 +130,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [HomeTabBar](spark-catalog-hometabbar.md) | 59.0 |
+| [HomeTabBar](spark-catalog-hometabbar.md) | 56.9 |
 
 ## How it compares
 
@@ -141,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CatalogTabs: [0.93, 0.50] radius: 8, color: #1a7f37
-    Spacer: [0.82, 0.66]
-    ProgressBarContainerUIView: [0.50, 0.78]
-    ConfiguratorComponentsScreen: [0.44, 0.51]
-    SparkUISpinner: [0.42, 0.67]
-    SparkLinearProgressIndicator: [0.38, 0.87]
-    Icon: [0.23, 0.46]
-    SparkProgressbar: [0.10, 0.63]
-    CircularProgressIndicator: [0.08, 0.90]
+    SpinnerUIView: [0.82, 0.67]
+    Spacer: [0.65, 0.70]
+    ProgressBarContainerUIView: [0.41, 0.84]
+    SparkUISpinner: [0.34, 0.69]
+    ConfiguratorComponentsScreen: [0.32, 0.45]
+    SparkLinearProgressIndicator: [0.30, 0.90]
+    Icon: [0.17, 0.66]
+    SparkProgressbar: [0.08, 0.85]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,10 +158,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
+| 0.26 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
 | 0.27 | 1 | [Spacer](spark-core-spacer.md) |
 | 0.27 | 1 | [ProgressBarContainerUIView](../leboncoin-spark-ios/spark-progressbarcontaineruiview.md) |
-| 0.28 | 1 | [ConfiguratorComponentsScreen](spark-catalog-configuratorcomponentsscreen.md) |
 | 0.28 | 1 | [SparkUISpinner](../leboncoin-spark-ios/spark-sparkuispinner.md) |
+| 0.28 | 1 | [ConfiguratorComponentsScreen](spark-catalog-configuratorcomponentsscreen.md) |
 | 0.28 | 1 | [SparkLinearProgressIndicator](spark-sparklinearprogressindicator.md) |
 | 0.28 | 1 | [Icon](spark-core-icon.md) |
 | 0.28 | 1 | [SparkProgressbar](spark-sparkprogressbar.md) |
@@ -175,23 +175,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Autofill](spark-core-autofill.md) |
 | 0.29 | 1 | [AvatarDemo](../huntabyte-bits-ui/docs-avatardemo.md) |
 | 0.29 | 1 | [Ai](spark-ai.md) |
-| 0.29 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.29 | 1 | [SelectDemoCustomAnchor](../huntabyte-bits-ui/docs-selectdemocustomanchor.md) |
+| 0.29 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.29 | 1 | [TooltipDemoCustom](../huntabyte-bits-ui/docs-tooltipdemocustom.md) |
 | 0.29 | 2 | [ContextMenuDemoTransition](../huntabyte-bits-ui/docs-contextmenudemotransition.md), [TooltipDemo](../huntabyte-bits-ui/docs-tooltipdemo.md) |
 | 0.29 | 1 | [ButtonImageView](../leboncoin-spark-ios/sparkcomponentbutton-buttonimageview.md) |
-| 0.29 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
 | 0.29 | 1 | [LinearProgressIndicatorIndeterminate](spark-linearprogressindicatorindeterminate.md) |
 | 0.29 | 1 | [Spinner](spark-spinner.md) |
+| 0.29 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
+| 0.29 | 1 | [IconUIView](../leboncoin-spark-ios/spark-iconuiview.md) |
 | 0.30 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
-| 0.30 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
-| 0.30 | 1 | [ChipDashed](spark-chipdashed.md) |
-| 0.30 | 1 | [SparkUIIcon](../leboncoin-spark-ios/spark-sparkuiicon.md) |
 | 0.30 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
-| 0.30 | 1 | [IconDemoScreen](spark-catalog-icondemoscreen.md) |
-| 0.30 | 1 | [DragHandle](spark-draghandle.md) |
+| 0.30 | 1 | [SparkUIIcon](../leboncoin-spark-ios/spark-sparkuiicon.md) |
 | 0.30 | 1 | [PopoverContent](../huntabyte-bits-ui/docs-popovercontent.md) |
-| 0.30 | 1 | [SparkTag](spark-sparktag.md) |
+| 0.30 | 1 | [DragHandle](spark-draghandle.md) |
+| 0.30 | 2 | [PropsBindableBadge](../huntabyte-bits-ui/docs-propsbindablebadge.md), [PropsRequiredBadge](../huntabyte-bits-ui/docs-propsrequiredbadge.md) |
 
 > [!NOTE]
 >
@@ -200,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/tabbar/CatalogTabBar.kt`
-- Read on 2026-12-02
-- Fingerprint `ebb2a57c9229`
+- Read on 2026-12-04
+- Fingerprint `4ee00c7507d2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

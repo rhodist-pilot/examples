@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/tabs/src/tabs.tsx:Tabs
   - radix-ui/primitives#packages/react/radio-group/src/radio-group.tsx:RadioGroupItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5789749aec96
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5f8ef1ffebfb
 ---
 
 # Checkbox
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 71% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 93% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -96,7 +96,7 @@ radar-beta
 | Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: __scopeCheckbox. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -109,7 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -177,14 +176,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [Table](../ant-design-ant-design/antd-table.md) |
 | 0.20 | 1 | [Typography](../ant-design-ant-design/antd-typography.md) |
 | 0.20 | 1 | [NzTreeView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
-| 0.22 | 1 | [Select](radix-ui-react-select-select.md) |
+| 0.21 | 1 | [Select](radix-ui-react-select-select.md) |
 | 0.22 | 1 | [ScrollAreaScrollbar](radix-ui-react-scroll-area-scrollareascrollbar.md) |
-| 0.22 | 2 | [CheckboxIndicator](radix-ui-react-checkbox-checkboxindicator.md), [RadioIndicator](radix-ui-react-radio-group-radioindicator.md) |
 | 0.22 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
+| 0.22 | 2 | [CheckboxIndicator](radix-ui-react-checkbox-checkboxindicator.md), [RadioIndicator](radix-ui-react-radio-group-radioindicator.md) |
 | 0.22 | 1 | [ScrollAreaThumb](radix-ui-react-scroll-area-scrollareathumb.md) |
 | 0.22 | 1 | [Portal](../tailwindlabs-headlessui/headlessui-react-portal.md) |
-| 0.22 | 3 | [CheckboxProvider](radix-ui-react-checkbox-checkboxprovider.md), [RadioProvider](radix-ui-react-radio-group-radioprovider.md), [SwitchProvider](radix-ui-react-switch-switchprovider.md) |
 | 0.22 | 1 | [Dialog](../tailwindlabs-headlessui/headlessui-react-dialog.md) |
+| 0.22 | 3 | [CheckboxProvider](radix-ui-react-checkbox-checkboxprovider.md), [RadioProvider](radix-ui-react-radio-group-radioprovider.md), [SwitchProvider](radix-ui-react-switch-switchprovider.md) |
 | 0.22 | 1 | [Popper](radix-ui-react-popper-popper.md) |
 | 0.22 | 1 | [Avatar](radix-ui-react-avatar-avatar.md) |
 | 0.23 | 1 | [Toolbar](radix-ui-react-toolbar-toolbar.md) |
@@ -198,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/checkbox/src/checkbox.tsx`
-- Read on 2026-12-02
-- Fingerprint `5789749aec96`
+- Read on 2026-12-04
+- Fingerprint `5f8ef1ffebfb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/collapsible/components/collapsible-trigger.svelte:CollapsibleTrigger
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/dialog/components/dialog-close.svelte:DialogClose
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 24960c6500ba
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ac4a2ecbad50
 ---
 
 # ComboboxTrigger
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,14 +145,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComboboxTrigger +6 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioGroupItem: [0.82, 0.40]
-    AccordionTrigger +5 tied: [0.78, 0.53]
-    TabsTrigger +2 tied: [0.70, 0.54]
-    PaginationPage: [0.68, 0.54]
-    MenubarTrigger +1 tied: [0.28, 0.50]
-    MenuTrigger: [0.27, 0.65]
-    Toggle: [0.09, 0.86]
-    PopoverTrigger: [0.08, 0.90]
+    RadioGroupItem: [0.82, 0.39]
+    AlertDialogAction +1 tied: [0.78, 0.25]
+    AccordionTrigger +3 tied: [0.78, 0.67]
+    TabsTrigger +2 tied: [0.70, 0.55]
+    PaginationPage: [0.68, 0.55]
+    MenubarTrigger +1 tied: [0.27, 0.50]
+    MenuTrigger: [0.26, 0.67]
+    Toggle: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -171,7 +165,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.00 | 6 | [AlertDialogCancel](bits-ui-alertdialogcancel.md), [CalendarNextButton](bits-ui-calendarnextbutton.md), [CalendarPrevButton](bits-ui-calendarprevbutton.md), [CollapsibleTrigger](bits-ui-collapsibletrigger.md), [DialogClose](bits-ui-dialogclose.md), [DialogTrigger](bits-ui-dialogtrigger.md) |
 | 0.02 | 1 | [RadioGroupItem](bits-ui-radiogroupitem.md) |
-| 0.02 | 6 | [AccordionTrigger](bits-ui-accordiontrigger.md), [AlertDialogAction](bits-ui-alertdialogaction.md), [PaginationNextButton](bits-ui-paginationnextbutton.md), [PaginationPrevButton](bits-ui-paginationprevbutton.md), [PopoverClose](bits-ui-popoverclose.md), [ToolbarButton](bits-ui-toolbarbutton.md) |
+| 0.02 | 2 | [AlertDialogAction](bits-ui-alertdialogaction.md), [PopoverClose](bits-ui-popoverclose.md) |
+| 0.02 | 4 | [AccordionTrigger](bits-ui-accordiontrigger.md), [PaginationNextButton](bits-ui-paginationnextbutton.md), [PaginationPrevButton](bits-ui-paginationprevbutton.md), [ToolbarButton](bits-ui-toolbarbutton.md) |
 | 0.04 | 3 | [TabsTrigger](bits-ui-tabstrigger.md), [ToggleGroupItem](bits-ui-togglegroupitem.md), [ToolbarGroupItem](bits-ui-toolbargroupitem.md) |
 | 0.04 | 1 | [PaginationPage](bits-ui-paginationpage.md) |
 | 0.11 | 2 | [MenubarTrigger](bits-ui-menubartrigger.md), [SelectTrigger](bits-ui-selecttrigger.md) |
@@ -185,8 +180,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 3 | [AccordionHeader](bits-ui-accordionheader.md), [CommandLoading](bits-ui-commandloading.md), [DialogTitle](bits-ui-dialogtitle.md) |
 | 0.19 | 4 | [CommandEmpty](bits-ui-commandempty.md), [CommandSeparator](bits-ui-commandseparator.md), [DialogOverlay](bits-ui-dialogoverlay.md), [PopoverOverlay](bits-ui-popoveroverlay.md) |
 | 0.19 | 3 | [CommandList](bits-ui-commandlist.md), [PinInputCell](bits-ui-pininputcell.md), [ScrollAreaThumbImpl](bits-ui-scrollareathumbimpl.md) |
-| 0.20 | 2 | [RatingGroupItem](bits-ui-ratinggroupitem.md), [TabsContent](bits-ui-tabscontent.md) |
-| 0.20 | 2 | [DateFieldInput](bits-ui-datefieldinput.md), [TimeFieldInput](bits-ui-timefieldinput.md) |
+| 0.19 | 2 | [RatingGroupItem](bits-ui-ratinggroupitem.md), [TabsContent](bits-ui-tabscontent.md) |
+| 0.19 | 2 | [DateFieldInput](bits-ui-datefieldinput.md), [TimeFieldInput](bits-ui-timefieldinput.md) |
 
 > [!NOTE]
 >
@@ -195,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/combobox/components/combobox-trigger.svelte`
-- Read on 2026-12-02
-- Fingerprint `24960c6500ba`
+- Read on 2026-12-04
+- Fingerprint `ac4a2ecbad50`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -37,9 +37,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/tabs/tabs.ts:TabPanels
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/dialog/dialog.ts:DialogTitle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: afcf129739f5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 22ea7e9141d4
 ---
 
 # Description
@@ -69,7 +69,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -97,7 +97,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -116,12 +115,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Description: [0.93, 0.50] radius: 8, color: #1a7f37
     Label: [0.82, 0.50]
-    PortalGroup: [0.73, 0.37]
-    Portal +1 tied: [0.71, 0.42]
+    PortalGroup: [0.73, 0.35]
+    Portal +1 tied: [0.72, 0.41]
     DialogTitle: [0.67, 0.43]
-    ForcePortalRoot: [0.66, 0.28]
+    ForcePortalRoot: [0.67, 0.26]
     DisclosurePanel: [0.55, 0.47]
-    SwitchGroup: [0.26, 0.48]
+    SwitchGroup: [0.27, 0.48]
     NDialogProvider: [0.08, 0.10]
 ```
 
@@ -146,7 +145,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [Menu](headlessui-vue-menu.md) |
 | 0.19 | 1 | [MenuMask](../tusen-ai-naive-ui/naive-ui-menumask.md) |
 | 0.19 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
-| 0.20 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
+| 0.19 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
 | 0.20 | 1 | [NzDescriptionsItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdescriptionsitem.md) |
 | 0.20 | 1 | [NzOptionGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptiongroup.md) |
 | 0.20 | 1 | [RenderSorter](../tusen-ai-naive-ui/naive-ui-rendersorter.md) |
@@ -164,7 +163,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [DescriptionsItem](../tusen-ai-naive-ui/naive-ui-descriptionsitem.md) |
 | 0.22 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
 | 0.22 | 3 | [ButtonUISpinner](../leboncoin-spark-ios/spark-buttonuispinner.md), [IconButtonUIView](../leboncoin-spark-ios/spark-iconbuttonuiview.md), [SegmentedGaugeSegmentMarkerUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentmarkeruiview.md) |
-| 0.22 | 1 | [LoadingBar](../tusen-ai-naive-ui/naive-ui-loadingbar.md) |
+| 0.22 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
 
 > [!NOTE]
 >
@@ -173,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/description/description.ts`
-- Read on 2026-12-02
-- Fingerprint `afcf129739f5`
+- Read on 2026-12-04
+- Fingerprint `22ea7e9141d4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

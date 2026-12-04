@@ -42,9 +42,9 @@ similar:
   - tusen-ai/naive-ui#src/tabs/src/TabPane.tsx:TabPane
   - tusen-ai/naive-ui#src/timeline/src/Timeline.tsx:Timeline
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 21d9de3d4a54
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b37ada746c15
 ---
 
 # WaMutationObserver
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -100,12 +100,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -126,14 +120,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaMutationObserver: [0.93, 0.50] radius: 8, color: #1a7f37
-    LayoutFooter: [0.82, 0.35]
-    WaResizeObserver: [0.69, 0.41]
-    WaIntersectionObserver: [0.67, 0.28]
+    LayoutFooter: [0.82, 0.42]
+    WaResizeObserver: [0.69, 0.40]
+    WaIntersectionObserver: [0.67, 0.25]
     TabPane: [0.49, 0.10]
-    Timeline: [0.38, 0.32]
-    MessageProvider: [0.37, 0.29]
-    Row: [0.27, 0.35]
-    Step: [0.08, 0.29]
+    Timeline: [0.39, 0.38]
+    MessageProvider: [0.36, 0.34]
+    Row: [0.27, 0.41]
+    Step: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -153,17 +147,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
 | 0.22 | 1 | [Step](../tusen-ai-naive-ui/naive-ui-step.md) |
 | 0.22 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
-| 0.22 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.22 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
+| 0.22 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.23 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
 | 0.23 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.23 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
-| 0.23 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.23 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
+| 0.23 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.23 | 1 | [WaInclude](awesome-me-webawesome-wainclude.md) |
+| 0.23 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
 | 0.24 | 1 | [Badge](../tusen-ai-naive-ui/naive-ui-badge.md) |
 | 0.24 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
-| 0.24 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
 | 0.24 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.24 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.24 | 1 | [NIconWrapper](../tusen-ai-naive-ui/naive-ui-niconwrapper.md) |
@@ -178,8 +172,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
 | 0.25 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.25 | 1 | [Affix](../tusen-ai-naive-ui/naive-ui-affix.md) |
-| 0.25 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
 | 0.25 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
+| 0.25 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
 | 0.25 | 1 | [FooterCol](../ng-zorro-ng-zorro-antd/ng-zorro-antd-footercol.md) |
 
 > [!NOTE]
@@ -189,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/mutation-observer/mutation-observer.ts`
-- Read on 2026-12-02
-- Fingerprint `21d9de3d4a54`
+- Read on 2026-12-04
+- Fingerprint `b37ada746c15`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

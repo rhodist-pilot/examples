@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 76.71
+score: 77.43
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 10
+findings: 9
 failing:
   - component-description
   - edge-case-coverage
@@ -29,7 +29,6 @@ failing:
   - input-defaults
   - input-documentation
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/form-field/FormFieldLabel.tsx:FormField.Label
   - leboncoin/spark-web#packages/components/src/slider/SliderLabel.tsx:Slider.Label
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f5151af6d2b1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c6808091f21b
 ---
 
 # Dropdown.Group
 
-[← all components](../../README.md) · 76.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +56,7 @@ fingerprint: f5151af6d2b1
 radar-beta
   title Dropdown.Group
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Dropdown.Group"]{1.000, 0.833, 0.563, 0.700, 0.167, 1.000, 0.792, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Dropdown.Group"]{1.000, 0.833, 0.563, 0.700, 0.167, 1.000, 0.882, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -92,7 +91,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children, className, ref. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
@@ -103,12 +101,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 53380 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -124,7 +117,7 @@ DropdownGroupProvider
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [DropdownGroupProvider](spark-ui-components-dropdowngroupprovider.md) | `./DropdownItemsGroupContext` | 70.4 |
+| [DropdownGroupProvider](spark-ui-components-dropdowngroupprovider.md) | `./DropdownItemsGroupContext` | 71.2 |
 | GroupContent | — | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -148,9 +141,9 @@ quadrantChart
     Dropdown.Group +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     FileUpload.Trigger: [0.82, 0.90]
     FormField.Label +1 tied: [0.61, 0.73]
-    Slider.Thumb: [0.18, 0.49]
-    CircularMeter.Label: [0.15, 0.24]
-    Popover.Anchor +1 tied: [0.14, 0.43]
+    Slider.Thumb: [0.18, 0.48]
+    CircularMeter.Label: [0.16, 0.24]
+    Popover.Anchor +1 tied: [0.14, 0.44]
     Meter.Label +1 tied: [0.12, 0.24]
     Popover.Content: [0.11, 0.62]
     Drawer.Body: [0.08, 0.44]
@@ -190,8 +183,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 2 | [CircularMeter.Value](spark-ui-components-circularmeter-value.md), [Progress.Value](spark-ui-components-progress-value.md) |
 | 0.22 | 1 | [InputAddon](spark-ui-components-inputaddon.md) |
 | 0.22 | 1 | [FileUpload.PreviewImage](spark-ui-components-fileupload-previewimage.md) |
-| 0.22 | 1 | [Popover.Header](spark-ui-components-popover-header.md) |
 | 0.22 | 1 | [InputIcon](spark-ui-components-inputicon.md) |
+| 0.22 | 1 | [Popover.Header](spark-ui-components-popover-header.md) |
 
 > [!NOTE]
 >
@@ -200,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/dropdown/DropdownGroup.tsx`
-- Read on 2026-12-02
-- Fingerprint `f5151af6d2b1`
+- Read on 2026-12-04
+- Fingerprint `c6808091f21b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

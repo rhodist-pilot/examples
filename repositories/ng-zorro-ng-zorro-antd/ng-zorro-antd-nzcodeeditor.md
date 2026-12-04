@@ -44,13 +44,13 @@ failing:
 similar:
   - NG-ZORRO/ng-zorro-antd#components/cron-expression/cron-expression.component.ts:NzCronExpression
   - NG-ZORRO/ng-zorro-antd#components/auto-complete/autocomplete.component.ts:NzAutocomplete
-  - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handle.component.ts:NzResizeHandle
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-title.component.ts:NzModalTitle
+  - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handle.component.ts:NzResizeHandle
   - tusen-ai/naive-ui#src/tree/src/TreeNode.tsx:TreeNode
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d652bad8b79f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 056eb8ea0ca9
 ---
 
 # NzCodeEditor
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 36%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -121,12 +121,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 6672899 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 827806 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -155,11 +149,11 @@ quadrantChart
     NzCodeEditor: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCronExpression: [0.82, 0.62]
     NzAutocomplete: [0.54, 0.73]
-    NzResizeHandle: [0.23, 0.71]
     NzModalTitle: [0.22, 0.90]
-    TreeNode: [0.14, 0.31]
-    UploadTrigger: [0.12, 0.57]
-    NzGraphNode: [0.11, 0.62]
+    NzResizeHandle: [0.22, 0.71]
+    TreeNode: [0.14, 0.38]
+    UploadTrigger: [0.12, 0.64]
+    NzGraphNode: [0.10, 0.62]
     NzTooltip: [0.08, 0.81]
 ```
 
@@ -173,41 +167,41 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.25 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
 | 0.29 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
-| 0.33 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.33 | 1 | [NzModalTitle](ng-zorro-antd-nzmodaltitle.md) |
+| 0.33 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.34 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
 | 0.34 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
 | 0.34 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
-| 0.35 | 1 | [NzTooltip](ng-zorro-antd-nztooltip.md) |
+| 0.34 | 1 | [NzTooltip](ng-zorro-antd-nztooltip.md) |
 | 0.35 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
 | 0.35 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
-| 0.35 | 1 | [PasswordToggleField](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefield.md) |
 | 0.35 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
-| 0.35 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
+| 0.35 | 1 | [PasswordToggleField](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefield.md) |
 | 0.35 | 1 | [Col · naive-ui](../tusen-ai-naive-ui/naive-ui-col.md) |
-| 0.35 | 1 | [Col · antd](../ant-design-ant-design/antd-col.md) |
-| 0.35 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.35 | 1 | [Tabs](../acme-design-system/fixture-feature-vue-compound-tabs.md) |
+| 0.35 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
+| 0.35 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.35 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
-| 0.35 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.35 | 1 | [NzAffix](ng-zorro-antd-nzaffix.md) |
+| 0.35 | 1 | [Col · antd](../ant-design-ant-design/antd-col.md) |
+| 0.35 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.35 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
-| 0.36 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
+| 0.35 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 | 0.36 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
-| 0.36 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
 | 0.36 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
+| 0.36 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
 | 0.36 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.36 | 2 | [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md), [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) |
 | 0.36 | 1 | [Marquee](../tusen-ai-naive-ui/naive-ui-marquee.md) |
 | 0.36 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
-| 0.36 | 1 | [Scrim](../leboncoin-spark-android/spark-catalog-scrim.md) |
-| 0.36 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.36 | 2 | [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md), [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) |
+| 0.36 | 1 | [Scrim](../leboncoin-spark-android/spark-catalog-scrim.md) |
 | 0.36 | 1 | [CascaderOption](../tusen-ai-naive-ui/naive-ui-cascaderoption.md) |
-| 0.37 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
-| 0.37 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
-| 0.37 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
-| 0.37 | 1 | [NzNotificationContainer](ng-zorro-antd-nznotificationcontainer.md) |
+| 0.36 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
+| 0.36 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
+| 0.36 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
+| 0.36 | 1 | [NzNotificationContainer](ng-zorro-antd-nznotificationcontainer.md) |
+| 0.36 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 
 > [!NOTE]
 >
@@ -216,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/code-editor/code-editor.component.ts`
-- Read on 2026-12-02
-- Fingerprint `d652bad8b79f`
+- Read on 2026-12-04
+- Fingerprint `056eb8ea0ca9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

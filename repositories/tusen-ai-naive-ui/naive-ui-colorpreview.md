@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 62.65
+score: 64.74
 dimensions:
   accessibility: 0.6923
   api-design: 0.75
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 14
+  versioning: 1
+findings: 13
 failing:
   - changelog
   - component-description
@@ -32,7 +32,6 @@ failing:
   - form-integration
   - input-documentation
   - required-input-defaults
-  - semver-compliance
   - test-existence
   - typed-inputs
   - usage-examples
@@ -44,14 +43,14 @@ similar:
   - tusen-ai/naive-ui#src/heatmap/src/ColorIndicator.tsx:ColorIndicator
   - tailwindlabs/headlessui#playgrounds/react/page-examples/listbox/multiple-elements.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b11a4cddd0ac
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c548e0b18078
 ---
 
 # ColorPreview
 
-[← all components](../../README.md) · 62.6 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 64.7 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -61,7 +60,7 @@ fingerprint: b11a4cddd0ac
 radar-beta
   title ColorPreview
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["ColorPreview"]{0.692, 1.000, 0.750, 0.143, 0.000, 0.500, 1.000, 1.000, 0.667, 0.600, 0.333, 1.000}
+  curve c["ColorPreview"]{0.692, 1.000, 0.750, 0.143, 0.000, 0.500, 1.000, 1.000, 0.667, 0.600, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,11 +75,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -98,7 +97,6 @@ radar-beta
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: clsPrefix, mode, color, onUpdateColor. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'mode', 'onUpdateColor', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -110,9 +108,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,13 +136,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ColorPreview: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorPickerSwatches: [0.82, 0.30]
-    LogLoader: [0.81, 0.38]
-    NzCronExpressionLabel: [0.75, 0.87]
-    ColorIndicator: [0.64, 0.45]
+    ColorPickerSwatches: [0.82, 0.34]
+    LogLoader: [0.81, 0.40]
+    NzCronExpressionLabel: [0.77, 0.77]
+    ColorIndicator: [0.65, 0.46]
     Home · playground-react: [0.40, 0.10]
-    CascaderOption: [0.26, 0.31]
-    Switch: [0.17, 0.29]
+    CascaderOption: [0.27, 0.34]
+    Switch: [0.18, 0.27]
     DropdownDivider: [0.08, 0.61]
 ```
 
@@ -173,26 +169,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [Col](naive-ui-col.md) |
 | 0.27 | 1 | [NotificationContainer](naive-ui-notificationcontainer.md) |
 | 0.27 | 1 | [SparkUIDivider](../leboncoin-spark-ios/spark-sparkuidivider.md) |
-| 0.27 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
 | 0.27 | 1 | [ContextMenuTrigger](../radix-ui-primitives/radix-ui-react-context-menu-contextmenutrigger.md) |
+| 0.27 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
 | 0.27 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
-| 0.28 | 1 | [MenuDivider](naive-ui-menudivider.md) |
+| 0.27 | 1 | [MenuDivider](naive-ui-menudivider.md) |
 | 0.28 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
-| 0.28 | 1 | [Wave](naive-ui-wave.md) |
 | 0.28 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
+| 0.28 | 1 | [Wave](naive-ui-wave.md) |
 | 0.28 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.28 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
 | 0.28 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
 | 0.28 | 1 | [Result](naive-ui-result.md) |
 | 0.28 | 1 | [CascaderSubmenu](naive-ui-cascadersubmenu.md) |
 | 0.28 | 1 | [Message](naive-ui-message.md) |
-| 0.28 | 1 | [CollapseItem](naive-ui-collapseitem.md) |
 | 0.28 | 1 | [InputGroupLabel](naive-ui-inputgrouplabel.md) |
+| 0.28 | 1 | [CollapseItem](naive-ui-collapseitem.md) |
 | 0.28 | 1 | [ToggleBar](naive-ui-togglebar.md) |
 | 0.28 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 | 0.28 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.28 | 1 | [MainTable](naive-ui-maintable.md) |
-| 0.29 | 1 | [Empty](naive-ui-src-empty-src-empty-empty.md) |
+| 0.28 | 1 | [Empty](naive-ui-src-empty-src-empty-empty.md) |
 | 0.29 | 1 | [Row](naive-ui-row.md) |
 | 0.29 | 1 | [ToggleButton](naive-ui-togglebutton.md) |
 | 0.29 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
@@ -204,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/color-picker/src/ColorPreview.tsx`
-- Read on 2026-12-02
-- Fingerprint `b11a4cddd0ac`
+- Read on 2026-12-04
+- Fingerprint `c548e0b18078`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 65.45
+version: 5.1.0
+score: 63.34
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: 0.6667
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -41,14 +41,14 @@ similar:
   - sveltejs/kit#tests/src/tests/utilities/bits-config/direction-probe.svelte:DirectionProbe
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/divider/Divider.kt:TextComposable
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bd2910488822
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a72b2fd10c31
 ---
 
 # CardTexts
 
-[← all components](../../README.md) · 65.5 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 63.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -58,7 +58,7 @@ fingerprint: bd2910488822
 radar-beta
   title CardTexts
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["CardTexts"]{1.000, 0.750, 0.375, 0.000, 0.333, 1.000, 1.000, 0.667, 0.375, 1.000}
+  curve c["CardTexts"]{1.000, 0.750, 0.375, 0.000, 0.000, 1.000, 1.000, 0.667, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -136,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CardTexts · spark-catalog +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextComposable · spark-catalog: [0.82, 0.56]
-    DirectionProbe: [0.57, 0.66]
-    TextComposable · spark: [0.47, 0.78]
-    Avatar: [0.40, 0.21]
-    HelperText: [0.15, 0.34]
-    ToastView: [0.12, 0.50]
-    SingleNumber: [0.09, 0.73]
-    A11YLabel: [0.08, 0.90]
+    TextComposable · spark-catalog: [0.82, 0.58]
+    DirectionProbe: [0.56, 0.80]
+    TextComposable · spark: [0.48, 0.89]
+    Avatar: [0.39, 0.17]
+    A11YLabel: [0.34, 0.85]
+    HelperText: [0.16, 0.60]
+    ToastView: [0.11, 0.63]
+    SingleNumber: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,10 +158,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
 | 0.22 | 1 | [TextComposable · spark](spark-textcomposable.md) |
 | 0.22 | 1 | [Avatar](../acme-design-system/acme-react-avatar.md) |
+| 0.23 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.24 | 1 | [HelperText](spark-catalog-helpertext.md) |
 | 0.25 | 1 | [ToastView](../leboncoin-spark-ios/sparkdemo-toastview.md) |
 | 0.25 | 1 | [SingleNumber](../ant-design-ant-design/antd-singlenumber.md) |
-| 0.25 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.25 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.25 | 1 | [Indent](../react-component-tree/rc-component-tree-indent.md) |
 | 0.25 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
@@ -170,17 +169,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.26 | 1 | [SectionHeader](spark-catalog-sectionheader.md) |
 | 0.26 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
-| 0.27 | 1 | [SingleFilter](spark-catalog-singlefilter.md) |
 | 0.27 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
-| 0.28 | 2 | [InterFilter](spark-catalog-interfilter.md), [UnionFilter](spark-catalog-unionfilter.md) |
+| 0.27 | 1 | [SingleFilter](spark-catalog-singlefilter.md) |
+| 0.27 | 2 | [InterFilter](spark-catalog-interfilter.md), [UnionFilter](spark-catalog-unionfilter.md) |
 | 0.28 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
 | 0.28 | 1 | [AvatarLetterState](spark-avatarletterstate.md) |
 | 0.28 | 2 | [CardContent · spark-catalog](spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
 | 0.28 | 1 | [TextFieldText](spark-textfieldtext.md) |
-| 0.28 | 1 | [PriceTag · @fixture/installed-storefront](../acme-storefront/fixture-installed-storefront-pricetag.md) |
-| 0.28 | 1 | [ButtonImageView](../leboncoin-spark-ios/sparkcomponentbutton-buttonimageview.md) |
-| 0.28 | 1 | [PriceTag · acme/design-system](../acme-design-system/installed-pods-sources-storefront-pricetag.md) |
 | 0.28 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
+| 0.28 | 1 | [ButtonImageView](../leboncoin-spark-ios/sparkcomponentbutton-buttonimageview.md) |
+| 0.28 | 1 | [PriceTag · @fixture/installed-storefront](../acme-storefront/fixture-installed-storefront-pricetag.md) |
+| 0.28 | 1 | [PriceTag · acme/design-system](../acme-design-system/installed-pods-sources-storefront-pricetag.md) |
 | 0.29 | 1 | [P](../tusen-ai-naive-ui/naive-ui-p.md) |
 | 0.29 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
 | 0.29 | 1 | [StatisticNumber](../ant-design-ant-design/antd-statisticnumber.md) |
@@ -188,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
 | 0.29 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
 | 0.29 | 1 | [Blockquote](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
-| 0.29 | 1 | [Blueprint](../huntabyte-bits-ui/docs-blueprint.md) |
+| 0.29 | 1 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md) |
 
 > [!NOTE]
 >
@@ -197,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/toggles/CheckboxExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `bd2910488822`
+- Read on 2026-12-04
+- Fingerprint `a72b2fd10c31`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

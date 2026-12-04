@@ -44,9 +44,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/circular-meter/CircularMeterContent.tsx:CircularMeter.Content
   - ant-design/ant-design#components/splitter/Panel.tsx:InternalPanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1b158fad7478
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2efa167a8de6
 ---
 
 # ToastViewport
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 67%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -128,9 +128,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -157,11 +155,11 @@ quadrantChart
     y-axis Low quality --> High quality
     ToastViewport: [0.93, 0.50] radius: 8, color: #1a7f37
     StepIcon: [0.82, 0.54]
-    TabsIndicator: [0.57, 0.72]
+    TabsIndicator: [0.56, 0.72]
     PanelContent: [0.49, 0.32]
-    CircularMeter.Content: [0.42, 0.86]
+    CircularMeter.Content: [0.42, 0.89]
     InternalPanel: [0.39, 0.90]
-    ForwardBubbleList: [0.21, 0.42]
+    ForwardBubbleList: [0.22, 0.42]
     Toaster: [0.11, 0.47]
     FloatingPortalLite: [0.08, 0.48]
 ```
@@ -196,15 +194,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
 | 0.30 | 1 | [NzMessageContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) |
 | 0.30 | 1 | [ResponseBodyLine](../react-component-table/rc-component-table-responsebodyline.md) |
-| 0.31 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
+| 0.30 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.31 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
 | 0.31 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
 | 0.31 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.31 | 2 | [Table · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-markdown-table-table.md), [Table · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-table-table-table.md) |
-| 0.31 | 1 | [SelectPopup](base-ui-react-selectpopup.md) |
 | 0.31 | 1 | [ContextMenuRapidTest](../sveltejs-kit/tests-contextmenurapidtest.md) |
-| 0.31 | 1 | [Switch](../leboncoin-spark-web/spark-ui-components-switch.md) |
+| 0.31 | 1 | [SelectPopup](base-ui-react-selectpopup.md) |
 | 0.31 | 1 | [Combobox.SelectedItems](../leboncoin-spark-web/spark-ui-components-combobox-selecteditems.md) |
+| 0.31 | 1 | [Switch](../leboncoin-spark-web/spark-ui-components-switch.md) |
 | 0.31 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.31 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
 | 0.31 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
@@ -217,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `toast/viewport/ToastViewport.mjs`
-- Read on 2026-12-02
-- Fingerprint `1b158fad7478`
+- Read on 2026-12-04
+- Fingerprint `2efa167a8de6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

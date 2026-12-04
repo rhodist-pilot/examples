@@ -46,9 +46,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/image/AvatarAddonScope.kt:IconButton
   - tusen-ai/naive-ui#src/layout/src/ToggleButton.tsx:ToggleButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 99f791b71307
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ba40e48be0f7
 ---
 
 # BackTop
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -119,7 +119,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,13 +150,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     BackTop · antd: [0.93, 0.50] radius: 8, color: #1a7f37
-    Steps: [0.82, 0.55]
-    BackTop · antd: [0.68, 0.70]
-    ThoughtChain.Item: [0.61, 0.39]
-    IconButton · spark: [0.54, 0.90]
-    ToggleButton: [0.43, 0.55]
-    Card.Grid: [0.12, 0.78]
-    Table.BulkBarClearButton +1 tied: [0.09, 0.75]
+    Steps: [0.82, 0.56]
+    BackTop · antd: [0.71, 0.72]
+    ThoughtChain.Item: [0.61, 0.38]
+    IconButton · spark: [0.55, 0.90]
+    ToggleButton: [0.43, 0.61]
+    Card.Grid: [0.10, 0.81]
+    Table.BulkBarClearButton +1 tied: [0.10, 0.78]
     ColorSteppers: [0.08, 0.47]
 ```
 
@@ -199,11 +198,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [Looper](antd-looper.md) |
 | 0.36 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
 | 0.36 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
-| 0.36 | 1 | [ColorPickerTrigger](../tusen-ai-naive-ui/naive-ui-colorpickertrigger.md) |
 | 0.36 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
+| 0.36 | 1 | [ColorPickerTrigger](../tusen-ai-naive-ui/naive-ui-colorpickertrigger.md) |
 | 0.36 | 1 | [TourPanel](antd-tourpanel.md) |
-| 0.36 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
 | 0.36 | 1 | [Progress](antd-components-image-progress-progress.md) |
+| 0.36 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
 
 > [!NOTE]
 >
@@ -212,7 +211,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/back-top/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `99f791b71307`
+- Read on 2026-12-04
+- Fingerprint `ba40e48be0f7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

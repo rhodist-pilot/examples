@@ -44,9 +44,9 @@ similar:
   - sveltejs/kit#tests/src/tests/popover/popover-test.svelte:PopoverTest
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-test.svelte:TooltipTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 516b1a9ae95d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: df14b087c00a
 ---
 
 # LinkPreviewTest
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -103,12 +103,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Input defaults | API Design | 33% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 33% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -174,7 +168,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.06 | 1 | [PopoverTest](tests-popovertest.md) |
 | 0.07 | 1 | [TooltipTest](tests-tooltiptest.md) |
 | 0.14 | 1 | [PopoverForceMountTest](tests-popoverforcemounttest.md) |
-| 0.15 | 2 | [ComboboxTriggerInputTest](tests-comboboxtriggerinputtest.md), [SelectChildTriggerTest](tests-selectchildtriggertest.md) |
+| 0.16 | 2 | [ComboboxTriggerInputTest](tests-comboboxtriggerinputtest.md), [SelectChildTriggerTest](tests-selectchildtriggertest.md) |
 | 0.16 | 1 | [AvatarTest](tests-avatartest.md) |
 | 0.16 | 1 | [FocusScopeScrollTest](tests-focusscopescrolltest.md) |
 | 0.17 | 1 | [SelectTest](tests-selecttest.md) |
@@ -191,8 +185,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 2 | [DateFieldTest](tests-datefieldtest.md), [TimeFieldTest](tests-timefieldtest.md) |
 | 0.20 | 1 | [DropdownMenuTooltipTriggerTest](tests-dropdownmenutooltiptriggertest.md) |
 | 0.20 | 1 | [RatingGroupTest](tests-ratinggrouptest.md) |
-| 0.20 | 1 | [DialogShadowFieldTest](tests-dialogshadowfieldtest.md) |
 | 0.20 | 1 | [ComboboxTest](tests-comboboxtest.md) |
+| 0.20 | 1 | [DialogShadowFieldTest](tests-dialogshadowfieldtest.md) |
 | 0.21 | 2 | [ToggleGroupMultiTest](tests-togglegroupmultitest.md), [ToggleGroupTest](tests-togglegrouptest.md) |
 | 0.21 | 1 | [PinInputTest](tests-pininputtest.md) |
 | 0.21 | 1 | [TooltipSingletonEdgeTest](tests-tooltipsingletonedgetest.md) |
@@ -211,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/link-preview/link-preview-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `516b1a9ae95d`
+- Read on 2026-12-04
+- Fingerprint `df14b087c00a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

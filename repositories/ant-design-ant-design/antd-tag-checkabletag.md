@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/Switch.kt:SwitchLabelled
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/CheckBox.kt:CheckboxLabelled
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 971e780f39bf
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2b953ccc58e6
 ---
 
 # Tag.CheckableTag
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,12 +129,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Tag.CheckableTag: [0.93, 0.50] radius: 8, color: #1a7f37
     Switch · rc-component/switch: [0.82, 0.37]
-    Tab: [0.58, 0.76]
-    ConfigedCheckbox: [0.56, 0.29]
-    SwitchLabelled: [0.49, 0.79]
-    CheckboxLabelled: [0.44, 0.76]
-    IconButton: [0.35, 0.71]
-    ColorClear: [0.13, 0.10]
+    Tab: [0.55, 0.77]
+    ConfigedCheckbox: [0.55, 0.24]
+    SwitchLabelled: [0.45, 0.82]
+    CheckboxLabelled: [0.43, 0.77]
+    IconButton: [0.35, 0.72]
+    ColorClear: [0.12, 0.10]
     Card · spark: [0.08, 0.82]
 ```
 
@@ -156,34 +155,34 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.47 | 1 | [ColorClear](antd-colorclear.md) |
 | 0.47 | 1 | [Card · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-card.md) |
 | 0.47 | 1 | [Switch · antd](antd-switch.md) |
-| 0.48 | 1 | [ConfiguredRadioButton](../leboncoin-spark-android/spark-catalog-configuredradiobutton.md) |
 | 0.48 | 2 | [FilledIconButton](../leboncoin-spark-android/spark-fillediconbutton.md), [FilledTonalIconButton](../leboncoin-spark-android/spark-filledtonaliconbutton.md) |
-| 0.48 | 1 | [SparkNavigationDrawerItem](../leboncoin-spark-android/spark-sparknavigationdraweritem.md) |
+| 0.48 | 1 | [ConfiguredRadioButton](../leboncoin-spark-android/spark-catalog-configuredradiobutton.md) |
 | 0.48 | 1 | [OutlinedIconButton](../leboncoin-spark-android/spark-outlinediconbutton.md) |
-| 0.48 | 1 | [Card · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-card.md) |
+| 0.48 | 1 | [SparkNavigationDrawerItem](../leboncoin-spark-android/spark-sparknavigationdraweritem.md) |
 | 0.48 | 1 | [SegmentWrapper](../leboncoin-spark-android/spark-segmentwrapper.md) |
-| 0.49 | 1 | [RadioButtonLabelled](../leboncoin-spark-android/spark-radiobuttonlabelled.md) |
-| 0.49 | 1 | [SparkTab](../leboncoin-spark-android/spark-sparktab.md) |
+| 0.48 | 1 | [Card · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-card.md) |
+| 0.48 | 1 | [RadioButtonLabelled](../leboncoin-spark-android/spark-radiobuttonlabelled.md) |
 | 0.49 | 1 | [FloatButtonGroup](antd-floatbuttongroup.md) |
 | 0.49 | 1 | [DropdownMenuItem](../leboncoin-spark-android/spark-dropdownmenuitem.md) |
+| 0.49 | 1 | [SparkTab](../leboncoin-spark-android/spark-sparktab.md) |
 | 0.49 | 1 | [SparkCheckbox](../leboncoin-spark-android/spark-sparkcheckbox.md) |
 | 0.49 | 1 | [ConfiguredSwitch](../leboncoin-spark-android/spark-catalog-configuredswitch.md) |
 | 0.49 | 1 | [Chip](../acme-design-system/fixture-feature-npm-peers-chip.md) |
 | 0.49 | 1 | [SparkChipSelectable](../leboncoin-spark-android/spark-sparkchipselectable.md) |
 | 0.49 | 1 | [NavigationRailItem](../leboncoin-spark-android/spark-navigationrailitem.md) |
+| 0.49 | 1 | [IconToggleButton](../leboncoin-spark-android/spark-icontogglebutton.md) |
 | 0.49 | 1 | [Affix](antd-affix.md) |
-| 0.50 | 1 | [IconToggleButton](../leboncoin-spark-android/spark-icontogglebutton.md) |
 | 0.50 | 1 | [SparkChip](../leboncoin-spark-android/spark-sparkchip.md) |
 | 0.50 | 1 | [SparkButtonContrast](../leboncoin-spark-android/spark-sparkbuttoncontrast.md) |
 | 0.50 | 1 | [NavigationDrawerItem](../leboncoin-spark-android/spark-navigationdraweritem.md) |
 | 0.50 | 1 | [SparkNavigationRailItem](../leboncoin-spark-android/spark-sparknavigationrailitem.md) |
+| 0.50 | 1 | [ChipSelectable](../leboncoin-spark-android/spark-chipselectable.md) |
+| 0.50 | 1 | [Checkbox](../acme-design-system/acme-react-checkbox.md) |
 | 0.51 | 1 | [ButtonFilled](../leboncoin-spark-android/spark-buttonfilled.md) |
-| 0.51 | 1 | [Checkbox](../acme-design-system/acme-react-checkbox.md) |
 | 0.51 | 1 | [SwitchInput](../leboncoin-spark-web/spark-ui-components-switchinput.md) |
 | 0.51 | 1 | [Card · spark](../leboncoin-spark-android/spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-card.md) |
-| 0.51 | 2 | [SparkButtonPrimary](../leboncoin-spark-android/spark-sparkbuttonprimary.md), [SparkButtonSecondary](../leboncoin-spark-android/spark-sparkbuttonsecondary.md) |
 | 0.51 | 2 | [FilledIconToggleButton](../leboncoin-spark-android/spark-filledicontogglebutton.md), [FilledTonalIconToggleButton](../leboncoin-spark-android/spark-filledtonalicontogglebutton.md) |
-| 0.51 | 1 | [SparkButtonAi](../leboncoin-spark-android/spark-sparkbuttonai.md) |
+| 0.51 | 2 | [SparkButtonPrimary](../leboncoin-spark-android/spark-sparkbuttonprimary.md), [SparkButtonSecondary](../leboncoin-spark-android/spark-sparkbuttonsecondary.md) |
 
 > [!NOTE]
 >
@@ -192,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tag/CheckableTag.tsx`
-- Read on 2026-12-02
-- Fingerprint `971e780f39bf`
+- Read on 2026-12-04
+- Fingerprint `2b953ccc58e6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

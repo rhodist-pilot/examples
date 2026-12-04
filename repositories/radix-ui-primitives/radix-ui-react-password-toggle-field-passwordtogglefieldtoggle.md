@@ -46,9 +46,9 @@ similar:
   - radix-ui/primitives#packages/react/dialog/src/dialog.tsx:DialogClose
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverClose
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9f06d67f82da
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ac727648a5d0
 ---
 
 # PasswordToggleFieldToggle
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 57%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -126,12 +126,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `packages/react/password-toggle-field/src/password-toggle-field.tsx:260` | `no-unused-vars` | error | Parameter 'tabIndex' is declared but never used. Unused parameters should start with a '_'. |
 | `packages/react/password-toggle-field/src/password-toggle-field.tsx:459` | `no-unused-vars` | error | Parameter 'children' is declared but never used. Unused parameters should start with a '_'. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 1 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -163,11 +157,11 @@ quadrantChart
     PasswordToggleFieldToggle: [0.93, 0.50] radius: 8, color: #1a7f37
     Button · playground-vue: [0.82, 0.35]
     DialogTrigger +1 tied: [0.65, 0.52]
-    DialogClose +1 tied: [0.53, 0.50]
-    CollapsibleTrigger: [0.51, 0.55]
+    DialogClose +1 tied: [0.52, 0.50]
+    CollapsibleTrigger: [0.50, 0.55]
     FormControl: [0.43, 0.46]
-    CopyCodeButton: [0.12, 0.30]
-    Button · playground-react: [0.11, 0.10]
+    CopyCodeButton: [0.13, 0.30]
+    Button · playground-react: [0.12, 0.10]
     FormSubmit: [0.08, 0.55]
 ```
 
@@ -188,34 +182,34 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
 | 0.27 | 1 | [FormSubmit](radix-ui-react-form-formsubmit.md) |
 | 0.27 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
-| 0.29 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
 | 0.29 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
 | 0.29 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
 | 0.29 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
 | 0.30 | 1 | [ProgressTrackerAccessibilityUIControl](../leboncoin-spark-ios/spark-progresstrackeraccessibilityuicontrol.md) |
 | 0.31 | 1 | [CarouselArrow](../tusen-ai-naive-ui/naive-ui-carouselarrow.md) |
-| 0.31 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
 | 0.31 | 1 | [OneTimePasswordFieldHiddenInput](radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
-| 0.31 | 2 | [SparkUITab](../leboncoin-spark-ios/spark-sparkuitab.md), [SparkUIXXX](../leboncoin-spark-ios/spark-snapshots-testing-template-code-sparkuixxx-5040afc4-sparkuixxx.md) |
 | 0.32 | 1 | [Toggle](radix-ui-react-toggle-toggle.md) |
+| 0.32 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
 | 0.32 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
 | 0.32 | 1 | [TooltipTrigger](radix-ui-react-tooltip-tooltiptrigger.md) |
-| 0.32 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
 | 0.33 | 1 | [FormField](radix-ui-react-form-formfield.md) |
 | 0.33 | 1 | [ButtonContainerView](../leboncoin-spark-ios/sparkcomponentbutton-buttoncontainerview.md) |
+| 0.33 | 2 | [SparkUITab](../leboncoin-spark-ios/spark-sparkuitab.md), [SparkUIXXX](../leboncoin-spark-ios/spark-snapshots-testing-template-code-sparkuixxx-5040afc4-sparkuixxx.md) |
 | 0.33 | 1 | [NzTextCopy](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztextcopy.md) |
 | 0.33 | 1 | [Combobox.ClearButton](../leboncoin-spark-web/spark-ui-components-combobox-clearbutton.md) |
 | 0.33 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
 | 0.33 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
 | 0.33 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
 | 0.33 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
-| 0.34 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
 | 0.34 | 1 | [MenuTrigger](../acme-design-system/fixture-feature-barrel-compound-menutrigger.md) |
 | 0.34 | 1 | [Button · @fixture/feature-react-composition](../acme-design-system/fixture-feature-react-composition-button.md) |
 | 0.34 | 1 | [ToolbarButton](radix-ui-react-toolbar-toolbarbutton.md) |
 | 0.34 | 1 | [MicroAnimationContentUIView](../leboncoin-spark-ios/spark-microanimationcontentuiview.md) |
 | 0.34 | 1 | [FormMessage](radix-ui-react-form-formmessage.md) |
-| 0.34 | 1 | [SparkUICheckbox](../leboncoin-spark-ios/spark-sparkuicheckbox.md) |
+| 0.34 | 1 | [CarouselItem](../tusen-ai-naive-ui/naive-ui-carouselitem.md) |
+| 0.34 | 1 | [FormLabel](radix-ui-react-form-formlabel.md) |
+| 0.35 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
+| 0.35 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
 
 > [!NOTE]
 >
@@ -224,7 +218,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/password-toggle-field/src/password-toggle-field.tsx`
-- Read on 2026-12-02
-- Fingerprint `9f06d67f82da`
+- Read on 2026-12-04
+- Fingerprint `ac727648a5d0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

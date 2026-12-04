@@ -43,9 +43,9 @@ similar:
   - acme/design-system#src/Tabs/Tabs.tsx:TabPanel
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/dialog/ModalScaffold.kt:DialogScaffold
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6746a4fc866b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 25723652d72a
 ---
 
 # Dialog
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 6 | 71% |
 | Documentation | 0.10 | 70% | 3 of 6 | 57%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -100,13 +100,7 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Border tokens | Design Token Compliance | 50% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Border tokens | Design Token Compliance | 50% | Every border value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded border properties with border tokens. |
 
 ## What it renders
 
@@ -145,9 +139,9 @@ quadrantChart
     Tabs: [0.49, 0.30]
     TabList: [0.36, 0.30]
     TabPanel: [0.28, 0.30]
-    DialogScaffold: [0.17, 0.36]
+    DialogScaffold: [0.17, 0.35]
     ProductCard: [0.09, 0.28]
-    CloseIconButton: [0.09, 0.49]
+    CloseIconButton: [0.09, 0.53]
     Button: [0.08, 0.10]
 ```
 
@@ -163,7 +157,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [Tabs](acme-react-tabs.md) |
 | 0.47 | 1 | [TabList](acme-react-tablist.md) |
 | 0.48 | 1 | [TabPanel](acme-react-tabpanel.md) |
-| 0.50 | 1 | [DialogScaffold](../leboncoin-spark-android/spark-dialogscaffold.md) |
+| 0.49 | 1 | [DialogScaffold](../leboncoin-spark-android/spark-dialogscaffold.md) |
 | 0.51 | 1 | [ProductCard](../acme-storefront/acme-storefront-productcard.md) |
 | 0.51 | 1 | [CloseIconButton](../leboncoin-spark-android/spark-kotlin-com-adevinta-spark-components-chips-chip-46e1f63c-closeiconbutton.md) |
 | 0.51 | 1 | [Button](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) |
@@ -171,29 +165,29 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.51 | 1 | [ClearButton](../leboncoin-spark-ios/sparkcomponentformfield-clearbutton.md) |
 | 0.51 | 1 | [Tab](acme-react-tab.md) |
 | 0.51 | 1 | [Switch](acme-react-switch.md) |
-| 0.52 | 1 | [Widget](../rhodist-pilot-known-components/fixture-scoring-button-bad-widget.md) |
 | 0.52 | 1 | [ColorInput](../ant-design-ant-design/antd-colorinput.md) |
-| 0.52 | 1 | [Tooltip](acme-react-tooltip.md) |
 | 0.52 | 1 | [SparkSnackbar](../leboncoin-spark-android/spark-sparksnackbar.md) |
+| 0.52 | 1 | [Widget](../rhodist-pilot-known-components/fixture-scoring-button-bad-widget.md) |
+| 0.52 | 1 | [Tooltip](acme-react-tooltip.md) |
 | 0.52 | 1 | [Layout](../rhodist-pilot-primitives/repo-ssr-testing-layout.md) |
-| 0.52 | 1 | [Item](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-item-item.md) |
 | 0.52 | 2 | [ColorHsbInput](../ant-design-ant-design/antd-colorhsbinput.md), [ColorRgbInput](../ant-design-ant-design/antd-colorrgbinput.md) |
-| 0.53 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
+| 0.52 | 1 | [Item](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-item-item.md) |
+| 0.52 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
 | 0.53 | 1 | [RovingFocusProvider](../rhodist-pilot-primitives/repo-ssr-testing-rovingfocusprovider.md) |
 | 0.53 | 1 | [Tag](fixture-feature-unshipped-demo-tag.md) |
 | 0.53 | 1 | [ConfirmCancelBtn](../ant-design-ant-design/antd-confirmcancelbtn.md) |
 | 0.53 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.53 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
 | 0.53 | 1 | [ConfirmOkBtn](../ant-design-ant-design/antd-confirmokbtn.md) |
-| 0.53 | 1 | [Popover](../leboncoin-spark-android/spark-popover.md) |
 | 0.53 | 2 | [CloseProvider](../tailwindlabs-headlessui/headlessui-react-closeprovider.md), [DisabledProvider](../tailwindlabs-headlessui/headlessui-react-disabledprovider.md) |
 | 0.53 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
+| 0.53 | 1 | [Popover](../leboncoin-spark-android/spark-popover.md) |
 | 0.53 | 1 | [SegmentWrapper](../leboncoin-spark-android/spark-segmentwrapper.md) |
 | 0.53 | 1 | [Callout](fixture-feature-vue-scss-callout.md) |
+| 0.53 | 1 | [ActionButton](../ant-design-ant-design/antd-actionbutton.md) |
 | 0.53 | 2 | [Table.BulkBarClearButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectallbutton.md) |
 | 0.53 | 1 | [SubItem](../huntabyte-bits-ui/docs-subitem.md) |
-| 0.53 | 1 | [ActionButton](../ant-design-ant-design/antd-actionbutton.md) |
-| 0.54 | 1 | [Banner](../vendor-ui-kit/vendor-ui-kit-banner.md) |
+| 0.53 | 1 | [Banner](../vendor-ui-kit/vendor-ui-kit-banner.md) |
 
 > [!NOTE]
 >
@@ -202,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/Dialog/Dialog.tsx`
-- Read on 2026-12-02
-- Fingerprint `6746a4fc866b`
+- Read on 2026-12-04
+- Fingerprint `25723652d72a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -41,9 +41,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/rsc/page.tsx:Page
   - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo.svelte:MeterDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8e1cb47fb3bc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a700cac38702
 ---
 
 # SeparatorDemo
@@ -181,8 +181,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [Index](../tailwindlabs-headlessui/playground-react-index.md) |
 | 0.20 | 1 | [ScrollAreaDemo](docs-scrollareademo.md) |
 | 0.20 | 1 | [BitsConfigTest](../sveltejs-kit/tests-bitsconfigtest.md) |
-| 0.20 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.20 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
+| 0.20 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.20 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
 | 0.20 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
 | 0.20 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-one-time-password-field-page-page.md) |
@@ -200,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/separator-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `8e1cb47fb3bc`
+- Read on 2026-12-04
+- Fingerprint `a700cac38702`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -39,9 +39,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/slot/client.tsx:ButtonSlottable
   - rhodist-pilot/primitives#apps/ssr-testing/app/slot/server.tsx:ButtonSlottable
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c280d9f5f8f6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f55139c16689
 ---
 
 # Dialog
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 86% |
 | Documentation | 0.10 | 70% | 6 of 7 | 89% |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -99,9 +99,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,13 +138,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Dialog · fixture/feature-react-composition: [0.93, 0.50] radius: 8, color: #1a7f37
     Tabs: [0.82, 0.33]
-    OpenClosedProvider +1 tied: [0.24, 0.42]
+    OpenClosedProvider +1 tied: [0.25, 0.42]
     ButtonSlottable · repo/ssr-testing +1 tied: [0.24, 0.10]
-    TabPanel: [0.23, 0.33]
+    TabPanel: [0.22, 0.33]
     MotionWrapper: [0.11, 0.54]
     LocaleProvider: [0.10, 0.44]
     DisabledContextProvider: [0.08, 0.56]
-    ComboboxItemProvider +1 tied: [0.08, 0.53]
+    ComboboxItemProvider +1 tied: [0.08, 0.54]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -165,13 +163,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.39 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
 | 0.39 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
-| 0.39 | 1 | [TabList](acme-react-tablist.md) |
-| 0.40 | 2 | [CloseProvider](../tailwindlabs-headlessui/headlessui-react-closeprovider.md), [DisabledProvider](../tailwindlabs-headlessui/headlessui-react-disabledprovider.md) |
-| 0.40 | 2 | [ButtonNestedSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-buttonnestedslottable.md), [ButtonNestedSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-buttonnestedslottable.md) |
+| 0.39 | 2 | [CloseProvider](../tailwindlabs-headlessui/headlessui-react-closeprovider.md), [DisabledProvider](../tailwindlabs-headlessui/headlessui-react-disabledprovider.md) |
+| 0.39 | 2 | [ButtonNestedSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-buttonnestedslottable.md), [ButtonNestedSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-buttonnestedslottable.md) |
+| 0.40 | 1 | [TabList](acme-react-tablist.md) |
 | 0.40 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
 | 0.40 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
-| 0.40 | 1 | [Dialog · @acme/react](acme-react-dialog.md) |
 | 0.40 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
+| 0.40 | 1 | [Dialog · @acme/react](acme-react-dialog.md) |
 | 0.40 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
 | 0.40 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.41 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
@@ -188,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `feature-react-composition/src/Dialog/Dialog.tsx`
-- Read on 2026-12-02
-- Fingerprint `c280d9f5f8f6`
+- Read on 2026-12-04
+- Fingerprint `f55139c16689`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

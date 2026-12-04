@@ -46,9 +46,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/format-number/format-number.ts:WaFormatNumber
   - shoelace-style/webawesome#packages/webawesome/src/components/format-date/format-date.ts:WaFormatDate
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e5061f912a40
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e3660218dd12
 ---
 
 # WaIcon
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 120381 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 23656 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -149,7 +143,7 @@ quadrantChart
     WaInclude: [0.40, 0.44]
     WaFormatNumber: [0.39, 0.55]
     WaFormatDate: [0.26, 0.51]
-    RatingDisplayView: [0.15, 0.90]
+    RatingDisplayView: [0.16, 0.90]
     WaNumberTicker: [0.11, 0.48]
     Layout.Content +2 tied: [0.08, 0.68]
 ```
@@ -173,7 +167,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 2 | [FloatingArrow · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingarrow.md), [FloatingArrow · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingarrow.md) |
 | 0.44 | 1 | [SparkDivider](../leboncoin-spark-ios/sparkcomponentdivider-sparkdivider.md) |
 | 0.44 | 1 | [WaFormatBytes](awesome-me-webawesome-waformatbytes.md) |
-| 0.45 | 1 | [NzTreeNodeTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodetitle.md) |
+| 0.44 | 1 | [NzTreeNodeTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodetitle.md) |
 | 0.45 | 1 | [NzImageView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimageview.md) |
 | 0.45 | 1 | [Loading](../tusen-ai-naive-ui/naive-ui-loading.md) |
 | 0.45 | 1 | [WebAwesomeElement](awesome-me-webawesome-webawesomeelement.md) |
@@ -194,10 +188,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [Progress](../tusen-ai-naive-ui/naive-ui-progress.md) |
 | 0.46 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.46 | 1 | [PasswordToggleFieldIcon](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldicon.md) |
-| 0.46 | 1 | [TransferList](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
 | 0.46 | 1 | [WaTag](awesome-me-webawesome-watag.md) |
+| 0.46 | 1 | [TransferList](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
+| 0.46 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
 | 0.47 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
-| 0.47 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
 | 0.47 | 1 | [TextLinkView](../leboncoin-spark-ios/sparkcomponenttextlink-textlinkview.md) |
 
 > [!NOTE]
@@ -207,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/icon/icon.ts`
-- Read on 2026-12-02
-- Fingerprint `e5061f912a40`
+- Read on 2026-12-04
+- Fingerprint `e3660218dd12`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

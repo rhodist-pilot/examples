@@ -39,9 +39,9 @@ similar:
   - tusen-ai/naive-ui#src/global-style/src/GlobalStyle.ts:GlobalStyle
   - tusen-ai/naive-ui#src/data-table/src/HeaderButton/RenderSorter.ts:RenderSorter
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 04a74a67cfbf
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 892e0728bfad
 ---
 
 # TooltipPanel
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 2 · 1 could not be checked | 100% |
@@ -118,7 +118,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -139,11 +138,11 @@ quadrantChart
     y-axis Low quality --> High quality
     TooltipPanel: [0.93, 0.50] radius: 8, color: #1a7f37
     AcmeElement: [0.82, 0.84]
-    MyCustomElement: [0.73, 0.42]
+    MyCustomElement: [0.74, 0.42]
     AcmeFormElement: [0.62, 0.90]
     GlobalStyle: [0.48, 0.56]
-    RenderSorter: [0.32, 0.56]
-    AvatarImage: [0.25, 0.84]
+    RenderSorter: [0.31, 0.56]
+    AvatarImage: [0.24, 0.84]
     MenuMask: [0.10, 0.58]
     SelectGroupHeader +1 tied: [0.08, 0.45]
 ```
@@ -183,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/tooltip/tooltip.tsx`
-- Read on 2026-12-02
-- Fingerprint `04a74a67cfbf`
+- Read on 2026-12-04
+- Fingerprint `892e0728bfad`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

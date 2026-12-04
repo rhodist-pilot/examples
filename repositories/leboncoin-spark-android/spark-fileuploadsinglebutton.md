@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 82.42
+version: 5.1.0
+score: 80.28
 dimensions:
   accessibility: null
   api-design: 0.8
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.2912
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.8923
@@ -38,14 +38,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/segmentedcontrol/SegmentedControl.kt:Vertical
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/image/Illustration.kt:Illustration
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "29568586e023"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 88214514a5d2
 ---
 
 # FileUploadSingleButton
 
-[← all components](../../README.md) · 82.4 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 80.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -55,7 +55,7 @@ fingerprint: "29568586e023"
 radar-beta
   title FileUploadSingleButton
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["FileUploadSingleButton"]{1.000, 0.800, 0.291, 0.892, 0.333, 1.000, 1.000, 1.000, 1.000, 1.000}
+  curve c["FileUploadSingleButton"]{1.000, 0.800, 0.291, 0.892, 0.000, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,9 +68,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 80% |
 | Documentation | 0.10 | 70% | 2 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -101,7 +101,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Keyboard operability (Accessibility), Focus management (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,14 +120,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FileUploadSingleButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    FileUploadButton: [0.82, 0.10]
-    ButtonSingleSelect: [0.46, 0.69]
-    Button: [0.38, 0.27]
-    Vertical: [0.13, 0.28]
-    Illustration: [0.13, 0.63]
-    Horizontal: [0.13, 0.28]
-    DismissibleDrawerSheet +4 tied: [0.10, 0.26]
-    TooltipBox: [0.08, 0.54]
+    FileUploadButton: [0.82, 0.15]
+    ButtonSingleSelect: [0.46, 0.90]
+    Button: [0.38, 0.54]
+    Vertical: [0.14, 0.54]
+    Illustration: [0.13, 0.85]
+    Horizontal: [0.13, 0.54]
+    DismissibleDrawerSheet +4 tied: [0.10, 0.38]
+    TooltipBox: [0.08, 0.77]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -148,9 +147,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 5 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](spark-sparkpermanentdrawersheet.md) |
 | 0.26 | 1 | [TooltipBox](spark-tooltipbox.md) |
 | 0.26 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
-| 0.26 | 1 | [SparkUserAvatar](spark-sparkuseravatar.md) |
-| 0.27 | 1 | [ChipDashed](spark-chipdashed.md) |
-| 0.27 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
+| 0.27 | 1 | [SparkUserAvatar](spark-sparkuseravatar.md) |
 | 0.28 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.28 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
 | 0.28 | 1 | [SparkTabGroup](spark-sparktabgroup.md) |
@@ -161,14 +158,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Highlight](../tusen-ai-naive-ui/naive-ui-highlight.md) |
 | 0.30 | 1 | [TabGroup](spark-tabgroup.md) |
 | 0.30 | 1 | [NavHostSpark](spark-catalog-navhostspark.md) |
-| 0.30 | 1 | [SparkTag](spark-sparktag.md) |
 | 0.30 | 2 | [MainButton](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md), [SupportButton](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-supportbutton.md) |
-| 0.30 | 1 | [DismissibleNavigationDrawer](spark-dismissiblenavigationdrawer.md) |
+| 0.30 | 1 | [SparkTag](spark-sparktag.md) |
 | 0.30 | 1 | [ConfiguredCard](spark-catalog-configuredcard.md) |
+| 0.30 | 1 | [DismissibleNavigationDrawer](spark-dismissiblenavigationdrawer.md) |
 | 0.30 | 1 | [SegmentedControlImpl](spark-segmentedcontrolimpl.md) |
 | 0.30 | 2 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](spark-sparkpermanentnavigationdrawer.md) |
-| 0.30 | 1 | [Chip](spark-chip.md) |
 | 0.30 | 1 | [Ai](spark-ai.md) |
+| 0.30 | 1 | [OutlinedCard](spark-outlinedcard.md) |
+| 0.30 | 1 | [BadgedBox](spark-badgedbox.md) |
+| 0.30 | 1 | [NavigationRail](spark-navigationrail.md) |
+| 0.30 | 1 | [Card](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
 
 > [!NOTE]
 >
@@ -177,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/fileupload/FileUploadButton.kt`
-- Read on 2026-12-02
-- Fingerprint `29568586e023`
+- Read on 2026-12-04
+- Fingerprint `88214514a5d2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

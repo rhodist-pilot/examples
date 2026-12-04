@@ -39,9 +39,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxItemContext.tsx:ComboboxItemProvider
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownItemContext.tsx:DropdownItemProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8dca9b54cdb0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4891519ebeb5
 ---
 
 # OpenClosedProvider
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -93,12 +93,6 @@ radar-beta
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -146,10 +140,10 @@ quadrantChart
     y-axis Low quality --> High quality
     OpenClosedProvider +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     CloseProvider +1 tied: [0.82, 0.13]
-    ComboboxItemProvider +1 tied: [0.73, 0.82]
-    DirectionProvider +1 tied: [0.33, 0.53]
-    SizeContextProvider: [0.29, 0.90]
-    ClearPressResponder +2 tied: [0.23, 0.82]
+    ComboboxItemProvider +1 tied: [0.73, 0.85]
+    DirectionProvider +1 tied: [0.32, 0.53]
+    SizeContextProvider: [0.28, 0.90]
+    ClearPressResponder +2 tied: [0.23, 0.84]
     MotionWrapper: [0.12, 0.84]
     DisabledContextProvider: [0.09, 0.90]
     LocaleProvider: [0.08, 0.56]
@@ -164,16 +158,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.00 | 1 | [ResetOpenClosedProvider](headlessui-react-resetopenclosedprovider.md) |
-| 0.10 | 2 | [CloseProvider](headlessui-react-closeprovider.md), [DisabledProvider](headlessui-react-disabledprovider.md) |
+| 0.09 | 2 | [CloseProvider](headlessui-react-closeprovider.md), [DisabledProvider](headlessui-react-disabledprovider.md) |
 | 0.10 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
 | 0.12 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
 | 0.13 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
 | 0.13 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
-| 0.14 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
+| 0.13 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
 | 0.14 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
 | 0.14 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.15 | 8 | [Combobox.LeadingIcon](../leboncoin-spark-web/spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](../leboncoin-spark-web/spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](../leboncoin-spark-web/spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](../leboncoin-spark-web/spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](../leboncoin-spark-web/spark-ui-components-select-leadingicon.md), [SelectGroupProvider](../leboncoin-spark-web/spark-ui-components-selectgroupprovider.md) and 2 more |
-| 0.16 | 3 | [IdProvider](headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
+| 0.15 | 3 | [IdProvider](headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
 | 0.16 | 1 | [MainTreeProvider](headlessui-react-maintreeprovider.md) |
 | 0.17 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
 | 0.18 | 1 | [ForcePortalRoot](headlessui-react-forceportalroot.md) |
@@ -194,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/internal/open-closed.tsx`
-- Read on 2026-12-02
-- Fingerprint `8dca9b54cdb0`
+- Read on 2026-12-04
+- Fingerprint `4891519ebeb5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

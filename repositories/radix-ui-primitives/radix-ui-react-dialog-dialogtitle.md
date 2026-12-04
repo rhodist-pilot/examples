@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverAnchor
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverArrow
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5f67d2102252
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1d814f349d64
 ---
 
 # DialogTitle
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 84% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -101,12 +101,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | File size | Code Quality | 62% | The component is small enough to read in one sitting. | The component is 531 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -143,7 +137,7 @@ quadrantChart
     AccordionHeader: [0.82, 0.57]
     AvatarImage: [0.15, 0.68]
     PopoverAnchor +1 tied: [0.14, 0.51]
-    NzListItemMetaTitle: [0.13, 0.69]
+    NzListItemMetaTitle: [0.14, 0.69]
     DialogOverlay: [0.12, 0.50]
     TooltipPanel: [0.11, 0.10]
     TooltipArrow: [0.09, 0.43]
@@ -182,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/dialog/src/dialog.tsx`
-- Read on 2026-12-02
-- Fingerprint `5f67d2102252`
+- Read on 2026-12-04
+- Fingerprint `1d814f349d64`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,9 +44,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerAccessibilityUIControl.swift:ProgressTrackerAccessibilityUIControl
   - tailwindlabs/headlessui#playgrounds/vue/src/components/Button.vue:Button
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5db3d0bf10c1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 015abeaa1d4d
 ---
 
 # CopyCodeButton
@@ -142,7 +142,7 @@ quadrantChart
     Button · playground-react: [0.82, 0.32]
     Button · docs: [0.73, 0.56]
     AddButton: [0.65, 0.49]
-    ProgressTrackerAccessibilityUIControl: [0.30, 0.76]
+    ProgressTrackerAccessibilityUIControl: [0.30, 0.77]
     Button · playground-vue: [0.30, 0.54]
     NzModalClose: [0.22, 0.90]
     DialogClose +1 tied: [0.17, 0.69]
@@ -173,7 +173,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
 | 0.25 | 1 | [CollapsibleReplacementTest](../sveltejs-kit/tests-collapsiblereplacementtest.md) |
 | 0.25 | 1 | [CollapsibleTrigger](../radix-ui-primitives/radix-ui-react-collapsible-collapsibletrigger.md) |
-| 0.25 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
 | 0.25 | 1 | [PopoverContent](docs-popovercontent.md) |
 | 0.25 | 2 | [PropsBindableBadge](docs-propsbindablebadge.md), [PropsRequiredBadge](docs-propsrequiredbadge.md) |
 | 0.26 | 2 | [DialogTrigger](../radix-ui-primitives/radix-ui-react-dialog-dialogtrigger.md), [PopoverTrigger](../radix-ui-primitives/radix-ui-react-popover-popovertrigger.md) |
@@ -182,21 +181,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [MenubarMenu](bits-ui-menubarmenu.md) |
 | 0.26 | 3 | [ScrollAreaScrollbarAuto](bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](bits-ui-scrollareascrollbarscroll.md) |
 | 0.26 | 1 | [SwitchTest](../sveltejs-kit/tests-switchtest.md) |
-| 0.26 | 1 | [ToggleTest](../sveltejs-kit/tests-toggletest.md) |
 | 0.26 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
+| 0.26 | 1 | [ToggleTest](../sveltejs-kit/tests-toggletest.md) |
 | 0.26 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.26 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
-| 0.26 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
-| 0.26 | 4 | [CheckboxInput](bits-ui-checkboxinput.md), [DateFieldHiddenInput](bits-ui-datefieldhiddeninput.md), [RadioGroupInput](bits-ui-radiogroupinput.md), [RatingGroupInput](bits-ui-ratinggroupinput.md) |
+| 0.26 | 6 | [CheckboxInput](bits-ui-checkboxinput.md), [DateFieldHiddenInput](bits-ui-datefieldhiddeninput.md), [RadioGroupInput](bits-ui-radiogroupinput.md), [RatingGroupInput](bits-ui-ratinggroupinput.md), [SwitchInput](bits-ui-switchinput.md), [TimeFieldHiddenInput](bits-ui-timefieldhiddeninput.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 6. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/copy-code-button.svelte`
-- Read on 2026-12-02
-- Fingerprint `5db3d0bf10c1`
+- Read on 2026-12-04
+- Fingerprint `015abeaa1d4d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 56.41
+version: 5.1.0
+score: 54.52
 dimensions:
   accessibility: 0.6316
   api-design: 0.5
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.1
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -44,14 +44,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/textfields/TextFieldsExampleSourceUrl.kt:TextFieldWithState
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/textfields/TextFieldsExampleSourceUrl.kt:TextFieldWithPrefixSuffixButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8601ceb29bc4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ab6d932412a6
 ---
 
 # TextFieldWithIconToggleButton
 
-[← all components](../../README.md) · 56.4 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 54.5 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -61,7 +61,7 @@ fingerprint: 8601ceb29bc4
 radar-beta
   title TextFieldWithIconToggleButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
-  curve c["TextFieldWithIconToggleButton"]{0.632, 1.000, 0.500, 0.100, 0.000, 0.333, 1.000, 1.000, 0.300, 1.000}
+  curve c["TextFieldWithIconToggleButton"]{0.632, 1.000, 0.500, 0.100, 0.000, 0.000, 1.000, 1.000, 0.300, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,9 +74,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 3 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -96,7 +96,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 19 runtime dependencies against a threshold of 3. |
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -110,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,7 +129,7 @@ TextField                     1 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TextFieldIconToggleButton](spark-textfieldicontogglebutton.md) | — | 78.1 |
+| [TextFieldIconToggleButton](spark-textfieldicontogglebutton.md) | — | 87.1 |
 
 ## How it compares
 
@@ -144,9 +143,9 @@ quadrantChart
     TextFieldMandatoryWithHelper +2 tied: [0.80, 0.46]
     TextFieldWithPrefixSuffixButton: [0.79, 0.46]
     TextFieldWithIconButton: [0.59, 0.46]
-    TextFieldWithButton: [0.42, 0.39]
-    TextFieldWithDropdown: [0.26, 0.37]
-    CheckboxSample: [0.09, 0.67]
+    TextFieldWithButton: [0.42, 0.40]
+    TextFieldWithDropdown: [0.26, 0.39]
+    CheckboxSample: [0.09, 0.65]
     Input · dumi: [0.08, 0.90]
 ```
 
@@ -168,22 +167,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [Input · dumi](../umijs-dumi/dumi-input.md) |
 | 0.31 | 1 | [Input · playground-react](../tailwindlabs-headlessui/playground-react-input.md) |
 | 0.32 | 1 | [ChipInput](spark-catalog-chipinput.md) |
-| 0.33 | 1 | [TextFieldUIView](../leboncoin-spark-ios/spark-textfielduiview.md) |
 | 0.33 | 5 | [CustomItemsDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-customitemsdropdown.md), [CustomItemsDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-customitemsdropdown.md), [MultiSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-multiselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-singleselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-singleselectdropdown.md) |
 | 0.33 | 1 | [FileUploadMultipleSamples](spark-fileuploadmultiplesamples.md) |
-| 0.34 | 1 | [TextEditorUIView](../leboncoin-spark-ios/spark-texteditoruiview.md) |
 | 0.34 | 1 | [FileUploadWrapperSamples](spark-fileuploadwrappersamples.md) |
 | 0.34 | 1 | [IconButtonBellShakeScenario](spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.34 | 1 | [ButtonStaticScenario](spark-catalog-buttonstaticscenario.md) |
 | 0.34 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
 | 0.34 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
-| 0.35 | 1 | [HiddenInput](../huntabyte-bits-ui/bits-ui-hiddeninput.md) |
 | 0.35 | 2 | [FileUploadCustomButtonSamples](spark-fileuploadcustombuttonsamples.md), [FileUploadSamples](spark-fileuploadsamples.md) |
+| 0.35 | 1 | [HiddenInput](../huntabyte-bits-ui/bits-ui-hiddeninput.md) |
 | 0.35 | 1 | [AppIcon](spark-catalog-appicon.md) |
 | 0.36 | 2 | [MultiChoiceComboBoxSample](spark-multichoicecomboboxsample.md), [SingleChoiceComboBoxSample](spark-singlechoicecomboboxsample.md) |
 | 0.36 | 5 | [IconsTabsSample](spark-catalog-iconstabssample.md), [MultiSelectDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-multiselectdropdown.md), [ScrollableTabsSample](spark-catalog-scrollabletabssample.md), [TabSimpleSample](spark-catalog-tabsimplesample.md), [TabWithBadgeSample](spark-catalog-tabwithbadgesample.md) |
 | 0.36 | 2 | [MultipleFilesConcatenatedExample](spark-catalog-multiplefilesconcatenatedexample.md), [MultipleFilesReplacedExample](spark-catalog-multiplefilesreplacedexample.md) |
 | 0.36 | 2 | [ButtonIntentScenario](spark-catalog-buttonintentscenario.md), [ButtonLoadingScenario](spark-catalog-buttonloadingscenario.md) |
+| 0.36 | 1 | [Example](spark-catalog-example.md) |
+| 0.36 | 1 | [UploadProgressErrorExample](spark-catalog-uploadprogresserrorexample.md) |
 
 > [!NOTE]
 >
@@ -192,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/textfields/TextFieldsExampleSourceUrl.kt`
-- Read on 2026-12-02
-- Fingerprint `8601ceb29bc4`
+- Read on 2026-12-04
+- Fingerprint `ab6d932412a6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

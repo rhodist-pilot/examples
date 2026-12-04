@@ -42,9 +42,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/popover/popover.tsx:Popover
   - NG-ZORRO/ng-zorro-antd#components/tree-view/tree-view.ts:NzTreeView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5cefe36c7316
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 79c67ac48c0c
 ---
 
 # Menubar
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -109,12 +109,6 @@ radar-beta
 | `packages/react/menubar/src/menubar.tsx:382` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
 | `packages/react/menubar/src/menubar.tsx:639` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 5 elements, nested 5 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -145,12 +139,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Menubar: [0.93, 0.50] radius: 8, color: #1a7f37
     Menu · headlessui/react: [0.82, 0.66]
-    Accordion: [0.59, 0.16]
-    Tooltip · headlessui/react: [0.37, 0.10]
-    Popover: [0.30, 0.49]
+    Accordion: [0.58, 0.16]
+    Tooltip · headlessui/react: [0.38, 0.10]
+    Popover: [0.31, 0.49]
     NzTreeView: [0.30, 0.67]
-    Toolbar: [0.21, 0.68]
-    RadioGroupItem: [0.19, 0.52]
+    Toolbar: [0.20, 0.68]
+    RadioGroupItem: [0.18, 0.52]
     Collapsible: [0.08, 0.42]
 ```
 
@@ -179,8 +173,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [Tabs](radix-ui-react-tabs-tabs.md) |
 | 0.22 | 1 | [Menu · @radix-ui/react-menu](radix-ui-react-menu-menu.md) |
 | 0.22 | 1 | [SliderThumb](radix-ui-react-slider-sliderthumb.md) |
-| 0.22 | 1 | [MenuContent](radix-ui-react-menu-menucontent.md) |
 | 0.22 | 1 | [Field](../tailwindlabs-headlessui/headlessui-react-field.md) |
+| 0.22 | 1 | [MenuContent](radix-ui-react-menu-menucontent.md) |
 | 0.22 | 1 | [MenuSub](radix-ui-react-menu-menusub.md) |
 | 0.23 | 3 | [ContextMenu](radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](radix-ui-react-hover-card-hovercard.md) |
 | 0.23 | 1 | [NzGraphEdge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphedge.md) |
@@ -193,8 +187,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [Tooltip · @radix-ui/react-tooltip](radix-ui-react-tooltip-tooltip.md) |
 | 0.24 | 1 | [MenuItem](../tailwindlabs-headlessui/headlessui-react-menuitem.md) |
 | 0.24 | 1 | [MenuSubContent](radix-ui-react-menu-menusubcontent.md) |
-| 0.24 | 3 | [ContextMenuSub](radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](radix-ui-react-menubar-menubarsub.md) |
 | 0.24 | 3 | [Checkbox](radix-ui-react-checkbox-checkbox.md), [Radio](radix-ui-react-radio-group-radio.md), [Switch](radix-ui-react-switch-switch.md) |
+| 0.24 | 3 | [ContextMenuSub](radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](radix-ui-react-menubar-menubarsub.md) |
 
 > [!NOTE]
 >
@@ -203,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/menubar/src/menubar.tsx`
-- Read on 2026-12-02
-- Fingerprint `5cefe36c7316`
+- Read on 2026-12-04
+- Fingerprint `79c67ac48c0c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

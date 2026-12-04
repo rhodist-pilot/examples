@@ -5,17 +5,17 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 80.46
+version: 5.1.0
+score: 78
 dimensions:
   accessibility: null
   api-design: 1
-  code-quality: 0.8333
+  code-quality: 0.7958
   composition: 1
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.86
@@ -34,18 +34,18 @@ failing:
 similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/tracker/ProgressTracker.kt:ProgressTrackerColumn
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/tracker/ProgressTracker.kt:ProgressTrackerRow
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipDashed.kt:ChipDashed
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/card/CardConfigurator.kt:ConfiguredCard
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipOutlined.kt:ChipOutlined
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/navigation/NavHost.kt:NavHostSpark
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/ComponentsScreen.kt:ComponentsListScreen
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6af74d1fe705
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6600dd725cae
 ---
 
 # ProgressTracker
 
-[← all components](../../README.md) · 80.5 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 78.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -55,7 +55,7 @@ fingerprint: 6af74d1fe705
 radar-beta
   title ProgressTracker
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ProgressTracker"]{1.000, 1.000, 0.071, 0.860, 0.333, 0.833, 1.000, 1.000, 1.000, 1.000}
+  curve c["ProgressTracker"]{1.000, 1.000, 0.071, 0.860, 0.000, 0.796, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,9 +68,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 5 | 100% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 80% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 2 · 1 could not be checked | 100% |
@@ -101,7 +101,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,14 +120,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ProgressTracker: [0.93, 0.50] radius: 8, color: #1a7f37
-    ProgressTrackerColumn +1 tied: [0.82, 0.55]
-    ChipDashed: [0.33, 0.64]
-    ConfiguredCard: [0.18, 0.29]
-    ChipOutlined +1 tied: [0.16, 0.64]
-    NavHostSpark: [0.13, 0.27]
-    ComponentsListScreen: [0.10, 0.10]
-    Circular: [0.09, 0.55]
-    Badge: [0.08, 0.56]
+    ProgressTrackerColumn +1 tied: [0.82, 0.59]
+    ConfiguredCard: [0.19, 0.29]
+    NavHostSpark: [0.14, 0.27]
+    ComponentsListScreen: [0.11, 0.10]
+    Circular: [0.10, 0.61]
+    Badge: [0.09, 0.61]
+    ModeWatcherFull: [0.09, 0.29]
+    ComponentConfiguratorItem +1 tied: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -140,9 +139,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.12 | 2 | [ProgressTrackerColumn](spark-progresstrackercolumn.md), [ProgressTrackerRow](spark-progresstrackerrow.md) |
-| 0.22 | 1 | [ChipDashed](spark-chipdashed.md) |
 | 0.25 | 1 | [ConfiguredCard](spark-catalog-configuredcard.md) |
-| 0.25 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
 | 0.26 | 1 | [NavHostSpark](spark-catalog-navhostspark.md) |
 | 0.26 | 1 | [ComponentsListScreen](spark-catalog-spark-catalog-configurator-componentsscreen-b250e923-componentslistscreen.md) |
 | 0.27 | 1 | [Circular](spark-circular.md) |
@@ -152,35 +149,35 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [ExampleItem](spark-catalog-exampleitem.md) |
 | 0.28 | 1 | [SparkUIRatingInput](../leboncoin-spark-ios/spark-sparkuiratinginput.md) |
 | 0.28 | 1 | [CalendarSelectsTest](../sveltejs-kit/tests-calendarselectstest.md) |
-| 0.28 | 1 | [Component](spark-catalog-component.md) |
 | 0.28 | 2 | [MainButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-supportbutton.md) |
+| 0.28 | 1 | [Component](spark-catalog-component.md) |
 | 0.28 | 1 | [Segmented](../ant-design-ant-design/antd-segmented.md) |
 | 0.28 | 1 | [RatingSimpleLarge](spark-ratingsimplelarge.md) |
 | 0.28 | 2 | [MainButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-supportbutton.md) |
 | 0.28 | 1 | [Vertical](spark-vertical.md) |
 | 0.28 | 1 | [Horizontal](spark-horizontal.md) |
-| 0.28 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
 | 0.28 | 1 | [FontScaleItem](spark-catalog-fontscaleitem.md) |
+| 0.28 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
+| 0.28 | 1 | [WaFormatBytes](../shoelace-style-webawesome/awesome-me-webawesome-waformatbytes.md) |
 | 0.28 | 1 | [ConfiguratorComponentsScreen](spark-catalog-configuratorcomponentsscreen.md) |
-| 0.29 | 1 | [WaFormatBytes](../shoelace-style-webawesome/awesome-me-webawesome-waformatbytes.md) |
 | 0.29 | 1 | [AcmeFormElement](../acme-design-system/fixture-feature-lit-base-class-acmeformelement.md) |
 | 0.29 | 2 | [Button](../mui-base-ui/base-ui-react-button.md), [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) |
 | 0.29 | 1 | [WaFormatNumber](../shoelace-style-webawesome/awesome-me-webawesome-waformatnumber.md) |
 | 0.29 | 1 | [Spinner](spark-spinner.md) |
-| 0.29 | 1 | [Progressbar](spark-progressbar.md) |
 | 0.29 | 1 | [Illustration](spark-illustration.md) |
-| 0.29 | 1 | [BadgeIntentPreview](spark-badgeintentpreview.md) |
+| 0.29 | 1 | [Progressbar](spark-progressbar.md) |
 | 0.29 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
-| 0.29 | 2 | [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md), [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) |
+| 0.29 | 1 | [BadgeIntentPreview](spark-badgeintentpreview.md) |
+| 0.29 | 5 | [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md), [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md), [DialogClose](../mui-base-ui/base-ui-react-dialogclose.md), [FilterDropdownClear](../mui-base-ui/base-ui-react-filterdropdownclear.md), [PopoverClose](../mui-base-ui/base-ui-react-popoverclose.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 5. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/progress/tracker/ProgressTracker.kt`
-- Read on 2026-12-02
-- Fingerprint `6af74d1fe705`
+- Read on 2026-12-04
+- Fingerprint `6600dd725cae`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

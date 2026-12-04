@@ -43,9 +43,9 @@ similar:
   - sveltejs/kit#tests/src/tests/utilities/is-using-keyboard/is-using-keyboard-test.svelte:IsUsingKeyboardTest
   - sveltejs/svelte#src/compiler/legacy.js:Legacy
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 01ffcc3a2647
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2527372a25d5
 ---
 
 # ScrollLock
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,12 +102,6 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 No elements. Rhodist read the component, and it renders nothing itself, like a provider or a component that only adds behavior.
@@ -124,13 +118,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ScrollLock: [0.93, 0.50] radius: 8, color: #1a7f37
-    DraggableCore: [0.82, 0.22]
-    AppCss +8 tied: [0.69, 0.36]
-    ColorSample +2 tied: [0.67, 0.41]
-    DefaultRenderEmpty: [0.64, 0.72]
-    SwitchCardPreviewContent: [0.56, 0.89]
-    BadgeIntentPreview: [0.31, 0.90]
-    MockList +3 tied: [0.26, 0.66]
+    DraggableCore: [0.82, 0.18]
+    AppCss +8 tied: [0.69, 0.35]
+    ColorSample +2 tied: [0.67, 0.38]
+    DefaultRenderEmpty: [0.65, 0.75]
+    SwitchCardPreviewContent: [0.51, 0.90]
+    BadgeIntentPreview: [0.32, 0.90]
+    MockList +3 tied: [0.26, 0.68]
     RenderSorter: [0.08, 0.48]
 ```
 
@@ -154,10 +148,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [ButtonDemo](docs-buttondemo.md) |
 | 0.13 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
 | 0.14 | 1 | [StepLabel](../leboncoin-spark-android/spark-steplabel.md) |
-| 0.14 | 1 | [SetUpEdgeToEdgeDialog](../leboncoin-spark-android/spark-setupedgetoedgedialog.md) |
 | 0.14 | 2 | [MemoChildren](../react-component-dialog/rc-component-dialog-memochildren.md), [PopupContent](../react-component-trigger/rc-component-trigger-popupcontent.md) |
-| 0.14 | 3 | [ButtonUISpinner](../leboncoin-spark-ios/spark-buttonuispinner.md), [IconButtonUIView](../leboncoin-spark-ios/spark-iconbuttonuiview.md), [SegmentedGaugeSegmentMarkerUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentmarkeruiview.md) |
+| 0.14 | 1 | [SetUpEdgeToEdgeDialog](../leboncoin-spark-android/spark-setupedgetoedgedialog.md) |
 | 0.14 | 1 | [ContextIsolator](../ant-design-ant-design/antd-contextisolator.md) |
+| 0.14 | 3 | [ButtonUISpinner](../leboncoin-spark-ios/spark-buttonuispinner.md), [IconButtonUIView](../leboncoin-spark-ios/spark-iconbuttonuiview.md), [SegmentedGaugeSegmentMarkerUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentmarkeruiview.md) |
 | 0.14 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
 | 0.14 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
 | 0.14 | 1 | [CheckboxCardImageContentExample](../leboncoin-spark-android/spark-catalog-checkboxcardimagecontentexample.md) |
@@ -169,7 +163,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/utilities/scroll-lock/scroll-lock.svelte`
-- Read on 2026-12-02
-- Fingerprint `01ffcc3a2647`
+- Read on 2026-12-04
+- Fingerprint `2527372a25d5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

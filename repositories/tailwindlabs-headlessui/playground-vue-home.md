@@ -43,9 +43,9 @@ similar:
   - vercel/next.js#dist/esm/pages/_error.js:Error
   - vercel/next.js#dist/esm/pages/_error.js:Error
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 20976124f913
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f44059656130
 ---
 
 # Home
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 53% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 40% | The component delivers 149.3 KB of code from outside its repository, most of it from vue-router. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -155,12 +149,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Home · playground-vue: [0.93, 0.50] radius: 8, color: #1a7f37
     LinearCommand: [0.82, 0.52]
-    FixedWidgets: [0.81, 0.83]
+    FixedWidgets: [0.81, 0.85]
     SimpleTabs: [0.59, 0.54]
-    Error · next +1 tied: [0.44, 0.42]
+    Error · next +1 tied: [0.44, 0.41]
     Disclosure: [0.43, 0.45]
     VercelCommand: [0.15, 0.52]
-    CommandPalette: [0.13, 0.36]
+    CommandPalette: [0.13, 0.35]
     AdaptativeStackIllustrationView: [0.08, 0.90]
 ```
 
@@ -214,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/vue/src/components/Home.vue`
-- Read on 2026-12-02
-- Fingerprint `20976124f913`
+- Read on 2026-12-04
+- Fingerprint `f44059656130`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -45,9 +45,9 @@ similar:
   - ant-design/ant-design#components/tag/index.tsx:Tag
   - ant-design/ant-design#components/list/index.tsx:List
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6660dc3c9cc9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a4fcdd681ac5
 ---
 
 # Card
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 13%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -111,7 +111,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -139,7 +138,7 @@ quadrantChart
     Tag: [0.26, 0.47]
     List: [0.20, 0.41]
     DrawerPanel: [0.16, 0.28]
-    List.Item: [0.14, 0.44]
+    List.Item: [0.15, 0.44]
     Spin: [0.08, 0.66]
 ```
 
@@ -159,17 +158,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [DrawerPanel](antd-drawerpanel.md) |
 | 0.40 | 1 | [List.Item](antd-list-item.md) |
 | 0.40 | 1 | [Spin](antd-spin.md) |
-| 0.40 | 1 | [Card.Meta](antd-card-meta.md) |
+| 0.41 | 1 | [Card.Meta](antd-card-meta.md) |
 | 0.41 | 1 | [PurePanel](antd-components-notification-purepanel-purepanel.md) |
 | 0.41 | 1 | [Empty](antd-components-empty-index-empty.md) |
-| 0.42 | 1 | [Watermark](antd-watermark.md) |
 | 0.42 | 1 | [Skeleton](antd-skeleton.md) |
+| 0.42 | 1 | [Watermark](antd-watermark.md) |
 | 0.42 | 1 | [Result](antd-result.md) |
 | 0.42 | 1 | [Collapse](antd-collapse.md) |
+| 0.43 | 1 | [Badge.Ribbon](antd-badge-ribbon.md) |
 | 0.43 | 1 | [BorderBeam](antd-borderbeam.md) |
 | 0.43 | 1 | [Breadcrumb](antd-breadcrumb.md) |
-| 0.43 | 1 | [Badge.Ribbon](antd-badge-ribbon.md) |
-| 0.43 | 1 | [Transfer](antd-transfer.md) |
+| 0.44 | 1 | [Transfer](antd-transfer.md) |
 | 0.44 | 1 | [SparkAvatar](../leboncoin-spark-android/spark-sparkavatar.md) |
 | 0.44 | 1 | [Carousel](antd-carousel.md) |
 | 0.44 | 1 | [Tree](antd-tree.md) |
@@ -185,17 +184,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [SparkBadgedBox](../leboncoin-spark-android/spark-sparkbadgedbox.md) |
 | 0.45 | 1 | [LabelledDivider](../leboncoin-spark-android/spark-labelleddivider.md) |
 | 0.45 | 1 | [SparkSegmentedGauge](../leboncoin-spark-android/spark-sparksegmentedgauge.md) |
-| 0.46 | 1 | [ButtonSingleSelect](../leboncoin-spark-android/spark-buttonsingleselect.md) |
 | 0.46 | 1 | [SparkToggleLabelledContainer](../leboncoin-spark-android/spark-sparktogglelabelledcontainer.md) |
+| 0.46 | 1 | [ButtonSingleSelect](../leboncoin-spark-android/spark-buttonsingleselect.md) |
 | 0.46 | 1 | [InternalBreadcrumbItem](antd-internalbreadcrumbitem.md) |
-| 0.46 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.46 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
-| 0.46 | 1 | [Autofill](../leboncoin-spark-android/spark-core-autofill.md) |
+| 0.46 | 1 | [CollapsePanel](antd-collapsepanel.md) |
+| 0.46 | 1 | [ComponentPreview](../huntabyte-bits-ui/docs-componentpreview.md) |
 
 ## Where these numbers came from
 
 - Source: `components/card/Card.tsx`
-- Read on 2026-12-02
-- Fingerprint `6660dc3c9cc9`
+- Read on 2026-12-04
+- Fingerprint `a4fcdd681ac5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

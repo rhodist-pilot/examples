@@ -45,9 +45,9 @@ similar:
   - ant-design/ant-design#components/color-picker/components/ColorAlphaInput.tsx:ColorAlphaInput
   - ant-design/ant-design#components/color-picker/components/ColorHexInput.tsx:ColorHexInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 823d333bff9d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ad2e753a8fe8
 ---
 
 # ColorInput
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 17%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -110,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -180,41 +179,40 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
 | 0.37 | 1 | [ColorSteppers](antd-colorsteppers.md) |
 | 0.37 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
-| 0.38 | 1 | [NzRateItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzrateitem.md) |
 | 0.38 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
+| 0.38 | 1 | [NzRateItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzrateitem.md) |
 | 0.38 | 1 | [NgAntdColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-ngantdcolorblock.md) |
 | 0.39 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
 | 0.39 | 1 | [Countdown](antd-countdown.md) |
 | 0.39 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-switch-switch-with-pure-tailwind-50fa8f3c-home.md) |
-| 0.39 | 1 | [BackTop](antd-components-back-top-index-backtop.md) |
-| 0.39 | 1 | [Switch](../acme-design-system/acme-react-switch.md) |
 | 0.39 | 1 | [Checkbox](../acme-design-system/acme-react-checkbox.md) |
+| 0.39 | 1 | [Switch](../acme-design-system/acme-react-switch.md) |
+| 0.39 | 1 | [BackTop](antd-components-back-top-index-backtop.md) |
 | 0.39 | 1 | [TransferHeader](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
 | 0.40 | 1 | [StatisticTimer](antd-statistictimer.md) |
 | 0.40 | 1 | [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
-| 0.40 | 1 | [Scrim](../leboncoin-spark-android/spark-catalog-scrim.md) |
-| 0.40 | 1 | [PropCopy](../huntabyte-bits-ui/docs-propcopy.md) |
 | 0.40 | 1 | [DotsIndicatorDot](../leboncoin-spark-ios/sparkcomponentdotsindicator-dotsindicatordot.md) |
+| 0.40 | 1 | [PropCopy](../huntabyte-bits-ui/docs-propcopy.md) |
+| 0.40 | 1 | [Scrim](../leboncoin-spark-android/spark-catalog-scrim.md) |
 | 0.40 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-multiple-elements-home.md) |
 | 0.40 | 1 | [RawPurePanel](antd-rawpurepanel.md) |
 | 0.41 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
 | 0.41 | 1 | [PurePanel](antd-components-tooltip-purepanel-purepanel.md) |
 | 0.41 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) |
 | 0.41 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
-| 0.41 | 1 | [RatingDisplayStar](../leboncoin-spark-web/spark-ui-components-ratingdisplaystar.md) |
 | 0.41 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
+| 0.41 | 1 | [RatingDisplayStar](../leboncoin-spark-web/spark-ui-components-ratingdisplaystar.md) |
 | 0.41 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
-| 0.41 | 1 | [NzCronExpressionInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressioninput.md) |
-| 0.41 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md) |
+| 0.41 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `components/color-picker/components/ColorInput.tsx`
-- Read on 2026-12-02
-- Fingerprint `823d333bff9d`
+- Read on 2026-12-04
+- Fingerprint `ad2e753a8fe8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

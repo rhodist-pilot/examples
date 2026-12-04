@@ -45,9 +45,9 @@ similar:
   - sveltejs/kit#tests/src/tests/accordion/accordion-multi-test-controlled.svelte:AccordionMultiTestControlled
   - tailwindlabs/headlessui#playgrounds/vue/src/components/popover/popover.vue:Popover
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3dc485deeecd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 756ab55a4c4c
 ---
 
 # NzModalFooter
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -113,12 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 133107 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 45% | Gzipped bundle is 21587 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 5 elements, nested 2 deep: 3 interactive, 4 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -144,7 +138,7 @@ quadrantChart
     y-axis Low quality --> High quality
     NzModalFooter: [0.93, 0.50] radius: 8, color: #1a7f37
     FocusTrap: [0.82, 0.16]
-    CarouselArrow: [0.77, 0.20]
+    CarouselArrow: [0.77, 0.24]
     NzPopconfirm: [0.67, 0.36]
     AccordionMultiTestControlled: [0.38, 0.38]
     Popover: [0.36, 0.10]
@@ -183,8 +177,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [PanelPicker](../ant-design-ant-design/antd-panelpicker.md) |
 | 0.45 | 1 | [NzAffix](ng-zorro-antd-nzaffix.md) |
 | 0.45 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
-| 0.45 | 1 | [ThemeSwitcher](../huntabyte-bits-ui/docs-themeswitcher.md) |
 | 0.45 | 1 | [NzCronExpressionPreview](ng-zorro-antd-nzcronexpressionpreview.md) |
+| 0.45 | 1 | [ThemeSwitcher](../huntabyte-bits-ui/docs-themeswitcher.md) |
 | 0.45 | 1 | [PinInputTest](../sveltejs-kit/tests-pininputtest.md) |
 | 0.45 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
 | 0.45 | 1 | [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
@@ -205,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/modal/modal-footer.component.ts`
-- Read on 2026-12-02
-- Fingerprint `3dc485deeecd`
+- Read on 2026-12-04
+- Fingerprint `756ab55a4c4c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

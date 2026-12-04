@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 67.64
+version: 5.1.0
+score: 68.81
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.86
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 11
 failing:
   - component-description
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/text/DropdownExamples.kt:CustomItemsDropdown
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/textfields/DropdownExamples.kt:CustomItemsDropdown
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8a9fbf24673f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 04ecbfe210e4
 ---
 
 # SingleChoiceComboBoxFilteringSample
 
-[← all components](../../README.md) · 67.6 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 68.8 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,8 +57,8 @@ fingerprint: 8a9fbf24673f
 ```mermaid
 radar-beta
   title SingleChoiceComboBoxFilteringSample
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["SingleChoiceComboBoxFilteringSample"]{1.000, 0.500, 0.100, 0.860, 0.333, 1.000, 1.000, 0.000, 0.375, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["SingleChoiceComboBoxFilteringSample"]{1.000, 0.500, 0.100, 0.860, 0.333, 1.000, 1.000, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,14 +73,14 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -120,7 +119,7 @@ SingleChoiceComboBox  1 styles
 | Component | From | Score |
 | :--- | :--- | ---: |
 | LaunchedEffect | — | _not audited_ |
-| [SingleChoiceComboBox](spark-singlechoicecombobox.md) | — | 87.3 |
+| [SingleChoiceComboBox](spark-singlechoicecombobox.md) | — | 87.7 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -133,12 +132,12 @@ quadrantChart
     y-axis Low quality --> High quality
     SingleChoiceComboBoxFilteringSample: [0.93, 0.50] radius: 8, color: #1a7f37
     MultiChoiceComboBoxSample +1 tied: [0.82, 0.54]
-    ComboBoxFilterScenario: [0.64, 0.19]
-    CustomItemsDropdown · spark-catalog +4 tied: [0.39, 0.28]
-    StepperAnimateScenario +1 tied: [0.39, 0.19]
-    FileUploadPreviewWebViewer: [0.21, 0.75]
+    ComboBoxFilterScenario: [0.64, 0.18]
+    CustomItemsDropdown · spark-catalog +4 tied: [0.39, 0.25]
+    StepperAnimateScenario +1 tied: [0.39, 0.18]
+    FileUploadPreviewWebViewer: [0.22, 0.67]
     IllustrationContent · spark-catalog +1 tied: [0.08, 0.13]
-    IconsTabsSample +4 tied: [0.08, 0.28]
+    IconsTabsSample +4 tied: [0.08, 0.25]
     AppIcon: [0.08, 0.10]
 ```
 
@@ -163,11 +162,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [Example](spark-catalog-example.md) |
 | 0.22 | 1 | [ConfiguratorComponentScreen](spark-catalog-configuratorcomponentscreen.md) |
 | 0.22 | 1 | [ProgressTrackerTrackView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackertrackview.md) |
-| 0.23 | 1 | [TrackScrollJank](spark-catalog-trackscrolljank.md) |
+| 0.22 | 1 | [TrackScrollJank](spark-catalog-trackscrolljank.md) |
+| 0.23 | 1 | [ChangeSelectedNavControllerOnPageChange](spark-catalog-changeselectednavcontrolleronpagechange.md) |
 | 0.23 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
 | 0.23 | 1 | [UploadProgressErrorExample](spark-catalog-uploadprogresserrorexample.md) |
 | 0.24 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
-| 0.24 | 1 | [ChangeSelectedNavControllerOnPageChange](spark-catalog-changeselectednavcontrolleronpagechange.md) |
 | 0.24 | 1 | [BitsConfig](../huntabyte-bits-ui/bits-ui-bitsconfig.md) |
 | 0.24 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
 | 0.24 | 1 | [CatchAllPage](../tailwindlabs-headlessui/playground-react-catchallpage.md) |
@@ -183,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/samples/kotlin/com/adevinta/spark/samples/components/combobox/ComboBoxSamples.kt`
-- Read on 2026-12-02
-- Fingerprint `8a9fbf24673f`
+- Read on 2026-12-04
+- Fingerprint `04ecbfe210e4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

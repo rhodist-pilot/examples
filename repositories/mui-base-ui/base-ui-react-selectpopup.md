@@ -41,9 +41,9 @@ similar:
   - tusen-ai/naive-ui#src/notification/src/NotificationContainer.tsx:NotificationContainer
   - mui/base-ui#popover/popup/PopoverPopup.mjs:PopoverPopup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7c8719343823
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4efd4b6d9891
 ---
 
 # SelectPopup
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 65%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -126,9 +126,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -155,14 +153,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SelectPopup: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxInput: [0.82, 0.75]
-    DataTable: [0.52, 0.90]
-    Content: [0.40, 0.90]
-    NotificationContainer: [0.19, 0.53]
-    PopoverPopup: [0.15, 0.68]
-    DialogPopup +1 tied: [0.13, 0.59]
-    MenuPopupPlain: [0.10, 0.60]
-    GroupHeaderWithRef: [0.08, 0.57]
+    ComboboxInput: [0.82, 0.67]
+    DataTable: [0.53, 0.90]
+    Content: [0.40, 0.78]
+    NotificationContainer: [0.19, 0.64]
+    PopoverPopup: [0.15, 0.62]
+    DialogPopup +1 tied: [0.13, 0.56]
+    MenuPopupPlain: [0.10, 0.57]
+    GroupHeaderWithRef: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -186,8 +184,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [TabsIndicator](base-ui-react-tabsindicator.md) |
 | 0.20 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 | 0.21 | 1 | [Placeholder](../ant-design-x/ant-design-x-placeholder.md) |
-| 0.21 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
 | 0.21 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
+| 0.21 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
 | 0.21 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.21 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.22 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
@@ -195,8 +193,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.22 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.22 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
-| 0.22 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
 | 0.22 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
+| 0.22 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
 | 0.22 | 1 | [DatePicker](../tusen-ai-naive-ui/naive-ui-datepicker.md) |
 | 0.22 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.22 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
@@ -206,8 +204,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [ComboboxChips](base-ui-react-comboboxchips.md) |
 | 0.23 | 1 | [ScrollAreaRoot](base-ui-react-scrollarearoot.md) |
 | 0.23 | 1 | [ComboboxGroup](base-ui-react-comboboxgroup.md) |
-| 0.23 | 1 | [NavigationMenuList](base-ui-react-navigationmenulist.md) |
 | 0.23 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
+| 0.23 | 1 | [NavigationMenuList](base-ui-react-navigationmenulist.md) |
 | 0.23 | 2 | [FieldsetRoot](base-ui-react-fieldsetroot.md), [ToolbarGroup](base-ui-react-toolbargroup.md) |
 | 0.23 | 2 | [AvatarRoot](base-ui-react-avatarroot.md), [ComboboxChip](base-ui-react-comboboxchip.md) |
 
@@ -218,7 +216,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `select/popup/SelectPopup.mjs`
-- Read on 2026-12-02
-- Fingerprint `7c8719343823`
+- Read on 2026-12-04
+- Fingerprint `4efd4b6d9891`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

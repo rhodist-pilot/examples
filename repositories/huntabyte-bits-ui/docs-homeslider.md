@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-ticks.svelte:SliderDemoTicks
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-custom-steps.svelte:SliderDemoCustomSteps
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4f96a3a56f41
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3d93dc78f371
 ---
 
 # HomeSlider
@@ -148,13 +148,13 @@ quadrantChart
     y-axis Low quality --> High quality
     HomeSlider: [0.93, 0.50] radius: 8, color: #1a7f37
     SliderDemoMultiple +3 tied: [0.82, 0.40]
-    SliderDemoCustomSteps: [0.34, 0.40]
+    SliderDemoCustomSteps: [0.33, 0.40]
     ContextMenuRapidTest: [0.31, 0.58]
     RangeCal +5 tied: [0.20, 0.33]
-    CheckboxDemo +1 tied: [0.10, 0.45]
+    CheckboxDemo +1 tied: [0.09, 0.45]
     BorderIllustrationView +2 tied: [0.09, 0.90]
-    LabeledSwitchGroupExample: [0.08, 0.55]
     Loader: [0.08, 0.47]
+    LabeledSwitchGroupExample: [0.08, 0.51]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -171,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 6 | [RangeCal](docs-rangecal.md), [RangeCalendarDemo](docs-rangecalendardemo.md), [RangeCalendarDemoExcludeDisabled](docs-rangecalendardemoexcludedisabled.md), [RangeCalendarDemoMax](docs-rangecalendardemomax.md), [RangeCalendarDemoMin](docs-rangecalendardemomin.md), [RangeCalendarDemoMinMax](docs-rangecalendardemominmax.md) |
 | 0.19 | 2 | [CheckboxDemo](docs-checkboxdemo.md), [LabelDemo](docs-labeldemo.md) |
 | 0.19 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
+| 0.19 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
 | 0.19 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
-| 0.20 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
 | 0.20 | 1 | [SwitchDemo](docs-switchdemo.md) |
 | 0.20 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.20 | 1 | [ToggleDemo](docs-toggledemo.md) |
@@ -199,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/homepage/home-slider.svelte`
-- Read on 2026-12-02
-- Fingerprint `4f96a3a56f41`
+- Read on 2026-12-04
+- Fingerprint `3d93dc78f371`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

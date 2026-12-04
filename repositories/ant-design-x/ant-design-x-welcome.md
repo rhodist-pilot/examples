@@ -41,9 +41,9 @@ similar:
   - mui/base-ui#menu/positioner/MenuPositioner.mjs:MenuPositioner
   - ant-design/x#es/bubble/System.js:ForwardSystemBubble
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4757c41cf536
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e2d9944e7690
 ---
 
 # Welcome
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 75% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 79% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -106,7 +106,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
-| Dependency weight | Performance | 37% | The component delivers 167.5 KB of code from outside its repository, most of it from @ant-design/cssinjs, @rc-component/util, @ant-design/cssinjs-utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Dependency weight | Performance | 37% | The component delivers 167.6 KB of code from outside its repository, most of it from @ant-design/cssinjs, @rc-component/util, @ant-design/cssinjs-utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
@@ -125,9 +125,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -156,11 +154,11 @@ quadrantChart
     y-axis Low quality --> High quality
     Welcome: [0.93, 0.50] radius: 8, color: #1a7f37
     PopoverPositioner: [0.82, 0.47]
-    SelectPositioner: [0.62, 0.30]
+    SelectPositioner: [0.61, 0.30]
     ComboboxPositioner: [0.54, 0.39]
     MenuPositioner: [0.41, 0.39]
     ForwardSystemBubble: [0.24, 0.43]
-    Menubar: [0.12, 0.55]
+    Menubar: [0.13, 0.55]
     ForwardDividerBubble: [0.09, 0.43]
     Tour: [0.08, 0.90]
 ```
@@ -183,14 +181,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
 | 0.17 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.17 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
-| 0.18 | 1 | [NavigationMenuPositioner](../mui-base-ui/base-ui-react-navigationmenupositioner.md) |
+| 0.17 | 1 | [NavigationMenuPositioner](../mui-base-ui/base-ui-react-navigationmenupositioner.md) |
 | 0.18 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
 | 0.18 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
 | 0.18 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
 | 0.18 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
 | 0.18 | 1 | [TabsList](../mui-base-ui/base-ui-react-tabslist.md) |
 | 0.18 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
-| 0.19 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
+| 0.18 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
 | 0.19 | 2 | [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md), [ToolbarGroup](../mui-base-ui/base-ui-react-toolbargroup.md) |
 | 0.19 | 1 | [Content](../react-component-dialog/rc-component-dialog-content.md) |
 | 0.19 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
@@ -203,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [MenuPopupPlain](../mui-base-ui/base-ui-react-menupopupplain.md) |
 | 0.20 | 1 | [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) |
 | 0.20 | 1 | [NumberFieldScrubArea](../mui-base-ui/base-ui-react-numberfieldscrubarea.md) |
-| 0.21 | 1 | [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) |
+| 0.20 | 1 | [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) |
 | 0.21 | 2 | [DialogPopup](../mui-base-ui/base-ui-react-dialogpopup.md), [DrawerPopup](../mui-base-ui/base-ui-react-drawerpopup.md) |
 | 0.21 | 1 | [ToastRoot](../mui-base-ui/base-ui-react-toastroot.md) |
 
@@ -214,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/welcome/index.js`
-- Read on 2026-12-02
-- Fingerprint `4757c41cf536`
+- Read on 2026-12-04
+- Fingerprint `e2d9944e7690`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

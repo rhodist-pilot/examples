@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-vertical.svelte:SliderDemoVertical
   - huntabyte/bits-ui#docs/src/lib/components/icons/switch-off.svelte:SwitchOff
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a60f2429eac9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9cf1c6e0e91a
 ---
 
 # ProgressDemo
@@ -135,12 +135,12 @@ quadrantChart
     y-axis Low quality --> High quality
     ProgressDemo: [0.93, 0.50] radius: 8, color: #1a7f37
     MeterDemo: [0.82, 0.52]
-    InputOTPSlot: [0.53, 0.86]
-    SliderDemo +1 tied: [0.47, 0.58]
-    SwitchOff +1 tied: [0.45, 0.59]
-    CustomPortalContainer: [0.32, 0.40]
-    CalendarDemoPresets: [0.10, 0.42]
-    DataAttrsValueContent +1 tied: [0.08, 0.68]
+    InputOTPSlot: [0.53, 0.89]
+    SliderDemo +1 tied: [0.47, 0.59]
+    SwitchOff +1 tied: [0.45, 0.61]
+    CustomPortalContainer: [0.32, 0.38]
+    CalendarDemoPresets: [0.10, 0.41]
+    DataAttrsValueContent +1 tied: [0.09, 0.70]
     FilterExample: [0.08, 0.10]
 ```
 
@@ -167,8 +167,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [Toc](docs-toc.md) |
 | 0.15 | 1 | [ToggleDemo](docs-toggledemo.md) |
 | 0.16 | 1 | [EnergyRatingExample](../leboncoin-spark-android/spark-catalog-energyratingexample.md) |
-| 0.16 | 1 | [RatingSimpleSample](../leboncoin-spark-android/spark-catalog-ratingsimplesample.md) |
 | 0.16 | 1 | [SwitchDemo](docs-switchdemo.md) |
+| 0.16 | 1 | [RatingSimpleSample](../leboncoin-spark-android/spark-catalog-ratingsimplesample.md) |
 | 0.16 | 2 | [CustomColorsExample](../leboncoin-spark-android/spark-catalog-customcolorsexample.md), [ThreeSegmentTypesExample](../leboncoin-spark-android/spark-catalog-threesegmenttypesexample.md) |
 | 0.16 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.16 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
@@ -178,15 +178,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) |
 | 0.17 | 1 | [SparkUIDivider](../leboncoin-spark-ios/spark-sparkuidivider.md) |
 | 0.17 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
-| 0.17 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
+| 0.17 | 1 | [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
 | 0.17 | 1 | [SeparatorDemo](docs-separatordemo.md) |
 | 0.17 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.17 | 1 | [ContentTypesExample](../leboncoin-spark-android/spark-catalog-contenttypesexample.md) |
 | 0.17 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
-| 0.17 | 1 | [FiveSegmentTypesExample](../leboncoin-spark-android/spark-catalog-fivesegmenttypesexample.md) |
 | 0.17 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
-| 0.18 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
-| 0.18 | 1 | [MeterDemoCustom](docs-meterdemocustom.md) |
+| 0.17 | 1 | [FiveSegmentTypesExample](../leboncoin-spark-android/spark-catalog-fivesegmenttypesexample.md) |
+| 0.18 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
 
 > [!NOTE]
 >
@@ -195,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/progress-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `a60f2429eac9`
+- Read on 2026-12-04
+- Fingerprint `9cf1c6e0e91a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

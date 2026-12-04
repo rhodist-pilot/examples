@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/segmented/index.tsx:Segmented
   - ant-design/ant-design#components/auto-complete/AutoComplete.tsx:RefAutoComplete
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6e01d86ac800
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3450f9e94c97
 ---
 
 # Select
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 69%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 18%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -111,7 +111,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,12 +146,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Select: [0.93, 0.50] radius: 8, color: #1a7f37
     TreeSelect: [0.82, 0.46]
-    Cascader: [0.38, 0.40]
-    Base: [0.20, 0.10]
-    Segmented: [0.16, 0.50]
-    RefAutoComplete: [0.16, 0.40]
+    Cascader: [0.37, 0.40]
+    Base: [0.19, 0.10]
+    Segmented: [0.15, 0.50]
+    RefAutoComplete: [0.15, 0.40]
     NzGraphEdge: [0.10, 0.37]
-    Form: [0.09, 0.53]
+    Form: [0.08, 0.53]
     Popover: [0.08, 0.48]
 ```
 
@@ -175,33 +174,33 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [Input.TextArea](antd-input-textarea.md) |
 | 0.39 | 1 | [NzSteps](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsteps.md) |
 | 0.39 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
-| 0.40 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
-| 0.40 | 1 | [Listy](antd-listy.md) |
+| 0.39 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.40 | 1 | [Tooltip · antd](antd-tooltip.md) |
+| 0.40 | 1 | [Listy](antd-listy.md) |
 | 0.40 | 1 | [AlertDialog](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.40 | 1 | [AccordionItem](../radix-ui-primitives/radix-ui-react-accordion-accordionitem.md) |
 | 0.40 | 1 | [NzColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcolorblock.md) |
+| 0.40 | 1 | [AccordionTrigger](../radix-ui-primitives/radix-ui-react-accordion-accordiontrigger.md) |
 | 0.40 | 1 | [Collapse](antd-collapse.md) |
 | 0.40 | 1 | [ConfigProvider](antd-configprovider.md) |
-| 0.40 | 1 | [AccordionTrigger](../radix-ui-primitives/radix-ui-react-accordion-accordiontrigger.md) |
-| 0.41 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
+| 0.40 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
 | 0.41 | 1 | [Slider](../radix-ui-primitives/radix-ui-react-slider-slider.md) |
 | 0.41 | 1 | [NzSpaceCompact](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzspacecompact.md) |
-| 0.41 | 1 | [Image](antd-image.md) |
 | 0.41 | 1 | [Menu](../tailwindlabs-headlessui/headlessui-react-menu.md) |
+| 0.41 | 1 | [Image](antd-image.md) |
 | 0.41 | 1 | [NzBadge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbadge.md) |
 | 0.41 | 1 | [Layout](antd-layout.md) |
 | 0.41 | 1 | [Typography](antd-typography.md) |
-| 0.41 | 1 | [NzFloatButtonGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.41 | 3 | [Layout.Content](antd-layout-content.md), [Layout.Footer](antd-layout-footer.md), [Layout.Header](antd-layout-header.md) |
+| 0.41 | 1 | [NzCountdown](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcountdown.md) |
 | 0.41 | 1 | [NzDivider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdivider.md) |
 | 0.41 | 1 | [SliderThumb](../radix-ui-primitives/radix-ui-react-slider-sliderthumb.md) |
-| 0.41 | 1 | [NzCountdown](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcountdown.md) |
+| 0.41 | 1 | [NzFloatButtonGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.41 | 1 | [HookModal](antd-hookmodal.md) |
 | 0.41 | 1 | [OverrideProvider](antd-overrideprovider.md) |
 | 0.41 | 1 | [Tooltip · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
-| 0.42 | 1 | [StatisticTimer](antd-statistictimer.md) |
 | 0.42 | 1 | [Portal](../tailwindlabs-headlessui/headlessui-react-portal.md) |
+| 0.42 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
 
 > [!NOTE]
 >
@@ -210,7 +209,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/select/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `6e01d86ac800`
+- Read on 2026-12-04
+- Fingerprint `3450f9e94c97`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

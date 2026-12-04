@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-web#documentation/helpers/TokenPreview/index.tsx:SpacingValue
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/Border/Illustration/BorderIllustrationView.swift:BorderIllustrationView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9d06d79bd94f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cf1e7db68465
 ---
 
 # ComputedValue
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -106,12 +106,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -135,11 +129,11 @@ quadrantChart
     RelativeLineHeight: [0.82, 0.50]
     CssVariableValue +2 tied: [0.42, 0.49]
     BorderIllustrationView +2 tied: [0.14, 0.90]
-    LabeledSwitchGroupExample: [0.14, 0.68]
+    LabeledSwitchGroupExample: [0.14, 0.66]
     ColorItemShape: [0.14, 0.89]
-    InputOTP.Separator: [0.13, 0.83]
+    InputOTP.Separator: [0.13, 0.85]
     CheckboxDemo +1 tied: [0.11, 0.62]
-    DropdownRenderOption: [0.08, 0.61]
+    DropdownRenderOption: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,7 +163,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.18 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.18 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
-| 0.19 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
+| 0.18 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.19 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
 | 0.19 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.19 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
@@ -180,7 +174,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
 | 0.20 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
 | 0.20 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
-| 0.20 | 2 | [SandpackLayout · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpacklayout.md), [SandpackLayout · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpacklayout.md) |
+| 0.20 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
+| 0.20 | 1 | [SandpackLayout](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpacklayout.md) |
 
 > [!NOTE]
 >
@@ -189,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `documentation/helpers/TokenPreview/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `9d06d79bd94f`
+- Read on 2026-12-04
+- Fingerprint `cf1e7db68465`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

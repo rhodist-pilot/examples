@@ -39,9 +39,9 @@ similar:
   - tusen-ai/naive-ui#src/data-table/src/MainTable.tsx:MainTable
   - tusen-ai/naive-ui#src/message/src/Message.tsx:Message
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d09a7030564a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2810a5bcddaa
 ---
 
 # Skeleton.Avatar
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -99,7 +99,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -125,13 +124,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Skeleton.Avatar: [0.93, 0.50] radius: 8, color: #1a7f37
     WaSkeleton: [0.82, 0.39]
-    NotificationContainer: [0.41, 0.25]
-    InputOTP.Separator: [0.36, 0.46]
-    MainTable: [0.24, 0.34]
-    Message: [0.21, 0.20]
+    NotificationContainer: [0.41, 0.28]
+    InputOTP.Separator: [0.36, 0.47]
+    MainTable: [0.24, 0.37]
+    Message: [0.21, 0.23]
     Home · playground-react +2 tied: [0.12, 0.10]
     Skeleton.Button: [0.08, 0.47]
-    PurePanel: [0.08, 0.39]
+    CascaderSubmenu: [0.08, 0.28]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -149,8 +148,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 | 0.16 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.17 | 1 | [Skeleton.Button](antd-skeleton-button.md) |
-| 0.17 | 1 | [PurePanel](antd-components-tooltip-purepanel-purepanel.md) |
 | 0.17 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
+| 0.17 | 1 | [PurePanel](antd-components-tooltip-purepanel-purepanel.md) |
 | 0.17 | 1 | [Skeleton.Input](antd-skeleton-input.md) |
 | 0.17 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.17 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
@@ -176,7 +175,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
 | 0.19 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
 | 0.19 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
-| 0.19 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
+| 0.19 | 1 | [ScrollingList.Controls](../leboncoin-spark-web/spark-ui-components-scrollinglist-controls.md) |
+| 0.19 | 2 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md) |
 
 > [!NOTE]
 >
@@ -185,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/skeleton/Avatar.tsx`
-- Read on 2026-12-02
-- Fingerprint `d09a7030564a`
+- Read on 2026-12-04
+- Fingerprint `2810a5bcddaa`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

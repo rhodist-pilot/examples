@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/link-preview-demo-transition.svelte:LinkPreviewDemoTransition
   - huntabyte/bits-ui#docs/src/lib/components/demos/context-menu-demo-transition.svelte:ContextMenuDemoTransition
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c176955897ea
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0fb6d1e72517
 ---
 
 # AlertDialogDemo
@@ -128,15 +128,15 @@ AlertDialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [AlertDialog.Action](../leboncoin-spark-web/spark-ui-components-alertdialog-action.md) | `bits-ui` | 80.3 |
-| [AlertDialog.Cancel](../leboncoin-spark-web/spark-ui-components-alertdialog-cancel.md) | `bits-ui` | 80.3 |
-| [AlertDialog.Content](../leboncoin-spark-web/spark-ui-components-alertdialog-content.md) | `bits-ui` | 76.7 |
-| [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md) | `bits-ui` | 72.5 |
-| [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) | `bits-ui` | 73.9 |
-| [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) | `bits-ui` | 66.8 |
+| [AlertDialog.Action](../leboncoin-spark-web/spark-ui-components-alertdialog-action.md) | `bits-ui` | 81.1 |
+| [AlertDialog.Cancel](../leboncoin-spark-web/spark-ui-components-alertdialog-cancel.md) | `bits-ui` | 81.1 |
+| [AlertDialog.Content](../leboncoin-spark-web/spark-ui-components-alertdialog-content.md) | `bits-ui` | 77.4 |
+| [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md) | `bits-ui` | 73.3 |
+| [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) | `bits-ui` | 74.6 |
+| [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) | `bits-ui` | 67.6 |
 | AlertDialog.Root | `bits-ui` | _not audited_ |
-| [AlertDialog.Title](../leboncoin-spark-web/spark-ui-components-alertdialog-title.md) | `bits-ui` | 73.9 |
-| [AlertDialog.Trigger](../leboncoin-spark-web/spark-ui-components-alertdialog-trigger.md) | `bits-ui` | 80.3 |
+| [AlertDialog.Title](../leboncoin-spark-web/spark-ui-components-alertdialog-title.md) | `bits-ui` | 74.6 |
+| [AlertDialog.Trigger](../leboncoin-spark-web/spark-ui-components-alertdialog-trigger.md) | `bits-ui` | 81.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -155,7 +155,7 @@ quadrantChart
     SelectDemoCustomAnchor: [0.10, 0.50]
     ContextMenuNestedSubmenuTest: [0.09, 0.90]
     ContextMenuTooltipTest: [0.09, 0.90]
-    AvatarDemo: [0.08, 0.50]
+    MenubarNestedTest: [0.08, 0.88]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -173,8 +173,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.12 | 1 | [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) |
 | 0.12 | 1 | [ContextMenuNestedSubmenuTest](../sveltejs-kit/tests-contextmenunestedsubmenutest.md) |
 | 0.12 | 1 | [ContextMenuTooltipTest](../sveltejs-kit/tests-contextmenutooltiptest.md) |
-| 0.12 | 1 | [AvatarDemo](docs-avatardemo.md) |
 | 0.12 | 1 | [MenubarNestedTest](../sveltejs-kit/tests-menubarnestedtest.md) |
+| 0.12 | 1 | [AvatarDemo](docs-avatardemo.md) |
 | 0.12 | 1 | [AccordionNestedTest](../sveltejs-kit/tests-accordionnestedtest.md) |
 | 0.13 | 1 | [DropdownMenuShadowTest](../sveltejs-kit/tests-dropdownmenushadowtest.md) |
 | 0.13 | 4 | [PopoverMultipleTriggersTest](../sveltejs-kit/tests-popovermultipletriggerstest.md), [RadioGroupNestedTest](../sveltejs-kit/tests-radiogroupnestedtest.md), [ToggleGroupNestedTest](../sveltejs-kit/tests-togglegroupnestedtest.md), [ToolbarNestedTest](../sveltejs-kit/tests-toolbarnestedtest.md) |
@@ -197,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [HomeToolbar](docs-hometoolbar.md) |
 | 0.16 | 1 | [TooltipScrollContainerTest](../sveltejs-kit/tests-tooltipscrollcontainertest.md) |
 | 0.16 | 1 | [TooltipDemoTransition](docs-tooltipdemotransition.md) |
-| 0.16 | 1 | [SsrIdsTest](bits-ui-ssridstest.md) |
+| 0.17 | 1 | [SsrIdsTest](bits-ui-ssridstest.md) |
 | 0.17 | 1 | [DateRangePickerDemo](docs-daterangepickerdemo.md) |
 
 > [!NOTE]
@@ -207,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/alert-dialog-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `c176955897ea`
+- Read on 2026-12-04
+- Fingerprint `0fb6d1e72517`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

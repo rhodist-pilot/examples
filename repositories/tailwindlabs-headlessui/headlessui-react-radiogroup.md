@@ -43,9 +43,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/checkbox/checkbox.tsx:Checkbox
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/disclosure/disclosure.tsx:Disclosure
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 17b24cd5d0c1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 131948ee9084
 ---
 
 # RadioGroup
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 77% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 83% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -117,7 +117,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -189,10 +188,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) |
 | 0.34 | 1 | [RadioGroupOption](headlessui-react-radiogroupoption.md) |
 | 0.34 | 1 | [ToggleGroup](../mui-base-ui/base-ui-react-togglegroup.md) |
-| 0.34 | 1 | [TabsRoot](../mui-base-ui/base-ui-react-tabsroot.md) |
 | 0.34 | 1 | [Popover](headlessui-react-popover.md) |
+| 0.34 | 1 | [TabsRoot](../mui-base-ui/base-ui-react-tabsroot.md) |
 | 0.34 | 1 | [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) |
-| 0.35 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
+| 0.34 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.35 | 1 | [Mentions](../react-component-mentions/rc-component-mentions-mentions.md) |
 | 0.35 | 1 | [CollapsibleRoot](../mui-base-ui/base-ui-react-collapsibleroot.md) |
 | 0.36 | 1 | [Menubar](../radix-ui-primitives/radix-ui-react-menubar-menubar.md) |
@@ -209,18 +208,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [Drawer](../leboncoin-spark-web/spark-ui-components-drawer.md) |
 | 0.37 | 1 | [MenuItems](headlessui-react-menuitems.md) |
 | 0.37 | 1 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) |
-| 0.37 | 1 | [Portal](headlessui-react-portal.md) |
 | 0.37 | 1 | [Toolbar](../radix-ui-primitives/radix-ui-react-toolbar-toolbar.md) |
+| 0.37 | 1 | [Portal](headlessui-react-portal.md) |
 | 0.37 | 1 | [MenuItem](headlessui-react-menuitem.md) |
 | 0.37 | 1 | [PopoverPanel](headlessui-react-popoverpanel.md) |
 | 0.37 | 1 | [Dialog · @spark-ui/components](../leboncoin-spark-web/spark-ui-components-dialog.md) |
 | 0.38 | 1 | [MenuContent](../radix-ui-primitives/radix-ui-react-menu-menucontent.md) |
-| 0.38 | 1 | [Table](../ant-design-ant-design/antd-table.md) |
+| 0.38 | 1 | [NzGraphEdge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphedge.md) |
 
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/radio-group/radio-group.tsx`
-- Read on 2026-12-02
-- Fingerprint `17b24cd5d0c1`
+- Read on 2026-12-04
+- Fingerprint `131948ee9084`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

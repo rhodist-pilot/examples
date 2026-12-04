@@ -49,9 +49,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/app/[...slug]/page-loader.tsx:PageLoader
   - leboncoin/spark-web#packages/components/src/table/internal/TableHeaderSelectionCheckbox.tsx:TableHeaderSelectionCheckbox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 36e985257c7e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 01377af3f2b6
 ---
 
 # CatchAllPage
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 37%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -114,12 +114,6 @@ radar-beta
 | Dependency tree size | Dependencies | 23% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 123 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -143,12 +137,12 @@ quadrantChart
     y-axis Low quality --> High quality
     CatchAllPage: [0.93, 0.50] radius: 8, color: #1a7f37
     App · next +1 tied: [0.82, 0.61]
-    ThemeEditor: [0.13, 0.71]
+    ThemeEditor: [0.13, 0.74]
     PageLoader +1 tied: [0.12, 0.58]
     CarouselImplementation +3 tied: [0.11, 0.75]
     TextareaGroup.LeadingIcon +2 tied: [0.10, 0.90]
     Page · repo/ssr-testing +1 tied: [0.09, 0.64]
-    DumiDemo: [0.08, 0.65]
+    DumiDemo: [0.08, 0.64]
     GradientColorBar: [0.08, 0.79]
 ```
 
@@ -190,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/react/app/[...slug]/page.tsx`
-- Read on 2026-12-02
-- Fingerprint `36e985257c7e`
+- Read on 2026-12-04
+- Fingerprint `01377af3f2b6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

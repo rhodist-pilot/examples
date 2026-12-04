@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/pagination/pagination-simple.component.ts:NzPaginationSimple
   - NG-ZORRO/ng-zorro-antd#components/menu/submenu-title.component.ts:NzSubMenuTitle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5b174859fc08
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cfbe4ea64ee0
 ---
 
 # NzPaginationItem
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -99,12 +99,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Typed inputs | API Design | 67% | Every input declares its type. | Add types to every public input. Untyped: active, disabled, direction. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -154,12 +148,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzPaginationItem: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTableFilter: [0.82, 0.16]
-    NzCascaderOption: [0.79, 0.28]
+    NzCascaderOption: [0.78, 0.28]
     CalendarFooter: [0.75, 0.67]
-    NzPaginationSimple: [0.52, 0.26]
-    NzSubMenuTitle: [0.47, 0.26]
-    NzSelectItem: [0.38, 0.10]
-    NzCheckListContent: [0.33, 0.23]
+    NzPaginationSimple: [0.51, 0.26]
+    NzSubMenuTitle: [0.46, 0.26]
+    NzSelectItem: [0.36, 0.10]
+    NzCheckListContent: [0.31, 0.23]
     NzModalConfirmContainer: [0.08, 0.61]
 ```
 
@@ -195,15 +189,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.48 | 1 | [NzModalClose](ng-zorro-antd-nzmodalclose.md) |
 | 0.48 | 1 | [NzSwitch](ng-zorro-antd-nzswitch.md) |
 | 0.48 | 1 | [NzTimelineItem](ng-zorro-antd-nztimelineitem.md) |
-| 0.49 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
-| 0.49 | 1 | [ThemeEditor](../ant-design-antd-token-previewer/antd-token-previewer-themeeditor.md) |
-| 0.49 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
+| 0.48 | 1 | [ThemeEditor](../ant-design-antd-token-previewer/antd-token-previewer-themeeditor.md) |
+| 0.48 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
+| 0.48 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.49 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
 | 0.49 | 1 | [Banner](../acme-design-system/fixture-feature-rhodist-ignore-banner.md) |
 | 0.49 | 1 | [NzTabNavOperation](ng-zorro-antd-nztabnavoperation.md) |
 | 0.49 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
-| 0.49 | 1 | [NzRateItem](ng-zorro-antd-nzrateitem.md) |
 | 0.49 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
+| 0.49 | 1 | [NzRateItem](ng-zorro-antd-nzrateitem.md) |
 | 0.49 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
 | 0.49 | 1 | [CollapsibleHiddenUntilFoundTest](../sveltejs-kit/tests-collapsiblehiddenuntilfoundtest.md) |
 | 0.49 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
@@ -217,7 +211,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/pagination/pagination-item.component.ts`
-- Read on 2026-12-02
-- Fingerprint `5b174859fc08`
+- Read on 2026-12-04
+- Fingerprint `cfbe4ea64ee0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

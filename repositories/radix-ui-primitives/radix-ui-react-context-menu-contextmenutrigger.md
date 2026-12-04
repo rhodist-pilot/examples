@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuLabel
   - radix-ui/primitives#packages/react/progress/src/progress.tsx:ProgressIndicator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bfb816b5321c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 622638aa93dc
 ---
 
 # ContextMenuTrigger
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -111,12 +111,6 @@ radar-beta
 | `packages/react/context-menu/src/context-menu.tsx:276` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
 | `packages/react/context-menu/src/context-menu.tsx:527` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -144,14 +138,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ContextMenuTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    LogLoader: [0.82, 0.21]
+    LogLoader: [0.82, 0.27]
     Switch: [0.64, 0.14]
     NzCronExpressionLabel: [0.32, 0.63]
     MenuLabel +1 tied: [0.29, 0.36]
     RefOptionList: [0.21, 0.48]
-    MenuItemIndicator: [0.16, 0.14]
+    MenuItemIndicator: [0.15, 0.14]
     CustomPortalContainer: [0.11, 0.10]
-    NotificationContainer: [0.08, 0.25]
+    NotificationContainer: [0.08, 0.31]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -173,8 +167,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [PopoverButton](../tailwindlabs-headlessui/headlessui-react-popoverbutton.md) |
 | 0.20 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
 | 0.20 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
-| 0.20 | 1 | [FocusTrap](../tailwindlabs-headlessui/headlessui-react-focustrap.md) |
 | 0.20 | 1 | [ColorIndicator](../tusen-ai-naive-ui/naive-ui-colorindicator.md) |
+| 0.20 | 1 | [FocusTrap](../tailwindlabs-headlessui/headlessui-react-focustrap.md) |
 | 0.21 | 1 | [CascaderOption](../tusen-ai-naive-ui/naive-ui-cascaderoption.md) |
 | 0.21 | 1 | [InternalTable](../ant-design-ant-design/antd-internaltable.md) |
 | 0.21 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
@@ -198,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [NzMessageContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) |
 | 0.23 | 1 | [Stepper.Input](../leboncoin-spark-web/spark-ui-components-stepper-input.md) |
 | 0.23 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
-| 0.23 | 1 | [ScrollAreaViewport](radix-ui-react-scroll-area-scrollareaviewport.md) |
+| 0.23 | 1 | [Statistic](../tusen-ai-naive-ui/naive-ui-statistic.md) |
 
 > [!NOTE]
 >
@@ -207,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/context-menu/src/context-menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `bfb816b5321c`
+- Read on 2026-12-04
+- Fingerprint `622638aa93dc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

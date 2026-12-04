@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/BorderRadius/Illustration/BorderRadiusIllustrationView.swift:BorderRadiusIllustrationView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/CornerRadius/Illustration/CornerRadiusIllustrationView.swift:CornerRadiusIllustrationView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8c1768c77d9d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c52cb79f3232
 ---
 
 # DismissableLayerBranch
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -97,12 +97,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Complexity | Code Quality | 15% | No function in the component is too complex to follow. | The most complex function scores 27 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,11 +124,11 @@ quadrantChart
     DismissableLayerBranch: [0.93, 0.50] radius: 8, color: #1a7f37
     ExtraContent: [0.82, 0.14]
     Overlay: [0.67, 0.18]
-    BorderIllustrationView +2 tied: [0.60, 0.88]
-    LabeledSwitchGroupExample: [0.58, 0.28]
-    CheckboxDemo +1 tied: [0.39, 0.10]
-    ColorItemShape: [0.37, 0.86]
-    FormFieldDynamicUIView: [0.18, 0.89]
+    BorderIllustrationView +2 tied: [0.60, 0.86]
+    LabeledSwitchGroupExample: [0.57, 0.21]
+    CheckboxDemo +1 tied: [0.38, 0.10]
+    ColorItemShape: [0.38, 0.84]
+    FormFieldDynamicUIView: [0.18, 0.87]
     SwitchDemo: [0.08, 0.12]
 ```
 
@@ -163,8 +157,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [Separator](radix-ui-react-separator-separator.md) |
 | 0.13 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.13 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
-| 0.13 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.13 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
+| 0.13 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.13 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
 | 0.13 | 1 | [ButtonUIImageView](../leboncoin-spark-ios/spark-buttonuiimageview.md) |
 | 0.13 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
@@ -186,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/dismissable-layer/src/dismissable-layer.tsx`
-- Read on 2026-12-02
-- Fingerprint `8c1768c77d9d`
+- Read on 2026-12-04
+- Fingerprint `c52cb79f3232`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

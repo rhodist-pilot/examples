@@ -45,9 +45,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/slider/track.component.ts:NzSliderTrack
   - leboncoin/spark-ios#Modules/Common/Sources/Core/View/Stack/UIKit/AdaptiveUIStackView.swift:SparkAdaptiveUIStackView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dc3a058aa6bd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 11be9c47133d
 ---
 
 # WaAnimation
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -106,12 +106,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -132,12 +126,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaAnimation: [0.93, 0.50] radius: 8, color: #1a7f37
-    Affix: [0.82, 0.39]
-    MessageProvider: [0.56, 0.48]
-    WaCounter: [0.54, 0.59]
-    NzSliderTrack: [0.42, 0.68]
-    SparkAdaptiveUIStackView: [0.30, 0.90]
-    Timeline: [0.15, 0.51]
+    Affix: [0.82, 0.45]
+    MessageProvider: [0.56, 0.54]
+    WaCounter: [0.50, 0.59]
+    NzSliderTrack: [0.40, 0.68]
+    SparkAdaptiveUIStackView: [0.25, 0.90]
+    Timeline: [0.14, 0.56]
     WaMarkdown: [0.09, 0.58]
     WaIntersectionObserver: [0.08, 0.47]
 ```
@@ -162,32 +156,32 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [GridItem](../tusen-ai-naive-ui/naive-ui-griditem.md) |
 | 0.40 | 1 | [WaMutationObserver](awesome-me-webawesome-wamutationobserver.md) |
 | 0.40 | 1 | [Watermark](../tusen-ai-naive-ui/naive-ui-watermark.md) |
+| 0.40 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.41 | 1 | [NzAutocomplete](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzautocomplete.md) |
-| 0.41 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.41 | 1 | [NIconWrapper](../tusen-ai-naive-ui/naive-ui-niconwrapper.md) |
 | 0.41 | 1 | [WaInclude](awesome-me-webawesome-wainclude.md) |
-| 0.42 | 1 | [Spin](../tusen-ai-naive-ui/naive-ui-spin.md) |
+| 0.41 | 1 | [Spin](../tusen-ai-naive-ui/naive-ui-spin.md) |
 | 0.42 | 1 | [FadeInFadeOutWithScale](../leboncoin-spark-android/spark-fadeinfadeoutwithscale.md) |
-| 0.42 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
 | 0.42 | 1 | [Step](../tusen-ai-naive-ui/naive-ui-step.md) |
-| 0.42 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
+| 0.42 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
 | 0.42 | 1 | [Badge](../tusen-ai-naive-ui/naive-ui-badge.md) |
 | 0.42 | 1 | [WaButtonGroup](awesome-me-webawesome-wabuttongroup.md) |
+| 0.42 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.42 | 1 | [Col · naive-ui](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.42 | 1 | [FormItem](../tusen-ai-naive-ui/naive-ui-formitem.md) |
 | 0.42 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
 | 0.42 | 1 | [Track](../leboncoin-spark-android/spark-track.md) |
-| 0.43 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
 | 0.43 | 2 | [NzSliderMarks](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidermarks.md), [NzSliderStep](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderstep.md) |
 | 0.43 | 1 | [WaAccordion](awesome-me-webawesome-waaccordion.md) |
-| 0.43 | 1 | [Col · antd](../ant-design-ant-design/antd-col.md) |
+| 0.43 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
 | 0.43 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
+| 0.43 | 1 | [Col · antd](../ant-design-ant-design/antd-col.md) |
 | 0.43 | 1 | [NzAffix](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzaffix.md) |
 | 0.43 | 1 | [FocusScope](../radix-ui-primitives/radix-ui-react-focus-scope-focusscope.md) |
 | 0.43 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
+| 0.43 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
 | 0.43 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
 | 0.43 | 1 | [TabGroup](../leboncoin-spark-android/spark-tabgroup.md) |
-| 0.43 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
 
 > [!NOTE]
 >
@@ -196,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/animation/animation.ts`
-- Read on 2026-12-02
-- Fingerprint `dc3a058aa6bd`
+- Read on 2026-12-04
+- Fingerprint `11be9c47133d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

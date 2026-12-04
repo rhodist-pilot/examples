@@ -33,9 +33,9 @@ similar:
   - acme/design-system#calibration-svelte4/src/Button/Button.svelte:Button
   - acme/design-system#calibration-svelte/src/Button/Button.svelte:Button
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e52c10b927f6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4be6df7e0ca2
 ---
 
 # Button
@@ -63,9 +63,9 @@ radar-beta
 | API Design | 0.10 | 70% | 6 of 6 | 100% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 2 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -78,7 +78,7 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 
@@ -87,7 +87,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -122,7 +121,7 @@ quadrantChart
     Button · fixture/calibration-svelte: [0.27, 0.52]
     Button · fixture/calibration-react: [0.26, 0.50]
     AppButton: [0.11, 0.10]
-    Button · fixture/scoring-button-good: [0.09, 0.54]
+    Button · fixture/scoring-button-good: [0.08, 0.54]
     Button · acme/react: [0.08, 0.46]
 ```
 
@@ -153,26 +152,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [Callout](fixture-feature-vue-scss-callout.md) |
 | 0.44 | 1 | [Toggle · @fixture/feature-webcomponents-host](fixture-feature-webcomponents-host-toggle.md) |
 | 0.44 | 1 | [ProgressTrackerIndicatorUIControl](../leboncoin-spark-ios/spark-progresstrackerindicatoruicontrol.md) |
-| 0.44 | 1 | [ChipUIView](../leboncoin-spark-ios/spark-chipuiview.md) |
 | 0.44 | 1 | [TextFieldIconButton](../leboncoin-spark-android/spark-textfieldiconbutton.md) |
 | 0.44 | 1 | [Button · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-textfields-addonscope-bfc770eb-button.md) |
-| 0.45 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
 | 0.45 | 1 | [CartBadge](../acme-storefront/acme-storefront-cartbadge.md) |
-| 0.45 | 1 | [TabItemUIView](../leboncoin-spark-ios/spark-tabitemuiview.md) |
 | 0.45 | 1 | [Field](fixture-feature-lit-base-class-field.md) |
+| 0.45 | 1 | [TabItemUIView](../leboncoin-spark-ios/spark-tabitemuiview.md) |
 | 0.45 | 1 | [ButtonContainerView](../leboncoin-spark-ios/sparkcomponentbutton-buttoncontainerview.md) |
 | 0.45 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
 | 0.45 | 1 | [ClearButton](../leboncoin-spark-ios/sparkcomponentformfield-clearbutton.md) |
 | 0.45 | 1 | [PromoBanner](../acme-storefront/acme-storefront-promobanner.md) |
-| 0.46 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
+| 0.46 | 1 | [ChipUIView](../leboncoin-spark-ios/spark-chipuiview.md) |
 | 0.46 | 1 | [Alert](fixture-feature-vue-jsx-alert.md) |
-| 0.46 | 1 | [TextLinkUIView](../leboncoin-spark-ios/spark-textlinkuiview.md) |
 | 0.46 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
-| 0.46 | 1 | [SparkUIChip](../leboncoin-spark-ios/spark-sparkuichip.md) |
 | 0.46 | 1 | [TabSegmentUIControl](../leboncoin-spark-ios/spark-tabsegmentuicontrol.md) |
-| 0.46 | 1 | [Toast](fixture-feature-vue-imported-props-toast.md) |
 | 0.46 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
-| 0.46 | 1 | [TabUIView](../leboncoin-spark-ios/spark-tabuiview.md) |
+| 0.46 | 1 | [Toast](fixture-feature-vue-imported-props-toast.md) |
+| 0.46 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
+| 0.46 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
+| 0.47 | 1 | [SparkUIChip](../leboncoin-spark-ios/spark-sparkuichip.md) |
+| 0.47 | 1 | [TextLinkButton](../leboncoin-spark-android/spark-textlinkbutton.md) |
+| 0.47 | 1 | [Chip](fixture-feature-vue-indirection-chip.md) |
 
 > [!NOTE]
 >
@@ -181,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `calibration-angular/src/button/button.component.ts`
-- Read on 2026-12-02
-- Fingerprint `e52c10b927f6`
+- Read on 2026-12-04
+- Fingerprint `4be6df7e0ca2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

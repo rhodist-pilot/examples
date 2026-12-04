@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuPortal
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/switch/switch.tsx:SwitchGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e795294377ad
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: "937224606855"
 ---
 
 # TooltipPortal
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -121,7 +121,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -157,7 +156,7 @@ quadrantChart
     SwitchGroup: [0.17, 0.84]
     ThemeSwitcher: [0.13, 0.25]
     RovingFocusGroup: [0.12, 0.10]
-    AntdProvider +1 tied: [0.09, 0.66]
+    AntdProvider +1 tied: [0.09, 0.67]
     PopoverGroup: [0.08, 0.87]
 ```
 
@@ -185,15 +184,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [ToggleGroupItem](radix-ui-react-toggle-group-togglegroupitem.md) |
 | 0.18 | 3 | [ContextMenuSub](radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](radix-ui-react-menubar-menubarsub.md) |
 | 0.18 | 1 | [Item](../framer-motion/framer-motion-item.md) |
-| 0.18 | 1 | [Popover](radix-ui-react-popover-popover.md) |
 | 0.18 | 1 | [CommonGroup](../leboncoin-spark-ios/sparkcomponentselectioncontrols-commongroup.md) |
+| 0.18 | 1 | [Popover](radix-ui-react-popover-popover.md) |
 | 0.18 | 1 | [Menu](radix-ui-react-menu-menu.md) |
 | 0.19 | 3 | [ContextMenu](radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](radix-ui-react-hover-card-hovercard.md) |
 | 0.19 | 1 | [NzTreeVirtualScrollView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreevirtualscrollview.md) |
 | 0.19 | 1 | [Upload.Dragger](../ant-design-ant-design/antd-upload-dragger.md) |
 | 0.19 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-hover-card-page-page.md) |
-| 0.19 | 1 | [Dialog](radix-ui-react-dialog-dialog.md) |
 | 0.19 | 1 | [MenuSection](../tailwindlabs-headlessui/headlessui-react-menusection.md) |
+| 0.19 | 1 | [Dialog](radix-ui-react-dialog-dialog.md) |
 | 0.19 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-popover-page-page.md) |
 | 0.19 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-tooltip-page-page.md) |
 | 0.19 | 1 | [Legend](../tailwindlabs-headlessui/headlessui-react-legend.md) |
@@ -209,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/tooltip/src/tooltip.tsx`
-- Read on 2026-12-02
-- Fingerprint `e795294377ad`
+- Read on 2026-12-04
+- Fingerprint `937224606855`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

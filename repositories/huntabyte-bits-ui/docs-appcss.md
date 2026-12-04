@@ -40,9 +40,9 @@ similar:
   - react-component/util#es/PortalWrapper.js:PortalWrapper
   - sveltejs/svelte#src/internal/client/render.js:Render
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7b0ab4e943e9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3949e16ee089
 ---
 
 # AppCss
@@ -135,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     AppCss +8 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorSample: [0.82, 0.55]
-    DirectiveTestHost +1 tied: [0.82, 0.40]
-    DefaultRenderEmpty: [0.55, 0.73]
-    DraggableCore: [0.50, 0.26]
-    SwitchCardPreviewContent: [0.44, 0.89]
-    ScrollLock: [0.25, 0.53]
-    MockList +3 tied: [0.15, 0.68]
-    BadgeIntentPreview: [0.08, 0.90]
+    ColorSample +2 tied: [0.82, 0.42]
+    DefaultRenderEmpty: [0.62, 0.76]
+    DraggableCore: [0.58, 0.23]
+    SwitchCardPreviewContent: [0.47, 0.90]
+    ScrollLock: [0.38, 0.53]
+    MockList +3 tied: [0.30, 0.70]
+    BadgeIntentPreview: [0.25, 0.90]
+    AccordionDemoMultiple +2 tied: [0.08, 0.65]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,15 +154,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.00 | 8 | [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md), [SvelteComponent · svelte](../sveltejs-svelte/svelte-src-compiler-phases-2-analyze-visitors-sveltecomponent-sveltecomponent.md) and 2 more |
-| 0.01 | 1 | [ColorSample](../leboncoin-spark-android/spark-catalog-colorsample.md) |
-| 0.01 | 2 | [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md), [Src](../sveltejs-language-tools/svelte-check-src.md) |
+| 0.01 | 3 | [ColorSample](../leboncoin-spark-android/spark-catalog-colorsample.md), [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md), [Src](../sveltejs-language-tools/svelte-check-src.md) |
 | 0.04 | 1 | [DefaultRenderEmpty](../ant-design-ant-design/antd-defaultrenderempty.md) |
 | 0.04 | 1 | [DraggableCore](../react-grid-layout-react-draggable/react-draggable-draggablecore.md) |
-| 0.05 | 1 | [SwitchCardPreviewContent](../leboncoin-spark-android/spark-switchcardpreviewcontent.md) |
+| 0.06 | 1 | [SwitchCardPreviewContent](../leboncoin-spark-android/spark-switchcardpreviewcontent.md) |
 | 0.07 | 1 | [ScrollLock](bits-ui-scrolllock.md) |
 | 0.08 | 4 | [MockList](../react-component-virtual-list/rc-component-virtual-list-mocklist.md), [NumberFieldDecrement](../mui-base-ui/base-ui-react-numberfielddecrement.md), [NumberFieldIncrement](../mui-base-ui/base-ui-react-numberfieldincrement.md), [OperationNode](../react-component-tabs/rc-component-tabs-operationnode.md) |
 | 0.08 | 1 | [BadgeIntentPreview](../leboncoin-spark-android/spark-badgeintentpreview.md) |
-| 0.10 | 3 | [AccordionDemoMultiple](docs-accordiondemomultiple.md), [AccordionDemoSingle](docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
+| 0.11 | 3 | [AccordionDemoMultiple](docs-accordiondemomultiple.md), [AccordionDemoSingle](docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
 | 0.11 | 1 | [ButtonDemo](docs-buttondemo.md) |
 | 0.11 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
 | 0.12 | 1 | [RenderSorter](../tusen-ai-naive-ui/naive-ui-rendersorter.md) |
@@ -180,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/code-renders/app-css.svelte`
-- Read on 2026-12-02
-- Fingerprint `7b0ab4e943e9`
+- Read on 2026-12-04
+- Fingerprint `3949e16ee089`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

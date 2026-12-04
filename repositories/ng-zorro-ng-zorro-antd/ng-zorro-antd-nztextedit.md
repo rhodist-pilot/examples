@@ -47,9 +47,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/UpNavigationIcon.kt:UpNavigationIcon
   - NG-ZORRO/ng-zorro-antd#components/select/select-clear.component.ts:NzSelectClear
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 72deb40c5099
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a90441270dac
 ---
 
 # NzTextEdit
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 30%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -119,12 +119,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 217462 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 33193 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 5 elements, nested 2 deep: 3 interactive, 3 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -159,11 +153,11 @@ quadrantChart
     NzTextEdit: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTextCopy: [0.82, 0.50]
     Searchbar: [0.38, 0.39]
-    NzRateItem: [0.34, 0.47]
-    UpNavigationIcon: [0.27, 0.90]
-    NzSelectClear: [0.19, 0.40]
+    NzRateItem: [0.33, 0.47]
+    UpNavigationIcon: [0.26, 0.90]
+    NzSelectClear: [0.18, 0.40]
     HiddenInput: [0.18, 0.42]
-    SparkSelectTrailingIcon: [0.13, 0.86]
+    SparkSelectTrailingIcon: [0.12, 0.86]
     Input · dumi: [0.08, 0.41]
 ```
 
@@ -177,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.39 | 1 | [NzTextCopy](ng-zorro-antd-nztextcopy.md) |
 | 0.41 | 1 | [Searchbar](ng-zorro-antd-searchbar.md) |
-| 0.42 | 1 | [NzRateItem](ng-zorro-antd-nzrateitem.md) |
+| 0.41 | 1 | [NzRateItem](ng-zorro-antd-nzrateitem.md) |
 | 0.42 | 1 | [UpNavigationIcon](../leboncoin-spark-android/spark-upnavigationicon.md) |
 | 0.42 | 1 | [NzSelectClear](ng-zorro-antd-nzselectclear.md) |
 | 0.42 | 1 | [HiddenInput](../huntabyte-bits-ui/bits-ui-hiddeninput.md) |
@@ -189,11 +183,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [TooltipTrigger](../radix-ui-primitives/radix-ui-react-tooltip-tooltiptrigger.md) |
 | 0.44 | 1 | [NgAntdColorBlock](ng-zorro-antd-ngantdcolorblock.md) |
 | 0.44 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
-| 0.44 | 1 | [RepeatableIconButton](../leboncoin-spark-android/spark-repeatableiconbutton.md) |
 | 0.44 | 1 | [NzInputOtp](ng-zorro-antd-nzinputotp.md) |
+| 0.44 | 1 | [RepeatableIconButton](../leboncoin-spark-android/spark-repeatableiconbutton.md) |
 | 0.45 | 1 | [ConfigedCheckbox](../leboncoin-spark-android/spark-catalog-configedcheckbox.md) |
 | 0.45 | 2 | [DialogClose](../radix-ui-primitives/radix-ui-react-dialog-dialogclose.md), [PopoverClose](../radix-ui-primitives/radix-ui-react-popover-popoverclose.md) |
-| 0.46 | 1 | [TextEditorUIView](../leboncoin-spark-ios/spark-texteditoruiview.md) |
 | 0.46 | 1 | [NzUploadBtn](ng-zorro-antd-nzuploadbtn.md) |
 | 0.46 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.46 | 1 | [FormControl](../radix-ui-primitives/radix-ui-react-form-formcontrol.md) |
@@ -201,16 +194,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [Button](../tailwindlabs-headlessui/playground-react-button.md) |
 | 0.46 | 1 | [Chip](../acme-design-system/fixture-feature-vue-indirection-chip.md) |
 | 0.46 | 1 | [CollapsibleReplacementTest](../sveltejs-kit/tests-collapsiblereplacementtest.md) |
-| 0.46 | 1 | [TextFieldUIView](../leboncoin-spark-ios/spark-textfielduiview.md) |
 | 0.46 | 1 | [NzMenuItem](ng-zorro-antd-nzmenuitem.md) |
 | 0.47 | 1 | [TextFieldWithButton](../leboncoin-spark-android/spark-catalog-textfieldwithbutton.md) |
 | 0.47 | 1 | [NMenuOption](../tusen-ai-naive-ui/naive-ui-nmenuoption.md) |
 | 0.47 | 1 | [Toggle](../radix-ui-primitives/radix-ui-react-toggle-toggle.md) |
 | 0.47 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
+| 0.47 | 1 | [TextFieldUIView](../leboncoin-spark-ios/spark-textfielduiview.md) |
 | 0.47 | 2 | [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackpreview.md), [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackpreview.md) |
 | 0.47 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
 | 0.47 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
 | 0.47 | 1 | [CloseIconButton](../leboncoin-spark-android/spark-com-adevinta-spark-components-dialog-modalscaffold-f93cdaf2-closeiconbutton.md) |
+| 0.47 | 1 | [ChipInput](../leboncoin-spark-android/spark-catalog-chipinput.md) |
 | 0.47 | 1 | [SnackbarAction](../leboncoin-spark-android/spark-snackbaraction.md) |
 
 > [!NOTE]
@@ -220,7 +214,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/typography/text-edit.component.ts`
-- Read on 2026-12-02
-- Fingerprint `72deb40c5099`
+- Read on 2026-12-04
+- Fingerprint `a90441270dac`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

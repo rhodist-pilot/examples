@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 63.4
+score: 65.48
 dimensions:
   accessibility: 0.6667
   api-design: 0.8404
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 13
+  versioning: 1
+findings: 12
 failing:
   - changelog
   - component-description
@@ -32,7 +32,6 @@ failing:
   - input-documentation
   - required-input-defaults
   - semantic-elements
-  - semver-compliance
   - test-existence
   - usage-examples
   - usage-guidance
@@ -43,14 +42,14 @@ similar:
   - tusen-ai/naive-ui#src/space/src/Space.tsx:Space
   - tusen-ai/naive-ui#src/progress/src/Circle.tsx:Circle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 77fa73620b85
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 00010beb44e1
 ---
 
 # MenuOptionContent
 
-[← all components](../../README.md) · 63.4 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 65.5 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -60,7 +59,7 @@ fingerprint: 77fa73620b85
 radar-beta
   title MenuOptionContent
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["MenuOptionContent"]{0.667, 1.000, 0.840, 0.143, 0.000, 0.500, 1.000, 1.000, 0.555, 0.750, 0.333, 1.000}
+  curve c["MenuOptionContent"]{0.667, 1.000, 0.840, 0.143, 0.000, 0.500, 1.000, 1.000, 0.555, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,11 +74,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 56% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -96,7 +95,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: collapsed, disabled, title, icon, extra, showArrow, childActive, hover, paddingLeft, selected, maxIconSize, activeIconSize, iconMarginRight, clsPrefix, onClick, tmNode, isEllipsisPlaceholder. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'tmNode', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -108,9 +106,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,13 +143,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MenuOptionContent: [0.93, 0.50] radius: 8, color: #1a7f37
-    Line: [0.82, 0.52]
-    DrawerContent: [0.66, 0.57]
+    Line: [0.82, 0.53]
+    DrawerContent: [0.66, 0.59]
     NzTreeNodeTitle: [0.51, 0.90]
     Space: [0.44, 0.49]
-    Circle: [0.43, 0.56]
-    Flex: [0.23, 0.59]
-    MultipleCircle: [0.10, 0.63]
+    Circle: [0.43, 0.58]
+    Flex: [0.23, 0.61]
+    MultipleCircle: [0.10, 0.67]
     Progress: [0.08, 0.49]
 ```
 
@@ -174,7 +170,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [MultipleCircle](naive-ui-multiplecircle.md) |
 | 0.36 | 1 | [Progress](naive-ui-progress.md) |
 | 0.36 | 1 | [Close](naive-ui-close.md) |
-| 0.37 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
+| 0.36 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
 | 0.37 | 1 | [TreeNodeSwitcher](naive-ui-treenodeswitcher.md) |
 | 0.37 | 1 | [Code](naive-ui-code.md) |
 | 0.37 | 1 | [TabsButton](naive-ui-tabsbutton.md) |
@@ -186,23 +182,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [NzTreeNodeBuiltinCheckbox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodebuiltincheckbox.md) |
 | 0.39 | 1 | [TransferList](naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
 | 0.39 | 1 | [NzImageView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimageview.md) |
-| 0.39 | 1 | [Cell](naive-ui-cell.md) |
 | 0.39 | 1 | [AvatarGroup](naive-ui-src-avatar-group-src-avatargroup-avatargroup.md) |
+| 0.39 | 1 | [Cell](naive-ui-cell.md) |
 | 0.39 | 1 | [DropdownMenu](naive-ui-dropdownmenu.md) |
 | 0.39 | 1 | [Skeleton](naive-ui-skeleton.md) |
 | 0.39 | 1 | [NotificationProvider](naive-ui-notificationprovider.md) |
 | 0.39 | 1 | [TreeNodeContent](naive-ui-treenodecontent.md) |
 | 0.39 | 1 | [TabPanel](../tailwindlabs-headlessui/headlessui-vue-tabpanel.md) |
 | 0.39 | 1 | [NzSelectItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectitem.md) |
-| 0.40 | 1 | [Time](naive-ui-time.md) |
 | 0.40 | 1 | [NzFormLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformlabel.md) |
+| 0.40 | 1 | [Time](naive-ui-time.md) |
 | 0.40 | 1 | [SlotMachine](naive-ui-slotmachine.md) |
 | 0.40 | 1 | [Drawer](../ant-design-ant-design/antd-drawer.md) |
-| 0.40 | 1 | [NzBadge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbadge.md) |
 | 0.40 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
+| 0.40 | 1 | [NzBadge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbadge.md) |
 | 0.40 | 1 | [Spin](naive-ui-spin.md) |
 | 0.40 | 2 | [Scrollbar](naive-ui-scrollbar.md), [XScrollbar](naive-ui-xscrollbar.md) |
-| 0.40 | 1 | [Image](naive-ui-image.md) |
+| 0.40 | 1 | [NzSliderHandle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderhandle.md) |
 
 > [!NOTE]
 >
@@ -211,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/menu/src/MenuOptionContent.tsx`
-- Read on 2026-12-02
-- Fingerprint `77fa73620b85`
+- Read on 2026-12-04
+- Fingerprint `00010beb44e1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

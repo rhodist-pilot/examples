@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 70.11
+score: 69.18
 dimensions:
   accessibility: 0.6923
   api-design: 0.75
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.7077
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 11
 failing:
   - component-description
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Dims/DimsView.swift:DimsView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Elevation/ElevationView.swift:ElevationView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 431c3190c40a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0d9a1da1af1e
 ---
 
 # ThemeView
 
-[← all components](../../README.md) · 70.1 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 69.2 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,8 +57,8 @@ fingerprint: 431c3190c40a
 ```mermaid
 radar-beta
   title ThemeView
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["ThemeView"]{0.692, 1.000, 0.750, 0.286, 0.708, 1.000, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
+  curve c["ThemeView"]{0.692, 1.000, 0.750, 0.286, 0.708, 1.000, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -66,19 +66,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 3 of 4 · 1 could not be checked | 69%, below threshold |
+| Accessibility | 0.15 | 80% | 3 of 4 | 69%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
+
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -95,13 +97,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,12 +126,12 @@ quadrantChart
     ThemeView: [0.93, 0.50] radius: 8, color: #1a7f37
     ColorView: [0.82, 0.42]
     FileUploadComponentsView: [0.56, 0.53]
-    TocTree: [0.35, 0.17]
+    TocTree: [0.35, 0.22]
     DimsView +2 tied: [0.31, 0.90]
     TypographyView: [0.25, 0.68]
-    ContributorsList: [0.20, 0.16]
-    Legend: [0.13, 0.43]
-    SparkDotsIndicator: [0.08, 0.77]
+    ContributorsList: [0.20, 0.21]
+    Legend: [0.13, 0.49]
+    SparkDotsIndicator: [0.08, 0.82]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -181,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Demo/Sources/Core/Scene/Other/Theme/ThemeView.swift`
-- Read on 2026-12-02
-- Fingerprint `431c3190c40a`
+- Read on 2026-12-04
+- Fingerprint `0d9a1da1af1e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

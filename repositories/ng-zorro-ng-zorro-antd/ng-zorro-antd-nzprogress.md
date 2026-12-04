@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/cron-expression/cron-expression.component.ts:NzCronExpression
   - NG-ZORRO/ng-zorro-antd#components/spin/spin.component.ts:NzSpin
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 444cabec4e1b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 74cfb0003aa8
 ---
 
 # NzProgress
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 72% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 32%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -120,12 +120,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 51562 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 56% | Gzipped bundle is 9650 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -174,13 +168,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzProgress: [0.93, 0.50] radius: 8, color: #1a7f37
     ScrollingList: [0.82, 0.90]
-    NzDivider: [0.67, 0.67]
-    NzStatistic: [0.56, 0.62]
-    NzCronExpression: [0.48, 0.60]
-    NzSpin: [0.47, 0.68]
-    NzAutocomplete: [0.08, 0.69]
-    NzFloatButtonContent: [0.08, 0.75]
-    NzSiderTrigger: [0.08, 0.71]
+    NzDivider: [0.66, 0.66]
+    NzStatistic: [0.55, 0.61]
+    NzCronExpression: [0.48, 0.59]
+    NzSpin: [0.46, 0.68]
+    NzAutocomplete: [0.09, 0.68]
+    NzSiderTrigger: [0.08, 0.70]
+    NzFloatButtonContent: [0.08, 0.74]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,8 +191,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
 | 0.38 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.39 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
-| 0.39 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.39 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
+| 0.39 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.40 | 1 | [NzCard](ng-zorro-antd-nzcard.md) |
 | 0.40 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.40 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
@@ -207,13 +201,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
 | 0.40 | 2 | [NzSliderMarks](ng-zorro-antd-nzslidermarks.md), [NzSliderStep](ng-zorro-antd-nzsliderstep.md) |
 | 0.41 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
-| 0.41 | 1 | [NzBreadCrumbItem](ng-zorro-antd-nzbreadcrumbitem.md) |
 | 0.41 | 1 | [WaQrCode](../shoelace-style-webawesome/awesome-me-webawesome-waqrcode.md) |
+| 0.41 | 1 | [NzBreadCrumbItem](ng-zorro-antd-nzbreadcrumbitem.md) |
 | 0.41 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.41 | 1 | [Combobox](../huntabyte-bits-ui/docs-combobox.md) |
 | 0.41 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
 | 0.41 | 1 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) |
-| 0.41 | 1 | [NzDescriptions](ng-zorro-antd-nzdescriptions.md) |
+| 0.42 | 1 | [NzDescriptions](ng-zorro-antd-nzdescriptions.md) |
 | 0.42 | 1 | [ProgressTracker](../leboncoin-spark-web/spark-ui-components-progresstracker.md) |
 | 0.42 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.42 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
@@ -221,15 +215,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [TooltipDemoSkipDelay](../huntabyte-bits-ui/docs-tooltipdemoskipdelay.md) |
 | 0.42 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.42 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
-| 0.42 | 1 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) |
 | 0.42 | 1 | [NzList](ng-zorro-antd-nzlist.md) |
+| 0.42 | 1 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) |
 | 0.42 | 1 | [SlotMachineNumber](../tusen-ai-naive-ui/naive-ui-slotmachinenumber.md) |
-| 0.42 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
+| 0.43 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.43 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
 | 0.43 | 1 | [SlotMachine](../tusen-ai-naive-ui/naive-ui-slotmachine.md) |
+| 0.43 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
 | 0.43 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.43 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
-| 0.43 | 1 | [Cell](../tusen-ai-naive-ui/naive-ui-cell.md) |
 
 > [!NOTE]
 >
@@ -238,7 +232,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/progress/progress.component.ts`
-- Read on 2026-12-02
-- Fingerprint `444cabec4e1b`
+- Read on 2026-12-04
+- Fingerprint `74cfb0003aa8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

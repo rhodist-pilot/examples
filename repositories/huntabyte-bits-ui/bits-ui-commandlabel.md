@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/p.svelte:P
   - huntabyte/bits-ui#docs/src/lib/components/page-header/page-header-description.svelte:PageHeaderDescription
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 721496067e0e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 677a08c60f83
 ---
 
 # CommandLabel
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.5 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -137,13 +131,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CommandLabel: [0.93, 0.50] radius: 8, color: #1a7f37
-    Badge +5 tied: [0.82, 0.25]
-    P · naive-ui: [0.42, 0.31]
-    GradientText: [0.39, 0.38]
+    Badge +5 tied: [0.82, 0.31]
+    P · naive-ui: [0.42, 0.43]
+    GradientText: [0.39, 0.49]
     Blockquote · naive-ui: [0.32, 0.90]
-    AvatarFallback +5 tied: [0.20, 0.47]
-    DateFieldSegment +3 tied: [0.16, 0.45]
-    SliderThumbLabel +1 tied: [0.09, 0.44]
+    AvatarFallback +5 tied: [0.20, 0.48]
+    DateFieldSegment +3 tied: [0.16, 0.46]
+    SliderThumbLabel +1 tied: [0.09, 0.45]
     SliderThumb: [0.08, 0.50]
 ```
 
@@ -157,7 +151,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.14 | 6 | [Badge](docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote · docs](docs-blockquote.md), [Code](docs-code.md), [P · docs](docs-p.md), [PageHeaderDescription](docs-pageheaderdescription.md), [Pre](docs-pre.md) |
 | 0.16 | 1 | [P · naive-ui](../tusen-ai-naive-ui/naive-ui-p.md) |
-| 0.17 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
+| 0.16 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
 | 0.17 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
 | 0.18 | 6 | [AvatarFallback](bits-ui-avatarfallback.md), [CheckboxGroupLabel](bits-ui-checkboxgrouplabel.md), [DateRangeFieldLabel](bits-ui-daterangefieldlabel.md), [SliderRange](bits-ui-sliderrange.md), [SwitchThumb](bits-ui-switchthumb.md), [TimeRangeFieldLabel](bits-ui-timerangefieldlabel.md) |
 | 0.18 | 4 | [DateFieldSegment](bits-ui-datefieldsegment.md), [Label](bits-ui-label.md), [SliderTick](bits-ui-slidertick.md), [TimeFieldSegment](bits-ui-timefieldsegment.md) |
@@ -185,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/command/components/_command-label.svelte`
-- Read on 2026-12-02
-- Fingerprint `721496067e0e`
+- Read on 2026-12-04
+- Fingerprint `677a08c60f83`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

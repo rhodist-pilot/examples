@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/button/ButtonGroup.tsx:Button.Group
   - leboncoin/spark-web#packages/components/src/link-box/LinkBoxRaised.tsx:LinkBox.Raised
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 619466cc6667
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b50f2104e5fc
 ---
 
 # ScrollNumber
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 38%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -125,9 +124,9 @@ quadrantChart
     ScrollNumber: [0.93, 0.50] radius: 8, color: #1a7f37
     CollapsePanel: [0.82, 0.49]
     App: [0.38, 0.56]
-    Indicator: [0.28, 0.12]
+    Indicator: [0.27, 0.12]
     Button.Group: [0.25, 0.47]
-    LinkBox.Raised: [0.25, 0.49]
+    LinkBox.Raised: [0.24, 0.51]
     DialogPanel: [0.24, 0.63]
     SwitcherIconCom: [0.11, 0.10]
     DialogOverlay: [0.08, 0.67]
@@ -162,18 +161,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [PurePanel · antd](antd-components-popconfirm-purepanel-purepanel.md) |
 | 0.27 | 1 | [PopoverButton](../tailwindlabs-headlessui/headlessui-vue-popoverbutton.md) |
 | 0.27 | 1 | [DefaultLoadingIcon](antd-defaultloadingicon.md) |
-| 0.28 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-vue-popovergroup.md) |
+| 0.27 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-vue-popovergroup.md) |
 | 0.28 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.28 | 1 | [Circle](antd-circle.md) |
 | 0.28 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.28 | 2 | [RadioLabel](../leboncoin-spark-web/spark-ui-components-radiolabel.md), [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) |
-| 0.28 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
 | 0.28 | 1 | [PurePanel · antd](antd-components-popover-purepanel-purepanel.md) |
+| 0.28 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
 | 0.28 | 1 | [PopoverPanel](../tailwindlabs-headlessui/headlessui-vue-popoverpanel.md) |
 | 0.28 | 1 | [Tabs](antd-tabs.md) |
-| 0.29 | 1 | [Label](../tailwindlabs-headlessui/headlessui-vue-label.md) |
 | 0.29 | 2 | [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md), [ToolbarGroup](../mui-base-ui/base-ui-react-toolbargroup.md) |
 | 0.29 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
+| 0.29 | 1 | [Label](../tailwindlabs-headlessui/headlessui-vue-label.md) |
 | 0.29 | 1 | [BackTop](antd-components-float-button-backtop-backtop.md) |
 | 0.29 | 2 | [NavigationMenuLink](../mui-base-ui/base-ui-react-navigationmenulink.md), [ToolbarInput](../mui-base-ui/base-ui-react-toolbarinput.md) |
 | 0.29 | 1 | [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md) |
@@ -185,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/badge/ScrollNumber.tsx`
-- Read on 2026-12-02
-- Fingerprint `619466cc6667`
+- Read on 2026-12-04
+- Fingerprint `b50f2104e5fc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

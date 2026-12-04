@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 92.32
+version: 5.1.0
+score: 90.53
 dimensions:
   accessibility: 1
   api-design: 0.9107
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.8875
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.8923
@@ -35,14 +35,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/buttons/ButtonContrast.kt:ButtonContrast
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/buttons/ButtonGhost.kt:ButtonGhost
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4b59e85e3994
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 23a770e63a1d
 ---
 
 # SparkButtonContrast
 
-[← all components](../../README.md) · 92.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 90.5 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -52,7 +52,7 @@ fingerprint: 4b59e85e3994
 radar-beta
   title SparkButtonContrast
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SparkButtonContrast"]{1.000, 1.000, 0.911, 0.887, 0.892, 0.333, 0.938, 1.000, 1.000, 1.000, 1.000}
+  curve c["SparkButtonContrast"]{1.000, 1.000, 0.911, 0.887, 0.892, 0.000, 0.938, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -65,9 +65,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 91% |
 | Documentation | 0.10 | 70% | 6 of 7 | 89% |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 94% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -92,7 +92,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -110,7 +109,7 @@ BaseSparkButton  clickable  ·  disabled="(dynamic)"
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [BaseSparkButton](spark-basesparkbutton.md) | — | 74.2 |
+| [BaseSparkButton](spark-basesparkbutton.md) | — | 81.3 |
 
 ## How it compares
 
@@ -122,11 +121,11 @@ quadrantChart
     SparkButtonContrast: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkButtonPrimary +1 tied: [0.82, 0.46]
     SparkButtonAi: [0.81, 0.35]
-    ButtonContrast +1 tied: [0.60, 0.44]
-    ButtonFilled: [0.54, 0.53]
+    ButtonContrast +1 tied: [0.59, 0.55]
+    ButtonFilled: [0.54, 0.65]
     SparkButtonTertiary: [0.15, 0.25]
     SparkButtonSuccess: [0.13, 0.10]
-    SparkButtonGhost: [0.11, 0.29]
+    SparkButtonGhost: [0.11, 0.50]
     SparkButtonBoost: [0.08, 0.27]
 ```
 
@@ -150,8 +149,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [ButtonOutlined](spark-buttonoutlined.md) |
 | 0.18 | 1 | [ButtonTinted](spark-buttontinted.md) |
 | 0.21 | 1 | [SparkButtonDanger](spark-sparkbuttondanger.md) |
-| 0.21 | 1 | [OutlinedIconButton](spark-outlinediconbutton.md) |
 | 0.21 | 2 | [SparkButtonText](spark-sparkbuttontext.md), [SparkButtonUnderlined](spark-sparkbuttonunderlined.md) |
+| 0.21 | 1 | [OutlinedIconButton](spark-outlinediconbutton.md) |
 | 0.21 | 2 | [FilledIconButton](spark-fillediconbutton.md), [FilledTonalIconButton](spark-filledtonaliconbutton.md) |
 | 0.22 | 1 | [RouteToRebrandedButton](spark-routetorebrandedbutton.md) |
 | 0.24 | 2 | [Checkbox](spark-checkbox.md), [Standalone · spark](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
@@ -167,8 +166,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 2 | [RadioButton](spark-radiobutton.md), [Standalone · spark](spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-standalone.md) |
 | 0.30 | 1 | [SparkCheckbox](spark-sparkcheckbox.md) |
 | 0.30 | 1 | [RadioButtonLabelled](spark-radiobuttonlabelled.md) |
+| 0.31 | 1 | [ChipDashed](spark-chipdashed.md) |
 | 0.31 | 1 | [ExtendedFloatingActionButton](spark-extendedfloatingactionbutton.md) |
-| 0.32 | 1 | [SparkButton](spark-sparkbutton.md) |
 
 > [!NOTE]
 >
@@ -177,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/buttons/ButtonContrast.kt`
-- Read on 2026-12-02
-- Fingerprint `4b59e85e3994`
+- Read on 2026-12-04
+- Fingerprint `23a770e63a1d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

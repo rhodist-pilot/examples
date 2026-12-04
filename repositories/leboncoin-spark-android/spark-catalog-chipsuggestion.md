@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 44.96
+version: 5.1.0
+score: 48.19
 dimensions:
   accessibility: 0.5294
   api-design: 0.5
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.6667
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
-  token-compliance: 0.184
+  token-compliance: 0.584
   versioning: null
-findings: 19
+findings: 18
 failing:
   - button-name
   - component-description
@@ -40,7 +40,6 @@ failing:
   - test-existence
   - text-overflow-handling
   - theme-compatibility
-  - typography-tokens
   - usage-guidance
 similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/dialog/modal/ModalSample.kt:ModalSample
@@ -49,14 +48,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/chips/ChipsExamples.kt:ChipInput
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/toggles/CheckboxConfigurator.kt:CheckboxSample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 75c05603c6a1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 84648d9173ef
 ---
 
 # ChipSuggestion
 
-[← all components](../../README.md) · 45.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 48.2 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -66,7 +65,7 @@ fingerprint: 75c05603c6a1
 radar-beta
   title ChipSuggestion
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ChipSuggestion"]{0.529, 0.184, 0.500, 0.667, 0.000, 0.333, 0.954, 1.000, 0.000, 0.000, 0.300, 1.000}
+  curve c["ChipSuggestion"]{0.529, 0.584, 0.500, 0.667, 0.000, 0.000, 0.954, 1.000, 0.000, 0.000, 0.300, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,13 +74,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 3 of 5 | 53%, below threshold |
-| Design Token Compliance | 0.12 | 60% | 1 of 4 | 18%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | API Design | 0.10 | 70% | 1 of 3 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 6 | 67%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -105,13 +104,12 @@ radar-beta
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Right-to-left layout | Internationalization | 0% | Every directional style follows the direction of the text. | Replace the 2 physical directional propert(ies) with logical equivalents (inline-start, inline-end), which follow text direction automatically. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
-| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from one. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
+| Spacing tokens | Design Token Compliance | 33% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
 
 ## Could not be checked
@@ -120,7 +118,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -153,7 +150,7 @@ SelectionContainer
 | AnimatedVisibility | — | _not audited_ |
 | LaunchedEffect | — | _not audited_ |
 | SelectionContainer | — | _not audited_ |
-| [TextFieldIcon](spark-textfieldicon.md) | — | 77.8 |
+| [TextFieldIcon](spark-textfieldicon.md) | — | 90.0 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -165,14 +162,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ChipSuggestion: [0.93, 0.50] radius: 8, color: #1a7f37
-    ModalSample: [0.82, 0.56]
-    ShakeErrorExample: [0.70, 0.57]
-    LabeledCheckboxGroupVerticalExample: [0.55, 0.77]
-    ChipInput: [0.49, 0.57]
-    CheckboxSample: [0.48, 0.73]
-    DocPageHeader: [0.28, 0.73]
+    ModalSample: [0.82, 0.60]
+    ShakeErrorExample: [0.70, 0.53]
+    LabeledCheckboxGroupVerticalExample: [0.54, 0.72]
+    ChipInput: [0.49, 0.63]
+    CheckboxSample: [0.48, 0.68]
+    DocPageHeader: [0.28, 0.71]
     TooltipTriggerDetachTest: [0.11, 0.90]
-    PlaceholderScenario: [0.08, 0.47]
+    PlaceholderScenario: [0.08, 0.57]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -202,17 +199,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [TooltipTriggerTeardownTest](../sveltejs-kit/tests-tooltiptriggerteardowntest.md) |
 | 0.39 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.39 | 1 | [TooltipScrollContainerTest](../sveltejs-kit/tests-tooltipscrollcontainertest.md) |
-| 0.39 | 1 | [DialogDemo](../huntabyte-bits-ui/docs-dialogdemo.md) |
-| 0.39 | 1 | [PromoBanner](../acme-storefront/acme-storefront-promobanner.md) |
-| 0.39 | 1 | [CounterFormattedExample](spark-catalog-counterformattedexample.md) |
 | 0.39 | 1 | [SingleFilter](spark-catalog-singlefilter.md) |
+| 0.39 | 1 | [DialogDemo](../huntabyte-bits-ui/docs-dialogdemo.md) |
+| 0.39 | 1 | [CounterFormattedExample](spark-catalog-counterformattedexample.md) |
+| 0.40 | 1 | [PromoBanner](../acme-storefront/acme-storefront-promobanner.md) |
 | 0.40 | 2 | [ButtonIntentScenario](spark-catalog-buttonintentscenario.md), [ButtonLoadingScenario](spark-catalog-buttonloadingscenario.md) |
 | 0.40 | 1 | [ChipSelection](spark-catalog-chipselection.md) |
 | 0.40 | 1 | [PopoverEditorToolbarTest](../sveltejs-kit/tests-popovereditortoolbartest.md) |
-| 0.40 | 1 | [TextFieldWithDropdown](spark-catalog-textfieldwithdropdown.md) |
 | 0.40 | 1 | [CounterBasicExample](spark-catalog-counterbasicexample.md) |
+| 0.40 | 1 | [TextFieldWithDropdown](spark-catalog-textfieldwithdropdown.md) |
 | 0.40 | 1 | [CounterComponentsExample](spark-catalog-countercomponentsexample.md) |
-| 0.40 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
 | 0.40 | 1 | [TextContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-textcontent.md) |
 | 0.40 | 1 | [TextContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-textcontent.md) |
 | 0.40 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
@@ -220,6 +216,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [ShakeRetriggerExample](spark-catalog-shakeretriggerexample.md) |
 | 0.40 | 1 | [SliderSample](spark-catalog-slidersample.md) |
 | 0.41 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
+| 0.41 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
 
 > [!NOTE]
 >
@@ -228,7 +225,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/chips/ChipsExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `75c05603c6a1`
+- Read on 2026-12-04
+- Fingerprint `84648d9173ef`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

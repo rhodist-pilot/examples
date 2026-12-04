@@ -42,9 +42,9 @@ similar:
   - ant-design/ant-design#components/grid/col.tsx:Col
   - ant-design/ant-design#components/card/CardGrid.tsx:Card.Grid
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 39ecb9e0ee3a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4127422bbdf9
 ---
 
 # Line
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 84% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 93% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,13 +130,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Line: [0.93, 0.50] radius: 8, color: #1a7f37
-    Steps: [0.82, 0.32]
-    Circle: [0.42, 0.72]
-    OnlineIndicator: [0.23, 0.89]
-    Col: [0.13, 0.80]
-    Card.Grid: [0.12, 0.81]
+    Steps: [0.82, 0.78]
+    Circle: [0.42, 0.73]
+    OnlineIndicator: [0.23, 0.83]
+    Col: [0.13, 0.82]
+    Card.Grid: [0.11, 0.83]
     Indicator · spark +1 tied: [0.10, 0.90]
-    Indicator · spark: [0.10, 0.57]
+    Indicator · spark: [0.10, 0.74]
     Progress: [0.08, 0.48]
 ```
 
@@ -165,28 +164,28 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.28 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.28 | 1 | [Space.Compact](antd-space-compact.md) |
+| 0.28 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
 | 0.28 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
 | 0.28 | 1 | [Skeleton.Input](antd-skeleton-input.md) |
-| 0.28 | 1 | [OpenInStackblitz](../huntabyte-bits-ui/docs-openinstackblitz.md) |
 | 0.28 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
+| 0.28 | 1 | [OpenInStackblitz](../huntabyte-bits-ui/docs-openinstackblitz.md) |
 | 0.28 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
-| 0.28 | 1 | [ComputedValue](../leboncoin-spark-web/spark-computedvalue.md) |
 | 0.28 | 1 | [Skeleton.Button](antd-skeleton-button.md) |
-| 0.28 | 1 | [Title](antd-title.md) |
+| 0.28 | 1 | [ComputedValue](../leboncoin-spark-web/spark-computedvalue.md) |
 | 0.28 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
+| 0.28 | 1 | [Title](antd-title.md) |
 | 0.28 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
 | 0.28 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
 | 0.28 | 1 | [RelativeLineHeight](../leboncoin-spark-web/spark-relativelineheight.md) |
 | 0.28 | 1 | [TooltipDemoCustomAnchor](../huntabyte-bits-ui/docs-tooltipdemocustomanchor.md) |
-| 0.28 | 1 | [ProgressBarContainerUIView](../leboncoin-spark-ios/spark-progressbarcontaineruiview.md) |
 | 0.28 | 1 | [RawPurePanel](antd-rawpurepanel.md) |
 | 0.28 | 1 | [InternalPanel](antd-internalpanel.md) |
-| 0.29 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
+| 0.28 | 1 | [ProgressBarContainerUIView](../leboncoin-spark-ios/spark-progressbarcontaineruiview.md) |
 | 0.29 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.29 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
-| 0.29 | 1 | [ConfirmContent](antd-confirmcontent.md) |
+| 0.29 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
 | 0.29 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
-| 0.29 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
+| 0.29 | 1 | [ConfirmContent](antd-confirmcontent.md) |
 
 > [!NOTE]
 >
@@ -195,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/progress/Line.tsx`
-- Read on 2026-12-02
-- Fingerprint `39ecb9e0ee3a`
+- Read on 2026-12-04
+- Fingerprint `4127422bbdf9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

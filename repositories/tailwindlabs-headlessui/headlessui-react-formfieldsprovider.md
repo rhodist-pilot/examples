@@ -39,9 +39,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/checkbox/page.tsx:Page
   - rhodist-pilot/primitives#apps/ssr-testing/app/label/page.tsx:Page
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 07324011153f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f48b95232482
 ---
 
 # FormFieldsProvider
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -110,7 +110,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -143,8 +142,8 @@ quadrantChart
     Page · repo/ssr-testing: [0.57, 0.10]
     Page · repo/ssr-testing +1 tied: [0.44, 0.10]
     DumiDemo: [0.35, 0.11]
-    TextareaGroup.LeadingIcon +2 tied: [0.19, 0.85]
-    Page · repo/ssr-testing +1 tied: [0.16, 0.10]
+    TextareaGroup.LeadingIcon +2 tied: [0.19, 0.87]
+    Page · repo/ssr-testing +1 tied: [0.17, 0.10]
     CarouselImplementation +3 tied: [0.08, 0.41]
 ```
 
@@ -181,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/internal/form-fields.tsx`
-- Read on 2026-12-02
-- Fingerprint `07324011153f`
+- Read on 2026-12-04
+- Fingerprint `f48b95232482`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

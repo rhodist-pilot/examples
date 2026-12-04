@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/tree/tree-node-checkbox.component.ts:NzTreeNodeBuiltinCheckbox
   - tailwindlabs/headlessui#playgrounds/vue/src/App.vue:App
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ea8f6f4bca20
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 20e8fbd71976
 ---
 
 # Cell
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -119,9 +119,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,7 +136,7 @@ span                 conditionally rendered
 | Component | From | Score |
 | :--- | :--- | ---: |
 | NEllipsis | `../../../ellipsis/src/Ellipsis` | _not audited_ |
-| [NPerformantEllipsis](naive-ui-nperformantellipsis.md) | `../../../ellipsis/src/PerformantEllipsis` | 66.2 |
+| [NPerformantEllipsis](naive-ui-nperformantellipsis.md) | `../../../ellipsis/src/PerformantEllipsis` | 68.8 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -153,11 +151,11 @@ quadrantChart
     SortButton: [0.82, 0.31]
     TransferList · naive-ui: [0.61, 0.72]
     Countdown: [0.22, 0.49]
-    NzTreeNodeBuiltinCheckbox: [0.19, 0.76]
-    App: [0.17, 0.10]
-    UploadProgress: [0.15, 0.68]
-    DropdownOption: [0.13, 0.46]
-    TransferList · naive-ui: [0.08, 0.70]
+    NzTreeNodeBuiltinCheckbox: [0.20, 0.76]
+    App: [0.18, 0.10]
+    UploadProgress: [0.15, 0.77]
+    DropdownOption: [0.14, 0.56]
+    TransferList · naive-ui: [0.08, 0.80]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -185,23 +183,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [FilterButton](naive-ui-filterbutton.md) |
 | 0.24 | 1 | [MotionWrapper](naive-ui-motionwrapper.md) |
 | 0.24 | 1 | [SlotMachine](naive-ui-slotmachine.md) |
-| 0.24 | 1 | [NotificationProvider](naive-ui-notificationprovider.md) |
 | 0.24 | 1 | [SelectionMenu](naive-ui-selectionmenu.md) |
+| 0.24 | 1 | [NotificationProvider](naive-ui-notificationprovider.md) |
 | 0.24 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
 | 0.24 | 2 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](../leboncoin-spark-web/spark-ui-components-carousel-prevbutton.md) |
 | 0.24 | 1 | [PopperContent](../huntabyte-bits-ui/bits-ui-poppercontent.md) |
 | 0.24 | 5 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingicon.md) |
 | 0.24 | 1 | [CollapseItemContent](naive-ui-collapseitemcontent.md) |
-| 0.25 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
-| 0.25 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
-| 0.25 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
+| 0.24 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
+| 0.24 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
+| 0.24 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
 | 0.25 | 1 | [AnchorAdapter](naive-ui-anchoradapter.md) |
 | 0.25 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
 | 0.25 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.25 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
 | 0.25 | 1 | [TsConfigProvider](naive-ui-tusimple-theme-tsconfigprovider.md) |
+| 0.25 | 1 | [MenuItemIndicator](../radix-ui-primitives/radix-ui-react-menu-menuitemindicator.md) |
 | 0.25 | 2 | [NzSliderMarks](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidermarks.md), [NzSliderStep](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderstep.md) |
-| 0.25 | 1 | [BaseAnchor](naive-ui-baseanchor.md) |
 
 > [!NOTE]
 >
@@ -210,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/data-table/src/TableParts/Cell.tsx`
-- Read on 2026-12-02
-- Fingerprint `ea8f6f4bca20`
+- Read on 2026-12-04
+- Fingerprint `20e8fbd71976`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

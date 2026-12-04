@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo.svelte:TooltipDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/link-preview-demo-transition.svelte:LinkPreviewDemoTransition
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5569b0b75f01
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ee71014ba4a0
 ---
 
 # LightSwitch
@@ -200,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/light-switch.svelte`
-- Read on 2026-12-02
-- Fingerprint `5569b0b75f01`
+- Read on 2026-12-04
+- Fingerprint `ee71014ba4a0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

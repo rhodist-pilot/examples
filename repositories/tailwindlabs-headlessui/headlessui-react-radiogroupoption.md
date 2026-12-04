@@ -42,9 +42,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/fieldset/fieldset.tsx:Fieldset
   - radix-ui/primitives#packages/react/one-time-password-field/src/one-time-password-field.tsx:OneTimePasswordFieldInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e4da6106c2ae
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a88fd4edeeb9
 ---
 
 # RadioGroupOption
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 77% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -123,7 +123,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -150,10 +149,10 @@ quadrantChart
     ListboxOptions: [0.80, 0.46]
     MenuItems: [0.64, 0.46]
     Fieldset: [0.63, 0.51]
-    OneTimePasswordFieldInput: [0.22, 0.18]
-    ToolbarToggleItem: [0.16, 0.39]
-    HoverCardContent +1 tied: [0.13, 0.10]
-    DialogPanel: [0.08, 0.48]
+    OneTimePasswordFieldInput: [0.23, 0.18]
+    ToolbarToggleItem: [0.17, 0.39]
+    HoverCardContent +1 tied: [0.14, 0.10]
+    CollapsibleContent: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -168,11 +167,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [ListboxOptions](headlessui-react-listboxoptions.md) |
 | 0.13 | 1 | [MenuItems](headlessui-react-menuitems.md) |
 | 0.13 | 1 | [Fieldset](headlessui-react-fieldset.md) |
-| 0.15 | 1 | [OneTimePasswordFieldInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
+| 0.14 | 1 | [OneTimePasswordFieldInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
 | 0.15 | 1 | [ToolbarToggleItem](../radix-ui-primitives/radix-ui-react-toolbar-toolbartoggleitem.md) |
 | 0.15 | 2 | [HoverCardContent](../radix-ui-primitives/radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](../radix-ui-primitives/radix-ui-react-menu-menuradiogroup.md) |
-| 0.15 | 1 | [DialogPanel](headlessui-react-dialogpanel.md) |
 | 0.15 | 1 | [CollapsibleContent](../radix-ui-primitives/radix-ui-react-collapsible-collapsiblecontent.md) |
+| 0.15 | 1 | [DialogPanel](headlessui-react-dialogpanel.md) |
 | 0.15 | 1 | [Field](headlessui-react-field.md) |
 | 0.15 | 29 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 23 more |
 
@@ -183,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/radio-group/radio-group.tsx`
-- Read on 2026-12-02
-- Fingerprint `e4da6106c2ae`
+- Read on 2026-12-04
+- Fingerprint `a88fd4edeeb9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 77.43
+version: 5.1.0
+score: 75.2
 dimensions:
   accessibility: null
   api-design: 0.6
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.4375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0.86
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/ContentColor.kt:EmphasizeDim4
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/tokens/ContentColor.kt:EmphasizeDim5
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5ca33b5d8118
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b2911777ceee
 ---
 
 # SectionHeadline
 
-[← all components](../../README.md) · 77.4 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 75.2 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: 5ca33b5d8118
 radar-beta
   title SectionHeadline
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["SectionHeadline"]{1.000, 0.600, 0.438, 0.860, 0.333, 0.854, 1.000, 0.625, 1.000}
+  curve c["SectionHeadline"]{1.000, 0.600, 0.438, 0.860, 0.000, 0.854, 1.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 7 | 44%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 85% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -117,7 +116,7 @@ ProvideTextStyle
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [EmphasizeDim1](spark-core-emphasizedim1.md) | — | 65.2 |
+| [EmphasizeDim1](spark-core-emphasizedim1.md) | — | 66.6 |
 | ProvideTextStyle | — | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -130,14 +129,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SectionHeadline: [0.93, 0.50] radius: 8, color: #1a7f37
-    EmphasizeDim1 +7 tied: [0.82, 0.28]
-    SparkTenantTheme · spark-catalog: [0.70, 0.21]
-    PortalConsumer: [0.64, 0.35]
-    FloatingLayer: [0.56, 0.36]
-    IconToggleButtonSample +1 tied: [0.28, 0.19]
-    SparkTenantTheme · spark-core: [0.18, 0.21]
-    IconContext: [0.11, 0.14]
-    Portal: [0.08, 0.10]
+    EmphasizeDim1 +7 tied: [0.82, 0.31]
+    SparkTenantTheme · spark-catalog: [0.70, 0.14]
+    PortalConsumer: [0.64, 0.37]
+    FloatingLayer: [0.56, 0.38]
+    IconToggleButtonSample +1 tied: [0.27, 0.12]
+    SparkTenantTheme · spark-core: [0.17, 0.14]
+    IconContext: [0.10, 0.10]
+    Decoration: [0.08, 0.38]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,25 +153,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
 | 0.17 | 2 | [IconToggleButtonSample](spark-catalog-icontogglebuttonsample.md), [TagSample](spark-catalog-tagsample.md) |
 | 0.18 | 1 | [SparkTenantTheme · spark-core](spark-core-sparktenanttheme.md) |
-| 0.19 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
-| 0.19 | 1 | [Portal](../huntabyte-bits-ui/bits-ui-portal.md) |
+| 0.18 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
 | 0.19 | 1 | [Decoration](spark-decoration.md) |
+| 0.19 | 1 | [Portal](../huntabyte-bits-ui/bits-ui-portal.md) |
 | 0.19 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.19 | 2 | [MemoChildren](../react-component-dialog/rc-component-dialog-memochildren.md), [PopupContent](../react-component-trigger/rc-component-trigger-popupcontent.md) |
-| 0.20 | 1 | [SparkUIProgressBarIndeterminate](../leboncoin-spark-ios/spark-sparkuiprogressbarindeterminate.md) |
-| 0.20 | 1 | [Menu.SubMenu](../ant-design-ant-design/antd-menu-submenu.md) |
-| 0.20 | 1 | [ContextIsolator](../ant-design-ant-design/antd-contextisolator.md) |
+| 0.19 | 1 | [SparkFeatureFlagProvider](spark-core-sparkfeatureflagprovider.md) |
+| 0.19 | 1 | [SparkUIProgressBarIndeterminate](../leboncoin-spark-ios/spark-sparkuiprogressbarindeterminate.md) |
 | 0.20 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
+| 0.20 | 1 | [ContextIsolator](../ant-design-ant-design/antd-contextisolator.md) |
 | 0.20 | 1 | [DropdownMenuDemoTransition](../huntabyte-bits-ui/docs-dropdownmenudemotransition.md) |
+| 0.20 | 1 | [Menu.SubMenu](../ant-design-ant-design/antd-menu-submenu.md) |
 | 0.20 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
 | 0.20 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
-| 0.20 | 1 | [NavigationRail](spark-navigationrail.md) |
 | 0.20 | 1 | [ToggleGroupDemo](../huntabyte-bits-ui/docs-togglegroupdemo.md) |
+| 0.20 | 1 | [NavigationRail](spark-navigationrail.md) |
 | 0.20 | 1 | [BadgedBox](spark-badgedbox.md) |
-| 0.20 | 2 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](spark-sparkpermanentnavigationdrawer.md) |
 | 0.20 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
+| 0.20 | 2 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](spark-sparkpermanentnavigationdrawer.md) |
 | 0.20 | 1 | [TooltipDemoTransition](../huntabyte-bits-ui/docs-tooltipdemotransition.md) |
-| 0.20 | 1 | [MotionContent](../ant-design-ant-design/antd-motioncontent.md) |
 
 > [!NOTE]
 >
@@ -181,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/menu/DropdownMenu.kt`
-- Read on 2026-12-02
-- Fingerprint `5ca33b5d8118`
+- Read on 2026-12-04
+- Fingerprint `b2911777ceee`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/tree/utils/iconUtil.tsx:SwitcherIconCom
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/popover/Tooltip.kt:TooltipBox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 27aff71461ab
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 56812d2232b3
 ---
 
 # CollapsePanel
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 11%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,11 +129,11 @@ quadrantChart
     ScrollNumber: [0.82, 0.52]
     InputNumber: [0.71, 0.47]
     Indicator: [0.46, 0.12]
-    SwitcherIconCom: [0.34, 0.10]
-    TooltipBox: [0.29, 0.68]
+    SwitcherIconCom: [0.33, 0.10]
+    TooltipBox: [0.28, 0.69]
     FormItemInput: [0.27, 0.44]
-    Button.Group: [0.21, 0.48]
-    LinkBox.Raised: [0.08, 0.51]
+    Button.Group: [0.20, 0.48]
+    LinkBox.Raised: [0.08, 0.52]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -152,7 +151,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
 | 0.24 | 1 | [FormItemInput](antd-formiteminput.md) |
 | 0.24 | 1 | [Button.Group](antd-button-group.md) |
-| 0.26 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
+| 0.25 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.26 | 2 | [PermanentNavigationDrawer](../leboncoin-spark-android/spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](../leboncoin-spark-android/spark-sparkpermanentnavigationdrawer.md) |
 | 0.26 | 1 | [BadgedBox](../leboncoin-spark-android/spark-badgedbox.md) |
 | 0.26 | 1 | [NavigationRail](../leboncoin-spark-android/spark-navigationrail.md) |
@@ -160,14 +159,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [Form.Item](antd-form-item.md) |
 | 0.27 | 1 | [Circle](antd-circle.md) |
 | 0.27 | 1 | [Carousel](antd-carousel.md) |
-| 0.27 | 1 | [DismissibleNavigationDrawer](../leboncoin-spark-android/spark-dismissiblenavigationdrawer.md) |
 | 0.27 | 1 | [Menu.Item](antd-menu-item.md) |
+| 0.27 | 1 | [DismissibleNavigationDrawer](../leboncoin-spark-android/spark-dismissiblenavigationdrawer.md) |
 | 0.27 | 2 | [ListItem](../leboncoin-spark-android/spark-listitem.md), [SparkListItem](../leboncoin-spark-android/spark-sparklistitem.md) |
 | 0.27 | 1 | [ModalNavigationDrawer](../leboncoin-spark-android/spark-modalnavigationdrawer.md) |
 | 0.27 | 1 | [PermanentDrawerSheet](../leboncoin-spark-android/spark-permanentdrawersheet.md) |
 | 0.28 | 2 | [CenterAlignedTopAppBar](../leboncoin-spark-android/spark-centeralignedtopappbar.md), [TopAppBar](../leboncoin-spark-android/spark-topappbar.md) |
-| 0.28 | 1 | [List.Item](antd-list-item.md) |
 | 0.28 | 1 | [App](antd-app.md) |
+| 0.28 | 1 | [List.Item](antd-list-item.md) |
 | 0.28 | 1 | [ComboboxList](../mui-base-ui/base-ui-react-comboboxlist.md) |
 | 0.28 | 1 | [Menu.SubMenu](antd-menu-submenu.md) |
 | 0.28 | 1 | [NavigationMenuViewport](../mui-base-ui/base-ui-react-navigationmenuviewport.md) |
@@ -175,8 +174,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [FormItemLabel](antd-formitemlabel.md) |
 | 0.29 | 1 | [DefaultLoadingIcon](antd-defaultloadingicon.md) |
 | 0.29 | 1 | [Vertical](../leboncoin-spark-android/spark-vertical.md) |
-| 0.29 | 3 | [TagFilled](../leboncoin-spark-android/spark-tagfilled.md), [TagOutlined](../leboncoin-spark-android/spark-tagoutlined.md), [TagTinted](../leboncoin-spark-android/spark-tagtinted.md) |
 | 0.29 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
+| 0.29 | 3 | [TagFilled](../leboncoin-spark-android/spark-tagfilled.md), [TagOutlined](../leboncoin-spark-android/spark-tagoutlined.md), [TagTinted](../leboncoin-spark-android/spark-tagtinted.md) |
 | 0.29 | 3 | [DismissibleDrawerSheet](../leboncoin-spark-android/spark-dismissibledrawersheet.md), [ModalDrawerSheet](../leboncoin-spark-android/spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](../leboncoin-spark-android/spark-sparkdismissibledrawersheet.md) |
 
 > [!NOTE]
@@ -186,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/collapse/CollapsePanel.tsx`
-- Read on 2026-12-02
-- Fingerprint `27aff71461ab`
+- Read on 2026-12-04
+- Fingerprint `56812d2232b3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

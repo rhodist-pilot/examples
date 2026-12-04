@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-sub-trigger.svelte:MenuSubTrigger
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/context-menu/components/context-menu-trigger.svelte:ContextMenuTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d9fc3e61b1bc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: afc03c4ac755
 ---
 
 # CommandLinkItem
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 3 deep: 1 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -139,9 +133,9 @@ quadrantChart
     CommandLinkItem: [0.93, 0.50] radius: 8, color: #1a7f37
     CommandItem: [0.82, 0.28]
     AspectRatio: [0.56, 0.17]
-    CommandGroupItems: [0.43, 0.10]
-    MenuSubTrigger: [0.30, 0.24]
-    ContextMenuTrigger: [0.16, 0.17]
+    CommandGroupItems: [0.44, 0.10]
+    MenuSubTrigger: [0.31, 0.24]
+    ContextMenuTrigger: [0.17, 0.17]
     LinkPreviewTrigger: [0.16, 0.34]
     NavigationMenuLink: [0.16, 0.46]
     MenuRadioItem: [0.08, 0.21]
@@ -184,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/command/components/command-link-item.svelte`
-- Read on 2026-12-02
-- Fingerprint `d9fc3e61b1bc`
+- Read on 2026-12-04
+- Fingerprint `afc03c4ac755`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

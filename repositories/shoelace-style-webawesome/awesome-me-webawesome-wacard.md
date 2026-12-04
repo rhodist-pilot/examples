@@ -43,9 +43,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/accordion-item/accordion-item.ts:WaAccordionItem
   - shoelace-style/webawesome#packages/webawesome/src/components/button-group/button-group.ts:WaButtonGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e91cc0a3640b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3d644be21e79
 ---
 
 # WaCard
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -101,12 +101,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,8 +131,8 @@ quadrantChart
     WaAccordionItem: [0.36, 0.39]
     WaButtonGroup: [0.18, 0.85]
     WaBadge: [0.17, 0.90]
-    LayoutFooter: [0.09, 0.33]
-    GridItem: [0.08, 0.19]
+    LayoutFooter: [0.09, 0.52]
+    GridItem: [0.08, 0.38]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,9 +163,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [WaSkeleton](awesome-me-webawesome-waskeleton.md) |
 | 0.31 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.31 | 3 | [MenuItem](../huntabyte-bits-ui/bits-ui-menuitem.md), [Meter](../huntabyte-bits-ui/bits-ui-meter.md), [Progress](../huntabyte-bits-ui/bits-ui-progress.md) |
-| 0.31 | 1 | [AspectRatio](../huntabyte-bits-ui/bits-ui-aspectratio.md) |
 | 0.31 | 4 | [CommandEmpty](../huntabyte-bits-ui/bits-ui-commandempty.md), [CommandSeparator](../huntabyte-bits-ui/bits-ui-commandseparator.md), [DialogOverlay](../huntabyte-bits-ui/bits-ui-dialogoverlay.md), [PopoverOverlay](../huntabyte-bits-ui/bits-ui-popoveroverlay.md) |
-| 0.32 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
+| 0.31 | 1 | [AspectRatio](../huntabyte-bits-ui/bits-ui-aspectratio.md) |
+| 0.31 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.32 | 2 | [SelectScrollDownButton](../huntabyte-bits-ui/bits-ui-selectscrolldownbutton.md), [SelectScrollUpButton](../huntabyte-bits-ui/bits-ui-selectscrollupbutton.md) |
 | 0.32 | 5 | [AccordionContent](../huntabyte-bits-ui/bits-ui-accordioncontent.md), [CollapsibleContent](../huntabyte-bits-ui/bits-ui-collapsiblecontent.md), [CommandGroup](../huntabyte-bits-ui/bits-ui-commandgroup.md), [Separator](../huntabyte-bits-ui/bits-ui-separator.md), [Toolbar](../huntabyte-bits-ui/bits-ui-toolbar.md) |
 | 0.32 | 1 | [MenuRadioItem](../huntabyte-bits-ui/bits-ui-menuradioitem.md) |
@@ -186,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/card/card.ts`
-- Read on 2026-12-02
-- Fingerprint `e91cc0a3640b`
+- Read on 2026-12-04
+- Fingerprint `3d644be21e79`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

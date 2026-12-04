@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-vertical.svelte:SliderDemoVertical
   - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo.svelte:MeterDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 513116a797e8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d4951f520af5
 ---
 
 # SwitchOn
@@ -125,12 +125,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SwitchOn +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputOTPSlot: [0.82, 0.66]
+    InputOTPSlot: [0.82, 0.65]
     SliderDemo +1 tied: [0.56, 0.49]
     MeterDemo: [0.39, 0.46]
     ProgressDemo: [0.22, 0.44]
     CustomPortalContainer: [0.18, 0.38]
-    DevModeView: [0.09, 0.56]
+    DevModeView: [0.09, 0.54]
     SparkUIDivider: [0.09, 0.78]
     ContentView: [0.08, 0.90]
 ```
@@ -153,7 +153,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [SparkUIDivider](../leboncoin-spark-ios/spark-sparkuidivider.md) |
 | 0.13 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
 | 0.13 | 1 | [EnergyRatingExample](../leboncoin-spark-android/spark-catalog-energyratingexample.md) |
-| 0.13 | 1 | [FilterExample](../leboncoin-spark-android/spark-catalog-filterexample.md) |
+| 0.14 | 1 | [FilterExample](../leboncoin-spark-android/spark-catalog-filterexample.md) |
 | 0.14 | 2 | [CheckboxDemo](docs-checkboxdemo.md), [LabelDemo](docs-labeldemo.md) |
 | 0.14 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.14 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
@@ -185,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/icons/switch-on.svelte`
-- Read on 2026-12-02
-- Fingerprint `513116a797e8`
+- Read on 2026-12-04
+- Fingerprint `d4951f520af5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

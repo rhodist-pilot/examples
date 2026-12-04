@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/h4.svelte:H4
   - huntabyte/bits-ui#docs/src/lib/components/markdown/h5.svelte:H5
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0c323b1cc3d8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6c1e40526fa4
 ---
 
 # H2
@@ -193,8 +193,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [AccordionTestIsolated](../sveltejs-kit/tests-accordiontestisolated.md) |
 | 0.23 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
 | 0.23 | 1 | [Img](docs-img.md) |
-| 0.23 | 1 | [Callout](docs-callout.md) |
 | 0.23 | 1 | [AlertDescription](docs-alertdescription.md) |
+| 0.23 | 1 | [Callout](docs-callout.md) |
 
 > [!NOTE]
 >
@@ -203,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/markdown/h2.svelte`
-- Read on 2026-12-02
-- Fingerprint `0c323b1cc3d8`
+- Read on 2026-12-04
+- Fingerprint `6c1e40526fa4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

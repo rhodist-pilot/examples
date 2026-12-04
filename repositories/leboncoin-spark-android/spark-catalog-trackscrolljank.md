@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 57.51
+version: 5.1.0
+score: 55.42
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -43,14 +43,14 @@ similar:
   - sveltejs/svelte#src/legacy/legacy-client.js:LegacyClient
   - sveltejs/svelte#src/legacy/legacy-server.js:LegacyServer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 555c71acd58a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1e9b5115e151
 ---
 
 # TrackScrollJank
 
-[← all components](../../README.md) · 57.5 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 55.4 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -60,7 +60,7 @@ fingerprint: 555c71acd58a
 radar-beta
   title TrackScrollJank
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["TrackScrollJank"]{1.000, 0.750, 0.071, 0.000, 0.333, 1.000, 1.000, 0.000, 0.375, 1.000}
+  curve c["TrackScrollJank"]{1.000, 0.750, 0.071, 0.000, 0.000, 1.000, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -108,7 +108,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -122,7 +121,7 @@ TrackJank
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TrackJank](spark-catalog-trackjank.md) | — | 62.7 |
+| [TrackJank](spark-catalog-trackjank.md) | — | 60.6 |
 
 ## What is built on it
 
@@ -130,10 +129,10 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ComponentsListScreen](spark-catalog-adevinta-spark-catalog-examples-componentsscreen-7a753385-componentslistscreen.md) | 46.4 |
-| [IconPickerDialog](spark-catalog-iconpickerdialog.md) | 54.7 |
-| [Example](spark-catalog-example.md) | 65.2 |
-| [ConfiguratorComponentScreen](spark-catalog-configuratorcomponentscreen.md) | 65.4 |
+| [ComponentsListScreen](spark-catalog-adevinta-spark-catalog-examples-componentsscreen-7a753385-componentslistscreen.md) | 53.2 |
+| [IconPickerDialog](spark-catalog-iconpickerdialog.md) | 61.4 |
+| [Example](spark-catalog-example.md) | 62.9 |
+| [ConfiguratorComponentScreen](spark-catalog-configuratorcomponentscreen.md) | 63.2 |
 
 ## How it compares
 
@@ -144,13 +143,13 @@ quadrantChart
     y-axis Low quality --> High quality
     TrackScrollJank: [0.93, 0.50] radius: 8, color: #1a7f37
     FileUploadPreviewImageViewer: [0.82, 0.90]
-    ChangeSelectedNavControllerOnPageChange: [0.54, 0.56]
-    MonitorPagerChanges: [0.40, 0.49]
-    LegacyClient +4 tied: [0.22, 0.37]
-    FileUploadPreviewPDFViewer +2 tied: [0.17, 0.82]
-    StepperAnimateScenario +1 tied: [0.10, 0.44]
-    AccordionDemoMultiple +2 tied: [0.09, 0.72]
+    ChangeSelectedNavControllerOnPageChange: [0.55, 0.55]
+    MonitorPagerChanges: [0.38, 0.49]
+    LegacyClient +4 tied: [0.22, 0.42]
+    FileUploadPreviewPDFViewer +2 tied: [0.16, 0.81]
+    StepperAnimateScenario +1 tied: [0.09, 0.45]
     IconExampleScreen: [0.08, 0.50]
+    AccordionDemoMultiple +2 tied: [0.08, 0.74]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,25 +166,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 5 | [LegacyClient](../sveltejs-svelte/svelte-legacyclient.md), [LegacyServer](../sveltejs-svelte/svelte-legacyserver.md), [Migrate](../sveltejs-svelte/svelte-migrate.md), [Print](../sveltejs-svelte/svelte-print.md), [Server](../sveltejs-svelte/svelte-server.md) |
 | 0.15 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
 | 0.16 | 2 | [StepperAnimateScenario](spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](spark-catalog-stepperinputanimatescenario.md) |
-| 0.16 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
 | 0.16 | 1 | [IconExampleScreen](spark-catalog-iconexamplescreen.md) |
+| 0.16 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
 | 0.16 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
-| 0.17 | 1 | [CatchAllPage](../tailwindlabs-headlessui/playground-react-catchallpage.md) |
+| 0.16 | 1 | [CatchAllPage](../tailwindlabs-headlessui/playground-react-catchallpage.md) |
 | 0.17 | 2 | [App · next](../vercel-next-js/next-app.md), [App · next](../vercel-next-js/next-app.md) |
 | 0.17 | 1 | [CodeHighlighter](../ant-design-x/ant-design-x-codehighlighter.md) |
 | 0.17 | 1 | [DropdownMenuDemoTransition](../huntabyte-bits-ui/docs-dropdownmenudemotransition.md) |
 | 0.17 | 1 | [TeleportStub](../vuejs-test-utils/vue-test-utils-teleportstub.md) |
 | 0.17 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
-| 0.18 | 1 | [ToggleGroupDemo](../huntabyte-bits-ui/docs-togglegroupdemo.md) |
+| 0.17 | 1 | [ToggleGroupDemo](../huntabyte-bits-ui/docs-togglegroupdemo.md) |
 | 0.18 | 1 | [LoadingBar](../tusen-ai-naive-ui/naive-ui-loadingbar.md) |
-| 0.19 | 1 | [TooltipDemoTransition](../huntabyte-bits-ui/docs-tooltipdemotransition.md) |
+| 0.18 | 1 | [TooltipDemoTransition](../huntabyte-bits-ui/docs-tooltipdemotransition.md) |
 | 0.19 | 2 | [Dist · @vitejs/plugin-vue](../vitejs-vite-plugin-vue/vitejs-plugin-vue-dist.md), [Dist · @vitejs/plugin-vue](../vitejs-vite-plugin-vue/vitejs-plugin-vue-dist.md) |
-| 0.19 | 1 | [DefaultRenderEmpty](../ant-design-ant-design/antd-defaultrenderempty.md) |
 | 0.19 | 1 | [AspectRatioDemo](../huntabyte-bits-ui/docs-aspectratiodemo.md) |
-| 0.19 | 1 | [SwitchCardPreviewContent](spark-switchcardpreviewcontent.md) |
+| 0.19 | 1 | [DefaultRenderEmpty](../ant-design-ant-design/antd-defaultrenderempty.md) |
 | 0.19 | 1 | [HomeToolbar](../huntabyte-bits-ui/docs-hometoolbar.md) |
 | 0.19 | 1 | [DraggableCore](../react-grid-layout-react-draggable/react-draggable-draggablecore.md) |
 | 0.19 | 1 | [Blueprint](../huntabyte-bits-ui/docs-blueprint.md) |
+| 0.19 | 1 | [SwitchCardPreviewContent](spark-switchcardpreviewcontent.md) |
 | 0.19 | 1 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md) |
 | 0.19 | 2 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md) |
 
@@ -196,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/util/JankStatsExtensions.kt`
-- Read on 2026-12-02
-- Fingerprint `555c71acd58a`
+- Read on 2026-12-04
+- Fingerprint `1e9b5115e151`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

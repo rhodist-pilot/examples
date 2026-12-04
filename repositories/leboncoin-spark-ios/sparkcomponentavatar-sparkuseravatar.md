@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/menu/DropdownMenu.kt:SectionHeadline
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/close-button/close-button.tsx:CloseButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9bb24b4b2b2d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bd8c055a1a30
 ---
 
 # SparkUserAvatar
@@ -67,14 +67,14 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 1 of 2 · 1 could not be checked | 50%, below threshold |
+| Accessibility | 0.15 | 80% | 1 of 2 | 50%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 5 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 2 of 5 | 45%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -97,13 +97,6 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,11 +130,11 @@ quadrantChart
     SparkUserAvatar: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkCompanyAvatar: [0.82, 0.49]
     NormalCancelBtn +1 tied: [0.25, 0.25]
-    SectionHeadline: [0.19, 0.76]
+    SectionHeadline: [0.19, 0.70]
     CloseButton: [0.11, 0.38]
     TextFieldAddon: [0.10, 0.90]
-    SparkTenantTheme: [0.10, 0.32]
-    EmphasizeDim1 +7 tied: [0.10, 0.43]
+    SparkTenantTheme: [0.10, 0.26]
+    EmphasizeDim1 +7 tied: [0.10, 0.47]
     FloatingLayerContentStatic: [0.08, 0.46]
 ```
 
@@ -162,12 +155,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 8 | [EmphasizeDim1](../leboncoin-spark-android/spark-core-emphasizedim1.md), [EmphasizeDim2](../leboncoin-spark-android/spark-core-emphasizedim2.md), [EmphasizeDim3](../leboncoin-spark-android/spark-core-emphasizedim3.md), [EmphasizeDim4](../leboncoin-spark-android/spark-core-emphasizedim4.md), [EmphasizeDim5](../leboncoin-spark-android/spark-core-emphasizedim5.md), [EmphasizeDisable](../leboncoin-spark-android/spark-core-emphasizedisable.md) and 2 more |
 | 0.36 | 1 | [FloatingLayerContentStatic](../huntabyte-bits-ui/bits-ui-floatinglayercontentstatic.md) |
 | 0.36 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
-| 0.37 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
+| 0.36 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
 | 0.37 | 2 | [Table.BulkBarClearButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectallbutton.md) |
 | 0.37 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
-| 0.37 | 1 | [TextEditorUIView](spark-texteditoruiview.md) |
 | 0.37 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
-| 0.37 | 1 | [TextFieldUIView](spark-textfielduiview.md) |
 | 0.37 | 1 | [Menu.SubMenu](../ant-design-ant-design/antd-menu-submenu.md) |
 | 0.37 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
 | 0.37 | 1 | [SparkTabItem](sparkcomponenttab-sparktabitem.md) |
@@ -177,11 +168,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [NavigationRail](../leboncoin-spark-android/spark-navigationrail.md) |
 | 0.37 | 1 | [BadgedBox](../leboncoin-spark-android/spark-badgedbox.md) |
 | 0.37 | 1 | [FormItemInput](../ant-design-ant-design/antd-formiteminput.md) |
-| 0.37 | 1 | [FormItemLabel](../ant-design-ant-design/antd-formitemlabel.md) |
 | 0.37 | 1 | [ProgressTracker.StepLabel](../leboncoin-spark-web/spark-ui-components-progresstracker-steplabel.md) |
+| 0.37 | 1 | [FormItemLabel](../ant-design-ant-design/antd-formitemlabel.md) |
 | 0.37 | 1 | [SparkSegmentedControlItem](sparkcomponentsegmentedcontrol-sparksegmentedcontrolitem.md) |
 | 0.38 | 1 | [Decoration](../leboncoin-spark-android/spark-decoration.md) |
 | 0.38 | 1 | [IconButtonView](sparkcomponentbutton-iconbuttonview.md) |
+| 0.38 | 2 | [IconToggleButtonSample](../leboncoin-spark-android/spark-catalog-icontogglebuttonsample.md), [TagSample](../leboncoin-spark-android/spark-catalog-tagsample.md) |
 | 0.38 | 1 | [Input.Password](../ant-design-ant-design/antd-input-password.md) |
 
 > [!NOTE]
@@ -191,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Avatar/Sources/Core/View/Public/User/SparkUserAvatar.swift`
-- Read on 2026-12-02
-- Fingerprint `9bb24b4b2b2d`
+- Read on 2026-12-04
+- Fingerprint `bd8c055a1a30`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

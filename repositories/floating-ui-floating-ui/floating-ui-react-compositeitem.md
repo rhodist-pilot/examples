@@ -45,9 +45,9 @@ similar:
   - tusen-ai/naive-ui#src/loading-bar/src/LoadingBar.tsx:LoadingBar
   - ant-design/x#es/code-highlighter/CodeHighlighter.js:CodeHighlighter
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c9fc08742275
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 82dca657e657
 ---
 
 # CompositeItem
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 48%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 67% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -158,9 +158,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -194,11 +192,11 @@ quadrantChart
     CompositeItem: [0.93, 0.50] radius: 8, color: #1a7f37
     ComponentAnatomy: [0.82, 0.51]
     Dist · vitejs/plugin-vue +1 tied: [0.53, 0.48]
-    LoadingBar: [0.38, 0.57]
+    LoadingBar: [0.39, 0.57]
     CodeHighlighter: [0.26, 0.67]
     AcmeElement: [0.17, 0.85]
     MyCustomElement: [0.13, 0.49]
-    ContextMenuTrigger: [0.10, 0.59]
+    ContextMenuTrigger: [0.11, 0.59]
     AcmeFormElement: [0.08, 0.90]
 ```
 
@@ -212,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.12 | 1 | [ComponentAnatomy](../shoelace-style-webawesome/awesome-me-webawesome-componentanatomy.md) |
 | 0.14 | 2 | [Dist · @vitejs/plugin-vue](../vitejs-vite-plugin-vue/vitejs-plugin-vue-dist.md), [Dist · @vitejs/plugin-vue](../vitejs-vite-plugin-vue/vitejs-plugin-vue-dist.md) |
-| 0.16 | 1 | [LoadingBar](../tusen-ai-naive-ui/naive-ui-loadingbar.md) |
+| 0.15 | 1 | [LoadingBar](../tusen-ai-naive-ui/naive-ui-loadingbar.md) |
 | 0.17 | 1 | [CodeHighlighter](../ant-design-x/ant-design-x-codehighlighter.md) |
 | 0.17 | 1 | [AcmeElement](../acme-design-system/fixture-feature-lit-base-class-acmeelement.md) |
 | 0.18 | 1 | [MyCustomElement](../tailwindlabs-headlessui/playground-react-mycustomelement.md) |
@@ -222,17 +220,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 5 | [LegacyClient](../sveltejs-svelte/svelte-legacyclient.md), [LegacyServer](../sveltejs-svelte/svelte-legacyserver.md), [Migrate](../sveltejs-svelte/svelte-migrate.md), [Print](../sveltejs-svelte/svelte-print.md), [Server](../sveltejs-svelte/svelte-server.md) |
 | 0.19 | 1 | [SetUpEdgeToEdgeDialog](../leboncoin-spark-android/spark-setupedgetoedgedialog.md) |
 | 0.19 | 1 | [RenderSorter](../tusen-ai-naive-ui/naive-ui-rendersorter.md) |
+| 0.19 | 2 | [MainButton · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-mainbutton.md), [SupportButton · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-supportbutton.md) |
 | 0.19 | 1 | [NzListItemAction](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemaction.md) |
-| 0.20 | 2 | [MainButton · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-mainbutton.md), [SupportButton · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-supportbutton.md) |
 | 0.20 | 1 | [MenuMask](../tusen-ai-naive-ui/naive-ui-menumask.md) |
 | 0.20 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
 | 0.20 | 2 | [FloatingOverlay · @floating-ui/react](floating-ui-react-floatingoverlay.md), [FloatingOverlay · @floating-ui/react](floating-ui-react-floatingoverlay.md) |
 | 0.20 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
 | 0.20 | 1 | [TeleportStub](../vuejs-test-utils/vue-test-utils-teleportstub.md) |
+| 0.20 | 2 | [MainButton · spark-catalog](../leboncoin-spark-android/spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md), [SupportButton · spark-catalog](../leboncoin-spark-android/spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-supportbutton.md) |
 | 0.21 | 4 | [MockList](../react-component-virtual-list/rc-component-virtual-list-mocklist.md), [NumberFieldDecrement](../mui-base-ui/base-ui-react-numberfielddecrement.md), [NumberFieldIncrement](../mui-base-ui/base-ui-react-numberfieldincrement.md), [OperationNode](../react-component-tabs/rc-component-tabs-operationnode.md) |
 | 0.21 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
 | 0.21 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
-| 0.21 | 2 | [MainButton · spark-catalog](../leboncoin-spark-android/spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md), [SupportButton · spark-catalog](../leboncoin-spark-android/spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-supportbutton.md) |
 | 0.21 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
 | 0.21 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
 | 0.21 | 1 | [FileUploadPreviewImageViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewimageviewer.md) |
@@ -245,7 +243,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `dist/floating-ui.react.mjs`
-- Read on 2026-12-02
-- Fingerprint `c9fc08742275`
+- Read on 2026-12-04
+- Fingerprint `82dca657e657`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

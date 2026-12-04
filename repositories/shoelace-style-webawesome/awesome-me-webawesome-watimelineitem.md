@@ -41,9 +41,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/button-group/button-group.ts:WaButtonGroup
   - shoelace-style/webawesome#packages/webawesome/src/components/badge/badge.ts:WaBadge
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5a37961e4067
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b792d55cc84b
 ---
 
 # WaTimelineItem
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -97,12 +97,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,13 +127,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaTimelineItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaCard: [0.82, 0.37]
-    WaCallout: [0.75, 0.43]
-    WaAccordionItem: [0.36, 0.33]
+    WaCard: [0.82, 0.34]
+    WaCallout: [0.75, 0.41]
+    WaAccordionItem: [0.36, 0.30]
     WaButtonGroup: [0.26, 0.49]
-    WaBadge: [0.25, 0.51]
+    WaBadge: [0.25, 0.52]
     WaCheckboxGroup: [0.17, 0.51]
-    NzDropdownMenu: [0.09, 0.49]
+    NzDropdownMenu: [0.08, 0.49]
     ColorIndicator: [0.08, 0.10]
 ```
 
@@ -168,8 +162,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [WaTag](awesome-me-webawesome-watag.md) |
 | 0.30 | 1 | [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) |
 | 0.30 | 1 | [WaToast](awesome-me-webawesome-watoast.md) |
-| 0.30 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
 | 0.30 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
+| 0.30 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
 | 0.31 | 1 | [WaDivider](awesome-me-webawesome-wadivider.md) |
 | 0.31 | 1 | [CommandItem](../huntabyte-bits-ui/bits-ui-commanditem.md) |
 | 0.31 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
@@ -186,8 +180,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [CardToggle](../huntabyte-bits-ui/docs-cardtoggle.md) |
 | 0.32 | 1 | [ScrollAreaScrollbarShared](../huntabyte-bits-ui/bits-ui-scrollareascrollbarshared.md) |
 | 0.32 | 1 | [ContextMenuTrigger](../huntabyte-bits-ui/bits-ui-contextmenutrigger.md) |
-| 0.32 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.32 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
+| 0.32 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.32 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
 | 0.32 | 2 | [Table · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-markdown-table-table.md), [Table · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-table-table-table.md) |
 
@@ -198,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/timeline-item/timeline-item.ts`
-- Read on 2026-12-02
-- Fingerprint `5a37961e4067`
+- Read on 2026-12-04
+- Fingerprint `b792d55cc84b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

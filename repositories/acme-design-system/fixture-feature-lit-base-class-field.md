@@ -32,15 +32,15 @@ failing:
   - typed-inputs
   - visual-regression-baseline
 similar:
-  - leboncoin/spark-ios#Modules/Components/Badge/Sources/Core/View/Deprecated/BadgeUIView.swift:BadgeUIView
   - AcmeKit#Sources/Badge.swift:Badge
   - acme/storefront#src/components/CartBadge.vue:CartBadge
-  - leboncoin/spark-ios#Modules/Components/Snackbar/Sources/Core/View/Deprecated/UIKit/SnackbarUIView.swift:SnackbarUIView
   - acme/storefront#src/components/PromoBanner.vue:PromoBanner
+  - leboncoin/spark-ios#Modules/Components/Snackbar/Sources/Core/View/Deprecated/UIKit/SnackbarUIView.swift:SnackbarUIView
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/component/Component.kt:EmptyExamplesState
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 51cc5f67abaa
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1ff6a0d6a592
 ---
 
 # Field
@@ -68,9 +68,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 3 | 78% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -84,7 +84,7 @@ radar-beta
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: label, placeholder, validationMessage, value. |
@@ -97,7 +97,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -129,14 +128,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Field: [0.93, 0.50] radius: 8, color: #1a7f37
-    BadgeUIView: [0.82, 0.21]
-    Badge: [0.73, 0.22]
-    CartBadge: [0.58, 0.21]
-    SnackbarUIView: [0.52, 0.10]
-    PromoBanner: [0.46, 0.12]
-    EmptyExamplesState: [0.11, 0.21]
-    PriceTag: [0.11, 0.11]
-    Callout: [0.08, 0.50]
+    Badge: [0.82, 0.21]
+    CartBadge: [0.67, 0.20]
+    PromoBanner: [0.55, 0.11]
+    SnackbarUIView: [0.49, 0.12]
+    EmptyExamplesState: [0.21, 0.23]
+    PriceTag: [0.18, 0.10]
+    Callout: [0.16, 0.51]
+    BadgeUIView: [0.08, 0.16]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -147,14 +146,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.37 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
 | 0.38 | 1 | [Badge](../acmekit/sources-badge.md) |
 | 0.38 | 1 | [CartBadge](../acme-storefront/acme-storefront-cartbadge.md) |
-| 0.38 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
 | 0.39 | 1 | [PromoBanner](../acme-storefront/acme-storefront-promobanner.md) |
+| 0.39 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
 | 0.40 | 1 | [EmptyExamplesState](../leboncoin-spark-android/spark-catalog-emptyexamplesstate.md) |
 | 0.40 | 1 | [PriceTag](installed-pods-sources-storefront-pricetag.md) |
 | 0.40 | 1 | [Callout](fixture-feature-vue-scss-callout.md) |
+| 0.40 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
 | 0.41 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
 | 0.41 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
 | 0.41 | 1 | [WipIllustration](../leboncoin-spark-android/spark-catalog-wipillustration.md) |
@@ -166,26 +165,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
 | 0.42 | 1 | [CheckboxControlUIView](../leboncoin-spark-ios/spark-checkboxcontroluiview.md) |
 | 0.42 | 1 | [Toggle](fixture-feature-webcomponents-host-toggle.md) |
-| 0.43 | 1 | [SegmentedGaugeSegmentUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentuiview.md) |
+| 0.42 | 1 | [SegmentedGaugeSegmentUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentuiview.md) |
 | 0.43 | 1 | [ColorIndicator](../tusen-ai-naive-ui/naive-ui-colorindicator.md) |
 | 0.43 | 2 | [Button · @fixture/calibration-lit](fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](fixture-calibration-webcomponents-button.md) |
 | 0.43 | 1 | [ColorPreview](../tusen-ai-naive-ui/naive-ui-colorpreview.md) |
 | 0.43 | 1 | [Item](../leboncoin-spark-android/spark-core-item.md) |
 | 0.43 | 1 | [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) |
 | 0.43 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
-| 0.43 | 1 | [RatingDisplayUIView](../leboncoin-spark-ios/spark-ratingdisplayuiview.md) |
-| 0.44 | 1 | [ColorItem](../leboncoin-spark-android/spark-core-coloritem.md) |
-| 0.44 | 1 | [ScrollAreaViewport](../huntabyte-bits-ui/bits-ui-scrollareaviewport.md) |
-| 0.44 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
-| 0.44 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
-| 0.44 | 1 | [SwitchUIView](../leboncoin-spark-ios/spark-switchuiview.md) |
-| 0.44 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
-| 0.44 | 1 | [CircularSmall](../leboncoin-spark-android/spark-circularsmall.md) |
-| 0.44 | 1 | [ProgressBarMainUIViewDeprecated](../leboncoin-spark-ios/spark-progressbarmainuiviewdeprecated.md) |
-| 0.44 | 1 | [Button · @fixture/calibration-vue](fixture-calibration-vue-button.md) |
+| 0.43 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
+| 0.43 | 1 | [ScrollAreaViewport](../huntabyte-bits-ui/bits-ui-scrollareaviewport.md) |
+| 0.43 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
+| 0.43 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
+| 0.43 | 1 | [ColorItem](../leboncoin-spark-android/spark-core-coloritem.md) |
+| 0.43 | 1 | [CircularSmall](../leboncoin-spark-android/spark-circularsmall.md) |
 | 0.44 | 1 | [SparkUIDivider](../leboncoin-spark-ios/spark-sparkuidivider.md) |
-| 0.44 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
+| 0.44 | 1 | [ProgressBarMainUIViewDeprecated](../leboncoin-spark-ios/spark-progressbarmainuiviewdeprecated.md) |
 | 0.44 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
+| 0.44 | 1 | [Button · @fixture/calibration-vue](fixture-calibration-vue-button.md) |
+| 0.44 | 1 | [SlotTextArea](../ant-design-x/ant-design-x-slottextarea.md) |
+| 0.44 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
+| 0.44 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
 
 > [!NOTE]
 >
@@ -194,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `feature-lit-base-class/src/Field/field.component.ts`
-- Read on 2026-12-02
-- Fingerprint `51cc5f67abaa`
+- Read on 2026-12-04
+- Fingerprint `1ff6a0d6a592`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

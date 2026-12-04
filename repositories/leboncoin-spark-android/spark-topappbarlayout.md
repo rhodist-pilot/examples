@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 76.13
+version: 5.1.0
+score: 74.14
 dimensions:
   accessibility: null
   api-design: 0.7667
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.8125
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0.86
@@ -36,18 +36,18 @@ failing:
 similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/Backdrop.kt:BackdropStack
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/drawer/ModalNavigationDrawer.kt:ModalNavigationDrawer
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/TabGroup.kt:TabGroup
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/drawer/DismissibleNavigationDrawer.kt:DismissibleNavigationDrawer
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/TabGroup.kt:TabGroup
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/divider/Divider.kt:LabelledDivider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 49e9bf2ee49d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e9e891b0299e
 ---
 
 # TopAppBarLayout
 
-[← all components](../../README.md) · 76.1 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 74.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: 49e9bf2ee49d
 radar-beta
   title TopAppBarLayout
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["TopAppBarLayout"]{1.000, 0.767, 0.813, 0.860, 0.333, 0.771, 1.000, 0.000, 0.000, 1.000, 1.000}
+  curve c["TopAppBarLayout"]{1.000, 0.767, 0.813, 0.860, 0.000, 0.771, 1.000, 0.000, 0.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 77% |
 | Documentation | 0.10 | 70% | 5 of 7 | 81% |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 77% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,8 +133,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TwoRowsTopAppBar](spark-tworowstopappbar.md) | 62.0 |
-| [SingleRowTopAppBar](spark-singlerowtopappbar.md) | 65.8 |
+| [TwoRowsTopAppBar](spark-tworowstopappbar.md) | 74.3 |
+| [SingleRowTopAppBar](spark-singlerowtopappbar.md) | 78.7 |
 
 ## How it compares
 
@@ -146,13 +145,13 @@ quadrantChart
     y-axis Low quality --> High quality
     TopAppBarLayout: [0.93, 0.50] radius: 8, color: #1a7f37
     BackdropStack: [0.82, 0.10]
-    ModalNavigationDrawer: [0.37, 0.60]
-    TabGroup: [0.25, 0.52]
-    DismissibleNavigationDrawer: [0.25, 0.60]
-    LabelledDivider: [0.18, 0.60]
-    FadeInFadeOutWithScale: [0.17, 0.60]
-    CenterAlignedTopAppBar +1 tied: [0.09, 0.61]
-    TooltipBox: [0.08, 0.65]
+    ModalNavigationDrawer: [0.37, 0.67]
+    DismissibleNavigationDrawer: [0.24, 0.67]
+    TabGroup: [0.24, 0.58]
+    LabelledDivider: [0.17, 0.59]
+    FadeInFadeOutWithScale: [0.16, 0.60]
+    CenterAlignedTopAppBar +1 tied: [0.09, 0.67]
+    TooltipBox: [0.08, 0.71]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -165,8 +164,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.25 | 1 | [BackdropStack](spark-catalog-backdropstack.md) |
 | 0.27 | 1 | [ModalNavigationDrawer](spark-modalnavigationdrawer.md) |
-| 0.28 | 1 | [TabGroup](spark-tabgroup.md) |
 | 0.28 | 1 | [DismissibleNavigationDrawer](spark-dismissiblenavigationdrawer.md) |
+| 0.28 | 1 | [TabGroup](spark-tabgroup.md) |
 | 0.28 | 1 | [LabelledDivider](spark-labelleddivider.md) |
 | 0.28 | 1 | [FadeInFadeOutWithScale](spark-fadeinfadeoutwithscale.md) |
 | 0.29 | 2 | [CenterAlignedTopAppBar](spark-centeralignedtopappbar.md), [TopAppBar](spark-topappbar.md) |
@@ -204,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/appbar/TopAppBar.kt`
-- Read on 2026-12-02
-- Fingerprint `49e9bf2ee49d`
+- Read on 2026-12-04
+- Fingerprint `e9e891b0299e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

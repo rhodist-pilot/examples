@@ -5,12 +5,12 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 83.14
+version: 5.1.0
+score: 83.39
 dimensions:
   accessibility: null
   api-design: 1
-  code-quality: 0.8333
+  code-quality: 0.7958
   composition: 1
   dependencies: 1
   documentation: 0.2857
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.86
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 7
 failing:
   - few-runtime-dependencies
@@ -33,18 +33,18 @@ failing:
 similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/tracker/ProgressTracker.kt:ProgressTrackerRow
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/tracker/ProgressTracker.kt:ProgressTracker
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipDashed.kt:ChipDashed
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipOutlined.kt:ChipOutlined
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipTinted.kt:ChipTinted
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/navigation/NavHost.kt:NavHostSpark
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/ComponentsScreen.kt:ComponentsListScreen
+  - svecosystem/mode-watcher#dist/components/mode-watcher-full.svelte:ModeWatcherFull
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a819beabc826
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c1bf5aacc5b4
 ---
 
 # ProgressTrackerColumn
 
-[← all components](../../README.md) · 83.1 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 83.4 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -53,8 +53,8 @@ fingerprint: a819beabc826
 ```mermaid
 radar-beta
   title ProgressTrackerColumn
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ProgressTrackerColumn"]{1.000, 1.000, 0.286, 0.860, 0.333, 0.833, 1.000, 1.000, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["ProgressTrackerColumn"]{1.000, 1.000, 0.286, 0.860, 0.333, 0.796, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,15 +68,15 @@ radar-beta
 | Documentation | 0.10 | 70% | 2 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Code Quality | 0.08 | 70% | 5 of 6 | 80% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 2 · 1 could not be checked | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
 
@@ -99,7 +99,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,14 +128,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ProgressTrackerColumn +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    ProgressTracker: [0.82, 0.46]
-    ChipDashed: [0.44, 0.58]
-    ChipOutlined +1 tied: [0.19, 0.58]
-    NavHostSpark: [0.14, 0.25]
-    ComponentsListScreen: [0.12, 0.10]
-    ModeWatcherFull: [0.09, 0.24]
-    Circular: [0.09, 0.50]
-    ExampleItem: [0.08, 0.21]
+    ProgressTracker: [0.82, 0.42]
+    NavHostSpark: [0.16, 0.24]
+    ComponentsListScreen: [0.14, 0.10]
+    ModeWatcherFull: [0.11, 0.26]
+    Circular: [0.11, 0.51]
+    ExampleItem: [0.10, 0.20]
+    ThemePicker: [0.10, 0.25]
+    ComponentConfiguratorItem: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -149,8 +148,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.00 | 1 | [ProgressTrackerRow](spark-progresstrackerrow.md) |
 | 0.12 | 1 | [ProgressTracker](spark-progresstracker.md) |
-| 0.18 | 1 | [ChipDashed](spark-chipdashed.md) |
-| 0.22 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
 | 0.23 | 1 | [NavHostSpark](spark-catalog-navhostspark.md) |
 | 0.23 | 1 | [ComponentsListScreen](spark-catalog-spark-catalog-configurator-componentsscreen-b250e923-componentslistscreen.md) |
 | 0.24 | 1 | [ModeWatcherFull](../svecosystem-mode-watcher/mode-watcher-modewatcherfull.md) |
@@ -163,22 +160,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [CalendarSelectsTest](../sveltejs-kit/tests-calendarselectstest.md) |
 | 0.25 | 2 | [MainButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-supportbutton.md) |
 | 0.25 | 1 | [Component](spark-catalog-component.md) |
-| 0.25 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
-| 0.26 | 1 | [AcmeFormElement](../acme-design-system/fixture-feature-lit-base-class-acmeformelement.md) |
+| 0.25 | 1 | [AcmeFormElement](../acme-design-system/fixture-feature-lit-base-class-acmeformelement.md) |
 | 0.26 | 2 | [MainButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-supportbutton.md) |
-| 0.26 | 1 | [Horizontal](spark-horizontal.md) |
+| 0.26 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
 | 0.26 | 1 | [Vertical](spark-vertical.md) |
+| 0.26 | 1 | [Horizontal](spark-horizontal.md) |
 | 0.26 | 1 | [FontScaleItem](spark-catalog-fontscaleitem.md) |
 | 0.26 | 1 | [ConfiguratorComponentsScreen](spark-catalog-configuratorcomponentsscreen.md) |
 | 0.26 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
-| 0.26 | 1 | [Spinner](spark-spinner.md) |
-| 0.26 | 1 | [MyCustomElement](../tailwindlabs-headlessui/playground-react-mycustomelement.md) |
 | 0.26 | 2 | [Button](../mui-base-ui/base-ui-react-button.md), [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) |
-| 0.26 | 1 | [Spacer](spark-core-spacer.md) |
+| 0.26 | 1 | [Spinner](spark-spinner.md) |
 | 0.26 | 1 | [StepLabel](spark-steplabel.md) |
+| 0.26 | 1 | [MyCustomElement](../tailwindlabs-headlessui/playground-react-mycustomelement.md) |
+| 0.26 | 1 | [Spacer](spark-core-spacer.md) |
 | 0.26 | 1 | [Progressbar](spark-progressbar.md) |
 | 0.26 | 5 | [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md), [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md), [DialogClose](../mui-base-ui/base-ui-react-dialogclose.md), [FilterDropdownClear](../mui-base-ui/base-ui-react-filterdropdownclear.md), [PopoverClose](../mui-base-ui/base-ui-react-popoverclose.md) |
 | 0.26 | 1 | [Illustration](spark-illustration.md) |
+| 0.26 | 2 | [ComboboxTrigger](../mui-base-ui/base-ui-react-comboboxtrigger.md), [SelectTrigger](../mui-base-ui/base-ui-react-selecttrigger.md) |
+| 0.27 | 1 | [BadgeIntentPreview](spark-badgeintentpreview.md) |
 
 > [!NOTE]
 >
@@ -187,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/progress/tracker/ProgressTracker.kt`
-- Read on 2026-12-02
-- Fingerprint `a819beabc826`
+- Read on 2026-12-04
+- Fingerprint `c1bf5aacc5b4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

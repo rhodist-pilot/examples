@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/h2.svelte:H2
   - huntabyte/bits-ui#docs/src/lib/components/markdown/h3.svelte:H3
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 84708ed30a95
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5119809220d6
 ---
 
 # Title
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,13 +125,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Title: [0.93, 0.50] radius: 8, color: #1a7f37
     Paragraph: [0.82, 0.56]
-    AlertTitle +7 tied: [0.69, 0.10]
-    RenderBlock: [0.66, 0.15]
-    PurePanel: [0.24, 0.38]
-    Menu.Divider: [0.18, 0.51]
-    Line: [0.14, 0.40]
-    BorderBeamEffect: [0.13, 0.44]
-    Spacer: [0.08, 0.43]
+    AlertTitle +7 tied: [0.71, 0.10]
+    RenderBlock: [0.68, 0.15]
+    PurePanel: [0.23, 0.38]
+    Menu.Divider: [0.17, 0.51]
+    Line: [0.12, 0.40]
+    BorderBeamEffect: [0.12, 0.44]
+    Spacer: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -144,7 +143,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.25 | 1 | [Paragraph](antd-paragraph.md) |
-| 0.26 | 8 | [AlertTitle](../huntabyte-bits-ui/docs-alerttitle.md), [H1](../huntabyte-bits-ui/docs-h1.md), [H2](../huntabyte-bits-ui/docs-h2.md), [H3](../huntabyte-bits-ui/docs-h3.md), [H4](../huntabyte-bits-ui/docs-h4.md), [H5](../huntabyte-bits-ui/docs-h5.md) and 2 more |
+| 0.25 | 8 | [AlertTitle](../huntabyte-bits-ui/docs-alerttitle.md), [H1](../huntabyte-bits-ui/docs-h1.md), [H2](../huntabyte-bits-ui/docs-h2.md), [H3](../huntabyte-bits-ui/docs-h3.md), [H4](../huntabyte-bits-ui/docs-h4.md), [H5](../huntabyte-bits-ui/docs-h5.md) and 2 more |
 | 0.26 | 1 | [RenderBlock](../react-component-table/rc-component-table-renderblock.md) |
 | 0.28 | 1 | [PurePanel](antd-components-popconfirm-purepanel-purepanel.md) |
 | 0.28 | 1 | [Menu.Divider](antd-menu-divider.md) |
@@ -159,16 +158,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [NzListItemMetaTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetatitle.md) |
 | 0.29 | 1 | [AccordionHeader](../radix-ui-primitives/radix-ui-react-accordion-accordionheader.md) |
 | 0.29 | 1 | [Steps](antd-components-progress-steps-steps.md) |
-| 0.30 | 1 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) |
+| 0.29 | 1 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) |
 | 0.30 | 1 | [FileUploadPreviewWebViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewwebviewer.md) |
 | 0.30 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
-| 0.30 | 1 | [Blueprint](../huntabyte-bits-ui/docs-blueprint.md) |
 | 0.30 | 1 | [Img](../huntabyte-bits-ui/docs-img.md) |
-| 0.31 | 1 | [Image.PreviewGroup](antd-image-previewgroup.md) |
-| 0.31 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
+| 0.30 | 1 | [Blueprint](../huntabyte-bits-ui/docs-blueprint.md) |
+| 0.30 | 1 | [Image.PreviewGroup](antd-image-previewgroup.md) |
 | 0.31 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
 | 0.31 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.31 | 3 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](../huntabyte-bits-ui/bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](../huntabyte-bits-ui/bits-ui-scrollareascrollbarscroll.md) |
+| 0.31 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
 | 0.31 | 2 | [CustomItemsDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-customitemsdropdown.md), [CustomItemsDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-customitemsdropdown.md) |
 
 > [!NOTE]
@@ -178,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/skeleton/Title.tsx`
-- Read on 2026-12-02
-- Fingerprint `84708ed30a95`
+- Read on 2026-12-04
+- Fingerprint `5119809220d6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

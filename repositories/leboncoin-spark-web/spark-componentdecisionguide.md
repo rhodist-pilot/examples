@@ -50,9 +50,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/popover/popover.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-open-on-focus.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9f576f044ca7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6db15b97e4b6
 ---
 
 # ComponentDecisionGuide
@@ -82,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 77% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 23%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -115,12 +115,6 @@ radar-beta
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 6 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Keyboard operability | Accessibility | 50% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -170,13 +164,13 @@ div                                       text from computed
 | :--- | :--- | ---: |
 | [ArrowLeft](spark-ui-icons-arrowleft.md) | `@spark-ui/icons` | 61.9 |
 | Breadcrumb | `@spark-ui/components/breadcrumb` | _not audited_ |
-| [Breadcrumb.CurrentPage](spark-ui-components-breadcrumb-currentpage.md) | `@spark-ui/components/breadcrumb` | 77.0 |
+| [Breadcrumb.CurrentPage](spark-ui-components-breadcrumb-currentpage.md) | `@spark-ui/components/breadcrumb` | 77.6 |
 | Breadcrumb.Item | `@spark-ui/components/breadcrumb` | _not audited_ |
-| [Breadcrumb.Link](spark-ui-components-breadcrumb-link.md) | `@spark-ui/components/breadcrumb` | 76.1 |
+| [Breadcrumb.Link](spark-ui-components-breadcrumb-link.md) | `@spark-ui/components/breadcrumb` | 76.8 |
 | Breadcrumb.Separator | `@spark-ui/components/breadcrumb` | _not audited_ |
 | Button | `@spark-ui/components/button` | _not audited_ |
 | Card | `@spark-ui/components/card` | _not audited_ |
-| [Card.Content](spark-ui-components-card-content.md) | `@spark-ui/components/card` | 80.2 |
+| [Card.Content](spark-ui-components-card-content.md) | `@spark-ui/components/card` | 81.0 |
 | [ComponentDecisionTree](spark-componentdecisiontree.md) | `.` | 38.4 |
 | [Fragment](../sveltejs-svelte/svelte-fragment.md) | `react` | 53.2 |
 | Icon | `@spark-ui/components/icon` | _not audited_ |
@@ -254,7 +248,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `documentation/helpers/ComponentDecisionTree/ComponentDecisionGuide.tsx`
-- Read on 2026-12-02
-- Fingerprint `9f576f044ca7`
+- Read on 2026-12-04
+- Fingerprint `6db15b97e4b6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

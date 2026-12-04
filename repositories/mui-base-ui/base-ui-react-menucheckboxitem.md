@@ -39,9 +39,9 @@ similar:
   - mui/base-ui#checkbox-group/CheckboxGroup.mjs:CheckboxGroup
   - tusen-ai/naive-ui#src/equation/src/Equation.tsx:Equation
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e57dbe1d2bb3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 35927ca9e129
 ---
 
 # MenuCheckboxItem
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -117,9 +117,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -148,9 +146,9 @@ quadrantChart
     CollapsibleRoot: [0.82, 0.62]
     TabsRoot: [0.76, 0.49]
     MenuRadioGroupPlain: [0.61, 0.62]
-    CheckboxGroup: [0.48, 0.62]
-    Equation: [0.46, 0.26]
-    ToggleGroup: [0.30, 0.37]
+    CheckboxGroup: [0.49, 0.62]
+    Equation: [0.47, 0.38]
+    ToggleGroup: [0.31, 0.37]
     AccordionItem: [0.28, 0.57]
     ImageIcon: [0.08, 0.10]
 ```
@@ -177,9 +175,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.29 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.29 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
+| 0.29 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
 | 0.29 | 1 | [RadioGroupOption](../tailwindlabs-headlessui/headlessui-react-radiogroupoption.md) |
 | 0.29 | 1 | [ColorInputUnit](../tusen-ai-naive-ui/naive-ui-colorinputunit.md) |
-| 0.29 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
 | 0.29 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
 | 0.29 | 6 | [ComboboxPortal](base-ui-react-comboboxportal.md), [MenuPortal](base-ui-react-menuportal.md), [NavigationMenuPortal](base-ui-react-navigationmenuportal.md), [PopoverPortal](base-ui-react-popoverportal.md), [PreviewCardPortal](base-ui-react-previewcardportal.md), [TooltipPortal](base-ui-react-tooltipportal.md) |
 | 0.29 | 1 | [NzGraphDefs](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphdefs.md) |
@@ -203,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `menu/checkbox-item/MenuCheckboxItem.mjs`
-- Read on 2026-12-02
-- Fingerprint `e57dbe1d2bb3`
+- Read on 2026-12-04
+- Fingerprint `35927ca9e129`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

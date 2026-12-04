@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/linear/icons/change-priority.svelte:ChangePriority
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/vercel/icons/docs.svelte:Docs
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d74e53b98d40
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 66bae78c727d
 ---
 
 # MobileMenuIcon
@@ -164,7 +164,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/navigation/mobile-menu-icon.svelte`
-- Read on 2026-12-02
-- Fingerprint `d74e53b98d40`
+- Read on 2026-12-04
+- Fingerprint `66bae78c727d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

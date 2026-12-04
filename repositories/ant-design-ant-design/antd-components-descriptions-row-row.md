@@ -37,15 +37,15 @@ failing:
   - usage-examples
   - usage-guidance
 similar:
+  - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/SparkFeatureFlag.kt:SparkFeatureFlagProvider
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/raycast/item.svelte:Item
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/util/Previews.kt:SparkTenantTheme
-  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/floating-layer/components/floating-layer.svelte:FloatingLayer
   - leboncoin/spark-web#packages/components/src/table/internal/TableHeaderRowRenderer.tsx:TableHeaderRowRenderer
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/segmentedcontrol/SegmentedControl.kt:SegmentedControlImpl
+  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/floating-layer/components/floating-layer.svelte:FloatingLayer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 38111093584f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d6817bc22e84
 ---
 
 # Row
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 84% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -108,7 +108,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,14 +129,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Row: [0.93, 0.50] radius: 8, color: #1a7f37
-    Item: [0.82, 0.22]
-    SparkTenantTheme · spark-catalog: [0.60, 0.25]
-    FloatingLayer: [0.37, 0.40]
-    TableHeaderRowRenderer: [0.37, 0.10]
-    SegmentedControlImpl: [0.33, 0.47]
-    EmphasizeDim1 +7 tied: [0.16, 0.32]
-    SubItem: [0.09, 0.22]
-    ForcePortalRoot: [0.08, 0.38]
+    SparkFeatureFlagProvider: [0.82, 0.28]
+    Item: [0.77, 0.21]
+    SparkTenantTheme · spark-catalog: [0.57, 0.21]
+    TableHeaderRowRenderer: [0.35, 0.10]
+    FloatingLayer: [0.34, 0.40]
+    SegmentedControlImpl: [0.31, 0.43]
+    EmphasizeDim1 +7 tied: [0.14, 0.34]
+    SubItem: [0.08, 0.21]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -148,19 +147,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
+| 0.28 | 1 | [SparkFeatureFlagProvider](../leboncoin-spark-android/spark-core-sparkfeatureflagprovider.md) |
 | 0.28 | 1 | [Item](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-raycast-item-item.md) |
 | 0.29 | 1 | [SparkTenantTheme · spark-catalog](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
-| 0.29 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
 | 0.29 | 1 | [TableHeaderRowRenderer](../leboncoin-spark-web/spark-ui-components-tableheaderrowrenderer.md) |
+| 0.29 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
 | 0.30 | 1 | [SegmentedControlImpl](../leboncoin-spark-android/spark-segmentedcontrolimpl.md) |
 | 0.30 | 8 | [EmphasizeDim1](../leboncoin-spark-android/spark-core-emphasizedim1.md), [EmphasizeDim2](../leboncoin-spark-android/spark-core-emphasizedim2.md), [EmphasizeDim3](../leboncoin-spark-android/spark-core-emphasizedim3.md), [EmphasizeDim4](../leboncoin-spark-android/spark-core-emphasizedim4.md), [EmphasizeDim5](../leboncoin-spark-android/spark-core-emphasizedim5.md), [EmphasizeDisable](../leboncoin-spark-android/spark-core-emphasizedisable.md) and 2 more |
-| 0.31 | 1 | [SubItem](../huntabyte-bits-ui/docs-subitem.md) |
-| 0.31 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
+| 0.30 | 1 | [SubItem](../huntabyte-bits-ui/docs-subitem.md) |
+| 0.30 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.31 | 1 | [CollapsibleMountAnimationTest](../sveltejs-kit/tests-collapsiblemountanimationtest.md) |
+| 0.31 | 1 | [StatusProvider](antd-statusprovider.md) |
 | 0.31 | 1 | [TooltipManyTest](../sveltejs-kit/tests-tooltipmanytest.md) |
 | 0.31 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
 | 0.31 | 1 | [SparkTenantTheme · spark-core](../leboncoin-spark-android/spark-core-sparktenanttheme.md) |
-| 0.31 | 1 | [StatusProvider](antd-statusprovider.md) |
 | 0.31 | 2 | [TableRow](../huntabyte-bits-ui/docs-tablerow.md), [Tr · docs](../huntabyte-bits-ui/docs-tr.md) |
 | 0.31 | 1 | [Tr · naive-ui](../tusen-ai-naive-ui/naive-ui-tr.md) |
 | 0.32 | 1 | [Projects](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-projects-projects.md) |
@@ -170,7 +170,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [Form.List](antd-form-list.md) |
 | 0.32 | 2 | [IconToggleButtonSample](../leboncoin-spark-android/spark-catalog-icontogglebuttonsample.md), [TagSample](../leboncoin-spark-android/spark-catalog-tagsample.md) |
 | 0.32 | 1 | [AccordionMountAnimationTest](../sveltejs-kit/tests-accordionmountanimationtest.md) |
-| 0.32 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
 
 > [!NOTE]
 >
@@ -179,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/descriptions/Row.tsx`
-- Read on 2026-12-02
-- Fingerprint `38111093584f`
+- Read on 2026-12-04
+- Fingerprint `d6817bc22e84`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

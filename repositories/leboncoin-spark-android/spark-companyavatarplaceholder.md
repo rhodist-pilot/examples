@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 78.18
+version: 5.1.0
+score: 79.64
 dimensions:
   accessibility: 1
   api-design: 0.75
@@ -15,15 +15,14 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0.86
-  token-compliance: 0.8182
+  token-compliance: 1
   versioning: null
-findings: 10
+findings: 9
 failing:
-  - border-tokens
   - component-description
   - composed-content
   - element-access
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/fileupload/PreviewFile.kt:PreviewFileIcon
   - leboncoin/spark-ios#Modules/Components/TextInput/Sources/Core/TextField/View/SwiftUI/Deprecated/TextFieldViewInternal.swift:TextFieldViewInternal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4e2501720de6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 88c596eb489c
 ---
 
 # CompanyAvatarPlaceholder
 
-[← all components](../../README.md) · 78.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 79.6 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +56,7 @@ fingerprint: 4e2501720de6
 radar-beta
   title CompanyAvatarPlaceholder
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
-  curve c["CompanyAvatarPlaceholder"]{1.000, 0.818, 0.750, 0.375, 0.860, 0.333, 1.000, 1.000, 0.375, 1.000}
+  curve c["CompanyAvatarPlaceholder"]{1.000, 1.000, 0.750, 0.375, 0.860, 0.000, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -66,13 +65,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | 1 of 1 | 100% |
-| Design Token Compliance | 0.16 | 60% | 4 of 5 | 82% |
+| Design Token Compliance | 0.16 | 60% | 5 of 5 | 100% |
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -85,7 +84,6 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
@@ -102,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -123,7 +120,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SparkAvatarCompany](spark-sparkavatarcompany.md) | 83.5 |
+| [SparkAvatarCompany](spark-sparkavatarcompany.md) | 81.4 |
 
 ## How it compares
 
@@ -134,13 +131,13 @@ quadrantChart
     y-axis Low quality --> High quality
     CompanyAvatarPlaceholder: [0.93, 0.50] radius: 8, color: #1a7f37
     ShapeSample: [0.82, 0.10]
-    CheckboxControlUIView: [0.73, 0.30]
-    DragHandle: [0.53, 0.34]
-    PreviewFileIcon: [0.40, 0.47]
-    TextFieldViewInternal: [0.26, 0.21]
-    ProgressTrackerTrackUIView: [0.14, 0.25]
-    OnlineIndicator: [0.14, 0.52]
-    TabBackgroundLineDeprecated: [0.08, 0.38]
+    CheckboxControlUIView: [0.72, 0.29]
+    DragHandle: [0.53, 0.51]
+    PreviewFileIcon: [0.40, 0.52]
+    TextFieldViewInternal: [0.26, 0.46]
+    ProgressTrackerTrackUIView: [0.15, 0.24]
+    OnlineIndicator: [0.14, 0.46]
+    TabBackgroundLineDeprecated: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -160,14 +157,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [OnlineIndicator](spark-onlineindicator.md) |
 | 0.22 | 1 | [TabBackgroundLineDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabbackgroundlinedeprecated.md) |
 | 0.22 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
-| 0.22 | 1 | [IconUIView](../leboncoin-spark-ios/spark-iconuiview.md) |
 | 0.22 | 1 | [Indicator](spark-segmentedcontrol-segmentedcontroldefaults-ded196ab-indicator.md) |
 | 0.22 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
 | 0.22 | 1 | [LabeledSwitchGroupExample](spark-catalog-labeledswitchgroupexample.md) |
 | 0.22 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.22 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
 | 0.22 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
-| 0.22 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
 | 0.23 | 1 | [ProgressBarMainUIViewDeprecated](../leboncoin-spark-ios/spark-progressbarmainuiviewdeprecated.md) |
 | 0.23 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.23 | 1 | [RadioButtonToggleUIView](../leboncoin-spark-ios/spark-radiobuttontoggleuiview.md) |
@@ -176,16 +171,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.23 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
 | 0.23 | 1 | [ButtonUIImageView](../leboncoin-spark-ios/spark-buttonuiimageview.md) |
-| 0.23 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
 | 0.23 | 1 | [CardHeading](spark-cardheading.md) |
+| 0.23 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
 | 0.24 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.24 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
 | 0.24 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
 | 0.24 | 1 | [RatingStarUIView](../leboncoin-spark-ios/spark-ratingstaruiview.md) |
 | 0.24 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.24 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
+| 0.24 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
 | 0.24 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.24 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
+| 0.24 | 1 | [IconUIView](../leboncoin-spark-ios/spark-iconuiview.md) |
 
 > [!NOTE]
 >
@@ -194,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/image/AvatarCompany.kt`
-- Read on 2026-12-02
-- Fingerprint `4e2501720de6`
+- Read on 2026-12-04
+- Fingerprint `88c596eb489c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

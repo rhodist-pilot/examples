@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/date-picker/components/date-picker.svelte:DatePicker
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/date-field/components/date-field.svelte:DateField
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0c63a0e170d9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fdd95d072ecd
 ---
 
 # Select
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 37%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -107,12 +107,6 @@ radar-beta
 | Input count | API Design | 50% | The component takes few enough inputs to be understood at a glance. | The component takes 15 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -145,7 +139,7 @@ quadrantChart
     LinkPreview: [0.19, 0.86]
     Menu: [0.18, 0.80]
     DatePicker: [0.17, 0.81]
-    DateField: [0.17, 0.74]
+    DateField: [0.16, 0.74]
     Tooltip: [0.13, 0.64]
     ContextMenu: [0.10, 0.75]
     TooltipProvider: [0.08, 0.90]
@@ -201,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/select/components/select.svelte`
-- Read on 2026-12-02
-- Fingerprint `0c63a0e170d9`
+- Read on 2026-12-04
+- Fingerprint `fdd95d072ecd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

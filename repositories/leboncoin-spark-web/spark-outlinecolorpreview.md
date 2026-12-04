@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-skip-delay.svelte:TooltipDemoSkipDelay
   - tailwindlabs/headlessui#playgrounds/react/page-examples/listbox/listbox-overlaps.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 80d15be7e36b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 713a77717e8b
 ---
 
 # OutlineColorPreview
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 3 | 57% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -107,12 +107,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -143,10 +137,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     OutlineColorPreview: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextColorPreview: [0.82, 0.49]
-    BackgroundColorPreview: [0.39, 0.49]
-    CalendarDemoPresets: [0.17, 0.55]
-    TooltipDemoSkipDelay: [0.14, 0.55]
+    TextColorPreview: [0.82, 0.48]
+    BackgroundColorPreview: [0.39, 0.48]
+    CalendarDemoPresets: [0.17, 0.56]
+    TooltipDemoSkipDelay: [0.14, 0.56]
     Home · playground-react +1 tied: [0.12, 0.40]
     ProgressDemo: [0.11, 0.61]
     CustomPortalContainer: [0.08, 0.54]
@@ -177,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [TooltipDemoDelayDuration](../huntabyte-bits-ui/docs-tooltipdemodelayduration.md) |
 | 0.24 | 1 | [SimpleTabs](../tailwindlabs-headlessui/playground-vue-simpletabs.md) |
 | 0.24 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
-| 0.25 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
 | 0.25 | 2 | [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) |
+| 0.25 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
 | 0.25 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) |
 | 0.25 | 1 | [Toc](../huntabyte-bits-ui/docs-toc.md) |
 | 0.25 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) |
@@ -187,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [LinearCommand](../huntabyte-bits-ui/docs-linearcommand.md) |
 | 0.25 | 1 | [ContextMenuRapidTest](../sveltejs-kit/tests-contextmenurapidtest.md) |
 | 0.25 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
-| 0.26 | 1 | [Looper](../ant-design-ant-design/antd-looper.md) |
+| 0.25 | 1 | [Looper](../ant-design-ant-design/antd-looper.md) |
 | 0.26 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.26 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
 | 0.26 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
@@ -202,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `documentation/helpers/TokenPreview/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `80d15be7e36b`
+- Read on 2026-12-04
+- Fingerprint `713a77717e8b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

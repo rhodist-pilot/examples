@@ -38,9 +38,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Divider/Sources/Core/View/SwiftUI/SparkDivider.swift:SparkDivider
   - shoelace-style/webawesome#packages/webawesome/src/components/relative-time/relative-time.ts:WaRelativeTime
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 36ffd17504de
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cadeccd6c272
 ---
 
 # DividerView
@@ -63,23 +63,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 4 | 73% |
 | Documentation | 0.10 | 70% | 4 of 6 | 57%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -93,13 +91,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Input defaults | API Design | 67% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,12 +118,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DividerView: [0.93, 0.50] radius: 8, color: #1a7f37
-    ConfigurationItemView +1 tied: [0.82, 0.67]
+    ConfigurationItemView +1 tied: [0.82, 0.66]
     RatingDisplayView: [0.55, 0.80]
     SparkDivider: [0.42, 0.54]
     WaRelativeTime: [0.25, 0.29]
-    Layout.Content +2 tied: [0.21, 0.51]
-    ChipView: [0.17, 0.35]
+    Layout.Content +2 tied: [0.22, 0.51]
+    ChipView: [0.18, 0.35]
     ModeWatcherLite: [0.15, 0.12]
     GradientColorBar: [0.08, 0.10]
 ```
@@ -145,12 +136,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.18 | 2 | [ConfigurationItemView](sparkdemo-configurationitemview.md), [ItemConfigurationView](sparkdemo-itemconfigurationview.md) |
+| 0.17 | 2 | [ConfigurationItemView](sparkdemo-configurationitemview.md), [ItemConfigurationView](sparkdemo-itemconfigurationview.md) |
 | 0.20 | 1 | [RatingDisplayView](sparkcomponentrating-ratingdisplayview.md) |
 | 0.22 | 1 | [SparkDivider](sparkcomponentdivider-sparkdivider.md) |
 | 0.24 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
 | 0.24 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
-| 0.25 | 1 | [ChipView](sparkcomponentchip-chipview.md) |
+| 0.24 | 1 | [ChipView](sparkcomponentchip-chipview.md) |
 | 0.25 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
 | 0.26 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
 | 0.26 | 1 | [App](../tailwindlabs-headlessui/playground-vue-app.md) |
@@ -161,8 +152,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [WaFormatDate](../shoelace-style-webawesome/awesome-me-webawesome-waformatdate.md) |
 | 0.26 | 3 | [TextareaGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-leadingicon.md), [TextareaGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-trailingicon.md), [Upload](../react-component-upload/rc-component-upload-upload.md) |
 | 0.26 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
-| 0.26 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
 | 0.26 | 1 | [RatingStarView](sparkcomponentrating-ratingstarview.md) |
+| 0.26 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
 | 0.27 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
 | 0.27 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-progress-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-switch-page-page.md) |
 | 0.27 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) |
@@ -181,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Divider/Sources/Core/View/Deprecated/DividerView.swift`
-- Read on 2026-12-02
-- Fingerprint `36ffd17504de`
+- Read on 2026-12-04
+- Fingerprint `cadeccd6c272`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

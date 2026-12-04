@@ -46,9 +46,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/comment/comment.component.ts:NzComment
   - NG-ZORRO/ng-zorro-antd#components/graph/graph-node.component.ts:NzGraphNode
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 901b8a75f92d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1eba2ebb5d15
 ---
 
 # NzTimeline
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 20%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -116,12 +116,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 3% | Raw bundle is 45185 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 7 elements, nested 3 deep: 0 interactive, 2 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -157,8 +151,8 @@ quadrantChart
     NzSkeleton: [0.55, 0.55]
     NzComment: [0.35, 0.32]
     NzGraphNode: [0.19, 0.61]
-    NzOption: [0.11, 0.80]
-    NzEmpty: [0.11, 0.90]
+    NzOption: [0.10, 0.80]
+    NzEmpty: [0.10, 0.90]
     ContributorsList: [0.08, 0.28]
 ```
 
@@ -197,17 +191,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [List](../tusen-ai-naive-ui/naive-ui-list.md) |
 | 0.40 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.40 | 1 | [Marquee](../tusen-ai-naive-ui/naive-ui-marquee.md) |
-| 0.40 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.40 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
+| 0.40 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.40 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
 | 0.40 | 2 | [Combobox](../leboncoin-spark-web/spark-ui-components-combobox.md), [Dropdown](../leboncoin-spark-web/spark-ui-components-dropdown.md) |
 | 0.40 | 1 | [Side](ng-zorro-antd-side.md) |
 | 0.40 | 1 | [NzNotificationContainer](ng-zorro-antd-nznotificationcontainer.md) |
 | 0.40 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
-| 0.40 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
 | 0.40 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
-| 0.40 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
+| 0.40 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
 | 0.40 | 1 | [TableRootWrapper](../leboncoin-spark-web/spark-ui-components-tablerootwrapper.md) |
+| 0.40 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
 | 0.40 | 1 | [Ol](../tusen-ai-naive-ui/naive-ui-ol.md) |
 
 > [!NOTE]
@@ -217,7 +211,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/timeline/timeline.component.ts`
-- Read on 2026-12-02
-- Fingerprint `901b8a75f92d`
+- Read on 2026-12-04
+- Fingerprint `1eba2ebb5d15`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

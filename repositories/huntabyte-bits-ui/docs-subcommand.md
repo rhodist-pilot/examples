@@ -42,9 +42,9 @@ similar:
   - sveltejs/kit#tests/src/tests/tabs/tabs-nested-test.svelte:TabsNestedTest
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-tooltip-test.svelte:ContextMenuTooltipTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3cc7c718a917
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a48126531898
 ---
 
 # SubCommand
@@ -141,10 +141,10 @@ Popover.Root
 | Command.List | `bits-ui` | _not audited_ |
 | Command.Root | `bits-ui` | _not audited_ |
 | FinderIcon | `./icons/index.js` | _not audited_ |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.0 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 72.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 76.6 |
 | StarIcon | `./icons/index.js` | _not audited_ |
 | [SubItem](docs-subitem.md) | `./sub-item.svelte` | 59.4 |
 | WindowIcon | `./icons/index.js` | _not audited_ |
@@ -168,12 +168,12 @@ quadrantChart
     y-axis Low quality --> High quality
     SubCommand: [0.93, 0.50] radius: 8, color: #1a7f37
     DropdownMenuShadowTest: [0.82, 0.82]
-    AccordionNestedTest: [0.65, 0.73]
-    ContextMenuNestedSubmenuTest: [0.51, 0.73]
-    TabsNestedTest: [0.51, 0.71]
-    ContextMenuTooltipTest: [0.47, 0.73]
-    DialogBodyPointerTest: [0.24, 0.90]
-    MenubarNestedTest: [0.20, 0.71]
+    AccordionNestedTest: [0.68, 0.73]
+    ContextMenuNestedSubmenuTest: [0.53, 0.73]
+    TabsNestedTest: [0.53, 0.71]
+    ContextMenuTooltipTest: [0.49, 0.73]
+    DialogBodyPointerTest: [0.25, 0.90]
+    MenubarNestedTest: [0.22, 0.71]
     HomeSelect: [0.08, 0.47]
 ```
 
@@ -197,8 +197,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 4 | [PopoverMultipleTriggersTest](../sveltejs-kit/tests-popovermultipletriggerstest.md), [RadioGroupNestedTest](../sveltejs-kit/tests-radiogroupnestedtest.md), [ToggleGroupNestedTest](../sveltejs-kit/tests-togglegroupnestedtest.md), [ToolbarNestedTest](../sveltejs-kit/tests-toolbarnestedtest.md) |
 | 0.20 | 1 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md) |
 | 0.20 | 1 | [ContextMenuNestedTest](../sveltejs-kit/tests-contextmenunestedtest.md) |
-| 0.20 | 1 | [BitsConfigDirectionTest](../sveltejs-kit/tests-bitsconfigdirectiontest.md) |
 | 0.20 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
+| 0.20 | 1 | [BitsConfigDirectionTest](../sveltejs-kit/tests-bitsconfigdirectiontest.md) |
 | 0.21 | 1 | [CommandDemo](docs-commanddemo.md) |
 | 0.21 | 1 | [CommandDemoDialog](docs-commanddemodialog.md) |
 | 0.21 | 1 | [SsrIdsTest](bits-ui-ssridstest.md) |
@@ -208,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [TooltipDemoTransition](docs-tooltipdemotransition.md) |
 | 0.22 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](docs-popoverdemotransition.md) |
 | 0.22 | 1 | [ToggleGroupDemo](docs-togglegroupdemo.md) |
-| 0.23 | 1 | [LinkPreviewDemoTransition](docs-linkpreviewdemotransition.md) |
+| 0.22 | 1 | [LinkPreviewDemoTransition](docs-linkpreviewdemotransition.md) |
 | 0.23 | 3 | [RadioGroupDemo](docs-radiogroupdemo.md), [RadioGroupDemoDisabled](docs-radiogroupdemodisabled.md), [RadioGroupDemoReadonly](docs-radiogroupdemoreadonly.md) |
 | 0.23 | 1 | [AccordionTestIsolated](../sveltejs-kit/tests-accordiontestisolated.md) |
 | 0.23 | 1 | [DropdownMenuDemoTransition](docs-dropdownmenudemotransition.md) |
@@ -225,7 +225,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/raycast/sub-command.svelte`
-- Read on 2026-12-02
-- Fingerprint `3cc7c718a917`
+- Read on 2026-12-04
+- Fingerprint `a48126531898`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/tracker/ProgressTracker.kt:ProgressTrackerColumn
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/tracker/ProgressTracker.kt:ProgressTrackerRow
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 73d391566eb7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7684e33e61a5
 ---
 
 # RangeCalendarSelectsTest
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 35%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -106,12 +106,6 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 20% | Every optional input can be left out without breaking the component. | Add defensive access for the 8 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -137,13 +131,13 @@ quadrantChart
     y-axis Low quality --> High quality
     RangeCalendarSelectsTest: [0.93, 0.50] radius: 8, color: #1a7f37
     CalendarSelectsTest: [0.82, 0.50]
-    ComponentsListScreen: [0.21, 0.21]
-    ComponentsScreen: [0.15, 0.30]
-    ProgressTrackerColumn +1 tied: [0.15, 0.66]
+    ComponentsListScreen: [0.21, 0.18]
+    ComponentsScreen: [0.15, 0.26]
+    ProgressTrackerColumn +1 tied: [0.14, 0.67]
     RangeCal +5 tied: [0.14, 0.10]
-    Component: [0.12, 0.39]
-    Metadata: [0.11, 0.18]
-    PureList · antd: [0.08, 0.44]
+    Metadata: [0.12, 0.18]
+    Component: [0.12, 0.36]
+    DateFieldDemoCustom: [0.08, 0.18]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,10 +153,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [ComponentsScreen](../leboncoin-spark-android/spark-catalog-componentsscreen.md) |
 | 0.28 | 2 | [ProgressTrackerColumn](../leboncoin-spark-android/spark-progresstrackercolumn.md), [ProgressTrackerRow](../leboncoin-spark-android/spark-progresstrackerrow.md) |
 | 0.28 | 6 | [RangeCal](../huntabyte-bits-ui/docs-rangecal.md), [RangeCalendarDemo](../huntabyte-bits-ui/docs-rangecalendardemo.md), [RangeCalendarDemoExcludeDisabled](../huntabyte-bits-ui/docs-rangecalendardemoexcludedisabled.md), [RangeCalendarDemoMax](../huntabyte-bits-ui/docs-rangecalendardemomax.md), [RangeCalendarDemoMin](../huntabyte-bits-ui/docs-rangecalendardemomin.md), [RangeCalendarDemoMinMax](../huntabyte-bits-ui/docs-rangecalendardemominmax.md) |
-| 0.29 | 1 | [Component](../leboncoin-spark-android/spark-catalog-component.md) |
 | 0.29 | 1 | [Metadata](../huntabyte-bits-ui/docs-metadata.md) |
-| 0.29 | 1 | [PureList · antd](../ant-design-ant-design/antd-components-notification-purelist-purelist.md) |
+| 0.29 | 1 | [Component](../leboncoin-spark-android/spark-catalog-component.md) |
 | 0.29 | 1 | [DateFieldDemoCustom](../huntabyte-bits-ui/docs-datefielddemocustom.md) |
+| 0.29 | 1 | [PureList · antd](../ant-design-ant-design/antd-components-notification-purelist-purelist.md) |
 | 0.30 | 1 | [ConfiguratorComponentsScreen](../leboncoin-spark-android/spark-catalog-configuratorcomponentsscreen.md) |
 | 0.30 | 1 | [ProgressTracker](../leboncoin-spark-android/spark-progresstracker.md) |
 | 0.31 | 1 | [PureList · antd](../ant-design-ant-design/antd-components-message-purelist-purelist.md) |
@@ -170,14 +164,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [ModeWatcherFull](../svecosystem-mode-watcher/mode-watcher-modewatcherfull.md) |
 | 0.31 | 1 | [ThemePicker](../leboncoin-spark-android/spark-catalog-themepicker.md) |
 | 0.31 | 7 | [CalendarDemo](../huntabyte-bits-ui/docs-calendardemo.md), [CalendarDemoMax](../huntabyte-bits-ui/docs-calendardemomax.md), [CalendarDemoSelects](../huntabyte-bits-ui/docs-calendardemoselects.md), [PaginationDemo](../huntabyte-bits-ui/docs-paginationdemo.md), [PinInputDemo](../huntabyte-bits-ui/docs-pininputdemo.md), [RatingGroupDemo](../huntabyte-bits-ui/docs-ratinggroupdemo.md) and 1 more |
-| 0.31 | 1 | [ComponentConfiguratorItem](../leboncoin-spark-android/spark-catalog-componentconfiguratoritem.md) |
 | 0.31 | 1 | [Projects](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-projects-projects.md) |
 | 0.31 | 3 | [DateField](../huntabyte-bits-ui/docs-datefield.md), [TooltipDemoSingleton](../huntabyte-bits-ui/docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](../huntabyte-bits-ui/docs-tooltipdemosingletonforcemount.md) |
+| 0.31 | 1 | [ComponentConfiguratorItem](../leboncoin-spark-android/spark-catalog-componentconfiguratoritem.md) |
 | 0.31 | 1 | [Icon](../leboncoin-spark-android/spark-core-icon.md) |
 | 0.31 | 1 | [AccordionSingleForceMountTest](tests-accordionsingleforcemounttest.md) |
 | 0.31 | 2 | [AlertDialog](../huntabyte-bits-ui/bits-ui-alertdialog.md), [Dialog](../huntabyte-bits-ui/bits-ui-dialog.md) |
-| 0.31 | 1 | [IconsScreen](../leboncoin-spark-android/spark-catalog-iconsscreen.md) |
 | 0.31 | 1 | [HomeSelect](../huntabyte-bits-ui/docs-homeselect.md) |
+| 0.31 | 1 | [IconsScreen](../leboncoin-spark-android/spark-catalog-iconsscreen.md) |
 | 0.31 | 1 | [ContextMenu](../huntabyte-bits-ui/bits-ui-contextmenu.md) |
 
 > [!NOTE]
@@ -187,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/range-calendar/range-calendar-selects-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `73d391566eb7`
+- Read on 2026-12-04
+- Fingerprint `7684e33e61a5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

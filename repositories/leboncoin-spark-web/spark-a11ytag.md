@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/FormField.tsx:A11yFormField
   - leboncoin/spark-web#e2e/a11y/pages/Badge.tsx:A11yBadge
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 901b9a029e91
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bcd90206ca52
 ---
 
 # A11yTag
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,12 +99,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -176,7 +170,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [A11yRadioGroup](spark-a11yradiogroup.md) |
 | 0.18 | 1 | [A11yTextLink](spark-a11ytextlink.md) |
 | 0.18 | 1 | [A11yRatingDisplay](spark-a11yratingdisplay.md) |
-| 0.19 | 1 | [A11yButton](spark-a11ybutton.md) |
+| 0.18 | 1 | [A11yButton](spark-a11ybutton.md) |
 | 0.19 | 1 | [A11yIcon](spark-a11yicon.md) |
 | 0.19 | 1 | [A11yAvatar](spark-a11yavatar.md) |
 | 0.19 | 1 | [NavBottom](../ng-zorro-ng-zorro-antd/ng-zorro-antd-navbottom.md) |
@@ -203,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Tag.tsx`
-- Read on 2026-12-02
-- Fingerprint `901b9a029e91`
+- Read on 2026-12-04
+- Fingerprint `bcd90206ca52`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

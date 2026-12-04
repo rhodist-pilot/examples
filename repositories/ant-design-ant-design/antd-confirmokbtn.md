@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/menu/MenuItem.tsx:Menu.Item
   - ant-design/ant-design#components/menu/SubMenu.tsx:Menu.SubMenu
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e2a42a599ac9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 68b483304bbc
 ---
 
 # ConfirmOkBtn
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -115,7 +115,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,12 +139,12 @@ quadrantChart
     y-axis Low quality --> High quality
     ConfirmOkBtn: [0.93, 0.50] radius: 8, color: #1a7f37
     ConfirmCancelBtn: [0.82, 0.52]
-    SwitcherIconCom: [0.18, 0.45]
+    SwitcherIconCom: [0.19, 0.45]
     ForcePortalRoot: [0.15, 0.62]
     Menu.Item: [0.10, 0.71]
     Menu.SubMenu: [0.10, 0.74]
     MotionContent: [0.10, 0.37]
-    DialogProvider +1 tied: [0.09, 0.76]
+    DialogProvider +1 tied: [0.09, 0.78]
     SparkButtonImage: [0.08, 0.90]
 ```
 
@@ -158,7 +157,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.04 | 1 | [ConfirmCancelBtn](antd-confirmcancelbtn.md) |
-| 0.20 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
+| 0.19 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.20 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.21 | 1 | [Menu.Item](antd-menu-item.md) |
 | 0.22 | 1 | [Menu.SubMenu](antd-menu-submenu.md) |
@@ -181,8 +180,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
 | 0.25 | 1 | [Dropdown](../tusen-ai-naive-ui/naive-ui-dropdown.md) |
 | 0.25 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
-| 0.25 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
 | 0.25 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
+| 0.25 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
 
 > [!NOTE]
 >
@@ -191,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/modal/components/ConfirmOkBtn.tsx`
-- Read on 2026-12-02
-- Fingerprint `e2a42a599ac9`
+- Read on 2026-12-04
+- Fingerprint `68b483304bbc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

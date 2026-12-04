@@ -6,7 +6,7 @@ origin: written
 owner: Hunter Johnston
 ownerSource: manifest
 version: 2.22.0
-score: 60.64
+score: 60.21
 dimensions:
   accessibility: null
   api-design: 0.375
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.8571
+  performance: 0.7857
   resilience: 0.25
   security: 1
   testing: 0
@@ -43,14 +43,14 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/date-picker/components/date-picker-calendar.svelte:DatePickerCalendar
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/date-range-picker/components/date-range-picker-calendar.svelte:DateRangePickerCalendar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 556e2b86349a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9f13f6abc69a
 ---
 
 # SelectViewport
 
-[← all components](../../README.md) · 60.6 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 60.2 · svelte · huntabyte/bits-ui
 
 **Author:** `Hunter Johnston` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -60,7 +60,7 @@ fingerprint: 556e2b86349a
 radar-beta
   title SelectViewport
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["SelectViewport"]{1.000, 0.375, 0.071, 0.000, 0.857, 0.917, 1.000, 0.250, 1.000, 1.000, 1.000}
+  curve c["SelectViewport"]{1.000, 0.375, 0.071, 0.000, 0.786, 0.917, 1.000, 0.250, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 5 | 38%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 | 86% |
+| Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -138,14 +132,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SelectViewport: [0.93, 0.50] radius: 8, color: #1a7f37
-    CommandGroupHeading +14 tied: [0.82, 0.31]
-    CommandList +2 tied: [0.67, 0.21]
-    CalendarDay +2 tied: [0.66, 0.28]
+    CommandGroupHeading +14 tied: [0.82, 0.52]
+    CommandList +2 tied: [0.67, 0.46]
+    CalendarDay +2 tied: [0.66, 0.50]
     AccordionHeader +2 tied: [0.53, 0.90]
     CommandEmpty +3 tied: [0.43, 0.90]
     DateFieldInput +1 tied: [0.37, 0.90]
     SelectScrollDownButton +1 tied: [0.22, 0.90]
-    RatingGroupItem +1 tied: [0.08, 0.62]
+    RatingGroupItem +1 tied: [0.08, 0.72]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -174,7 +168,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/select/components/select-viewport.svelte`
-- Read on 2026-12-02
-- Fingerprint `556e2b86349a`
+- Read on 2026-12-04
+- Fingerprint `9f13f6abc69a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

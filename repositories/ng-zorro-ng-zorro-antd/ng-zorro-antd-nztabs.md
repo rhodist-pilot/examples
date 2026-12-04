@@ -49,9 +49,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/color-picker/color-picker.component.ts:NzColorPicker
   - NG-ZORRO/ng-zorro-antd#components/select/option-item.component.ts:NzOptionItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8a817e13d946
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c6c5e5cf30e7
 ---
 
 # NzTabs
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 35%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -121,12 +121,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 200353 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 8% | Gzipped bundle is 29159 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 27% | The component delivers 265.4 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -171,8 +165,8 @@ quadrantChart
     NzDrawer: [0.29, 0.62]
     NzColorPicker: [0.16, 0.46]
     NzOptionItem: [0.14, 0.25]
-    NzCollapsePanel: [0.14, 0.62]
-    NzUpload: [0.08, 0.16]
+    NzCollapsePanel: [0.13, 0.62]
+    NzUpload: [0.09, 0.30]
     NzFloatButton: [0.08, 0.60]
 ```
 
@@ -212,8 +206,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.57 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.57 | 1 | [NzPaginationItem](ng-zorro-antd-nzpaginationitem.md) |
 | 0.57 | 1 | [NzSplitter](ng-zorro-antd-nzsplitter.md) |
-| 0.57 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
 | 0.57 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
+| 0.57 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
 | 0.57 | 1 | [NzSwitch](ng-zorro-antd-nzswitch.md) |
 | 0.57 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
 | 0.57 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
@@ -228,7 +222,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tabs/tabs.component.ts`
-- Read on 2026-12-02
-- Fingerprint `8a817e13d946`
+- Read on 2026-12-04
+- Fingerprint `c6c5e5cf30e7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

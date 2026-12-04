@@ -42,9 +42,9 @@ similar:
   - mui/base-ui#toast/description/ToastDescription.mjs:ToastDescription
   - mui/base-ui#toast/title/ToastTitle.mjs:ToastTitle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bed750851877
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 56e27f02f35c
 ---
 
 # BaseInput
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 81% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 39%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -116,9 +116,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Keyboard operability (Accessibility), Focus management (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,8 +149,8 @@ quadrantChart
     TabsTab: [0.82, 0.70]
     MeterRoot +1 tied: [0.68, 0.90]
     ToastDescription +1 tied: [0.40, 0.70]
-    FilterDropdownInput: [0.32, 0.54]
-    SliderValue: [0.31, 0.79]
+    FilterDropdownInput: [0.33, 0.54]
+    SliderValue: [0.30, 0.79]
     TabsPanel: [0.30, 0.74]
     AvatarImage: [0.18, 0.67]
     AccordionPanel +1 tied: [0.08, 0.54]
@@ -180,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Toggle](../mui-base-ui/base-ui-react-toggle.md) |
 | 0.29 | 4 | [FieldError](../mui-base-ui/base-ui-react-fielderror.md), [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md), [OTPFieldInput](../mui-base-ui/base-ui-react-otpfieldinput.md), [SelectScrollArrow](../mui-base-ui/base-ui-react-selectscrollarrow.md) |
 | 0.29 | 2 | [Button](../mui-base-ui/base-ui-react-button.md), [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) |
-| 0.29 | 1 | [SelectValue](../mui-base-ui/base-ui-react-selectvalue.md) |
+| 0.30 | 1 | [SelectValue](../mui-base-ui/base-ui-react-selectvalue.md) |
 | 0.30 | 4 | [DrawerSwipeArea](../mui-base-ui/base-ui-react-drawerswipearea.md), [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md), [ToastAction](../mui-base-ui/base-ui-react-toastaction.md), [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) |
 | 0.30 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
 | 0.30 | 1 | [Tooltip](../react-component-tooltip/rc-component-tooltip-tooltip.md) |
@@ -194,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/BaseInput.js`
-- Read on 2026-12-02
-- Fingerprint `bed750851877`
+- Read on 2026-12-04
+- Fingerprint `56e27f02f35c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -39,9 +39,9 @@ similar:
   - ant-design/ant-design#components/form/ErrorList.tsx:Form.ErrorList
   - ant-design/ant-design#components/spin/Indicator/index.tsx:Indicator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8ed9f17c753f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d33d14c5dc08
 ---
 
 # Input.Group
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 5 of 5 | 94% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -100,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,12 +128,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Input.Group: [0.93, 0.50] radius: 8, color: #1a7f37
     FocusSentinel · headlessui/react: [0.82, 0.17]
-    BackTop: [0.76, 0.41]
-    Alert: [0.64, 0.34]
-    Form.ErrorList: [0.50, 0.41]
-    Indicator: [0.39, 0.10]
-    OverrideProvider: [0.37, 0.41]
-    Snackbar: [0.09, 0.82]
+    BackTop: [0.74, 0.41]
+    Alert: [0.62, 0.34]
+    Form.ErrorList: [0.48, 0.41]
+    Indicator: [0.38, 0.10]
+    OverrideProvider: [0.36, 0.41]
+    Snackbar: [0.10, 0.83]
     StatisticTimer: [0.08, 0.64]
 ```
 
@@ -156,34 +155,34 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [StatisticTimer](antd-statistictimer.md) |
 | 0.41 | 1 | [Button.Group](antd-button-group.md) |
 | 0.41 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
-| 0.41 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
 | 0.41 | 1 | [ConfirmCancelBtn](antd-confirmcancelbtn.md) |
+| 0.41 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
 | 0.41 | 1 | [Countdown](antd-countdown.md) |
 | 0.41 | 1 | [ChipView](../leboncoin-spark-ios/sparkcomponentchip-chipview.md) |
-| 0.41 | 1 | [Avatar.Group](antd-avatar-group.md) |
 | 0.41 | 1 | [ConfirmOkBtn](antd-confirmokbtn.md) |
+| 0.41 | 1 | [Avatar.Group](antd-avatar-group.md) |
 | 0.42 | 1 | [Affix](antd-affix.md) |
 | 0.42 | 1 | [NzColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcolorblock.md) |
 | 0.42 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
 | 0.42 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.42 | 1 | [NzCountdown](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcountdown.md) |
-| 0.43 | 1 | [TextLinkView](../leboncoin-spark-ios/sparkcomponenttextlink-textlinkview.md) |
-| 0.43 | 1 | [PurePanel](antd-components-popconfirm-purepanel-purepanel.md) |
-| 0.43 | 1 | [CollapsePanel](antd-collapsepanel.md) |
+| 0.42 | 1 | [TextLinkView](../leboncoin-spark-ios/sparkcomponenttextlink-textlinkview.md) |
+| 0.43 | 1 | [PurePanel · antd](antd-components-popconfirm-purepanel-purepanel.md) |
 | 0.43 | 1 | [Tag](antd-tag.md) |
 | 0.43 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
-| 0.43 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
+| 0.43 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.43 | 1 | [ResizableTableContainer](../leboncoin-spark-web/spark-ui-components-resizabletablecontainer.md) |
 | 0.43 | 1 | [HookModal](antd-hookmodal.md) |
+| 0.43 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
 | 0.43 | 1 | [FocusSentinel · @headlessui/vue](../tailwindlabs-headlessui/headlessui-vue-focussentinel.md) |
 | 0.43 | 3 | [Layout.Content](antd-layout-content.md), [Layout.Footer](antd-layout-footer.md), [Layout.Header](antd-layout-header.md) |
 | 0.43 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
-| 0.44 | 1 | [ComboboxList](../mui-base-ui/base-ui-react-comboboxlist.md) |
+| 0.43 | 1 | [ComboboxList](../mui-base-ui/base-ui-react-comboboxlist.md) |
 | 0.44 | 1 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) |
-| 0.44 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.44 | 1 | [FormItemInput](antd-formiteminput.md) |
+| 0.44 | 1 | [PurePanel · antd](antd-components-popover-purepanel-purepanel.md) |
+| 0.44 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.44 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
-| 0.44 | 1 | [LocaleProvider](antd-localeprovider.md) |
 
 > [!NOTE]
 >
@@ -192,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/input/Group.tsx`
-- Read on 2026-12-02
-- Fingerprint `8ed9f17c753f`
+- Read on 2026-12-04
+- Fingerprint `d33d14c5dc08`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 76.51
+score: 77.23
 dimensions:
   accessibility: null
   api-design: 0.6667
   code-quality: 1
   composition: 0.375
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.7292
   i18n: 0.8
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 14
 failing:
   - component-description
   - composed-content
@@ -32,7 +32,6 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - input-documentation
-  - peer-dependency-correctness
   - pluralization
   - small-dependency-tree
   - style-overrides
@@ -45,14 +44,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-tick-labels.svelte:SliderDemoTickLabels
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-ticks.svelte:SliderDemoTicks
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d5731ab38ca2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f509059f90a7
 ---
 
 # RatingDisplay.Stars
 
-[← all components](../../README.md) · 76.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +61,7 @@ fingerprint: d5731ab38ca2
 radar-beta
   title RatingDisplay.Stars
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["RatingDisplay.Stars"]{1.000, 0.667, 0.729, 0.700, 0.167, 1.000, 0.792, 0.800, 0.500, 0.375, 1.000, 1.000}
+  curve c["RatingDisplay.Stars"]{1.000, 0.667, 0.729, 0.700, 0.167, 1.000, 0.882, 0.800, 0.500, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,17 +99,18 @@ radar-beta
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Input defaults | API Design | 33% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Input documentation | Documentation | 67% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: size. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -125,7 +125,7 @@ div                   text from i18n
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [RatingDisplayStar](spark-ui-components-ratingdisplaystar.md) | `./RatingDisplayStar` | 76.1 |
+| [RatingDisplayStar](spark-ui-components-ratingdisplaystar.md) | `./RatingDisplayStar` | 76.9 |
 
 ## What is built on it
 
@@ -144,12 +144,12 @@ quadrantChart
     y-axis Low quality --> High quality
     RatingDisplay.Stars: [0.93, 0.50] radius: 8, color: #1a7f37
     Combobox.SelectedItems: [0.82, 0.38]
-    SliderDemoMultiple +3 tied: [0.21, 0.19]
-    AdaptativeStackIllustrationView: [0.19, 0.49]
-    Skeleton.Avatar: [0.13, 0.57]
+    SliderDemoMultiple +3 tied: [0.21, 0.18]
+    AdaptativeStackIllustrationView: [0.19, 0.47]
+    Skeleton.Avatar: [0.13, 0.56]
     Page · repo/ssr-testing: [0.12, 0.17]
-    PopoverHideWhenDetachedTest: [0.09, 0.49]
-    PurePanel: [0.09, 0.44]
+    PopoverHideWhenDetachedTest: [0.09, 0.48]
+    PurePanel: [0.09, 0.43]
     Home · playground-react +3 tied: [0.08, 0.10]
 ```
 
@@ -177,8 +177,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
 | 0.26 | 1 | [NzMessageContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) |
 | 0.26 | 1 | [SliderDemoCustomSteps](../huntabyte-bits-ui/docs-sliderdemocustomsteps.md) |
-| 0.27 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
 | 0.27 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
+| 0.27 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
 | 0.27 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
 | 0.27 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
 | 0.27 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
@@ -199,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/rating-display/RatingDisplayStars.tsx`
-- Read on 2026-12-02
-- Fingerprint `d5731ab38ca2`
+- Read on 2026-12-04
+- Fingerprint `f509059f90a7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

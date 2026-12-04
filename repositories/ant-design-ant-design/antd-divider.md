@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/space/index.tsx:Space
   - ant-design/ant-design#components/badge/Badge.tsx:Badge
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e3739ba3410d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6cb264e34ec6
 ---
 
 # Divider
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 13%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,11 +132,11 @@ quadrantChart
     y-axis Low quality --> High quality
     Divider · antd: [0.93, 0.50] radius: 8, color: #1a7f37
     Cell: [0.82, 0.43]
-    Spin: [0.68, 0.90]
-    Badge.Ribbon: [0.66, 0.52]
-    Space: [0.63, 0.40]
+    Spin: [0.67, 0.90]
+    Badge.Ribbon: [0.67, 0.52]
+    Space: [0.62, 0.40]
     Badge · antd: [0.55, 0.37]
-    Avatar.Group: [0.19, 0.48]
+    Avatar.Group: [0.20, 0.48]
     Element: [0.12, 0.51]
     Carousel: [0.08, 0.76]
 ```
@@ -158,8 +157,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [Avatar.Group](antd-avatar-group.md) |
 | 0.36 | 1 | [Element](antd-element.md) |
 | 0.37 | 1 | [Carousel](antd-carousel.md) |
-| 0.37 | 1 | [Empty](antd-components-empty-index-empty.md) |
 | 0.37 | 1 | [Item](antd-item.md) |
+| 0.37 | 1 | [Empty](antd-components-empty-index-empty.md) |
 | 0.37 | 1 | [Result](antd-result.md) |
 | 0.37 | 1 | [WaDivider](../shoelace-style-webawesome/awesome-me-webawesome-wadivider.md) |
 | 0.37 | 1 | [IconWrapper](antd-iconwrapper.md) |
@@ -169,32 +168,32 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
 | 0.38 | 1 | [NzFormLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformlabel.md) |
 | 0.39 | 1 | [Table.BulkBarSelectedCount](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectedcount.md) |
+| 0.39 | 1 | [SparkUISnackbar](../leboncoin-spark-ios/spark-sparkuisnackbar.md) |
 | 0.39 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
 | 0.39 | 1 | [NoFormStyle](antd-noformstyle.md) |
 | 0.39 | 1 | [Progress](antd-components-progress-progress-progress.md) |
 | 0.39 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.39 | 1 | [FormItemLabel](antd-formitemlabel.md) |
-| 0.39 | 1 | [Button.Group](antd-button-group.md) |
 | 0.39 | 1 | [Divider · naive-ui](../tusen-ai-naive-ui/naive-ui-divider.md) |
+| 0.39 | 1 | [Button.Group](antd-button-group.md) |
+| 0.39 | 1 | [SparkUISegmentedGauge](../leboncoin-spark-ios/spark-sparkuisegmentedgauge.md) |
 | 0.40 | 1 | [Segmented](antd-segmented.md) |
+| 0.40 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
 | 0.40 | 1 | [Badge · @fixture/feature-react-wrapper](../acme-design-system/fixture-feature-react-wrapper-badge.md) |
 | 0.40 | 1 | [Watermark](antd-watermark.md) |
+| 0.40 | 1 | [SwitchUIView](../leboncoin-spark-ios/spark-switchuiview.md) |
 | 0.40 | 1 | [NzBadgeSup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbadgesup.md) |
 | 0.40 | 1 | [ScrollNumber](antd-scrollnumber.md) |
-| 0.40 | 1 | [Space.Addon](antd-space-addon.md) |
 | 0.40 | 1 | [Circle](antd-circle.md) |
+| 0.40 | 1 | [Space.Addon](antd-space-addon.md) |
 | 0.40 | 1 | [Card.Meta](antd-card-meta.md) |
 | 0.40 | 1 | [DrawerPanel](antd-drawerpanel.md) |
-| 0.40 | 1 | [DemoContainer](../huntabyte-bits-ui/docs-democontainer.md) |
-| 0.41 | 1 | [App](antd-app.md) |
-| 0.41 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
-| 0.41 | 1 | [Tree](antd-tree.md) |
-| 0.41 | 1 | [MenuSubDirectionTest](../sveltejs-kit/tests-menusubdirectiontest.md) |
+| 0.40 | 1 | [SparkUITag](../leboncoin-spark-ios/spark-sparkuitag.md) |
 
 ## Where these numbers came from
 
 - Source: `components/divider/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `e3739ba3410d`
+- Read on 2026-12-04
+- Fingerprint `6cb264e34ec6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

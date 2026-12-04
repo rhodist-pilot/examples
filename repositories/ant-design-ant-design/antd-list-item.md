@@ -40,13 +40,13 @@ failing:
 similar:
   - ant-design/ant-design#components/tabs/index.tsx:Tabs
   - ant-design/ant-design#components/list/Item.tsx:Meta
-  - ant-design/ant-design#components/button/ButtonGroup.tsx:Button.Group
   - ant-design/ant-design#components/form/ErrorList.tsx:Form.ErrorList
+  - ant-design/ant-design#components/button/ButtonGroup.tsx:Button.Group
   - ant-design/ant-design#components/timeline/Timeline.tsx:Timeline
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 845d310827a5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 54e5eb4946b2
 ---
 
 # List.Item
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 99% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 6%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,9 +134,9 @@ quadrantChart
     y-axis Low quality --> High quality
     List.Item: [0.93, 0.50] radius: 8, color: #1a7f37
     Tabs: [0.82, 0.46]
-    Meta: [0.80, 0.44]
-    Button.Group: [0.33, 0.59]
+    Meta: [0.81, 0.44]
     Form.ErrorList: [0.33, 0.52]
+    Button.Group: [0.33, 0.59]
     Timeline: [0.28, 0.16]
     CollapsePanel: [0.22, 0.62]
     Indicator: [0.14, 0.10]
@@ -154,9 +153,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.24 | 1 | [Tabs](antd-tabs.md) |
 | 0.25 | 1 | [Meta](antd-meta.md) |
-| 0.27 | 1 | [Button.Group](antd-button-group.md) |
 | 0.27 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
-| 0.27 | 1 | [Timeline](antd-timeline.md) |
+| 0.27 | 1 | [Button.Group](antd-button-group.md) |
+| 0.28 | 1 | [Timeline](antd-timeline.md) |
 | 0.28 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.28 | 1 | [Indicator](antd-indicator.md) |
 | 0.29 | 1 | [Breadcrumb](antd-breadcrumb.md) |
@@ -170,20 +169,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [Form.List](antd-form-list.md) |
 | 0.31 | 1 | [PermanentDrawerSheet](../leboncoin-spark-android/spark-permanentdrawersheet.md) |
 | 0.31 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
-| 0.32 | 1 | [NavigationRail](../leboncoin-spark-android/spark-navigationrail.md) |
-| 0.32 | 2 | [PermanentNavigationDrawer](../leboncoin-spark-android/spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](../leboncoin-spark-android/spark-sparkpermanentnavigationdrawer.md) |
-| 0.32 | 1 | [InputNumber](antd-inputnumber.md) |
+| 0.31 | 1 | [NavigationRail](../leboncoin-spark-android/spark-navigationrail.md) |
+| 0.31 | 2 | [PermanentNavigationDrawer](../leboncoin-spark-android/spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](../leboncoin-spark-android/spark-sparkpermanentnavigationdrawer.md) |
 | 0.32 | 1 | [BadgedBox](../leboncoin-spark-android/spark-badgedbox.md) |
+| 0.32 | 1 | [InputNumber](antd-inputnumber.md) |
 | 0.32 | 1 | [ComboboxList](../mui-base-ui/base-ui-react-comboboxlist.md) |
 | 0.32 | 1 | [NavigationMenuViewport](../mui-base-ui/base-ui-react-navigationmenuviewport.md) |
 | 0.32 | 1 | [Table.BulkBar](../leboncoin-spark-web/spark-ui-components-table-bulkbar.md) |
-| 0.32 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
-| 0.33 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
+| 0.33 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
 | 0.33 | 2 | [CenterAlignedTopAppBar](../leboncoin-spark-android/spark-centeralignedtopappbar.md), [TopAppBar](../leboncoin-spark-android/spark-topappbar.md) |
-| 0.33 | 1 | [Rate](antd-rate.md) |
+| 0.33 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.33 | 1 | [SparkNavigationRail](../leboncoin-spark-android/spark-sparknavigationrail.md) |
-| 0.33 | 1 | [PureList](antd-components-notification-purelist-purelist.md) |
 | 0.33 | 1 | [PurePanel · antd](antd-components-popover-purepanel-purepanel.md) |
+| 0.33 | 1 | [Rate](antd-rate.md) |
+| 0.33 | 1 | [PureList](antd-components-notification-purelist-purelist.md) |
 | 0.33 | 1 | [ConfiguratorComponentsScreen](../leboncoin-spark-android/spark-catalog-configuratorcomponentsscreen.md) |
 | 0.33 | 5 | [DismissibleDrawerSheet](../leboncoin-spark-android/spark-dismissibledrawersheet.md), [ModalDrawerSheet](../leboncoin-spark-android/spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](../leboncoin-spark-android/spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](../leboncoin-spark-android/spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](../leboncoin-spark-android/spark-sparkpermanentdrawersheet.md) |
 
@@ -194,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/list/Item.tsx`
-- Read on 2026-12-02
-- Fingerprint `845d310827a5`
+- Read on 2026-12-04
+- Fingerprint `54e5eb4946b2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

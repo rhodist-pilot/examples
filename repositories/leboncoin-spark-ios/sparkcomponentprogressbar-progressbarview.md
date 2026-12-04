@@ -35,9 +35,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Tab/Sources/Core/View/Deprecated/SwiftUI/TabView.swift:TabView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/TextField/Common/Configuration/TextFieldCommonConfigurationView.swift:TextFieldCommonConfigurationView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 07f166480fbf
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 295482ddbc94
 ---
 
 # ProgressBarView
@@ -60,23 +60,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 4 of 6 | 51%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -87,13 +85,6 @@ radar-beta
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: viewModel (ref). |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -112,7 +103,7 @@ ProgressBarContentViewDeprecated  accessibilityValue="(dynamic)"
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ProgressBarContentViewDeprecated](sparkcomponentprogressbar-progressbarcontentviewdeprecated.md) | — | 80.4 |
+| [ProgressBarContentViewDeprecated](sparkcomponentprogressbar-progressbarcontentviewdeprecated.md) | — | 79.6 |
 
 ## How it compares
 
@@ -122,13 +113,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ProgressBarView: [0.93, 0.50] radius: 8, color: #1a7f37
-    TabSingleItemDeprecated: [0.82, 0.42]
-    ProgressTrackerView: [0.59, 0.10]
+    TabSingleItemDeprecated: [0.82, 0.40]
+    ProgressTrackerView: [0.58, 0.10]
     RadioButtonView: [0.31, 0.48]
     TabView: [0.30, 0.19]
-    TextFieldCommonConfigurationView: [0.25, 0.48]
-    Popover: [0.23, 0.37]
-    ColorSchemeConfigurationItemView: [0.17, 0.44]
+    TextFieldCommonConfigurationView: [0.25, 0.46]
+    Popover: [0.23, 0.39]
+    ColorSchemeConfigurationItemView: [0.17, 0.42]
     RatingDisplayView: [0.08, 0.65]
 ```
 
@@ -142,10 +133,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.20 | 1 | [TabSingleItemDeprecated](sparkcomponenttab-tabsingleitemdeprecated.md) |
 | 0.22 | 1 | [ProgressTrackerView](sparkcomponentprogresstracker-progresstrackerview.md) |
-| 0.26 | 1 | [RadioButtonView](sparkcomponentradiobutton-radiobuttonview.md) |
+| 0.25 | 1 | [RadioButtonView](sparkcomponentradiobutton-radiobuttonview.md) |
 | 0.26 | 1 | [TabView](sparkcomponenttab-tabview.md) |
 | 0.26 | 1 | [TextFieldCommonConfigurationView](sparkdemo-textfieldcommonconfigurationview.md) |
-| 0.27 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-tabs-tabspopoverabstraction-popover.md) |
+| 0.26 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-tabs-tabspopoverabstraction-popover.md) |
 | 0.27 | 1 | [ColorSchemeConfigurationItemView](sparkdemo-colorschemeconfigurationitemview.md) |
 | 0.28 | 1 | [RatingDisplayView](sparkcomponentrating-ratingdisplayview.md) |
 | 0.30 | 1 | [Slot](../leboncoin-spark-web/spark-ui-components-slot.md) |
@@ -156,7 +147,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [TextareaGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-textareagroup-clearbutton.md) |
 | 0.31 | 1 | [FormField.StateMessage](../leboncoin-spark-web/spark-ui-components-formfield-statemessage.md) |
 | 0.31 | 1 | [WaFormatBytes](../shoelace-style-webawesome/awesome-me-webawesome-waformatbytes.md) |
-| 0.32 | 2 | [ConfigurationItemView](sparkdemo-configurationitemview.md), [ItemConfigurationView](sparkdemo-itemconfigurationview.md) |
+| 0.31 | 2 | [ConfigurationItemView](sparkdemo-configurationitemview.md), [ItemConfigurationView](sparkdemo-itemconfigurationview.md) |
 | 0.32 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
 | 0.32 | 1 | [BadgeItem](../leboncoin-spark-web/spark-ui-components-badgeitem.md) |
 | 0.32 | 1 | [WaFormatNumber](../shoelace-style-webawesome/awesome-me-webawesome-waformatnumber.md) |
@@ -169,7 +160,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarView.swift`
-- Read on 2026-12-02
-- Fingerprint `07f166480fbf`
+- Read on 2026-12-04
+- Fingerprint `295482ddbc94`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - sveltejs/svelte#src/legacy/legacy-server.js:LegacyServer
   - sveltejs/svelte#src/compiler/migrate/index.js:Migrate
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9d3317c0ea7e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 15d819bb334f
 ---
 
 # Dist
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 50%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 50% |
 | Composition & Integration | 0.03 | 50% | 1 of 2 · 1 could not be checked | 50% |
@@ -131,7 +131,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -152,12 +151,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Dist: [0.93, 0.50] radius: 8, color: #1a7f37
     LoadingBar: [0.82, 0.68]
-    ComponentAnatomy: [0.71, 0.57]
-    LegacyClient +4 tied: [0.38, 0.33]
+    ComponentAnatomy: [0.70, 0.57]
+    LegacyClient +4 tied: [0.37, 0.33]
     RenderSorter: [0.22, 0.76]
-    CodeHighlighter: [0.15, 0.90]
     MenuMask: [0.15, 0.80]
-    SelectGroupHeader +1 tied: [0.10, 0.58]
+    CodeHighlighter: [0.15, 0.90]
+    SelectGroupHeader +1 tied: [0.11, 0.58]
     CompositeItem: [0.08, 0.54]
 ```
 
@@ -169,21 +168,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.07 | 1 | [LoadingBar](../tusen-ai-naive-ui/naive-ui-loadingbar.md) |
+| 0.06 | 1 | [LoadingBar](../tusen-ai-naive-ui/naive-ui-loadingbar.md) |
 | 0.08 | 1 | [ComponentAnatomy](../shoelace-style-webawesome/awesome-me-webawesome-componentanatomy.md) |
 | 0.11 | 5 | [LegacyClient](../sveltejs-svelte/svelte-legacyclient.md), [LegacyServer](../sveltejs-svelte/svelte-legacyserver.md), [Migrate](../sveltejs-svelte/svelte-migrate.md), [Print](../sveltejs-svelte/svelte-print.md), [Server](../sveltejs-svelte/svelte-server.md) |
 | 0.13 | 1 | [RenderSorter](../tusen-ai-naive-ui/naive-ui-rendersorter.md) |
-| 0.14 | 1 | [CodeHighlighter](../ant-design-x/ant-design-x-codehighlighter.md) |
 | 0.14 | 1 | [MenuMask](../tusen-ai-naive-ui/naive-ui-menumask.md) |
+| 0.14 | 1 | [CodeHighlighter](../ant-design-x/ant-design-x-codehighlighter.md) |
 | 0.14 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
 | 0.14 | 1 | [CompositeItem](../floating-ui-floating-ui/floating-ui-react-compositeitem.md) |
-| 0.14 | 1 | [TeleportStub](../vuejs-test-utils/vue-test-utils-teleportstub.md) |
-| 0.15 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
+| 0.14 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
+| 0.15 | 1 | [TeleportStub](../vuejs-test-utils/vue-test-utils-teleportstub.md) |
 | 0.15 | 1 | [AcmeElement](../acme-design-system/fixture-feature-lit-base-class-acmeelement.md) |
 | 0.15 | 1 | [MyCustomElement](../tailwindlabs-headlessui/playground-react-mycustomelement.md) |
 | 0.15 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
-| 0.15 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
 | 0.15 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
+| 0.15 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
 | 0.16 | 1 | [AcmeFormElement](../acme-design-system/fixture-feature-lit-base-class-acmeformelement.md) |
 | 0.16 | 1 | [ContextMenuTrigger](../mui-base-ui/base-ui-react-contextmenutrigger.md) |
 | 0.16 | 1 | [FileUploadPreviewImageViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewimageviewer.md) |
@@ -192,7 +191,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.16 | 3 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](../huntabyte-bits-ui/bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](../huntabyte-bits-ui/bits-ui-scrollareascrollbarscroll.md) |
 | 0.17 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
-| 0.17 | 3 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md) |
+| 0.17 | 1 | [NDialogProvider](../tusen-ai-naive-ui/naive-ui-ndialogprovider.md) |
+| 0.17 | 2 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md) |
 
 > [!NOTE]
 >
@@ -209,7 +209,7 @@ This page describes version 5.2.4 (installed). The organization also uses these 
 ## Where these numbers came from
 
 - Source: `dist/index.mjs`
-- Read on 2026-12-02
-- Fingerprint `9d3317c0ea7e`
+- Read on 2026-12-04
+- Fingerprint `15d819bb334f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

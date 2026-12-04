@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 67.17
+version: 5.1.0
+score: 64.95
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -32,20 +32,20 @@ failing:
   - usage-examples
   - usage-guidance
 similar:
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipDashed.kt:ChipDashed
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/dialog/modal/ModalSample.kt:MainButton
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/dialog/modal/ModalSample.kt:SupportButton
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/modal/ModalConfigurator.kt:MainButton
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/modal/ModalConfigurator.kt:SupportButton
+  - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-with-shadow-children.tsx:MyCustomElement
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cbe7a1b5e220
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8e928c7b1a49
 ---
 
 # NavHostSpark
 
-[← all components](../../README.md) · 67.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 65.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -55,7 +55,7 @@ fingerprint: cbe7a1b5e220
 radar-beta
   title NavHostSpark
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["NavHostSpark"]{1.000, 1.000, 0.071, 0.000, 0.333, 1.000, 1.000, 1.000, 1.000}
+  curve c["NavHostSpark"]{1.000, 1.000, 0.071, 0.000, 0.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,9 +68,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 2 · 1 could not be checked | 100% |
@@ -101,7 +101,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -119,9 +118,9 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ConfiguratorComponentsScreen](spark-catalog-configuratorcomponentsscreen.md) | 59.1 |
-| [IconDemoScreen](spark-catalog-icondemoscreen.md) | 61.7 |
-| [ComponentsScreen](spark-catalog-componentsscreen.md) | 62.1 |
+| [ConfiguratorComponentsScreen](spark-catalog-configuratorcomponentsscreen.md) | 57.1 |
+| [IconDemoScreen](spark-catalog-icondemoscreen.md) | 59.6 |
+| [ComponentsScreen](spark-catalog-componentsscreen.md) | 60.1 |
 
 ## How it compares
 
@@ -131,14 +130,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NavHostSpark: [0.93, 0.50] radius: 8, color: #1a7f37
-    ChipDashed: [0.82, 0.90]
-    MainButton · spark-catalog +1 tied: [0.38, 0.49]
-    MainButton · spark-catalog +1 tied: [0.31, 0.50]
-    ChipOutlined +1 tied: [0.28, 0.90]
-    MyCustomElement: [0.22, 0.29]
-    Spacer: [0.16, 0.55]
-    AvatarFallback +8 tied: [0.08, 0.49]
-    CollapsibleTrigger +4 tied: [0.08, 0.48]
+    MainButton · spark-catalog +1 tied: [0.82, 0.49]
+    MainButton · spark-catalog +1 tied: [0.67, 0.52]
+    MyCustomElement: [0.44, 0.10]
+    Spacer: [0.27, 0.78]
+    AvatarFallback +8 tied: [0.11, 0.57]
+    CollapsibleTrigger +4 tied: [0.11, 0.56]
+    DrawerSwipeArea +3 tied: [0.10, 0.54]
+    ComboboxGroupLabel +10 tied: [0.08, 0.31]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -149,10 +148,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.13 | 1 | [ChipDashed](spark-chipdashed.md) |
 | 0.18 | 2 | [MainButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-supportbutton.md) |
 | 0.18 | 2 | [MainButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-supportbutton.md) |
-| 0.19 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
 | 0.19 | 1 | [MyCustomElement](../tailwindlabs-headlessui/playground-react-mycustomelement.md) |
 | 0.20 | 1 | [Spacer](spark-core-spacer.md) |
 | 0.21 | 9 | [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md), [CheckboxIndicator](../mui-base-ui/base-ui-react-checkboxindicator.md), [DialogBackdrop](../mui-base-ui/base-ui-react-dialogbackdrop.md), [DrawerBackdrop](../mui-base-ui/base-ui-react-drawerbackdrop.md), [ListboxSeparator](../mui-base-ui/base-ui-react-listboxseparator.md), [MenuCheckboxItemIndicator](../mui-base-ui/base-ui-react-menucheckboxitemindicator.md) and 3 more |
@@ -160,6 +157,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 4 | [DrawerSwipeArea](../mui-base-ui/base-ui-react-drawerswipearea.md), [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md), [ToastAction](../mui-base-ui/base-ui-react-toastaction.md), [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) |
 | 0.21 | 11 | [ComboboxGroupLabel](../mui-base-ui/base-ui-react-comboboxgrouplabel.md), [DialogDescription](../mui-base-ui/base-ui-react-dialogdescription.md), [DialogTitle](../mui-base-ui/base-ui-react-dialogtitle.md), [FieldDescription](../mui-base-ui/base-ui-react-fielddescription.md), [FieldsetLegend](../mui-base-ui/base-ui-react-fieldsetlegend.md), [FilterDropdownList](../mui-base-ui/base-ui-react-filterdropdownlist.md) and 5 more |
 | 0.21 | 2 | [ComboboxTrigger](../mui-base-ui/base-ui-react-comboboxtrigger.md), [SelectTrigger](../mui-base-ui/base-ui-react-selecttrigger.md) |
+| 0.21 | 3 | [AccordionHeader](../mui-base-ui/base-ui-react-accordionheader.md), [ComboboxArrow](../mui-base-ui/base-ui-react-comboboxarrow.md), [ComboboxBackdrop](../mui-base-ui/base-ui-react-comboboxbackdrop.md) |
 
 > [!NOTE]
 >
@@ -168,7 +166,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/navigation/NavHost.kt`
-- Read on 2026-12-02
-- Fingerprint `cbe7a1b5e220`
+- Read on 2026-12-04
+- Fingerprint `8e928c7b1a49`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

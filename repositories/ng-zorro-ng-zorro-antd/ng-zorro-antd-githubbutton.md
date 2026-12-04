@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/menu/MenuLinkItem.tsx:Menu.LinkItem
   - NG-ZORRO/ng-zorro-antd#components/upload/upload-btn.component.ts:NzUploadBtn
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 12978cf204cb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 059112a09809
 ---
 
 # GithubButton
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -97,12 +97,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Unsafe URLs | Security | 0% | Every dynamic value placed in a URL is validated first. | Validate or sanitize dynamic values interpolated into URL-position attributes (href, src, action). Unsanitized URLs enable open redirects and injection. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,13 +127,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     GithubButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzAnchorLink: [0.82, 0.69]
+    NzAnchorLink: [0.82, 0.68]
     FooterItem: [0.67, 0.49]
-    NzStatisticContentValue: [0.24, 0.51]
+    NzStatisticContentValue: [0.26, 0.51]
     Menu.LinkItem: [0.18, 0.90]
-    NzUploadBtn: [0.16, 0.33]
-    SlideOver: [0.11, 0.26]
-    UploadFile: [0.10, 0.19]
+    NzUploadBtn: [0.16, 0.39]
+    SlideOver: [0.12, 0.27]
+    UploadFile: [0.11, 0.26]
     InternalMenu: [0.08, 0.52]
 ```
 
@@ -168,8 +162,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [ContributorsList](ng-zorro-antd-contributorslist.md) |
 | 0.32 | 1 | [SortButton](../tusen-ai-naive-ui/naive-ui-sortbutton.md) |
 | 0.32 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
-| 0.32 | 1 | [DocsPager](../huntabyte-bits-ui/docs-docspager.md) |
 | 0.32 | 1 | [NzTreeIndent](ng-zorro-antd-nztreeindent.md) |
+| 0.32 | 1 | [DocsPager](../huntabyte-bits-ui/docs-docspager.md) |
 | 0.32 | 1 | [DocPageHeader](../huntabyte-bits-ui/docs-docpageheader.md) |
 | 0.32 | 1 | [App](ng-zorro-antd-app.md) |
 | 0.32 | 1 | [NzTreeNodeBuiltinCheckbox](ng-zorro-antd-nztreenodebuiltincheckbox.md) |
@@ -192,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `scripts/site/doc/app/header/github-button.component.ts`
-- Read on 2026-12-02
-- Fingerprint `12978cf204cb`
+- Read on 2026-12-04
+- Fingerprint `059112a09809`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

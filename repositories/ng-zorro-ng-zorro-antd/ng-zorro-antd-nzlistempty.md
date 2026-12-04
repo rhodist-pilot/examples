@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/tabs/tab-close-button.component.ts:NzTabCloseButton
   - NG-ZORRO/ng-zorro-antd#components/table/src/table/title-footer.component.ts:NzTableTitleFooter
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c15a6d95d121
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 076bb08c0586
 ---
 
 # NzListEmpty
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -113,12 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 96302 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 16282 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -145,13 +139,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzListEmpty: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzSelectPlaceholder: [0.82, 0.81]
-    NzOptionItemGroup: [0.31, 0.81]
-    NzTabAddButton +1 tied: [0.29, 0.90]
-    NzTableTitleFooter: [0.28, 0.77]
-    Skeleton.Circle: [0.18, 0.88]
-    Skeleton.Rectangle: [0.17, 0.80]
-    NzGraphDefs: [0.09, 0.75]
+    NzSelectPlaceholder: [0.82, 0.80]
+    NzOptionItemGroup: [0.31, 0.80]
+    NzTabAddButton +1 tied: [0.29, 0.89]
+    NzTableTitleFooter: [0.29, 0.76]
+    Skeleton.Circle: [0.18, 0.90]
+    Skeleton.Rectangle: [0.17, 0.82]
+    NzGraphDefs: [0.09, 0.74]
     RadioButton: [0.08, 0.66]
 ```
 
@@ -184,15 +178,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [ListboxSelectedOption](../tailwindlabs-headlessui/headlessui-react-listboxselectedoption.md) |
 | 0.17 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.18 | 1 | [NzEmptySimple](ng-zorro-antd-nzemptysimple.md) |
-| 0.18 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
 | 0.18 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
+| 0.18 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
 | 0.18 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
 | 0.18 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.18 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
 | 0.18 | 1 | [NzEmptyDefault](ng-zorro-antd-nzemptydefault.md) |
 | 0.19 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
 | 0.19 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
-| 0.19 | 2 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](../leboncoin-spark-web/spark-ui-components-carousel-prevbutton.md) |
+| 0.19 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
+| 0.19 | 1 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md) |
 
 > [!NOTE]
 >
@@ -201,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/list/list-cell.ts`
-- Read on 2026-12-02
-- Fingerprint `c15a6d95d121`
+- Read on 2026-12-04
+- Fingerprint `076bb08c0586`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

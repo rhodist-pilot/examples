@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Drawer.tsx:A11yDrawer
   - leboncoin/spark-web#e2e/a11y/pages/Select.tsx:A11ySelect
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9b222ca8876d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 33d57e20664a
 ---
 
 # A11yDialog
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 23% | The component delivers 326.3 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, use-sync-external-store. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -153,17 +147,17 @@ section
 | :--- | :--- | ---: |
 | Button | `@spark-ui/components/button` | _not audited_ |
 | Dialog | `@spark-ui/components/dialog` | _not audited_ |
-| [Dialog.Body](spark-ui-components-dialog-body.md) | `@spark-ui/components/dialog` | 77.9 |
-| [Dialog.CloseButton](spark-ui-components-dialog-closebutton.md) | `@spark-ui/components/dialog` | 80.6 |
-| [Dialog.Content](spark-ui-components-dialog-content.md) | `@spark-ui/components/dialog` | 81.6 |
-| [Dialog.Footer](spark-ui-components-dialog-footer.md) | `@spark-ui/components/dialog` | 76.7 |
-| [Dialog.Header](spark-ui-components-dialog-header.md) | `@spark-ui/components/dialog` | 76.7 |
-| [Dialog.Overlay](spark-ui-components-dialog-overlay.md) | `@spark-ui/components/dialog` | 73.9 |
-| [Dialog.Portal](spark-ui-components-dialog-portal.md) | `@spark-ui/components/dialog` | 66.8 |
-| [Dialog.Title](spark-ui-components-dialog-title.md) | `@spark-ui/components/dialog` | 73.9 |
-| [Dialog.Trigger](spark-ui-components-dialog-trigger.md) | `@spark-ui/components/dialog` | 80.3 |
+| [Dialog.Body](spark-ui-components-dialog-body.md) | `@spark-ui/components/dialog` | 78.6 |
+| [Dialog.CloseButton](spark-ui-components-dialog-closebutton.md) | `@spark-ui/components/dialog` | 81.2 |
+| [Dialog.Content](spark-ui-components-dialog-content.md) | `@spark-ui/components/dialog` | 82.3 |
+| [Dialog.Footer](spark-ui-components-dialog-footer.md) | `@spark-ui/components/dialog` | 77.4 |
+| [Dialog.Header](spark-ui-components-dialog-header.md) | `@spark-ui/components/dialog` | 77.4 |
+| [Dialog.Overlay](spark-ui-components-dialog-overlay.md) | `@spark-ui/components/dialog` | 74.6 |
+| [Dialog.Portal](spark-ui-components-dialog-portal.md) | `@spark-ui/components/dialog` | 67.6 |
+| [Dialog.Title](spark-ui-components-dialog-title.md) | `@spark-ui/components/dialog` | 74.6 |
+| [Dialog.Trigger](spark-ui-components-dialog-trigger.md) | `@spark-ui/components/dialog` | 81.1 |
 | FormField | `@spark-ui/components/form-field` | _not audited_ |
-| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.1 |
+| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.8 |
 | Input | `@spark-ui/components/input` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -241,7 +235,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Dialog.tsx`
-- Read on 2026-12-02
-- Fingerprint `9b222ca8876d`
+- Read on 2026-12-04
+- Fingerprint `33d57e20664a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -47,9 +47,9 @@ similar:
   - xyflow/xyflow#dist/esm/index.js:Panel
   - leboncoin/spark-web#packages/components/src/input/InputIcon.tsx:InputIcon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6a5b96e6e7e7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a5837b84e942
 ---
 
 # EdgeText
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 2 of 6 | 33%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 45%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -160,9 +160,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -199,8 +197,8 @@ quadrantChart
     Panel: [0.17, 0.57]
     InputIcon: [0.14, 0.82]
     Dropdown.Popover: [0.14, 0.90]
-    DrawerViewport: [0.08, 0.61]
     CircularMeter.Value +1 tied: [0.08, 0.76]
+    DrawerViewport: [0.08, 0.60]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -211,14 +209,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.13 | 1 | [DragOverlay](../clauderic-dnd-kit/dnd-kit-core-dragoverlay.md) |
+| 0.12 | 1 | [DragOverlay](../clauderic-dnd-kit/dnd-kit-core-dragoverlay.md) |
 | 0.13 | 1 | [DndContext](../clauderic-dnd-kit/dnd-kit-core-dndcontext.md) |
 | 0.21 | 1 | [Tooltip](../storybookjs-storybook/storybook-tooltip.md) |
 | 0.25 | 1 | [Panel](xyflow-react-panel.md) |
 | 0.25 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
 | 0.26 | 1 | [Dropdown.Popover](../leboncoin-spark-web/spark-ui-components-dropdown-popover.md) |
-| 0.27 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
 | 0.27 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
+| 0.27 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
 | 0.27 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.28 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
 | 0.28 | 1 | [NumberFieldScrubArea](../mui-base-ui/base-ui-react-numberfieldscrubarea.md) |
@@ -239,8 +237,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Slider.Thumb](../leboncoin-spark-web/spark-ui-components-slider-thumb.md) |
 | 0.30 | 2 | [Meter.Label](../leboncoin-spark-web/spark-ui-components-meter-label.md), [Progress.Label](../leboncoin-spark-web/spark-ui-components-progress-label.md) |
 | 0.30 | 1 | [NavigationMenuContent](../mui-base-ui/base-ui-react-navigationmenucontent.md) |
-| 0.30 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
 | 0.30 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
+| 0.30 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
 | 0.30 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
 
 > [!NOTE]
@@ -250,7 +248,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `dist/esm/index.js`
-- Read on 2026-12-02
-- Fingerprint `6a5b96e6e7e7`
+- Read on 2026-12-04
+- Fingerprint `a5837b84e942`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

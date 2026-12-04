@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/framer/icons/button.svelte:Button
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/linear/icons/change-labels.svelte:ChangeLabels
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c091d2fe4dcb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 82b3956b3987
 ---
 
 # Finder
@@ -171,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/raycast/icons/finder.svelte`
-- Read on 2026-12-02
-- Fingerprint `c091d2fe4dcb`
+- Read on 2026-12-04
+- Fingerprint `82b3956b3987`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

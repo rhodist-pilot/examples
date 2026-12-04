@@ -44,9 +44,9 @@ similar:
   - sveltejs/kit#tests/src/tests/slider/slider-many-steps-test.svelte:SliderManyStepsTest
   - sveltejs/kit#tests/src/tests/pagination/pagination-test.svelte:PaginationTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 75bdd3805c62
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9e967498dce4
 ---
 
 # SelectValueChildrenMultiTest
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -104,12 +104,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 8 elements, nested 6 deep: 0 interactive, 1 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -130,12 +124,12 @@ main
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Select.Content | `bits-ui` | _not audited_ |
-| [Select.Group](../leboncoin-spark-web/spark-ui-components-select-group.md) | `bits-ui` | 76.7 |
-| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 79.2 |
+| [Select.Group](../leboncoin-spark-web/spark-ui-components-select-group.md) | `bits-ui` | 77.4 |
+| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 80.0 |
 | Select.Portal | `bits-ui` | _not audited_ |
 | Select.Root | `bits-ui` | _not audited_ |
-| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 75.9 |
-| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `bits-ui` | 73.5 |
+| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 76.7 |
+| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `bits-ui` | 74.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -157,7 +151,7 @@ quadrantChart
     SelectValueChildrenMultiTest +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     CalendarMultiTest: [0.82, 0.31]
     DateRangeFieldTest: [0.77, 0.15]
-    SliderManyStepsTest: [0.76, 0.39]
+    SliderManyStepsTest: [0.75, 0.39]
     PaginationTest: [0.65, 0.38]
     SliderTestMulti: [0.62, 0.22]
     SliderRangeTest: [0.45, 0.10]
@@ -212,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/select/select-value-children-multi-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `75bdd3805c62`
+- Read on 2026-12-04
+- Fingerprint `9e967498dce4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

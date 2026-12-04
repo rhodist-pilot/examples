@@ -45,9 +45,9 @@ similar:
   - ant-design/ant-design#components/pagination/Pagination.tsx:Pagination
   - ant-design/ant-design#components/watermark/index.tsx:Watermark
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3e585421ef01
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9fcd0006a6a2
 ---
 
 # BorderBeam
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 5%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -112,7 +112,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,14 +133,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     BorderBeam: [0.93, 0.50] radius: 8, color: #1a7f37
-    Circle: [0.82, 0.71]
-    Meta: [0.75, 0.58]
-    Carousel: [0.59, 0.79]
-    Pagination: [0.41, 0.34]
-    Watermark: [0.19, 0.57]
+    Circle: [0.82, 0.70]
+    Meta: [0.74, 0.57]
+    Carousel: [0.59, 0.78]
+    Pagination: [0.41, 0.35]
+    Watermark: [0.18, 0.56]
     Carousel.Slide: [0.17, 0.90]
-    Carousel.Slides: [0.14, 0.88]
-    StatusProvider: [0.08, 0.29]
+    Carousel.Slides: [0.15, 0.88]
+    StatusProvider: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -161,34 +160,34 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.29 | 1 | [StatusProvider](antd-statusprovider.md) |
 | 0.30 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
-| 0.31 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
+| 0.30 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
 | 0.31 | 1 | [Indicator · antd](antd-indicator.md) |
-| 0.31 | 1 | [Steps](antd-components-progress-steps-steps.md) |
 | 0.31 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
+| 0.31 | 1 | [Steps](antd-components-progress-steps-steps.md) |
 | 0.31 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.31 | 1 | [Overlay](antd-components-popover-purepanel-overlay.md) |
-| 0.31 | 1 | [Spin](antd-spin.md) |
-| 0.32 | 1 | [NIconWrapper](../tusen-ai-naive-ui/naive-ui-niconwrapper.md) |
+| 0.31 | 1 | [NIconWrapper](../tusen-ai-naive-ui/naive-ui-niconwrapper.md) |
+| 0.32 | 1 | [Spin](antd-spin.md) |
 | 0.32 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
+| 0.32 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.32 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
 | 0.32 | 1 | [Space.Addon](antd-space-addon.md) |
-| 0.32 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.32 | 1 | [Card.Grid](antd-card-grid.md) |
+| 0.32 | 1 | [Form.List](antd-form-list.md) |
 | 0.32 | 1 | [DemoCodeContainer](../huntabyte-bits-ui/docs-democodecontainer.md) |
 | 0.32 | 1 | [Card.Meta](antd-card-meta.md) |
-| 0.32 | 1 | [Form.List](antd-form-list.md) |
-| 0.32 | 1 | [Item](antd-item.md) |
-| 0.32 | 1 | [Transfer.Operation](antd-transfer-operation.md) |
-| 0.32 | 1 | [Button.Group](antd-button-group.md) |
-| 0.32 | 1 | [Autofill](../leboncoin-spark-android/spark-core-autofill.md) |
-| 0.32 | 1 | [Line](antd-line.md) |
 | 0.32 | 1 | [LabelledDivider](../leboncoin-spark-android/spark-labelleddivider.md) |
+| 0.32 | 1 | [Transfer.Operation](antd-transfer-operation.md) |
+| 0.32 | 1 | [Autofill](../leboncoin-spark-android/spark-core-autofill.md) |
+| 0.32 | 1 | [Item](antd-item.md) |
+| 0.32 | 1 | [Button.Group](antd-button-group.md) |
+| 0.32 | 1 | [Line](antd-line.md) |
 | 0.32 | 1 | [Illustration](../leboncoin-spark-android/spark-illustration.md) |
-| 0.33 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
 | 0.33 | 1 | [PurePanel](antd-components-message-purepanel-purepanel.md) |
+| 0.33 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
 | 0.33 | 1 | [InternalPanel](antd-internalpanel.md) |
-| 0.33 | 1 | [BottomAppBar](../leboncoin-spark-android/spark-bottomappbar.md) |
 | 0.33 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
+| 0.33 | 1 | [BottomAppBar](../leboncoin-spark-android/spark-bottomappbar.md) |
 | 0.33 | 1 | [Skeleton.Node](antd-skeleton-node.md) |
 
 > [!NOTE]
@@ -198,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/border-beam/BorderBeam.tsx`
-- Read on 2026-12-02
-- Fingerprint `3e585421ef01`
+- Read on 2026-12-04
+- Fingerprint `9fcd0006a6a2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

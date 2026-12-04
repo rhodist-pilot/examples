@@ -44,9 +44,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Button/Sources/Core/View/Deprecated/SwiftUI/Public/Button/ButtonView.swift:ButtonView
   - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handle.component.ts:NzResizeHandle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a281cc2fe9c8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b0ef8b6c65ee
 ---
 
 # NzTag
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 83% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -103,12 +103,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Typed inputs | API Design | 67% | Every input declares its type. | Add types to every public input. Untyped: nzChecked, nzBordered. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -142,7 +136,7 @@ quadrantChart
     NzTag: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSelectClear: [0.82, 0.43]
     NzSpaceCompact: [0.43, 0.87]
-    Input.Password: [0.41, 0.74]
+    Input.Password: [0.42, 0.74]
     ButtonView: [0.23, 0.41]
     NzResizeHandle: [0.13, 0.64]
     NzCollapse: [0.13, 0.90]
@@ -174,10 +168,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
 | 0.39 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
 | 0.39 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
-| 0.39 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.39 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
-| 0.39 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
+| 0.39 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.39 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
+| 0.39 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
 | 0.39 | 1 | [NzCountdown](ng-zorro-antd-nzcountdown.md) |
 | 0.40 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
 | 0.40 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
@@ -186,8 +180,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
 | 0.40 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
 | 0.40 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
-| 0.40 | 2 | [ColorAlphaInput](../ant-design-ant-design/antd-coloralphainput.md), [ColorHexInput](../ant-design-ant-design/antd-colorhexinput.md) |
 | 0.40 | 1 | [ProgressTracker](../leboncoin-spark-web/spark-ui-components-progresstracker.md) |
+| 0.40 | 2 | [ColorAlphaInput](../ant-design-ant-design/antd-coloralphainput.md), [ColorHexInput](../ant-design-ant-design/antd-colorhexinput.md) |
 | 0.40 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.40 | 1 | [NMenuOption](../tusen-ai-naive-ui/naive-ui-nmenuoption.md) |
 | 0.40 | 1 | [StatisticTimer](../ant-design-ant-design/antd-statistictimer.md) |
@@ -202,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tag/tag.component.ts`
-- Read on 2026-12-02
-- Fingerprint `a281cc2fe9c8`
+- Read on 2026-12-04
+- Fingerprint `b0ef8b6c65ee`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

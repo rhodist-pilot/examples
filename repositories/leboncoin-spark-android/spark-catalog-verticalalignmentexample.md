@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 67.93
+version: 5.1.0
+score: 66.06
 dimensions:
   accessibility: 1
   api-design: 0.5
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.5
   i18n: 0.6667
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Tab/Sources/Core/View/Deprecated/SwiftUI/TabApportionsSizeViewDeprecated.swift:TabApportionsSizeViewDeprecated
   - leboncoin/spark-ios#Modules/Components/Tab/Sources/Core/View/Deprecated/SwiftUI/TabEqualSizeViewDeprecated.swift:TabEqualSizeViewDeprecated
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0ccddfc65823
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ec4ab55c4204
 ---
 
 # VerticalAlignmentExample
 
-[← all components](../../README.md) · 67.9 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 66.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: 0ccddfc65823
 radar-beta
   title VerticalAlignmentExample
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["VerticalAlignmentExample"]{1.000, 1.000, 0.500, 0.500, 0.000, 0.333, 1.000, 1.000, 0.667, 0.375, 1.000}
+  curve c["VerticalAlignmentExample"]{1.000, 1.000, 0.500, 0.500, 0.000, 0.000, 1.000, 1.000, 0.667, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 6 | 50%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,7 +130,7 @@ Column
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [SwitchLabelled](spark-switchlabelled.md) | — | 89.5 |
+| [SwitchLabelled](spark-switchlabelled.md) | — | 90.5 |
 
 ## How it compares
 
@@ -141,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     VerticalAlignmentExample: [0.93, 0.50] radius: 8, color: #1a7f37
-    LayoutSpacingItemView: [0.82, 0.42]
-    DimItemView: [0.81, 0.42]
-    ProgressTrackerIndicatorView: [0.63, 0.24]
-    TabApportionsSizeViewDeprecated +1 tied: [0.49, 0.90]
-    MeterDemo: [0.47, 0.22]
-    DataAttrsValueContent +1 tied: [0.45, 0.42]
-    InputOTPSlot: [0.39, 0.66]
-    SliderDemo +1 tied: [0.08, 0.30]
+    LayoutSpacingItemView: [0.82, 0.58]
+    DimItemView: [0.81, 0.58]
+    ProgressTrackerIndicatorView: [0.69, 0.65]
+    TabApportionsSizeViewDeprecated +1 tied: [0.46, 0.90]
+    MeterDemo: [0.44, 0.29]
+    DataAttrsValueContent +1 tied: [0.43, 0.47]
+    InputOTPSlot: [0.35, 0.67]
+    BorderItemView: [0.08, 0.58]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -166,11 +165,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
 | 0.26 | 2 | [DataAttrsValueContent](../huntabyte-bits-ui/docs-dataattrsvaluecontent.md), [PropsTypeContent](../huntabyte-bits-ui/docs-propstypecontent.md) |
 | 0.26 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
-| 0.27 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
 | 0.27 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
+| 0.27 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
+| 0.27 | 1 | [BadgedBoxIntentPreview](spark-badgedboxintentpreview.md) |
 | 0.27 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
 | 0.27 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
-| 0.27 | 1 | [BadgedBoxIntentPreview](spark-badgedboxintentpreview.md) |
 | 0.27 | 1 | [ProgressDemo](../huntabyte-bits-ui/docs-progressdemo.md) |
 | 0.27 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
 | 0.27 | 1 | [SingleRowExample](spark-catalog-singlerowexample.md) |
@@ -180,19 +179,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.28 | 1 | [FilterExample](spark-catalog-filterexample.md) |
 | 0.28 | 1 | [EnergyRatingExample](spark-catalog-energyratingexample.md) |
-| 0.28 | 2 | [CustomColorsExample](spark-catalog-customcolorsexample.md), [ThreeSegmentTypesExample](spark-catalog-threesegmenttypesexample.md) |
 | 0.28 | 1 | [OnlineIndicator](spark-onlineindicator.md) |
+| 0.28 | 2 | [CustomColorsExample](spark-catalog-customcolorsexample.md), [ThreeSegmentTypesExample](spark-catalog-threesegmenttypesexample.md) |
 | 0.28 | 1 | [SizesExample](spark-catalog-sizesexample.md) |
 | 0.28 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.29 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
 | 0.29 | 1 | [RatingSimpleSample](spark-catalog-ratingsimplesample.md) |
-| 0.29 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
 | 0.29 | 1 | [ContentTypesExample](spark-catalog-contenttypesexample.md) |
+| 0.29 | 2 | [CardContent · spark-catalog](spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
+| 0.29 | 1 | [RadioButtonContentSideExample](spark-catalog-radiobuttoncontentsideexample.md) |
 | 0.29 | 1 | [SegmentedGaugeSegmentUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentuiview.md) |
 | 0.29 | 1 | [CalendarDemoPresets](../huntabyte-bits-ui/docs-calendardemopresets.md) |
-| 0.29 | 1 | [RadioButtonContentSideExample](spark-catalog-radiobuttoncontentsideexample.md) |
-| 0.29 | 2 | [CardContent · spark-catalog](spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
 | 0.29 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
+| 0.29 | 1 | [ProgressBarContentViewDeprecated](../leboncoin-spark-ios/sparkcomponentprogressbar-progressbarcontentviewdeprecated.md) |
 
 > [!NOTE]
 >
@@ -201,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/toggles/SwitchExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `0ccddfc65823`
+- Read on 2026-12-04
+- Fingerprint `ec4ab55c4204`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

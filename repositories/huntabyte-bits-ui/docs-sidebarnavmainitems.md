@@ -47,9 +47,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/rating-group-demo-rtl.svelte:RatingGroupDemoRtl
   - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo.svelte:MeterDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 05ce39a4471d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 03aecaa7dfc1
 ---
 
 # SidebarNavMainItems
@@ -153,9 +153,9 @@ quadrantChart
     CalendarDemoPresets: [0.23, 0.10]
     RatingGroupDemoNoHover +1 tied: [0.12, 0.10]
     MeterDemo: [0.11, 0.27]
-    TooltipDemoDelayDuration: [0.10, 0.13]
+    TooltipDemoDelayDuration: [0.11, 0.13]
     ThemeSwitcher: [0.09, 0.50]
-    InputOTPSlot: [0.09, 0.87]
+    InputOTPSlot: [0.09, 0.83]
     SliderDemo +1 tied: [0.08, 0.38]
 ```
 
@@ -187,11 +187,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
 | 0.27 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
 | 0.27 | 1 | [ApiSection](docs-apisection.md) |
-| 0.27 | 1 | [DocsPager](docs-docspager.md) |
 | 0.27 | 1 | [TooltipDemoSkipDelay](docs-tooltipdemoskipdelay.md) |
+| 0.27 | 1 | [DocsPager](docs-docspager.md) |
 | 0.27 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
-| 0.27 | 1 | [DataAttrsTable](docs-dataattrstable.md) |
 | 0.27 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
+| 0.27 | 1 | [DataAttrsTable](docs-dataattrstable.md) |
 | 0.27 | 1 | [FilterExample](../leboncoin-spark-android/spark-catalog-filterexample.md) |
 | 0.27 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.27 | 1 | [MultiRowExample](../leboncoin-spark-android/spark-catalog-multirowexample.md) |
@@ -206,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/navigation/sidebar-nav-main-items.svelte`
-- Read on 2026-12-02
-- Fingerprint `05ce39a4471d`
+- Read on 2026-12-04
+- Fingerprint `03aecaa7dfc1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

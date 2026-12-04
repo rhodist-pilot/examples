@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/menu/menu.tsx:MenuItem
   - radix-ui/primitives#packages/react/one-time-password-field/src/one-time-password-field.tsx:OneTimePasswordFieldInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0fda9f27ef94
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 06ffb594523b
 ---
 
 # Upload.Dragger
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -99,7 +99,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,12 +132,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Upload.Dragger: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTreeVirtualScrollView: [0.82, 0.18]
-    Typography.Paragraph: [0.23, 0.65]
-    Fieldset: [0.22, 0.51]
-    MenuItem: [0.16, 0.44]
+    Typography.Paragraph: [0.22, 0.65]
+    Fieldset: [0.21, 0.51]
+    MenuItem: [0.15, 0.44]
     OneTimePasswordFieldInput: [0.14, 0.10]
-    Typography.Link: [0.13, 0.43]
-    AvatarGroup: [0.12, 0.26]
+    Typography.Link: [0.12, 0.43]
+    AvatarGroup: [0.11, 0.26]
     CollapsibleContent: [0.08, 0.25]
 ```
 
@@ -158,7 +157,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [Typography.Link](antd-typography-link.md) |
 | 0.15 | 1 | [AvatarGroup](../tusen-ai-naive-ui/naive-ui-generic-avatargroup-avatargroup.md) |
 | 0.15 | 1 | [CollapsibleContent](../radix-ui-primitives/radix-ui-react-collapsible-collapsiblecontent.md) |
-| 0.16 | 2 | [HoverCardContent](../radix-ui-primitives/radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](../radix-ui-primitives/radix-ui-react-menu-menuradiogroup.md) |
+| 0.15 | 2 | [HoverCardContent](../radix-ui-primitives/radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](../radix-ui-primitives/radix-ui-react-menu-menuradiogroup.md) |
 | 0.16 | 1 | [ToolbarToggleItem](../radix-ui-primitives/radix-ui-react-toolbar-toolbartoggleitem.md) |
 | 0.16 | 29 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 23 more |
 
@@ -169,7 +168,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/upload/Dragger.tsx`
-- Read on 2026-12-02
-- Fingerprint `0fda9f27ef94`
+- Read on 2026-12-04
+- Fingerprint `06ffb594523b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

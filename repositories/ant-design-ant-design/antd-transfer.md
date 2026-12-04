@@ -45,9 +45,9 @@ similar:
   - ant-design/ant-design#components/collapse/Collapse.tsx:Collapse
   - ant-design/ant-design#components/card/Card.tsx:Card
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ca133d382961
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4b76da60e793
 ---
 
 # Transfer
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 91% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 66%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 20%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -119,7 +119,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -171,7 +170,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [TreeSelect](antd-treeselect.md) |
 | 0.41 | 1 | [Anchor](antd-anchor.md) |
 | 0.41 | 1 | [Collapse](antd-collapse.md) |
-| 0.43 | 1 | [Card](antd-card.md) |
+| 0.44 | 1 | [Card](antd-card.md) |
 | 0.45 | 1 | [Transfer.List](antd-transfer-list.md) |
 | 0.46 | 1 | [Space](antd-space.md) |
 | 0.46 | 1 | [Dropdown](antd-dropdown.md) |
@@ -201,8 +200,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.51 | 1 | [Skeleton](antd-skeleton.md) |
 | 0.51 | 1 | [Layout.Sider](antd-layout-sider.md) |
 | 0.51 | 1 | [InternalBreadcrumbItem](antd-internalbreadcrumbitem.md) |
-| 0.52 | 1 | [RefAutoComplete](antd-refautocomplete.md) |
 | 0.52 | 1 | [NzUpload](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzupload.md) |
+| 0.52 | 1 | [RefAutoComplete](antd-refautocomplete.md) |
 | 0.52 | 1 | [Result](antd-result.md) |
 | 0.52 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
 | 0.52 | 1 | [Tree](antd-tree.md) |
@@ -211,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/transfer/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `ca133d382961`
+- Read on 2026-12-04
+- Fingerprint `4b76da60e793`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

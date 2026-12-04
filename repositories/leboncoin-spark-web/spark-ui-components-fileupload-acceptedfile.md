@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 80.01
+score: 80.66
 dimensions:
   accessibility: 1
   api-design: 0.8333
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.7292
   i18n: 0.75
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.78
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - composed-content
@@ -30,7 +30,6 @@ failing:
   - input-defaults
   - input-documentation
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -41,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/pagination/PaginationNextTrigger.tsx:Pagination.NextTrigger
   - leboncoin/spark-web#packages/components/src/pagination/PaginationPrevTrigger.tsx:Pagination.PrevTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 32c925087792
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1127aaaa46f5
 ---
 
 # FileUpload.AcceptedFile
 
-[← all components](../../README.md) · 80.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 32c925087792
 radar-beta
   title FileUpload.AcceptedFile
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["FileUpload.AcceptedFile"]{1.000, 1.000, 0.833, 0.729, 0.780, 0.167, 1.000, 0.792, 0.750, 0.000, 0.750, 1.000, 1.000}
+  curve c["FileUpload.AcceptedFile"]{1.000, 1.000, 0.833, 0.729, 0.780, 0.167, 1.000, 0.882, 0.750, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 75% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -90,7 +89,6 @@ radar-beta
 | Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 4 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
@@ -103,6 +101,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 68552 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Compressed bundle size | Performance | 59% | Gzipped bundle is 9301 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
 ## What the linter found
@@ -112,12 +111,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `packages/components/src/file-upload/FileUploadAcceptedFile.tsx:46` | `react/set-state-in-effect` | error | Calling setState synchronously within an effect can trigger cascading renders |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -139,9 +132,9 @@ li
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 77.6 |
 | ItemDeleteTrigger | `./FileUploadItemDeleteTrigger` | _not audited_ |
-| [Progress](spark-ui-components-progress.md) | `../progress` | 78.5 |
+| [Progress](spark-ui-components-progress.md) | `../progress` | 79.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -154,12 +147,12 @@ quadrantChart
     y-axis Low quality --> High quality
     FileUpload.AcceptedFile: [0.93, 0.50] radius: 8, color: #1a7f37
     FileUpload.RejectedFile: [0.82, 0.51]
-    Pagination.FirstPageTrigger +3 tied: [0.45, 0.29]
+    Pagination.FirstPageTrigger +3 tied: [0.45, 0.28]
     FormField.CharactersCount: [0.17, 0.50]
     Breadcrumb.Item: [0.17, 0.10]
-    Menu.LinkItem: [0.15, 0.71]
-    Select.Trigger: [0.14, 0.19]
-    SegmentedGauge.Label: [0.14, 0.44]
+    Menu.LinkItem: [0.15, 0.72]
+    Select.Trigger: [0.15, 0.19]
+    SegmentedGauge.Label: [0.14, 0.45]
     Pagination.Ellipsis: [0.08, 0.14]
 ```
 
@@ -193,15 +186,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [LogLoader](../tusen-ai-naive-ui/naive-ui-logloader.md) |
 | 0.35 | 1 | [FileUpload.Trigger](spark-ui-components-fileupload-trigger.md) |
 | 0.35 | 1 | [Pagination.Item](spark-ui-components-pagination-item.md) |
-| 0.36 | 1 | [Accordion.ItemTrigger](spark-ui-components-accordion-itemtrigger.md) |
+| 0.35 | 1 | [Accordion.ItemTrigger](spark-ui-components-accordion-itemtrigger.md) |
 | 0.36 | 1 | [ListItem](../tusen-ai-naive-ui/naive-ui-listitem.md) |
 | 0.36 | 1 | [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) |
 | 0.36 | 2 | [Chip.Content](spark-ui-components-chip-content.md), [ChipIcon](spark-ui-components-chipicon.md) |
 | 0.36 | 1 | [AccordionDemoCustomItem](../huntabyte-bits-ui/docs-accordiondemocustomitem.md) |
 | 0.36 | 2 | [InputGroup.LeadingAddon](spark-ui-components-inputgroup-leadingaddon.md), [InputGroup.TrailingAddon](spark-ui-components-inputgroup-trailingaddon.md) |
 | 0.36 | 1 | [CssVarsDetailsMobile](../huntabyte-bits-ui/docs-cssvarsdetailsmobile.md) |
-| 0.36 | 1 | [DataAttrsValueContentMobile](../huntabyte-bits-ui/docs-dataattrsvaluecontentmobile.md) |
 | 0.36 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
+| 0.36 | 1 | [DataAttrsValueContentMobile](../huntabyte-bits-ui/docs-dataattrsvaluecontentmobile.md) |
 | 0.36 | 1 | [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) |
 
 > [!NOTE]
@@ -211,7 +204,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/file-upload/FileUploadAcceptedFile.tsx`
-- Read on 2026-12-02
-- Fingerprint `32c925087792`
+- Read on 2026-12-04
+- Fingerprint `1127aaaa46f5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

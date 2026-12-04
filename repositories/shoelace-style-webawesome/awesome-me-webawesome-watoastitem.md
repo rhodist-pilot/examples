@@ -45,9 +45,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/tooltip/tooltip.ts:WaTooltip
   - shoelace-style/webawesome#packages/webawesome/src/components/copy-button/copy-button.ts:WaCopyButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "89164170e385"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 69c05833fa2a
 ---
 
 # WaToastItem
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -114,12 +114,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 151698 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 31027 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -159,7 +153,7 @@ quadrantChart
     WaDrawer: [0.57, 0.54]
     WaTooltip: [0.55, 0.24]
     WaCopyButton: [0.53, 0.26]
-    WaDetails: [0.13, 0.90]
+    WaDetails: [0.14, 0.90]
     WaAccordionItem: [0.12, 0.22]
     WaTag: [0.08, 0.51]
 ```
@@ -194,18 +188,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [WaDivider](awesome-me-webawesome-wadivider.md) |
 | 0.46 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
 | 0.46 | 1 | [WaTimeline](awesome-me-webawesome-watimeline.md) |
-| 0.46 | 1 | [WaTree](awesome-me-webawesome-watree.md) |
 | 0.46 | 1 | [WaResizeObserver](awesome-me-webawesome-waresizeobserver.md) |
-| 0.46 | 1 | [WaButtonGroup](awesome-me-webawesome-wabuttongroup.md) |
+| 0.46 | 1 | [WaTree](awesome-me-webawesome-watree.md) |
 | 0.46 | 1 | [WaCheckboxGroup](awesome-me-webawesome-wacheckboxgroup.md) |
+| 0.46 | 1 | [WaButtonGroup](awesome-me-webawesome-wabuttongroup.md) |
 | 0.46 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
 | 0.46 | 1 | [WaScroller](awesome-me-webawesome-wascroller.md) |
 | 0.46 | 1 | [WaMarkdown](awesome-me-webawesome-wamarkdown.md) |
 | 0.46 | 1 | [WaTabPanel](awesome-me-webawesome-watabpanel.md) |
 | 0.46 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
 | 0.46 | 1 | [Skeleton.Avatar](../ant-design-ant-design/antd-skeleton-avatar.md) |
-| 0.47 | 1 | [WaStep](awesome-me-webawesome-wastep.md) |
 | 0.47 | 1 | [NzSider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsider.md) |
+| 0.47 | 1 | [WaStep](awesome-me-webawesome-wastep.md) |
 | 0.47 | 1 | [ScrollingList.Controls](../leboncoin-spark-web/spark-ui-components-scrollinglist-controls.md) |
 | 0.47 | 1 | [NzCollapsePanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapsepanel.md) |
 | 0.47 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
@@ -216,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/toast-item/toast-item.ts`
-- Read on 2026-12-02
-- Fingerprint `89164170e385`
+- Read on 2026-12-04
+- Fingerprint `69c05833fa2a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

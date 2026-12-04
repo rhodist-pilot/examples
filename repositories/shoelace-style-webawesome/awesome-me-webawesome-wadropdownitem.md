@@ -48,9 +48,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/checkbox-group/checkbox-group.ts:WaCheckboxGroup
   - shoelace-style/webawesome#packages/webawesome/src/components/switch/switch.ts:WaSwitch
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 465296beb035
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 101f733cca58
 ---
 
 # WaDropdownItem
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -120,12 +120,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 141404 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 15% | Gzipped bundle is 27678 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -209,16 +203,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.55 | 1 | [WaTextarea](awesome-me-webawesome-watextarea.md) |
 | 0.55 | 1 | [NzCodeBox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcodebox.md) |
 | 0.55 | 1 | [WaTooltip](awesome-me-webawesome-watooltip.md) |
+| 0.55 | 2 | [Button · @fixture/calibration-lit](../acme-design-system/fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](../acme-design-system/fixture-calibration-webcomponents-button.md) |
 | 0.56 | 1 | [WaTree](awesome-me-webawesome-watree.md) |
-| 0.56 | 2 | [Button · @fixture/calibration-lit](../acme-design-system/fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](../acme-design-system/fixture-calibration-webcomponents-button.md) |
 | 0.56 | 1 | [NzSegmentedItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsegmenteditem.md) |
 | 0.56 | 1 | [WaInput](awesome-me-webawesome-wainput.md) |
 | 0.56 | 1 | [WaPopover](awesome-me-webawesome-wapopover.md) |
 | 0.56 | 1 | [WaIcon](awesome-me-webawesome-waicon.md) |
 | 0.56 | 1 | [WaBadge](awesome-me-webawesome-wabadge.md) |
 | 0.56 | 1 | [WaDrawer](awesome-me-webawesome-wadrawer.md) |
-| 0.56 | 1 | [NzAutocompleteOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzautocompleteoption.md) |
 | 0.56 | 1 | [Button · @fixture/calibration-vue](../acme-design-system/fixture-calibration-vue-button.md) |
+| 0.56 | 1 | [NzAutocompleteOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzautocompleteoption.md) |
 | 0.56 | 1 | [WaNumberInput](awesome-me-webawesome-wanumberinput.md) |
 | 0.57 | 1 | [WaKnownDate](awesome-me-webawesome-waknowndate.md) |
 | 0.57 | 1 | [FooterItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-footeritem.md) |
@@ -231,7 +225,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/dropdown-item/dropdown-item.ts`
-- Read on 2026-12-02
-- Fingerprint `465296beb035`
+- Read on 2026-12-04
+- Fingerprint `101f733cca58`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

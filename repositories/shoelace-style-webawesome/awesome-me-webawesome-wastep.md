@@ -43,9 +43,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/popup/popup.ts:WaPopup
   - shoelace-style/webawesome#packages/webawesome/src/components/tab/tab.ts:WaTab
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 620213ed90b4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d38295f26fcb
 ---
 
 # WaStep
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 153477 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 31474 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -150,8 +144,8 @@ quadrantChart
     WaPopup: [0.26, 0.10]
     WaTab: [0.17, 0.44]
     NzRibbon: [0.16, 0.38]
-    WaTimelineItem: [0.08, 0.38]
     WaZoomableFrame: [0.08, 0.35]
+    WaTimelineItem: [0.08, 0.38]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,9 +161,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [WaCheckboxGroup](awesome-me-webawesome-wacheckboxgroup.md) |
 | 0.40 | 1 | [WaPopup](awesome-me-webawesome-wapopup.md) |
 | 0.40 | 1 | [WaTab](awesome-me-webawesome-watab.md) |
-| 0.41 | 1 | [NzRibbon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzribbon.md) |
-| 0.41 | 1 | [WaTimelineItem](awesome-me-webawesome-watimelineitem.md) |
+| 0.40 | 1 | [NzRibbon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzribbon.md) |
 | 0.41 | 1 | [WaZoomableFrame](awesome-me-webawesome-wazoomableframe.md) |
+| 0.41 | 1 | [WaTimelineItem](awesome-me-webawesome-watimelineitem.md) |
 | 0.42 | 1 | [NzFormLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformlabel.md) |
 | 0.42 | 1 | [NzSpin](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzspin.md) |
 | 0.42 | 1 | [WaCopyButton](awesome-me-webawesome-wacopybutton.md) |
@@ -183,12 +177,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [WaRelativeTime](awesome-me-webawesome-warelativetime.md) |
 | 0.43 | 1 | [WaTabPanel](awesome-me-webawesome-watabpanel.md) |
 | 0.43 | 1 | [NzTreeNodeBuiltinCheckbox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodebuiltincheckbox.md) |
+| 0.43 | 1 | [NzSider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsider.md) |
 | 0.43 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
 | 0.43 | 1 | [Close](../tusen-ai-naive-ui/naive-ui-close.md) |
 | 0.43 | 1 | [Tab](../tusen-ai-naive-ui/naive-ui-tab.md) |
-| 0.43 | 1 | [NzSider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsider.md) |
 | 0.43 | 1 | [NzStep](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstep.md) |
-| 0.44 | 1 | [RatingDisplayView](../leboncoin-spark-ios/sparkcomponentrating-ratingdisplayview.md) |
+| 0.43 | 1 | [RatingDisplayView](../leboncoin-spark-ios/sparkcomponentrating-ratingdisplayview.md) |
 | 0.44 | 1 | [WaQrCode](awesome-me-webawesome-waqrcode.md) |
 | 0.44 | 1 | [NzAlert](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalert.md) |
 | 0.44 | 1 | [WaTag](awesome-me-webawesome-watag.md) |
@@ -196,10 +190,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [WaCard](awesome-me-webawesome-wacard.md) |
 | 0.44 | 1 | [FileUpload.Dropzone](../leboncoin-spark-web/spark-ui-components-fileupload-dropzone.md) |
 | 0.44 | 1 | [AjaxUploader](../react-component-upload/rc-component-upload-ajaxuploader.md) |
-| 0.45 | 1 | [NzMenuItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmenuitem.md) |
+| 0.44 | 2 | [Button · @fixture/calibration-lit](../acme-design-system/fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](../acme-design-system/fixture-calibration-webcomponents-button.md) |
+| 0.44 | 1 | [NzMenuItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmenuitem.md) |
 | 0.45 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
 | 0.45 | 1 | [NzTreeNodeCheckbox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodecheckbox.md) |
-| 0.45 | 2 | [Button · @fixture/calibration-lit](../acme-design-system/fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](../acme-design-system/fixture-calibration-webcomponents-button.md) |
 | 0.45 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
 
 > [!NOTE]
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/step/step.ts`
-- Read on 2026-12-02
-- Fingerprint `620213ed90b4`
+- Read on 2026-12-04
+- Fingerprint `d38295f26fcb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/avatar/AvatarGroup.tsx:Avatar.Group
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/fileupload/FileUploadButton.kt:FileUploadButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f6fea56e72a4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bed49a5e3e1f
 ---
 
 # Progress
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 84% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 66%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 31%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -127,7 +127,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,14 +148,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Progress: [0.93, 0.50] radius: 8, color: #1a7f37
-    Spin: [0.82, 0.68]
-    Watermark: [0.59, 0.27]
-    Carousel: [0.28, 0.59]
-    Avatar.Group: [0.18, 0.41]
-    FileUploadButton: [0.14, 0.64]
+    Spin: [0.82, 0.67]
+    Watermark: [0.60, 0.28]
+    Carousel: [0.28, 0.58]
+    Avatar.Group: [0.19, 0.42]
+    FileUploadButton: [0.14, 0.55]
     Illustration: [0.12, 0.90]
     BackTop: [0.08, 0.40]
-    InputNumber: [0.08, 0.46]
+    InputNumber: [0.08, 0.47]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -189,18 +188,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [Circular](../leboncoin-spark-android/spark-circular.md) |
 | 0.41 | 1 | [WaProgressBar](../shoelace-style-webawesome/awesome-me-webawesome-waprogressbar.md) |
 | 0.41 | 1 | [Element](antd-element.md) |
-| 0.41 | 1 | [PurePanel](antd-components-notification-purepanel-purepanel.md) |
 | 0.41 | 1 | [WaQrCode](../shoelace-style-webawesome/awesome-me-webawesome-waqrcode.md) |
+| 0.41 | 1 | [PurePanel](antd-components-notification-purepanel-purepanel.md) |
 | 0.41 | 1 | [Tag](antd-tag.md) |
 | 0.41 | 1 | [Badge · spark](../leboncoin-spark-android/spark-badge.md) |
 | 0.41 | 1 | [Horizontal](../leboncoin-spark-android/spark-horizontal.md) |
 | 0.41 | 1 | [Badge · antd](antd-badge.md) |
-| 0.41 | 1 | [Button](../leboncoin-spark-android/spark-com-adevinta-spark-components-fileupload-fileupload-49784061-button.md) |
+| 0.42 | 1 | [Button](../leboncoin-spark-android/spark-com-adevinta-spark-components-fileupload-fileupload-49784061-button.md) |
 | 0.42 | 1 | [TabGroup](../leboncoin-spark-android/spark-tabgroup.md) |
 | 0.42 | 1 | [Surface](../leboncoin-spark-android/spark-core-surface.md) |
 | 0.42 | 1 | [Indicator](antd-indicator.md) |
-| 0.42 | 1 | [PermanentDrawerSheet](../leboncoin-spark-android/spark-permanentdrawersheet.md) |
 | 0.42 | 1 | [ConfiguredCard](../leboncoin-spark-android/spark-catalog-configuredcard.md) |
+| 0.42 | 1 | [PermanentDrawerSheet](../leboncoin-spark-android/spark-permanentdrawersheet.md) |
 | 0.42 | 1 | [BorderBeam](antd-borderbeam.md) |
 
 > [!NOTE]
@@ -210,7 +209,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/progress/progress.tsx`
-- Read on 2026-12-02
-- Fingerprint `f6fea56e72a4`
+- Read on 2026-12-04
+- Fingerprint `bed49a5e3e1f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

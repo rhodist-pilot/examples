@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/toc/toc.svelte:Toc
   - huntabyte/bits-ui#docs/src/lib/components/demos/toolbar-demo.svelte:ToolbarDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 50af7a1b0781
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9e20f5301d86
 ---
 
 # ProgressDemoCustom
@@ -144,7 +144,7 @@ quadrantChart
     y-axis Low quality --> High quality
     ProgressDemoCustom +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogTooltipTest: [0.82, 0.90]
-    DataAttrsValueContentMobile: [0.77, 0.60]
+    DataAttrsValueContentMobile: [0.78, 0.60]
     Toc: [0.74, 0.63]
     ToolbarDemo: [0.63, 0.53]
     CssVarsDetailsMobile: [0.58, 0.73]
@@ -166,7 +166,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
 | 0.13 | 1 | [Toc](docs-toc.md) |
 | 0.13 | 1 | [ToolbarDemo](docs-toolbardemo.md) |
-| 0.14 | 1 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) |
+| 0.13 | 1 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) |
 | 0.14 | 1 | [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) |
 | 0.16 | 1 | [DialogDemoNested](docs-dialogdemonested.md) |
 | 0.16 | 1 | [TooltipDemoDelayDuration](docs-tooltipdemodelayduration.md) |
@@ -185,10 +185,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
 | 0.18 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
 | 0.18 | 1 | [LightSwitch](docs-lightswitch.md) |
-| 0.19 | 1 | [ScrollAreaDemo](docs-scrollareademo.md) |
+| 0.18 | 1 | [ScrollAreaDemo](docs-scrollareademo.md) |
 | 0.19 | 2 | [SwitchOff](docs-switchoff.md), [SwitchOn](docs-switchon.md) |
-| 0.19 | 1 | [TooltipDemoCustom](docs-tooltipdemocustom.md) |
 | 0.19 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
+| 0.19 | 1 | [TooltipDemoCustom](docs-tooltipdemocustom.md) |
 | 0.19 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.20 | 1 | [PopoverDemoHover](docs-popoverdemohover.md) |
 | 0.20 | 1 | [TooltipDemoSkipDelay](docs-tooltipdemoskipdelay.md) |
@@ -202,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/progress-demo-custom.svelte`
-- Read on 2026-12-02
-- Fingerprint `50af7a1b0781`
+- Read on 2026-12-04
+- Fingerprint `9e20f5301d86`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

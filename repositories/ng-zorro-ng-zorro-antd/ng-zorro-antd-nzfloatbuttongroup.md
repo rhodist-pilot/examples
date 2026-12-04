@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/menu/submenu.component.ts:NzSubMenu
   - NG-ZORRO/ng-zorro-antd#components/steps/steps.component.ts:NzSteps
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0b913f5b5174
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1ac34de0e180
 ---
 
 # NzFloatButtonGroup
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 124749 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 53% | Gzipped bundle is 19896 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 5 elements, nested 2 deep: 0 interactive, 4 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -146,13 +140,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzFloatButtonGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSider: [0.82, 0.11]
-    NzSubmenuNoneInlineChild: [0.63, 0.64]
-    NzCascaderOption: [0.46, 0.41]
-    NzSubMenu: [0.38, 0.50]
-    NzSteps: [0.24, 0.63]
+    NzSubmenuNoneInlineChild: [0.62, 0.64]
+    NzCascaderOption: [0.45, 0.41]
+    NzSubMenu: [0.37, 0.50]
+    NzSteps: [0.23, 0.63]
     NzSelectItem: [0.12, 0.16]
-    NzFloatButtonTop: [0.10, 0.10]
-    NzSubMenuTitle: [0.08, 0.38]
+    NzRibbon: [0.08, 0.59]
+    NzFloatButtonTop: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,36 +163,36 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
 | 0.35 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.36 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
+| 0.36 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
 | 0.36 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.36 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
-| 0.36 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
 | 0.37 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.37 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.37 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.37 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.37 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
-| 0.38 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
+| 0.37 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
 | 0.38 | 1 | [Picker](ng-zorro-antd-picker.md) |
-| 0.39 | 1 | [NzCountdown](ng-zorro-antd-nzcountdown.md) |
-| 0.39 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
+| 0.38 | 1 | [NzCountdown](ng-zorro-antd-nzcountdown.md) |
+| 0.38 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.39 | 1 | [StatisticTimer](../ant-design-ant-design/antd-statistictimer.md) |
 | 0.39 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
-| 0.39 | 1 | [Carousel](../ant-design-ant-design/antd-carousel.md) |
-| 0.39 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.39 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
+| 0.39 | 1 | [Carousel](../ant-design-ant-design/antd-carousel.md) |
 | 0.39 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
+| 0.39 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.39 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.39 | 1 | [WaFormatDate](../shoelace-style-webawesome/awesome-me-webawesome-waformatdate.md) |
 | 0.39 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
-| 0.40 | 1 | [OverrideProvider](../ant-design-ant-design/antd-overrideprovider.md) |
-| 0.40 | 1 | [NzSplitterPanel](ng-zorro-antd-nzsplitterpanel.md) |
-| 0.40 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
+| 0.39 | 1 | [OverrideProvider](../ant-design-ant-design/antd-overrideprovider.md) |
+| 0.39 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
+| 0.39 | 1 | [NzSplitterPanel](ng-zorro-antd-nzsplitterpanel.md) |
 | 0.40 | 1 | [NoCompactStyle](../ant-design-ant-design/antd-nocompactstyle.md) |
 | 0.40 | 1 | [BackTop](../ant-design-ant-design/antd-components-float-button-backtop-backtop.md) |
-| 0.40 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.40 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
-| 0.40 | 1 | [NzImageView](ng-zorro-antd-nzimageview.md) |
+| 0.40 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.40 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
+| 0.40 | 1 | [NzImageView](ng-zorro-antd-nzimageview.md) |
 | 0.40 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
 | 0.40 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
 
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/float-button/float-button-group.component.ts`
-- Read on 2026-12-02
-- Fingerprint `0b913f5b5174`
+- Read on 2026-12-04
+- Fingerprint `1ac34de0e180`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

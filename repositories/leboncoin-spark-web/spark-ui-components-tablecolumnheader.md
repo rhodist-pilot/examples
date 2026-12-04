@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 58.07
+score: 58.7
 dimensions:
   accessibility: 0.8929
   api-design: 0.4
   code-quality: 0.7917
   composition: 0.375
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.1429
   i18n: 0.5
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 18
+findings: 17
 failing:
   - component-description
   - composed-content
@@ -31,7 +31,6 @@ failing:
   - import-hygiene
   - input-documentation
   - labels-from-page
-  - peer-dependency-correctness
   - required-input-defaults
   - simple-functions
   - small-dependency-tree
@@ -48,14 +47,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/css-vars/css-vars-details-mobile.svelte:CssVarsDetailsMobile
   - tailwindlabs/headlessui#playgrounds/vue/src/components/dialog/slide-over.vue:SlideOver
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 912005462e3c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8e22fd2a654e
 ---
 
 # TableColumnHeader
 
-[← all components](../../README.md) · 58.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 58.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -65,7 +64,7 @@ fingerprint: 912005462e3c
 radar-beta
   title TableColumnHeader
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["TableColumnHeader"]{0.893, 1.000, 0.400, 0.143, 0.000, 0.167, 0.792, 0.792, 0.500, 0.733, 0.375, 1.000, 1.000}
+  curve c["TableColumnHeader"]{0.893, 1.000, 0.400, 0.143, 0.000, 0.167, 0.792, 0.882, 0.500, 0.733, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -80,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 73% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -97,14 +96,13 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: column, state, resizeState, stickyHeader, resizeCallbacks, isLastColumnInRow. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: column, state, resizeState, stickyHeader, resizeCallbacks, isLastColumnInRow. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Missing required inputs | Resilience & Error Handling | 20% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'column', 'state', 'stickyHeader', 'resizeCallbacks', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
@@ -118,6 +116,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 220616 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 7% | Gzipped bundle is 29283 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What the linter found
 
@@ -127,12 +126,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | :--- | :--- |
 | `packages/components/src/table/internal/TableColumnHeader.tsx:52` | `jsx-a11y/no-redundant-roles` | error | The `th` element has an implicit role of `columnheader`. Defining this explicitly is redundant and should be avoided. |
 | `packages/components/src/table/internal/TableColumnHeader.tsx:84` | `jsx-a11y/no-redundant-roles` | error | The `th` element has an implicit role of `columnheader`. Defining this explicitly is redundant and should be avoided. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -152,8 +145,8 @@ th                     text from computed  ·  onKeyDown  ·  role="columnheader
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Icon](spark-ui-components-icon.md) | `../../icon` | 76.9 |
-| [TableColumnResizer](spark-ui-components-tablecolumnresizer.md) | `./TableColumnResizer` | 56.3 |
+| [Icon](spark-ui-components-icon.md) | `../../icon` | 77.6 |
+| [TableColumnResizer](spark-ui-components-tablecolumnresizer.md) | `./TableColumnResizer` | 56.9 |
 
 ## What is built on it
 
@@ -161,7 +154,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TableHeaderRowRenderer](spark-ui-components-tableheaderrowrenderer.md) | 52.5 |
+| [TableHeaderRowRenderer](spark-ui-components-tableheaderrowrenderer.md) | 53.2 |
 
 ## How it compares
 
@@ -171,14 +164,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TableColumnHeader: [0.93, 0.50] radius: 8, color: #1a7f37
-    DocPageHeader: [0.82, 0.70]
-    ConditionalPortal: [0.32, 0.52]
-    Home · playground-react: [0.30, 0.10]
-    CssVarsDetailsMobile: [0.24, 0.87]
-    SlideOver: [0.21, 0.61]
-    TooltipDemoControlledTriggerId: [0.20, 0.74]
+    DocPageHeader: [0.82, 0.65]
+    ConditionalPortal: [0.32, 0.48]
+    Home · playground-react: [0.31, 0.10]
+    CssVarsDetailsMobile: [0.24, 0.80]
+    SlideOver: [0.21, 0.56]
+    TooltipDemoControlledTriggerId: [0.21, 0.69]
     Home · playground-react +1 tied: [0.19, 0.18]
-    MeterDemoCustom +1 tied: [0.08, 0.40]
+    MeterDemoCustom +1 tied: [0.08, 0.37]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -194,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.32 | 1 | [CssVarsDetailsMobile](../huntabyte-bits-ui/docs-cssvarsdetailsmobile.md) |
 | 0.32 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
-| 0.33 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
+| 0.32 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
 | 0.33 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
 | 0.34 | 2 | [MeterDemoCustom](../huntabyte-bits-ui/docs-meterdemocustom.md), [ProgressDemoCustom](../huntabyte-bits-ui/docs-progressdemocustom.md) |
 | 0.34 | 1 | [TooltipScrollContainerTest](../sveltejs-kit/tests-tooltipscrollcontainertest.md) |
@@ -209,8 +202,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [A11yProgress](spark-a11yprogress.md) |
 | 0.36 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
 | 0.36 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) |
-| 0.36 | 1 | [PopoverDemo](../huntabyte-bits-ui/docs-popoverdemo.md) |
 | 0.36 | 1 | [Toc](../huntabyte-bits-ui/docs-toc.md) |
+| 0.36 | 1 | [PopoverDemo](../huntabyte-bits-ui/docs-popoverdemo.md) |
 | 0.36 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.36 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
 | 0.36 | 1 | [TooltipDemoTether](../huntabyte-bits-ui/docs-tooltipdemotether.md) |
@@ -219,8 +212,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [PopoverDemoOverlay](../huntabyte-bits-ui/docs-popoverdemooverlay.md) |
 | 0.36 | 1 | [Example · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) |
 | 0.36 | 1 | [A11yFileUpload](spark-a11yfileupload.md) |
-| 0.36 | 1 | [PopoverDemoHover](../huntabyte-bits-ui/docs-popoverdemohover.md) |
 | 0.36 | 1 | [PropsTable](../huntabyte-bits-ui/docs-propstable.md) |
+| 0.36 | 1 | [PopoverDemoHover](../huntabyte-bits-ui/docs-popoverdemohover.md) |
 | 0.36 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
 | 0.37 | 1 | [DialogDemoNested](../huntabyte-bits-ui/docs-dialogdemonested.md) |
 | 0.37 | 2 | [AlertDialogForceMountTest](../sveltejs-kit/tests-alertdialogforcemounttest.md), [DialogForceMountTest](../sveltejs-kit/tests-dialogforcemounttest.md) |
@@ -233,7 +226,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/table/internal/TableColumnHeader.tsx`
-- Read on 2026-12-02
-- Fingerprint `912005462e3c`
+- Read on 2026-12-04
+- Fingerprint `8e22fd2a654e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

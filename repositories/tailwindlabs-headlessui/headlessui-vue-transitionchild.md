@@ -40,9 +40,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/label/label.ts:Label
   - tusen-ai/naive-ui#src/_internal/fade-in-expand-transition/src/FadeInExpandTransition.ts:FadeInExpandTransition
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3ce9a07001e5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 77265324ed08
 ---
 
 # TransitionChild
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 62% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 76% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -125,7 +125,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -153,13 +152,13 @@ quadrantChart
     y-axis Low quality --> High quality
     TransitionChild: [0.93, 0.50] radius: 8, color: #1a7f37
     TransitionRoot: [0.82, 0.49]
-    DisclosurePanel: [0.22, 0.58]
+    DisclosurePanel: [0.22, 0.59]
     ConfigProvider: [0.18, 0.10]
-    Label: [0.17, 0.61]
-    FadeInExpandTransition: [0.12, 0.28]
-    Highlight: [0.11, 0.31]
-    Description: [0.10, 0.61]
-    ForcePortalRoot: [0.08, 0.38]
+    Label: [0.17, 0.63]
+    FadeInExpandTransition: [0.12, 0.30]
+    Highlight: [0.11, 0.28]
+    Description: [0.10, 0.63]
+    ForcePortalRoot: [0.08, 0.37]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -184,19 +183,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [NzImageView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimageview.md) |
 | 0.41 | 1 | [FileUploadButton](../leboncoin-spark-android/spark-fileuploadbutton.md) |
 | 0.42 | 1 | [CascaderSelectMenu](../tusen-ai-naive-ui/naive-ui-cascaderselectmenu.md) |
-| 0.42 | 1 | [Chip](../leboncoin-spark-android/spark-chip.md) |
 | 0.42 | 2 | [Portal](headlessui-vue-portal.md), [TabPanels](headlessui-vue-tabpanels.md) |
 | 0.42 | 1 | [NumberAnimation](../tusen-ai-naive-ui/naive-ui-numberanimation.md) |
 | 0.42 | 1 | [TabPanel](headlessui-vue-tabpanel.md) |
 | 0.42 | 1 | [DescriptionsItem](../tusen-ai-naive-ui/naive-ui-descriptionsitem.md) |
-| 0.43 | 1 | [ChipSelectable](../leboncoin-spark-android/spark-chipselectable.md) |
 | 0.43 | 1 | [NzSplitterPanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsplitterpanel.md) |
 | 0.43 | 1 | [NDialogProvider](../tusen-ai-naive-ui/naive-ui-ndialogprovider.md) |
 | 0.43 | 1 | [PopoverPanel](headlessui-vue-popoverpanel.md) |
 | 0.44 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
 | 0.44 | 1 | [SwitchGroup](headlessui-vue-switchgroup.md) |
-| 0.44 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.44 | 1 | [NzFloatButtonGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfloatbuttongroup.md) |
+| 0.44 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.44 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
 | 0.44 | 1 | [StatisticTimer](../ant-design-ant-design/antd-statistictimer.md) |
 | 0.44 | 1 | [ButtonSingleSelect](../leboncoin-spark-android/spark-buttonsingleselect.md) |
@@ -208,6 +205,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [Code](../tusen-ai-naive-ui/naive-ui-code.md) |
 | 0.45 | 2 | [RadioLabel](../leboncoin-spark-web/spark-ui-components-radiolabel.md), [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) |
 | 0.45 | 1 | [Watermark](../tusen-ai-naive-ui/naive-ui-watermark.md) |
+| 0.45 | 1 | [Button](../leboncoin-spark-android/spark-com-adevinta-spark-components-fileupload-fileupload-49784061-button.md) |
+| 0.45 | 1 | [DialogOpenOnMountOpener](../sveltejs-kit/tests-dialogopenonmountopener.md) |
 
 > [!NOTE]
 >
@@ -216,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/transitions/transition.ts`
-- Read on 2026-12-02
-- Fingerprint `3ce9a07001e5`
+- Read on 2026-12-04
+- Fingerprint `77265324ed08`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

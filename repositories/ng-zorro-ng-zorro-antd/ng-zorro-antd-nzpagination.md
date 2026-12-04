@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/pagination/pagination-default.component.ts:NzPaginationDefault
   - NG-ZORRO/ng-zorro-antd#components/table/src/table/table.component.ts:NzTable
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2340ed899a5d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fb006a58966a
 ---
 
 # NzPagination
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 38%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -121,12 +121,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 286236 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 42218 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -157,12 +151,12 @@ quadrantChart
     NzPagination: [0.93, 0.50] radius: 8, color: #1a7f37
     NzOptionItem: [0.82, 0.39]
     NzSteps: [0.72, 0.90]
-    NzUpload: [0.53, 0.34]
+    NzUpload: [0.54, 0.42]
     NzPaginationDefault: [0.39, 0.55]
     NzTable: [0.28, 0.42]
     NzGraph: [0.24, 0.50]
     NzResizeHandle: [0.22, 0.72]
-    NzSider: [0.08, 0.54]
+    NzSplitter: [0.08, 0.71]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -180,26 +174,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [NzTable](ng-zorro-antd-nztable.md) |
 | 0.39 | 1 | [NzGraph](ng-zorro-antd-nzgraph.md) |
 | 0.39 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
-| 0.40 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.40 | 1 | [NzSplitter](ng-zorro-antd-nzsplitter.md) |
+| 0.40 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.41 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
 | 0.41 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
 | 0.41 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
-| 0.41 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.41 | 1 | [Actions](../ant-design-x/ant-design-x-actions.md) |
+| 0.41 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.41 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
 | 0.41 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
 | 0.42 | 1 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) |
 | 0.42 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.42 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
-| 0.43 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
 | 0.43 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
+| 0.43 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
 | 0.43 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
-| 0.43 | 1 | [NzDivider](ng-zorro-antd-nzdivider.md) |
-| 0.43 | 1 | [NzOptionContainer](ng-zorro-antd-nzoptioncontainer.md) |
 | 0.43 | 1 | [Composite](../floating-ui-floating-ui/floating-ui-react-composite.md) |
-| 0.43 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
+| 0.43 | 1 | [NzDivider](ng-zorro-antd-nzdivider.md) |
 | 0.43 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
+| 0.43 | 1 | [NzOptionContainer](ng-zorro-antd-nzoptioncontainer.md) |
+| 0.43 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.44 | 1 | [NzThSelection](ng-zorro-antd-nzthselection.md) |
 | 0.44 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.44 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
@@ -217,7 +211,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/pagination/pagination.component.ts`
-- Read on 2026-12-02
-- Fingerprint `2340ed899a5d`
+- Read on 2026-12-04
+- Fingerprint `fb006a58966a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

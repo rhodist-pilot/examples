@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 59.62
+score: 62.18
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -20,15 +20,14 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 10
+  versioning: 1
+findings: 9
 failing:
   - changelog
   - component-description
   - edge-case-coverage
   - element-access
   - few-runtime-dependencies
-  - semver-compliance
   - state-coverage
   - test-existence
   - usage-examples
@@ -40,14 +39,14 @@ similar:
   - tusen-ai/naive-ui#src/data-table/src/HeaderButton/RenderSorter.ts:RenderSorter
   - tusen-ai/naive-ui#src/_internal/menu-mask/src/MenuMask.tsx:MenuMask
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 33c3e0f5da98
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c6047c48c790
 ---
 
 # IconSwitchTransition
 
-[← all components](../../README.md) · 59.6 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 62.2 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -57,7 +56,7 @@ fingerprint: 33c3e0f5da98
 radar-beta
   title IconSwitchTransition
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["IconSwitchTransition"]{1.000, 0.500, 0.000, 0.000, 0.500, 1.000, 1.000, 1.000, 0.333, 1.000}
+  curve c["IconSwitchTransition"]{1.000, 0.500, 0.000, 0.000, 0.500, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,11 +71,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -92,7 +91,6 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: slot 'default' was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -104,9 +102,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,14 +128,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     IconSwitchTransition +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    NModalProvider: [0.82, 0.35]
+    NModalProvider: [0.82, 0.31]
     NDialogProvider: [0.49, 0.53]
-    RenderSorter: [0.25, 0.56]
-    MenuMask: [0.18, 0.59]
-    SelectGroupHeader +1 tied: [0.14, 0.44]
-    DropdownGroupHeader: [0.11, 0.68]
+    RenderSorter: [0.25, 0.50]
+    MenuMask: [0.18, 0.53]
+    SelectGroupHeader +1 tied: [0.15, 0.35]
+    DropdownGroupHeader: [0.11, 0.63]
     AcmeElement: [0.10, 0.90]
-    NInjectionExtractor: [0.08, 0.55]
+    NInjectionExtractor: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -152,10 +148,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.00 | 1 | [Wrapper](naive-ui-wrapper.md) |
 | 0.02 | 1 | [NModalProvider](naive-ui-nmodalprovider.md) |
-| 0.07 | 1 | [NDialogProvider](naive-ui-ndialogprovider.md) |
+| 0.06 | 1 | [NDialogProvider](naive-ui-ndialogprovider.md) |
 | 0.10 | 1 | [RenderSorter](naive-ui-rendersorter.md) |
 | 0.11 | 1 | [MenuMask](naive-ui-menumask.md) |
-| 0.12 | 2 | [SelectGroupHeader](naive-ui-selectgroupheader.md), [SelectOption](naive-ui-selectoption.md) |
+| 0.11 | 2 | [SelectGroupHeader](naive-ui-selectgroupheader.md), [SelectOption](naive-ui-selectoption.md) |
 | 0.12 | 1 | [DropdownGroupHeader](naive-ui-dropdowngroupheader.md) |
 | 0.12 | 1 | [AcmeElement](../acme-design-system/fixture-feature-lit-base-class-acmeelement.md) |
 | 0.12 | 1 | [NInjectionExtractor](naive-ui-ninjectionextractor.md) |
@@ -171,7 +167,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [Pressable](../adobe-react-spectrum/react-aria-interactions-pressable.md) |
 | 0.14 | 1 | [NzCardTab](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcardtab.md) |
 | 0.14 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
-| 0.14 | 7 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 1 more |
+| 0.15 | 7 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 1 more |
 
 > [!NOTE]
 >
@@ -180,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/_internal/icon-switch-transition/src/IconSwitchTransition.tsx`
-- Read on 2026-12-02
-- Fingerprint `33c3e0f5da98`
+- Read on 2026-12-04
+- Fingerprint `c6047c48c790`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.03
+score: 81.66
 dimensions:
   accessibility: 0.75
   api-design: 0.9524
   code-quality: 0.7542
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.6875
   i18n: 0.5
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8308
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - edge-case-coverage
@@ -30,7 +30,6 @@ failing:
   - input-defaults
   - input-documentation
   - keyboard-operability
-  - peer-dependency-correctness
   - simple-functions
   - small-dependency-tree
   - tree-shakability
@@ -42,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/input/InputLeadingAddon.tsx:InputGroup.LeadingAddon
   - leboncoin/spark-web#packages/components/src/input/InputTrailingAddon.tsx:InputGroup.TrailingAddon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7b43667535eb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3522e7bd2b5f
 ---
 
 # Tabs.List
 
-[← all components](../../README.md) · 81.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 81.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: 7b43667535eb
 radar-beta
   title Tabs.List
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Tabs.List"]{0.750, 1.000, 0.952, 0.688, 0.831, 0.167, 0.754, 0.792, 0.500, 1.000, 1.000, 1.000, 1.000}
+  curve c["Tabs.List"]{0.750, 1.000, 0.952, 0.688, 0.831, 0.167, 0.754, 0.882, 0.500, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -89,7 +88,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Complexity | Code Quality | 35% | No function in the component is too complex to follow. | The most complex function scores 23 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
@@ -97,6 +95,14 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Input documentation | Documentation | 50% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children, ref. |
 | Input defaults | API Design | 67% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What the linter found
 
@@ -106,12 +112,6 @@ radar-beta
 | :--- | :--- | :--- | :--- |
 | `packages/components/src/tabs/TabsList.tsx:69` | `react/set-state-in-effect` | error | Calling setState synchronously within an effect can trigger cascading renders |
 | `packages/components/src/tabs/TabsList.tsx:102` | `unicorn/no-invalid-remove-event-listener` | error | Invalid `removeEventListener` call. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,8 +135,8 @@ div                          text from computed
 | [ArrowVerticalLeft](spark-ui-icons-arrowverticalleft.md) | `@spark-ui/icons/ArrowVerticalLeft` | 61.9 |
 | [ArrowVerticalRight](spark-ui-icons-arrowverticalright.md) | `@spark-ui/icons/ArrowVerticalRight` | 61.9 |
 | BaseTabs.List | `@base-ui/react/tabs` | _not audited_ |
-| [Button](spark-ui-components-button.md) | `../button` | 84.5 |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
+| [Button](spark-ui-components-button.md) | `../button` | 85.2 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 77.6 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -163,14 +163,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Tabs.List: [0.93, 0.50] radius: 8, color: #1a7f37
-    Combobox.Trigger: [0.82, 0.26]
-    Tabs.Trigger: [0.63, 0.54]
-    Accordion.ItemTrigger: [0.28, 0.47]
-    InputGroup.LeadingAddon +1 tied: [0.25, 0.38]
-    FileUpload.PreviewImage: [0.19, 0.47]
-    Drawer.Body: [0.09, 0.39]
-    Menu.CheckboxItem +1 tied: [0.09, 0.54]
-    Button: [0.08, 0.10]
+    Combobox.Trigger: [0.82, 0.10]
+    Tabs.Trigger: [0.63, 0.56]
+    Accordion.ItemTrigger: [0.28, 0.45]
+    InputGroup.LeadingAddon +1 tied: [0.25, 0.30]
+    FileUpload.PreviewImage: [0.19, 0.45]
+    Drawer.Body: [0.09, 0.32]
+    Menu.CheckboxItem +1 tied: [0.09, 0.58]
+    AlertDialog.Body +1 tied: [0.08, 0.39]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -182,27 +182,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.29 | 1 | [Combobox.Trigger](spark-ui-components-combobox-trigger.md) |
-| 0.31 | 1 | [Tabs.Trigger](spark-ui-components-tabs-trigger.md) |
-| 0.34 | 1 | [Accordion.ItemTrigger](spark-ui-components-accordion-itemtrigger.md) |
+| 0.30 | 1 | [Tabs.Trigger](spark-ui-components-tabs-trigger.md) |
+| 0.33 | 1 | [Accordion.ItemTrigger](spark-ui-components-accordion-itemtrigger.md) |
 | 0.34 | 2 | [InputGroup.LeadingAddon](spark-ui-components-inputgroup-leadingaddon.md), [InputGroup.TrailingAddon](spark-ui-components-inputgroup-trailingaddon.md) |
 | 0.34 | 1 | [FileUpload.PreviewImage](spark-ui-components-fileupload-previewimage.md) |
 | 0.35 | 1 | [Drawer.Body](spark-ui-components-drawer-body.md) |
 | 0.35 | 2 | [Menu.CheckboxItem](spark-ui-components-menu-checkboxitem.md), [Menu.RadioItem](spark-ui-components-menu-radioitem.md) |
-| 0.35 | 1 | [Button](../huntabyte-bits-ui/bits-ui-button.md) |
 | 0.35 | 2 | [AlertDialog.Body](spark-ui-components-alertdialog-body.md), [Dialog.Body](spark-ui-components-dialog-body.md) |
+| 0.35 | 1 | [Button](../huntabyte-bits-ui/bits-ui-button.md) |
 | 0.35 | 1 | [SegmentedGauge.Track](spark-ui-components-segmentedgauge-track.md) |
-| 0.35 | 1 | [DataTable](../tusen-ai-naive-ui/naive-ui-datatable.md) |
 | 0.35 | 1 | [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) |
-| 0.36 | 2 | [FormField.Label](spark-ui-components-formfield-label.md), [Slider.Label](spark-ui-components-slider-label.md) |
+| 0.35 | 1 | [DataTable](../tusen-ai-naive-ui/naive-ui-datatable.md) |
+| 0.35 | 2 | [FormField.Label](spark-ui-components-formfield-label.md), [Slider.Label](spark-ui-components-slider-label.md) |
 | 0.36 | 1 | [SegmentedGauge.Segment](spark-ui-components-segmentedgauge-segment.md) |
 | 0.36 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
 | 0.36 | 1 | [Breadcrumb.CurrentPage](spark-ui-components-breadcrumb-currentpage.md) |
 | 0.36 | 1 | [Combobox.Empty](spark-ui-components-combobox-empty.md) |
 | 0.36 | 1 | [Stepper.Input](spark-ui-components-stepper-input.md) |
 | 0.36 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
+| 0.36 | 2 | [Combobox.Label](spark-ui-components-combobox-label.md), [Dropdown.Label](spark-ui-components-dropdown-label.md) |
 | 0.36 | 1 | [Skeleton.Button](../ant-design-ant-design/antd-skeleton-button.md) |
 | 0.36 | 1 | [Accordion.ItemHeader](spark-ui-components-accordion-itemheader.md) |
-| 0.36 | 2 | [Combobox.Label](spark-ui-components-combobox-label.md), [Dropdown.Label](spark-ui-components-dropdown-label.md) |
 | 0.36 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
 | 0.36 | 1 | [Skeleton.Input](../ant-design-ant-design/antd-skeleton-input.md) |
 | 0.36 | 1 | [FileUpload.Trigger](spark-ui-components-fileupload-trigger.md) |
@@ -215,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/tabs/TabsList.tsx`
-- Read on 2026-12-02
-- Fingerprint `7b43667535eb`
+- Read on 2026-12-04
+- Fingerprint `3522e7bd2b5f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

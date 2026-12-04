@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/tabs/src/tabs.tsx:Tabs
   - radix-ui/primitives#packages/react/radio-group/src/radio-group.tsx:RadioGroupItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 548a7db6f27b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fbaa59d24907
 ---
 
 # SliderThumb
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -109,7 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,9 +133,9 @@ quadrantChart
     y-axis Low quality --> High quality
     SliderThumb: [0.93, 0.50] radius: 8, color: #1a7f37
     Checkbox +2 tied: [0.82, 0.10]
-    Tabs: [0.54, 0.69]
-    RadioGroupItem: [0.37, 0.75]
-    Toast: [0.17, 0.24]
+    Tabs: [0.53, 0.69]
+    RadioGroupItem: [0.36, 0.75]
+    Toast: [0.16, 0.24]
     Accordion: [0.16, 0.55]
     SliderBubbleInput: [0.15, 0.50]
     TabsContent: [0.10, 0.54]
@@ -170,16 +169,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [ScrollAreaThumb](radix-ui-react-scroll-area-scrollareathumb.md) |
 | 0.19 | 1 | [Portal](../tailwindlabs-headlessui/headlessui-react-portal.md) |
 | 0.19 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
-| 0.20 | 19 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) and 13 more |
+| 0.20 | 1 | [ComboboxOptions](../tailwindlabs-headlessui/headlessui-react-comboboxoptions.md) |
+| 0.20 | 18 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) and 12 more |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 19. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 18. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `packages/react/slider/src/slider.tsx`
-- Read on 2026-12-02
-- Fingerprint `548a7db6f27b`
+- Read on 2026-12-04
+- Fingerprint `fbaa59d24907`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

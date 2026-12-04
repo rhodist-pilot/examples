@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo.svelte:SliderDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-vertical.svelte:SliderDemoVertical
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 45a5514bcd8a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 786212941cbd
 ---
 
 # DataAttrsValueContent
@@ -131,9 +131,9 @@ div
 | :--- | :--- | ---: |
 | Code | `#lib/components/markdown/code.svelte` | _not audited_ |
 | [Info](../haruaki07-phosphor-svelte/i/phosphor-svelte-info.md) | `phosphor-svelte/lib/Info` | 57.5 |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.0 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 76.6 |
 | ScrollArea | `#lib/components/ui/scroll-area.svelte` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -155,7 +155,7 @@ quadrantChart
     y-axis Low quality --> High quality
     DataAttrsValueContent +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     MeterDemo: [0.82, 0.26]
-    CssVarsDetailsMobile: [0.74, 0.47]
+    CssVarsDetailsMobile: [0.73, 0.47]
     SliderDemo +1 tied: [0.66, 0.35]
     ProgressDemo: [0.47, 0.22]
     DataAttrsValueContentMobile: [0.22, 0.31]
@@ -174,7 +174,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.00 | 1 | [PropsTypeContent](docs-propstypecontent.md) |
 | 0.13 | 1 | [MeterDemo](docs-meterdemo.md) |
-| 0.14 | 1 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) |
+| 0.13 | 1 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) |
 | 0.14 | 2 | [SliderDemo](docs-sliderdemo.md), [SliderDemoVertical](docs-sliderdemovertical.md) |
 | 0.15 | 1 | [ProgressDemo](docs-progressdemo.md) |
 | 0.16 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
@@ -196,8 +196,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [InputOTP.Slot](../leboncoin-spark-web/spark-ui-components-inputotp-slot.md) |
 | 0.19 | 1 | [CollapsibleHiddenUntilFoundDemo](docs-collapsiblehiddenuntilfounddemo.md) |
 | 0.19 | 1 | [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) |
-| 0.19 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) |
 | 0.19 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
+| 0.19 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) |
 | 0.19 | 1 | [ToggleDemo](docs-toggledemo.md) |
 | 0.19 | 1 | [SwitchDemo](docs-switchdemo.md) |
 | 0.19 | 1 | [FiveSegmentTypesExample](../leboncoin-spark-android/spark-catalog-fivesegmenttypesexample.md) |
@@ -216,7 +216,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/api-ref/data-attrs/data-attrs-value-content.svelte`
-- Read on 2026-12-02
-- Fingerprint `45a5514bcd8a`
+- Read on 2026-12-04
+- Fingerprint `786212941cbd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/typography/src/ol.tsx:Ol
   - tusen-ai/naive-ui#src/typography/src/ul.tsx:Ul
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9531518eed5c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 495f855bb747
 ---
 
 # WaTimeline
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -92,7 +92,7 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 49% | Raw bundle is 31162 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,12 +132,12 @@ quadrantChart
     y-axis Low quality --> High quality
     WaTimeline: [0.93, 0.50] radius: 8, color: #1a7f37
     WaToast: [0.82, 0.44]
-    WaDivider: [0.47, 0.60]
+    WaDivider: [0.46, 0.60]
     WaAccordionItem: [0.41, 0.38]
-    Ol · naive-ui +1 tied: [0.28, 0.39]
+    Ol · naive-ui +1 tied: [0.28, 0.44]
     WaCallout: [0.20, 0.45]
     Ol · docs +1 tied: [0.16, 0.10]
-    List: [0.12, 0.36]
+    List: [0.12, 0.41]
     WaSkeleton: [0.08, 0.43]
 ```
 
@@ -172,8 +166,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
 | 0.34 | 1 | [WaMarkdown](awesome-me-webawesome-wamarkdown.md) |
 | 0.35 | 1 | [WaRelativeTime](awesome-me-webawesome-warelativetime.md) |
-| 0.35 | 1 | [Legend](../vendor-chart-kit/vendor-chart-kit-legend.md) |
 | 0.35 | 1 | [ScrollingList.Controls](../leboncoin-spark-web/spark-ui-components-scrollinglist-controls.md) |
+| 0.35 | 1 | [Legend](../vendor-chart-kit/vendor-chart-kit-legend.md) |
 | 0.35 | 1 | [Skeleton.Avatar](../ant-design-ant-design/antd-skeleton-avatar.md) |
 | 0.35 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
 | 0.35 | 1 | [WaTabPanel](awesome-me-webawesome-watabpanel.md) |
@@ -198,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/timeline/timeline.ts`
-- Read on 2026-12-02
-- Fingerprint `9531518eed5c`
+- Read on 2026-12-04
+- Fingerprint `495f855bb747`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

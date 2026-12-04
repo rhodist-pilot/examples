@@ -46,9 +46,9 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/card/CardConfigurator.kt:CardContent
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/card/CardHighlightedConfigurator.kt:CardContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cb96cef1114e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5186dc763a4b
 ---
 
 # Checkbox
@@ -76,9 +76,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 7 | 81% |
 | Documentation | 0.10 | 70% | 2 of 6 | 36%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -97,7 +97,7 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -106,13 +106,7 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
-| Spacing tokens | Design Token Compliance | 50% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Spacing tokens | Design Token Compliance | 50% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 
 ## What it renders
 
@@ -143,13 +137,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Checkbox: [0.93, 0.50] radius: 8, color: #1a7f37
     Switch: [0.82, 0.10]
-    ColorHsbInput +1 tied: [0.19, 0.41]
-    CardContent · spark-catalog +1 tied: [0.19, 0.37]
-    BenchmarkExampleItem: [0.18, 0.15]
-    ColorItemView: [0.17, 0.72]
-    AvatarLetterState: [0.09, 0.77]
-    DimItemView: [0.08, 0.51]
-    LayoutSpacingItemView: [0.08, 0.51]
+    ColorHsbInput +1 tied: [0.20, 0.41]
+    CardContent · spark-catalog +1 tied: [0.18, 0.46]
+    BenchmarkExampleItem: [0.18, 0.21]
+    ColorItemView: [0.17, 0.69]
+    AvatarLetterState: [0.09, 0.84]
+    FilterSearch: [0.08, 0.36]
+    DimItemView: [0.08, 0.61]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -161,40 +155,40 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.28 | 1 | [Switch](acme-react-switch.md) |
-| 0.37 | 2 | [ColorHsbInput](../ant-design-ant-design/antd-colorhsbinput.md), [ColorRgbInput](../ant-design-ant-design/antd-colorrgbinput.md) |
+| 0.36 | 2 | [ColorHsbInput](../ant-design-ant-design/antd-colorhsbinput.md), [ColorRgbInput](../ant-design-ant-design/antd-colorrgbinput.md) |
 | 0.37 | 2 | [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
 | 0.37 | 1 | [BenchmarkExampleItem](../leboncoin-spark-android/catalog-benchmarkexampleitem.md) |
 | 0.37 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
 | 0.38 | 1 | [AvatarLetterState](../leboncoin-spark-android/spark-avatarletterstate.md) |
+| 0.38 | 1 | [FilterSearch](../ant-design-ant-design/antd-filtersearch.md) |
 | 0.38 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
 | 0.38 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
 | 0.38 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
-| 0.38 | 1 | [FilterSearch](../ant-design-ant-design/antd-filtersearch.md) |
 | 0.38 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
 | 0.38 | 3 | [PulseColorsExample](../leboncoin-spark-android/spark-catalog-pulsecolorsexample.md), [PulseShapesExample](../leboncoin-spark-android/spark-catalog-pulseshapesexample.md), [PulseTimingExample](../leboncoin-spark-android/spark-catalog-pulsetimingexample.md) |
 | 0.38 | 1 | [ShakePresetsExample](../leboncoin-spark-android/spark-catalog-shakepresetsexample.md) |
 | 0.38 | 1 | [BasicPulseExample](../leboncoin-spark-android/spark-catalog-basicpulseexample.md) |
 | 0.38 | 1 | [PromoBanner](../acme-storefront/acme-storefront-promobanner.md) |
+| 0.39 | 1 | [Label](../leboncoin-spark-android/spark-label.md) |
 | 0.39 | 1 | [Tabs](acme-react-tabs.md) |
-| 0.39 | 1 | [WipIllustration](../leboncoin-spark-android/spark-catalog-wipillustration.md) |
 | 0.39 | 1 | [ColorInput](../ant-design-ant-design/antd-colorinput.md) |
 | 0.39 | 1 | [EnergyRatingExample](../leboncoin-spark-android/spark-catalog-energyratingexample.md) |
 | 0.39 | 1 | [MultiRowExample](../leboncoin-spark-android/spark-catalog-multirowexample.md) |
-| 0.39 | 2 | [LabeledCheckboxGroupHorizontalExample](../leboncoin-spark-android/spark-catalog-labeledcheckboxgrouphorizontalexample.md), [LabeledRadioButtonGroupHorizontalExample](../leboncoin-spark-android/spark-catalog-labeledradiobuttongrouphorizontalexample.md) |
+| 0.39 | 1 | [WipIllustration](../leboncoin-spark-android/spark-catalog-wipillustration.md) |
 | 0.39 | 1 | [FilterExample](../leboncoin-spark-android/spark-catalog-filterexample.md) |
+| 0.39 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
+| 0.39 | 1 | [SingleRowExample](../leboncoin-spark-android/spark-catalog-singlerowexample.md) |
 | 0.39 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
-| 0.40 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
-| 0.40 | 1 | [SingleRowExample](../leboncoin-spark-android/spark-catalog-singlerowexample.md) |
+| 0.39 | 2 | [LabeledCheckboxGroupHorizontalExample](../leboncoin-spark-android/spark-catalog-labeledcheckboxgrouphorizontalexample.md), [LabeledRadioButtonGroupHorizontalExample](../leboncoin-spark-android/spark-catalog-labeledradiobuttongrouphorizontalexample.md) |
 | 0.40 | 1 | [BadgedBoxIntentPreview](../leboncoin-spark-android/spark-badgedboxintentpreview.md) |
 | 0.40 | 1 | [ShakeRetriggerExample](../leboncoin-spark-android/spark-catalog-shakeretriggerexample.md) |
 | 0.40 | 1 | [RatingSimpleSample](../leboncoin-spark-android/spark-catalog-ratingsimplesample.md) |
 | 0.40 | 1 | [PriceLevelExample](../leboncoin-spark-android/spark-catalog-pricelevelexample.md) |
 | 0.40 | 1 | [ShakeErrorExample](../leboncoin-spark-android/spark-catalog-shakeerrorexample.md) |
 | 0.40 | 1 | [CounterComponentsExample](../leboncoin-spark-android/spark-catalog-countercomponentsexample.md) |
+| 0.40 | 1 | [ColorPresets](../ant-design-ant-design/antd-colorpresets.md) |
 | 0.40 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
-| 0.40 | 1 | [ColorItem](../leboncoin-spark-android/spark-core-coloritem.md) |
-| 0.41 | 1 | [CircularSmall](../leboncoin-spark-android/spark-circularsmall.md) |
-| 0.41 | 1 | [ConfiguredRating](../leboncoin-spark-android/spark-catalog-configuredrating.md) |
+| 0.40 | 1 | [ConfiguredRating](../leboncoin-spark-android/spark-catalog-configuredrating.md) |
 
 > [!NOTE]
 >
@@ -203,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/Checkbox/Checkbox.tsx`
-- Read on 2026-12-02
-- Fingerprint `cb96cef1114e`
+- Read on 2026-12-04
+- Fingerprint `5186dc763a4b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

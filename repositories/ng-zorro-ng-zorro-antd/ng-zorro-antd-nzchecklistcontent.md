@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/pagination/pagination-item.component.ts:NzPaginationItem
   - NG-ZORRO/ng-zorro-antd#components/cascader/cascader-option.component.ts:NzCascaderOption
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 45a1773de443
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d49c34990d67
 ---
 
 # NzCheckListContent
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 2 of 3 | 79% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 103993 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -188,11 +182,11 @@ quadrantChart
     y-axis Low quality --> High quality
     NzCheckListContent: [0.93, 0.50] radius: 8, color: #1a7f37
     NzHashCode: [0.82, 0.30]
-    NzUploadList: [0.71, 0.57]
-    NzTableFilter: [0.65, 0.42]
-    NzPaginationItem: [0.64, 0.80]
-    NzCascaderOption: [0.58, 0.56]
-    NzCheckList: [0.19, 0.47]
+    NzUploadList: [0.68, 0.57]
+    NzTableFilter: [0.66, 0.42]
+    NzPaginationItem: [0.62, 0.80]
+    NzCascaderOption: [0.59, 0.56]
+    NzCheckList: [0.17, 0.47]
     NzCronExpressionPreview: [0.16, 0.32]
     ThemeEditor: [0.08, 0.10]
 ```
@@ -205,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.43 | 1 | [NzHashCode](ng-zorro-antd-nzhashcode.md) |
+| 0.42 | 1 | [NzHashCode](ng-zorro-antd-nzhashcode.md) |
 | 0.43 | 1 | [NzUploadList](ng-zorro-antd-nzuploadlist.md) |
 | 0.43 | 1 | [NzTableFilter](ng-zorro-antd-nztablefilter.md) |
 | 0.43 | 1 | [NzPaginationItem](ng-zorro-antd-nzpaginationitem.md) |
@@ -219,8 +213,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
 | 0.45 | 1 | [AccordionHiddenUntilFoundTest](../sveltejs-kit/tests-accordionhiddenuntilfoundtest.md) |
 | 0.45 | 1 | [Popover](../tailwindlabs-headlessui/playground-vue-popover.md) |
-| 0.46 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.46 | 1 | [ComponentGuide](../leboncoin-spark-web/spark-componentguide.md) |
+| 0.46 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.46 | 1 | [NzTabNavOperation](ng-zorro-antd-nztabnavoperation.md) |
 | 0.46 | 1 | [NzTransfer](ng-zorro-antd-nztransfer.md) |
 | 0.46 | 1 | [NzTimePickerPanel](ng-zorro-antd-nztimepickerpanel.md) |
@@ -233,8 +227,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.47 | 1 | [AlertDialogTest](../sveltejs-kit/tests-alertdialogtest.md) |
 | 0.47 | 1 | [Home](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) |
 | 0.47 | 1 | [ApiSection](../huntabyte-bits-ui/docs-apisection.md) |
-| 0.48 | 1 | [TabsTest](../sveltejs-kit/tests-tabstest.md) |
-| 0.48 | 2 | [AlertDialogForceMountTest](../sveltejs-kit/tests-alertdialogforcemounttest.md), [DialogForceMountTest](../sveltejs-kit/tests-dialogforcemounttest.md) |
+| 0.47 | 1 | [TabsTest](../sveltejs-kit/tests-tabstest.md) |
+| 0.47 | 2 | [AlertDialogForceMountTest](../sveltejs-kit/tests-alertdialogforcemounttest.md), [DialogForceMountTest](../sveltejs-kit/tests-dialogforcemounttest.md) |
 | 0.48 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
 | 0.48 | 3 | [ComboboxCountries](../tailwindlabs-headlessui/playground-vue-comboboxcountries.md), [ComboboxOpenOnFocus](../tailwindlabs-headlessui/playground-vue-comboboxopenonfocus.md), [ComboboxWithPureTailwind](../tailwindlabs-headlessui/playground-vue-comboboxwithpuretailwind.md) |
 | 0.48 | 1 | [NzPageHeader](ng-zorro-antd-nzpageheader.md) |
@@ -249,7 +243,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/check-list/check-list-content.component.ts`
-- Read on 2026-12-02
-- Fingerprint `45a1773de443`
+- Read on 2026-12-04
+- Fingerprint `d49c34990d67`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

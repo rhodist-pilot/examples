@@ -39,9 +39,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/ui/alert/alert-description.svelte:AlertDescription
   - mui/base-ui#utils/FloatingPortalLite.mjs:FloatingPortalLite
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9dc43f8676f2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0a2fb2ff1cfd
 ---
 
 # StepIcon
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -107,9 +107,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,9 +132,9 @@ quadrantChart
     StepIcon: [0.93, 0.50] radius: 8, color: #1a7f37
     TabsIndicator: [0.82, 0.61]
     CircularMeter.Content: [0.66, 0.70]
-    InternalPanel: [0.37, 0.72]
-    AlertDescription: [0.26, 0.30]
-    FloatingPortalLite: [0.20, 0.46]
+    InternalPanel: [0.37, 0.71]
+    AlertDescription: [0.26, 0.31]
+    FloatingPortalLite: [0.20, 0.47]
     Content: [0.11, 0.53]
     Slider.MaxValue +1 tied: [0.10, 0.90]
     PanelContent: [0.08, 0.37]
@@ -173,18 +171,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
 | 0.19 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
 | 0.19 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
-| 0.19 | 2 | [Table · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-markdown-table-table.md), [Table · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-table-table-table.md) |
 | 0.19 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
+| 0.19 | 2 | [Table · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-markdown-table-table.md), [Table · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-table-table-table.md) |
 | 0.20 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.20 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
 | 0.20 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.20 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
 | 0.20 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.20 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
+| 0.20 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
 | 0.20 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.20 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
-| 0.20 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
-| 0.20 | 1 | [Switch](../leboncoin-spark-web/spark-ui-components-switch.md) |
+| 0.20 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
 
 > [!NOTE]
 >
@@ -193,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/StepIcon.js`
-- Read on 2026-12-02
-- Fingerprint `9dc43f8676f2`
+- Read on 2026-12-04
+- Fingerprint `0a2fb2ff1cfd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

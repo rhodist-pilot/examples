@@ -45,9 +45,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/app.component.ts:App
   - leboncoin/spark-web#packages/components/src/menu/MenuLinkItem.tsx:Menu.LinkItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 53a10ff9460a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5707f12ef3a9
 ---
 
 # NzCodeBox
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 84% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 42%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -105,12 +105,6 @@ radar-beta
 | Keyboard operability | Accessibility | 33% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
 | Semantic elements | Accessibility | 33% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 6 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -190,14 +184,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzCodeBox: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComponentMeta: [0.82, 0.37]
-    FooterItem: [0.66, 0.64]
-    NzInputWrapper: [0.47, 0.78]
+    ComponentMeta: [0.82, 0.38]
+    FooterItem: [0.65, 0.63]
+    NzInputWrapper: [0.46, 0.77]
     App: [0.40, 0.42]
     Menu.LinkItem: [0.30, 0.90]
-    UploadFile: [0.22, 0.44]
+    UploadFile: [0.21, 0.48]
+    ThemeEditor: [0.09, 0.52]
     NzAnchorLink: [0.08, 0.76]
-    ThemeEditor: [0.08, 0.52]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -214,29 +208,29 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [App](ng-zorro-antd-app.md) |
 | 0.41 | 1 | [Menu.LinkItem](../leboncoin-spark-web/spark-ui-components-menu-linkitem.md) |
 | 0.42 | 1 | [UploadFile](../tusen-ai-naive-ui/naive-ui-uploadfile.md) |
-| 0.42 | 1 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) |
 | 0.42 | 1 | [ThemeEditor](../ant-design-antd-token-previewer/antd-token-previewer-themeeditor.md) |
+| 0.42 | 1 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) |
 | 0.43 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.44 | 1 | [Navigation](ng-zorro-antd-navigation.md) |
 | 0.44 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
-| 0.45 | 1 | [WaPage](../shoelace-style-webawesome/awesome-me-webawesome-wapage.md) |
+| 0.44 | 1 | [WaPage](../shoelace-style-webawesome/awesome-me-webawesome-wapage.md) |
 | 0.45 | 1 | [NzPageHeader](ng-zorro-antd-nzpageheader.md) |
 | 0.45 | 1 | [NzMenuItem](ng-zorro-antd-nzmenuitem.md) |
-| 0.46 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
-| 0.46 | 1 | [A11yDrawer](../leboncoin-spark-web/spark-a11ydrawer.md) |
+| 0.45 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
 | 0.46 | 1 | [Header](ng-zorro-antd-header.md) |
+| 0.46 | 1 | [A11yDrawer](../leboncoin-spark-web/spark-a11ydrawer.md) |
 | 0.46 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
 | 0.46 | 2 | [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackpreview.md), [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackpreview.md) |
-| 0.46 | 1 | [DialogDemoCustom](../huntabyte-bits-ui/docs-dialogdemocustom.md) |
 | 0.46 | 1 | [A11yPopover](../leboncoin-spark-web/spark-a11ypopover.md) |
+| 0.46 | 1 | [DialogDemoCustom](../huntabyte-bits-ui/docs-dialogdemocustom.md) |
 | 0.46 | 1 | [GithubButton](ng-zorro-antd-githubbutton.md) |
 | 0.46 | 1 | [Link](../tusen-ai-naive-ui/naive-ui-link.md) |
 | 0.46 | 2 | [ButtonSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-buttonslottable.md), [ButtonSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-buttonslottable.md) |
-| 0.47 | 1 | [NzTreeNodeTitle](ng-zorro-antd-nztreenodetitle.md) |
-| 0.47 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
-| 0.47 | 1 | [A11yCard](../leboncoin-spark-web/spark-a11ycard.md) |
-| 0.47 | 1 | [MenuWithTransitionAndPopper](../tailwindlabs-headlessui/playground-vue-menuwithtransitionandpopper.md) |
 | 0.47 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.47 | 1 | [NzTreeNodeTitle](ng-zorro-antd-nztreenodetitle.md) |
+| 0.47 | 1 | [MenuWithTransitionAndPopper](../tailwindlabs-headlessui/playground-vue-menuwithtransitionandpopper.md) |
+| 0.47 | 1 | [A11yCard](../leboncoin-spark-web/spark-a11ycard.md) |
+| 0.47 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
 | 0.47 | 1 | [DocsPager](../huntabyte-bits-ui/docs-docspager.md) |
 | 0.47 | 1 | [CircularMeter.Track](../leboncoin-spark-web/spark-ui-components-circularmeter-track.md) |
 | 0.47 | 1 | [Footer](ng-zorro-antd-footer.md) |
@@ -253,7 +247,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `scripts/site/doc/app/codebox/codebox.component.ts`
-- Read on 2026-12-02
-- Fingerprint `53a10ff9460a`
+- Read on 2026-12-04
+- Fingerprint `5707f12ef3a9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

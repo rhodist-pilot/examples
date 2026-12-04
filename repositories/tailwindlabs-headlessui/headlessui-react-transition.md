@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/radio-group/src/radio-group.tsx:RadioGroupItem
   - ant-design/compatible#es/form/Form.js:Form
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e83f67ea0f5c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e792043b4813
 ---
 
 # Transition
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 70%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -125,7 +125,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -173,13 +172,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Transition: [0.93, 0.50] radius: 8, color: #1a7f37
     Table: [0.82, 0.87]
-    Menu · headlessui/react: [0.34, 0.56]
-    Accordion: [0.30, 0.29]
+    Menu · headlessui/react: [0.33, 0.56]
+    Accordion: [0.31, 0.29]
     RadioGroupItem: [0.25, 0.49]
-    Form · ant-design/compatible: [0.20, 0.10]
+    Form · ant-design/compatible: [0.19, 0.10]
     PasswordToggleField: [0.12, 0.27]
     FormMessage: [0.09, 0.23]
-    FormLabel: [0.08, 0.37]
+    ContextMenuSub +2 tied: [0.08, 0.29]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,8 +196,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [Form · @ant-design/compatible](../ant-design-compatible/ant-design-compatible-form.md) |
 | 0.21 | 1 | [PasswordToggleField](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefield.md) |
 | 0.21 | 1 | [FormMessage](../radix-ui-primitives/radix-ui-react-form-formmessage.md) |
-| 0.21 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
 | 0.21 | 3 | [ContextMenuSub](../radix-ui-primitives/radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](../radix-ui-primitives/radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](../radix-ui-primitives/radix-ui-react-menubar-menubarsub.md) |
+| 0.21 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
 | 0.21 | 1 | [AlertDialog](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.21 | 1 | [MenuSection](headlessui-react-menusection.md) |
 | 0.21 | 1 | [ToggleGroupItem](../radix-ui-primitives/radix-ui-react-toggle-group-togglegroupitem.md) |
@@ -213,8 +212,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [NzTreeView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
 | 0.22 | 1 | [Form · @radix-ui/react-form](../radix-ui-primitives/radix-ui-react-form-form.md) |
 | 0.22 | 1 | [Tooltip · @radix-ui/react-tooltip](../radix-ui-primitives/radix-ui-react-tooltip-tooltip.md) |
+| 0.22 | 1 | [RovingFocusGroup](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroup.md) |
 | 0.23 | 1 | [SwitchGroup](headlessui-react-switchgroup.md) |
-| 0.23 | 1 | [RovingFocusGroup](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroup.md) |
 | 0.23 | 1 | [CatchAllPage](playground-react-catchallpage.md) |
 | 0.23 | 2 | [App · next](../vercel-next-js/next-app.md), [App · next](../vercel-next-js/next-app.md) |
 | 0.23 | 1 | [CommonGroup](../leboncoin-spark-ios/sparkcomponentselectioncontrols-commongroup.md) |
@@ -233,7 +232,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/transition/transition.tsx`
-- Read on 2026-12-02
-- Fingerprint `e83f67ea0f5c`
+- Read on 2026-12-04
+- Fingerprint `e792043b4813`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

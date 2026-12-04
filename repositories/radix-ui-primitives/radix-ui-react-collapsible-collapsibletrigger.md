@@ -42,9 +42,9 @@ similar:
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverClose
   - tailwindlabs/headlessui#playgrounds/react/components/button.tsx:Button
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 44eb822fe513
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 73090961130f
 ---
 
 # CollapsibleTrigger
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 64% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -99,12 +99,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Runtime dependencies | Performance | 29% | The component depends on few packages at run time. | The component declares 8 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -163,7 +157,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [ButtonContainerView](../leboncoin-spark-ios/sparkcomponentbutton-buttoncontainerview.md) |
 | 0.28 | 1 | [MenuItem](radix-ui-react-menu-menuitem.md) |
 | 0.28 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
-| 0.28 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
 | 0.28 | 1 | [OneTimePasswordFieldHiddenInput](radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
 | 0.29 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
 | 0.29 | 1 | [DropdownMenuTrigger](radix-ui-react-dropdown-menu-dropdownmenutrigger.md) |
@@ -177,16 +170,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [TooltipTrigger](radix-ui-react-tooltip-tooltiptrigger.md) |
 | 0.31 | 1 | [AccordionTrigger](radix-ui-react-accordion-accordiontrigger.md) |
 | 0.32 | 1 | [Combobox.ClearButton](../leboncoin-spark-web/spark-ui-components-combobox-clearbutton.md) |
-| 0.32 | 1 | [MenuSubTrigger](radix-ui-react-menu-menusubtrigger.md) |
 | 0.32 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
+| 0.32 | 1 | [MenuSubTrigger](radix-ui-react-menu-menusubtrigger.md) |
 | 0.32 | 1 | [AccordionItem](radix-ui-react-accordion-accordionitem.md) |
 | 0.32 | 1 | [ToolbarButton](radix-ui-react-toolbar-toolbarbutton.md) |
 | 0.32 | 1 | [MenubarTrigger](radix-ui-react-menubar-menubartrigger.md) |
 | 0.33 | 3 | [CheckboxBubbleInput](radix-ui-react-checkbox-checkboxbubbleinput.md), [RadioBubbleInput](radix-ui-react-radio-group-radiobubbleinput.md), [SwitchBubbleInput](radix-ui-react-switch-switchbubbleinput.md) |
-| 0.33 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
 | 0.33 | 1 | [MenuTrigger](../acme-design-system/fixture-feature-barrel-compound-menutrigger.md) |
+| 0.33 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
 | 0.33 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
-| 0.33 | 1 | [SparkUICard](../leboncoin-spark-ios/spark-sparkuicard.md) |
+| 0.33 | 1 | [RadioTrigger](radix-ui-react-radio-group-radiotrigger.md) |
+| 0.33 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
 
 > [!NOTE]
 >
@@ -195,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/collapsible/src/collapsible.tsx`
-- Read on 2026-12-02
-- Fingerprint `44eb822fe513`
+- Read on 2026-12-04
+- Fingerprint `73090961130f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/avatar/avatar-group.component.ts:NzAvatarGroup
   - NG-ZORRO/ng-zorro-antd#components/breadcrumb/breadcrumb-separator.component.ts:NzBreadCrumbSeparator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b83960483420
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 11dd4988ee09
 ---
 
 # WaTabPanel
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -101,12 +101,6 @@ radar-beta
 | Typed inputs | API Design | 33% | Every input declares its type. | Add types to every public input. Untyped: name, role. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Input documentation | Documentation | 67% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: role. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,11 +129,11 @@ quadrantChart
     y-axis Low quality --> High quality
     WaTabPanel: [0.93, 0.50] radius: 8, color: #1a7f37
     NzAlertMarquee: [0.82, 0.90]
-    Typography.Link: [0.38, 0.46]
-    Typography.Paragraph: [0.29, 0.86]
-    NzAvatarGroup +10 tied: [0.26, 0.49]
+    Typography.Link: [0.37, 0.46]
+    Typography.Paragraph: [0.28, 0.86]
+    NzAvatarGroup +10 tied: [0.25, 0.49]
     NzFormItem: [0.23, 0.15]
-    Combobox.Portal +2 tied: [0.14, 0.31]
+    Combobox.Portal +2 tied: [0.14, 0.34]
     FocusableProvider: [0.09, 0.10]
     PressResponder: [0.08, 0.27]
 ```
@@ -179,7 +173,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/tab-panel/tab-panel.ts`
-- Read on 2026-12-02
-- Fingerprint `b83960483420`
+- Read on 2026-12-04
+- Fingerprint `11dd4988ee09`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 83.98
+version: 5.1.0
+score: 81.76
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0.86
@@ -37,14 +37,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/CircularProgressIndicator.kt:CircularProgressIndicator
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progressbar/Progressbar.kt:Progressbar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5f2d76f17d77
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 132c7acfe372
 ---
 
 # SparkCircularProgressIndicator
 
-[← all components](../../README.md) · 84.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 81.8 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -54,7 +54,7 @@ fingerprint: 5f2d76f17d77
 radar-beta
   title SparkCircularProgressIndicator
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["SparkCircularProgressIndicator"]{1.000, 1.000, 0.375, 0.860, 0.333, 1.000, 1.000, 0.750, 1.000}
+  curve c["SparkCircularProgressIndicator"]{1.000, 1.000, 0.375, 0.860, 0.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -67,9 +67,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -96,7 +96,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,7 +120,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [CircularProgressIndicator](spark-circularprogressindicator.md) | 87.3 |
+| [CircularProgressIndicator](spark-circularprogressindicator.md) | 87.8 |
 
 ## How it compares
 
@@ -131,14 +130,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkCircularProgressIndicator: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkLinearProgressIndicator: [0.82, 0.52]
-    SparkProgressbar: [0.70, 0.10]
-    LinearProgressIndicator: [0.19, 0.60]
-    CircularProgressIndicator: [0.19, 0.58]
-    Progressbar: [0.17, 0.58]
-    TextFieldIcon: [0.17, 0.35]
-    LinearProgressIndicatorIndeterminate: [0.09, 0.60]
-    ProgressbarIndeterminate: [0.08, 0.58]
+    SparkLinearProgressIndicator: [0.82, 0.54]
+    SparkProgressbar: [0.71, 0.39]
+    LinearProgressIndicator: [0.19, 0.83]
+    CircularProgressIndicator: [0.19, 0.79]
+    Progressbar: [0.17, 0.79]
+    TextFieldIcon: [0.17, 0.90]
+    LinearProgressIndicatorIndeterminate: [0.09, 0.83]
+    ProgressbarIndeterminate: [0.08, 0.79]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -186,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/progress/CircularProgressIndicator.kt`
-- Read on 2026-12-02
-- Fingerprint `5f2d76f17d77`
+- Read on 2026-12-04
+- Fingerprint `132c7acfe372`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

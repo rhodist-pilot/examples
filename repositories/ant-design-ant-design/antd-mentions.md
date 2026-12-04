@@ -39,9 +39,9 @@ similar:
   - tusen-ai/naive-ui#src/form/src/FormItemCol.ts:FormItemCol
   - tusen-ai/naive-ui#src/form/src/FormItemGridItem.ts:FormItemGridItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 31de4d74a69d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 01ff561124de
 ---
 
 # Mentions
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -99,7 +99,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,9 +127,9 @@ quadrantChart
     Form: [0.82, 0.23]
     NzLayout: [0.57, 0.44]
     ToastPositioner: [0.28, 0.18]
-    FormItemCol +3 tied: [0.25, 0.31]
+    FormItemCol +3 tied: [0.25, 0.35]
     ImageIcon: [0.21, 0.10]
-    TsConfigProvider: [0.21, 0.22]
+    TsConfigProvider: [0.21, 0.27]
     NzGraphDefs: [0.11, 0.43]
     RadioButton: [0.08, 0.39]
 ```
@@ -183,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/mentions/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `31de4d74a69d`
+- Read on 2026-12-04
+- Fingerprint `01ff561124de`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

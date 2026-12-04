@@ -39,13 +39,13 @@ failing:
 similar:
   - tusen-ai/naive-ui#src/equation/src/Equation.tsx:Equation
   - tusen-ai/naive-ui#src/collapse/src/CollapseItemContent.tsx:CollapseItemContent
-  - tusen-ai/naive-ui#src/loading-bar/src/LoadingBarProvider.tsx:LoadingBarProvider
   - NG-ZORRO/ng-zorro-antd#components/avatar/avatar-group.component.ts:NzAvatarGroup
   - NG-ZORRO/ng-zorro-antd#components/breadcrumb/breadcrumb-separator.component.ts:NzBreadCrumbSeparator
+  - NG-ZORRO/ng-zorro-antd#components/check-list/check-list-button.component.ts:NzCheckListButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 641fef63e8e5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 517963529f34
 ---
 
 # NzSubmenuInlineChild
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -102,12 +102,6 @@ radar-beta
 | Input defaults | API Design | 67% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Typed inputs | API Design | 67% | Every input declares its type. | Add types to every public input. Untyped: leavedClassName. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -133,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzSubmenuInlineChild: [0.93, 0.50] radius: 8, color: #1a7f37
-    Equation: [0.82, 0.10]
-    CollapseItemContent: [0.52, 0.30]
-    LoadingBarProvider: [0.47, 0.16]
-    NzAvatarGroup +10 tied: [0.46, 0.61]
-    NzFormItem: [0.43, 0.39]
-    ColorInputUnit: [0.13, 0.13]
-    DropdownGroup: [0.09, 0.22]
-    SelectionMenu: [0.08, 0.33]
+    Equation: [0.82, 0.27]
+    CollapseItemContent: [0.52, 0.41]
+    NzAvatarGroup +10 tied: [0.47, 0.58]
+    LoadingBarProvider: [0.46, 0.31]
+    NzFormItem: [0.44, 0.42]
+    ColorInputUnit: [0.12, 0.29]
+    DropdownGroup: [0.09, 0.35]
+    TableCaption: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -153,13 +147,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.12 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 | 0.14 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
-| 0.15 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.15 | 11 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 5 more |
+| 0.15 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.15 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
 | 0.17 | 1 | [ColorInputUnit](../tusen-ai-naive-ui/naive-ui-colorinputunit.md) |
 | 0.17 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
-| 0.18 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.18 | 1 | [TableCaption](../huntabyte-bits-ui/docs-tablecaption.md) |
+| 0.18 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.18 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
 | 0.18 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 | 0.18 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
@@ -170,8 +164,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.18 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
 | 0.18 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.18 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
 | 0.18 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
+| 0.18 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
 | 0.18 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
 | 0.19 | 3 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md) |
 
@@ -182,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/menu/submenu-inline-child.component.ts`
-- Read on 2026-12-02
-- Fingerprint `641fef63e8e5`
+- Read on 2026-12-04
+- Fingerprint `517963529f34`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

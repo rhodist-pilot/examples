@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/raycast/sub-item.svelte:SubItem
   - radix-ui/primitives#packages/react/direction/src/direction.tsx:DirectionProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8c17dfbdbc26
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5871288c47cf
 ---
 
 # StatusProvider
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 30%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -114,14 +114,13 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
-| Dependency weight | Performance | 37% | The component delivers 167.9 KB of code from outside its repository, most of it from @rc-component/form, @rc-component/async-validator, @rc-component/util. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Dependency weight | Performance | 37% | The component delivers 167.8 KB of code from outside its repository, most of it from @rc-component/form, @rc-component/async-validator, @rc-component/util. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -146,7 +145,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ItemHolder](antd-itemholder.md) | 51.1 |
+| [ItemHolder](antd-itemholder.md) | 59.6 |
 
 ## How it compares
 
@@ -157,13 +156,13 @@ quadrantChart
     y-axis Low quality --> High quality
     StatusProvider: [0.93, 0.50] radius: 8, color: #1a7f37
     SwitcherIconCom: [0.82, 0.44]
-    LocaleProvider: [0.69, 0.70]
-    Form.List: [0.60, 0.76]
-    SubItem: [0.56, 0.45]
+    LocaleProvider: [0.70, 0.70]
+    Form.List: [0.63, 0.76]
+    SubItem: [0.59, 0.45]
     DirectionProvider +1 tied: [0.46, 0.68]
     SizeContextProvider: [0.40, 0.90]
     DisabledContextProvider: [0.18, 0.90]
-    ClearPressResponder +2 tied: [0.08, 0.85]
+    ClearPressResponder +2 tied: [0.08, 0.86]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -181,26 +180,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
 | 0.25 | 1 | [SizeContextProvider](antd-sizecontextprovider.md) |
 | 0.26 | 1 | [DisabledContextProvider](antd-disabledcontextprovider.md) |
-| 0.27 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
+| 0.26 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
 | 0.27 | 1 | [NoCompactStyle](antd-nocompactstyle.md) |
 | 0.27 | 1 | [MotionWrapper](antd-motionwrapper.md) |
 | 0.27 | 1 | [EllipsisTooltip](antd-ellipsistooltip.md) |
-| 0.27 | 1 | [FormItemInput](antd-formiteminput.md) |
 | 0.27 | 1 | [FloatingProvider](../tailwindlabs-headlessui/headlessui-react-floatingprovider.md) |
 | 0.27 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
-| 0.27 | 1 | [FormItemLabel](antd-formitemlabel.md) |
-| 0.28 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
+| 0.27 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
+| 0.27 | 1 | [FormItemInput](antd-formiteminput.md) |
+| 0.28 | 1 | [FormItemLabel](antd-formitemlabel.md) |
 | 0.28 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
 | 0.28 | 8 | [Combobox.LeadingIcon](../leboncoin-spark-web/spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](../leboncoin-spark-web/spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](../leboncoin-spark-web/spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](../leboncoin-spark-web/spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](../leboncoin-spark-web/spark-ui-components-select-leadingicon.md), [SelectGroupProvider](../leboncoin-spark-web/spark-ui-components-selectgroupprovider.md) and 2 more |
 | 0.28 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
-| 0.29 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
-| 0.29 | 1 | [Item · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-item-item.md) |
-| 0.29 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
+| 0.28 | 1 | [Item · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-item-item.md) |
+| 0.28 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
+| 0.28 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
 | 0.29 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
 | 0.29 | 1 | [BorderBeam](antd-borderbeam.md) |
-| 0.30 | 1 | [Item · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-raycast-item-item.md) |
-| 0.30 | 1 | [Button.Group](antd-button-group.md) |
+| 0.29 | 1 | [Item · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-raycast-item-item.md) |
 | 0.30 | 1 | [Menu.Item](antd-menu-item.md) |
+| 0.30 | 1 | [Row](antd-components-grid-row-row.md) |
 
 > [!NOTE]
 >
@@ -209,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/form/FormItem/StatusProvider.tsx`
-- Read on 2026-12-02
-- Fingerprint `8c17dfbdbc26`
+- Read on 2026-12-04
+- Fingerprint `5871288c47cf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

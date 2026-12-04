@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/command/components/command-loading.svelte:CommandLoading
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/dialog/components/dialog-title.svelte:DialogTitle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 06d2bf0061dd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b4624fb3f79e
 ---
 
 # CommandList
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 20%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -148,12 +142,12 @@ quadrantChart
     y-axis Low quality --> High quality
     CommandList +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     AccordionHeader +2 tied: [0.82, 0.90]
-    CommandGroupHeading +14 tied: [0.76, 0.61]
+    CommandGroupHeading +14 tied: [0.77, 0.61]
     CommandEmpty +3 tied: [0.54, 0.90]
     RatingGroupItem +1 tied: [0.41, 0.77]
-    DateFieldInput +1 tied: [0.38, 0.90]
+    DateFieldInput +1 tied: [0.39, 0.90]
     CalendarDay +2 tied: [0.37, 0.60]
-    DateRangeFieldInput +1 tied: [0.08, 0.77]
+    DateRangeFieldInput +1 tied: [0.09, 0.77]
     SelectScrollDownButton +1 tied: [0.08, 0.90]
 ```
 
@@ -183,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/command/components/command-list.svelte`
-- Read on 2026-12-02
-- Fingerprint `06d2bf0061dd`
+- Read on 2026-12-04
+- Fingerprint `b4624fb3f79e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -45,9 +45,9 @@ similar:
   - ant-design/ant-design#components/color-picker/components/ColorRgbInput.tsx:ColorRgbInput
   - ant-design/ant-design#components/color-picker/components/ColorSteppers.tsx:ColorSteppers
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4f621e3c9f73
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ad812fa62a76
 ---
 
 # CalendarHeader
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -109,7 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,14 +146,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CalendarHeader: [0.93, 0.50] radius: 8, color: #1a7f37
-    FilterSearch: [0.82, 0.25]
-    ColorInput: [0.64, 0.13]
-    ColorHsbInput +1 tied: [0.54, 0.33]
-    ColorSteppers: [0.23, 0.30]
-    ColorTrigger: [0.09, 0.38]
-    Editable: [0.09, 0.90]
-    ColorAlphaInput +1 tied: [0.08, 0.33]
-    BackTop: [0.08, 0.37]
+    FilterSearch: [0.82, 0.26]
+    ColorInput: [0.64, 0.15]
+    ColorHsbInput +1 tied: [0.54, 0.34]
+    ColorSteppers: [0.23, 0.32]
+    ColorTrigger: [0.10, 0.39]
+    Editable: [0.09, 0.88]
+    ColorPresets: [0.08, 0.10]
+    ColorAlphaInput +1 tied: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -171,12 +170,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [ColorSteppers](antd-colorsteppers.md) |
 | 0.41 | 1 | [ColorTrigger](antd-colortrigger.md) |
 | 0.41 | 1 | [Editable](antd-editable.md) |
+| 0.42 | 1 | [ColorPresets](antd-colorpresets.md) |
 | 0.42 | 2 | [ColorAlphaInput](antd-coloralphainput.md), [ColorHexInput](antd-colorhexinput.md) |
 | 0.42 | 1 | [BackTop](antd-components-back-top-index-backtop.md) |
-| 0.42 | 1 | [ColorPresets](antd-colorpresets.md) |
 | 0.43 | 1 | [MasonryItem](antd-masonryitem.md) |
-| 0.43 | 1 | [CopyBtn](antd-copybtn.md) |
 | 0.43 | 1 | [Overlay](antd-components-popconfirm-purepanel-overlay.md) |
+| 0.43 | 1 | [CopyBtn](antd-copybtn.md) |
 | 0.44 | 1 | [ColorPicker](../react-component-color-picker/rc-component-color-picker-colorpicker.md) |
 | 0.44 | 1 | [Group](antd-components-checkbox-group-group.md) |
 | 0.44 | 1 | [Checkbox](../tailwindlabs-headlessui/headlessui-react-checkbox.md) |
@@ -189,20 +188,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [NoFormStyle](antd-noformstyle.md) |
 | 0.46 | 1 | [TourPanel](antd-tourpanel.md) |
 | 0.46 | 1 | [StatisticTimer](antd-statistictimer.md) |
-| 0.46 | 1 | [NzRateItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzrateitem.md) |
 | 0.46 | 1 | [PanelPicker](antd-panelpicker.md) |
 | 0.46 | 1 | [ThoughtChain.Item](../ant-design-x/ant-design-x-thoughtchain-item.md) |
+| 0.46 | 1 | [NzRateItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzrateitem.md) |
 | 0.46 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
 | 0.46 | 1 | [Transfer.Operation](antd-transfer-operation.md) |
 | 0.46 | 1 | [TransferHeader](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
 | 0.47 | 1 | [Input](../react-component-select/rc-component-select-input.md) |
-| 0.47 | 1 | [RefAutoComplete](antd-refautocomplete.md) |
 | 0.47 | 1 | [FilterMenu](../tusen-ai-naive-ui/naive-ui-filtermenu.md) |
-| 0.47 | 1 | [Line](antd-line.md) |
-| 0.47 | 1 | [ListItem](antd-components-transfer-listitem-listitem.md) |
+| 0.47 | 1 | [Indicator](../leboncoin-spark-android/spark-com-adevinta-spark-components-gauge-segmentedgauge-1b7266ed-indicator.md) |
+| 0.47 | 1 | [RefAutoComplete](antd-refautocomplete.md) |
 | 0.47 | 1 | [Switch](../tailwindlabs-headlessui/headlessui-react-switch.md) |
 | 0.47 | 1 | [AccordionItem](../mui-base-ui/base-ui-react-accordionitem.md) |
-| 0.47 | 1 | [Input.OTP](antd-input-otp.md) |
+| 0.47 | 1 | [Line](antd-line.md) |
+| 0.47 | 1 | [ListItem](antd-components-transfer-listitem-listitem.md) |
 
 > [!NOTE]
 >
@@ -211,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/calendar/Header.tsx`
-- Read on 2026-12-02
-- Fingerprint `4f621e3c9f73`
+- Read on 2026-12-04
+- Fingerprint `ad812fa62a76`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

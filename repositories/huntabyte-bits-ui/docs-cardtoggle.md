@@ -41,9 +41,9 @@ similar:
   - sveltejs/kit#tests/src/tests/utilities/bits-config/bits-config-dir-inherit-test.svelte:BitsConfigDirInheritTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/toggle-demo.svelte:ToggleDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b32bc70377c3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fd0ff7c0a107
 ---
 
 # CardToggle
@@ -132,10 +132,10 @@ div
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 81.1 |
-| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 81.0 |
+| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 81.8 |
+| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 81.7 |
 | Tabs.Root | `bits-ui` | _not audited_ |
-| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 82.7 |
+| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 83.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -148,9 +148,9 @@ quadrantChart
     y-axis Low quality --> High quality
     CardToggle: [0.93, 0.50] radius: 8, color: #1a7f37
     CheckboxDemoGroup: [0.82, 0.50]
-    TooltipDemoCustomAnchor: [0.70, 0.46]
+    TooltipDemoCustomAnchor: [0.69, 0.46]
     DateTimePicker: [0.65, 0.74]
-    BitsConfigDirInheritTest: [0.52, 0.90]
+    BitsConfigDirInheritTest: [0.51, 0.90]
     ToggleDemo: [0.20, 0.46]
     SwitchDemo: [0.18, 0.50]
     CopyPageDropdown: [0.16, 0.62]
@@ -179,19 +179,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.20 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.20 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) |
+| 0.20 | 1 | [OpenInStackblitz](docs-openinstackblitz.md) |
 | 0.21 | 1 | [CommandWrapper](docs-commandwrapper.md) |
-| 0.21 | 1 | [OpenInStackblitz](docs-openinstackblitz.md) |
 | 0.21 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
 | 0.21 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.21 | 1 | [ContextMenuRapidTest](../sveltejs-kit/tests-contextmenurapidtest.md) |
 | 0.21 | 1 | [LinkPreviewDemoTransition](docs-linkpreviewdemotransition.md) |
-| 0.21 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
 | 0.21 | 2 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md), [Carousel.Viewport](../leboncoin-spark-web/spark-ui-components-carousel-viewport.md) |
+| 0.21 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
 | 0.21 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
 | 0.21 | 3 | [RadioGroupDemo](docs-radiogroupdemo.md), [RadioGroupDemoDisabled](docs-radiogroupdemodisabled.md), [RadioGroupDemoReadonly](docs-radiogroupdemoreadonly.md) |
 | 0.21 | 1 | [Steps](docs-steps.md) |
 | 0.21 | 1 | [PopoverHideWhenDetachedTest](../sveltejs-kit/tests-popoverhidewhendetachedtest.md) |
-| 0.22 | 2 | [ContextMenuDemoTransition](docs-contextmenudemotransition.md), [TooltipDemo](docs-tooltipdemo.md) |
+| 0.21 | 2 | [ContextMenuDemoTransition](docs-contextmenudemotransition.md), [TooltipDemo](docs-tooltipdemo.md) |
 | 0.22 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.22 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
 | 0.22 | 1 | [TailwindIndicator](docs-tailwindindicator.md) |
@@ -208,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/homepage/card-toggle.svelte`
-- Read on 2026-12-02
-- Fingerprint `b32bc70377c3`
+- Read on 2026-12-04
+- Fingerprint `fd0ff7c0a107`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

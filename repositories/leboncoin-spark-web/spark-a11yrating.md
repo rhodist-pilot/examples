@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Chip.tsx:A11yChip
   - leboncoin/spark-web#e2e/a11y/pages/Divider.tsx:A11yDivider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d2180df21b9c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cd21edcb17ab
 ---
 
 # A11yRating
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -98,12 +98,6 @@ radar-beta
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -119,7 +113,7 @@ section
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Rating](spark-ui-components-rating.md) | `@spark-ui/components/rating` | 75.0 |
+| [Rating](spark-ui-components-rating.md) | `@spark-ui/components/rating` | 75.7 |
 
 ## How it compares
 
@@ -131,7 +125,7 @@ quadrantChart
     A11yRating: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yRatingDisplay: [0.82, 0.50]
     A11yStepper: [0.27, 0.50]
-    A11yPagination: [0.21, 0.38]
+    A11yPagination: [0.22, 0.38]
     A11yChip: [0.18, 0.10]
     A11yDivider: [0.17, 0.17]
     A11yToast: [0.12, 0.29]
@@ -165,8 +159,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [A11yCheckbox](spark-a11ycheckbox.md) |
 | 0.24 | 1 | [A11ySpinner](spark-a11yspinner.md) |
 | 0.25 | 1 | [A11yMeter](spark-a11ymeter.md) |
-| 0.25 | 1 | [A11ySkeleton](spark-a11yskeleton.md) |
 | 0.25 | 1 | [A11yRadioGroup](spark-a11yradiogroup.md) |
+| 0.25 | 1 | [A11ySkeleton](spark-a11yskeleton.md) |
 | 0.25 | 1 | [A11yIconButton](spark-a11yiconbutton.md) |
 | 0.25 | 1 | [AccordionContent](../radix-ui-primitives/radix-ui-react-accordion-accordioncontent.md) |
 | 0.25 | 1 | [A11yTextarea](spark-a11ytextarea.md) |
@@ -191,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Rating.tsx`
-- Read on 2026-12-02
-- Fingerprint `d2180df21b9c`
+- Read on 2026-12-04
+- Fingerprint `cd21edcb17ab`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/collapse/collapse-panel.component.ts:NzCollapsePanel
   - shoelace-style/webawesome#packages/webawesome/src/components/lightbox/lightbox.ts:WaLightbox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 710daad4cc61
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 071c6862bf15
 ---
 
 # WaCarousel
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 76% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -118,12 +118,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 160567 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 32141 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -192,8 +186,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.48 | 1 | [WaTree](awesome-me-webawesome-watree.md) |
 | 0.48 | 1 | [WaToastItem](awesome-me-webawesome-watoastitem.md) |
 | 0.48 | 1 | [NzCodeBox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcodebox.md) |
-| 0.49 | 1 | [NzInputWrapper](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzinputwrapper.md) |
 | 0.49 | 1 | [FileUpload.Dropzone](../leboncoin-spark-web/spark-ui-components-fileupload-dropzone.md) |
+| 0.49 | 1 | [NzInputWrapper](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzinputwrapper.md) |
 | 0.49 | 1 | [WaPopup](awesome-me-webawesome-wapopup.md) |
 | 0.49 | 1 | [A11yInput](../leboncoin-spark-web/spark-a11yinput.md) |
 | 0.49 | 1 | [WaSplitPanel](awesome-me-webawesome-wasplitpanel.md) |
@@ -211,13 +205,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.51 | 1 | [WaRandomContent](awesome-me-webawesome-warandomcontent.md) |
 | 0.51 | 1 | [A11yInputOTP](../leboncoin-spark-web/spark-a11yinputotp.md) |
 | 0.51 | 1 | [WaOption](awesome-me-webawesome-waoption.md) |
+| 0.51 | 2 | [SparkUITab](../leboncoin-spark-ios/spark-sparkuitab.md), [SparkUIXXX](../leboncoin-spark-ios/spark-snapshots-testing-template-code-sparkuixxx-5040afc4-sparkuixxx.md) |
 | 0.51 | 1 | [WaScroller](awesome-me-webawesome-wascroller.md) |
 | 0.51 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
 | 0.51 | 1 | [WaProgressBar](awesome-me-webawesome-waprogressbar.md) |
 | 0.51 | 1 | [A11yButton](../leboncoin-spark-web/spark-a11ybutton.md) |
 | 0.51 | 1 | [A11yBadge](../leboncoin-spark-web/spark-a11ybadge.md) |
 | 0.52 | 1 | [PopoverTrigger](../huntabyte-bits-ui/bits-ui-popovertrigger.md) |
-| 0.52 | 2 | [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackpreview.md), [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackpreview.md) |
 
 > [!NOTE]
 >
@@ -226,7 +220,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/carousel/carousel.ts`
-- Read on 2026-12-02
-- Fingerprint `710daad4cc61`
+- Read on 2026-12-04
+- Fingerprint `071c6862bf15`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

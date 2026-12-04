@@ -36,9 +36,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/TableBulkBar.tsx:Table.BulkBarSelectedCount
   - acme/design-system#feature-vue-indirection/src/Chip/Chip.ts:Chip
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5517a1cc549d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 27da25141a59
 ---
 
 # Tag
@@ -68,7 +68,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -93,7 +93,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -121,13 +120,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Tag: [0.93, 0.50] radius: 8, color: #1a7f37
-    Chip · fixture/feature-npm-peers: [0.82, 0.56]
-    ProgressTracker.StepLabel: [0.75, 0.58]
-    ProgressTracker.StepIndicator: [0.31, 0.44]
-    Table.BulkBarSelectedCount: [0.28, 0.56]
+    Chip · fixture/feature-npm-peers: [0.82, 0.57]
+    ProgressTracker.StepLabel: [0.75, 0.59]
+    ProgressTracker.StepIndicator: [0.30, 0.46]
+    Table.BulkBarSelectedCount: [0.28, 0.58]
     Chip · fixture/feature-vue-indirection: [0.24, 0.74]
     ConditionalPortal: [0.09, 0.12]
-    AnimatedHero: [0.09, 0.10]
+    AnimatedHero: [0.08, 0.10]
     TooltipScrollContainerTest: [0.08, 0.43]
 ```
 
@@ -152,13 +151,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [IconWrapper](../ant-design-ant-design/antd-iconwrapper.md) |
 | 0.32 | 1 | [MicroAnimationContentUIView](../leboncoin-spark-ios/spark-microanimationcontentuiview.md) |
 | 0.32 | 1 | [Banner · @fixture/feature-markdown-outliers](fixture-feature-markdown-outliers-banner.md) |
+| 0.32 | 1 | [Field](fixture-feature-react-composition-field.md) |
 | 0.32 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
-| 0.33 | 1 | [Field](fixture-feature-react-composition-field.md) |
-| 0.33 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
-| 0.33 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
+| 0.32 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
 | 0.33 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
-| 0.33 | 1 | [Home](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
+| 0.33 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
 | 0.33 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
+| 0.33 | 1 | [Home](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.33 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
 | 0.33 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
 | 0.33 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
@@ -166,11 +165,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 6 | [Badge · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
 | 0.33 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.33 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
-| 0.33 | 1 | [Anchor.Link](../ant-design-ant-design/antd-anchor-link.md) |
 | 0.33 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
+| 0.33 | 1 | [Anchor.Link](../ant-design-ant-design/antd-anchor-link.md) |
 | 0.33 | 1 | [Dropdown.ItemText](../leboncoin-spark-web/spark-ui-components-dropdown-itemtext.md) |
 | 0.33 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
-| 0.33 | 1 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md) |
+| 0.33 | 1 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md) |
 
 > [!NOTE]
 >
@@ -179,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `feature-unshipped-demo/src/Tag/Tag.tsx`
-- Read on 2026-12-02
-- Fingerprint `5517a1cc549d`
+- Read on 2026-12-04
+- Fingerprint `27da25141a59`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

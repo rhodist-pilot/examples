@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 73.71
+score: 72.9
 dimensions:
   accessibility: 0.6923
   api-design: 0.7143
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.7077
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 12
 failing:
   - component-description
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/chip/ChipIcon.tsx:ChipIcon
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Type/ToggleConfigurationItemView.swift:ToggleConfigurationItemView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0144adc46cc6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 68c717ac508a
 ---
 
 # SliderConfigurationItemView
 
-[← all components](../../README.md) · 73.7 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 72.9 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,8 +58,8 @@ fingerprint: 0144adc46cc6
 ```mermaid
 radar-beta
   title SliderConfigurationItemView
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SliderConfigurationItemView"]{0.692, 1.000, 0.714, 0.286, 0.708, 1.000, 1.000, 1.000, 0.000, 0.667, 0.500, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
+  curve c["SliderConfigurationItemView"]{0.692, 1.000, 0.714, 0.286, 0.708, 1.000, 1.000, 1.000, 0.000, 0.667, 0.500, 1.000}
   max 1
   min 0
   showLegend false
@@ -67,19 +67,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 3 of 4 · 1 could not be checked | 69%, below threshold |
+| Accessibility | 0.15 | 80% | 3 of 4 | 69%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 3 of 6 | 71% |
 | Documentation | 0.10 | 70% | 3 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
+
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -97,13 +99,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -125,7 +120,7 @@ ConfigurationItemView
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ConfigurationItemView](sparkdemo-configurationitemview.md) | — | 86.6 |
+| [ConfigurationItemView](sparkdemo-configurationitemview.md) | — | 86.1 |
 
 ## What is built on it
 
@@ -133,8 +128,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [DynamicTypeConfigurationItemView](sparkdemo-dynamictypeconfigurationitemview.md) | 72.9 |
-| [TypographyCustomView](sparkdemo-typographycustomview.md) | 72.9 |
+| [DynamicTypeConfigurationItemView](sparkdemo-dynamictypeconfigurationitemview.md) | 71.9 |
+| [TypographyCustomView](sparkdemo-typographycustomview.md) | 77.4 |
 
 ## How it compares
 
@@ -146,12 +141,12 @@ quadrantChart
     SliderConfigurationItemView: [0.93, 0.50] radius: 8, color: #1a7f37
     StepperConfigurationItemView: [0.82, 0.59]
     FileUploadPreviewFileViewer: [0.43, 0.26]
-    Chip.Content +1 tied: [0.21, 0.53]
+    Chip.Content +1 tied: [0.21, 0.59]
     ToggleConfigurationItemView: [0.19, 0.69]
-    SegmentedGauge.Label: [0.14, 0.70]
+    SegmentedGauge.Label: [0.14, 0.75]
     OptionalPickerConfigurationItemView: [0.13, 0.45]
     ColorSchemeConfigurationItemView: [0.13, 0.90]
-    Dropdown.ItemText: [0.08, 0.56]
+    Dropdown.ItemText: [0.08, 0.62]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -176,28 +171,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [CheckboxDemoCustom](../huntabyte-bits-ui/docs-checkboxdemocustom.md) |
 | 0.37 | 1 | [FileUploadFilesConfigurationView](sparkdemo-fileuploadfilesconfigurationview.md) |
 | 0.37 | 1 | [SwitchDemoCustom](../huntabyte-bits-ui/docs-switchdemocustom.md) |
+| 0.37 | 1 | [QuantityStepper](../acme-ios/acmeui-quantitystepper.md) |
 | 0.37 | 2 | [ProgressTrackerHorizontalView](sparkcomponentprogresstracker-progresstrackerhorizontalview.md), [ProgressTrackerVerticalView](sparkcomponentprogresstracker-progresstrackerverticalview.md) |
 | 0.37 | 1 | [PickerConfigurationItemView](sparkdemo-pickerconfigurationitemview.md) |
 | 0.37 | 2 | [MeterDemoCustom](../huntabyte-bits-ui/docs-meterdemocustom.md), [ProgressDemoCustom](../huntabyte-bits-ui/docs-progressdemocustom.md) |
-| 0.37 | 1 | [QuantityStepper](../acme-ios/acmeui-quantitystepper.md) |
 | 0.37 | 1 | [PropsTypeContentMobile](../huntabyte-bits-ui/docs-propstypecontentmobile.md) |
 | 0.37 | 1 | [ColorTokensConfigurationItemView](sparkdemo-colortokensconfigurationitemview.md) |
 | 0.37 | 1 | [Toc](../huntabyte-bits-ui/docs-toc.md) |
 | 0.37 | 1 | [TextareaGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-textareagroup-clearbutton.md) |
 | 0.37 | 1 | [RadioGroup.Radio](../leboncoin-spark-web/spark-ui-components-radiogroup-radio.md) |
 | 0.38 | 1 | [SparkToggle](sparkcomponentselectioncontrols-sparktoggle.md) |
-| 0.38 | 1 | [TextFieldConfigurationItemView](sparkdemo-textfieldconfigurationitemview.md) |
 | 0.38 | 1 | [Combobox.ItemText](../leboncoin-spark-web/spark-ui-components-combobox-itemtext.md) |
+| 0.38 | 1 | [TextFieldConfigurationItemView](sparkdemo-textfieldconfigurationitemview.md) |
 | 0.38 | 1 | [Accordion.ItemHeader](../leboncoin-spark-web/spark-ui-components-accordion-itemheader.md) |
 | 0.38 | 1 | [Checkbox](../leboncoin-spark-web/spark-ui-components-checkbox.md) |
-| 0.38 | 1 | [Dropdown.Divider](../leboncoin-spark-web/spark-ui-components-dropdown-divider.md) |
 | 0.38 | 1 | [ToolbarDemo](../huntabyte-bits-ui/docs-toolbardemo.md) |
+| 0.38 | 1 | [Dropdown.Divider](../leboncoin-spark-web/spark-ui-components-dropdown-divider.md) |
 | 0.38 | 2 | [Popover.Anchor](../leboncoin-spark-web/spark-ui-components-popover-anchor.md), [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) |
 | 0.38 | 1 | [ContextMenuTrigger](../radix-ui-primitives/radix-ui-react-context-menu-contextmenutrigger.md) |
 | 0.38 | 1 | [Menu.SubmenuTrigger](../leboncoin-spark-web/spark-ui-components-menu-submenutrigger.md) |
 | 0.38 | 1 | [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) |
-| 0.38 | 1 | [FormFieldMessage](../leboncoin-spark-web/spark-ui-components-formfieldmessage.md) |
-| 0.38 | 1 | [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md) |
+| 0.38 | 2 | [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md), [CheckboxIndicator](../leboncoin-spark-web/spark-ui-components-checkboxindicator.md) |
 
 > [!NOTE]
 >
@@ -206,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Type/SliderConfigurationItemView.swift`
-- Read on 2026-12-02
-- Fingerprint `0144adc46cc6`
+- Read on 2026-12-04
+- Fingerprint `68c717ac508a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

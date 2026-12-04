@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/descriptions/descriptions-item.component.ts:NzDescriptionsItem
   - NG-ZORRO/ng-zorro-antd#components/select/option-group.component.ts:NzOptionGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d257d9afeb05
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 638f00ec0571
 ---
 
 # NzOption
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 36%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -104,12 +104,6 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Typed inputs | API Design | 57% | Every input declares its type. | Add types to every public input. Untyped: nzDisabled, nzHide, nzCustomContent. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 1 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -133,10 +127,10 @@ quadrantChart
     NzGraphNode: [0.82, 0.43]
     NzSplitterPanel: [0.62, 0.52]
     CdkStep: [0.55, 0.10]
-    NzDescriptionsItem: [0.48, 0.62]
-    NzOptionGroup: [0.30, 0.70]
-    NzListItemAction: [0.17, 0.50]
-    NzCommentAction: [0.11, 0.62]
+    NzDescriptionsItem: [0.49, 0.62]
+    NzOptionGroup: [0.31, 0.70]
+    NzListItemAction: [0.18, 0.50]
+    NzCommentAction: [0.12, 0.62]
     Menu: [0.08, 0.79]
 ```
 
@@ -150,7 +144,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.22 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.23 | 1 | [NzSplitterPanel](ng-zorro-antd-nzsplitterpanel.md) |
-| 0.24 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
+| 0.23 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
 | 0.24 | 1 | [NzDescriptionsItem](ng-zorro-antd-nzdescriptionsitem.md) |
 | 0.25 | 1 | [NzOptionGroup](ng-zorro-antd-nzoptiongroup.md) |
 | 0.25 | 1 | [NzListItemAction](ng-zorro-antd-nzlistitemaction.md) |
@@ -162,8 +156,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
 | 0.27 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
 | 0.28 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
-| 0.28 | 1 | [NzCardTab](ng-zorro-antd-nzcardtab.md) |
 | 0.28 | 1 | [Focusable](../adobe-react-spectrum/react-aria-interactions-focusable.md) |
+| 0.28 | 1 | [NzCardTab](ng-zorro-antd-nzcardtab.md) |
 | 0.28 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.28 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.29 | 1 | [CdkTree](../angular-components/angular-cdk-cdktree.md) |
@@ -176,8 +170,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [RefForm](../react-component-field-form/rc-component-form-refform.md) |
 | 0.29 | 1 | [NzAffix](ng-zorro-antd-nzaffix.md) |
 | 0.29 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
-| 0.29 | 1 | [NzTreeView](ng-zorro-antd-components-tree-view-tree-nztreeview.md) |
 | 0.30 | 1 | [ComponentAnatomy](../shoelace-style-webawesome/awesome-me-webawesome-componentanatomy.md) |
+| 0.30 | 1 | [NzTreeView](ng-zorro-antd-components-tree-view-tree-nztreeview.md) |
 | 0.30 | 1 | [TabGroup](../leboncoin-spark-android/spark-tabgroup.md) |
 | 0.30 | 1 | [RefResizeObserver](../react-component-resize-observer/rc-component-resize-observer-refresizeobserver.md) |
 | 0.30 | 1 | [TrackScrollJank](../leboncoin-spark-android/spark-catalog-trackscrolljank.md) |
@@ -195,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/select/option.component.ts`
-- Read on 2026-12-02
-- Fingerprint `d257d9afeb05`
+- Read on 2026-12-04
+- Fingerprint `638f00ec0571`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

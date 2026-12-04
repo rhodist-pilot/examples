@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 84.82
+version: 5.1.0
+score: 82.59
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.4375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0.86
@@ -37,14 +37,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/CircularProgressIndicator.kt:CircularProgressIndicator
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progressbar/Progressbar.kt:Progressbar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4c1fdec4a3df
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e2791a017635
 ---
 
 # SparkLinearProgressIndicator
 
-[← all components](../../README.md) · 84.8 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 82.6 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -54,7 +54,7 @@ fingerprint: 4c1fdec4a3df
 radar-beta
   title SparkLinearProgressIndicator
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["SparkLinearProgressIndicator"]{1.000, 1.000, 0.438, 0.860, 0.333, 1.000, 1.000, 0.750, 1.000}
+  curve c["SparkLinearProgressIndicator"]{1.000, 1.000, 0.438, 0.860, 0.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -67,9 +67,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 3 of 7 | 44%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -96,7 +96,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,8 +120,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [LinearProgressIndicator](spark-linearprogressindicator.md) | 88.2 |
-| [LinearProgressIndicatorIndeterminate](spark-linearprogressindicatorindeterminate.md) | 88.2 |
+| [LinearProgressIndicator](spark-linearprogressindicator.md) | 88.6 |
+| [LinearProgressIndicatorIndeterminate](spark-linearprogressindicatorindeterminate.md) | 88.6 |
 
 ## How it compares
 
@@ -132,14 +131,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkLinearProgressIndicator: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkProgressbar: [0.82, 0.10]
-    SparkCircularProgressIndicator: [0.49, 0.48]
-    LinearProgressIndicator: [0.27, 0.58]
-    CircularProgressIndicator: [0.26, 0.56]
-    Progressbar: [0.24, 0.56]
-    LinearProgressIndicatorIndeterminate: [0.17, 0.58]
-    ProgressbarIndeterminate: [0.16, 0.56]
-    Spinner: [0.08, 0.58]
+    SparkProgressbar: [0.82, 0.30]
+    SparkCircularProgressIndicator: [0.49, 0.44]
+    LinearProgressIndicator: [0.26, 0.90]
+    CircularProgressIndicator: [0.25, 0.85]
+    Progressbar: [0.24, 0.85]
+    LinearProgressIndicatorIndeterminate: [0.16, 0.90]
+    ProgressbarIndeterminate: [0.15, 0.85]
+    Spinner: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -165,18 +164,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [TextFieldIcon](spark-textfieldicon.md) |
 | 0.24 | 1 | [ButtonImageView](../leboncoin-spark-ios/sparkcomponentbutton-buttonimageview.md) |
 | 0.24 | 1 | [Icon](spark-core-icon.md) |
-| 0.25 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
 | 0.25 | 1 | [PopoverContent](../huntabyte-bits-ui/docs-popovercontent.md) |
-| 0.25 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
+| 0.25 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
 | 0.25 | 2 | [PropsBindableBadge](../huntabyte-bits-ui/docs-propsbindablebadge.md), [PropsRequiredBadge](../huntabyte-bits-ui/docs-propsrequiredbadge.md) |
+| 0.25 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.26 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
 | 0.26 | 6 | [CheckboxInput](../huntabyte-bits-ui/bits-ui-checkboxinput.md), [DateFieldHiddenInput](../huntabyte-bits-ui/bits-ui-datefieldhiddeninput.md), [RadioGroupInput](../huntabyte-bits-ui/bits-ui-radiogroupinput.md), [RatingGroupInput](../huntabyte-bits-ui/bits-ui-ratinggroupinput.md), [SwitchInput](../huntabyte-bits-ui/bits-ui-switchinput.md), [TimeFieldHiddenInput](../huntabyte-bits-ui/bits-ui-timefieldhiddeninput.md) |
 | 0.26 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
+| 0.26 | 1 | [SparkSpinner](spark-sparkspinner.md) |
 | 0.26 | 3 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](../huntabyte-bits-ui/bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](../huntabyte-bits-ui/bits-ui-scrollareascrollbarscroll.md) |
 | 0.26 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
-| 0.26 | 1 | [SparkSpinner](spark-sparkspinner.md) |
-| 0.26 | 1 | [SparkTag](spark-sparktag.md) |
-| 0.26 | 1 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md) |
+| 0.26 | 2 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](../huntabyte-bits-ui/bits-ui-scrollareascrollbary.md) |
 
 > [!NOTE]
 >
@@ -185,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/progress/LinearProgressIndicator.kt`
-- Read on 2026-12-02
-- Fingerprint `4c1fdec4a3df`
+- Read on 2026-12-04
+- Fingerprint `e2791a017635`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

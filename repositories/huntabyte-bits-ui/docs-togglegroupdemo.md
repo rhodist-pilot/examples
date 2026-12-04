@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/homepage/home-toolbar.svelte:HomeToolbar
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-transition.svelte:TooltipDemoTransition
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ff7a1104f4da
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 648d1cae484b
 ---
 
 # ToggleGroupDemo
@@ -136,10 +136,10 @@ quadrantChart
     DialogOpenOnMountTest +1 tied: [0.61, 0.65]
     HomeToolbar: [0.59, 0.50]
     TooltipDemoTransition: [0.57, 0.50]
-    DropdownMenuInitiallyOpenTest: [0.27, 0.90]
+    DropdownMenuInitiallyOpenTest: [0.28, 0.90]
     TooltipPopoverTest: [0.17, 0.90]
     ContextMenuNestedTest: [0.17, 0.90]
-    AccordionDemoMultiple +2 tied: [0.08, 0.82]
+    AccordionDemoMultiple +2 tied: [0.08, 0.81]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -186,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/toggle-group-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `ff7a1104f4da`
+- Read on 2026-12-04
+- Fingerprint `648d1cae484b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

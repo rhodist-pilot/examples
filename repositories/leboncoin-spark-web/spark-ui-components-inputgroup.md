@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 71.37
+score: 72.11
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 0.7889
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.7292
   i18n: 0
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 13
 failing:
   - component-description
   - composed-content
@@ -31,7 +31,6 @@ failing:
   - input-defaults
   - input-documentation
   - null-tolerance
-  - peer-dependency-correctness
   - simple-functions
   - small-dependency-tree
   - translatable-text
@@ -44,14 +43,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/tabs/Tabs.tsx:Tabs
   - leboncoin/spark-web#packages/components/src/label/Label.tsx:Label
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7ac076c47999
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a028eeafd1d1
 ---
 
 # InputGroup
 
-[← all components](../../README.md) · 71.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 72.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +60,7 @@ fingerprint: 7ac076c47999
 radar-beta
   title InputGroup
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["InputGroup"]{1.000, 0.833, 0.729, 0.800, 0.167, 0.789, 0.792, 0.000, 0.000, 0.750, 1.000, 1.000}
+  curve c["InputGroup"]{1.000, 0.833, 0.729, 0.800, 0.167, 0.789, 0.882, 0.000, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -97,18 +96,19 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 9 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Complexity | Code Quality | 60% | No function in the component is too complex to follow. | The most complex function scores 18 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Input documentation | Documentation | 67% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: ref. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -134,7 +134,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TextareaGroup](spark-ui-components-textareagroup.md) | 75.9 |
+| [TextareaGroup](spark-ui-components-textareagroup.md) | 76.7 |
 
 ## How it compares
 
@@ -148,9 +148,9 @@ quadrantChart
     Meter: [0.81, 0.85]
     Progress: [0.76, 0.74]
     Tabs: [0.21, 0.88]
-    Label: [0.20, 0.61]
-    Layout: [0.11, 0.84]
-    Chip: [0.09, 0.63]
+    Label: [0.20, 0.62]
+    Layout: [0.12, 0.82]
+    Chip: [0.10, 0.64]
     FormField.StateMessage: [0.08, 0.55]
 ```
 
@@ -194,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/input/InputGroup.tsx`
-- Read on 2026-12-02
-- Fingerprint `7ac076c47999`
+- Read on 2026-12-04
+- Fingerprint `a028eeafd1d1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

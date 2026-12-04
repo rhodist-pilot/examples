@@ -42,9 +42,9 @@ similar:
   - tusen-ai/naive-ui#src/dropdown/src/DropdownMenu.tsx:DropdownMenu
   - tusen-ai/naive-ui#src/space/src/Space.tsx:Space
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 43982c3b8290
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bf651c945169
 ---
 
 # NzImageView
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 84057 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 8% | Gzipped bundle is 14551 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -135,14 +129,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzImageView: [0.93, 0.50] radius: 8, color: #1a7f37
-    Time: [0.82, 0.25]
-    Highlight: [0.70, 0.26]
-    NzSplitterPanel: [0.42, 0.35]
-    DropdownMenu: [0.28, 0.23]
+    Time: [0.82, 0.28]
+    Highlight: [0.70, 0.22]
+    NzSplitterPanel: [0.42, 0.33]
+    DropdownMenu: [0.28, 0.25]
     Space: [0.27, 0.17]
-    DropdownOption: [0.20, 0.10]
-    CascaderSelectMenu: [0.11, 0.25]
-    NotificationProvider: [0.08, 0.23]
+    DropdownOption: [0.19, 0.10]
+    CascaderSelectMenu: [0.10, 0.21]
+    NotificationProvider: [0.08, 0.25]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -172,32 +166,32 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.28 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
 | 0.28 | 1 | [TabPanel](../tailwindlabs-headlessui/headlessui-vue-tabpanel.md) |
-| 0.28 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
 | 0.28 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
+| 0.28 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
 | 0.28 | 1 | [NScrollbar](../tusen-ai-naive-ui/naive-ui-nscrollbar.md) |
 | 0.28 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.28 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
 | 0.28 | 1 | [Label](../tailwindlabs-headlessui/headlessui-vue-label.md) |
-| 0.28 | 1 | [UserAvatar](../leboncoin-spark-android/spark-useravatar.md) |
 | 0.28 | 1 | [Skeleton](../tusen-ai-naive-ui/naive-ui-skeleton.md) |
 | 0.28 | 1 | [Img](../huntabyte-bits-ui/docs-img.md) |
-| 0.29 | 1 | [Watermark](../tusen-ai-naive-ui/naive-ui-watermark.md) |
+| 0.28 | 1 | [UserAvatar](../leboncoin-spark-android/spark-useravatar.md) |
 | 0.29 | 1 | [Badge](../tusen-ai-naive-ui/naive-ui-badge.md) |
-| 0.29 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
+| 0.29 | 1 | [Watermark](../tusen-ai-naive-ui/naive-ui-watermark.md) |
 | 0.29 | 1 | [NzOptionGroup](ng-zorro-antd-nzoptiongroup.md) |
+| 0.29 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
 | 0.29 | 1 | [AcmeFormElement](../acme-design-system/fixture-feature-lit-base-class-acmeformelement.md) |
+| 0.29 | 1 | [UIControlStateImageView](../leboncoin-spark-ios/spark-uicontrolstateimageview.md) |
 | 0.29 | 1 | [Base](../ant-design-ant-design/antd-base.md) |
 | 0.29 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
-| 0.29 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
-| 0.29 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.29 | 1 | [NzOptionItemGroup](ng-zorro-antd-nzoptionitemgroup.md) |
-| 0.29 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
-| 0.29 | 1 | [Table](../tusen-ai-naive-ui/naive-ui-table.md) |
+| 0.29 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
+| 0.29 | 1 | [SparkUIIcon](../leboncoin-spark-ios/spark-sparkuiicon.md) |
+| 0.29 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 
 ## Where these numbers came from
 
 - Source: `components/experimental/image/image.component.ts`
-- Read on 2026-12-02
-- Fingerprint `43982c3b8290`
+- Read on 2026-12-04
+- Fingerprint `bf651c945169`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

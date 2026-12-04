@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/card/card-meta.component.ts:NzCardMeta
   - NG-ZORRO/ng-zorro-antd#components/select/option-item-group.component.ts:NzOptionItemGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0844f21b95b2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 14ffbcea98af
 ---
 
 # Typography.Text
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,12 +136,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Typography.Text: [0.93, 0.50] radius: 8, color: #1a7f37
     Row: [0.82, 0.68]
-    Typography.Paragraph: [0.53, 0.90]
-    Typography.Link: [0.43, 0.50]
+    Typography.Paragraph: [0.52, 0.90]
+    Typography.Link: [0.42, 0.50]
     NzCardMeta: [0.30, 0.52]
     NzOptionItemGroup: [0.14, 0.58]
     NzTabAddButton +1 tied: [0.11, 0.71]
-    Menu.Group +3 tied: [0.11, 0.77]
+    Menu.Group +3 tied: [0.11, 0.81]
     NzTableTitleFooter: [0.08, 0.52]
 ```
 
@@ -177,8 +176,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
 | 0.17 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.17 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
+| 0.17 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.17 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
-| 0.18 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.18 | 1 | [InternalMenu](antd-internalmenu.md) |
 | 0.18 | 1 | [NzListEmpty](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistempty.md) |
 | 0.18 | 1 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md) |
@@ -190,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/typography/Text.tsx`
-- Read on 2026-12-02
-- Fingerprint `0844f21b95b2`
+- Read on 2026-12-04
+- Fingerprint `14ffbcea98af`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

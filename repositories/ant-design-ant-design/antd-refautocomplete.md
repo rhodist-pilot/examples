@@ -47,9 +47,9 @@ similar:
   - ant-design/ant-design#components/tree-select/index.tsx:TreeSelect
   - ant-design/ant-design#components/popover/index.tsx:Popover
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fe7876826766
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: aa1819b32e3a
 ---
 
 # RefAutoComplete
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 14%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -122,7 +122,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,8 +148,8 @@ quadrantChart
     Masonry: [0.82, 0.40]
     Cascader: [0.68, 0.52]
     Select: [0.49, 0.71]
-    TreeSelect: [0.48, 0.64]
-    Popover: [0.30, 0.68]
+    TreeSelect: [0.47, 0.64]
+    Popover: [0.31, 0.68]
     Form.ErrorList: [0.10, 0.62]
     PureList · antd: [0.09, 0.51]
     ColorSteppers: [0.08, 0.10]
@@ -168,39 +167,39 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [Cascader](antd-cascader.md) |
 | 0.38 | 1 | [Select](antd-select.md) |
 | 0.38 | 1 | [TreeSelect](antd-treeselect.md) |
-| 0.40 | 1 | [Popover](antd-popover.md) |
-| 0.42 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
+| 0.39 | 1 | [Popover](antd-popover.md) |
+| 0.41 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
 | 0.42 | 1 | [PureList · antd](antd-components-notification-purelist-purelist.md) |
 | 0.42 | 1 | [ColorSteppers](antd-colorsteppers.md) |
 | 0.42 | 1 | [Listy](antd-listy.md) |
 | 0.42 | 1 | [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) |
-| 0.42 | 1 | [Anchor](antd-anchor.md) |
 | 0.42 | 1 | [PureList · antd](antd-components-message-purelist-purelist.md) |
+| 0.42 | 1 | [Anchor](antd-anchor.md) |
 | 0.42 | 1 | [Dropdown](antd-dropdown.md) |
 | 0.42 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
 | 0.43 | 1 | [ListItem](antd-components-upload-uploadlist-listitem-listitem.md) |
 | 0.43 | 1 | [Steps](antd-components-steps-index-steps.md) |
 | 0.43 | 1 | [BackTop](antd-components-back-top-index-backtop.md) |
 | 0.43 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
-| 0.43 | 1 | [Collapse](antd-collapse.md) |
 | 0.43 | 1 | [Segmented](antd-segmented.md) |
 | 0.43 | 1 | [Form.List](antd-form-list.md) |
+| 0.43 | 1 | [Collapse](antd-collapse.md) |
 | 0.44 | 1 | [CopyBtn](antd-copybtn.md) |
 | 0.44 | 1 | [NgAntdColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-ngantdcolorblock.md) |
+| 0.44 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
 | 0.44 | 1 | [NzBadgeSup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbadgesup.md) |
 | 0.44 | 1 | [PurePanel · antd](antd-components-float-button-purepanel-purepanel.md) |
-| 0.44 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
 | 0.44 | 1 | [SingleColorSlider](antd-singlecolorslider.md) |
-| 0.44 | 1 | [Pagination](antd-pagination.md) |
 | 0.44 | 1 | [Input.Password](antd-input-password.md) |
+| 0.44 | 1 | [Pagination](antd-pagination.md) |
 | 0.45 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
 | 0.45 | 1 | [ButtonGroup](../leboncoin-spark-android/spark-catalog-buttongroup.md) |
-| 0.45 | 1 | [NzSubMenuTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenutitle.md) |
 | 0.45 | 1 | [PurePanel · antd](antd-components-modal-purepanel-purepanel.md) |
-| 0.45 | 1 | [NoFormStyle](antd-noformstyle.md) |
+| 0.45 | 1 | [NzSubMenuTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenutitle.md) |
 | 0.45 | 1 | [Image.PreviewGroup](antd-image-previewgroup.md) |
-| 0.45 | 1 | [NzColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcolorblock.md) |
+| 0.45 | 1 | [NoFormStyle](antd-noformstyle.md) |
 | 0.45 | 1 | [OverrideProvider](antd-overrideprovider.md) |
+| 0.45 | 1 | [NzColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcolorblock.md) |
 | 0.45 | 1 | [Input.TextArea](antd-input-textarea.md) |
 | 0.45 | 2 | [ColorAlphaInput](antd-coloralphainput.md), [ColorHexInput](antd-colorhexinput.md) |
 
@@ -211,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/auto-complete/AutoComplete.tsx`
-- Read on 2026-12-02
-- Fingerprint `fe7876826766`
+- Read on 2026-12-04
+- Fingerprint `aa1819b32e3a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

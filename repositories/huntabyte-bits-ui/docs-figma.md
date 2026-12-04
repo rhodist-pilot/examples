@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/linear/icons/assign-to-me.svelte:AssignToMe
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/linear/icons/change-priority.svelte:ChangePriority
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5223c6207e74
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6b9a4499af44
 ---
 
 # Figma
@@ -138,13 +138,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Figma +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     Projects +1 tied: [0.82, 0.50]
-    AssignToMe +1 tied: [0.70, 0.50]
-    ChangeStatus +5 tied: [0.59, 0.50]
-    AssignTo +21 tied: [0.47, 0.50]
-    MobileMenuIcon: [0.47, 0.73]
-    Vercel: [0.28, 0.82]
-    Simple: [0.14, 0.90]
-    Empty: [0.08, 0.90]
+    AssignToMe +1 tied: [0.69, 0.50]
+    Slack: [0.57, 0.50]
+    ChangeStatus +4 tied: [0.57, 0.50]
+    MobileMenuIcon: [0.44, 0.73]
+    AssignTo +21 tied: [0.44, 0.50]
+    Vercel: [0.24, 0.82]
+    Simple: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -158,9 +158,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.00 | 1 | [Docs](docs-docs.md) |
 | 0.01 | 2 | [Projects](docs-components-examples-command-vercel-icons-projects-da4b53fe-projects.md), [Teams](docs-teams.md) |
 | 0.02 | 2 | [AssignToMe](docs-assigntome.md), [ChangePriority](docs-changepriority.md) |
-| 0.03 | 6 | [ChangeStatus](docs-changestatus.md), [Contact](docs-contact.md), [Copy](docs-copy.md), [Plus](docs-plus.md), [Slack](docs-slack.md), [Youtube](docs-youtube.md) |
-| 0.04 | 22 | [AssignTo](docs-assignto.md), [Avatar](docs-avatar.md), [Badge](docs-docs-src-lib-components-examples-command-framer-icons-badge-badge.md), [Button](docs-docs-src-lib-components-examples-command-framer-icons-button-button.md), [ChangeLabels](docs-changelabels.md), [Container](docs-container.md) and 16 more |
+| 0.03 | 1 | [Slack](docs-slack.md) |
+| 0.03 | 5 | [ChangeStatus](docs-changestatus.md), [Contact](docs-contact.md), [Copy](docs-copy.md), [Plus](docs-plus.md), [Youtube](docs-youtube.md) |
 | 0.04 | 1 | [MobileMenuIcon](docs-mobilemenuicon.md) |
+| 0.04 | 22 | [AssignTo](docs-assignto.md), [Avatar](docs-avatar.md), [Badge](docs-docs-src-lib-components-examples-command-framer-icons-badge-badge.md), [Button](docs-docs-src-lib-components-examples-command-framer-icons-button-button.md), [ChangeLabels](docs-changelabels.md), [Container](docs-container.md) and 16 more |
 | 0.06 | 1 | [Vercel](docs-vercel.md) |
 | 0.08 | 1 | [Simple](../ant-design-ant-design/antd-simple.md) |
 | 0.08 | 1 | [Empty](../ant-design-ant-design/antd-components-empty-empty-empty.md) |
@@ -173,7 +174,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/icons/figma.svelte`
-- Read on 2026-12-02
-- Fingerprint `5223c6207e74`
+- Read on 2026-12-04
+- Fingerprint `6b9a4499af44`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

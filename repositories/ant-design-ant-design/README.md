@@ -6,7 +6,6 @@
 | :--- | :--- | ---: | ---: |
 | [EllipsisMeasure](antd-ellipsismeasure.md) | `antd` | 49.0 | 18 |
 | [FilterDropdown](antd-filterdropdown.md) | `antd` | 49.3 | 17 |
-| [ItemHolder](antd-itemholder.md) | `antd` | 51.1 | 15 |
 | [UploadList](antd-uploadlist.md) | `antd` | 53.0 | 18 |
 | [MotionContent](antd-motioncontent.md) | `antd` | 55.0 | 13 |
 | [ListItem](antd-components-upload-uploadlist-listitem-listitem.md) | `antd` | 55.3 | 18 |
@@ -24,6 +23,7 @@
 | [Alert.ErrorBoundary](antd-alert-errorboundary.md) | `antd` | 59.2 | 14 |
 | [FilterSearch](antd-filtersearch.md) | `antd` | 59.5 | 14 |
 | [Tooltip.UniqueProvider](antd-tooltip-uniqueprovider.md) | `antd` | 59.5 | 12 |
+| [ItemHolder](antd-itemholder.md) | `antd` | 59.6 | 14 |
 | [Indicator](antd-indicator.md) | `antd` | 60.2 | 12 |
 | [ColorSteppers](antd-colorsteppers.md) | `antd` | 60.6 | 14 |
 | [ColorAlphaInput](antd-coloralphainput.md) | `antd` | 61.2 | 14 |
@@ -41,7 +41,6 @@
 | [Pagination](antd-pagination.md) | `antd` | 62.8 | 18 |
 | [Looper](antd-looper.md) | `antd` | 63.1 | 15 |
 | [ColorClear](antd-colorclear.md) | `antd` | 63.4 | 15 |
-| [Steps](antd-components-progress-steps-steps.md) | `antd` | 63.5 | 12 |
 | [CalendarHeader](antd-calendarheader.md) | `antd` | 64.8 | 15 |
 | [FilterDropdownMenuWrapper](antd-filterdropdownmenuwrapper.md) | `antd` | 64.8 | 12 |
 | [GradientColorBar](antd-gradientcolorbar.md) | `antd` | 64.8 | 11 |
@@ -189,6 +188,7 @@
 | [CollapsePanel](antd-collapsepanel.md) | `antd` | 75.6 | 10 |
 | [Input.TextArea](antd-input-textarea.md) | `antd` | 75.7 | 10 |
 | [Drawer](antd-drawer.md) | `antd` | 75.7 | 13 |
+| [Steps](antd-components-progress-steps-steps.md) | `antd` | 75.8 | 11 |
 | [ConfirmContent](antd-confirmcontent.md) | `antd` | 75.8 | 11 |
 | [Collapse](antd-collapse.md) | `antd` | 75.9 | 11 |
 | [Paragraph](antd-paragraph.md) | `antd` | 76.0 | 11 |

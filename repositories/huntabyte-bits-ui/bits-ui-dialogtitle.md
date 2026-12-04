@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/command/components/command-separator.svelte:CommandSeparator
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/dialog/components/dialog-overlay.svelte:DialogOverlay
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dc89f0234e59
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3283a729794a
 ---
 
 # DialogTitle
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -148,16 +142,18 @@ quadrantChart
     y-axis Low quality --> High quality
     DialogTitle +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     CommandEmpty +3 tied: [0.82, 0.50]
-    CommandList +2 tied: [0.71, 0.10]
-    RatingGroupItem +1 tied: [0.66, 0.34]
-    DateFieldInput +1 tied: [0.62, 0.50]
-    AccordionContent +19 tied: [0.35, 0.30]
-    DateRangeFieldInput +1 tied: [0.29, 0.34]
-    SelectScrollDownButton +1 tied: [0.29, 0.50]
-    CalendarDay +2 tied: [0.08, 0.14]
+    CommandList +2 tied: [0.66, 0.10]
+    RatingGroupItem +1 tied: [0.59, 0.34]
+    DateFieldInput +1 tied: [0.56, 0.50]
+    CommandGroupHeading +14 tied: [0.16, 0.16]
+    AccordionContent +4 tied: [0.16, 0.74]
+    DateRangeFieldInput +1 tied: [0.09, 0.34]
+    SelectScrollDownButton +1 tied: [0.08, 0.50]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+
+The chart shows only the closest components, so the labels stay readable. The table below lists more.
 
 ### Closest matches
 
@@ -168,19 +164,20 @@ quadrantChart
 | 0.02 | 3 | [CommandList](bits-ui-commandlist.md), [PinInputCell](bits-ui-pininputcell.md), [ScrollAreaThumbImpl](bits-ui-scrollareathumbimpl.md) |
 | 0.02 | 2 | [RatingGroupItem](bits-ui-ratinggroupitem.md), [TabsContent](bits-ui-tabscontent.md) |
 | 0.02 | 2 | [DateFieldInput](bits-ui-datefieldinput.md), [TimeFieldInput](bits-ui-timefieldinput.md) |
-| 0.02 | 20 | [AccordionContent](bits-ui-accordioncontent.md), [CollapsibleContent](bits-ui-collapsiblecontent.md), [CommandGroup](bits-ui-commandgroup.md), [CommandGroupHeading](bits-ui-commandgroupheading.md), [CommandViewport](bits-ui-commandviewport.md), [DateFieldLabel](bits-ui-datefieldlabel.md) and 14 more |
+| 0.02 | 15 | [CommandGroupHeading](bits-ui-commandgroupheading.md), [CommandViewport](bits-ui-commandviewport.md), [DateFieldLabel](bits-ui-datefieldlabel.md), [DatePickerCalendar](bits-ui-datepickercalendar.md), [DateRangePickerCalendar](bits-ui-daterangepickercalendar.md), [DialogDescription](bits-ui-dialogdescription.md) and 9 more |
+| 0.02 | 5 | [AccordionContent](bits-ui-accordioncontent.md), [CollapsibleContent](bits-ui-collapsiblecontent.md), [CommandGroup](bits-ui-commandgroup.md), [Separator](bits-ui-separator.md), [Toolbar](bits-ui-toolbar.md) |
 | 0.02 | 2 | [DateRangeFieldInput](bits-ui-daterangefieldinput.md), [TimeRangeFieldInput](bits-ui-timerangefieldinput.md) |
 | 0.02 | 2 | [SelectScrollDownButton](bits-ui-selectscrolldownbutton.md), [SelectScrollUpButton](bits-ui-selectscrollupbutton.md) |
 | 0.03 | 3 | [CalendarDay](bits-ui-calendarday.md), [CalendarHeading](bits-ui-calendarheading.md), [RangeCalendarDay](bits-ui-rangecalendarday.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 20. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 15. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/dialog/components/dialog-title.svelte`
-- Read on 2026-12-02
-- Fingerprint `dc89f0234e59`
+- Read on 2026-12-04
+- Fingerprint `3283a729794a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

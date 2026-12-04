@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/avatar/avatar-group.component.ts:NzAvatarGroup
   - NG-ZORRO/ng-zorro-antd#components/breadcrumb/breadcrumb-separator.component.ts:NzBreadCrumbSeparator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7fcc98794a91
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 853fd48fb4bc
 ---
 
 # NzSpaceCompact
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -106,12 +106,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 37% | Raw bundle is 34853 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -138,13 +132,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzSpaceCompact: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCollapse: [0.82, 0.52]
-    NzLayout: [0.53, 0.44]
-    NzFormItem: [0.18, 0.21]
+    NzLayout: [0.53, 0.45]
+    NzFormItem: [0.18, 0.27]
     NzAvatarGroup +10 tied: [0.15, 0.48]
-    NzGraphEdge: [0.11, 0.19]
-    Layout: [0.10, 0.72]
-    CollapseItemContent: [0.09, 0.10]
-    RadioGroupItem: [0.08, 0.39]
+    NzGraphEdge: [0.11, 0.25]
+    Layout: [0.10, 0.67]
+    CollapseItemContent: [0.09, 0.26]
+    Form: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -161,22 +155,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 11 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 5 more |
 | 0.21 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.21 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
-| 0.22 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
-| 0.22 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
+| 0.21 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.22 | 1 | [Form](../ant-design-compatible/ant-design-compatible-form.md) |
+| 0.22 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
 | 0.22 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.22 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.22 | 1 | [Menu](../tailwindlabs-headlessui/headlessui-react-menu.md) |
 | 0.22 | 1 | [Select](../leboncoin-spark-web/spark-ui-components-select.md) |
-| 0.22 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.22 | 1 | [Root](../leboncoin-spark-web/spark-ui-components-root.md) |
+| 0.22 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.22 | 1 | [LinkBox](../leboncoin-spark-web/spark-ui-components-linkbox.md) |
 | 0.23 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
 | 0.23 | 1 | [TableCaption](../huntabyte-bits-ui/docs-tablecaption.md) |
 | 0.23 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 | 0.23 | 1 | [TextareaGroup](../leboncoin-spark-web/spark-ui-components-textareagroup.md) |
-| 0.23 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.23 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
+| 0.23 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.23 | 1 | [NzCommentAction](ng-zorro-antd-nzcommentaction.md) |
 | 0.23 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.23 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
@@ -188,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/space/space-compact.component.ts`
-- Read on 2026-12-02
-- Fingerprint `7fcc98794a91`
+- Read on 2026-12-04
+- Fingerprint `853fd48fb4bc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

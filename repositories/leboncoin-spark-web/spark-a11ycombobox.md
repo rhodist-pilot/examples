@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Meter.tsx:A11yMeter
   - leboncoin/spark-web#e2e/a11y/pages/Select.tsx:A11ySelect
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 61a832b546d2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1c0e6d4ace9b
 ---
 
 # A11yCombobox
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -107,12 +107,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 19% | The component delivers 418.9 KB of code from outside its repository, most of it from downshift, @floating-ui/core, prop-types. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -179,16 +173,16 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Combobox | `@spark-ui/components/combobox` | _not audited_ |
-| [Combobox.ClearButton](spark-ui-components-combobox-clearbutton.md) | `@spark-ui/components/combobox` | 78.1 |
-| [Combobox.Disclosure](spark-ui-components-combobox-disclosure.md) | `@spark-ui/components/combobox` | 77.2 |
-| [Combobox.Empty](spark-ui-components-combobox-empty.md) | `@spark-ui/components/combobox` | 77.3 |
-| [Combobox.Input](spark-ui-components-combobox-input.md) | `@spark-ui/components/combobox` | 79.1 |
-| [Combobox.Item](spark-ui-components-combobox-item.md) | `@spark-ui/components/combobox` | 76.5 |
-| [Combobox.Items](spark-ui-components-combobox-items.md) | `@spark-ui/components/combobox` | 74.8 |
-| [Combobox.LeadingIcon](spark-ui-components-combobox-leadingicon.md) | `@spark-ui/components/combobox` | 71.0 |
-| [Combobox.Popover](spark-ui-components-combobox-popover.md) | `@spark-ui/components/combobox` | 76.4 |
-| [Combobox.SelectedItems](spark-ui-components-combobox-selecteditems.md) | `@spark-ui/components/combobox` | 68.1 |
-| [Combobox.Trigger](spark-ui-components-combobox-trigger.md) | `@spark-ui/components/combobox` | 69.8 |
+| [Combobox.ClearButton](spark-ui-components-combobox-clearbutton.md) | `@spark-ui/components/combobox` | 78.8 |
+| [Combobox.Disclosure](spark-ui-components-combobox-disclosure.md) | `@spark-ui/components/combobox` | 77.9 |
+| [Combobox.Empty](spark-ui-components-combobox-empty.md) | `@spark-ui/components/combobox` | 78.0 |
+| [Combobox.Input](spark-ui-components-combobox-input.md) | `@spark-ui/components/combobox` | 79.8 |
+| [Combobox.Item](spark-ui-components-combobox-item.md) | `@spark-ui/components/combobox` | 77.2 |
+| [Combobox.Items](spark-ui-components-combobox-items.md) | `@spark-ui/components/combobox` | 75.4 |
+| [Combobox.LeadingIcon](spark-ui-components-combobox-leadingicon.md) | `@spark-ui/components/combobox` | 71.7 |
+| [Combobox.Popover](spark-ui-components-combobox-popover.md) | `@spark-ui/components/combobox` | 77.1 |
+| [Combobox.SelectedItems](spark-ui-components-combobox-selecteditems.md) | `@spark-ui/components/combobox` | 68.8 |
+| [Combobox.Trigger](spark-ui-components-combobox-trigger.md) | `@spark-ui/components/combobox` | 70.4 |
 | [PenOutline](spark-ui-icons-penoutline.md) | `@spark-ui/icons/PenOutline` | 61.9 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -255,15 +249,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [A11yKbd](spark-a11ykbd.md) |
 | 0.28 | 1 | [A11yAlertDialog](spark-a11yalertdialog.md) |
 | 0.29 | 1 | [A11yDialog](spark-a11ydialog.md) |
-| 0.30 | 1 | [A11ySlider](spark-a11yslider.md) |
 | 0.30 | 1 | [A11yButton](spark-a11ybutton.md) |
+| 0.30 | 1 | [A11ySlider](spark-a11yslider.md) |
 | 0.30 | 1 | [DropdownWithinDialog](spark-dropdownwithindialog.md) |
 | 0.30 | 1 | [TooltipDemoTether](../huntabyte-bits-ui/docs-tooltipdemotether.md) |
 
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Combobox.tsx`
-- Read on 2026-12-02
-- Fingerprint `61a832b546d2`
+- Read on 2026-12-04
+- Fingerprint `1c0e6d4ace9b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

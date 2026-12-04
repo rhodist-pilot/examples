@@ -43,9 +43,9 @@ similar:
   - react-component/mentions#es/Mentions.js:Mentions
   - react-component/table#es/FixedHolder/index.js:FixedHolder
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 006c90d26fe5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1639fc205fa6
 ---
 
 # SenderSwitch
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 69% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -115,9 +115,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -169,20 +167,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) |
 | 0.36 | 1 | [Cascader](../react-component-cascader/rc-component-cascader-cascader.md) |
 | 0.36 | 1 | [Collapse](../react-component-collapse/rc-component-collapse-collapse.md) |
-| 0.36 | 1 | [QRCode](../ant-design-ant-design/antd-qrcode.md) |
 | 0.36 | 1 | [PanelContent](../react-component-collapse/rc-component-collapse-panelcontent.md) |
-| 0.36 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2019-ui-removescroll.md) |
+| 0.36 | 1 | [QRCode](../ant-design-ant-design/antd-qrcode.md) |
 | 0.36 | 1 | [ToggleGroup](../mui-base-ui/base-ui-react-togglegroup.md) |
+| 0.36 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2019-ui-removescroll.md) |
 | 0.36 | 1 | [ResizableTextArea](../react-component-input/rc-component-input-resizabletextarea.md) |
 | 0.36 | 1 | [SelectProvider](../leboncoin-spark-web/spark-ui-components-selectprovider.md) |
 | 0.36 | 1 | [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) |
-| 0.36 | 2 | [NextScript · next](../vercel-next-js/next-nextscript.md), [NextScript · next](../vercel-next-js/next-nextscript.md) |
 | 0.36 | 1 | [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) |
+| 0.36 | 2 | [NextScript · next](../vercel-next-js/next-nextscript.md), [NextScript · next](../vercel-next-js/next-nextscript.md) |
 | 0.37 | 1 | [Checkbox · @rc-component/checkbox](../react-component-checkbox/rc-component-checkbox-checkbox.md) |
 | 0.37 | 1 | [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) |
 | 0.37 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
-| 0.37 | 1 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) |
 | 0.37 | 1 | [SelectPopup](../mui-base-ui/base-ui-react-selectpopup.md) |
+| 0.37 | 1 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) |
 | 0.37 | 1 | [TabsRoot](../mui-base-ui/base-ui-react-tabsroot.md) |
 | 0.37 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
 | 0.37 | 1 | [Sources](ant-design-x-sources.md) |
@@ -197,8 +195,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [RadioGroup](../mui-base-ui/base-ui-react-radiogroup.md) |
 | 0.38 | 1 | [Filler](../react-component-virtual-list/rc-component-virtual-list-filler.md) |
 | 0.39 | 1 | [ColorPicker · antd](../ant-design-ant-design/antd-colorpicker.md) |
-| 0.39 | 1 | [Dropdown](../react-component-dropdown/rc-component-dropdown-dropdown.md) |
 | 0.39 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
+| 0.39 | 1 | [Dropdown](../react-component-dropdown/rc-component-dropdown-dropdown.md) |
 
 > [!NOTE]
 >
@@ -207,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/sender/SenderSwitch.js`
-- Read on 2026-12-02
-- Fingerprint `006c90d26fe5`
+- Read on 2026-12-04
+- Fingerprint `1639fc205fa6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

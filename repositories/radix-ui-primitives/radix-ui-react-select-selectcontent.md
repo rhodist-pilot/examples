@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/navigation-menu/src/navigation-menu.tsx:NavigationMenuIndicator
   - radix-ui/primitives#packages/react/navigation-menu/src/navigation-menu.tsx:NavigationMenuViewport
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e8a65267d302
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1a9c57e43d96
 ---
 
 # SelectContent
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -135,7 +135,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -197,8 +196,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
 | 0.20 | 1 | [SelectValue](radix-ui-react-select-selectvalue.md) |
 | 0.20 | 1 | [SelectLabel](radix-ui-react-select-selectlabel.md) |
-| 0.21 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
 | 0.21 | 1 | [Toast](radix-ui-react-toast-toast.md) |
+| 0.21 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
 | 0.21 | 1 | [PortalGroup](../tailwindlabs-headlessui/headlessui-react-portalgroup.md) |
 | 0.21 | 2 | [DialogContent](radix-ui-react-dialog-dialogcontent.md), [PopoverContent](radix-ui-react-popover-popovercontent.md) |
 | 0.21 | 1 | [TooltipArrow](radix-ui-react-tooltip-tooltiparrow.md) |
@@ -222,7 +221,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/select/src/select.tsx`
-- Read on 2026-12-02
-- Fingerprint `e8a65267d302`
+- Read on 2026-12-04
+- Fingerprint `1a9c57e43d96`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

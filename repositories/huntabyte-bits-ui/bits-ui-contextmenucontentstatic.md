@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-content.svelte:MenuContent
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-content-static.svelte:MenuContentStatic
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a01a42a84f03
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 15cdf543bb28
 ---
 
 # ContextMenuContentStatic
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 64% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 47% | The component delivers 111.4 KB of code from outside its repository, most of it from runed, tabbable, svelte-toolbelt. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 1 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -149,14 +143,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ContextMenuContentStatic +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    DropdownMenuContentStatic +3 tied: [0.82, 0.49]
-    PopoverContent: [0.75, 0.50]
-    SelectContentStatic: [0.65, 0.47]
-    MenuSubContentStatic: [0.58, 0.50]
-    ContextMenuContent +2 tied: [0.53, 0.48]
-    TooltipContent: [0.49, 0.42]
-    LinkPreviewContentStatic +1 tied: [0.48, 0.44]
-    PopperLayerInner: [0.08, 0.10]
+    DropdownMenuContentStatic +3 tied: [0.82, 0.47]
+    PopoverContent: [0.75, 0.52]
+    SelectContentStatic: [0.65, 0.34]
+    MenuSubContentStatic: [0.58, 0.49]
+    ContextMenuContent +2 tied: [0.53, 0.41]
+    TooltipContent: [0.49, 0.10]
+    LinkPreviewContentStatic +1 tied: [0.48, 0.19]
+    NavigationMenuContentImpl: [0.08, 0.25]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -175,15 +169,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.06 | 3 | [ContextMenuContent](bits-ui-contextmenucontent.md), [LinkPreviewContent](bits-ui-linkpreviewcontent.md), [MenuSubContent](bits-ui-menusubcontent.md) |
 | 0.07 | 1 | [TooltipContent](bits-ui-tooltipcontent.md) |
 | 0.07 | 2 | [LinkPreviewContentStatic](bits-ui-linkpreviewcontentstatic.md), [TooltipContentStatic](bits-ui-tooltipcontentstatic.md) |
-| 0.12 | 1 | [PopperLayerInner](bits-ui-popperlayerinner.md) |
 | 0.12 | 1 | [NavigationMenuContentImpl](bits-ui-navigationmenucontentimpl.md) |
+| 0.12 | 1 | [PopperLayerInner](bits-ui-popperlayerinner.md) |
 | 0.12 | 1 | [PopperLayer](bits-ui-popperlayer.md) |
 | 0.13 | 1 | [DialogContent](bits-ui-dialogcontent.md) |
 | 0.13 | 1 | [AlertDialogContent](bits-ui-alertdialogcontent.md) |
 | 0.14 | 2 | [MenubarContent](bits-ui-menubarcontent.md), [MenubarContentStatic](bits-ui-menubarcontentstatic.md) |
 | 0.17 | 1 | [AvatarImage](bits-ui-avatarimage.md) |
-| 0.17 | 1 | [NavigationMenuViewport](bits-ui-navigationmenuviewport.md) |
 | 0.17 | 1 | [ScrollAreaScrollbar](bits-ui-scrollareascrollbar.md) |
+| 0.17 | 1 | [NavigationMenuViewport](bits-ui-navigationmenuviewport.md) |
 | 0.18 | 1 | [PopperLayerForceMount](bits-ui-popperlayerforcemount.md) |
 | 0.19 | 1 | [ScrollAreaThumb](bits-ui-scrollareathumb.md) |
 | 0.19 | 1 | [FocusScope](bits-ui-focusscope.md) |
@@ -205,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/context-menu/components/context-menu-content-static.svelte`
-- Read on 2026-12-02
-- Fingerprint `a01a42a84f03`
+- Read on 2026-12-04
+- Fingerprint `15cdf543bb28`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

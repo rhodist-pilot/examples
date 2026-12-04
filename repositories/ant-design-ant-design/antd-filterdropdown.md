@@ -41,15 +41,15 @@ failing:
   - usage-examples
   - usage-guidance
 similar:
-  - ant-design/ant-design#components/form/FormItemLabel.tsx:FormItemLabel
-  - acme/design-system#feature-react-composition/src/Field/Field.tsx:Field
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/gauge/SegmentedGauge.kt:SparkSegmentedGauge
-  - acme/design-system#feature-swiftui-module/Sources/AcmeTag/Tag.swift:Tag
+  - leboncoin/spark-ios#Modules/Components/SegmentedGauge/Sources/Core/View/UIKit/SparkUISegmentedGauge.swift:SparkUISegmentedGauge
   - leboncoin/spark-ios#Modules/Components/Tag/Sources/Core/View/UIKit/SparkUITag.swift:SparkUITag
+  - ant-design/ant-design#components/form/FormItemLabel.tsx:FormItemLabel
+  - leboncoin/spark-ios#Modules/Components/FormField/Sources/Core/View/UIKit/FormFieldUIView.swift:FormFieldUIView
+  - acme/design-system#feature-react-composition/src/Field/Field.tsx:Field
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7dcc747e038f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c700e706f0f4
 ---
 
 # FilterDropdown
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 60%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -99,7 +99,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 48 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: tablePrefixCls, prefixCls, dropdownPrefixCls, column, filterState, filterOnClose, filterMultiple, filterMode, filterSearch, columnKey, children, triggerFilter, locale, getPopupContainer, filterResetToDefaultFilteredValue, rootClassName. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 55 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
@@ -124,7 +124,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,14 +150,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FilterDropdown: [0.93, 0.50] radius: 8, color: #1a7f37
-    FormItemLabel: [0.82, 0.76]
-    Field: [0.44, 0.75]
-    SparkSegmentedGauge: [0.40, 0.74]
-    Tag: [0.40, 0.68]
-    SparkUITag: [0.35, 0.69]
-    SparkUISegmentedGauge: [0.35, 0.81]
-    SparkUIBadge: [0.15, 0.90]
-    BenchmarkExampleItem: [0.08, 0.52]
+    SparkUISegmentedGauge: [0.82, 0.83]
+    SparkUITag: [0.68, 0.70]
+    FormItemLabel: [0.53, 0.80]
+    FormFieldUIView: [0.37, 0.69]
+    Field: [0.25, 0.79]
+    Tag: [0.22, 0.84]
+    SparkSegmentedGauge: [0.21, 0.90]
+    SparkUISnackbar: [0.08, 0.84]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,20 +168,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
+| 0.33 | 1 | [SparkUISegmentedGauge](../leboncoin-spark-ios/spark-sparkuisegmentedgauge.md) |
+| 0.34 | 1 | [SparkUITag](../leboncoin-spark-ios/spark-sparkuitag.md) |
 | 0.35 | 1 | [FormItemLabel](antd-formitemlabel.md) |
+| 0.35 | 1 | [FormFieldUIView](../leboncoin-spark-ios/spark-formfielduiview.md) |
 | 0.36 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
-| 0.36 | 1 | [SparkSegmentedGauge](../leboncoin-spark-android/spark-sparksegmentedgauge.md) |
 | 0.36 | 1 | [Tag](../acme-design-system/acmetag-tag.md) |
-| 0.36 | 1 | [SparkUITag](../leboncoin-spark-ios/spark-sparkuitag.md) |
-| 0.36 | 1 | [SparkUISegmentedGauge](../leboncoin-spark-ios/spark-sparkuisegmentedgauge.md) |
+| 0.36 | 1 | [SparkSegmentedGauge](../leboncoin-spark-android/spark-sparksegmentedgauge.md) |
+| 0.37 | 1 | [SparkUISnackbar](../leboncoin-spark-ios/spark-sparkuisnackbar.md) |
 | 0.37 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
 | 0.37 | 1 | [BenchmarkExampleItem](../leboncoin-spark-android/catalog-benchmarkexampleitem.md) |
 | 0.37 | 1 | [Cell](antd-cell.md) |
 | 0.37 | 1 | [Carousel](antd-carousel.md) |
-| 0.37 | 1 | [ButtonGroupLayout](../leboncoin-spark-android/spark-catalog-buttongrouplayout.md) |
+| 0.38 | 1 | [ButtonGroupLayout](../leboncoin-spark-android/spark-catalog-buttongrouplayout.md) |
 | 0.38 | 1 | [StepperFormScaffold](../leboncoin-spark-android/spark-stepperformscaffold.md) |
 | 0.38 | 1 | [Space.Addon](antd-space-addon.md) |
 | 0.38 | 1 | [NoCompactStyle](antd-nocompactstyle.md) |
+| 0.38 | 2 | [SparkUIRatingDisplay](../leboncoin-spark-ios/spark-sparkuiratingdisplay.md), [SparkUIXXX](../leboncoin-spark-ios/spark-claude-skills-spark-component-view-template-uikit-sparkuixxx-sparkuixxx.md) |
 | 0.38 | 1 | [NzTreeNodeTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodetitle.md) |
 | 0.38 | 2 | [SparkOptionalHStack](../leboncoin-spark-ios/sparkcommon-sparkoptionalhstack.md), [SparkOptionalVStack](../leboncoin-spark-ios/sparkcommon-sparkoptionalvstack.md) |
 | 0.38 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
@@ -194,25 +196,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [ConfiguredHighlightedCard](../leboncoin-spark-android/spark-catalog-configuredhighlightedcard.md) |
 | 0.39 | 1 | [Item](antd-item.md) |
 | 0.39 | 1 | [LabelledDivider](../leboncoin-spark-android/spark-labelleddivider.md) |
-| 0.39 | 1 | [EllipsisTooltip](antd-ellipsistooltip.md) |
 | 0.39 | 2 | [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
 | 0.39 | 1 | [LocaleProvider](antd-localeprovider.md) |
-| 0.39 | 1 | [StatusProvider](antd-statusprovider.md) |
+| 0.39 | 1 | [EllipsisTooltip](antd-ellipsistooltip.md) |
+| 0.39 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
 | 0.39 | 1 | [Space.Compact](antd-space-compact.md) |
-| 0.40 | 4 | [SparkHStack](../leboncoin-spark-ios/sparkcommon-sparkhstack.md), [SparkLazyHStack](../leboncoin-spark-ios/sparkcommon-sparklazyhstack.md), [SparkLazyVStack](../leboncoin-spark-ios/sparkcommon-sparklazyvstack.md), [SparkVStack](../leboncoin-spark-ios/sparkcommon-sparkvstack.md) |
-| 0.40 | 1 | [Table.BulkBarSelectedCount](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectedcount.md) |
-| 0.40 | 1 | [Skeleton.Node](antd-skeleton-node.md) |
-| 0.40 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
-| 0.40 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
+| 0.40 | 1 | [StatusProvider](antd-statusprovider.md) |
+| 0.40 | 3 | [SparkHStack](../leboncoin-spark-ios/sparkcommon-sparkhstack.md), [SparkLazyHStack](../leboncoin-spark-ios/sparkcommon-sparklazyhstack.md), [SparkLazyVStack](../leboncoin-spark-ios/sparkcommon-sparklazyvstack.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `components/table/hooks/useFilter/FilterDropdown.tsx`
-- Read on 2026-12-02
-- Fingerprint `7dcc747e038f`
+- Read on 2026-12-04
+- Fingerprint `c700e706f0f4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

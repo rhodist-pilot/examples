@@ -45,9 +45,9 @@ similar:
   - acme/design-system#src/Switch/Switch.tsx:Switch
   - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/open-closed.tsx:OpenClosedProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 556dfec029bb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4ea5aebf7b8c
 ---
 
 # TabPanel
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 75% |
 | Documentation | 0.10 | 70% | 2 of 6 | 36%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 2 of 3 | 78% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 25%, below threshold |
@@ -90,11 +90,11 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
+| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded border properties with border tokens. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -105,12 +105,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,12 +129,12 @@ quadrantChart
     TabPanel · acme/react: [0.93, 0.50] radius: 8, color: #1a7f37
     Tabs: [0.82, 0.51]
     TabList: [0.68, 0.50]
-    Tab: [0.21, 0.58]
-    Switch: [0.12, 0.27]
-    OpenClosedProvider +1 tied: [0.12, 0.62]
-    Dialog: [0.10, 0.72]
-    CardHeading: [0.08, 0.52]
-    ScenarioShowcase: [0.08, 0.10]
+    Tab: [0.21, 0.63]
+    Switch: [0.12, 0.11]
+    OpenClosedProvider +1 tied: [0.12, 0.70]
+    Dialog: [0.10, 0.86]
+    CardHeading: [0.08, 0.90]
+    CloseProvider +1 tied: [0.08, 0.42]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -158,32 +152,32 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
 | 0.38 | 1 | [Dialog](fixture-feature-react-composition-dialog.md) |
 | 0.38 | 1 | [CardHeading](../leboncoin-spark-android/spark-cardheading.md) |
+| 0.38 | 2 | [CloseProvider](../tailwindlabs-headlessui/headlessui-react-closeprovider.md), [DisabledProvider](../tailwindlabs-headlessui/headlessui-react-disabledprovider.md) |
 | 0.38 | 1 | [ScenarioShowcase](../leboncoin-spark-android/catalog-scenarioshowcase.md) |
-| 0.39 | 2 | [CloseProvider](../tailwindlabs-headlessui/headlessui-react-closeprovider.md), [DisabledProvider](../tailwindlabs-headlessui/headlessui-react-disabledprovider.md) |
-| 0.39 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
+| 0.38 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
 | 0.39 | 1 | [Badge · @acme/react](acme-react-badge.md) |
 | 0.39 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
-| 0.39 | 1 | [Tooltip](acme-react-tooltip.md) |
 | 0.39 | 1 | [CheckboxControlUIView](../leboncoin-spark-ios/spark-checkboxcontroluiview.md) |
-| 0.39 | 1 | [IconUIView](../leboncoin-spark-ios/spark-iconuiview.md) |
-| 0.40 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
+| 0.39 | 1 | [Tooltip](acme-react-tooltip.md) |
+| 0.39 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
+| 0.40 | 1 | [ProgressBarMainUIViewDeprecated](../leboncoin-spark-ios/spark-progressbarmainuiviewdeprecated.md) |
 | 0.40 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
 | 0.40 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
-| 0.40 | 1 | [ProgressBarMainUIViewDeprecated](../leboncoin-spark-ios/spark-progressbarmainuiviewdeprecated.md) |
 | 0.40 | 1 | [TabLayout](../leboncoin-spark-android/spark-tablayout.md) |
 | 0.40 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
 | 0.40 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
 | 0.40 | 2 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md), [Carousel.Viewport](../leboncoin-spark-web/spark-ui-components-carousel-viewport.md) |
 | 0.40 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
-| 0.40 | 1 | [SupportingText](../leboncoin-spark-android/spark-supportingtext.md) |
 | 0.40 | 1 | [TabPane](../react-component-tabs/rc-component-tabs-tabpane.md) |
-| 0.40 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
+| 0.40 | 1 | [SupportingText](../leboncoin-spark-android/spark-supportingtext.md) |
 | 0.40 | 1 | [ButtonImageView](../leboncoin-spark-ios/sparkcomponentbutton-buttonimageview.md) |
-| 0.40 | 1 | [Badge · AcmeKit](../acmekit/sources-badge.md) |
 | 0.40 | 1 | [TabPanel · @fixture/feature-vue-compound](fixture-feature-vue-compound-tabpanel.md) |
-| 0.40 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
 | 0.40 | 1 | [FileUploadComponentView](../leboncoin-spark-ios/sparkdemo-fileuploadcomponentview.md) |
+| 0.40 | 1 | [Badge · AcmeKit](../acmekit/sources-badge.md) |
+| 0.40 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
 | 0.40 | 1 | [SubItem](../huntabyte-bits-ui/docs-subitem.md) |
+| 0.40 | 1 | [ColorPresets](../ant-design-ant-design/antd-colorpresets.md) |
+| 0.40 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
 
 > [!NOTE]
 >
@@ -192,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/Tabs/Tabs.tsx`
-- Read on 2026-12-02
-- Fingerprint `556dfec029bb`
+- Read on 2026-12-04
+- Fingerprint `4ea5aebf7b8c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

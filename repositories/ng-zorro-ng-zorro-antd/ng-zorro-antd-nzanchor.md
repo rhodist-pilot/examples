@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/auto-complete/autocomplete.component.ts:NzAutocomplete
   - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handle.component.ts:NzResizeHandle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a900b3a1de6f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e4965710d716
 ---
 
 # NzAnchor
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 41%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 50% | Raw bundle is 61625 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 4 deep: 0 interactive, 2 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -147,13 +141,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzAnchor: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzAffix: [0.82, 0.21]
-    NzUpload: [0.62, 0.10]
-    NzSubMenu: [0.49, 0.65]
-    NzAutocomplete: [0.37, 0.58]
-    NzResizeHandle: [0.18, 0.54]
-    NzSteps: [0.13, 0.75]
-    NzTab: [0.11, 0.79]
+    NzAffix: [0.82, 0.11]
+    NzUpload: [0.61, 0.10]
+    NzSubMenu: [0.50, 0.70]
+    NzAutocomplete: [0.37, 0.60]
+    NzResizeHandle: [0.18, 0.56]
+    NzSteps: [0.13, 0.84]
+    NzTab: [0.11, 0.88]
     NzCheckList: [0.08, 0.49]
 ```
 
@@ -175,17 +169,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.39 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.40 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
-| 0.40 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
-| 0.41 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
+| 0.41 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.41 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
+| 0.41 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.41 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
 | 0.41 | 1 | [NzSplitter](ng-zorro-antd-nzsplitter.md) |
 | 0.41 | 1 | [NzGraph](ng-zorro-antd-nzgraph.md) |
-| 0.41 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.41 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
+| 0.41 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.41 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
-| 0.42 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
 | 0.42 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.42 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
 | 0.42 | 1 | [NzTreeNodeOption](ng-zorro-antd-nztreenodeoption.md) |
 | 0.42 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.42 | 1 | [NzCalendar](ng-zorro-antd-nzcalendar.md) |
@@ -201,15 +195,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.43 | 1 | [NzListItemMeta](ng-zorro-antd-nzlistitemmeta.md) |
 | 0.43 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
-| 0.44 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.44 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
+| 0.44 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.44 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
-| 0.44 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
+| 0.44 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 
 ## Where these numbers came from
 
 - Source: `components/anchor/anchor.component.ts`
-- Read on 2026-12-02
-- Fingerprint `a900b3a1de6f`
+- Read on 2026-12-04
+- Fingerprint `e4965710d716`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

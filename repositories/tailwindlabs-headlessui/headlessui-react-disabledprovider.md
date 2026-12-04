@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/open-closed.tsx:OpenClosedProvider
   - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/open-closed.tsx:ResetOpenClosedProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6fd459d58702
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4f882a64428f
 ---
 
 # DisabledProvider
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -97,12 +97,6 @@ radar-beta
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: value, children. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -146,13 +140,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DisabledProvider +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxItemProvider +1 tied: [0.82, 0.89]
+    ComboboxItemProvider +1 tied: [0.82, 0.90]
     OpenClosedProvider +1 tied: [0.42, 0.71]
-    IdProvider +2 tied: [0.27, 0.54]
-    Combobox.LeadingIcon +7 tied: [0.27, 0.73]
-    MainTreeProvider: [0.26, 0.83]
-    ClearPressResponder +2 tied: [0.11, 0.89]
-    DirectionProvider +1 tied: [0.09, 0.73]
+    IdProvider +2 tied: [0.27, 0.55]
+    Combobox.LeadingIcon +7 tied: [0.26, 0.74]
+    MainTreeProvider: [0.26, 0.82]
+    ClearPressResponder +2 tied: [0.11, 0.90]
+    DirectionProvider +1 tied: [0.09, 0.72]
     MotionWrapper: [0.08, 0.90]
 ```
 
@@ -166,7 +160,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.00 | 1 | [CloseProvider](headlessui-react-closeprovider.md) |
 | 0.02 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
-| 0.10 | 2 | [OpenClosedProvider](headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](headlessui-react-resetopenclosedprovider.md) |
+| 0.09 | 2 | [OpenClosedProvider](headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](headlessui-react-resetopenclosedprovider.md) |
 | 0.12 | 3 | [IdProvider](headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
 | 0.12 | 8 | [Combobox.LeadingIcon](../leboncoin-spark-web/spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](../leboncoin-spark-web/spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](../leboncoin-spark-web/spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](../leboncoin-spark-web/spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](../leboncoin-spark-web/spark-ui-components-select-leadingicon.md), [SelectGroupProvider](../leboncoin-spark-web/spark-ui-components-selectgroupprovider.md) and 2 more |
 | 0.12 | 1 | [MainTreeProvider](headlessui-react-maintreeprovider.md) |
@@ -175,13 +169,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
 | 0.16 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
 | 0.16 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
+| 0.17 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.17 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
 | 0.17 | 1 | [RootLayout](playground-react-rootlayout.md) |
-| 0.17 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.18 | 1 | [MotionContent](../ant-design-ant-design/antd-motioncontent.md) |
 | 0.18 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
-| 0.18 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
 | 0.18 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
+| 0.18 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
 | 0.18 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
 | 0.18 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
 | 0.19 | 1 | [RedirectErrorBoundary](../vercel-next-js/next-redirecterrorboundary.md) |
@@ -193,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/internal/disabled.tsx`
-- Read on 2026-12-02
-- Fingerprint `6fd459d58702`
+- Read on 2026-12-04
+- Fingerprint `4f882a64428f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

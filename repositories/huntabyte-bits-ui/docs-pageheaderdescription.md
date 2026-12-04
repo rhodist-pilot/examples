@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/p.svelte:P
   - huntabyte/bits-ui#docs/src/lib/components/markdown/pre.svelte:Pre
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dbe7940119c6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 000a34ed1c91
 ---
 
 # PageHeaderDescription
@@ -152,12 +152,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PageHeaderDescription +5 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    P · naive-ui: [0.82, 0.52]
-    Blockquote · naive-ui: [0.66, 0.78]
-    GradientText: [0.58, 0.55]
-    CommandLabel: [0.45, 0.61]
-    WordCount: [0.20, 0.76]
-    Callout: [0.18, 0.49]
+    P · naive-ui: [0.82, 0.57]
+    Blockquote · naive-ui: [0.66, 0.83]
+    GradientText: [0.58, 0.60]
+    CommandLabel: [0.44, 0.61]
+    WordCount: [0.20, 0.81]
+    Callout: [0.17, 0.49]
     NzSkeletonElementInput: [0.12, 0.90]
     NzHighlight: [0.08, 0.65]
 ```
@@ -186,14 +186,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
 | 0.19 | 1 | [VisuallyHidden · bits-ui](bits-ui-visuallyhidden.md) |
 | 0.19 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden · @radix-ui/react-visually-hidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
-| 0.19 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
-| 0.19 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.19 | 1 | [NzBreadCrumbItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbitem.md) |
+| 0.19 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.20 | 1 | [ScrollArea](docs-scrollarea.md) |
+| 0.20 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.20 | 1 | [Indent](../react-component-tree/rc-component-tree-indent.md) |
 | 0.21 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
-| 0.21 | 1 | [NzCardTab](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcardtab.md) |
 | 0.21 | 1 | [AvatarFallback](../radix-ui-primitives/radix-ui-react-avatar-avatarfallback.md) |
+| 0.21 | 1 | [NzCardTab](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcardtab.md) |
 | 0.21 | 1 | [ProgressTracker.StepLabel](../leboncoin-spark-web/spark-ui-components-progresstracker-steplabel.md) |
 | 0.21 | 1 | [PopoverContent](docs-popovercontent.md) |
 | 0.21 | 2 | [PropsBindableBadge](docs-propsbindablebadge.md), [PropsRequiredBadge](docs-propsrequiredbadge.md) |
@@ -210,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/page-header/page-header-description.svelte`
-- Read on 2026-12-02
-- Fingerprint `dbe7940119c6`
+- Read on 2026-12-04
+- Fingerprint `000a34ed1c91`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

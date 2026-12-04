@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListSkipButton.tsx:ScrollingList.SkipButton
   - radix-ui/primitives#packages/react/one-time-password-field/src/one-time-password-field.tsx:OneTimePasswordFieldHiddenInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 706ba4f1d5e6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ed27e926677e
 ---
 
 # NgAntdColorBlock
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -105,12 +105,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,12 +134,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NgAntdColorBlock: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSelectClear: [0.82, 0.54]
-    NzColorBlock: [0.61, 0.86]
-    Steps: [0.56, 0.44]
-    ScrollingList.SkipButton: [0.34, 0.85]
+    NzColorBlock: [0.60, 0.86]
+    Steps: [0.55, 0.44]
+    ScrollingList.SkipButton: [0.35, 0.88]
     OneTimePasswordFieldHiddenInput: [0.25, 0.45]
-    ColorAlphaInput +1 tied: [0.23, 0.25]
-    Equation: [0.10, 0.19]
+    ColorAlphaInput +1 tied: [0.22, 0.25]
+    Equation: [0.10, 0.31]
     PanelPresets: [0.08, 0.10]
 ```
 
@@ -193,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/color-picker/src/ng-antd-color-block.component.ts`
-- Read on 2026-12-02
-- Fingerprint `706ba4f1d5e6`
+- Read on 2026-12-04
+- Fingerprint `ed27e926677e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

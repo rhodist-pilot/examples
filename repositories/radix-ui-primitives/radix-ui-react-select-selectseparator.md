@@ -44,9 +44,9 @@ similar:
   - radix-ui/primitives#packages/react/popper/src/popper.tsx:PopperAnchor
   - radix-ui/primitives#packages/react/select/src/select.tsx:SelectItemText
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b454c10efb82
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d9ce5a4b65d0
 ---
 
 # SelectSeparator
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -124,12 +124,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `packages/react/select/src/select.tsx:1235` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
 | `packages/react/select/src/select.tsx:1547` | `no-unused-vars` | error | Variable 'className' is declared but never used. Unused variables should start with a '_'. |
 | `packages/react/select/src/select.tsx:1547` | `no-unused-vars` | error | Variable 'style' is declared but never used. Unused variables should start with a '_'. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -189,12 +183,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [SelectItemIndicator](radix-ui-react-select-selectitemindicator.md) |
 | 0.24 | 1 | [SelectIcon](radix-ui-react-select-selecticon.md) |
 | 0.24 | 2 | [SelectScrollDownButton](radix-ui-react-select-selectscrolldownbutton.md), [SelectScrollUpButton](radix-ui-react-select-selectscrollupbutton.md) |
-| 0.25 | 1 | [ToastAction](radix-ui-react-toast-toastaction.md) |
+| 0.24 | 1 | [ToastAction](radix-ui-react-toast-toastaction.md) |
 | 0.25 | 2 | [MenuLabel](radix-ui-react-menu-menulabel.md), [ProgressIndicator](radix-ui-react-progress-progressindicator.md) |
 | 0.25 | 1 | [SelectGroup](radix-ui-react-select-selectgroup.md) |
 | 0.25 | 1 | [ScrollAreaScrollbar](radix-ui-react-scroll-area-scrollareascrollbar.md) |
 | 0.26 | 1 | [ScrollAreaThumb](radix-ui-react-scroll-area-scrollareathumb.md) |
-| 0.27 | 1 | [AspectRatio](radix-ui-react-aspect-ratio-aspectratio.md) |
+| 0.26 | 1 | [AspectRatio](radix-ui-react-aspect-ratio-aspectratio.md) |
 | 0.27 | 1 | [NavigationMenuItem](radix-ui-react-navigation-menu-navigationmenuitem.md) |
 | 0.27 | 1 | [ScrollAreaContent](radix-ui-react-scroll-area-scrollareacontent.md) |
 | 0.27 | 1 | [SelectValue](radix-ui-react-select-selectvalue.md) |
@@ -205,9 +199,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [SelectProvider](radix-ui-react-select-selectprovider.md) |
 | 0.28 | 1 | [ScrollAreaCorner](radix-ui-react-scroll-area-scrollareacorner.md) |
 | 0.28 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
-| 0.28 | 1 | [Separator](radix-ui-react-separator-separator.md) |
 | 0.28 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.28 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
+| 0.28 | 1 | [Separator](radix-ui-react-separator-separator.md) |
 
 > [!NOTE]
 >
@@ -216,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/select/src/select.tsx`
-- Read on 2026-12-02
-- Fingerprint `b454c10efb82`
+- Read on 2026-12-04
+- Fingerprint `d9ce5a4b65d0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

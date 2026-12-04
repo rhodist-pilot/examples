@@ -40,9 +40,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/popover/popover.ts:PopoverButton
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/disclosure/disclosure.ts:DisclosureButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "236076377546"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 73730264083f
 ---
 
 # MenuItems
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -109,7 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,8 +148,8 @@ quadrantChart
     PopoverOverlay: [0.28, 0.48]
     PopoverPanel: [0.26, 0.10]
     PopoverButton: [0.26, 0.10]
-    DisclosureButton: [0.19, 0.85]
-    TabPanel: [0.16, 0.70]
+    DisclosureButton: [0.20, 0.85]
+    TabPanel: [0.17, 0.70]
     DisclosurePanel: [0.15, 0.46]
     Label: [0.08, 0.63]
 ```
@@ -188,12 +187,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [ComboboxButton](headlessui-vue-comboboxbutton.md) |
 | 0.31 | 2 | [ComboboxLabel](headlessui-vue-comboboxlabel.md), [ListboxLabel](headlessui-vue-listboxlabel.md) |
 | 0.32 | 1 | [Loading](../tusen-ai-naive-ui/naive-ui-loading.md) |
-| 0.32 | 1 | [ListboxOptions](headlessui-vue-listboxoptions.md) |
 | 0.32 | 1 | [PopoverGroup](headlessui-vue-popovergroup.md) |
+| 0.32 | 1 | [ListboxOptions](headlessui-vue-listboxoptions.md) |
 | 0.32 | 2 | [NzTabAddButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabclosebutton.md) |
 | 0.33 | 1 | [SwitchGroup](headlessui-vue-switchgroup.md) |
-| 0.33 | 2 | [RadioLabel](../leboncoin-spark-web/spark-ui-components-radiolabel.md), [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) |
 | 0.33 | 1 | [SparkUIProgressBar](../leboncoin-spark-ios/spark-sparkuiprogressbar.md) |
+| 0.33 | 2 | [RadioLabel](../leboncoin-spark-web/spark-ui-components-radiolabel.md), [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) |
 | 0.33 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.33 | 1 | [NzCardTab](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcardtab.md) |
 | 0.33 | 1 | [SparkUIProgressBarIndeterminate](../leboncoin-spark-ios/spark-sparkuiprogressbarindeterminate.md) |
@@ -207,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/menu/menu.ts`
-- Read on 2026-12-02
-- Fingerprint `236076377546`
+- Read on 2026-12-04
+- Fingerprint `73730264083f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

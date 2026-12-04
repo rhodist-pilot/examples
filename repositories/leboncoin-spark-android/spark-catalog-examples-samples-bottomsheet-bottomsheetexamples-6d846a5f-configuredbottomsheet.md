@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 54.77
+version: 5.1.0
+score: 52.78
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -45,14 +45,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-custom-steps.svelte:SliderDemoCustomSteps
   - leboncoin/spark-ios#Modules/Components/Spinner/Sources/Core/View/Deprecated/SpinnerView.swift:SpinnerView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6df75a5c3ee6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 591113c2fc0b
 ---
 
 # ConfiguredBottomSheet
 
-[← all components](../../README.md) · 54.8 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 52.8 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -62,7 +62,7 @@ fingerprint: 6df75a5c3ee6
 radar-beta
   title ConfiguredBottomSheet
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ConfiguredBottomSheet"]{1.000, 0.750, 0.071, 0.000, 0.333, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000}
+  curve c["ConfiguredBottomSheet"]{1.000, 0.750, 0.071, 0.000, 0.000, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -112,7 +112,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,7 +134,7 @@ BottomSheet             when openBottomSheet is true
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [BottomSheet](spark-bottomsheet.md) | — | 80.7 |
+| [BottomSheet](spark-bottomsheet.md) | — | 81.3 |
 | IllustrationContent | — | _not audited_ |
 | ImageContent | — | _not audited_ |
 | ListContent | — | _not audited_ |
@@ -152,12 +151,12 @@ quadrantChart
     y-axis Low quality --> High quality
     ConfiguredBottomSheet: [0.93, 0.50] radius: 8, color: #1a7f37
     ImageContent · spark-catalog +1 tied: [0.82, 0.54]
-    SingleChoiceComboBoxFilteringSample: [0.42, 0.71]
-    SliderDemoCustomSteps: [0.40, 0.50]
-    SpinnerView: [0.24, 0.72]
-    OnlineIndicator: [0.21, 0.90]
+    SingleChoiceComboBoxFilteringSample: [0.43, 0.73]
+    SliderDemoCustomSteps: [0.40, 0.53]
+    SpinnerView: [0.24, 0.90]
     ComboboxPageScrollTest: [0.21, 0.69]
-    ComboBoxFilterScenario: [0.09, 0.50]
+    OnlineIndicator: [0.21, 0.84]
+    ComboBoxFilterScenario: [0.10, 0.50]
     IllustrationContent · spark-catalog +1 tied: [0.08, 0.46]
 ```
 
@@ -173,8 +172,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [SingleChoiceComboBoxFilteringSample](spark-singlechoicecomboboxfilteringsample.md) |
 | 0.28 | 1 | [SliderDemoCustomSteps](../huntabyte-bits-ui/docs-sliderdemocustomsteps.md) |
 | 0.29 | 1 | [SpinnerView](../leboncoin-spark-ios/sparkcomponentspinner-spinnerview.md) |
-| 0.29 | 1 | [OnlineIndicator](spark-onlineindicator.md) |
 | 0.29 | 1 | [ComboboxPageScrollTest](../sveltejs-kit/tests-comboboxpagescrolltest.md) |
+| 0.29 | 1 | [OnlineIndicator](spark-onlineindicator.md) |
 | 0.30 | 1 | [ComboBoxFilterScenario](spark-catalog-comboboxfilterscenario.md) |
 | 0.30 | 2 | [IllustrationContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-illustrationcontent.md), [IllustrationContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-illustrationcontent.md) |
 | 0.30 | 2 | [MultiChoiceComboBoxSample](spark-multichoicecomboboxsample.md), [SingleChoiceComboBoxSample](spark-singlechoicecomboboxsample.md) |
@@ -192,11 +191,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [SingleFileUploadExample](spark-catalog-singlefileuploadexample.md) |
 | 0.32 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.32 | 5 | [CustomItemsDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-customitemsdropdown.md), [CustomItemsDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-customitemsdropdown.md), [MultiSelectDropdown](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-multiselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-singleselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-singleselectdropdown.md) |
-| 0.32 | 1 | [RadioButtonCardWithoutToggleExample](spark-catalog-radiobuttoncardwithouttoggleexample.md) |
 | 0.32 | 2 | [StepperAnimateScenario](spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](spark-catalog-stepperinputanimatescenario.md) |
-| 0.32 | 1 | [FormValidityState](../radix-ui-primitives/radix-ui-react-form-formvaliditystate.md) |
-| 0.32 | 1 | [LabeledSwitchGroupExample](spark-catalog-labeledswitchgroupexample.md) |
-| 0.32 | 1 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md) |
+| 0.32 | 4 | [HorizontalRadioButtonCardGroupExample](spark-catalog-horizontalradiobuttoncardgroupexample.md), [RadioButtonCardWithoutToggleExample](spark-catalog-radiobuttoncardwithouttoggleexample.md), [SwitchCardListExample](spark-catalog-switchcardlistexample.md), [VerticalCheckboxCardGroupExample](spark-catalog-verticalcheckboxcardgroupexample.md) |
 
 > [!NOTE]
 >
@@ -205,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/bottomsheet/BottomSheetExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `6df75a5c3ee6`
+- Read on 2026-12-04
+- Fingerprint `591113c2fc0b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

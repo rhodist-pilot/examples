@@ -43,9 +43,9 @@ similar:
   - react-component/listy#es/List.js:ListyWithForwardRef
   - tusen-ai/naive-ui#src/data-table/src/HeaderButton/FilterButton.tsx:FilterButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dee5e0c6dfad
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: aaad7b1f8806
 ---
 
 # NScrollbar
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 71% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -110,9 +110,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,23 +132,23 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SelectMenu](naive-ui-selectmenu.md) | 54.5 |
-| [Monthrange](naive-ui-monthrange.md) | 55.6 |
-| [Panel](naive-ui-panel.md) | 58.4 |
-| [CascaderSubmenu](naive-ui-cascadersubmenu.md) | 59.9 |
-| [NotificationContainer](naive-ui-notificationcontainer.md) | 59.9 |
-| [Transfer](naive-ui-src-transfer-src-transfer-transfer.md) | 59.9 |
-| [BodyWrapper](naive-ui-bodywrapper.md) | 60.0 |
-| [FilterMenu](naive-ui-filtermenu.md) | 60.7 |
+| [SelectMenu](naive-ui-selectmenu.md) | 57.0 |
+| [Monthrange](naive-ui-monthrange.md) | 58.0 |
+| [Panel](naive-ui-panel.md) | 60.9 |
 | [NScrollbar](naive-ui-nscrollbar.md) | 61.8 |
-| [Input](naive-ui-input.md) | 61.9 |
-| [BaseAnchor](naive-ui-baseanchor.md) | 62.8 |
-| [Log](naive-ui-log.md) | 62.9 |
-| [Month](naive-ui-month.md) | 64.0 |
-| [DrawerContent](naive-ui-drawercontent.md) | 65.3 |
-| [TransferList](naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) | 65.8 |
+| [BodyWrapper](naive-ui-bodywrapper.md) | 62.1 |
+| [CascaderSubmenu](naive-ui-cascadersubmenu.md) | 62.3 |
+| [NotificationContainer](naive-ui-notificationcontainer.md) | 62.3 |
+| [Transfer](naive-ui-src-transfer-src-transfer-transfer.md) | 62.3 |
+| [FilterMenu](naive-ui-filtermenu.md) | 63.1 |
+| [Input](naive-ui-input.md) | 63.9 |
+| [Log](naive-ui-log.md) | 65.3 |
+| [BaseAnchor](naive-ui-baseanchor.md) | 65.3 |
+| [Month](naive-ui-month.md) | 66.4 |
 | [TransferList](naive-ui-src-transfer-src-transferlist-transferlist.md) | 66.5 |
-| [LayoutSider](naive-ui-layoutsider.md) | 66.7 |
+| [DrawerContent](naive-ui-drawercontent.md) | 67.4 |
+| [TransferList](naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) | 68.2 |
+| [LayoutSider](naive-ui-layoutsider.md) | 69.3 |
 
 ## How it compares
 
@@ -160,14 +158,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NScrollbar: [0.93, 0.50] radius: 8, color: #1a7f37
-    DropdownOption: [0.82, 0.40]
-    DropdownGroup: [0.41, 0.61]
-    Time: [0.40, 0.78]
-    ListyWithForwardRef: [0.37, 0.73]
-    FilterButton: [0.19, 0.51]
-    LoadingBarProvider: [0.13, 0.51]
-    AnchorAdapter: [0.09, 0.90]
-    SelectionMenu: [0.08, 0.79]
+    DropdownOption: [0.82, 0.52]
+    DropdownGroup: [0.41, 0.68]
+    Time: [0.40, 0.81]
+    ListyWithForwardRef: [0.38, 0.67]
+    FilterButton: [0.20, 0.61]
+    LoadingBarProvider: [0.13, 0.61]
+    AnchorAdapter: [0.10, 0.90]
+    SelectionMenu: [0.08, 0.82]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -188,16 +186,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [SelectionMenu](naive-ui-selectionmenu.md) |
 | 0.17 | 1 | [TsConfigProvider](naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.17 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
-| 0.18 | 1 | [CollapseItemContent](naive-ui-collapseitemcontent.md) |
 | 0.18 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
+| 0.18 | 1 | [CollapseItemContent](naive-ui-collapseitemcontent.md) |
 | 0.18 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
 | 0.18 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.18 | 1 | [UploadProgress](naive-ui-uploadprogress.md) |
-| 0.18 | 1 | [NotificationProvider](naive-ui-notificationprovider.md) |
 | 0.18 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
+| 0.18 | 1 | [NotificationProvider](naive-ui-notificationprovider.md) |
 | 0.18 | 1 | [NzTabBody](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabbody.md) |
-| 0.18 | 1 | [BaseAnchor](naive-ui-baseanchor.md) |
 | 0.18 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
+| 0.18 | 1 | [BaseAnchor](naive-ui-baseanchor.md) |
 | 0.18 | 4 | [FormItemCol](naive-ui-formitemcol.md), [FormItemGridItem](naive-ui-formitemgriditem.md), [FormItemRow](naive-ui-formitemrow.md), [Tooltip](naive-ui-tooltip.md) |
 | 0.19 | 1 | [TabsButton](naive-ui-tabsbutton.md) |
 | 0.19 | 1 | [ResponseGrid](../react-component-table/rc-component-table-responsegrid.md) |
@@ -218,7 +216,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/scrollbar/src/Scrollbar.tsx`
-- Read on 2026-12-02
-- Fingerprint `dee5e0c6dfad`
+- Read on 2026-12-04
+- Fingerprint `aaad7b1f8806`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

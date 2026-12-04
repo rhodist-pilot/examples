@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 44.51
+score: 46.59
 dimensions:
   accessibility: 0
   api-design: 0.6108
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 19
+  versioning: 1
+findings: 18
 failing:
   - changelog
   - component-description
@@ -33,7 +33,6 @@ failing:
   - input-defaults
   - input-documentation
   - semantic-elements
-  - semver-compliance
   - simple-functions
   - small-files
   - ssr-compatibility
@@ -46,17 +45,17 @@ similar:
   - tusen-ai/naive-ui#src/dynamic-tags/src/DynamicTags.tsx:DynamicTags
   - tusen-ai/naive-ui#src/popover/src/PopoverBody.tsx:PopoverBody
   - tusen-ai/naive-ui#src/transfer/src/Transfer.tsx:Transfer
-  - tusen-ai/naive-ui#src/radio/src/RadioGroup.tsx:RadioGroup
   - tusen-ai/naive-ui#src/virtual-list/src/VirtualList.tsx:VirtualList
+  - tusen-ai/naive-ui#src/radio/src/RadioGroup.tsx:RadioGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fff9e5ba0d81
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8fa6903f6256
 ---
 
 # Menu
 
-[← all components](../../README.md) · 44.5 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 46.6 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -66,7 +65,7 @@ fingerprint: fff9e5ba0d81
 radar-beta
   title Menu
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Menu"]{0.000, 1.000, 0.611, 0.143, 0.000, 0.500, 0.649, 1.000, 0.700, 0.000, 0.333, 1.000}
+  curve c["Menu"]{0.000, 1.000, 0.611, 0.143, 0.000, 0.500, 0.649, 1.000, 0.700, 0.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -81,11 +80,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 65%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 70% |
 | Composition & Integration | 0.05 | 50% | 0 of 3 | 0%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -102,7 +101,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: options, collapsed, collapsedWidth, iconSize, collapsedIconSize, rootIndent, indent, labelField, keyField, childrenField, disabledField, defaultExpandAll, defaultExpandedKeys, expandedKeys, value, defaultValue, mode, watchProps, disabled, show, inverted, onUpdate:expandedKeys, onUpdateExpandedKeys, onUpdateValue, onUpdate:value, expandIcon, renderIcon, renderLabel, renderExtra, dropdownProps, accordion, nodeProps, dropdownPlacement, responsive, items, onOpenNamesChange, onSelect, onExpandedNamesChange, expandedNames, defaultExpandedNames. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 40 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
@@ -129,9 +127,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -164,11 +160,11 @@ quadrantChart
     Menu: [0.93, 0.50] radius: 8, color: #1a7f37
     DynamicTags: [0.82, 0.78]
     PopoverBody: [0.63, 0.75]
-    Transfer · naive-ui: [0.26, 0.82]
-    RadioGroup: [0.21, 0.85]
+    Transfer · naive-ui: [0.27, 0.82]
     VirtualList: [0.21, 0.90]
+    RadioGroup: [0.21, 0.85]
     ColorPicker: [0.19, 0.71]
-    CheckboxGroup: [0.17, 0.88]
+    CheckboxGroup: [0.18, 0.87]
     Skeleton: [0.08, 0.88]
 ```
 
@@ -183,13 +179,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [DynamicTags](naive-ui-dynamictags.md) |
 | 0.38 | 1 | [PopoverBody](naive-ui-popoverbody.md) |
 | 0.41 | 1 | [Transfer · naive-ui](naive-ui-src-transfer-src-transfer-transfer.md) |
-| 0.41 | 1 | [RadioGroup](naive-ui-radiogroup.md) |
 | 0.41 | 1 | [VirtualList](naive-ui-virtuallist.md) |
+| 0.41 | 1 | [RadioGroup](naive-ui-radiogroup.md) |
 | 0.41 | 1 | [ColorPicker](naive-ui-colorpicker.md) |
 | 0.41 | 1 | [CheckboxGroup](naive-ui-checkboxgroup.md) |
 | 0.42 | 1 | [Skeleton](naive-ui-skeleton.md) |
-| 0.42 | 1 | [Rate](naive-ui-rate.md) |
 | 0.42 | 1 | [Tabs](naive-ui-tabs.md) |
+| 0.42 | 1 | [Rate](naive-ui-rate.md) |
 | 0.42 | 1 | [Slider](naive-ui-slider.md) |
 | 0.43 | 1 | [InputOtp](naive-ui-inputotp.md) |
 | 0.43 | 1 | [ColorInputUnit](naive-ui-colorinputunit.md) |
@@ -206,18 +202,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [ImageGroup](naive-ui-imagegroup.md) |
 | 0.45 | 1 | [PairPreset](naive-ui-pairpreset.md) |
 | 0.45 | 1 | [NScrollbar](naive-ui-nscrollbar.md) |
+| 0.45 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
 | 0.45 | 1 | [CollapseTransition](naive-ui-collapsetransition.md) |
 | 0.45 | 1 | [InputPreset](naive-ui-inputpreset.md) |
 | 0.45 | 1 | [ModeWatcher](../svecosystem-mode-watcher/mode-watcher-modewatcher.md) |
-| 0.45 | 1 | [DropdownOption](naive-ui-dropdownoption.md) |
-| 0.45 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
+| 0.46 | 1 | [DropdownOption](naive-ui-dropdownoption.md) |
 | 0.46 | 1 | [SliderTooltip](../ant-design-ant-design/antd-slidertooltip.md) |
 | 0.46 | 1 | [AutoComplete](naive-ui-autocomplete.md) |
 | 0.46 | 1 | [CascaderSelectMenu](naive-ui-cascaderselectmenu.md) |
 | 0.46 | 2 | [Scrollbar](naive-ui-scrollbar.md), [XScrollbar](naive-ui-xscrollbar.md) |
-| 0.46 | 1 | [TransferList](naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
-| 0.46 | 1 | [Watermark](naive-ui-watermark.md) |
 | 0.46 | 1 | [NzSliderHandle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderhandle.md) |
+| 0.46 | 1 | [Watermark](naive-ui-watermark.md) |
+| 0.46 | 1 | [TransferList](naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
 | 0.46 | 1 | [TreeNodeCheckbox](naive-ui-treenodecheckbox.md) |
 
 > [!NOTE]
@@ -227,7 +223,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/menu/src/Menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `fff9e5ba0d81`
+- Read on 2026-12-04
+- Fingerprint `8fa6903f6256`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

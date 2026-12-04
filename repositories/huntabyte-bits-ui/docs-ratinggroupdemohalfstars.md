@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/pagination-demo.svelte:PaginationDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/pin-input-demo.svelte:PinInputDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2eb355d74877
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ef42ab2b0d37
 ---
 
 # RatingGroupDemoHalfStars
@@ -184,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/rating-group-demo-half-stars.svelte`
-- Read on 2026-12-02
-- Fingerprint `2eb355d74877`
+- Read on 2026-12-04
+- Fingerprint `ef42ab2b0d37`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

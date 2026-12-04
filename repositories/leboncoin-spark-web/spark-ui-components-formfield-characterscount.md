@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 80.05
+score: 80.7
 dimensions:
   accessibility: 1
   api-design: 0.875
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.7625
   i18n: 0.5
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 10
+findings: 9
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/radio-group/Radio.tsx:RadioGroup.Radio
   - leboncoin/spark-web#packages/components/src/checkbox/Checkbox.tsx:Checkbox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8dad4acd9179
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 94b47e9872d5
 ---
 
 # FormField.CharactersCount
 
-[← all components](../../README.md) · 80.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +56,7 @@ fingerprint: 8dad4acd9179
 radar-beta
   title FormField.CharactersCount
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["FormField.CharactersCount"]{1.000, 1.000, 0.875, 0.762, 0.700, 0.167, 1.000, 0.792, 0.500, 0.250, 0.750, 1.000, 1.000}
+  curve c["FormField.CharactersCount"]{1.000, 1.000, 0.875, 0.762, 0.700, 0.167, 1.000, 0.882, 0.500, 0.250, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -90,15 +89,16 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Input defaults | API Design | 25% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 25% | Every optional input can be left out without breaking the component. | Add defensive access for the 3 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -115,7 +115,7 @@ span                 text from computed
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [FormFieldMessage](spark-ui-components-formfieldmessage.md) | `./FormFieldMessage` | 74.7 |
+| [FormFieldMessage](spark-ui-components-formfieldmessage.md) | `./FormFieldMessage` | 75.4 |
 
 ## How it compares
 
@@ -125,14 +125,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FormField.CharactersCount: [0.93, 0.50] radius: 8, color: #1a7f37
-    SegmentedControl.Indicator: [0.82, 0.45]
-    SegmentedGauge.Label: [0.60, 0.48]
-    FormFieldMessage: [0.51, 0.37]
-    RadioGroup.Radio: [0.47, 0.41]
-    Checkbox: [0.44, 0.32]
-    SlotMachineNumber: [0.40, 0.10]
-    PriceTag: [0.39, 0.28]
-    Combobox.ItemText: [0.08, 0.43]
+    SegmentedControl.Indicator: [0.82, 0.44]
+    SegmentedGauge.Label: [0.59, 0.48]
+    FormFieldMessage: [0.51, 0.35]
+    RadioGroup.Radio: [0.47, 0.40]
+    Checkbox: [0.45, 0.30]
+    SlotMachineNumber: [0.39, 0.10]
+    PriceTag: [0.38, 0.24]
+    Combobox.ItemText: [0.08, 0.42]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,15 +154,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [SingleNumber](../ant-design-ant-design/antd-singlenumber.md) |
 | 0.31 | 2 | [Combobox.ItemIndicator](spark-ui-components-combobox-itemindicator.md), [Dropdown.ItemIndicator](spark-ui-components-dropdown-itemindicator.md) |
 | 0.31 | 1 | [Popover.CloseButton](spark-ui-components-popover-closebutton.md) |
-| 0.31 | 1 | [Dropdown.ItemText](spark-ui-components-dropdown-itemtext.md) |
 | 0.31 | 2 | [Chip.Content](spark-ui-components-chip-content.md), [ChipIcon](spark-ui-components-chipicon.md) |
+| 0.31 | 1 | [Dropdown.ItemText](spark-ui-components-dropdown-itemtext.md) |
 | 0.31 | 1 | [SlotMachine](../tusen-ai-naive-ui/naive-ui-slotmachine.md) |
 | 0.32 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.32 | 1 | [Dropdown.Value](spark-ui-components-dropdown-value.md) |
 | 0.32 | 1 | [Tabs.Content](spark-ui-components-tabs-content.md) |
 | 0.32 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
-| 0.32 | 1 | [FileUpload.AcceptedFile](spark-ui-components-fileupload-acceptedfile.md) |
 | 0.32 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
+| 0.32 | 1 | [FileUpload.AcceptedFile](spark-ui-components-fileupload-acceptedfile.md) |
 | 0.32 | 1 | [Menu.SubmenuTrigger](spark-ui-components-menu-submenutrigger.md) |
 | 0.32 | 1 | [TreeNodeCheckbox](../tusen-ai-naive-ui/naive-ui-treenodecheckbox.md) |
 | 0.33 | 1 | [InputAddon](spark-ui-components-inputaddon.md) |
@@ -171,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [Combobox.Popover](spark-ui-components-combobox-popover.md) |
 | 0.33 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
 | 0.33 | 1 | [CommandLabel](../huntabyte-bits-ui/bits-ui-commandlabel.md) |
-| 0.33 | 1 | [RadioInput](spark-ui-components-radioinput.md) |
 | 0.33 | 1 | [StatisticNumber](../ant-design-ant-design/antd-statisticnumber.md) |
+| 0.33 | 1 | [RadioInput](spark-ui-components-radioinput.md) |
 | 0.33 | 8 | [AlertDialog.Overlay](spark-ui-components-alertdialog-overlay.md), [AlertDialog.Title](spark-ui-components-alertdialog-title.md), [Chip.LeadingIcon](spark-ui-components-chip-leadingicon.md), [Chip.TrailingIcon](spark-ui-components-chip-trailingicon.md), [Dialog.Overlay](spark-ui-components-dialog-overlay.md), [Dialog.Title](spark-ui-components-dialog-title.md) and 2 more |
 
 > [!NOTE]
@@ -182,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/form-field/FormFieldCharactersCount.tsx`
-- Read on 2026-12-02
-- Fingerprint `8dad4acd9179`
+- Read on 2026-12-04
+- Fingerprint `94b47e9872d5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

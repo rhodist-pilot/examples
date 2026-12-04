@@ -47,9 +47,9 @@ similar:
   - sveltejs/kit#tests/src/tests/select/select-multi-test.svelte:SelectMultiTest
   - sveltejs/kit#tests/src/tests/combobox/combobox-multi-test.svelte:ComboboxMultiTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 956c1bfc5971
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e666a77c17bd
 ---
 
 # ComboboxTest
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -109,12 +109,6 @@ radar-beta
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Button names | Accessibility | 50% | Every button has a name assistive technology can announce. | Give every button a name assistive technology can announce: visible text, a labeling attribute, or a labeling relationship. An icon-only button needs a label of its own. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -152,13 +146,13 @@ div
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Combobox.Content | `bits-ui` | _not audited_ |
-| [Combobox.Group](../leboncoin-spark-web/spark-ui-components-combobox-group.md) | `bits-ui` | 77.3 |
+| [Combobox.Group](../leboncoin-spark-web/spark-ui-components-combobox-group.md) | `bits-ui` | 78.0 |
 | Combobox.GroupHeading | `bits-ui` | _not audited_ |
-| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `bits-ui` | 79.1 |
-| [Combobox.Item](../leboncoin-spark-web/spark-ui-components-combobox-item.md) | `bits-ui` | 76.5 |
-| [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md) | `bits-ui` | 72.3 |
+| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `bits-ui` | 79.8 |
+| [Combobox.Item](../leboncoin-spark-web/spark-ui-components-combobox-item.md) | `bits-ui` | 77.2 |
+| [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md) | `bits-ui` | 73.0 |
 | Combobox.Root | `bits-ui` | _not audited_ |
-| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `bits-ui` | 69.8 |
+| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `bits-ui` | 70.4 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -174,7 +168,7 @@ quadrantChart
     ComboboxForceMountTest: [0.71, 0.38]
     SelectForceMountTest: [0.59, 0.54]
     SelectMultiTest: [0.19, 0.59]
-    ComboboxMultiTest: [0.18, 0.41]
+    ComboboxMultiTest: [0.19, 0.41]
     TooltipTest: [0.12, 0.75]
     PopoverTest: [0.11, 0.85]
     PinInputTest: [0.08, 0.90]
@@ -197,8 +191,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [PopoverTest](tests-popovertest.md) |
 | 0.18 | 1 | [PinInputTest](tests-pininputtest.md) |
 | 0.19 | 1 | [DatePickerTest](tests-datepickertest.md) |
-| 0.19 | 1 | [DateRangePickerTest](tests-daterangepickertest.md) |
 | 0.19 | 1 | [PopoverOverlayTest](tests-popoveroverlaytest.md) |
+| 0.19 | 1 | [DateRangePickerTest](tests-daterangepickertest.md) |
 | 0.19 | 1 | [TooltipForceMountTest](tests-tooltipforcemounttest.md) |
 | 0.20 | 1 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) |
 | 0.20 | 1 | [LinkPreviewTest](tests-linkpreviewtest.md) |
@@ -231,7 +225,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/combobox/combobox-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `956c1bfc5971`
+- Read on 2026-12-04
+- Fingerprint `e666a77c17bd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

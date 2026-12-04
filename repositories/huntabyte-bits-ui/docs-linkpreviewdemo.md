@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/popover-demo-hover.svelte:PopoverDemoHover
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/data-attrs/data-attrs-value-content-mobile.svelte:DataAttrsValueContentMobile
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2dc85570cd8b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 18363c4e3473
 ---
 
 # LinkPreviewDemo
@@ -143,7 +143,7 @@ LinkPreview.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Avatar.Fallback | `bits-ui` | _not audited_ |
-| [Avatar.Image](../leboncoin-spark-web/spark-ui-components-avatar-image.md) | `bits-ui` | 80.2 |
+| [Avatar.Image](../leboncoin-spark-web/spark-ui-components-avatar-image.md) | `bits-ui` | 80.9 |
 | Avatar.Root | `bits-ui` | _not audited_ |
 | [CalendarBlank](../haruaki07-phosphor-svelte/c/phosphor-svelte-calendarblank.md) | `phosphor-svelte/lib/CalendarBlank` | 57.5 |
 | LinkPreview.Content | `bits-ui` | _not audited_ |
@@ -173,7 +173,7 @@ quadrantChart
     CollapsibleHiddenUntilFoundDemo: [0.74, 0.50]
     PopoverDemoHover: [0.61, 0.65]
     DataAttrsValueContentMobile: [0.38, 0.57]
-    DialogDemoNested: [0.28, 0.50]
+    DialogDemoNested: [0.27, 0.50]
     SeparatorDemo: [0.20, 0.53]
     DialogTooltipTest: [0.18, 0.90]
     AccordionDemoCheckoutSteps: [0.08, 0.53]
@@ -223,7 +223,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [AccordionDemo](docs-accordiondemo.md) |
 | 0.23 | 2 | [RatingGroupDemoNoHover](docs-ratinggroupdemonohover.md), [RatingGroupDemoRtl](docs-ratinggroupdemortl.md) |
 | 0.23 | 1 | [ApiSection](docs-apisection.md) |
-| 0.24 | 1 | [TooltipDemoControlledTriggerId](docs-tooltipdemocontrolledtriggerid.md) |
+| 0.24 | 1 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md) |
 
 > [!NOTE]
 >
@@ -232,7 +232,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/link-preview-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `2dc85570cd8b`
+- Read on 2026-12-04
+- Fingerprint `18363c4e3473`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,9 +44,9 @@ similar:
   - acme/design-system#feature-lit-base-class/src/internal/form-element.ts:AcmeFormElement
   - tusen-ai/naive-ui#src/loading-bar/src/LoadingBar.tsx:LoadingBar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 584c7b6a7e22
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f28069b35c36
 ---
 
 # WaStepper
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -120,7 +120,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -142,9 +141,9 @@ quadrantChart
     WaStepper: [0.93, 0.50] radius: 8, color: #1a7f37
     WaAvatar: [0.82, 0.47]
     WaFormatBytes: [0.55, 0.40]
-    ComponentAnatomy: [0.49, 0.13]
+    ComponentAnatomy: [0.50, 0.13]
     AcmeFormElement: [0.26, 0.55]
-    LoadingBar: [0.24, 0.19]
+    LoadingBar: [0.25, 0.19]
     WaAccordion: [0.19, 0.47]
     Dist · vitejs/plugin-vue +1 tied: [0.13, 0.10]
     GlobalStyle: [0.08, 0.24]
@@ -174,9 +173,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [CodeHighlighter](../ant-design-x/ant-design-x-codehighlighter.md) |
 | 0.31 | 1 | [WaFormatNumber](awesome-me-webawesome-waformatnumber.md) |
 | 0.31 | 1 | [WebAwesomeFormAssociatedElement](awesome-me-webawesome-webawesomeformassociatedelement.md) |
-| 0.31 | 2 | [StepperAnimateScenario](../leboncoin-spark-android/spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](../leboncoin-spark-android/spark-catalog-stepperinputanimatescenario.md) |
 | 0.31 | 1 | [ContextMenuTrigger](../mui-base-ui/base-ui-react-contextmenutrigger.md) |
-| 0.32 | 1 | [MyCustomElement](../tailwindlabs-headlessui/playground-react-mycustomelement.md) |
+| 0.31 | 2 | [StepperAnimateScenario](../leboncoin-spark-android/spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](../leboncoin-spark-android/spark-catalog-stepperinputanimatescenario.md) |
+| 0.31 | 1 | [MyCustomElement](../tailwindlabs-headlessui/playground-react-mycustomelement.md) |
 | 0.32 | 1 | [RenderSorter](../tusen-ai-naive-ui/naive-ui-rendersorter.md) |
 | 0.32 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
 | 0.32 | 1 | [WaInclude](awesome-me-webawesome-wainclude.md) |
@@ -198,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/stepper/stepper.ts`
-- Read on 2026-12-02
-- Fingerprint `584c7b6a7e22`
+- Read on 2026-12-04
+- Fingerprint `f28069b35c36`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

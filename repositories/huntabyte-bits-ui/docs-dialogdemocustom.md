@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/context-menu/components/context-menu-trigger.svelte:ContextMenuTrigger
   - huntabyte/bits-ui#docs/src/lib/components/callout.svelte:Callout
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bd597cbd93c9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b73613f34424
 ---
 
 # DialogDemoCustom
@@ -134,14 +134,14 @@ Dialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Dialog.Close](../leboncoin-spark-web/spark-ui-components-dialog-close.md) | `bits-ui` | 80.3 |
-| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 81.6 |
-| [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md) | `bits-ui` | 72.5 |
-| [Dialog.Overlay](../leboncoin-spark-web/spark-ui-components-dialog-overlay.md) | `bits-ui` | 73.9 |
-| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 66.8 |
+| [Dialog.Close](../leboncoin-spark-web/spark-ui-components-dialog-close.md) | `bits-ui` | 81.1 |
+| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 82.3 |
+| [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md) | `bits-ui` | 73.3 |
+| [Dialog.Overlay](../leboncoin-spark-web/spark-ui-components-dialog-overlay.md) | `bits-ui` | 74.6 |
+| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 67.6 |
 | Dialog.Root | `bits-ui` | _not audited_ |
-| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `bits-ui` | 73.9 |
-| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `bits-ui` | 80.3 |
+| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `bits-ui` | 74.6 |
+| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `bits-ui` | 81.1 |
 | [X](../haruaki07-phosphor-svelte/x/phosphor-svelte-x.md) | `phosphor-svelte/lib/X` | 57.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -158,7 +158,7 @@ quadrantChart
     ScrollAreaDemoCustom: [0.30, 0.69]
     VisuallyHidden: [0.29, 0.61]
     ContextMenuTrigger: [0.23, 0.84]
-    Callout: [0.17, 0.53]
+    Callout: [0.18, 0.53]
     MenuSubTrigger: [0.13, 0.90]
     Combobox: [0.09, 0.44]
     MenuCheckboxGroup +1 tied: [0.08, 0.87]
@@ -183,8 +183,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [Avatar](bits-ui-avatar.md) |
 | 0.26 | 1 | [ToolbarGroup](bits-ui-toolbargroup.md) |
 | 0.26 | 1 | [NavigationMenuSub](bits-ui-navigationmenusub.md) |
-| 0.26 | 1 | [Menubar](bits-ui-menubar.md) |
 | 0.26 | 1 | [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) |
+| 0.26 | 1 | [Menubar](bits-ui-menubar.md) |
 | 0.27 | 1 | [ScrollAreaScrollbarShared](bits-ui-scrollareascrollbarshared.md) |
 | 0.27 | 1 | [CheckboxGroup](bits-ui-checkboxgroup.md) |
 | 0.27 | 1 | [Collapsible](bits-ui-collapsible.md) |
@@ -210,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/dialog-demo-custom.svelte`
-- Read on 2026-12-02
-- Fingerprint `bd597cbd93c9`
+- Read on 2026-12-04
+- Fingerprint `b73613f34424`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

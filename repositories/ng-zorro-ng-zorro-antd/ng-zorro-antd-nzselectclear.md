@@ -45,9 +45,9 @@ similar:
   - ant-design/ant-design#components/date-picker/PickerButton.tsx:PickerButton
   - leboncoin/spark-web#packages/components/src/file-upload/FileUploadItemDeleteTrigger.tsx:FileUpload.ItemDeleteTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5fb66522c0f3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 48e9eae95476
 ---
 
 # NzSelectClear
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 37%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -105,12 +105,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -141,10 +135,10 @@ quadrantChart
     y-axis Low quality --> High quality
     NzSelectClear: [0.93, 0.50] radius: 8, color: #1a7f37
     Steps: [0.82, 0.42]
-    OneTimePasswordFieldHiddenInput: [0.73, 0.43]
+    OneTimePasswordFieldHiddenInput: [0.72, 0.43]
     PanelPresets: [0.49, 0.14]
     PickerButton: [0.48, 0.60]
-    FileUpload.ItemDeleteTrigger +1 tied: [0.39, 0.87]
+    FileUpload.ItemDeleteTrigger +1 tied: [0.38, 0.89]
     NgAntdColorBlock: [0.14, 0.47]
     ActionButton: [0.10, 0.10]
     CloseButton: [0.08, 0.34]
@@ -186,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
 | 0.26 | 1 | [NzEmptySimple](ng-zorro-antd-nzemptysimple.md) |
 | 0.26 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
-| 0.27 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
+| 0.26 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
 | 0.27 | 1 | [MenuItem](../radix-ui-primitives/radix-ui-react-menu-menuitem.md) |
 
 > [!NOTE]
@@ -196,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/select/select-clear.component.ts`
-- Read on 2026-12-02
-- Fingerprint `5fb66522c0f3`
+- Read on 2026-12-04
+- Fingerprint `48e9eae95476`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

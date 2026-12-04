@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/card/CardMeta.tsx:Card.Meta
   - ant-design/ant-design#components/popover/PurePanel.tsx:Overlay
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ebcd1b39b668
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d04c74abaf44
 ---
 
 # Badge.Ribbon
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 10%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,12 +130,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Badge.Ribbon: [0.93, 0.50] radius: 8, color: #1a7f37
     Item: [0.82, 0.49]
-    Empty: [0.67, 0.42]
-    Result: [0.55, 0.48]
-    Card.Meta: [0.45, 0.56]
-    Overlay: [0.36, 0.46]
-    IconWrapper: [0.17, 0.64]
-    Spin: [0.10, 0.67]
+    Empty: [0.66, 0.41]
+    Result: [0.54, 0.48]
+    Card.Meta: [0.44, 0.56]
+    Overlay: [0.36, 0.45]
+    IconWrapper: [0.16, 0.65]
+    Spin: [0.09, 0.68]
     Table.Grid: [0.08, 0.10]
 ```
 
@@ -157,36 +156,36 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [Spin](antd-spin.md) |
 | 0.26 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
 | 0.27 | 1 | [PurePanel · antd](antd-components-message-purepanel-purepanel.md) |
-| 0.27 | 1 | [Space.Addon](antd-space-addon.md) |
 | 0.27 | 1 | [Table.BulkBarSelectedCount](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectedcount.md) |
+| 0.27 | 1 | [Space.Addon](antd-space-addon.md) |
 | 0.27 | 1 | [PurePanel · antd](antd-components-notification-purepanel-purepanel.md) |
-| 0.27 | 1 | [Meta](antd-meta.md) |
 | 0.27 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
+| 0.27 | 1 | [Meta](antd-meta.md) |
 | 0.27 | 1 | [Circle](antd-circle.md) |
 | 0.28 | 1 | [ButtonGroupLayout](../leboncoin-spark-android/spark-catalog-buttongrouplayout.md) |
+| 0.28 | 1 | [SparkUISnackbar](../leboncoin-spark-ios/spark-sparkuisnackbar.md) |
 | 0.28 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
 | 0.28 | 1 | [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) |
 | 0.28 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
-| 0.30 | 1 | [InternalBreadcrumbItem](antd-internalbreadcrumbitem.md) |
-| 0.30 | 1 | [SparkBadgedBox](../leboncoin-spark-android/spark-sparkbadgedbox.md) |
 | 0.30 | 1 | [Skeleton.Node](antd-skeleton-node.md) |
+| 0.30 | 1 | [SparkBadgedBox](../leboncoin-spark-android/spark-sparkbadgedbox.md) |
+| 0.30 | 1 | [InternalBreadcrumbItem](antd-internalbreadcrumbitem.md) |
 | 0.30 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
 | 0.30 | 1 | [Carousel](antd-carousel.md) |
-| 0.30 | 1 | [SparkUISnackbar](../leboncoin-spark-ios/spark-sparkuisnackbar.md) |
 | 0.30 | 1 | [Cell](antd-cell.md) |
+| 0.30 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
+| 0.30 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
 | 0.31 | 1 | [Button.Group](antd-button-group.md) |
-| 0.31 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
-| 0.31 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
-| 0.31 | 1 | [DrawerPanel](antd-drawerpanel.md) |
+| 0.31 | 1 | [SparkUISegmentedGauge](../leboncoin-spark-ios/spark-sparkuisegmentedgauge.md) |
 | 0.31 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.31 | 1 | [LabelledDivider](../leboncoin-spark-android/spark-labelleddivider.md) |
-| 0.31 | 1 | [BackdropStack](../leboncoin-spark-android/spark-catalog-backdropstack.md) |
 | 0.31 | 1 | [Combobox.Empty](../leboncoin-spark-web/spark-ui-components-combobox-empty.md) |
-| 0.31 | 1 | [Watermark](antd-watermark.md) |
+| 0.31 | 1 | [BackdropStack](../leboncoin-spark-android/spark-catalog-backdropstack.md) |
+| 0.31 | 1 | [DrawerPanel](antd-drawerpanel.md) |
 | 0.31 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
+| 0.31 | 1 | [SparkUITag](../leboncoin-spark-ios/spark-sparkuitag.md) |
+| 0.31 | 1 | [Watermark](antd-watermark.md) |
 | 0.31 | 1 | [Carousel.Slide](../leboncoin-spark-web/spark-ui-components-carousel-slide.md) |
-| 0.31 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
-| 0.31 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
 
 > [!NOTE]
 >
@@ -195,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/badge/Ribbon.tsx`
-- Read on 2026-12-02
-- Fingerprint `ebcd1b39b668`
+- Read on 2026-12-04
+- Fingerprint `d04c74abaf44`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 85.57
+score: 85.03
 dimensions:
   accessibility: null
   api-design: 0.8
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.92
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 6
 failing:
   - component-description
@@ -36,14 +36,14 @@ similar:
   - leboncoin/spark-ios#Modules/Components/DotsIndicator/Sources/Core/View/Internal/DotsIndicatorDot.swift:DotsIndicatorDot
   - shoelace-style/webawesome#packages/webawesome/src/components/skeleton/skeleton.ts:WaSkeleton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9d75ab76242c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d1181ddaada8
 ---
 
 # TextFieldSideView
 
-[← all components](../../README.md) · 85.6 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 85.0 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -52,8 +52,8 @@ fingerprint: 9d75ab76242c
 ```mermaid
 radar-beta
   title TextFieldSideView
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["TextFieldSideView"]{1.000, 0.800, 0.286, 0.920, 1.000, 1.000, 1.000, 1.000, 0.375, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["TextFieldSideView"]{1.000, 0.800, 0.286, 0.920, 1.000, 1.000, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -61,23 +61,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 3 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -89,13 +87,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: isAddon, side, sideViewContent, theme. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,10 +117,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TextFieldSideView: [0.93, 0.50] radius: 8, color: #1a7f37
-    DividerView: [0.82, 0.44]
+    DividerView: [0.82, 0.45]
     Skeleton.Avatar: [0.82, 0.46]
-    PortalTest: [0.77, 0.25]
-    DotsIndicatorDot: [0.55, 0.41]
+    PortalTest: [0.78, 0.25]
+    DotsIndicatorDot: [0.55, 0.42]
     WaSkeleton: [0.37, 0.36]
     Home · playground-react +2 tied: [0.15, 0.10]
     PurePanel: [0.09, 0.36]
@@ -165,7 +156,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [WaToast](../shoelace-style-webawesome/awesome-me-webawesome-watoast.md) |
 | 0.33 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.33 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
-| 0.34 | 3 | [BorderIllustrationView](sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](sparkdemo-cornerradiusillustrationview.md) |
+| 0.33 | 3 | [BorderIllustrationView](sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](sparkdemo-cornerradiusillustrationview.md) |
 | 0.34 | 1 | [RatingStarView](sparkcomponentrating-ratingstarview.md) |
 | 0.34 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.34 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
@@ -187,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Demo/Sources/Core/Scene/Components/Components/TextField/Common/View/TextFieldSideView.swift`
-- Read on 2026-12-02
-- Fingerprint `9d75ab76242c`
+- Read on 2026-12-04
+- Fingerprint `d1181ddaada8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

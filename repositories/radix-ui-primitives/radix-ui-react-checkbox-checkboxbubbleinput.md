@@ -44,9 +44,9 @@ similar:
   - radix-ui/primitives#packages/react/one-time-password-field/src/one-time-password-field.tsx:OneTimePasswordFieldHiddenInput
   - radix-ui/primitives#packages/react/switch/src/switch.tsx:SwitchTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1ffd1b71cfb8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2cc7b4de1a64
 ---
 
 # CheckboxBubbleInput
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 71% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 93% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -96,19 +96,13 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: __scopeCheckbox. |
 | Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -150,12 +144,12 @@ quadrantChart
     CheckboxBubbleInput +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     MenuItem: [0.82, 0.46]
     OneTimePasswordFieldHiddenInput: [0.69, 0.61]
-    SwitchTrigger: [0.37, 0.59]
-    LinkButton · repo/ssr-testing +1 tied: [0.33, 0.20]
-    FileUpload.ItemDeleteTrigger +1 tied: [0.20, 0.90]
-    SliderBubbleInput: [0.14, 0.66]
+    SwitchTrigger: [0.35, 0.59]
+    LinkButton · repo/ssr-testing +1 tied: [0.31, 0.22]
+    FileUpload.ItemDeleteTrigger +1 tied: [0.19, 0.90]
+    SliderBubbleInput: [0.14, 0.65]
     CloseButton: [0.10, 0.55]
-    AccordionTrigger: [0.08, 0.87]
+    AccordionTrigger: [0.08, 0.85]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,7 +161,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.00 | 2 | [RadioBubbleInput](radix-ui-react-radio-group-radiobubbleinput.md), [SwitchBubbleInput](radix-ui-react-switch-switchbubbleinput.md) |
-| 0.25 | 1 | [MenuItem](radix-ui-react-menu-menuitem.md) |
+| 0.24 | 1 | [MenuItem](radix-ui-react-menu-menuitem.md) |
 | 0.25 | 1 | [OneTimePasswordFieldHiddenInput](radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
 | 0.27 | 1 | [SwitchTrigger](radix-ui-react-switch-switchtrigger.md) |
 | 0.27 | 2 | [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-linkbutton.md), [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-linkbutton.md) |
@@ -178,8 +172,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [TabsContent](radix-ui-react-tabs-tabscontent.md) |
 | 0.28 | 1 | [FormControl](radix-ui-react-form-formcontrol.md) |
 | 0.28 | 1 | [RadioTrigger](radix-ui-react-radio-group-radiotrigger.md) |
-| 0.28 | 1 | [IconButtonNestedSlottable](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-iconbuttonnestedslottable.md) |
 | 0.28 | 1 | [AccordionItem](radix-ui-react-accordion-accordionitem.md) |
+| 0.28 | 1 | [IconButtonNestedSlottable](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-iconbuttonnestedslottable.md) |
 | 0.29 | 1 | [CheckboxTrigger](radix-ui-react-checkbox-checkboxtrigger.md) |
 | 0.29 | 1 | [ScrollAreaScrollbar](radix-ui-react-scroll-area-scrollareascrollbar.md) |
 | 0.29 | 2 | [CheckboxIndicator](radix-ui-react-checkbox-checkboxindicator.md), [RadioIndicator](radix-ui-react-radio-group-radioindicator.md) |
@@ -199,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/checkbox/src/checkbox.tsx`
-- Read on 2026-12-02
-- Fingerprint `1ffd1b71cfb8`
+- Read on 2026-12-04
+- Fingerprint `2cc7b4de1a64`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

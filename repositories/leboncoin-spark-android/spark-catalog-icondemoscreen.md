@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 61.71
+version: 5.1.0
+score: 59.62
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/modal/ModalConfigurator.kt:SupportButton
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/navigation/AssistContent.kt:ChangeSelectedNavControllerOnPageChange
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 015fcba976a5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5fbfe59912ea
 ---
 
 # IconDemoScreen
 
-[← all components](../../README.md) · 61.7 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 59.6 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -58,7 +58,7 @@ fingerprint: 015fcba976a5
 radar-beta
   title IconDemoScreen
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["IconDemoScreen"]{1.000, 1.000, 0.071, 0.000, 0.333, 0.967, 1.000, 0.000, 0.750, 1.000}
+  curve c["IconDemoScreen"]{1.000, 1.000, 0.071, 0.000, 0.000, 0.967, 1.000, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 97% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -120,8 +119,8 @@ SharedTransitionLayout
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ChangeSelectedNavControllerOnPageChange](spark-catalog-changeselectednavcontrolleronpagechange.md) | — | 60.2 |
-| [NavHostSpark](spark-catalog-navhostspark.md) | — | 67.2 |
+| [ChangeSelectedNavControllerOnPageChange](spark-catalog-changeselectednavcontrolleronpagechange.md) | — | 58.1 |
+| [NavHostSpark](spark-catalog-navhostspark.md) | — | 65.0 |
 | SharedTransitionLayout | — | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -134,14 +133,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     IconDemoScreen: [0.93, 0.50] radius: 8, color: #1a7f37
-    MainButton · spark-catalog +1 tied: [0.82, 0.58]
-    MainButton · spark-catalog +1 tied: [0.67, 0.59]
-    ChangeSelectedNavControllerOnPageChange: [0.36, 0.48]
-    MonitorPagerChanges: [0.35, 0.43]
-    Spacer: [0.33, 0.62]
-    ContextMenuTrigger: [0.11, 0.50]
-    ChipDashed: [0.08, 0.90]
-    Spinner: [0.08, 0.90]
+    MainButton · spark-catalog +1 tied: [0.82, 0.57]
+    MainButton · spark-catalog +1 tied: [0.67, 0.58]
+    ChangeSelectedNavControllerOnPageChange: [0.38, 0.48]
+    MonitorPagerChanges: [0.37, 0.44]
+    Spacer: [0.35, 0.66]
+    ContextMenuTrigger: [0.13, 0.53]
+    Spinner: [0.10, 0.90]
+    FileUploadPreviewImageViewer: [0.08, 0.72]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -158,40 +157,39 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [MonitorPagerChanges](spark-catalog-monitorpagerchanges.md) |
 | 0.18 | 1 | [Spacer](spark-core-spacer.md) |
 | 0.19 | 1 | [ContextMenuTrigger](../mui-base-ui/base-ui-react-contextmenutrigger.md) |
-| 0.20 | 1 | [ChipDashed](spark-chipdashed.md) |
 | 0.20 | 1 | [Spinner](spark-spinner.md) |
 | 0.20 | 1 | [FileUploadPreviewImageViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewimageviewer.md) |
 | 0.20 | 1 | [SnackbarHost](spark-snackbarhost.md) |
-| 0.20 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
 | 0.20 | 1 | [TabGroup](spark-tabgroup.md) |
-| 0.21 | 1 | [ConfirmDialogWrapper](../ant-design-ant-design/antd-confirmdialogwrapper.md) |
+| 0.21 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
 | 0.21 | 1 | [ScrollAreaViewport](../mui-base-ui/base-ui-react-scrollareaviewport.md) |
+| 0.21 | 1 | [ConfirmDialogWrapper](../ant-design-ant-design/antd-confirmdialogwrapper.md) |
 | 0.21 | 1 | [SparkUIIcon](../leboncoin-spark-ios/spark-sparkuiicon.md) |
 | 0.21 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
 | 0.21 | 1 | [ToastRoot](../mui-base-ui/base-ui-react-toastroot.md) |
 | 0.21 | 1 | [Badge](spark-badge.md) |
 | 0.21 | 1 | [ConfiguratorComponentsScreen](spark-catalog-configuratorcomponentsscreen.md) |
-| 0.21 | 1 | [Progressbar](spark-progressbar.md) |
 | 0.21 | 1 | [TrackScrollJank](spark-catalog-trackscrolljank.md) |
+| 0.21 | 1 | [Progressbar](spark-progressbar.md) |
 | 0.21 | 1 | [LinearProgressIndicatorIndeterminate](spark-linearprogressindicatorindeterminate.md) |
 | 0.22 | 1 | [NumberFieldScrubArea](../mui-base-ui/base-ui-react-numberfieldscrubarea.md) |
 | 0.22 | 1 | [NavHostSpark](spark-catalog-navhostspark.md) |
 | 0.22 | 1 | [CircularProgressIndicator](spark-circularprogressindicator.md) |
-| 0.22 | 1 | [LinearProgressIndicator](spark-linearprogressindicator.md) |
 | 0.22 | 1 | [IconExampleScreen](spark-catalog-iconexamplescreen.md) |
-| 0.23 | 1 | [Illustration](spark-illustration.md) |
+| 0.22 | 1 | [LinearProgressIndicator](spark-linearprogressindicator.md) |
+| 0.22 | 1 | [Illustration](spark-illustration.md) |
 | 0.23 | 1 | [PopoverContent](../huntabyte-bits-ui/docs-popovercontent.md) |
 | 0.23 | 2 | [PropsBindableBadge](../huntabyte-bits-ui/docs-propsbindablebadge.md), [PropsRequiredBadge](../huntabyte-bits-ui/docs-propsrequiredbadge.md) |
-| 0.23 | 7 | [AccordionHeader](../mui-base-ui/base-ui-react-accordionheader.md), [ComboboxArrow](../mui-base-ui/base-ui-react-comboboxarrow.md), [ComboboxBackdrop](../mui-base-ui/base-ui-react-comboboxbackdrop.md), [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md), [ComboboxInputGroup](../mui-base-ui/base-ui-react-comboboxinputgroup.md), [ComboboxLabel](../mui-base-ui/base-ui-react-comboboxlabel.md) and 1 more |
+| 0.23 | 8 | [AccordionHeader](../mui-base-ui/base-ui-react-accordionheader.md), [ComboboxArrow](../mui-base-ui/base-ui-react-comboboxarrow.md), [ComboboxBackdrop](../mui-base-ui/base-ui-react-comboboxbackdrop.md), [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md), [ComboboxInputGroup](../mui-base-ui/base-ui-react-comboboxinputgroup.md), [ComboboxLabel](../mui-base-ui/base-ui-react-comboboxlabel.md) and 2 more |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 7. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 8. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/icons/IconDemoScreen.kt`
-- Read on 2026-12-02
-- Fingerprint `015fcba976a5`
+- Read on 2026-12-04
+- Fingerprint `5fbfe59912ea`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

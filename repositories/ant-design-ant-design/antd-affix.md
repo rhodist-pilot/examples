@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/spin/Indicator/index.tsx:Indicator
   - leboncoin/spark-web#packages/components/src/carousel/CarouselSlide.tsx:Carousel.Slide
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 68b83ae5a296
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c919080a9268
 ---
 
 # Affix
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 34%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 76% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -123,7 +123,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -166,10 +165,10 @@ quadrantChart
     Button.Group: [0.52, 0.54]
     DrawerViewport: [0.34, 0.18]
     Indicator: [0.29, 0.10]
-    Carousel.Slide: [0.19, 0.70]
-    NzAlertMarquee: [0.11, 0.79]
-    SilentUploader: [0.08, 0.13]
-    Combobox.Group +2 tied: [0.08, 0.60]
+    Carousel.Slide: [0.19, 0.72]
+    NzAlertMarquee: [0.12, 0.79]
+    SilentUploader: [0.09, 0.13]
+    Combobox.Group +2 tied: [0.08, 0.62]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -185,32 +184,32 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
 | 0.31 | 1 | [Indicator](antd-indicator.md) |
 | 0.32 | 1 | [Carousel.Slide](../leboncoin-spark-web/spark-ui-components-carousel-slide.md) |
-| 0.33 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
+| 0.32 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
 | 0.33 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.33 | 3 | [Combobox.Group](../leboncoin-spark-web/spark-ui-components-combobox-group.md), [Dropdown.Group](../leboncoin-spark-web/spark-ui-components-dropdown-group.md), [Select.Group](../leboncoin-spark-web/spark-ui-components-select-group.md) |
+| 0.33 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
 | 0.33 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
 | 0.33 | 1 | [OverrideProvider](antd-overrideprovider.md) |
-| 0.33 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
 | 0.33 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.33 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
 | 0.33 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
 | 0.33 | 1 | [App](antd-app.md) |
 | 0.33 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
 | 0.33 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
-| 0.33 | 1 | [Avatar.Group](antd-avatar-group.md) |
 | 0.33 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
+| 0.33 | 1 | [Avatar.Group](antd-avatar-group.md) |
 | 0.33 | 1 | [LocaleProvider](antd-localeprovider.md) |
-| 0.33 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
 | 0.33 | 1 | [Slider.Thumb](../leboncoin-spark-web/spark-ui-components-slider-thumb.md) |
+| 0.33 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
 | 0.34 | 1 | [FileUpload.Trigger](../leboncoin-spark-web/spark-ui-components-fileupload-trigger.md) |
 | 0.34 | 1 | [NzTextareaCount](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztextareacount.md) |
-| 0.34 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
 | 0.34 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
+| 0.34 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
 | 0.34 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.34 | 1 | [Result](antd-result.md) |
-| 0.34 | 2 | [Table.BulkBarClearButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectallbutton.md) |
 | 0.34 | 1 | [Carousel](antd-carousel.md) |
-| 0.35 | 1 | [CircularMeter.Label](../leboncoin-spark-web/spark-ui-components-circularmeter-label.md) |
+| 0.34 | 2 | [Table.BulkBarClearButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectallbutton.md) |
+| 0.34 | 1 | [CircularMeter.Label](../leboncoin-spark-web/spark-ui-components-circularmeter-label.md) |
 | 0.35 | 1 | [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) |
 | 0.35 | 1 | [Table.BulkBar](../leboncoin-spark-web/spark-ui-components-table-bulkbar.md) |
 | 0.35 | 1 | [MotionWrapper](antd-motionwrapper.md) |
@@ -223,7 +222,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/affix/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `68b83ae5a296`
+- Read on 2026-12-04
+- Fingerprint `c919080a9268`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

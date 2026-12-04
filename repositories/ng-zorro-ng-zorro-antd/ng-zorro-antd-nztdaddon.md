@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/cascader/cascader-option.component.ts:NzCascaderOption
   - acme/design-system#feature-rhodist-ignore/src/Banner/Banner.vue:Banner
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 106c92ce8050
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d9a8a20122c4
 ---
 
 # NzTdAddOn
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 54% | Raw bundle is 59250 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 2 deep: 1 interactive, 5 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -145,12 +139,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTdAddOn: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSelectItem: [0.82, 0.49]
-    Chip · fixture/feature-vue-indirection: [0.77, 0.90]
+    Chip · fixture/feature-vue-indirection: [0.76, 0.90]
     NzSubMenuTitle: [0.54, 0.57]
-    NzCascaderOption: [0.48, 0.58]
+    NzCascaderOption: [0.49, 0.58]
     Banner: [0.31, 0.81]
     NzThSelection: [0.28, 0.36]
-    Alert: [0.22, 0.88]
+    Alert: [0.23, 0.88]
     NavigationMenuTrigger: [0.08, 0.49]
 ```
 
@@ -164,7 +158,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.38 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.38 | 1 | [Chip · @fixture/feature-vue-indirection](../acme-design-system/fixture-feature-vue-indirection-chip.md) |
-| 0.40 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
+| 0.39 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
 | 0.40 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.41 | 1 | [Banner](../acme-design-system/fixture-feature-rhodist-ignore-banner.md) |
 | 0.41 | 1 | [NzThSelection](ng-zorro-antd-nzthselection.md) |
@@ -182,21 +176,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [NzTag](ng-zorro-antd-nztag.md) |
 | 0.44 | 2 | [TableCell](../huntabyte-bits-ui/docs-tablecell.md), [Td · docs](../huntabyte-bits-ui/docs-td.md) |
 | 0.44 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
+| 0.44 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.44 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.44 | 1 | [CollapsibleForceMountTest](../sveltejs-kit/tests-collapsibleforcemounttest.md) |
-| 0.44 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.44 | 1 | [Tag](../acme-design-system/fixture-feature-unshipped-demo-tag.md) |
+| 0.44 | 1 | [Chip · @fixture/feature-npm-peers](../acme-design-system/fixture-feature-npm-peers-chip.md) |
 | 0.44 | 1 | [NzCountdown](ng-zorro-antd-nzcountdown.md) |
 | 0.44 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
-| 0.44 | 1 | [Chip · @fixture/feature-npm-peers](../acme-design-system/fixture-feature-npm-peers-chip.md) |
 | 0.44 | 2 | [MenubarTrigger](../huntabyte-bits-ui/bits-ui-menubartrigger.md), [SelectTrigger](../huntabyte-bits-ui/bits-ui-selecttrigger.md) |
 | 0.44 | 1 | [NzTreeNodeCheckbox](ng-zorro-antd-nztreenodecheckbox.md) |
 | 0.44 | 1 | [Td · naive-ui](../tusen-ai-naive-ui/naive-ui-td.md) |
-| 0.44 | 2 | [AlertDialogForceMountTest](../sveltejs-kit/tests-alertdialogforcemounttest.md), [DialogForceMountTest](../sveltejs-kit/tests-dialogforcemounttest.md) |
 | 0.44 | 1 | [NzTreeNodeOption](ng-zorro-antd-nztreenodeoption.md) |
-| 0.44 | 1 | [NzCheckbox](ng-zorro-antd-nzcheckbox.md) |
+| 0.44 | 2 | [AlertDialogForceMountTest](../sveltejs-kit/tests-alertdialogforcemounttest.md), [DialogForceMountTest](../sveltejs-kit/tests-dialogforcemounttest.md) |
 | 0.44 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
 | 0.44 | 1 | [NzModalClose](ng-zorro-antd-nzmodalclose.md) |
+| 0.44 | 1 | [NzCheckbox](ng-zorro-antd-nzcheckbox.md) |
 | 0.44 | 1 | [Callout](../huntabyte-bits-ui/docs-callout.md) |
 | 0.45 | 1 | [PaginationPage](../huntabyte-bits-ui/bits-ui-paginationpage.md) |
 
@@ -207,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/table/src/cell/td-addon.component.ts`
-- Read on 2026-12-02
-- Fingerprint `106c92ce8050`
+- Read on 2026-12-04
+- Fingerprint `d9a8a20122c4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

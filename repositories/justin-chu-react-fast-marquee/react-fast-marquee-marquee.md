@@ -40,9 +40,9 @@ similar:
   - nanxiaobei/antd-img-crop#dist/antd-img-crop.esm.js:ImgCrop
   - react-component/collapse#es/Panel.js:CollapsePanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4d7af418fd65
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d69d3fa9830d
 ---
 
 # Marquee
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 75% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -131,9 +130,9 @@ quadrantChart
     Mermaid: [0.53, 0.18]
     Collapse: [0.45, 0.20]
     ImgCrop: [0.30, 0.10]
-    CollapsePanel: [0.19, 0.35]
-    List: [0.16, 0.40]
-    Think: [0.10, 0.16]
+    CollapsePanel: [0.18, 0.35]
+    List: [0.15, 0.40]
+    Think: [0.09, 0.16]
     RawListWithRef: [0.08, 0.31]
 ```
 
@@ -177,19 +176,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
 | 0.39 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
 | 0.39 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
-| 0.40 | 1 | [Notifications](../react-component-notification/rc-component-notification-notifications.md) |
 | 0.40 | 1 | [Switch](../leboncoin-spark-web/spark-ui-components-switch.md) |
+| 0.40 | 1 | [Notifications](../react-component-notification/rc-component-notification-notifications.md) |
 | 0.40 | 1 | [ColorPicker](../react-component-color-picker/rc-component-color-picker-colorpicker.md) |
 | 0.40 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.40 | 1 | [Welcome](../ant-design-x/ant-design-x-welcome.md) |
 | 0.40 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
-| 0.40 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
 | 0.40 | 1 | [Affix](../tusen-ai-naive-ui/naive-ui-affix.md) |
+| 0.40 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
 
 ## Where these numbers came from
 
 - Source: `dist/components/Marquee.js`
-- Read on 2026-12-02
-- Fingerprint `4d7af418fd65`
+- Read on 2026-12-04
+- Fingerprint `d69d3fa9830d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

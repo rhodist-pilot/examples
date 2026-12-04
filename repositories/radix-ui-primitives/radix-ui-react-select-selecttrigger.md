@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/tabs/src/tabs.tsx:TabsTrigger
   - radix-ui/primitives#packages/react/select/src/select.tsx:SelectGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 219ee2725ff2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2932f1ad63c3
 ---
 
 # SelectTrigger
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -126,12 +126,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `packages/react/select/src/select.tsx:1547` | `no-unused-vars` | error | Variable 'className' is declared but never used. Unused variables should start with a '_'. |
 | `packages/react/select/src/select.tsx:1547` | `no-unused-vars` | error | Variable 'style' is declared but never used. Unused variables should start with a '_'. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -162,7 +156,7 @@ quadrantChart
     NavigationMenuLink: [0.60, 0.41]
     MenubarTrigger: [0.42, 0.64]
     TabsTrigger: [0.32, 0.69]
-    SelectGroup: [0.30, 0.50]
+    SelectGroup: [0.31, 0.50]
     MenuSubTrigger: [0.10, 0.10]
     SelectArrow: [0.10, 0.38]
     SelectContent: [0.08, 0.28]
@@ -205,12 +199,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [ScrollAreaCorner](radix-ui-react-scroll-area-scrollareacorner.md) |
 | 0.38 | 1 | [CheckboxTrigger](radix-ui-react-checkbox-checkboxtrigger.md) |
 | 0.38 | 1 | [TabsList](radix-ui-react-tabs-tabslist.md) |
-| 0.38 | 1 | [SliderThumbTrigger](radix-ui-react-slider-sliderthumbtrigger.md) |
 | 0.38 | 1 | [MenubarContent](radix-ui-react-menubar-menubarcontent.md) |
+| 0.38 | 1 | [SliderThumbTrigger](radix-ui-react-slider-sliderthumbtrigger.md) |
 | 0.38 | 1 | [SliderBubbleInput](radix-ui-react-slider-sliderbubbleinput.md) |
 | 0.38 | 1 | [Select](radix-ui-react-select-select.md) |
+| 0.38 | 1 | [SelectSeparator](radix-ui-react-select-selectseparator.md) |
 | 0.38 | 1 | [SelectValue](radix-ui-react-select-selectvalue.md) |
-| 0.38 | 1 | [MenuSubContent](radix-ui-react-menu-menusubcontent.md) |
 
 > [!NOTE]
 >
@@ -219,7 +213,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/select/src/select.tsx`
-- Read on 2026-12-02
-- Fingerprint `219ee2725ff2`
+- Read on 2026-12-04
+- Fingerprint `2932f1ad63c3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

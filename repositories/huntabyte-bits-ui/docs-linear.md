@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/linear/icons/assign-to-me.svelte:AssignToMe
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/linear/icons/change-priority.svelte:ChangePriority
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5b512bced1e6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9029f75e4f06
 ---
 
 # Linear
@@ -133,7 +133,7 @@ quadrantChart
     Linear: [0.93, 0.50] radius: 8, color: #1a7f37
     StopLoadingIcon: [0.82, 0.19]
     Projects +1 tied: [0.19, 0.61]
-    AssignToMe +3 tied: [0.19, 0.61]
+    AssignToMe +3 tied: [0.18, 0.61]
     ChangeStatus +4 tied: [0.16, 0.61]
     Claude +1 tied: [0.13, 0.66]
     AssignTo +21 tied: [0.12, 0.61]
@@ -167,7 +167,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/icons/linear.svelte`
-- Read on 2026-12-02
-- Fingerprint `5b512bced1e6`
+- Read on 2026-12-04
+- Fingerprint `9029f75e4f06`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

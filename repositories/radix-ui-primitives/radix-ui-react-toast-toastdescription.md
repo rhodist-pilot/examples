@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/select/src/select.tsx:SelectSeparator
   - radix-ui/primitives#packages/react/navigation-menu/src/navigation-menu.tsx:NavigationMenuList
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: adf28f1458b4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2b2fe816ecd7
 ---
 
 # ToastDescription
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 62%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -113,12 +113,6 @@ radar-beta
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `packages/react/toast/src/toast.tsx:314` | `no-unused-expressions` | error | Expected expression to be used |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -184,9 +178,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 3 | [NavigationMenuContent](radix-ui-react-navigation-menu-navigationmenucontent.md), [NavigationMenuIndicator](radix-ui-react-navigation-menu-navigationmenuindicator.md), [NavigationMenuViewport](radix-ui-react-navigation-menu-navigationmenuviewport.md) |
 | 0.21 | 1 | [SelectViewport](radix-ui-react-select-selectviewport.md) |
 | 0.22 | 1 | [Portal](radix-ui-react-portal-portal.md) |
-| 0.23 | 1 | [Separator](radix-ui-react-separator-separator.md) |
 | 0.23 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.23 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
+| 0.23 | 1 | [Separator](radix-ui-react-separator-separator.md) |
 | 0.23 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.23 | 2 | [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md), [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) |
 | 0.23 | 1 | [ProgressBarContentViewDeprecated](../leboncoin-spark-ios/sparkcomponentprogressbar-progressbarcontentviewdeprecated.md) |
@@ -211,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/toast/src/toast.tsx`
-- Read on 2026-12-02
-- Fingerprint `adf28f1458b4`
+- Read on 2026-12-04
+- Fingerprint `2b2fe816ecd7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

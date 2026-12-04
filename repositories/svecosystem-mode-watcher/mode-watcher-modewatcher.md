@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/popover/components/popover-content.svelte:PopoverContent
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-sub-content-static.svelte:MenuSubContentStatic
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7c62e17fc30f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 37e7f5100ff2
 ---
 
 # ModeWatcher
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 83% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -120,9 +120,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,12 +147,12 @@ quadrantChart
     y-axis Low quality --> High quality
     ModeWatcher: [0.93, 0.50] radius: 8, color: #1a7f37
     FloatingLayerContent: [0.82, 0.32]
-    TooltipProvider: [0.56, 0.43]
-    PopperLayerForceMount: [0.40, 0.10]
-    PopoverContent: [0.31, 0.39]
-    MenuSubContentStatic: [0.24, 0.39]
-    ContextMenuContent +2 tied: [0.16, 0.38]
-    ContextMenuContentStatic +2 tied: [0.13, 0.39]
+    TooltipProvider: [0.58, 0.43]
+    PopperLayerForceMount: [0.39, 0.10]
+    PopoverContent: [0.33, 0.39]
+    MenuSubContentStatic: [0.25, 0.39]
+    ContextMenuContent +2 tied: [0.17, 0.38]
+    ContextMenuContentStatic +2 tied: [0.14, 0.39]
     TooltipContent: [0.08, 0.34]
 ```
 
@@ -188,11 +186,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [LinkPreview](../huntabyte-bits-ui/bits-ui-linkpreview.md) |
 | 0.25 | 1 | [PopperLayer](../huntabyte-bits-ui/bits-ui-popperlayer.md) |
 | 0.25 | 1 | [DismissibleLayer](../huntabyte-bits-ui/bits-ui-dismissiblelayer.md) |
-| 0.25 | 1 | [Menu](../huntabyte-bits-ui/bits-ui-menu.md) |
 | 0.25 | 1 | [PopperContent](../huntabyte-bits-ui/bits-ui-poppercontent.md) |
+| 0.25 | 1 | [Menu](../huntabyte-bits-ui/bits-ui-menu.md) |
 | 0.25 | 2 | [MenubarContent](../huntabyte-bits-ui/bits-ui-menubarcontent.md), [MenubarContentStatic](../huntabyte-bits-ui/bits-ui-menubarcontentstatic.md) |
 | 0.25 | 1 | [Example](../leboncoin-spark-android/spark-catalog-example.md) |
-| 0.26 | 1 | [ConfiguratorComponentScreen](../leboncoin-spark-android/spark-catalog-configuratorcomponentscreen.md) |
+| 0.25 | 1 | [ConfiguratorComponentScreen](../leboncoin-spark-android/spark-catalog-configuratorcomponentscreen.md) |
 | 0.26 | 4 | [IconsTabsSample](../leboncoin-spark-android/spark-catalog-iconstabssample.md), [MultiSelectDropdown](../leboncoin-spark-android/spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-multiselectdropdown.md), [ScrollableTabsSample](../leboncoin-spark-android/spark-catalog-scrollabletabssample.md), [TabSimpleSample](../leboncoin-spark-android/spark-catalog-tabsimplesample.md) |
 
 > [!NOTE]
@@ -202,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `dist/components/mode-watcher.svelte`
-- Read on 2026-12-02
-- Fingerprint `7c62e17fc30f`
+- Read on 2026-12-04
+- Fingerprint `37e7f5100ff2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

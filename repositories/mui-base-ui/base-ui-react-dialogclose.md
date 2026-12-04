@@ -39,9 +39,9 @@ similar:
   - mui/base-ui#popover/close/PopoverClose.mjs:PopoverClose
   - mui/base-ui#drawer/swipe-area/DrawerSwipeArea.mjs:DrawerSwipeArea
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 61cfadf48cc8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fe5cd7de4144
 ---
 
 # DialogClose
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -120,9 +120,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -153,10 +151,9 @@ quadrantChart
     DialogClose +4 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     DrawerSwipeArea +3 tied: [0.82, 0.47]
     ComboboxTrigger +1 tied: [0.80, 0.34]
-    Button +1 tied: [0.77, 0.49]
-    AvatarFallback +8 tied: [0.77, 0.51]
-    AccordionTrigger: [0.35, 0.45]
-    ComboboxGroupLabel +10 tied: [0.31, 0.17]
+    AvatarFallback +10 tied: [0.77, 0.51]
+    AccordionTrigger: [0.36, 0.45]
+    ComboboxGroupLabel +10 tied: [0.30, 0.17]
     FieldError +3 tied: [0.18, 0.10]
     AccordionHeader +2 tied: [0.08, 0.18]
 ```
@@ -170,8 +167,7 @@ quadrantChart
 | 0.00 | 4 | [CollapsibleTrigger](base-ui-react-collapsibletrigger.md), [ComboboxChipRemove](base-ui-react-comboboxchipremove.md), [FilterDropdownClear](base-ui-react-filterdropdownclear.md), [PopoverClose](base-ui-react-popoverclose.md) |
 | 0.02 | 4 | [DrawerSwipeArea](base-ui-react-drawerswipearea.md), [FieldLabel](base-ui-react-fieldlabel.md), [ToastAction](base-ui-react-toastaction.md), [ToastClose](base-ui-react-toastclose.md) |
 | 0.02 | 2 | [ComboboxTrigger](base-ui-react-comboboxtrigger.md), [SelectTrigger](base-ui-react-selecttrigger.md) |
-| 0.02 | 2 | [Button](base-ui-react-button.md), [ComboboxClear](base-ui-react-comboboxclear.md) |
-| 0.02 | 9 | [AvatarFallback](base-ui-react-avatarfallback.md), [CheckboxIndicator](base-ui-react-checkboxindicator.md), [DialogBackdrop](base-ui-react-dialogbackdrop.md), [DrawerBackdrop](base-ui-react-drawerbackdrop.md), [ListboxSeparator](base-ui-react-listboxseparator.md), [MenuCheckboxItemIndicator](base-ui-react-menucheckboxitemindicator.md) and 3 more |
+| 0.02 | 11 | [AvatarFallback](base-ui-react-avatarfallback.md), [Button](base-ui-react-button.md), [CheckboxIndicator](base-ui-react-checkboxindicator.md), [ComboboxClear](base-ui-react-comboboxclear.md), [DialogBackdrop](base-ui-react-dialogbackdrop.md), [DrawerBackdrop](base-ui-react-drawerbackdrop.md) and 5 more |
 | 0.04 | 1 | [AccordionTrigger](base-ui-react-accordiontrigger.md) |
 | 0.04 | 11 | [ComboboxGroupLabel](base-ui-react-comboboxgrouplabel.md), [DialogDescription](base-ui-react-dialogdescription.md), [DialogTitle](base-ui-react-dialogtitle.md), [FieldDescription](base-ui-react-fielddescription.md), [FieldsetLegend](base-ui-react-fieldsetlegend.md), [FilterDropdownList](base-ui-react-filterdropdownlist.md) and 5 more |
 | 0.04 | 4 | [FieldError](base-ui-react-fielderror.md), [ItemIndicator](base-ui-react-itemindicator.md), [OTPFieldInput](base-ui-react-otpfieldinput.md), [SelectScrollArrow](base-ui-react-selectscrollarrow.md) |
@@ -184,7 +180,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `dialog/close/DialogClose.mjs`
-- Read on 2026-12-02
-- Fingerprint `61cfadf48cc8`
+- Read on 2026-12-04
+- Fingerprint `fe5cd7de4144`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

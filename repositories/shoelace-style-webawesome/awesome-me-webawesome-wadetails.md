@@ -45,9 +45,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/carousel/carousel.ts:WaCarousel
   - shoelace-style/webawesome#packages/webawesome/src/components/dropdown/dropdown.ts:WaDropdown
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a7cf8ad5065b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0a6937119704
 ---
 
 # WaDetails
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 153417 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 30639 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -157,7 +151,7 @@ quadrantChart
     WaDrawer: [0.37, 0.31]
     NzCollapsePanel: [0.31, 0.14]
     WaCarousel: [0.22, 0.23]
-    WaDropdown: [0.20, 0.22]
+    WaDropdown: [0.19, 0.22]
     WaPopover: [0.15, 0.10]
     WaCheckboxGroup: [0.12, 0.43]
     WaStep: [0.08, 0.56]
@@ -182,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.48 | 1 | [WaTooltip](awesome-me-webawesome-watooltip.md) |
 | 0.49 | 1 | [WaCopyButton](awesome-me-webawesome-wacopybutton.md) |
 | 0.50 | 1 | [WaDialog](awesome-me-webawesome-wadialog.md) |
-| 0.51 | 1 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) |
+| 0.50 | 1 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) |
 | 0.51 | 1 | [WaZoomableFrame](awesome-me-webawesome-wazoomableframe.md) |
 | 0.51 | 1 | [WaLightbox](awesome-me-webawesome-walightbox.md) |
 | 0.52 | 1 | [NzInputWrapper](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzinputwrapper.md) |
@@ -195,8 +189,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.54 | 1 | [NzRibbon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzribbon.md) |
 | 0.54 | 1 | [WaSplitPanel](awesome-me-webawesome-wasplitpanel.md) |
 | 0.54 | 1 | [WaDropdownItem](awesome-me-webawesome-wadropdownitem.md) |
-| 0.54 | 1 | [WaBadge](awesome-me-webawesome-wabadge.md) |
 | 0.54 | 1 | [Button · @fixture/calibration-vue](../acme-design-system/fixture-calibration-vue-button.md) |
+| 0.54 | 1 | [WaBadge](awesome-me-webawesome-wabadge.md) |
 | 0.54 | 1 | [NzPageHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzpageheader.md) |
 | 0.55 | 1 | [WaBreadcrumbItem](awesome-me-webawesome-wabreadcrumbitem.md) |
 | 0.55 | 1 | [WaLightboxItem](awesome-me-webawesome-walightboxitem.md) |
@@ -204,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.55 | 1 | [FileUpload.Dropzone](../leboncoin-spark-web/spark-ui-components-fileupload-dropzone.md) |
 | 0.55 | 1 | [WaDivider](awesome-me-webawesome-wadivider.md) |
 | 0.55 | 1 | [NzFormLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformlabel.md) |
-| 0.56 | 1 | [Button · @fixture/calibration-angular](../acme-design-system/fixture-calibration-angular-button.md) |
+| 0.55 | 1 | [Button · @fixture/calibration-angular](../acme-design-system/fixture-calibration-angular-button.md) |
 | 0.56 | 1 | [WaRadioGroup](awesome-me-webawesome-waradiogroup.md) |
 | 0.56 | 1 | [WaAnimatedImage](awesome-me-webawesome-waanimatedimage.md) |
 | 0.56 | 1 | [NzSpin](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzspin.md) |
@@ -218,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/details/details.ts`
-- Read on 2026-12-02
-- Fingerprint `a7cf8ad5065b`
+- Read on 2026-12-04
+- Fingerprint `0a6937119704`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

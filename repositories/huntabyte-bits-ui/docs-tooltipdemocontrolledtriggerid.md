@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-tether.svelte:TooltipDemoTether
   - ant-design/antd-token-previewer#es/ThemeEditor.js:ThemeEditor
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 20a0db88350b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 38a78236f33b
 ---
 
 # TooltipDemoControlledTriggerId
@@ -157,9 +157,9 @@ quadrantChart
     AppearExample: [0.60, 0.10]
     TooltipScrollContainerTest: [0.59, 0.75]
     TooltipDemoTether: [0.50, 0.41]
-    ThemeEditor: [0.31, 0.49]
-    TooltipTriggerDetachTest: [0.20, 0.75]
-    DocsPager: [0.13, 0.49]
+    ThemeEditor: [0.30, 0.49]
+    TooltipTriggerDetachTest: [0.21, 0.75]
+    DocsPager: [0.12, 0.49]
     TooltipTetherTest: [0.08, 0.75]
 ```
 
@@ -182,11 +182,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) |
 | 0.22 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.22 | 1 | [PopoverDemoHover](docs-popoverdemohover.md) |
-| 0.22 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
 | 0.22 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
+| 0.22 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
 | 0.22 | 1 | [DropdownMenuMultipleTest](../sveltejs-kit/tests-dropdownmenumultipletest.md) |
-| 0.23 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.23 | 1 | [DialogShadowRootTest](../sveltejs-kit/tests-dialogshadowroottest.md) |
+| 0.23 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.23 | 2 | [OneSlidePerMove](../leboncoin-spark-web/spark-oneslidepermove.md), [TwoSlidesPerPage](../leboncoin-spark-web/spark-twoslidesperpage.md) |
 | 0.23 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.23 | 1 | [TooltipSingletonEdgeTest](../sveltejs-kit/tests-tooltipsingletonedgetest.md) |
@@ -216,7 +216,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/tooltip-demo-controlled-trigger-id.svelte`
-- Read on 2026-12-02
-- Fingerprint `20a0db88350b`
+- Read on 2026-12-04
+- Fingerprint `38a78236f33b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

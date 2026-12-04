@@ -47,9 +47,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/drawer/drawer.ts:WaDrawer
   - shoelace-style/webawesome#packages/webawesome/src/components/accordion/accordion.ts:WaAccordion
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0d179713dfc9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a095eaa71d12
 ---
 
 # WaTooltip
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 78% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -118,12 +118,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 78.7 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 1 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -152,7 +146,7 @@ quadrantChart
     WaTooltip: [0.93, 0.50] radius: 8, color: #1a7f37
     WaPopover: [0.82, 0.38]
     WaDropdown: [0.63, 0.66]
-    WaToastItem: [0.49, 0.82]
+    WaToastItem: [0.48, 0.82]
     WaDrawer: [0.17, 0.87]
     WaAccordion: [0.17, 0.90]
     WaColorPicker: [0.11, 0.20]
@@ -175,7 +169,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [WaAccordion](awesome-me-webawesome-waaccordion.md) |
 | 0.45 | 1 | [WaColorPicker](awesome-me-webawesome-wacolorpicker.md) |
 | 0.45 | 1 | [WaCopyButton](awesome-me-webawesome-wacopybutton.md) |
-| 0.46 | 1 | [NzSider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsider.md) |
+| 0.45 | 1 | [NzSider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsider.md) |
 | 0.46 | 1 | [WaPopup](awesome-me-webawesome-wapopup.md) |
 | 0.46 | 1 | [WaTabGroup](awesome-me-webawesome-watabgroup.md) |
 | 0.46 | 1 | [WaRating](awesome-me-webawesome-warating.md) |
@@ -187,8 +181,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.48 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.48 | 1 | [WaDetails](awesome-me-webawesome-wadetails.md) |
 | 0.48 | 1 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) |
-| 0.49 | 1 | [WaStepper](awesome-me-webawesome-wastepper.md) |
-| 0.49 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
+| 0.48 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
+| 0.48 | 1 | [WaStepper](awesome-me-webawesome-wastepper.md) |
 | 0.49 | 1 | [NzSliderHandle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderhandle.md) |
 | 0.49 | 1 | [WaDialog](awesome-me-webawesome-wadialog.md) |
 | 0.49 | 1 | [WaTabPanel](awesome-me-webawesome-watabpanel.md) |
@@ -196,23 +190,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.49 | 1 | [ButtonView](../leboncoin-spark-ios/sparkcomponentbutton-buttonview.md) |
 | 0.49 | 1 | [Input.Password](../ant-design-ant-design/antd-input-password.md) |
 | 0.49 | 1 | [WaFormatNumber](awesome-me-webawesome-waformatnumber.md) |
-| 0.49 | 1 | [WaIcon](awesome-me-webawesome-waicon.md) |
 | 0.49 | 1 | [NzTag](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztag.md) |
 | 0.49 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
+| 0.49 | 1 | [WaIcon](awesome-me-webawesome-waicon.md) |
+| 0.49 | 1 | [NzFloatButtonGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.49 | 1 | [WaRandomContent](awesome-me-webawesome-warandomcontent.md) |
-| 0.50 | 1 | [WaTab](awesome-me-webawesome-watab.md) |
-| 0.50 | 1 | [NzFloatButtonGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfloatbuttongroup.md) |
-| 0.50 | 1 | [WaRadioGroup](awesome-me-webawesome-waradiogroup.md) |
 | 0.50 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
+| 0.50 | 1 | [WaTab](awesome-me-webawesome-watab.md) |
+| 0.50 | 1 | [WaRadioGroup](awesome-me-webawesome-waradiogroup.md) |
 | 0.50 | 1 | [WaCard](awesome-me-webawesome-wacard.md) |
-| 0.50 | 1 | [MessageProvider](../tusen-ai-naive-ui/naive-ui-messageprovider.md) |
-| 0.50 | 1 | [WaButtonGroup](awesome-me-webawesome-wabuttongroup.md) |
 | 0.50 | 1 | [NzSteps](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsteps.md) |
+| 0.50 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
+| 0.50 | 1 | [WaButtonGroup](awesome-me-webawesome-wabuttongroup.md) |
 
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/tooltip/tooltip.ts`
-- Read on 2026-12-02
-- Fingerprint `0d179713dfc9`
+- Read on 2026-12-04
+- Fingerprint `a095eaa71d12`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

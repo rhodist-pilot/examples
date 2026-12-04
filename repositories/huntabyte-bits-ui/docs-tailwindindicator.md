@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/checkbox-demo.svelte:CheckboxDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/label-demo.svelte:LabelDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f69beea75696
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b78f4f54cb9d
 ---
 
 # TailwindIndicator
@@ -173,8 +173,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) |
 | 0.18 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.18 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) |
-| 0.18 | 1 | [ContentTypesExample](../leboncoin-spark-android/spark-catalog-contenttypesexample.md) |
 | 0.18 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
+| 0.18 | 1 | [ContentTypesExample](../leboncoin-spark-android/spark-catalog-contenttypesexample.md) |
 | 0.19 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.19 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
 | 0.19 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
@@ -193,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/tailwind-indicator.svelte`
-- Read on 2026-12-02
-- Fingerprint `f69beea75696`
+- Read on 2026-12-04
+- Fingerprint `b78f4f54cb9d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

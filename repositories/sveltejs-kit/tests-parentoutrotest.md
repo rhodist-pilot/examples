@@ -43,9 +43,9 @@ similar:
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-scroll-container-test.svelte:TooltipScrollContainerTest
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-trigger-teardown-test.svelte:TooltipTriggerTeardownTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c8a7b225f3d6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1bb0cf81d824
 ---
 
 # ParentOutroTest
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -101,12 +101,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -158,15 +152,15 @@ div                            when shown is true
 | DropdownMenu.Portal | `bits-ui` | _not audited_ |
 | DropdownMenu.Root | `bits-ui` | _not audited_ |
 | DropdownMenu.Trigger | `bits-ui` | _not audited_ |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.0 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 72.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 76.6 |
 | Select.Content | `bits-ui` | _not audited_ |
-| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 79.2 |
+| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 80.0 |
 | Select.Portal | `bits-ui` | _not audited_ |
 | Select.Root | `bits-ui` | _not audited_ |
-| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 75.9 |
+| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 76.7 |
 | Select.Viewport | `bits-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -208,8 +202,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [AccordionSingleTestControlled](tests-accordionsingletestcontrolled.md) |
 | 0.42 | 1 | [AlertDialogDemo](../huntabyte-bits-ui/docs-alertdialogdemo.md) |
 | 0.42 | 1 | [OpeningDropdownMenuTest](tests-openingdropdownmenutest.md) |
-| 0.42 | 1 | [PopoverOverlayTest](tests-popoveroverlaytest.md) |
 | 0.42 | 1 | [PopoverSiblingsTest](tests-popoversiblingstest.md) |
+| 0.42 | 1 | [PopoverOverlayTest](tests-popoveroverlaytest.md) |
 | 0.42 | 1 | [DialogShadowRootTest](tests-dialogshadowroottest.md) |
 | 0.42 | 1 | [SsrIdsTest](../huntabyte-bits-ui/bits-ui-ssridstest.md) |
 | 0.43 | 1 | [MenubarDemo](../huntabyte-bits-ui/docs-menubardemo.md) |
@@ -225,16 +219,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [DataAttrsValueContentMobile](../huntabyte-bits-ui/docs-dataattrsvaluecontentmobile.md) |
 | 0.43 | 1 | [TooltipTest](tests-tooltiptest.md) |
 | 0.43 | 3 | [RadioGroupDemo](../huntabyte-bits-ui/docs-radiogroupdemo.md), [RadioGroupDemoDisabled](../huntabyte-bits-ui/docs-radiogroupdemodisabled.md), [RadioGroupDemoReadonly](../huntabyte-bits-ui/docs-radiogroupdemoreadonly.md) |
-| 0.43 | 1 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) |
 | 0.43 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
-| 0.43 | 1 | [LinkPreviewTest](tests-linkpreviewtest.md) |
+| 0.43 | 1 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) |
 | 0.43 | 1 | [CollapsibleReplacementTest](tests-collapsiblereplacementtest.md) |
+| 0.43 | 1 | [LinkPreviewTest](tests-linkpreviewtest.md) |
 | 0.43 | 1 | [AccordionMultiTestControlled](tests-accordionmultitestcontrolled.md) |
 | 0.43 | 1 | [AccordionNestedTest](tests-accordionnestedtest.md) |
 | 0.43 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
+| 0.44 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
 | 0.44 | 1 | [FocusScopeScrollTest](tests-focusscopescrolltest.md) |
 | 0.44 | 1 | [DialogTooltipTest](tests-dialogtooltiptest.md) |
-| 0.44 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
 
 > [!NOTE]
 >
@@ -243,7 +237,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/dismissible-layer/parent-outro-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `c8a7b225f3d6`
+- Read on 2026-12-04
+- Fingerprint `1bb0cf81d824`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

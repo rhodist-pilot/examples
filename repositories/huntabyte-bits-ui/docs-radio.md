@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/framer/icons/button.svelte:Button
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/linear/icons/change-labels.svelte:ChangeLabels
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: df4961d7c919
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9e7b1fee0f87
 ---
 
 # Radio
@@ -171,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/framer/icons/radio.svelte`
-- Read on 2026-12-02
-- Fingerprint `df4961d7c919`
+- Read on 2026-12-04
+- Fingerprint `9e7b1fee0f87`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

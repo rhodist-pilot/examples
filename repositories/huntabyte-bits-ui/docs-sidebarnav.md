@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/collapsible-demo-transitions.svelte:CollapsibleDemoTransitions
   - huntabyte/bits-ui#docs/src/lib/components/demos/collapsible-demo.svelte:CollapsibleDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6b0b336412fa
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1f112080cdd8
 ---
 
 # SidebarNav
@@ -191,8 +191,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [LinkPreviewDemoTransition](docs-linkpreviewdemotransition.md) |
 | 0.33 | 1 | [ContextMenuRapidTest](../sveltejs-kit/tests-contextmenurapidtest.md) |
 | 0.33 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-one-time-password-field-page-page.md) |
-| 0.33 | 2 | [AvatarDemoLinkPreview](docs-avatardemolinkpreview.md), [LinkPreviewDemo](docs-linkpreviewdemo.md) |
 | 0.33 | 1 | [DocPage](docs-docpage.md) |
+| 0.33 | 2 | [AvatarDemoLinkPreview](docs-avatardemolinkpreview.md), [LinkPreviewDemo](docs-linkpreviewdemo.md) |
 | 0.33 | 1 | [DataAttrsTable](docs-dataattrstable.md) |
 | 0.33 | 2 | [ContextMenuDemoTransition](docs-contextmenudemotransition.md), [TooltipDemo](docs-tooltipdemo.md) |
 | 0.33 | 1 | [ContextMenuDemoNested](docs-contextmenudemonested.md) |
@@ -207,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/navigation/sidebar-nav.svelte`
-- Read on 2026-12-02
-- Fingerprint `6b0b336412fa`
+- Read on 2026-12-04
+- Fingerprint `1f112080cdd8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

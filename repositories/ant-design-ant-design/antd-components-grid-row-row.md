@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/typography/Paragraph.tsx:Typography.Paragraph
   - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/floating.tsx:FloatingProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e065c3b2a0b6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d025ffe5834e
 ---
 
 # Row
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 20%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -159,9 +158,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 4 | [Menu.Group](../leboncoin-spark-web/spark-ui-components-menu-group.md), [Menu.Portal](../leboncoin-spark-web/spark-ui-components-menu-portal.md), [Menu.Positioner](../leboncoin-spark-web/spark-ui-components-menu-positioner.md), [Menu.RadioGroup](../leboncoin-spark-web/spark-ui-components-menu-radiogroup.md) |
 | 0.18 | 1 | [Skeleton.Rectangle](../leboncoin-spark-web/spark-ui-components-skeleton-rectangle.md) |
 | 0.18 | 1 | [Skeleton.Circle](../leboncoin-spark-web/spark-ui-components-skeleton-circle.md) |
+| 0.19 | 1 | [NzFloatButtonContent](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.19 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.19 | 1 | [Group](../framer-motion/framer-motion-group.md) |
-| 0.19 | 1 | [NzFloatButtonContent](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.19 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
 | 0.19 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.19 | 1 | [Typography.Title](antd-typography-title.md) |
@@ -176,8 +175,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
 | 0.20 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
 | 0.20 | 1 | [Skeleton.Button](antd-skeleton-button.md) |
+| 0.20 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.20 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
-| 0.20 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 
 > [!NOTE]
 >
@@ -186,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/grid/row.tsx`
-- Read on 2026-12-02
-- Fingerprint `e065c3b2a0b6`
+- Read on 2026-12-04
+- Fingerprint `d025ffe5834e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

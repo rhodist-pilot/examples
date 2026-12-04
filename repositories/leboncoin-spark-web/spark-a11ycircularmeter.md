@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Combobox.tsx:A11yCombobox
   - leboncoin/spark-web#e2e/a11y/pages/Collapsible.tsx:A11yCollapsible
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0133756ed338
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 96177b5ec1c0
 ---
 
 # A11yCircularMeter
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,12 +99,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -153,11 +147,11 @@ section
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [CircularMeter](spark-ui-components-circularmeter.md) | `@spark-ui/components/circular-meter` | 83.0 |
-| [CircularMeter.Content](spark-ui-components-circularmeter-content.md) | `@spark-ui/components/circular-meter` | 71.7 |
-| [CircularMeter.Label](spark-ui-components-circularmeter-label.md) | `@spark-ui/components/circular-meter` | 73.3 |
-| [CircularMeter.Track](spark-ui-components-circularmeter-track.md) | `@spark-ui/components/circular-meter` | 69.4 |
-| [CircularMeter.Value](spark-ui-components-circularmeter-value.md) | `@spark-ui/components/circular-meter` | 71.0 |
+| [CircularMeter](spark-ui-components-circularmeter.md) | `@spark-ui/components/circular-meter` | 83.7 |
+| [CircularMeter.Content](spark-ui-components-circularmeter-content.md) | `@spark-ui/components/circular-meter` | 72.5 |
+| [CircularMeter.Label](spark-ui-components-circularmeter-label.md) | `@spark-ui/components/circular-meter` | 74.0 |
+| [CircularMeter.Track](spark-ui-components-circularmeter-track.md) | `@spark-ui/components/circular-meter` | 70.2 |
+| [CircularMeter.Value](spark-ui-components-circularmeter-value.md) | `@spark-ui/components/circular-meter` | 71.7 |
 
 ## How it compares
 
@@ -229,7 +223,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/CircularMeter.tsx`
-- Read on 2026-12-02
-- Fingerprint `0133756ed338`
+- Read on 2026-12-04
+- Fingerprint `96177b5ec1c0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 75.06
+score: 74.29
 dimensions:
   accessibility: 1
   api-design: 0.75
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.7077
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 13
 failing:
   - component-description
@@ -43,14 +43,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-skip-delay.svelte:TooltipDemoSkipDelay
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/FileUpload/Main/View/FileUploadComponentsView.swift:FileUploadComponentsView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 779e0a533b75
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 81f631792106
 ---
 
 # ComponentsView
 
-[← all components](../../README.md) · 75.1 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 74.3 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,8 +59,8 @@ fingerprint: 779e0a533b75
 ```mermaid
 radar-beta
   title ComponentsView
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["ComponentsView"]{1.000, 1.000, 0.750, 0.438, 0.708, 1.000, 0.696, 1.000, 0.000, 0.000, 0.625, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
+  curve c["ComponentsView"]{1.000, 1.000, 0.750, 0.438, 0.708, 1.000, 0.696, 1.000, 0.000, 0.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,19 +68,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 4 of 4 · 1 could not be checked | 100% |
+| Accessibility | 0.15 | 80% | 4 of 4 | 100% |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 4 of 7 | 44%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 70%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 3 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
+
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -99,13 +101,6 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 3 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 33% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 1 of 3 found. |
 | File size | Code Quality | 68% | The component is small enough to read in one sitting. | The component is 493 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -141,7 +136,7 @@ NavigationStack
 | Component | From | Score |
 | :--- | :--- | ---: |
 | DevModeUIViewRepresentable | — | _not audited_ |
-| [DevModeView](sparkdemo-devmodeview.md) | — | 65.4 |
+| [DevModeView](sparkdemo-devmodeview.md) | — | 64.2 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -151,7 +146,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [MainView](sparkdemo-mainview.md) | 67.5 |
+| [MainView](sparkdemo-mainview.md) | 79.8 |
 
 ## How it compares
 
@@ -161,11 +156,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComponentsView: [0.93, 0.50] radius: 8, color: #1a7f37
-    OtherView: [0.82, 0.33]
-    TypographyView: [0.61, 0.48]
+    OtherView: [0.82, 0.37]
+    TypographyView: [0.61, 0.47]
     FeatureTogglesView: [0.42, 0.48]
     TooltipDemoSkipDelay: [0.19, 0.20]
-    FileUploadComponentsView: [0.17, 0.43]
+    FileUploadComponentsView: [0.18, 0.43]
     BorderView: [0.14, 0.48]
     DropShadowView: [0.10, 0.48]
     A11yReport: [0.08, 0.10]
@@ -206,15 +201,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [OutlineColorPreview](../leboncoin-spark-web/spark-outlinecolorpreview.md) |
 | 0.39 | 1 | [SidebarNavItems](../huntabyte-bits-ui/docs-sidebarnavitems.md) |
 | 0.39 | 1 | [TextColorPreview](../leboncoin-spark-web/spark-textcolorpreview.md) |
-| 0.40 | 1 | [SidebarNavMainItems](../huntabyte-bits-ui/docs-sidebarnavmainitems.md) |
+| 0.39 | 1 | [SidebarNavMainItems](../huntabyte-bits-ui/docs-sidebarnavmainitems.md) |
 | 0.40 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-listbox-overlaps-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-listbox-listbox-with-pure-tailwind-ba307042-home.md) |
 | 0.40 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-primitive-merge-page-page.md) |
 | 0.40 | 1 | [NavigationMenuNoViewportDemo](../huntabyte-bits-ui/docs-navigationmenunoviewportdemo.md) |
 | 0.40 | 1 | [CssVarsTable](../huntabyte-bits-ui/docs-cssvarstable.md) |
 | 0.40 | 1 | [NavigationMenuSubmenuViewportDemo](../huntabyte-bits-ui/docs-navigationmenusubmenuviewportdemo.md) |
 | 0.40 | 3 | [NavigationMenuDemo](../huntabyte-bits-ui/docs-navigationmenudemo.md), [NavigationMenuDemoForceMount](../huntabyte-bits-ui/docs-navigationmenudemoforcemount.md), [NavigationMenuNoHoverDemo](../huntabyte-bits-ui/docs-navigationmenunohoverdemo.md) |
-| 0.40 | 1 | [SiteHeader](../huntabyte-bits-ui/docs-siteheader.md) |
 | 0.40 | 1 | [CodeSyntaxView](sparkdemo-codesyntaxview.md) |
+| 0.40 | 1 | [SiteHeader](../huntabyte-bits-ui/docs-siteheader.md) |
 
 > [!NOTE]
 >
@@ -223,7 +218,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Demo/Sources/Core/Scene/Components/Main/ComponentsView.swift`
-- Read on 2026-12-02
-- Fingerprint `779e0a533b75`
+- Read on 2026-12-04
+- Fingerprint `81f631792106`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

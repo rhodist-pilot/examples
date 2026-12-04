@@ -46,9 +46,9 @@ similar:
   - sveltejs/kit#tests/src/tests/separator/separator-test.svelte:SeparatorTest
   - sveltejs/kit#tests/src/tests/slider/slider-test-with-labels.svelte:SliderTestWithLabels
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: de5cccd2a2ea
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f977509235a5
 ---
 
 # SliderRangeTest
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -108,12 +108,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -141,9 +135,9 @@ quadrantChart
     SliderRangeTest: [0.93, 0.50] radius: 8, color: #1a7f37
     PaginationTest: [0.82, 0.84]
     SliderManyStepsTest: [0.58, 0.85]
-    SliderTestMulti: [0.42, 0.65]
+    SliderTestMulti: [0.43, 0.65]
     SeparatorTest: [0.35, 0.90]
-    SliderTestWithLabels: [0.14, 0.73]
+    SliderTestWithLabels: [0.15, 0.73]
     CalendarMultiTest: [0.12, 0.75]
     DatePickerSpreadPropsTest +1 tied: [0.08, 0.75]
     DateRangeFieldSpreadPropsTest +2 tied: [0.08, 0.71]
@@ -190,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/slider/slider-range-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `de5cccd2a2ea`
+- Read on 2026-12-04
+- Fingerprint `f977509235a5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

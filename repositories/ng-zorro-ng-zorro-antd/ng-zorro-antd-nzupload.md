@@ -6,7 +6,7 @@ origin: written
 owner: "@cipchk"
 ownerSource: codeowners
 version: 22.2.1
-score: 61.21
+score: 63.57
 dimensions:
   accessibility: null
   api-design: 0.6563
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0.6
   token-compliance: 1
-  versioning: 0.3333
-findings: 19
+  versioning: 1
+findings: 18
 failing:
   - accessibility-tests
   - changelog
@@ -35,7 +35,6 @@ failing:
   - input-documentation
   - loading-state-handling
   - pluralization
-  - semver-compliance
   - ssr-compatibility
   - state-coverage
   - tree-shakability
@@ -49,14 +48,14 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/pagination/pagination.component.ts:NzPagination
   - NG-ZORRO/ng-zorro-antd#components/slider/slider.component.ts:NzSlider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e329200f762e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: dd6e0f3911dd
 ---
 
 # NzUpload
 
-[← all components](../../README.md) · 61.2 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 63.6 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@cipchk](https://github.com/cipchk) · from CODEOWNERS
 
@@ -66,7 +65,7 @@ fingerprint: e329200f762e
 radar-beta
   title NzUpload
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["NzUpload"]{1.000, 0.656, 0.000, 0.600, 0.595, 0.888, 1.000, 0.000, 0.212, 0.625, 0.333, 1.000}
+  curve c["NzUpload"]{1.000, 0.656, 0.000, 0.600, 0.595, 0.888, 1.000, 0.000, 0.212, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -81,11 +80,11 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 21%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -103,7 +102,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzId, nzType, nzLimit, nzSize, nzFileType, nzAccept, nzAction, nzDirectory, nzOpenFileDialogOnClick, nzBeforeUpload, nzCustomRequest, nzData, nzFilter, nzFileList, nzDisabled, nzHeaders, nzListType, nzMultiple, nzName, nzShowUploadList, nzShowButton, nzWithCredentials, nzRemove, nzPreview, nzPreviewFile, nzPreviewIsImage, nzDownload, nzIconRender, nzFileListRender, nzMaxCount, onNzChange, onNzFileListChange. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: slot 'default' was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -122,12 +120,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 223757 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 34677 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -161,14 +153,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzUpload: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzOptionItem: [0.82, 0.54]
-    NzSubMenu: [0.73, 0.84]
-    NzAnchor: [0.57, 0.74]
-    NzPagination: [0.47, 0.62]
-    NzSlider: [0.23, 0.51]
-    NzCheckList: [0.15, 0.74]
+    NzOptionItem: [0.82, 0.47]
+    NzSubMenu: [0.72, 0.82]
+    NzAnchor: [0.56, 0.72]
+    NzPagination: [0.47, 0.56]
+    NzSlider: [0.22, 0.44]
+    NzCheckList: [0.15, 0.71]
     NzSteps: [0.13, 0.90]
-    NzTable: [0.08, 0.56]
+    NzTable: [0.08, 0.50]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -195,10 +187,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [NzSelectTopControl](ng-zorro-antd-nzselecttopcontrol.md) |
 | 0.41 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.41 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
-| 0.42 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.42 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
-| 0.42 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
+| 0.42 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.42 | 1 | [NzOptionContainer](ng-zorro-antd-nzoptioncontainer.md) |
+| 0.42 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
 | 0.42 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.42 | 1 | [NzListItem](ng-zorro-antd-nzlistitem.md) |
 | 0.43 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
@@ -223,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/upload/upload.component.ts`
-- Read on 2026-12-02
-- Fingerprint `e329200f762e`
+- Read on 2026-12-04
+- Fingerprint `dd6e0f3911dd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

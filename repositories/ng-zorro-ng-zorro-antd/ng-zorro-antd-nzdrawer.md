@@ -50,9 +50,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/color-picker/color-picker.component.ts:NzColorPicker
   - NG-ZORRO/ng-zorro-antd#components/upload/upload.component.ts:NzUpload
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b68f36dd9379
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ab9e01195afc
 ---
 
 # NzDrawer
@@ -82,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 35%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -125,12 +125,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 23% | Raw bundle is 77970 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Dependency weight | Performance | 28% | The component delivers 253.2 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 13 elements, nested 8 deep: 2 interactive, 7 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -171,12 +165,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzDrawer: [0.93, 0.50] radius: 8, color: #1a7f37
     NzAlert: [0.82, 0.90]
-    NzCarousel: [0.26, 0.62]
+    NzCarousel: [0.27, 0.62]
     NzSubMenu: [0.22, 0.64]
     NzColorPicker: [0.18, 0.41]
-    NzUpload: [0.13, 0.25]
+    NzUpload: [0.14, 0.33]
     CalendarFooter: [0.13, 0.90]
-    NzFloatButton: [0.11, 0.49]
+    NzFloatButton: [0.12, 0.49]
     NzCodeEditor: [0.08, 0.33]
 ```
 
@@ -204,35 +198,35 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.50 | 1 | [NzTimePicker](ng-zorro-antd-nztimepicker.md) |
 | 0.51 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.51 | 1 | [NzTransfer](ng-zorro-antd-nztransfer.md) |
-| 0.51 | 1 | [NzMention](ng-zorro-antd-nzmention.md) |
 | 0.51 | 1 | [NzTable](ng-zorro-antd-nztable.md) |
+| 0.51 | 1 | [NzMention](ng-zorro-antd-nzmention.md) |
 | 0.51 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
 | 0.52 | 1 | [NzTabs](ng-zorro-antd-nztabs.md) |
 | 0.52 | 1 | [NzAnchor](ng-zorro-antd-nzanchor.md) |
 | 0.52 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
-| 0.52 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.52 | 1 | [NzButton](ng-zorro-antd-nzbutton.md) |
+| 0.52 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.52 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.53 | 1 | [NzDatePicker](ng-zorro-antd-nzdatepicker.md) |
 | 0.53 | 1 | [NzCalendar](ng-zorro-antd-nzcalendar.md) |
 | 0.53 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.53 | 1 | [NzModalFooter](ng-zorro-antd-nzmodalfooter.md) |
-| 0.53 | 1 | [NzSwitch](ng-zorro-antd-nzswitch.md) |
 | 0.53 | 1 | [SparkCard](../leboncoin-spark-ios/sparkcomponentcard-sparkcard.md) |
-| 0.53 | 1 | [NzNotification](ng-zorro-antd-nznotification.md) |
+| 0.53 | 1 | [NzSwitch](ng-zorro-antd-nzswitch.md) |
 | 0.53 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
+| 0.53 | 1 | [NzNotification](ng-zorro-antd-nznotification.md) |
 | 0.53 | 1 | [NzPagination](ng-zorro-antd-nzpagination.md) |
 | 0.53 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.54 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
-| 0.54 | 1 | [NzTabNavBar](ng-zorro-antd-nztabnavbar.md) |
 | 0.54 | 1 | [NzPopconfirm](ng-zorro-antd-nzpopconfirm.md) |
+| 0.54 | 1 | [NzTabNavBar](ng-zorro-antd-nztabnavbar.md) |
 | 0.54 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.54 | 1 | [DateRangePopup](ng-zorro-antd-daterangepopup.md) |
 
 ## Where these numbers came from
 
 - Source: `components/drawer/drawer.component.ts`
-- Read on 2026-12-02
-- Fingerprint `b68f36dd9379`
+- Read on 2026-12-04
+- Fingerprint `ab9e01195afc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -47,9 +47,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/slider/step.component.ts:NzSliderStep
   - NG-ZORRO/ng-zorro-antd#components/badge/badge-sup.component.ts:NzBadgeSup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ac511b5e391d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 15d7b4d43592
 ---
 
 # NzSelectArrow
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -118,12 +118,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 26% | Raw bundle is 38026 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 2 deep: 0 interactive, 5 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -159,11 +153,11 @@ quadrantChart
     y-axis Low quality --> High quality
     NzSelectArrow: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTreeIndent: [0.82, 0.70]
-    NzTableSorters: [0.71, 0.23]
+    NzTableSorters: [0.72, 0.23]
     NzSliderMarks +1 tied: [0.64, 0.60]
-    NzBadgeSup: [0.46, 0.68]
-    NzTreeNodeIndents: [0.29, 0.64]
-    NzResizeHandles: [0.20, 0.65]
+    NzBadgeSup: [0.47, 0.68]
+    NzTreeNodeIndents: [0.28, 0.64]
+    NzResizeHandles: [0.19, 0.65]
     NzCardMeta: [0.09, 0.90]
     NzSelectItem: [0.08, 0.53]
 ```
@@ -183,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [NzTreeNodeIndents](ng-zorro-antd-nztreenodeindents.md) |
 | 0.29 | 1 | [NzResizeHandles](ng-zorro-antd-nzresizehandles.md) |
 | 0.29 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
-| 0.30 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
+| 0.29 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.30 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.30 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
 | 0.31 | 1 | [Form.List](../ant-design-ant-design/antd-form-list.md) |
@@ -193,33 +187,34 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [NzTreeNodeBuiltinCheckbox](ng-zorro-antd-nztreenodebuiltincheckbox.md) |
 | 0.32 | 1 | [Skeleton.Rectangle](../leboncoin-spark-web/spark-ui-components-skeleton-rectangle.md) |
 | 0.32 | 1 | [Rate](../ant-design-ant-design/antd-rate.md) |
+| 0.32 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.32 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.32 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.32 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
-| 0.32 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.32 | 1 | [NzCheckboxGroup](ng-zorro-antd-nzcheckboxgroup.md) |
 | 0.32 | 1 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) |
 | 0.32 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
+| 0.32 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.32 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
 | 0.32 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
 | 0.32 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.32 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.32 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
 | 0.32 | 1 | [Skeleton.Circle](../leboncoin-spark-web/spark-ui-components-skeleton-circle.md) |
 | 0.33 | 1 | [CssVarsTable](../huntabyte-bits-ui/docs-cssvarstable.md) |
-| 0.33 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.33 | 1 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) |
+| 0.33 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
+| 0.33 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.33 | 1 | [NzDivider](ng-zorro-antd-nzdivider.md) |
-| 0.33 | 4 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md) |
+| 0.33 | 3 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `components/select/select-arrow.component.ts`
-- Read on 2026-12-02
-- Fingerprint `ac511b5e391d`
+- Read on 2026-12-04
+- Fingerprint `15d7b4d43592`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

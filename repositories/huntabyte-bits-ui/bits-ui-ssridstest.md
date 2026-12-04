@@ -41,9 +41,9 @@ similar:
   - sveltejs/kit#tests/src/tests/accordion/accordion-nested-test.svelte:AccordionNestedTest
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-nested-submenu-test.svelte:ContextMenuNestedSubmenuTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3b776e95d769
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a04faa54b3f9
 ---
 
 # SsrIdsTest
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 52%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -105,12 +105,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 46% | The component delivers 116.3 KB of code from outside its repository, most of it from runed, tabbable, svelte-toolbelt. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,9 +141,9 @@ DateRangePicker.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Calendar.Root | `../index.js` | _not audited_ |
-| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `../index.js` | 79.1 |
+| [Combobox.Input](../leboncoin-spark-web/spark-ui-components-combobox-input.md) | `../index.js` | 79.8 |
 | Combobox.Root | `../index.js` | _not audited_ |
-| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `../index.js` | 69.8 |
+| [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) | `../index.js` | 70.4 |
 | ContextMenu.Root | `../index.js` | _not audited_ |
 | ContextMenu.Trigger | `../index.js` | _not audited_ |
 | DateRangePicker.Root | `../index.js` | _not audited_ |
@@ -171,14 +165,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SsrIdsTest: [0.93, 0.50] radius: 8, color: #1a7f37
-    PopoverSiblingsTest: [0.82, 0.90]
-    TabsNestedTest: [0.23, 0.78]
-    MenubarNestedTest: [0.23, 0.78]
-    AccordionNestedTest: [0.18, 0.84]
-    ContextMenuNestedSubmenuTest: [0.16, 0.84]
-    PopoverMultipleTriggersTest +3 tied: [0.16, 0.87]
-    ContextMenuTooltipTest: [0.16, 0.84]
-    DropdownMenuInitiallyOpenTest: [0.08, 0.84]
+    PopoverSiblingsTest: [0.82, 0.74]
+    TabsNestedTest: [0.23, 0.67]
+    MenubarNestedTest: [0.23, 0.67]
+    AccordionNestedTest: [0.17, 0.71]
+    ContextMenuNestedSubmenuTest: [0.16, 0.71]
+    PopoverMultipleTriggersTest +3 tied: [0.16, 0.73]
+    ContextMenuTooltipTest: [0.15, 0.71]
+    DropdownMenuShadowTest: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -196,21 +190,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [ContextMenuNestedSubmenuTest](../sveltejs-kit/tests-contextmenunestedsubmenutest.md) |
 | 0.13 | 4 | [PopoverMultipleTriggersTest](../sveltejs-kit/tests-popovermultipletriggerstest.md), [RadioGroupNestedTest](../sveltejs-kit/tests-radiogroupnestedtest.md), [ToggleGroupNestedTest](../sveltejs-kit/tests-togglegroupnestedtest.md), [ToolbarNestedTest](../sveltejs-kit/tests-toolbarnestedtest.md) |
 | 0.13 | 1 | [ContextMenuTooltipTest](../sveltejs-kit/tests-contextmenutooltiptest.md) |
-| 0.15 | 1 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md) |
 | 0.15 | 1 | [DropdownMenuShadowTest](../sveltejs-kit/tests-dropdownmenushadowtest.md) |
+| 0.15 | 1 | [DropdownMenuInitiallyOpenTest](../sveltejs-kit/tests-dropdownmenuinitiallyopentest.md) |
 | 0.15 | 1 | [DialogBodyPointerTest](../sveltejs-kit/tests-dialogbodypointertest.md) |
 | 0.15 | 1 | [Home](docs-home.md) |
 | 0.16 | 1 | [TooltipPopoverTest](../sveltejs-kit/tests-tooltippopovertest.md) |
-| 0.16 | 1 | [ContextMenuNestedTest](../sveltejs-kit/tests-contextmenunestedtest.md) |
 | 0.16 | 1 | [BitsConfigDirectionTest](../sveltejs-kit/tests-bitsconfigdirectiontest.md) |
+| 0.16 | 1 | [ContextMenuNestedTest](../sveltejs-kit/tests-contextmenunestedtest.md) |
 | 0.16 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](docs-popoverdemotransition.md) |
-| 0.16 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
+| 0.17 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
 | 0.17 | 1 | [HomeToolbar](docs-hometoolbar.md) |
 | 0.17 | 1 | [ToggleGroupDemo](docs-togglegroupdemo.md) |
 | 0.17 | 1 | [TooltipDemoTransition](docs-tooltipdemotransition.md) |
 | 0.17 | 1 | [TooltipTriggerTeardownTest](../sveltejs-kit/tests-tooltiptriggerteardowntest.md) |
-| 0.18 | 1 | [DropdownMenuDemoTransition](docs-dropdownmenudemotransition.md) |
 | 0.18 | 3 | [RadioGroupDemo](docs-radiogroupdemo.md), [RadioGroupDemoDisabled](docs-radiogroupdemodisabled.md), [RadioGroupDemoReadonly](docs-radiogroupdemoreadonly.md) |
+| 0.18 | 1 | [DropdownMenuDemoTransition](docs-dropdownmenudemotransition.md) |
 | 0.19 | 1 | [CommandDemo](docs-commanddemo.md) |
 | 0.19 | 1 | [AccordionTestIsolated](../sveltejs-kit/tests-accordiontestisolated.md) |
 | 0.19 | 1 | [CommandDemoDialog](docs-commanddemodialog.md) |
@@ -230,7 +224,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/internal/ssr-ids.test.svelte`
-- Read on 2026-12-02
-- Fingerprint `3b776e95d769`
+- Read on 2026-12-04
+- Fingerprint `a04faa54b3f9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

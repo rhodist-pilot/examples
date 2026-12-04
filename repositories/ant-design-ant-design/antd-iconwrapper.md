@@ -39,9 +39,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxItemText.tsx:Combobox.ItemText
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxItemIndicator.tsx:Combobox.ItemIndicator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 407fabdd926e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ce7592ccdca9
 ---
 
 # IconWrapper
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -100,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -123,11 +122,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     IconWrapper: [0.93, 0.50] radius: 8, color: #1a7f37
-    Table.BulkBarSelectedCount: [0.82, 0.53]
+    Table.BulkBarSelectedCount: [0.82, 0.54]
     Badge · fixture/feature-react-wrapper: [0.34, 0.64]
-    ProgressTracker.StepLabel: [0.28, 0.54]
-    Combobox.ItemText: [0.24, 0.49]
-    Combobox.ItemIndicator +1 tied: [0.19, 0.41]
+    ProgressTracker.StepLabel: [0.29, 0.55]
+    Combobox.ItemText: [0.24, 0.50]
+    Combobox.ItemIndicator +1 tied: [0.19, 0.43]
     Badge · docs +5 tied: [0.12, 0.10]
     StatisticNumber: [0.10, 0.42]
     Badge.Ribbon: [0.08, 0.42]
@@ -150,29 +149,29 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [StatisticNumber](antd-statisticnumber.md) |
 | 0.25 | 1 | [Badge.Ribbon](antd-badge-ribbon.md) |
 | 0.25 | 1 | [Button.Group](antd-button-group.md) |
-| 0.26 | 1 | [Dropdown.Value](../leboncoin-spark-web/spark-ui-components-dropdown-value.md) |
 | 0.26 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
+| 0.26 | 1 | [Dropdown.Value](../leboncoin-spark-web/spark-ui-components-dropdown-value.md) |
 | 0.26 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
+| 0.26 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.26 | 1 | [Item](antd-item.md) |
 | 0.26 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.26 | 1 | [P · naive-ui](../tusen-ai-naive-ui/naive-ui-p.md) |
 | 0.26 | 1 | [Callout](../huntabyte-bits-ui/docs-callout.md) |
 | 0.26 | 1 | [Dropdown.ItemText](../leboncoin-spark-web/spark-ui-components-dropdown-itemtext.md) |
 | 0.26 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
-| 0.27 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
+| 0.26 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
 | 0.27 | 1 | [ProgressTracker.StepIndicator](../leboncoin-spark-web/spark-ui-components-progresstracker-stepindicator.md) |
 | 0.27 | 1 | [ButtonGroupLayout](../leboncoin-spark-android/spark-catalog-buttongrouplayout.md) |
 | 0.27 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
-| 0.27 | 1 | [PriceTag](../acme-storefront/fixture-installed-storefront-pricetag.md) |
 | 0.27 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
+| 0.27 | 1 | [PriceTag](../acme-storefront/fixture-installed-storefront-pricetag.md) |
 | 0.27 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.27 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
 | 0.27 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
-| 0.28 | 1 | [Indicator](antd-indicator.md) |
-| 0.28 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
+| 0.27 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
+| 0.27 | 1 | [Indicator](antd-indicator.md) |
 | 0.28 | 1 | [Circle](antd-circle.md) |
 | 0.28 | 2 | [PermanentNavigationDrawer](../leboncoin-spark-android/spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](../leboncoin-spark-android/spark-sparkpermanentnavigationdrawer.md) |
-| 0.28 | 1 | [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) |
 
 > [!NOTE]
 >
@@ -181,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/button/IconWrapper.tsx`
-- Read on 2026-12-02
-- Fingerprint `407fabdd926e`
+- Read on 2026-12-04
+- Fingerprint `ce7592ccdca9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

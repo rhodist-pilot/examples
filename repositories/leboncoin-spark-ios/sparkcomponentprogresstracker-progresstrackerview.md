@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/RadioButton/Sources/Core/View/SwiftUI/RadioButtonView.swift:RadioButtonView
   - leboncoin/spark-ios#Modules/Components/Rating/Sources/Core/Deprecated/View/SwiftUI/RatingDisplayView.swift:RatingDisplayView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f260860898b3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4587eaa85408
 ---
 
 # ProgressTrackerView
@@ -67,21 +67,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 3 of 5 | 72% |
 | Documentation | 0.10 | 70% | 4 of 6 | 54%, below threshold |
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 17%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -99,13 +99,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Input defaults | API Design | 33% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 33% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,12 +126,12 @@ quadrantChart
     ProgressTrackerView: [0.93, 0.50] radius: 8, color: #1a7f37
     ProgressBarView: [0.82, 0.79]
     TabView: [0.77, 0.57]
-    TabSingleItemDeprecated: [0.45, 0.73]
+    TabSingleItemDeprecated: [0.44, 0.72]
     RadioButtonView: [0.34, 0.78]
-    RatingDisplayView: [0.34, 0.90]
-    ThemeConfigurationItemView: [0.25, 0.55]
-    EnumConfigurationItemView: [0.09, 0.55]
-    Popover: [0.08, 0.70]
+    RatingDisplayView: [0.33, 0.90]
+    ThemeConfigurationItemView: [0.25, 0.53]
+    EnumConfigurationItemView: [0.09, 0.53]
+    Popover: [0.08, 0.71]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -153,7 +146,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [TabView](sparkcomponenttab-tabview.md) |
 | 0.28 | 1 | [TabSingleItemDeprecated](sparkcomponenttab-tabsingleitemdeprecated.md) |
 | 0.29 | 1 | [RadioButtonView](sparkcomponentradiobutton-radiobuttonview.md) |
-| 0.30 | 1 | [RatingDisplayView](sparkcomponentrating-ratingdisplayview.md) |
+| 0.29 | 1 | [RatingDisplayView](sparkcomponentrating-ratingdisplayview.md) |
 | 0.31 | 1 | [ThemeConfigurationItemView](sparkdemo-themeconfigurationitemview.md) |
 | 0.33 | 1 | [EnumConfigurationItemView](sparkdemo-enumconfigurationitemview.md) |
 | 0.33 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-tabs-tabspopoverabstraction-popover.md) |
@@ -167,11 +160,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 4 | [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md), [CheckboxIndicator](../leboncoin-spark-web/spark-ui-components-checkboxindicator.md), [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md), [Drawer.Description](../leboncoin-spark-web/spark-ui-components-drawer-description.md) |
 | 0.36 | 1 | [SparkDivider](sparkcomponentdivider-sparkdivider.md) |
 | 0.36 | 1 | [ColorSchemeConfigurationItemView](sparkdemo-colorschemeconfigurationitemview.md) |
-| 0.36 | 1 | [WaFormatDate](../shoelace-style-webawesome/awesome-me-webawesome-waformatdate.md) |
 | 0.36 | 2 | [ConfigurationItemView](sparkdemo-configurationitemview.md), [ItemConfigurationView](sparkdemo-itemconfigurationview.md) |
+| 0.36 | 1 | [WaFormatDate](../shoelace-style-webawesome/awesome-me-webawesome-waformatdate.md) |
 | 0.36 | 1 | [SwitchView](sparkcomponentswitch-switchview.md) |
-| 0.37 | 2 | [SparkCheckboxGroup](sparkcomponentselectioncontrols-sparkcheckboxgroup.md), [SparkRadioGroup](sparkcomponentselectioncontrols-sparkradiogroup.md) |
 | 0.37 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
+| 0.37 | 2 | [SparkCheckboxGroup](sparkcomponentselectioncontrols-sparkcheckboxgroup.md), [SparkRadioGroup](sparkcomponentselectioncontrols-sparkradiogroup.md) |
 | 0.37 | 1 | [FormField.StateMessage](../leboncoin-spark-web/spark-ui-components-formfield-statemessage.md) |
 | 0.37 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
 | 0.37 | 1 | [Popover.CloseButton](../leboncoin-spark-web/spark-ui-components-popover-closebutton.md) |
@@ -185,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/ProgressTracker/Sources/Core/View/SwiftUI/ProgressTrackerView.swift`
-- Read on 2026-12-02
-- Fingerprint `f260860898b3`
+- Read on 2026-12-04
+- Fingerprint `4587eaa85408`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

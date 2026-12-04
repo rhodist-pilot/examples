@@ -48,9 +48,9 @@ similar:
   - tusen-ai/naive-ui#src/theme-editor/src/ThemeEditor.tsx:ThemeEditor
   - leboncoin/spark-web#packages/components/src/textarea/TextareaLeadingIcon.tsx:TextareaGroup.LeadingIcon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0962d347a8f3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b520155d6c95
 ---
 
 # App
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 45%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -117,9 +117,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -141,13 +139,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     App: [0.93, 0.50] radius: 8, color: #1a7f37
-    CatchAllPage: [0.82, 0.35]
+    CatchAllPage: [0.82, 0.36]
     PageLoader +1 tied: [0.13, 0.46]
-    ThemeEditor: [0.11, 0.65]
+    ThemeEditor: [0.11, 0.68]
     TextareaGroup.LeadingIcon +2 tied: [0.10, 0.90]
-    CarouselImplementation +3 tied: [0.09, 0.70]
+    CarouselImplementation +3 tied: [0.09, 0.69]
+    GradientColorBar: [0.09, 0.75]
     Page · repo/ssr-testing +1 tied: [0.08, 0.55]
-    GradientColorBar: [0.08, 0.75]
     DumiDemo: [0.08, 0.55]
 ```
 
@@ -164,8 +162,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [ThemeEditor](../tusen-ai-naive-ui/naive-ui-themeeditor.md) |
 | 0.13 | 3 | [TextareaGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-leadingicon.md), [TextareaGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-trailingicon.md), [Upload](../react-component-upload/rc-component-upload-upload.md) |
 | 0.13 | 4 | [CarouselImplementation](../leboncoin-spark-web/spark-carouselimplementation.md), [GracefulDegradeBoundary · next](next-gracefuldegradeboundary.md), [GracefulDegradeBoundary · next](next-gracefuldegradeboundary.md), [ScrollingListImplementation](../leboncoin-spark-web/spark-scrollinglistimplementation.md) |
-| 0.13 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
 | 0.13 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
+| 0.13 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
 | 0.13 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
 | 0.13 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
 | 0.14 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-progress-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-switch-page-page.md) |
@@ -175,8 +173,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-checkbox-page-page.md) |
 | 0.14 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
 | 0.15 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-collapsible-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-toggle-group-page-page.md) |
-| 0.15 | 1 | [MenuItem](../react-component-menu/rc-component-menu-menuitem.md) |
 | 0.15 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
+| 0.15 | 1 | [MenuItem](../react-component-menu/rc-component-menu-menuitem.md) |
 | 0.15 | 1 | [MultipleContent](../react-component-select/rc-component-select-multiplecontent.md) |
 | 0.15 | 1 | [Ellipsis](../tusen-ai-naive-ui/naive-ui-ellipsis.md) |
 | 0.15 | 10 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 4 more |
@@ -196,7 +194,7 @@ This page describes version 16.2.11 (installed). The organization also uses thes
 ## Where these numbers came from
 
 - Source: `dist/esm/pages/_app.js`
-- Read on 2026-12-02
-- Fingerprint `0962d347a8f3`
+- Read on 2026-12-04
+- Fingerprint `b520155d6c95`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

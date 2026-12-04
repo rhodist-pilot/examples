@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/dropdown-menu-demo-nested.svelte:DropdownMenuDemoNested
   - huntabyte/bits-ui#docs/src/lib/components/demos/date-range-picker-demo.svelte:DateRangePickerDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b272976ed72b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: daf8e6ce1cb5
 ---
 
 # MenubarDemo
@@ -225,7 +225,7 @@ quadrantChart
     SliderInAccordionTest: [0.28, 0.90]
     DropdownMenuDemoNested: [0.27, 0.50]
     DateRangePickerDemo: [0.19, 0.67]
-    AccordionDemoHorizontalCards: [0.12, 0.68]
+    AccordionDemoHorizontalCards: [0.11, 0.68]
     AlertDialogDemo: [0.10, 0.65]
     PropsTable: [0.08, 0.74]
 ```
@@ -267,9 +267,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [LinkPreviewDemoTransition](docs-linkpreviewdemotransition.md) |
 | 0.21 | 1 | [MenubarNestedTest](../sveltejs-kit/tests-menubarnestedtest.md) |
 | 0.21 | 1 | [DataAttrsTable](docs-dataattrstable.md) |
+| 0.21 | 1 | [DropdownMenuShadowTest](../sveltejs-kit/tests-dropdownmenushadowtest.md) |
 | 0.21 | 1 | [CommandDemoDialog](docs-commanddemodialog.md) |
 | 0.21 | 1 | [CommandDemo](docs-commanddemo.md) |
-| 0.21 | 1 | [DropdownMenuShadowTest](../sveltejs-kit/tests-dropdownmenushadowtest.md) |
 
 > [!NOTE]
 >
@@ -278,7 +278,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/menubar-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `b272976ed72b`
+- Read on 2026-12-04
+- Fingerprint `daf8e6ce1cb5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

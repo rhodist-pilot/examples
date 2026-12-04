@@ -46,9 +46,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/command-palette-with-groups.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/command-palette.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 67409da722ce
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: abf0460b4204
 ---
 
 # SlotTextArea
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 54%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 0 of 4 | 0%, below threshold |
@@ -133,9 +133,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -169,9 +167,9 @@ quadrantChart
     SlotTextArea: [0.93, 0.50] radius: 8, color: #1a7f37
     Home · playground-react: [0.82, 0.25]
     SingleContent: [0.71, 0.31]
-    DismissableLayerBranch: [0.29, 0.67]
-    Home · playground-react +1 tied: [0.24, 0.10]
-    DatePicker: [0.12, 0.50]
+    DismissableLayerBranch: [0.30, 0.67]
+    Home · playground-react +1 tied: [0.23, 0.10]
+    DatePicker: [0.12, 0.55]
     ExtraContent: [0.10, 0.41]
     Overlay: [0.09, 0.44]
     CheckboxDemo +1 tied: [0.08, 0.38]
@@ -202,14 +200,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [Month](../tusen-ai-naive-ui/naive-ui-month.md) |
 | 0.26 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
 | 0.26 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
-| 0.27 | 1 | [DividerSeparatorUIView](../leboncoin-spark-ios/spark-dividerseparatoruiview.md) |
-| 0.27 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
-| 0.27 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
+| 0.26 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
+| 0.26 | 1 | [DividerSeparatorUIView](../leboncoin-spark-ios/spark-dividerseparatoruiview.md) |
+| 0.26 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.27 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
 | 0.27 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
-| 0.27 | 1 | [PortalTest](../sveltejs-kit/tests-portaltest.md) |
 | 0.27 | 1 | [RatingStarUIView](../leboncoin-spark-ios/spark-ratingstaruiview.md) |
 | 0.27 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
+| 0.27 | 1 | [PortalTest](../sveltejs-kit/tests-portaltest.md) |
 | 0.27 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
 | 0.27 | 1 | [Portal](../radix-ui-primitives/radix-ui-react-portal-portal.md) |
 | 0.27 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
@@ -227,7 +225,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/sender/components/SlotTextArea.js`
-- Read on 2026-12-02
-- Fingerprint `67409da722ce`
+- Read on 2026-12-04
+- Fingerprint `abf0460b4204`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

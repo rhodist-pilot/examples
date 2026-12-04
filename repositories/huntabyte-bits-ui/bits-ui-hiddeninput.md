@@ -44,12 +44,12 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/components/input.tsx:Input
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/command/components/command-input.svelte:CommandInput
   - umijs/dumi#theme-default/slots/SearchBar/Input.js:Input
-  - leboncoin/spark-ios#Modules/Components/TextInput/Sources/Core/TextField/View/UIKit/TextFieldUIView.swift:TextFieldUIView
   - ant-design/ant-design#components/steps/index.tsx:Steps
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/scenarios/components/IconButtonScenarios.kt:IconButtonBellShakeScenario
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9ed0e5ac996d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: dc9050310e3b
 ---
 
 # HiddenInput
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -109,12 +109,6 @@ radar-beta
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -152,13 +146,13 @@ quadrantChart
     y-axis Low quality --> High quality
     HiddenInput: [0.93, 0.50] radius: 8, color: #1a7f37
     Input · playground-react: [0.82, 0.10]
-    CommandInput: [0.48, 0.48]
-    Input · dumi: [0.42, 0.49]
-    TextFieldUIView: [0.19, 0.64]
-    Steps: [0.15, 0.43]
-    IconButtonBellShakeScenario: [0.12, 0.37]
-    PickerButton: [0.09, 0.56]
-    PanelPresets: [0.08, 0.23]
+    CommandInput: [0.51, 0.48]
+    Input · dumi: [0.46, 0.49]
+    Steps: [0.22, 0.43]
+    IconButtonBellShakeScenario: [0.19, 0.32]
+    PickerButton: [0.16, 0.56]
+    PanelPresets: [0.15, 0.23]
+    CollapsibleReplacementTest: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -172,12 +166,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [Input · playground-react](../tailwindlabs-headlessui/playground-react-input.md) |
 | 0.25 | 1 | [CommandInput](bits-ui-commandinput.md) |
 | 0.26 | 1 | [Input · dumi](../umijs-dumi/dumi-input.md) |
-| 0.28 | 1 | [TextFieldUIView](../leboncoin-spark-ios/spark-textfielduiview.md) |
 | 0.29 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.29 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.30 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
 | 0.30 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
-| 0.30 | 1 | [TextEditorUIView](../leboncoin-spark-ios/spark-texteditoruiview.md) |
 | 0.31 | 1 | [CollapsibleReplacementTest](../sveltejs-kit/tests-collapsiblereplacementtest.md) |
 | 0.31 | 1 | [SelectHiddenInput](bits-ui-selecthiddeninput.md) |
 | 0.31 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
@@ -187,6 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [ScrollAreaScrollbarVisible](bits-ui-scrollareascrollbarvisible.md) |
 | 0.32 | 1 | [PreviewSwitch](docs-previewswitch.md) |
 | 0.32 | 1 | [PopperContent](bits-ui-poppercontent.md) |
+| 0.32 | 1 | [TextFieldUIView](../leboncoin-spark-ios/spark-textfielduiview.md) |
 | 0.32 | 1 | [ComboboxInput](bits-ui-comboboxinput.md) |
 | 0.32 | 3 | [TextFieldMandatoryWithHelper](../leboncoin-spark-android/spark-catalog-textfieldmandatorywithhelper.md), [TextFieldWithCounter](../leboncoin-spark-android/spark-catalog-textfieldwithcounter.md), [TextFieldWithState](../leboncoin-spark-android/spark-catalog-textfieldwithstate.md) |
 | 0.32 | 1 | [TextFieldWithIcon](../leboncoin-spark-android/spark-catalog-textfieldwithicon.md) |
@@ -199,8 +192,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [ChipInput](../leboncoin-spark-android/spark-catalog-chipinput.md) |
 | 0.33 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
 | 0.33 | 1 | [TextFieldWithIconButton](../leboncoin-spark-android/spark-catalog-textfieldwithiconbutton.md) |
+| 0.33 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
 | 0.33 | 6 | [CheckboxInput](bits-ui-checkboxinput.md), [DateFieldHiddenInput](bits-ui-datefieldhiddeninput.md), [RadioGroupInput](bits-ui-radiogroupinput.md), [RatingGroupInput](bits-ui-ratinggroupinput.md), [SwitchInput](bits-ui-switchinput.md), [TimeFieldHiddenInput](bits-ui-timefieldhiddeninput.md) |
-| 0.33 | 1 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md) |
 
 > [!NOTE]
 >
@@ -209,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/utilities/hidden-input.svelte`
-- Read on 2026-12-02
-- Fingerprint `9ed0e5ac996d`
+- Read on 2026-12-04
+- Fingerprint `dc9050310e3b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

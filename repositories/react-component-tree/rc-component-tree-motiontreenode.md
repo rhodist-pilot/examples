@@ -40,9 +40,9 @@ similar:
   - ant-design/x#es/bubble/System.js:ForwardSystemBubble
   - ant-design/x#es/bubble/Divider.js:ForwardDividerBubble
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e1f365b70c21
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 990b9442b14d
 ---
 
 # MotionTreeNode
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 11%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -118,9 +118,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,7 +132,7 @@ TreeNode
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) | `./TreeNode` | 56.9 |
+| [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) | `./TreeNode` | 59.3 |
 
 ## How it compares
 
@@ -146,11 +144,11 @@ quadrantChart
     MotionTreeNode: [0.93, 0.50] radius: 8, color: #1a7f37
     Prompts: [0.82, 0.39]
     Content: [0.63, 0.26]
-    VirtualListWithRef: [0.47, 0.20]
+    VirtualListWithRef: [0.48, 0.20]
     ForwardSystemBubble: [0.30, 0.68]
     ForwardDividerBubble: [0.22, 0.68]
     Toggle: [0.14, 0.74]
-    ToolbarButton: [0.13, 0.90]
+    ToolbarButton: [0.12, 0.90]
     ToolbarRoot: [0.08, 0.88]
 ```
 
@@ -183,8 +181,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [ToolbarLink](../mui-base-ui/base-ui-react-toolbarlink.md) |
 | 0.27 | 5 | [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md), [ComboboxChip](../mui-base-ui/base-ui-react-comboboxchip.md), [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md), [MenuGroupPlain](../mui-base-ui/base-ui-react-menugroupplain.md), [SelectGroup](../mui-base-ui/base-ui-react-selectgroup.md) |
 | 0.27 | 1 | [ProgressIndicator](../leboncoin-spark-web/spark-ui-components-progressindicator.md) |
-| 0.27 | 1 | [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) |
 | 0.27 | 1 | [PopoverPositioner](../mui-base-ui/base-ui-react-popoverpositioner.md) |
+| 0.27 | 1 | [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) |
 | 0.27 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
 | 0.28 | 1 | [Menubar](../mui-base-ui/base-ui-react-menubar.md) |
 | 0.28 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
@@ -203,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/MotionTreeNode.js`
-- Read on 2026-12-02
-- Fingerprint `e1f365b70c21`
+- Read on 2026-12-04
+- Fingerprint `990b9442b14d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

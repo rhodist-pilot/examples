@@ -38,12 +38,12 @@ similar:
   - ant-design/ant-design#components/badge/SingleNumber.tsx:SingleNumber
   - sveltejs/kit#tests/src/tests/utilities/bits-config/direction-probe.svelte:DirectionProbe
   - tusen-ai/naive-ui#src/log/src/LogLine.tsx:LogLine
+  - leboncoin/spark-ios#Modules/Components/FormField/Sources/Core/View/UIKit/FormFieldUIView.swift:A11YLabel
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/codebox/highlight.component.ts:NzHighlight
-  - acme/storefront#installed-storefront/src/PriceTag/PriceTag.tsx:PriceTag
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e91774f5723e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e3cb9db18f85
 ---
 
 # StatisticNumber
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 84% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 2 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,13 +126,13 @@ quadrantChart
     y-axis Low quality --> High quality
     StatisticNumber: [0.93, 0.50] radius: 8, color: #1a7f37
     SingleNumber: [0.82, 0.53]
-    DirectionProbe: [0.43, 0.47]
-    LogLine: [0.22, 0.38]
-    NzHighlight: [0.20, 0.26]
-    PriceTag: [0.16, 0.45]
+    DirectionProbe: [0.42, 0.47]
+    LogLine: [0.21, 0.43]
+    A11YLabel: [0.20, 0.50]
+    NzHighlight: [0.19, 0.26]
+    PriceTag: [0.15, 0.45]
     Badge +5 tied: [0.09, 0.10]
-    HelperText: [0.08, 0.18]
-    NzSkeletonElementAvatar +1 tied: [0.08, 0.55]
+    HelperText: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -145,10 +144,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.19 | 1 | [SingleNumber](antd-singlenumber.md) |
-| 0.22 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
+| 0.21 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
 | 0.23 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
+| 0.23 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.23 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
-| 0.24 | 1 | [PriceTag](../acme-storefront/fixture-installed-storefront-pricetag.md) |
+| 0.23 | 1 | [PriceTag](../acme-storefront/fixture-installed-storefront-pricetag.md) |
 | 0.24 | 6 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote · docs](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P · docs](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
 | 0.24 | 1 | [HelperText](../leboncoin-spark-android/spark-catalog-helpertext.md) |
 | 0.24 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
@@ -157,25 +157,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
 | 0.25 | 1 | [IconWrapper](antd-iconwrapper.md) |
 | 0.25 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
-| 0.25 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
+| 0.25 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.25 | 1 | [RatingFull](../leboncoin-spark-android/spark-ratingfull.md) |
 | 0.25 | 1 | [TableSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableselectioncheckbox.md) |
-| 0.26 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.26 | 1 | [Indent](../react-component-tree/rc-component-tree-indent.md) |
 | 0.26 | 1 | [SectionHeader](../leboncoin-spark-android/spark-catalog-sectionheader.md) |
-| 0.26 | 2 | [ChipOutlined](../leboncoin-spark-android/spark-chipoutlined.md), [ChipTinted](../leboncoin-spark-android/spark-chiptinted.md) |
-| 0.26 | 1 | [PurePanel](antd-components-popconfirm-purepanel-purepanel.md) |
 | 0.26 | 1 | [TextComposable · spark-catalog](../leboncoin-spark-android/spark-catalog-textcomposable.md) |
-| 0.26 | 1 | [Element](antd-element.md) |
+| 0.26 | 1 | [PurePanel](antd-components-popconfirm-purepanel-purepanel.md) |
 | 0.26 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
+| 0.26 | 1 | [Element](antd-element.md) |
+| 0.26 | 1 | [Callout](../huntabyte-bits-ui/docs-callout.md) |
 | 0.26 | 1 | [Menu.Divider](antd-menu-divider.md) |
-| 0.27 | 1 | [Callout](../huntabyte-bits-ui/docs-callout.md) |
 | 0.27 | 1 | [P · naive-ui](../tusen-ai-naive-ui/naive-ui-p.md) |
-| 0.27 | 1 | [Spacer](../leboncoin-spark-android/spark-core-spacer.md) |
 | 0.27 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
+| 0.27 | 1 | [Spacer](../leboncoin-spark-android/spark-core-spacer.md) |
 | 0.27 | 1 | [SlotMachine](../tusen-ai-naive-ui/naive-ui-slotmachine.md) |
 | 0.27 | 1 | [TextComposable · spark](../leboncoin-spark-android/spark-textcomposable.md) |
-| 0.27 | 1 | [Circular](../leboncoin-spark-android/spark-circular.md) |
+| 0.27 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
+| 0.27 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
+| 0.27 | 1 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) |
 
 > [!NOTE]
 >
@@ -184,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/statistic/Number.tsx`
-- Read on 2026-12-02
-- Fingerprint `e91774f5723e`
+- Read on 2026-12-04
+- Fingerprint `e3cb9db18f85`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

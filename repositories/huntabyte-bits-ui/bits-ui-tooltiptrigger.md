@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/pagination/components/pagination-page.svelte:PaginationPage
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/accordion/components/accordion-trigger.svelte:AccordionTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 696037f3cc71
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7d56e051d117
 ---
 
 # TooltipTrigger
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 44%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 55% | The component delivers 83.4 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 1 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -142,7 +136,7 @@ quadrantChart
     PaginationPage: [0.80, 0.47]
     AccordionTrigger +3 tied: [0.73, 0.60]
     RadioGroupItem: [0.68, 0.30]
-    AlertDialogCancel +6 tied: [0.56, 0.42]
+    AlertDialogCancel +6 tied: [0.57, 0.42]
     AlertDialogAction +1 tied: [0.35, 0.15]
     PopoverTrigger: [0.17, 0.90]
     MenuTrigger: [0.08, 0.60]
@@ -174,7 +168,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [SelectItem](bits-ui-selectitem.md) |
 | 0.23 | 3 | [MenuItem](bits-ui-menuitem.md), [Meter](bits-ui-meter.md), [Progress](bits-ui-progress.md) |
 | 0.23 | 1 | [ScrollArea](bits-ui-scrollarea.md) |
-| 0.24 | 1 | [AccordionItem](bits-ui-accordionitem.md) |
+| 0.23 | 1 | [AccordionItem](bits-ui-accordionitem.md) |
 | 0.24 | 5 | [AccordionContent](bits-ui-accordioncontent.md), [CollapsibleContent](bits-ui-collapsiblecontent.md), [CommandGroup](bits-ui-commandgroup.md), [Separator](bits-ui-separator.md), [Toolbar](bits-ui-toolbar.md) |
 | 0.24 | 1 | [RatingGroupItem](bits-ui-ratinggroupitem.md) |
 
@@ -185,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/tooltip/components/tooltip-trigger.svelte`
-- Read on 2026-12-02
-- Fingerprint `696037f3cc71`
+- Read on 2026-12-04
+- Fingerprint `7d56e051d117`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,9 +44,9 @@ similar:
   - sveltejs/kit#tests/src/tests/progress/progress-test.svelte:ProgressTest
   - sveltejs/kit#tests/src/tests/separator/separator-test.svelte:SeparatorTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 337e97dd6069
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 53f72efe40c6
 ---
 
 # LabelTest
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -96,19 +96,13 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 1 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,7 +138,7 @@ quadrantChart
     PopoverEditorToolbarTest: [0.82, 0.66]
     TooltipSafePolygonIntermediateTargetTest: [0.19, 0.81]
     MeterTest +1 tied: [0.17, 0.89]
-    SeparatorTest: [0.16, 0.66]
+    SeparatorTest: [0.17, 0.66]
     ToggleTest: [0.15, 0.90]
     SwitchTest: [0.12, 0.90]
     TooltipSingletonTest: [0.10, 0.69]
@@ -173,7 +167,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [DialogScrollbarGutterTest](tests-dialogscrollbarguttertest.md) |
 | 0.23 | 1 | [FocusScopeScrollTest](tests-focusscopescrolltest.md) |
 | 0.23 | 1 | [TextSelectionLayerTest](tests-textselectionlayertest.md) |
-| 0.24 | 1 | [TooltipSingletonForceMountTest](tests-tooltipsingletonforcemounttest.md) |
+| 0.23 | 1 | [TooltipSingletonForceMountTest](tests-tooltipsingletonforcemounttest.md) |
 | 0.24 | 2 | [ComboboxTriggerInputTest](tests-comboboxtriggerinputtest.md), [SelectChildTriggerTest](tests-selectchildtriggertest.md) |
 | 0.24 | 1 | [DialogIntegrationTest](tests-dialogintegrationtest.md) |
 | 0.24 | 1 | [PopoverScrollJitterTest](tests-popoverscrolljittertest.md) |
@@ -198,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/label/label-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `337e97dd6069`
+- Read on 2026-12-04
+- Fingerprint `53f72efe40c6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

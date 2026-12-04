@@ -40,9 +40,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/popover/popover.ts:PopoverGroup
   - ant-design/ant-design#components/slider/SliderTooltip.tsx:SliderTooltip
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8a5c2abd88ef
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3e8ed70e1672
 ---
 
 # TabGroup
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 71% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -139,12 +138,12 @@ quadrantChart
     TabGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     PopoverPanel: [0.82, 0.47]
     PopoverButton: [0.79, 0.47]
-    TabPanel: [0.48, 0.62]
+    TabPanel: [0.48, 0.64]
     PopoverGroup: [0.42, 0.47]
-    SliderTooltip: [0.33, 0.37]
-    PopoverOverlay: [0.26, 0.56]
+    SliderTooltip: [0.33, 0.35]
+    PopoverOverlay: [0.26, 0.57]
     Skeleton: [0.11, 0.10]
-    DialogPanel: [0.08, 0.57]
+    DialogPanel: [0.08, 0.58]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -200,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/tabs/tabs.ts`
-- Read on 2026-12-02
-- Fingerprint `8a5c2abd88ef`
+- Read on 2026-12-04
+- Fingerprint `3e8ed70e1672`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

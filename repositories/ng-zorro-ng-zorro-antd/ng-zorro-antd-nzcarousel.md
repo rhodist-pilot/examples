@@ -46,9 +46,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/page-header/page-header.component.ts:NzPageHeader
   - NG-ZORRO/ng-zorro-antd#components/date-picker/calendar-footer.component.ts:CalendarFooter
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 415f2cedb440
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 57a4fc178749
 ---
 
 # NzCarousel
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 84% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 37%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -113,12 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 45% | Raw bundle is 64699 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -156,9 +150,9 @@ quadrantChart
     y-axis Low quality --> High quality
     NzCarousel: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTableFilter: [0.82, 0.32]
-    NzTimePickerPanel: [0.56, 0.59]
+    NzTimePickerPanel: [0.55, 0.59]
     NzTransfer: [0.35, 0.54]
-    NzPageHeader: [0.26, 0.28]
+    NzPageHeader: [0.27, 0.28]
     CalendarFooter: [0.22, 0.90]
     NzCronExpressionPreview: [0.19, 0.22]
     NzMention: [0.08, 0.29]
@@ -182,8 +176,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.47 | 1 | [NzMention](ng-zorro-antd-nzmention.md) |
 | 0.47 | 1 | [NzTabs](ng-zorro-antd-nztabs.md) |
 | 0.48 | 1 | [NzImagePreview](ng-zorro-antd-nzimagepreview.md) |
-| 0.48 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.48 | 1 | [NzUpload](ng-zorro-antd-nzupload.md) |
+| 0.48 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.48 | 1 | [NzDrawer](ng-zorro-antd-nzdrawer.md) |
 | 0.48 | 1 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) |
 | 0.48 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
@@ -196,28 +190,28 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.49 | 1 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) |
 | 0.49 | 1 | [NzTimeline](ng-zorro-antd-nztimeline.md) |
 | 0.49 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
-| 0.50 | 1 | [NzCard](ng-zorro-antd-nzcard.md) |
-| 0.50 | 1 | [NzPaginationSimple](ng-zorro-antd-nzpaginationsimple.md) |
+| 0.49 | 1 | [NzCard](ng-zorro-antd-nzcard.md) |
 | 0.50 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
+| 0.50 | 1 | [NzPaginationSimple](ng-zorro-antd-nzpaginationsimple.md) |
 | 0.50 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.50 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
 | 0.50 | 1 | [NzCollapsePanel](ng-zorro-antd-nzcollapsepanel.md) |
-| 0.50 | 1 | [NzInputNumber](ng-zorro-antd-nzinputnumber.md) |
 | 0.50 | 1 | [NzSegmented](ng-zorro-antd-nzsegmented.md) |
+| 0.50 | 1 | [NzInputNumber](ng-zorro-antd-nzinputnumber.md) |
 | 0.50 | 1 | [NzAnchor](ng-zorro-antd-nzanchor.md) |
 | 0.50 | 1 | [NzModalFooter](ng-zorro-antd-nzmodalfooter.md) |
 | 0.50 | 1 | [NzButton](ng-zorro-antd-nzbutton.md) |
 | 0.50 | 1 | [NzInputWrapper](ng-zorro-antd-nzinputwrapper.md) |
 | 0.51 | 1 | [NzSplitter](ng-zorro-antd-nzsplitter.md) |
-| 0.51 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.51 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
+| 0.51 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.51 | 1 | [NzListItem](ng-zorro-antd-nzlistitem.md) |
-| 0.51 | 1 | [NzSplitterBar](ng-zorro-antd-nzsplitterbar.md) |
+| 0.51 | 1 | [NzTableSelection](ng-zorro-antd-nztableselection.md) |
 
 ## Where these numbers came from
 
 - Source: `components/carousel/carousel.component.ts`
-- Read on 2026-12-02
-- Fingerprint `415f2cedb440`
+- Read on 2026-12-04
+- Fingerprint `57a4fc178749`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,13 +40,13 @@ failing:
 similar:
   - leboncoin/spark-web#e2e/components/dropdown-within-dialog/index.tsx:DropdownWithinDialog
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combinations/tabs-in-dialog.tsx:App
-  - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/appear.tsx:AppearExample
   - leboncoin/spark-web#e2e/a11y/pages/Select.tsx:A11ySelect
+  - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/appear.tsx:AppearExample
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/sibling-dialogs.tsx:App
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 284ce264be7b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5374ed35eade
 ---
 
 # ComboboxWithinDialog
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 9%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -111,12 +111,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 12% | The component delivers 729.0 KB of code from outside its repository, most of it from @base-ui/react, downshift, @base-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -172,25 +166,25 @@ div
 | :--- | :--- | ---: |
 | Button | `@spark-ui/components/button` | _not audited_ |
 | Combobox | `@spark-ui/components/combobox` | _not audited_ |
-| [Combobox.ClearButton](spark-ui-components-combobox-clearbutton.md) | `@spark-ui/components/combobox` | 78.1 |
-| [Combobox.Disclosure](spark-ui-components-combobox-disclosure.md) | `@spark-ui/components/combobox` | 77.2 |
-| [Combobox.Empty](spark-ui-components-combobox-empty.md) | `@spark-ui/components/combobox` | 77.3 |
-| [Combobox.Input](spark-ui-components-combobox-input.md) | `@spark-ui/components/combobox` | 79.1 |
-| [Combobox.Item](spark-ui-components-combobox-item.md) | `@spark-ui/components/combobox` | 76.5 |
-| [Combobox.Items](spark-ui-components-combobox-items.md) | `@spark-ui/components/combobox` | 74.8 |
-| [Combobox.Popover](spark-ui-components-combobox-popover.md) | `@spark-ui/components/combobox` | 76.4 |
-| [Combobox.Trigger](spark-ui-components-combobox-trigger.md) | `@spark-ui/components/combobox` | 69.8 |
+| [Combobox.ClearButton](spark-ui-components-combobox-clearbutton.md) | `@spark-ui/components/combobox` | 78.8 |
+| [Combobox.Disclosure](spark-ui-components-combobox-disclosure.md) | `@spark-ui/components/combobox` | 77.9 |
+| [Combobox.Empty](spark-ui-components-combobox-empty.md) | `@spark-ui/components/combobox` | 78.0 |
+| [Combobox.Input](spark-ui-components-combobox-input.md) | `@spark-ui/components/combobox` | 79.8 |
+| [Combobox.Item](spark-ui-components-combobox-item.md) | `@spark-ui/components/combobox` | 77.2 |
+| [Combobox.Items](spark-ui-components-combobox-items.md) | `@spark-ui/components/combobox` | 75.4 |
+| [Combobox.Popover](spark-ui-components-combobox-popover.md) | `@spark-ui/components/combobox` | 77.1 |
+| [Combobox.Trigger](spark-ui-components-combobox-trigger.md) | `@spark-ui/components/combobox` | 70.4 |
 | Dialog | `@spark-ui/components/dialog` | _not audited_ |
-| [Dialog.Body](spark-ui-components-dialog-body.md) | `@spark-ui/components/dialog` | 77.9 |
-| [Dialog.CloseButton](spark-ui-components-dialog-closebutton.md) | `@spark-ui/components/dialog` | 80.6 |
-| [Dialog.Content](spark-ui-components-dialog-content.md) | `@spark-ui/components/dialog` | 81.6 |
-| [Dialog.Header](spark-ui-components-dialog-header.md) | `@spark-ui/components/dialog` | 76.7 |
-| [Dialog.Overlay](spark-ui-components-dialog-overlay.md) | `@spark-ui/components/dialog` | 73.9 |
-| [Dialog.Portal](spark-ui-components-dialog-portal.md) | `@spark-ui/components/dialog` | 66.8 |
-| [Dialog.Title](spark-ui-components-dialog-title.md) | `@spark-ui/components/dialog` | 73.9 |
-| [Dialog.Trigger](spark-ui-components-dialog-trigger.md) | `@spark-ui/components/dialog` | 80.3 |
+| [Dialog.Body](spark-ui-components-dialog-body.md) | `@spark-ui/components/dialog` | 78.6 |
+| [Dialog.CloseButton](spark-ui-components-dialog-closebutton.md) | `@spark-ui/components/dialog` | 81.2 |
+| [Dialog.Content](spark-ui-components-dialog-content.md) | `@spark-ui/components/dialog` | 82.3 |
+| [Dialog.Header](spark-ui-components-dialog-header.md) | `@spark-ui/components/dialog` | 77.4 |
+| [Dialog.Overlay](spark-ui-components-dialog-overlay.md) | `@spark-ui/components/dialog` | 74.6 |
+| [Dialog.Portal](spark-ui-components-dialog-portal.md) | `@spark-ui/components/dialog` | 67.6 |
+| [Dialog.Title](spark-ui-components-dialog-title.md) | `@spark-ui/components/dialog` | 74.6 |
+| [Dialog.Trigger](spark-ui-components-dialog-trigger.md) | `@spark-ui/components/dialog` | 81.1 |
 | FormField | `@spark-ui/components/form-field` | _not audited_ |
-| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.1 |
+| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.8 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -204,8 +198,8 @@ quadrantChart
     ComboboxWithinDialog: [0.93, 0.50] radius: 8, color: #1a7f37
     DropdownWithinDialog: [0.82, 0.50]
     App · playground-react: [0.39, 0.10]
-    AppearExample: [0.28, 0.10]
     A11ySelect: [0.28, 0.33]
+    AppearExample: [0.28, 0.10]
     App · playground-react: [0.27, 0.10]
     DropdownWithAdjacentButtons: [0.17, 0.51]
     App · playground-react: [0.12, 0.24]
@@ -222,8 +216,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.13 | 1 | [DropdownWithinDialog](spark-dropdownwithindialog.md) |
 | 0.20 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) |
-| 0.22 | 1 | [AppearExample](../tailwindlabs-headlessui/playground-react-appearexample.md) |
 | 0.22 | 1 | [A11ySelect](spark-a11yselect.md) |
+| 0.22 | 1 | [AppearExample](../tailwindlabs-headlessui/playground-react-appearexample.md) |
 | 0.22 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-dialog-sibling-dialogs-app.md) |
 | 0.24 | 1 | [DropdownWithAdjacentButtons](spark-dropdownwithadjacentbuttons.md) |
 | 0.25 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) |
@@ -265,7 +259,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/components/combobox-within-dialog/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `284ce264be7b`
+- Read on 2026-12-04
+- Fingerprint `5374ed35eade`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

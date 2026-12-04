@@ -43,9 +43,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/portal-force-root.tsx:ForcePortalRoot
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListSkipButton.tsx:ScrollingList.SkipButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 45b6f344b0cc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5833c89148c5
 ---
 
 # NormalOkBtn
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,10 +139,10 @@ quadrantChart
     PickerButton: [0.82, 0.78]
     PanelPresets: [0.81, 0.49]
     ForcePortalRoot: [0.24, 0.74]
-    ScrollingList.SkipButton: [0.23, 0.88]
+    ScrollingList.SkipButton: [0.23, 0.89]
     Menu.SubMenu: [0.09, 0.90]
-    Menu.Item: [0.09, 0.86]
-    CloseButton: [0.08, 0.62]
+    Steps: [0.09, 0.66]
+    CloseButton: [0.09, 0.62]
     MotionContent: [0.08, 0.41]
 ```
 
@@ -161,10 +160,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.20 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
 | 0.21 | 1 | [Menu.SubMenu](antd-menu-submenu.md) |
-| 0.21 | 1 | [Menu.Item](antd-menu-item.md) |
+| 0.21 | 1 | [Steps](antd-components-steps-index-steps.md) |
 | 0.21 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
 | 0.21 | 1 | [MotionContent](antd-motioncontent.md) |
-| 0.21 | 1 | [Steps](antd-components-steps-index-steps.md) |
+| 0.21 | 1 | [Menu.Item](antd-menu-item.md) |
 | 0.21 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
 | 0.21 | 1 | [SparkButtonImage](../leboncoin-spark-ios/sparkcomponentbutton-sparkbuttonimage.md) |
 | 0.22 | 2 | [Table.BulkBarClearButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectallbutton.md) |
@@ -179,8 +178,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [MotionWrapper](antd-motionwrapper.md) |
 | 0.24 | 8 | [EmphasizeDim1](../leboncoin-spark-android/spark-core-emphasizedim1.md), [EmphasizeDim2](../leboncoin-spark-android/spark-core-emphasizedim2.md), [EmphasizeDim3](../leboncoin-spark-android/spark-core-emphasizedim3.md), [EmphasizeDim4](../leboncoin-spark-android/spark-core-emphasizedim4.md), [EmphasizeDim5](../leboncoin-spark-android/spark-core-emphasizedim5.md), [EmphasizeDisable](../leboncoin-spark-android/spark-core-emphasizedisable.md) and 2 more |
 | 0.24 | 1 | [Input.Password](antd-input-password.md) |
-| 0.24 | 1 | [SparkTenantTheme](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
 | 0.24 | 1 | [ToastTrigger](../leboncoin-spark-web/spark-ui-components-toasttrigger.md) |
+| 0.24 | 1 | [SparkTenantTheme](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
 
 > [!NOTE]
 >
@@ -189,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/modal/components/NormalOkBtn.tsx`
-- Read on 2026-12-02
-- Fingerprint `45b6f344b0cc`
+- Read on 2026-12-04
+- Fingerprint `5833c89148c5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

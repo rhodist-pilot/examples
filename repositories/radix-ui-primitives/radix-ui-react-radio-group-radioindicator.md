@@ -42,9 +42,9 @@ similar:
   - radix-ui/primitives#packages/react/tabs/src/tabs.tsx:TabsContent
   - radix-ui/primitives#packages/react/switch/src/switch.tsx:SwitchThumb
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ac9178410f5f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 36babca669ca
 ---
 
 # RadioIndicator
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 82% |
 | Performance | 0.05 | 60% | 1 of 2 | 57%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -92,19 +92,13 @@ radar-beta
 | Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: __scopeRadio. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Runtime dependencies | Performance | 14% | The component depends on few packages at run time. | The component declares 9 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,10 +145,10 @@ quadrantChart
     MenuItemIndicator: [0.82, 0.34]
     SliderBubbleInput: [0.72, 0.86]
     TabsContent: [0.62, 0.90]
-    SwitchThumb: [0.38, 0.48]
-    ScrollAreaThumb: [0.20, 0.66]
-    PopperArrow: [0.20, 0.78]
-    ScrollAreaScrollbar: [0.15, 0.66]
+    SwitchThumb: [0.37, 0.48]
+    ScrollAreaThumb: [0.22, 0.66]
+    PopperArrow: [0.22, 0.78]
+    ScrollAreaScrollbar: [0.17, 0.66]
     CheckboxProvider +2 tied: [0.08, 0.20]
 ```
 
@@ -190,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/radio-group/src/radio.tsx`
-- Read on 2026-12-02
-- Fingerprint `ac9178410f5f`
+- Read on 2026-12-04
+- Fingerprint `36babca669ca`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,9 +44,9 @@ similar:
   - sveltejs/kit#tests/src/tests/command/command-flat-scroll-test.svelte:CommandFlatScrollTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-transition.svelte:SelectDemoTransition
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fd86c5ac099b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6d7b8fbc2012
 ---
 
 # SelectDemoCustomValue
@@ -133,13 +133,13 @@ Select.Root
 | [CaretUpDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretupdown.md) | `phosphor-svelte/lib/CaretUpDown` | 57.5 |
 | [Palette](../haruaki07-phosphor-svelte/p/phosphor-svelte-palette.md) | `phosphor-svelte/lib/Palette` | 57.5 |
 | Select.Content | `bits-ui` | _not audited_ |
-| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 79.2 |
+| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 80.0 |
 | Select.Portal | `bits-ui` | _not audited_ |
 | Select.Root | `bits-ui` | _not audited_ |
 | Select.ScrollDownButton | `bits-ui` | _not audited_ |
 | Select.ScrollUpButton | `bits-ui` | _not audited_ |
-| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 75.9 |
-| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `bits-ui` | 73.5 |
+| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 76.7 |
+| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `bits-ui` | 74.1 |
 | Select.Viewport | `bits-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -165,8 +165,8 @@ quadrantChart
     CommandFlatScrollTest: [0.82, 0.85]
     SelectDemoTransition: [0.70, 0.50]
     AccordionSingleForceMountTest: [0.23, 0.90]
-    DateField +2 tied: [0.21, 0.52]
-    TooltipTetherRegistryTest: [0.19, 0.87]
+    DateField +2 tied: [0.20, 0.52]
+    TooltipTetherRegistryTest: [0.18, 0.87]
     SliderInAccordionTest: [0.17, 0.85]
     ComboboxDemoTransition: [0.16, 0.50]
     DatePickerDemo: [0.08, 0.50]
@@ -215,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/select-demo-custom-value.svelte`
-- Read on 2026-12-02
-- Fingerprint `fd86c5ac099b`
+- Read on 2026-12-04
+- Fingerprint `6d7b8fbc2012`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

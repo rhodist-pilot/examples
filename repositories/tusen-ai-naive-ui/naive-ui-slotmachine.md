@@ -41,9 +41,9 @@ similar:
   - tusen-ai/naive-ui#src/data-table/src/TableParts/Cell.tsx:Cell
   - NG-ZORRO/ng-zorro-antd#components/skeleton/skeleton-element.component.ts:NzSkeletonElementImage
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 540a1dffab49
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b10851b0dac2
 ---
 
 # SlotMachine
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -106,9 +106,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,14 +136,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SlotMachine: [0.93, 0.50] radius: 8, color: #1a7f37
-    SlotMachineNumber: [0.82, 0.38]
+    SlotMachineNumber: [0.82, 0.47]
     SingleNumber: [0.41, 0.79]
-    TreeNodeCheckbox: [0.32, 0.44]
-    Cell: [0.25, 0.27]
-    NzSkeletonElementImage: [0.19, 0.76]
-    NzBreadCrumbItem: [0.10, 0.64]
-    PriceTag: [0.09, 0.65]
+    TreeNodeCheckbox: [0.31, 0.53]
+    Cell: [0.24, 0.27]
+    NzSkeletonElementImage: [0.20, 0.76]
+    NzBreadCrumbItem: [0.11, 0.64]
     SortButton: [0.08, 0.10]
+    PriceTag: [0.08, 0.65]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -162,12 +160,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [Cell](naive-ui-cell.md) |
 | 0.24 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.25 | 1 | [NzBreadCrumbItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbitem.md) |
-| 0.25 | 1 | [PriceTag](../acme-storefront/fixture-installed-storefront-pricetag.md) |
 | 0.25 | 1 | [SortButton](naive-ui-sortbutton.md) |
+| 0.25 | 1 | [PriceTag](../acme-storefront/fixture-installed-storefront-pricetag.md) |
 | 0.25 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.25 | 1 | [LogLine](naive-ui-logline.md) |
-| 0.26 | 1 | [Statistic](naive-ui-statistic.md) |
 | 0.26 | 2 | [RatingDisplay.Count](../leboncoin-spark-web/spark-ui-components-ratingdisplay-count.md), [RatingDisplay.Value](../leboncoin-spark-web/spark-ui-components-ratingdisplay-value.md) |
+| 0.26 | 1 | [Statistic](naive-ui-statistic.md) |
 | 0.26 | 1 | [WordCount](naive-ui-wordcount.md) |
 | 0.26 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
 | 0.27 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
@@ -176,18 +174,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [Blockquote · naive-ui](naive-ui-blockquote.md) |
 | 0.28 | 1 | [P · naive-ui](naive-ui-p.md) |
 | 0.28 | 6 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote · docs](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P · docs](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
+| 0.28 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.28 | 1 | [GradientText](naive-ui-gradienttext.md) |
 | 0.28 | 1 | [TransferList](naive-ui-src-transfer-src-transferlist-transferlist.md) |
 | 0.28 | 1 | [Skeleton.Rectangle](../leboncoin-spark-web/spark-ui-components-skeleton-rectangle.md) |
 | 0.28 | 1 | [Equation](naive-ui-equation.md) |
 | 0.28 | 1 | [Skeleton.Circle](../leboncoin-spark-web/spark-ui-components-skeleton-circle.md) |
-| 0.28 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
 | 0.28 | 1 | [TransferListItem · naive-ui](naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
-| 0.29 | 1 | [TransferListItem · naive-ui](naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
-| 0.29 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
+| 0.28 | 1 | [TransferListItem · naive-ui](naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.29 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
-| 0.29 | 1 | [TreeNodeSwitcher](naive-ui-treenodeswitcher.md) |
 | 0.29 | 1 | [App](../tailwindlabs-headlessui/playground-vue-app.md) |
+| 0.29 | 1 | [TreeNodeSwitcher](naive-ui-treenodeswitcher.md) |
+| 0.29 | 1 | [Indent](../react-component-tree/rc-component-tree-indent.md) |
 
 > [!NOTE]
 >
@@ -196,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/_internal/slot-machine/src/SlotMachine.tsx`
-- Read on 2026-12-02
-- Fingerprint `540a1dffab49`
+- Read on 2026-12-04
+- Fingerprint `b10851b0dac2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

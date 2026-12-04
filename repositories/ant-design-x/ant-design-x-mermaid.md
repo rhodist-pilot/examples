@@ -44,9 +44,9 @@ similar:
   - mui/base-ui#tabs/indicator/TabsIndicator.mjs:TabsIndicator
   - react-component/listy#es/RawList/index.js:RawListWithRef
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9f77c0712afd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f185fc452dc4
 ---
 
 # Mermaid
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 74% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 3 of 4 | 70% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -132,9 +132,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -191,27 +189,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
 | 0.29 | 1 | [ComputedValue](../leboncoin-spark-web/spark-computedvalue.md) |
 | 0.29 | 1 | [BackdropStack](../leboncoin-spark-android/spark-catalog-backdropstack.md) |
-| 0.30 | 1 | [DragOverlay](../clauderic-dnd-kit/dnd-kit-core-dragoverlay.md) |
 | 0.30 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
+| 0.30 | 1 | [DragOverlay](../clauderic-dnd-kit/dnd-kit-core-dragoverlay.md) |
 | 0.30 | 1 | [Switch](../leboncoin-spark-web/spark-ui-components-switch.md) |
 | 0.30 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
-| 0.30 | 1 | [EdgeText](../xyflow-xyflow/xyflow-react-edgetext.md) |
 | 0.30 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.30 | 1 | [RelativeLineHeight](../leboncoin-spark-web/spark-relativelineheight.md) |
+| 0.30 | 1 | [EdgeText](../xyflow-xyflow/xyflow-react-edgetext.md) |
 | 0.30 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.30 | 1 | [FadeInFadeOutWithScale](../leboncoin-spark-android/spark-fadeinfadeoutwithscale.md) |
 | 0.31 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
 | 0.31 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
-| 0.31 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2019-ui-removescroll.md) |
 | 0.31 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
+| 0.31 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2019-ui-removescroll.md) |
 | 0.31 | 1 | [LabelledDivider](../leboncoin-spark-android/spark-labelleddivider.md) |
 | 0.31 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
 | 0.31 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.31 | 1 | [SilentUploader](ant-design-x-silentuploader.md) |
 | 0.31 | 1 | [NodeResizeControl](../xyflow-xyflow/xyflow-react-noderesizecontrol.md) |
-| 0.32 | 1 | [Circle](../ant-design-ant-design/antd-circle.md) |
-| 0.32 | 1 | [Filler](../react-component-virtual-list/rc-component-virtual-list-filler.md) |
+| 0.31 | 1 | [Circle](../ant-design-ant-design/antd-circle.md) |
 | 0.32 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
+| 0.32 | 1 | [Filler](../react-component-virtual-list/rc-component-virtual-list-filler.md) |
 
 > [!NOTE]
 >
@@ -220,7 +218,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/mermaid/Mermaid.js`
-- Read on 2026-12-02
-- Fingerprint `9f77c0712afd`
+- Read on 2026-12-04
+- Fingerprint `f185fc452dc4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

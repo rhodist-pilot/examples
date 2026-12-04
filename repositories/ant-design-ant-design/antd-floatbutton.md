@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/collapse/CollapsePanel.tsx:CollapsePanel
   - ant-design/ant-design#components/breadcrumb/BreadcrumbItem.tsx:Breadcrumb.Item
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 43d0cf7fc1ec
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a86ae793b91c
 ---
 
 # FloatButton
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 68% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 28%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -107,7 +107,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -183,8 +182,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [FormItemInput](antd-formiteminput.md) |
 | 0.39 | 1 | [Form](antd-form.md) |
 | 0.40 | 1 | [Indicator](antd-indicator.md) |
-| 0.40 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.40 | 1 | [Empty](antd-components-empty-index-empty.md) |
+| 0.40 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.40 | 1 | [Breadcrumb](antd-breadcrumb.md) |
 | 0.40 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
 | 0.40 | 1 | [Surface](../leboncoin-spark-android/spark-core-surface.md) |
@@ -194,8 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [NoFormStyle](antd-noformstyle.md) |
 | 0.41 | 1 | [PurePanel](antd-components-notification-purepanel-purepanel.md) |
 | 0.41 | 1 | [Image](antd-image.md) |
-| 0.41 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
-| 0.41 | 1 | [Stepper.DecrementButton](../leboncoin-spark-web/spark-ui-components-stepper-decrementbutton.md) |
+| 0.41 | 2 | [Stepper.DecrementButton](../leboncoin-spark-web/spark-ui-components-stepper-decrementbutton.md), [Stepper.IncrementButton](../leboncoin-spark-web/spark-ui-components-stepper-incrementbutton.md) |
 
 > [!NOTE]
 >
@@ -204,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/float-button/FloatButton.tsx`
-- Read on 2026-12-02
-- Fingerprint `43d0cf7fc1ec`
+- Read on 2026-12-04
+- Fingerprint `a86ae793b91c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

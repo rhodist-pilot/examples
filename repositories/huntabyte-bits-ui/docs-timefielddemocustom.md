@@ -46,9 +46,9 @@ similar:
   - sveltejs/kit#tests/src/tests/time-range-field/time-range-field-test.svelte:TimeRangeFieldTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo-custom.svelte:AccordionDemoCustom
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e810d28f953b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 63cfb5d9dda4
 ---
 
 # TimeFieldDemoCustom
@@ -180,8 +180,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [DateRangeFieldTest](../sveltejs-kit/tests-daterangefieldtest.md) |
 | 0.26 | 1 | [ListboxSelectedOption](../tailwindlabs-headlessui/headlessui-react-listboxselectedoption.md) |
 | 0.26 | 1 | [NzTreeVirtualScrollView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreevirtualscrollview.md) |
-| 0.26 | 2 | [DateRangeFieldDemo](docs-daterangefielddemo.md), [TimeRangeFieldDemo](docs-timerangefielddemo.md) |
 | 0.26 | 1 | [HomeSlider](docs-homeslider.md) |
+| 0.26 | 2 | [DateRangeFieldDemo](docs-daterangefielddemo.md), [TimeRangeFieldDemo](docs-timerangefielddemo.md) |
 | 0.27 | 1 | [VercelCommand](docs-vercelcommand.md) |
 | 0.27 | 1 | [DateRangePickerDemo](docs-daterangepickerdemo.md) |
 
@@ -192,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/time-field-demo-custom.svelte`
-- Read on 2026-12-02
-- Fingerprint `e810d28f953b`
+- Read on 2026-12-04
+- Fingerprint `63cfb5d9dda4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

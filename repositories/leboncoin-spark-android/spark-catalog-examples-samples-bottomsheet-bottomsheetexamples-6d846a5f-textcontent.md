@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 44.79
+version: 5.1.0
+score: 42.81
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.1
   i18n: 0.15
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -45,17 +45,17 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/bottomsheet/BottomSheetConfigurator.kt:TextContent
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Color/ColorItemView.swift:ColorItemView
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/segmentedcontrol/SegmentedControlExamples.kt:MultiRowExample
+  - leboncoin/spark-android#catalog/src/main/kotlin/com/adevinta/spark/catalog/BenchmarkActivity.kt:BenchmarkExampleItem
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/segmentedcontrol/SegmentedControlExamples.kt:EnergyRatingExample
-  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/segmentedcontrol/SegmentedControlExamples.kt:SingleRowExample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2cfe2fd4f985
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d109731a0d6d
 ---
 
 # TextContent
 
-[← all components](../../README.md) · 44.8 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 42.8 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -65,7 +65,7 @@ fingerprint: 2cfe2fd4f985
 radar-beta
   title TextContent
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["TextContent"]{0.577, 0.500, 0.100, 0.000, 0.333, 1.000, 1.000, 0.150, 0.000, 0.375, 1.000}
+  curve c["TextContent"]{0.577, 0.500, 0.100, 0.000, 0.000, 1.000, 1.000, 0.150, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,9 +78,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 4 | 15%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,7 +102,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 19 runtime dependencies against a threshold of 3. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -118,7 +118,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -152,11 +151,11 @@ quadrantChart
     TextContent · spark-catalog: [0.93, 0.50] radius: 8, color: #1a7f37
     TextContent · spark-catalog: [0.82, 0.50]
     ColorItemView: [0.12, 0.90]
-    MultiRowExample: [0.11, 0.43]
-    EnergyRatingExample +1 tied: [0.11, 0.43]
-    BenchmarkExampleItem: [0.11, 0.59]
-    FilterExample: [0.11, 0.44]
-    LabeledCheckboxGroupHorizontalExample +1 tied: [0.09, 0.71]
+    MultiRowExample: [0.11, 0.47]
+    BenchmarkExampleItem: [0.11, 0.64]
+    EnergyRatingExample +1 tied: [0.11, 0.47]
+    FilterExample: [0.11, 0.50]
+    LabeledCheckboxGroupHorizontalExample +1 tied: [0.09, 0.78]
     DevModeView: [0.08, 0.79]
 ```
 
@@ -171,8 +170,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.01 | 1 | [TextContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-textcontent.md) |
 | 0.21 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
 | 0.21 | 1 | [MultiRowExample](spark-catalog-multirowexample.md) |
+| 0.21 | 1 | [BenchmarkExampleItem](catalog-benchmarkexampleitem.md) |
 | 0.22 | 2 | [EnergyRatingExample](spark-catalog-energyratingexample.md), [SingleRowExample](spark-catalog-singlerowexample.md) |
-| 0.22 | 1 | [BenchmarkExampleItem](catalog-benchmarkexampleitem.md) |
 | 0.22 | 1 | [FilterExample](spark-catalog-filterexample.md) |
 | 0.22 | 2 | [LabeledCheckboxGroupHorizontalExample](spark-catalog-labeledcheckboxgrouphorizontalexample.md), [LabeledRadioButtonGroupHorizontalExample](spark-catalog-labeledradiobuttongrouphorizontalexample.md) |
 | 0.22 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
@@ -189,9 +188,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [SizesExample](spark-catalog-sizesexample.md) |
 | 0.25 | 1 | [CounterBasicExample](spark-catalog-counterbasicexample.md) |
 | 0.25 | 1 | [FiveSegmentTypesExample](spark-catalog-fivesegmenttypesexample.md) |
+| 0.26 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.26 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
 | 0.26 | 1 | [WipIllustration](spark-catalog-wipillustration.md) |
-| 0.26 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.26 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
 | 0.26 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
 | 0.26 | 1 | [CounterComponentsExample](spark-catalog-countercomponentsexample.md) |
@@ -207,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/bottomsheet/BottomSheetExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `2cfe2fd4f985`
+- Read on 2026-12-04
+- Fingerprint `d109731a0d6d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,9 +44,9 @@ similar:
   - radix-ui/primitives#packages/react/switch/src/switch.tsx:SwitchThumb
   - radix-ui/primitives#packages/react/checkbox/src/checkbox.tsx:CheckboxIndicator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e0f5c1b20e6b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1915fdd6e7be
 ---
 
 # SliderThumbTrigger
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -103,12 +103,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | File size | Code Quality | 4% | The component is small enough to read in one sitting. | The component is 879 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | Complexity | Code Quality | 15% | No function in the component is too complex to follow. | The most complex function scores 27 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -142,8 +136,8 @@ quadrantChart
     SliderThumbTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
     PopperArrow: [0.82, 0.35]
     SliderRange +1 tied: [0.56, 0.40]
-    SwitchThumb: [0.35, 0.18]
-    CheckboxIndicator +1 tied: [0.20, 0.17]
+    SwitchThumb: [0.36, 0.18]
+    CheckboxIndicator +1 tied: [0.21, 0.17]
     NzSkeletonElementImage: [0.16, 0.57]
     RovingFocusGroupItem: [0.16, 0.10]
     SelectValue: [0.11, 0.30]
@@ -175,7 +169,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
 | 0.32 | 1 | [MenuSubTrigger](radix-ui-react-menu-menusubtrigger.md) |
 | 0.32 | 1 | [SelectItemIndicator](radix-ui-react-select-selectitemindicator.md) |
-| 0.33 | 1 | [SelectIcon](radix-ui-react-select-selecticon.md) |
+| 0.32 | 1 | [SelectIcon](radix-ui-react-select-selecticon.md) |
 | 0.33 | 2 | [DialogDescription](radix-ui-react-dialog-dialogdescription.md), [PopoverDescription](radix-ui-react-popover-popoverdescription.md) |
 | 0.33 | 1 | [SliderBubbleInput](radix-ui-react-slider-sliderbubbleinput.md) |
 | 0.33 | 1 | [TabsContent](radix-ui-react-tabs-tabscontent.md) |
@@ -189,8 +183,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [MenubarTrigger](radix-ui-react-menubar-menubartrigger.md) |
 | 0.34 | 1 | [DropdownMenuContent](radix-ui-react-dropdown-menu-dropdownmenucontent.md) |
 | 0.34 | 1 | [MenuRadioItem](radix-ui-react-menu-menuradioitem.md) |
-| 0.34 | 1 | [MenuCheckboxItem](radix-ui-react-menu-menucheckboxitem.md) |
 | 0.34 | 1 | [Progress · antd](../ant-design-ant-design/antd-components-spin-indicator-progress-progress.md) |
+| 0.34 | 1 | [MenuCheckboxItem](radix-ui-react-menu-menucheckboxitem.md) |
 | 0.34 | 1 | [ContextMenuTrigger](radix-ui-react-context-menu-contextmenutrigger.md) |
 | 0.34 | 1 | [ScrollAreaThumb](radix-ui-react-scroll-area-scrollareathumb.md) |
 | 0.34 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
@@ -202,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/slider/src/slider.tsx`
-- Read on 2026-12-02
-- Fingerprint `e0f5c1b20e6b`
+- Read on 2026-12-04
+- Fingerprint `1915fdd6e7be`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

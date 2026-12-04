@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-custom-steps.svelte:SliderDemoCustomSteps
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-rapid-test.svelte:ContextMenuRapidTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e748af662526
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d00d2bbef64d
 ---
 
 # AccordionSingleTestControlled
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -108,12 +108,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 7 elements, nested 4 deep: 1 interactive, 1 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -138,7 +132,7 @@ Accordion.Root
 | :--- | :--- | ---: |
 | Accordion.Content | `bits-ui` | _not audited_ |
 | Accordion.Header | `bits-ui` | _not audited_ |
-| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 79.5 |
+| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 80.2 |
 | Accordion.Root | `bits-ui` | _not audited_ |
 | Accordion.Trigger | `bits-ui` | _not audited_ |
 
@@ -158,7 +152,7 @@ quadrantChart
     SliderDemoCustomSteps: [0.22, 0.15]
     ContextMenuRapidTest: [0.16, 0.38]
     Example: [0.13, 0.10]
-    TooltipTriggerTeardownTest: [0.12, 0.55]
+    TooltipTriggerTeardownTest: [0.13, 0.55]
     TooltipScrollContainerTest: [0.08, 0.55]
 ```
 
@@ -185,22 +179,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [PortalTest](tests-portaltest.md) |
 | 0.24 | 1 | [CalendarDemoPresets](../huntabyte-bits-ui/docs-calendardemopresets.md) |
 | 0.24 | 1 | [CollapsibleReplacementTest](tests-collapsiblereplacementtest.md) |
-| 0.25 | 1 | [TooltipTriggerDetachTest](tests-tooltiptriggerdetachtest.md) |
+| 0.24 | 1 | [TooltipTriggerDetachTest](tests-tooltiptriggerdetachtest.md) |
 | 0.25 | 1 | [BitsConfigDirInheritTest](tests-bitsconfigdirinherittest.md) |
 | 0.25 | 1 | [DialogShadowFieldTest](tests-dialogshadowfieldtest.md) |
 | 0.25 | 1 | [VercelCommand](../huntabyte-bits-ui/docs-vercelcommand.md) |
 | 0.25 | 1 | [TooltipDemoCustomAnchor](../huntabyte-bits-ui/docs-tooltipdemocustomanchor.md) |
 | 0.25 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
-| 0.25 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
 | 0.25 | 1 | [DatePickerDemo](../huntabyte-bits-ui/docs-datepickerdemo.md) |
+| 0.25 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
 | 0.25 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
 | 0.25 | 2 | [DateFieldDemo](../huntabyte-bits-ui/docs-datefielddemo.md), [TimeFieldDemo](../huntabyte-bits-ui/docs-timefielddemo.md) |
 | 0.25 | 1 | [SliderInAccordionTest](tests-sliderinaccordiontest.md) |
 | 0.26 | 1 | [MicroAnimationContentUIView](../leboncoin-spark-ios/spark-microanimationcontentuiview.md) |
 | 0.26 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) |
 | 0.26 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
-| 0.26 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.26 | 1 | [NzNotificationContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nznotificationcontainer.md) |
+| 0.26 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.26 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
 | 0.26 | 1 | [DateRangePickerDemo](../huntabyte-bits-ui/docs-daterangepickerdemo.md) |
 | 0.26 | 1 | [LinearCommand](../huntabyte-bits-ui/docs-linearcommand.md) |
@@ -212,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/accordion/accordion-single-test-controlled.svelte`
-- Read on 2026-12-02
-- Fingerprint `e748af662526`
+- Read on 2026-12-04
+- Fingerprint `d00d2bbef64d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

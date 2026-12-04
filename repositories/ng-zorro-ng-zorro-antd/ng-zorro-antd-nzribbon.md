@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/anchor/anchor-link.component.ts:NzAnchorLink
   - NG-ZORRO/ng-zorro-antd#components/card/card-meta.component.ts:NzCardMeta
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e4b3dc1f8393
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2c0afda8802d
 ---
 
 # NzRibbon
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -99,12 +99,6 @@ radar-beta
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, disabled, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Input defaults | API Design | 67% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -139,9 +133,9 @@ quadrantChart
     Typography.Text: [0.60, 0.47]
     NzAnchorLink: [0.59, 0.49]
     NzCardMeta: [0.40, 0.48]
-    WaTabPanel: [0.24, 0.50]
-    NzFormLabel: [0.23, 0.10]
-    Typography.Paragraph: [0.08, 0.78]
+    NzFormLabel: [0.25, 0.10]
+    WaTabPanel: [0.23, 0.50]
+    NzStatisticContentValue: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -152,27 +146,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.21 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
+| 0.20 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
 | 0.21 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.22 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
 | 0.22 | 1 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) |
 | 0.23 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
-| 0.24 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
 | 0.24 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
+| 0.24 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
+| 0.24 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.24 | 1 | [Typography.Paragraph](../ant-design-ant-design/antd-typography-paragraph.md) |
-| 0.25 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.25 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
 | 0.25 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
 | 0.25 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
 | 0.25 | 1 | [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) |
+| 0.25 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.26 | 1 | [FloatingProvider](../tailwindlabs-headlessui/headlessui-react-floatingprovider.md) |
-| 0.26 | 1 | [LogLoader](../tusen-ai-naive-ui/naive-ui-logloader.md) |
-| 0.26 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.26 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
-| 0.26 | 1 | [FooterItem](ng-zorro-antd-footeritem.md) |
+| 0.26 | 1 | [LogLoader](../tusen-ai-naive-ui/naive-ui-logloader.md) |
+| 0.26 | 1 | [NzAlertMarquee](ng-zorro-antd-nzalertmarquee.md) |
 | 0.26 | 4 | [Menu.Group](../leboncoin-spark-web/spark-ui-components-menu-group.md), [Menu.Portal](../leboncoin-spark-web/spark-ui-components-menu-portal.md), [Menu.Positioner](../leboncoin-spark-web/spark-ui-components-menu-positioner.md), [Menu.RadioGroup](../leboncoin-spark-web/spark-ui-components-menu-radiogroup.md) |
 | 0.26 | 2 | [NzTabAddButton](ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](ng-zorro-antd-nztabclosebutton.md) |
-| 0.26 | 1 | [NzAlertMarquee](ng-zorro-antd-nzalertmarquee.md) |
+| 0.26 | 1 | [FooterItem](ng-zorro-antd-footeritem.md) |
 | 0.26 | 11 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 5 more |
 | 0.26 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
 | 0.26 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
@@ -184,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/badge/ribbon.component.ts`
-- Read on 2026-12-02
-- Fingerprint `e4b3dc1f8393`
+- Read on 2026-12-04
+- Fingerprint `2c0afda8802d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

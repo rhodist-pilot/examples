@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/progress/Steps.tsx:Steps
   - vendor/chart-kit#dist/index.js:Legend
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 193172baed86
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 627f5e1bb4ac
 ---
 
 # Paragraph
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 20%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,13 +126,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Paragraph: [0.93, 0.50] radius: 8, color: #1a7f37
     Title: [0.82, 0.44]
-    Ol · docs +1 tied: [0.47, 0.10]
-    Steps: [0.36, 0.26]
-    Legend: [0.28, 0.36]
-    Line: [0.16, 0.36]
+    Ol · docs +1 tied: [0.48, 0.10]
+    Steps: [0.35, 0.50]
+    Legend: [0.30, 0.36]
+    Line: [0.15, 0.36]
     PurePanel: [0.12, 0.35]
-    Menu.Divider: [0.09, 0.46]
-    ScrollingList.Items: [0.08, 0.55]
+    ScrollingList.Items: [0.09, 0.56]
+    Menu.Divider: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -150,11 +149,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [Legend](../vendor-chart-kit/vendor-chart-kit-legend.md) |
 | 0.29 | 1 | [Line](antd-line.md) |
 | 0.29 | 1 | [PurePanel](antd-components-popconfirm-purepanel-purepanel.md) |
-| 0.29 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.29 | 1 | [ScrollingList.Items](../leboncoin-spark-web/spark-ui-components-scrollinglist-items.md) |
-| 0.30 | 1 | [BorderBeamEffect](antd-borderbeameffect.md) |
-| 0.30 | 1 | [DefaultLoadingIcon](antd-defaultloadingicon.md) |
+| 0.29 | 1 | [Menu.Divider](antd-menu-divider.md) |
+| 0.29 | 1 | [BorderBeamEffect](antd-borderbeameffect.md) |
 | 0.30 | 2 | [Ol · naive-ui](../tusen-ai-naive-ui/naive-ui-ol.md), [Ul · naive-ui](../tusen-ai-naive-ui/naive-ui-ul.md) |
+| 0.30 | 1 | [DefaultLoadingIcon](antd-defaultloadingicon.md) |
 | 0.30 | 1 | [Spacer](../leboncoin-spark-android/spark-core-spacer.md) |
 | 0.30 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
 | 0.30 | 3 | [DimsView](../leboncoin-spark-ios/sparkdemo-dimsview.md), [ElevationView](../leboncoin-spark-ios/sparkdemo-elevationview.md), [LayoutView](../leboncoin-spark-ios/sparkdemo-layoutview.md) |
@@ -163,20 +162,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Meter.Track](../leboncoin-spark-web/spark-ui-components-meter-track.md) |
 | 0.30 | 1 | [RatingFull](../leboncoin-spark-android/spark-ratingfull.md) |
 | 0.31 | 1 | [Indicator](antd-indicator.md) |
-| 0.31 | 1 | [DescriptionsItem](../tusen-ai-naive-ui/naive-ui-descriptionsitem.md) |
 | 0.31 | 1 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) |
+| 0.31 | 1 | [DescriptionsItem](../tusen-ai-naive-ui/naive-ui-descriptionsitem.md) |
 | 0.31 | 1 | [Badge](../leboncoin-spark-android/spark-badge.md) |
 | 0.31 | 1 | [FileUploadPreviewWebViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewwebviewer.md) |
 | 0.31 | 1 | [SparkDotsIndicator](../leboncoin-spark-ios/sparkcomponentdotsindicator-sparkdotsindicator.md) |
 | 0.31 | 1 | [Illustration](../leboncoin-spark-android/spark-illustration.md) |
-| 0.32 | 1 | [Blueprint](../huntabyte-bits-ui/docs-blueprint.md) |
 | 0.32 | 1 | [Img](../huntabyte-bits-ui/docs-img.md) |
+| 0.32 | 1 | [Blueprint](../huntabyte-bits-ui/docs-blueprint.md) |
 | 0.32 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
 | 0.32 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
 | 0.32 | 1 | [Image.PreviewGroup](antd-image-previewgroup.md) |
-| 0.32 | 1 | [Card.Grid](antd-card-grid.md) |
-| 0.32 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
-| 0.32 | 1 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md) |
+| 0.32 | 3 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](../huntabyte-bits-ui/bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](../huntabyte-bits-ui/bits-ui-scrollareascrollbarscroll.md) |
 
 > [!NOTE]
 >
@@ -185,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/skeleton/Paragraph.tsx`
-- Read on 2026-12-02
-- Fingerprint `193172baed86`
+- Read on 2026-12-04
+- Fingerprint `627f5e1bb4ac`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

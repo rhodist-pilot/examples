@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/splitter/splitter-panel.component.ts:NzSplitterPanel
   - NG-ZORRO/ng-zorro-antd#components/menu/menu-group.component.ts:NzMenuGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0549ce569c72
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5a879e9ef3cb
 ---
 
 # NzTimelineItem
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -102,12 +102,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 3 deep: 0 interactive, 2 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -133,13 +127,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzTimelineItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    ListItem: [0.82, 0.44]
-    Li · naive-ui: [0.58, 0.47]
-    Li · docs: [0.51, 0.10]
-    NzSplitterPanel: [0.25, 0.54]
-    NzMenuGroup: [0.16, 0.46]
-    NzDescriptionsItem: [0.15, 0.63]
-    NzOptionGroup: [0.11, 0.71]
+    ListItem: [0.82, 0.51]
+    Li · naive-ui: [0.58, 0.54]
+    Li · docs: [0.52, 0.10]
+    NzSplitterPanel: [0.24, 0.54]
+    NzMenuGroup: [0.17, 0.46]
+    NzDescriptionsItem: [0.16, 0.63]
+    NzOptionGroup: [0.12, 0.71]
     NzCardMeta: [0.08, 0.65]
 ```
 
@@ -162,8 +156,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
 | 0.26 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.26 | 1 | [NzDropdownMenu](ng-zorro-antd-nzdropdownmenu.md) |
-| 0.27 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.27 | 1 | [TooltipDemoCustom](../huntabyte-bits-ui/docs-tooltipdemocustom.md) |
+| 0.27 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.27 | 1 | [NzListItemMetaDescription](ng-zorro-antd-nzlistitemmetadescription.md) |
 | 0.27 | 1 | [NzCardTab](ng-zorro-antd-nzcardtab.md) |
 | 0.27 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
@@ -195,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/timeline/timeline-item.component.ts`
-- Read on 2026-12-02
-- Fingerprint `0549ce569c72`
+- Read on 2026-12-04
+- Fingerprint `5a879e9ef3cb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

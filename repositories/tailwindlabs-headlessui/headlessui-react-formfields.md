@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/internal/TableHeaderRowRenderer.tsx:TableHeaderRowRenderer
   - tailwindlabs/headlessui#playgrounds/react/app/[...slug]/page-loader.tsx:PageLoader
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7ae8fa6fec0d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0bd58e8fffbf
 ---
 
 # FormFields
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 13%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -114,12 +114,6 @@ radar-beta
 | :--- | :--- | :--- | :--- |
 | `packages/@headlessui-react/src/internal/form-fields.tsx:51` | `react/exhaustive-deps` | error | React Hook useEffect has a missing dependency: 'd' |
 | `packages/@headlessui-react/src/internal/form-fields.tsx:57` | `react/jsx-key` | error | Missing "key" prop for element in iterator. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -163,9 +157,9 @@ quadrantChart
     FormFields: [0.93, 0.50] radius: 8, color: #1a7f37
     FormFieldsProvider: [0.82, 0.90]
     Page · repo/ssr-testing: [0.65, 0.40]
-    ResponseBodyLine: [0.25, 0.71]
-    TableHeaderRowRenderer: [0.21, 0.33]
-    PageLoader +1 tied: [0.15, 0.10]
+    ResponseBodyLine: [0.24, 0.71]
+    TableHeaderRowRenderer: [0.21, 0.37]
+    PageLoader +1 tied: [0.15, 0.12]
     Page · repo/ssr-testing: [0.10, 0.36]
     Page · repo/ssr-testing +1 tied: [0.10, 0.36]
     Page · repo/ssr-testing: [0.08, 0.36]
@@ -201,8 +195,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [MenuItem](../react-component-menu/rc-component-menu-menuitem.md) |
 | 0.29 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
 | 0.29 | 1 | [Projects](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-projects-projects.md) |
-| 0.29 | 1 | [ResponseGrid](../react-component-table/rc-component-table-responsegrid.md) |
 | 0.29 | 1 | [MultipleContent](../react-component-select/rc-component-select-multiplecontent.md) |
+| 0.29 | 1 | [ResponseGrid](../react-component-table/rc-component-table-responsegrid.md) |
 | 0.29 | 5 | [CalendarDemo](../huntabyte-bits-ui/docs-calendardemo.md), [CalendarDemoMax](../huntabyte-bits-ui/docs-calendardemomax.md), [CalendarDemoSelects](../huntabyte-bits-ui/docs-calendardemoselects.md), [PaginationDemo](../huntabyte-bits-ui/docs-paginationdemo.md), [PinInputDemo](../huntabyte-bits-ui/docs-pininputdemo.md) |
 
 > [!NOTE]
@@ -212,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/internal/form-fields.tsx`
-- Read on 2026-12-02
-- Fingerprint `7ae8fa6fec0d`
+- Read on 2026-12-04
+- Fingerprint `0bd58e8fffbf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

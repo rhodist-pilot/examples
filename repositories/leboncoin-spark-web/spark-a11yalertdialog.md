@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Select.tsx:A11ySelect
   - leboncoin/spark-web#e2e/a11y/pages/Input.tsx:A11yInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: db2349cfd663
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4debe9063b26
 ---
 
 # A11yAlertDialog
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 24% | The component delivers 325.4 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, use-sync-external-store. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -152,17 +146,17 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | AlertDialog | `@spark-ui/components/alert-dialog` | _not audited_ |
-| [AlertDialog.Action](spark-ui-components-alertdialog-action.md) | `@spark-ui/components/alert-dialog` | 80.3 |
-| [AlertDialog.Body](spark-ui-components-alertdialog-body.md) | `@spark-ui/components/alert-dialog` | 77.9 |
-| [AlertDialog.Cancel](spark-ui-components-alertdialog-cancel.md) | `@spark-ui/components/alert-dialog` | 80.3 |
-| [AlertDialog.Content](spark-ui-components-alertdialog-content.md) | `@spark-ui/components/alert-dialog` | 76.7 |
-| [AlertDialog.Description](spark-ui-components-alertdialog-description.md) | `@spark-ui/components/alert-dialog` | 72.5 |
-| [AlertDialog.Footer](spark-ui-components-alertdialog-footer.md) | `@spark-ui/components/alert-dialog` | 76.7 |
-| [AlertDialog.Header](spark-ui-components-alertdialog-header.md) | `@spark-ui/components/alert-dialog` | 76.7 |
-| [AlertDialog.Overlay](spark-ui-components-alertdialog-overlay.md) | `@spark-ui/components/alert-dialog` | 73.9 |
-| [AlertDialog.Portal](spark-ui-components-alertdialog-portal.md) | `@spark-ui/components/alert-dialog` | 66.8 |
-| [AlertDialog.Title](spark-ui-components-alertdialog-title.md) | `@spark-ui/components/alert-dialog` | 73.9 |
-| [AlertDialog.Trigger](spark-ui-components-alertdialog-trigger.md) | `@spark-ui/components/alert-dialog` | 80.3 |
+| [AlertDialog.Action](spark-ui-components-alertdialog-action.md) | `@spark-ui/components/alert-dialog` | 81.1 |
+| [AlertDialog.Body](spark-ui-components-alertdialog-body.md) | `@spark-ui/components/alert-dialog` | 78.6 |
+| [AlertDialog.Cancel](spark-ui-components-alertdialog-cancel.md) | `@spark-ui/components/alert-dialog` | 81.1 |
+| [AlertDialog.Content](spark-ui-components-alertdialog-content.md) | `@spark-ui/components/alert-dialog` | 77.4 |
+| [AlertDialog.Description](spark-ui-components-alertdialog-description.md) | `@spark-ui/components/alert-dialog` | 73.3 |
+| [AlertDialog.Footer](spark-ui-components-alertdialog-footer.md) | `@spark-ui/components/alert-dialog` | 77.4 |
+| [AlertDialog.Header](spark-ui-components-alertdialog-header.md) | `@spark-ui/components/alert-dialog` | 77.4 |
+| [AlertDialog.Overlay](spark-ui-components-alertdialog-overlay.md) | `@spark-ui/components/alert-dialog` | 74.6 |
+| [AlertDialog.Portal](spark-ui-components-alertdialog-portal.md) | `@spark-ui/components/alert-dialog` | 67.6 |
+| [AlertDialog.Title](spark-ui-components-alertdialog-title.md) | `@spark-ui/components/alert-dialog` | 74.6 |
+| [AlertDialog.Trigger](spark-ui-components-alertdialog-trigger.md) | `@spark-ui/components/alert-dialog` | 81.1 |
 | Button | `@spark-ui/components/button` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -208,8 +202,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [A11yDropdown](spark-a11ydropdown.md) |
 | 0.24 | 1 | [A11yCard](spark-a11ycard.md) |
 | 0.24 | 1 | [A11yTextLink](spark-a11ytextlink.md) |
-| 0.24 | 2 | [OneSlidePerMove](spark-oneslidepermove.md), [TwoSlidesPerPage](spark-twoslidesperpage.md) |
 | 0.24 | 1 | [A11yRadioGroup](spark-a11yradiogroup.md) |
+| 0.24 | 2 | [OneSlidePerMove](spark-oneslidepermove.md), [TwoSlidesPerPage](spark-twoslidesperpage.md) |
 | 0.25 | 1 | [A11yTag](spark-a11ytag.md) |
 | 0.25 | 1 | [A11yProgressTracker](spark-a11yprogresstracker.md) |
 | 0.25 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) |
@@ -239,7 +233,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/AlertDialog.tsx`
-- Read on 2026-12-02
-- Fingerprint `db2349cfd663`
+- Read on 2026-12-04
+- Fingerprint `4debe9063b26`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

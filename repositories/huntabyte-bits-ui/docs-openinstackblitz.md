@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/toggle-demo.svelte:ToggleDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/switch-demo.svelte:SwitchDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 58edd91f62fd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 738020edcef0
 ---
 
 # OpenInStackblitz
@@ -150,11 +150,11 @@ quadrantChart
     OpenInStackblitz: [0.93, 0.50] radius: 8, color: #1a7f37
     TooltipDemoCustomAnchor: [0.82, 0.36]
     BitsConfigDirInheritTest: [0.76, 0.63]
-    RawPurePanel: [0.65, 0.65]
+    RawPurePanel: [0.63, 0.65]
     ToggleDemo: [0.61, 0.36]
     SwitchDemo: [0.59, 0.38]
     CheckboxDemo +1 tied: [0.31, 0.36]
-    Shell: [0.18, 0.10]
+    Shell: [0.19, 0.10]
     DateTimePicker: [0.08, 0.53]
 ```
 
@@ -167,22 +167,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.12 | 1 | [TooltipDemoCustomAnchor](docs-tooltipdemocustomanchor.md) |
-| 0.13 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
+| 0.12 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.13 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
 | 0.13 | 1 | [ToggleDemo](docs-toggledemo.md) |
 | 0.13 | 1 | [SwitchDemo](docs-switchdemo.md) |
 | 0.15 | 2 | [CheckboxDemo](docs-checkboxdemo.md), [LabelDemo](docs-labeldemo.md) |
 | 0.16 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.16 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
-| 0.17 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
+| 0.16 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.17 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) |
 | 0.17 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
 | 0.17 | 1 | [PropCopy](docs-propcopy.md) |
 | 0.17 | 1 | [ContextMenuRapidTest](../sveltejs-kit/tests-contextmenurapidtest.md) |
 | 0.17 | 1 | [LinkPreviewDemoTransition](docs-linkpreviewdemotransition.md) |
-| 0.18 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
-| 0.18 | 1 | [PopoverHideWhenDetachedTest](../sveltejs-kit/tests-popoverhidewhendetachedtest.md) |
-| 0.18 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
+| 0.17 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
+| 0.17 | 1 | [PopoverHideWhenDetachedTest](../sveltejs-kit/tests-popoverhidewhendetachedtest.md) |
+| 0.17 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
 | 0.18 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.18 | 2 | [ContextMenuDemoTransition](docs-contextmenudemotransition.md), [TooltipDemo](docs-tooltipdemo.md) |
 | 0.18 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
@@ -191,11 +191,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.18 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
 | 0.18 | 1 | [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) |
-| 0.19 | 2 | [SliderDemo](docs-sliderdemo.md), [SliderDemoVertical](docs-sliderdemovertical.md) |
-| 0.19 | 1 | [AvatarDemo](docs-avatardemo.md) |
-| 0.19 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
+| 0.18 | 2 | [SliderDemo](docs-sliderdemo.md), [SliderDemoVertical](docs-sliderdemovertical.md) |
+| 0.18 | 1 | [AvatarDemo](docs-avatardemo.md) |
 | 0.19 | 1 | [LightSwitch](docs-lightswitch.md) |
 | 0.19 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
+| 0.19 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.19 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
 | 0.19 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 
@@ -206,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/open-in-stackblitz.svelte`
-- Read on 2026-12-02
-- Fingerprint `58edd91f62fd`
+- Read on 2026-12-04
+- Fingerprint `738020edcef0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

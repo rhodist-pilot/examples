@@ -6,9 +6,9 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 82.17
+score: 82.79
 dimensions:
-  accessibility: 0.75
+  accessibility: 0.7895
   api-design: 0.75
   code-quality: 1
   composition: 1
@@ -37,14 +37,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxClearButton.tsx:Combobox.ClearButton
   - leboncoin/spark-web#packages/components/src/carousel/CarouselPageIndicator.tsx:Carousel.PageIndicator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 25d8019e532a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bca615b9676b
 ---
 
 # CheckboxView
 
-[← all components](../../README.md) · 82.2 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 82.8 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -54,7 +54,7 @@ fingerprint: 25d8019e532a
 radar-beta
   title CheckboxView
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["CheckboxView"]{0.750, 1.000, 0.750, 0.500, 0.615, 1.000, 1.000, 1.000, 0.750, 1.000, 1.000, 1.000}
+  curve c["CheckboxView"]{0.789, 1.000, 0.750, 0.500, 0.615, 1.000, 1.000, 1.000, 0.750, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -62,14 +62,14 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 4 of 5 · 1 could not be checked | 75%, below threshold |
+| Accessibility | 0.15 | 80% | 5 of 6 | 79%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 4 of 6 | 75% |
 | Documentation | 0.10 | 70% | 4 of 6 | 50%, below threshold |
 | Testing | 0.12 | 60% | 3 of 5 | 62% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -89,13 +89,6 @@ radar-beta
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -123,14 +116,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CheckboxView: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkTextLink: [0.82, 0.70]
-    InputGroup.ClearButton: [0.29, 0.46]
-    ProgressBarView: [0.28, 0.82]
-    Combobox.ClearButton: [0.24, 0.22]
-    Carousel.PageIndicator: [0.14, 0.52]
+    SparkTextLink: [0.82, 0.63]
+    InputGroup.ClearButton: [0.29, 0.47]
+    ProgressBarView: [0.28, 0.72]
+    Combobox.ClearButton: [0.24, 0.27]
+    Carousel.PageIndicator: [0.15, 0.52]
     Avatar: [0.10, 0.10]
-    SparkChip: [0.10, 0.28]
-    SparkRadioButton: [0.08, 0.41]
+    SparkChip: [0.10, 0.29]
+    SparkRadioButton: [0.08, 0.44]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -156,7 +149,6 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
 | 0.43 | 1 | [TabSingleItemDeprecated](sparkcomponenttab-tabsingleitemdeprecated.md) |
 | 0.43 | 1 | [ProgressTrackerView](sparkcomponentprogresstracker-progresstrackerview.md) |
-| 0.43 | 1 | [ProgressTrackerUIControl](spark-progresstrackeruicontrol.md) |
 | 0.43 | 1 | [TextFieldConfigurationItemView](sparkdemo-textfieldconfigurationitemview.md) |
 | 0.43 | 1 | [ExternalOverlayTrigger](../rhodist-pilot-primitives/repo-storybook-externaloverlaytrigger.md) |
 | 0.44 | 1 | [IconButton](../leboncoin-spark-web/spark-ui-components-iconbutton.md) |
@@ -172,20 +164,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [ProgressTrackerAccessibilityUIControl](spark-progresstrackeraccessibilityuicontrol.md) |
 | 0.45 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-tabs-tabspopoverabstraction-popover.md) |
 | 0.45 | 1 | [TextLinkView](sparkcomponenttextlink-textlinkview.md) |
-| 0.45 | 1 | [SparkUICard](spark-sparkuicard.md) |
 | 0.46 | 1 | [RatingDisplayView](sparkcomponentrating-ratingdisplayview.md) |
 | 0.46 | 1 | [Textarea](../leboncoin-spark-web/spark-ui-components-textarea.md) |
+| 0.46 | 1 | [SparkUICard](spark-sparkuicard.md) |
 | 0.46 | 1 | [TabView](sparkcomponenttab-tabview.md) |
 | 0.46 | 1 | [TextFieldAddons](sparkcomponenttextinput-textfieldaddons.md) |
-| 0.46 | 1 | [IconButtonView](sparkcomponentbutton-iconbuttonview.md) |
+| 0.46 | 1 | [ProgressTrackerUIControl](spark-progresstrackeruicontrol.md) |
 | 0.46 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
+| 0.46 | 1 | [IconButtonView](sparkcomponentbutton-iconbuttonview.md) |
 | 0.46 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
-| 0.46 | 1 | [ChipView](sparkcomponentchip-chipview.md) |
+| 0.46 | 1 | [SparkRatingInput](sparkcomponentrating-sparkratinginput.md) |
 
 ## Where these numbers came from
 
 - Source: `Modules/Components/Checkbox/Sources/Core/View/SwiftUI/CheckboxView.swift`
-- Read on 2026-12-02
-- Fingerprint `25d8019e532a`
+- Read on 2026-12-04
+- Fingerprint `bca615b9676b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

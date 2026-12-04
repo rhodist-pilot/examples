@@ -40,11 +40,11 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/popover/popover.ts:PopoverGroup
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/dialog/dialog.ts:DialogPanel
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/popover/popover.ts:PopoverOverlay
-  - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/dialog/dialog.ts:DialogBackdrop
+  - tailwindlabs/headlessui#packages/@headlessui-vue/src/internal/hidden.ts:Hidden
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ba4458cc5361
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0e895869d459
 ---
 
 # PopoverButton
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 59%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 25%, below threshold |
@@ -115,7 +115,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,8 +150,8 @@ quadrantChart
     PopoverGroup: [0.51, 0.50]
     DialogPanel: [0.24, 0.72]
     PopoverOverlay: [0.16, 0.70]
-    DialogBackdrop: [0.14, 0.76]
     Hidden: [0.14, 0.10]
+    DialogBackdrop: [0.14, 0.76]
     DialogOverlay: [0.13, 0.83]
     TabPanel: [0.08, 0.82]
 ```
@@ -166,11 +165,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.09 | 1 | [PopoverPanel](headlessui-vue-popoverpanel.md) |
-| 0.14 | 1 | [PopoverGroup](headlessui-vue-popovergroup.md) |
+| 0.13 | 1 | [PopoverGroup](headlessui-vue-popovergroup.md) |
 | 0.18 | 1 | [DialogPanel](headlessui-vue-dialogpanel.md) |
 | 0.19 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
-| 0.19 | 1 | [DialogBackdrop](headlessui-vue-dialogbackdrop.md) |
 | 0.19 | 1 | [Hidden](headlessui-vue-hidden.md) |
+| 0.19 | 1 | [DialogBackdrop](headlessui-vue-dialogbackdrop.md) |
 | 0.19 | 1 | [DialogOverlay](headlessui-vue-dialogoverlay.md) |
 | 0.20 | 1 | [TabPanel](headlessui-vue-tabpanel.md) |
 | 0.20 | 2 | [ComboboxLabel](headlessui-vue-comboboxlabel.md), [ListboxLabel](headlessui-vue-listboxlabel.md) |
@@ -189,8 +188,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
 | 0.23 | 1 | [MultipleContent](../react-component-select/rc-component-select-multiplecontent.md) |
 | 0.23 | 1 | [MenuItem](../react-component-menu/rc-component-menu-menuitem.md) |
-| 0.23 | 2 | [RadioLabel](../leboncoin-spark-web/spark-ui-components-radiolabel.md), [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) |
 | 0.23 | 1 | [NPerformantEllipsis](../tusen-ai-naive-ui/naive-ui-nperformantellipsis.md) |
+| 0.23 | 2 | [RadioLabel](../leboncoin-spark-web/spark-ui-components-radiolabel.md), [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) |
 | 0.23 | 2 | [ComboboxItem](../mui-base-ui/base-ui-react-comboboxitem.md), [SelectContent](../react-component-select/rc-component-select-selectcontent.md) |
 | 0.24 | 9 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 3 more |
 
@@ -201,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/popover/popover.ts`
-- Read on 2026-12-02
-- Fingerprint `ba4458cc5361`
+- Read on 2026-12-04
+- Fingerprint `0e895869d459`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

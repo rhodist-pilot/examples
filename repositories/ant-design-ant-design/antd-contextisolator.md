@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/tags/TagsExamples.kt:TagSample
   - react-grid-layout/react-draggable#build/cjs/chunk-ACOTSM7X.mjs:DraggableCore
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 89a3036b1a0e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 65476a99e7d0
 ---
 
 # ContextIsolator
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 82% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,13 +134,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ContextIsolator: [0.93, 0.50] radius: 8, color: #1a7f37
     MemoChildren +1 tied: [0.82, 0.22]
-    IconToggleButtonSample +1 tied: [0.39, 0.27]
+    IconToggleButtonSample +1 tied: [0.39, 0.23]
     DraggableCore: [0.20, 0.10]
-    ButtonUISpinner +2 tied: [0.16, 0.63]
-    AppCss +8 tied: [0.09, 0.21]
-    ColorSample +2 tied: [0.09, 0.25]
-    ScrollLock: [0.08, 0.31]
-    SwitchCardPreviewContent: [0.08, 0.60]
+    ButtonUISpinner +2 tied: [0.17, 0.62]
+    AppCss +8 tied: [0.10, 0.21]
+    ColorSample +2 tied: [0.09, 0.23]
+    ScrollLock: [0.09, 0.31]
+    DefaultRenderEmpty: [0.08, 0.48]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,15 +158,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 9 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 3 more |
 | 0.14 | 3 | [ColorSample](../leboncoin-spark-android/spark-catalog-colorsample.md), [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md), [Src](../sveltejs-language-tools/svelte-check-src.md) |
 | 0.14 | 1 | [ScrollLock](../huntabyte-bits-ui/bits-ui-scrolllock.md) |
-| 0.14 | 1 | [SwitchCardPreviewContent](../leboncoin-spark-android/spark-switchcardpreviewcontent.md) |
 | 0.14 | 1 | [DefaultRenderEmpty](antd-defaultrenderempty.md) |
+| 0.14 | 1 | [SwitchCardPreviewContent](../leboncoin-spark-android/spark-switchcardpreviewcontent.md) |
 | 0.15 | 8 | [EmphasizeDim1](../leboncoin-spark-android/spark-core-emphasizedim1.md), [EmphasizeDim2](../leboncoin-spark-android/spark-core-emphasizedim2.md), [EmphasizeDim3](../leboncoin-spark-android/spark-core-emphasizedim3.md), [EmphasizeDim4](../leboncoin-spark-android/spark-core-emphasizedim4.md), [EmphasizeDim5](../leboncoin-spark-android/spark-core-emphasizedim5.md), [EmphasizeDisable](../leboncoin-spark-android/spark-core-emphasizedisable.md) and 2 more |
 | 0.15 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
 | 0.15 | 1 | [BadgeIntentPreview](../leboncoin-spark-android/spark-badgeintentpreview.md) |
 | 0.15 | 1 | [SparkTenantTheme](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
 | 0.15 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
-| 0.15 | 1 | [Portal](../huntabyte-bits-ui/bits-ui-portal.md) |
 | 0.15 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
+| 0.15 | 1 | [Portal](../huntabyte-bits-ui/bits-ui-portal.md) |
 | 0.16 | 2 | [ButtonSample](../leboncoin-spark-android/spark-catalog-buttonsample.md), [IconButtonSample](../leboncoin-spark-android/spark-catalog-iconbuttonsample.md) |
 
 > [!NOTE]
@@ -177,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/_util/ContextIsolator.tsx`
-- Read on 2026-12-02
-- Fingerprint `89a3036b1a0e`
+- Read on 2026-12-04
+- Fingerprint `65476a99e7d0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

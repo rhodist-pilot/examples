@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.27
+score: 79.99
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 10
+findings: 9
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - input-documentation
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/checkbox/Checkbox.tsx:Checkbox
   - leboncoin/spark-web#packages/components/src/form-field/FormFieldMessage.tsx:FormFieldMessage
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 70c61e9835af
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f09e195b1684
 ---
 
 # SegmentedGauge.Label
 
-[← all components](../../README.md) · 79.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +56,7 @@ fingerprint: 70c61e9835af
 radar-beta
   title SegmentedGauge.Label
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["SegmentedGauge.Label"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.792, 1.000, 0.500, 0.750, 1.000, 1.000}
+  curve c["SegmentedGauge.Label"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.882, 1.000, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -92,15 +91,16 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: ref, id. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, disabled, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -126,10 +126,10 @@ quadrantChart
     Chip.Content +1 tied: [0.82, 0.21]
     RadioGroup.Radio: [0.70, 0.32]
     Checkbox: [0.56, 0.10]
-    FormFieldMessage: [0.51, 0.21]
-    SegmentedControl.Indicator: [0.33, 0.42]
+    FormFieldMessage: [0.50, 0.22]
+    SegmentedControl.Indicator: [0.33, 0.41]
     Dropdown.ItemText: [0.30, 0.26]
-    Combobox.ItemText: [0.28, 0.38]
+    Combobox.ItemText: [0.28, 0.37]
     Divider.Content: [0.08, 0.55]
 ```
 
@@ -161,28 +161,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.24 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
 | 0.24 | 1 | [P](../tusen-ai-naive-ui/naive-ui-p.md) |
+| 0.24 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.25 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
 | 0.25 | 2 | [InputGroup.LeadingAddon](spark-ui-components-inputgroup-leadingaddon.md), [InputGroup.TrailingAddon](spark-ui-components-inputgroup-trailingaddon.md) |
 | 0.25 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.25 | 1 | [Menu.SubmenuTrigger](spark-ui-components-menu-submenutrigger.md) |
-| 0.25 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.25 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
 | 0.25 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
+| 0.25 | 1 | [SegmentedGauge.Segment](spark-ui-components-segmentedgauge-segment.md) |
 | 0.25 | 1 | [Dropdown.Divider](spark-ui-components-dropdown-divider.md) |
 | 0.25 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
-| 0.25 | 1 | [SegmentedGauge.Segment](spark-ui-components-segmentedgauge-segment.md) |
 | 0.25 | 1 | [InputAddon](spark-ui-components-inputaddon.md) |
-| 0.26 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
-| 0.26 | 2 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote · docs](../huntabyte-bits-ui/docs-blockquote.md) |
+| 0.25 | 3 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote · docs](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `packages/components/src/segmented-gauge/SegmentedGaugeLabel.tsx`
-- Read on 2026-12-02
-- Fingerprint `70c61e9835af`
+- Read on 2026-12-04
+- Fingerprint `f09e195b1684`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

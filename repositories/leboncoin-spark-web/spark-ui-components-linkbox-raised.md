@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.83
+score: 76.59
 dimensions:
   accessibility: null
   api-design: 0.6667
   code-quality: 1
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.75
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - edge-case-coverage
@@ -29,26 +29,25 @@ failing:
   - few-runtime-dependencies
   - input-defaults
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - usage-examples
   - visual-regression-baseline
 similar:
   - ant-design/ant-design#components/popover/PurePanel.tsx:PurePanel
-  - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/portal-force-root.tsx:ForcePortalRoot
   - huntabyte/bits-ui#docs/src/lib/components/ui/table/table-caption.svelte:TableCaption
   - ant-design/ant-design#components/spin/Indicator/index.tsx:Indicator
+  - tailwindlabs/headlessui#packages/@headlessui-react/src/internal/portal-force-root.tsx:ForcePortalRoot
   - mui/base-ui#combobox/list/ComboboxList.mjs:ComboboxList
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 701838b6f3ae
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9fcfad102890
 ---
 
 # LinkBox.Raised
 
-[← all components](../../README.md) · 75.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 701838b6f3ae
 radar-beta
   title LinkBox.Raised
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["LinkBox.Raised"]{1.000, 0.667, 0.750, 0.700, 0.167, 1.000, 0.792, 0.000, 1.000, 1.000, 1.000}
+  curve c["LinkBox.Raised"]{1.000, 0.667, 0.750, 0.700, 0.167, 1.000, 0.882, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -93,16 +92,17 @@ radar-beta
 | Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Usage examples | Documentation | 67% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 2 of 3 found. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -116,7 +116,7 @@ Slot
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Slot](spark-ui-components-slot.md) | `../slot` | 75.3 |
+| [Slot](spark-ui-components-slot.md) | `../slot` | 76.1 |
 
 ## What is built on it
 
@@ -135,14 +135,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     LinkBox.Raised: [0.93, 0.50] radius: 8, color: #1a7f37
-    PurePanel · antd: [0.82, 0.55]
-    ForcePortalRoot: [0.22, 0.35]
+    PurePanel · antd: [0.82, 0.53]
     TableCaption: [0.22, 0.10]
-    Indicator: [0.21, 0.19]
-    ComboboxList: [0.13, 0.26]
-    AlertDialog.Portal +4 tied: [0.10, 0.33]
-    Button.Group: [0.09, 0.48]
-    Menu.SubMenu: [0.08, 0.47]
+    Indicator: [0.22, 0.19]
+    ForcePortalRoot: [0.22, 0.34]
+    ComboboxList: [0.13, 0.25]
+    AlertDialog.Portal +4 tied: [0.11, 0.34]
+    Button.Group: [0.11, 0.47]
+    Progress.Track: [0.08, 0.33]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,27 +154,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.09 | 1 | [PurePanel · antd](../ant-design-ant-design/antd-components-popover-purepanel-purepanel.md) |
-| 0.15 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.15 | 1 | [TableCaption](../huntabyte-bits-ui/docs-tablecaption.md) |
 | 0.15 | 1 | [Indicator](../ant-design-ant-design/antd-indicator.md) |
+| 0.15 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.16 | 1 | [ComboboxList](../mui-base-ui/base-ui-react-comboboxlist.md) |
 | 0.16 | 5 | [AlertDialog.Portal](spark-ui-components-alertdialog-portal.md), [Dialog.Portal](spark-ui-components-dialog-portal.md), [Drawer.Portal](spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](spark-ui-components-inputgroup-trailingicon.md) |
 | 0.16 | 1 | [Button.Group](../ant-design-ant-design/antd-button-group.md) |
-| 0.16 | 1 | [Menu.SubMenu](../ant-design-ant-design/antd-menu-submenu.md) |
 | 0.16 | 1 | [Progress.Track](spark-ui-components-progress-track.md) |
+| 0.16 | 1 | [Menu.SubMenu](../ant-design-ant-design/antd-menu-submenu.md) |
 | 0.16 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.17 | 1 | [Menu.Submenu](spark-ui-components-menu-submenu.md) |
-| 0.17 | 1 | [Menu.Item](../ant-design-ant-design/antd-menu-item.md) |
 | 0.17 | 1 | [MotionContent](../ant-design-ant-design/antd-motioncontent.md) |
+| 0.17 | 1 | [Menu.Item](../ant-design-ant-design/antd-menu-item.md) |
 | 0.17 | 1 | [NavigationMenuViewport](../mui-base-ui/base-ui-react-navigationmenuviewport.md) |
 | 0.17 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.17 | 2 | [DialogProvider](spark-ui-components-dialogprovider.md), [DrawerProvider](spark-ui-components-drawerprovider.md) |
 | 0.17 | 1 | [SparkButtonImage](../leboncoin-spark-ios/sparkcomponentbutton-sparkbuttonimage.md) |
 | 0.17 | 2 | [CircularMeter.Value](spark-ui-components-circularmeter-value.md), [Progress.Value](spark-ui-components-progress-value.md) |
-| 0.17 | 1 | [InputIcon](spark-ui-components-inputicon.md) |
 | 0.17 | 1 | [Menu.Separator](spark-ui-components-menu-separator.md) |
+| 0.17 | 1 | [InputIcon](spark-ui-components-inputicon.md) |
 | 0.17 | 1 | [Table.Cell](spark-ui-components-table-cell.md) |
-| 0.18 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
+| 0.17 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
 | 0.18 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.18 | 1 | [PurePanel · antd](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
 | 0.18 | 1 | [CheckboxLabel](spark-ui-components-checkboxlabel.md) |
@@ -188,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/link-box/LinkBoxRaised.tsx`
-- Read on 2026-12-02
-- Fingerprint `701838b6f3ae`
+- Read on 2026-12-04
+- Fingerprint `9fcfad102890`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

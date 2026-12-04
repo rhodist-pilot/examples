@@ -44,9 +44,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/include/include.ts:WaInclude
   - shoelace-style/webawesome#packages/webawesome/src/components/mutation-observer/mutation-observer.ts:WaMutationObserver
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 70893de5750b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5a51a9cdb9f2
 ---
 
 # WaButton
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 80% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -113,12 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 171278 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 33897 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 5 elements, nested 1 deep: 0 interactive, 2 shown only under a condition, and 3 places where it accepts other content. Read from the source code; the component was never run.
@@ -151,9 +145,9 @@ quadrantChart
     WaCard: [0.82, 0.35]
     WaTag: [0.72, 0.52]
     WaCallout: [0.37, 0.52]
-    WaInclude: [0.15, 0.14]
-    WaMutationObserver: [0.13, 0.57]
-    WaPopup: [0.12, 0.10]
+    WaInclude: [0.14, 0.14]
+    WaMutationObserver: [0.12, 0.57]
+    WaPopup: [0.11, 0.10]
     WaCounter: [0.11, 0.37]
     NzFloatButtonGroup: [0.08, 0.63]
 ```
@@ -188,11 +182,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.49 | 1 | [ConfiguredRebrandedIconButton](../leboncoin-spark-android/spark-catalog-configuredrebrandediconbutton.md) |
 | 0.49 | 1 | [WaAccordion](awesome-me-webawesome-waaccordion.md) |
 | 0.49 | 1 | [MessageProvider](../tusen-ai-naive-ui/naive-ui-messageprovider.md) |
-| 0.49 | 1 | [WaIntersectionObserver](awesome-me-webawesome-waintersectionobserver.md) |
 | 0.49 | 1 | [Carousel](../ant-design-ant-design/antd-carousel.md) |
+| 0.49 | 1 | [WaIntersectionObserver](awesome-me-webawesome-waintersectionobserver.md) |
 | 0.50 | 1 | [WaRandomContent](awesome-me-webawesome-warandomcontent.md) |
-| 0.50 | 1 | [GridItem](../tusen-ai-naive-ui/naive-ui-griditem.md) |
 | 0.50 | 1 | [WaCopyButton](awesome-me-webawesome-wacopybutton.md) |
+| 0.50 | 1 | [GridItem](../tusen-ai-naive-ui/naive-ui-griditem.md) |
 | 0.50 | 1 | [FormItem](../tusen-ai-naive-ui/naive-ui-formitem.md) |
 | 0.50 | 1 | [NzRibbon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzribbon.md) |
 | 0.50 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
@@ -201,16 +195,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.50 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.50 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.50 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
-| 0.50 | 1 | [TransferListItem](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.50 | 1 | [ConfiguredHighlightedCard](../leboncoin-spark-android/spark-catalog-configuredhighlightedcard.md) |
-| 0.50 | 1 | [WaButtonGroup](awesome-me-webawesome-wabuttongroup.md) |
+| 0.50 | 1 | [TransferListItem](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.50 | 1 | [NzSider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsider.md) |
+| 0.50 | 1 | [WaButtonGroup](awesome-me-webawesome-wabuttongroup.md) |
 | 0.50 | 1 | [SelectItem](../huntabyte-bits-ui/bits-ui-selectitem.md) |
 
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/button/button.ts`
-- Read on 2026-12-02
-- Fingerprint `70893de5750b`
+- Read on 2026-12-04
+- Fingerprint `5a51a9cdb9f2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

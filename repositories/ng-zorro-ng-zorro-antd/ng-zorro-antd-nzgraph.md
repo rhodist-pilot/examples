@@ -43,13 +43,13 @@ failing:
 similar:
   - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handle.component.ts:NzResizeHandle
   - NG-ZORRO/ng-zorro-antd#components/splitter/splitter.component.ts:NzSplitter
-  - NG-ZORRO/ng-zorro-antd#components/steps/steps.component.ts:NzSteps
-  - NG-ZORRO/ng-zorro-antd#components/auto-complete/autocomplete.component.ts:NzAutocomplete
   - angular/components#fesm2022/stepper.mjs:CdkStep
+  - NG-ZORRO/ng-zorro-antd#components/auto-complete/autocomplete.component.ts:NzAutocomplete
+  - NG-ZORRO/ng-zorro-antd#components/steps/steps.component.ts:NzSteps
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7750abdd8e1f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7f910bec7869
 ---
 
 # NzGraph
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -119,12 +119,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 271978 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 53246 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 34% | The component delivers 193.9 KB of code from outside its repository, most of it from dagre-compound, d3-selection, d3-transition. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -177,11 +171,11 @@ quadrantChart
     NzGraph: [0.93, 0.50] radius: 8, color: #1a7f37
     NzResizeHandle: [0.82, 0.69]
     NzSplitter: [0.39, 0.69]
-    NzSteps: [0.23, 0.86]
-    NzAutocomplete: [0.23, 0.72]
     CdkStep: [0.22, 0.23]
-    NzPagination: [0.13, 0.50]
-    NzAvatar: [0.12, 0.74]
+    NzAutocomplete: [0.22, 0.72]
+    NzSteps: [0.22, 0.86]
+    NzPagination: [0.12, 0.50]
+    NzAvatar: [0.10, 0.74]
     NzBreadCrumb: [0.08, 0.90]
 ```
 
@@ -195,49 +189,49 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.32 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.36 | 1 | [NzSplitter](ng-zorro-antd-nzsplitter.md) |
-| 0.38 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
-| 0.38 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
 | 0.38 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
+| 0.38 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
+| 0.38 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.39 | 1 | [NzPagination](ng-zorro-antd-nzpagination.md) |
 | 0.39 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.39 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
 | 0.39 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.40 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.40 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
+| 0.40 | 1 | [Picker](ng-zorro-antd-picker.md) |
 | 0.40 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
-| 0.41 | 1 | [Picker](ng-zorro-antd-picker.md) |
 | 0.41 | 1 | [NzUpload](ng-zorro-antd-nzupload.md) |
 | 0.41 | 1 | [NzAnchor](ng-zorro-antd-nzanchor.md) |
 | 0.41 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
 | 0.41 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
 | 0.41 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
-| 0.41 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
-| 0.41 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.41 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
+| 0.41 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
+| 0.41 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
 | 0.42 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
-| 0.42 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
 | 0.42 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
 | 0.42 | 1 | [NzTreeNodeOption](ng-zorro-antd-nztreenodeoption.md) |
+| 0.42 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
 | 0.42 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
-| 0.43 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
-| 0.43 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
+| 0.42 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
+| 0.42 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
 | 0.43 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
 | 0.43 | 1 | [NzFilterTrigger](ng-zorro-antd-nzfiltertrigger.md) |
-| 0.43 | 1 | [NzCalendar](ng-zorro-antd-nzcalendar.md) |
 | 0.43 | 1 | [StatisticTimer](../ant-design-ant-design/antd-statistictimer.md) |
+| 0.43 | 1 | [NzCalendar](ng-zorro-antd-nzcalendar.md) |
 | 0.43 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.43 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.43 | 1 | [NgAntdColorPreset](ng-zorro-antd-ngantdcolorpreset.md) |
 | 0.43 | 1 | [NzTag](ng-zorro-antd-nztag.md) |
-| 0.43 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.43 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
+| 0.43 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.43 | 1 | [NzThead](ng-zorro-antd-nzthead.md) |
 | 0.43 | 1 | [Popover](../tailwindlabs-headlessui/headlessui-react-popover.md) |
 
 ## Where these numbers came from
 
 - Source: `components/graph/graph.component.ts`
-- Read on 2026-12-02
-- Fingerprint `7750abdd8e1f`
+- Read on 2026-12-04
+- Fingerprint `7f910bec7869`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

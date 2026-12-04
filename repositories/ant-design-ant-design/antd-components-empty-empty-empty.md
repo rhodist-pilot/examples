@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/vercel/icons/projects.svelte:Projects
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/vercel/icons/teams.svelte:Teams
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5c42a8049c72
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d976c6ea53c7
 ---
 
 # Empty
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -179,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.10 | 1 | [Vercel](../huntabyte-bits-ui/docs-vercel.md) |
 | 0.11 | 1 | [StopLoadingIcon](../ant-design-x/ant-design-x-stoploadingicon.md) |
 | 0.12 | 1 | [Logo](../huntabyte-bits-ui/docs-docs-src-lib-components-icons-logo-logo.md) |
-| 0.14 | 1 | [SvgConsistent](../huntabyte-bits-ui/docs-svgconsistent.md) |
+| 0.14 | 1 | [Linear](../huntabyte-bits-ui/docs-linear.md) |
 
 > [!NOTE]
 >
@@ -188,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/empty/empty.tsx`
-- Read on 2026-12-02
-- Fingerprint `5c42a8049c72`
+- Read on 2026-12-04
+- Fingerprint `d976c6ea53c7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

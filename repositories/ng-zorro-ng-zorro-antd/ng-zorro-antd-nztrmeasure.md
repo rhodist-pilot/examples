@@ -47,9 +47,9 @@ similar:
   - tusen-ai/naive-ui#src/table/src/Tr.tsx:Tr
   - huntabyte/bits-ui#docs/src/lib/components/ui/table/table-row.svelte:TableRow
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d9d929ceaecf
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bc192c3dd599
 ---
 
 # NzTrMeasure
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -110,12 +110,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -138,7 +132,7 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTrMeasure: [0.93, 0.50] radius: 8, color: #1a7f37
     CdkFooterRow +2 tied: [0.82, 0.41]
-    Tr · naive-ui: [0.42, 0.62]
+    Tr · naive-ui: [0.42, 0.72]
     TableRow +1 tied: [0.21, 0.10]
     DatePickerSpreadPropsTest +1 tied: [0.19, 0.56]
     DateRangeFieldSpreadPropsTest +2 tied: [0.19, 0.53]
@@ -163,8 +157,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [RatingGroupDemoCustom](../huntabyte-bits-ui/docs-ratinggroupdemocustom.md) |
 | 0.35 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
 | 0.35 | 1 | [NzListItemAction](ng-zorro-antd-nzlistitemaction.md) |
-| 0.35 | 1 | [ComponentAnatomy](../shoelace-style-webawesome/awesome-me-webawesome-componentanatomy.md) |
 | 0.35 | 2 | [AccordionMultiTest](../sveltejs-kit/tests-accordionmultitest.md), [AccordionSingleTest](../sveltejs-kit/tests-accordionsingletest.md) |
+| 0.35 | 1 | [ComponentAnatomy](../shoelace-style-webawesome/awesome-me-webawesome-componentanatomy.md) |
 | 0.35 | 1 | [TableHeaderRowRenderer](../leboncoin-spark-web/spark-ui-components-tableheaderrowrenderer.md) |
 | 0.36 | 1 | [SelectViewportTest](../sveltejs-kit/tests-selectviewporttest.md) |
 | 0.36 | 3 | [DateField](../huntabyte-bits-ui/docs-datefield.md), [TooltipDemoSingleton](../huntabyte-bits-ui/docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](../huntabyte-bits-ui/docs-tooltipdemosingletonforcemount.md) |
@@ -186,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/table/src/table/tr-measure.component.ts`
-- Read on 2026-12-02
-- Fingerprint `d9d929ceaecf`
+- Read on 2026-12-04
+- Fingerprint `bc192c3dd599`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

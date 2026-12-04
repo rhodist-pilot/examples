@@ -42,9 +42,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/format-date/format-date.ts:WaFormatDate
   - NG-ZORRO/ng-zorro-antd#components/collapse/collapse.component.ts:NzCollapse
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1df8cf4c1a4a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3d4cb752492b
 ---
 
 # NzDivider
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 71% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -99,12 +99,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,12 +126,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzDivider: [0.93, 0.50] radius: 8, color: #1a7f37
     WaRelativeTime: [0.82, 0.54]
-    NzSpaceCompact: [0.45, 0.69]
-    NzGraphEdge: [0.31, 0.38]
-    WaFormatDate: [0.28, 0.52]
-    NzCollapse: [0.18, 0.71]
+    NzSpaceCompact: [0.44, 0.69]
+    NzGraphEdge: [0.30, 0.38]
+    WaFormatDate: [0.27, 0.52]
+    NzCollapse: [0.17, 0.71]
     NzStatistic: [0.16, 0.41]
-    NzRibbon: [0.15, 0.67]
+    NzRibbon: [0.14, 0.67]
     Layout: [0.08, 0.90]
 ```
 
@@ -156,7 +150,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.27 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
 | 0.27 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
-| 0.28 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
+| 0.27 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
 | 0.29 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
 | 0.29 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.29 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
@@ -193,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/divider/divider.component.ts`
-- Read on 2026-12-02
-- Fingerprint `1df8cf4c1a4a`
+- Read on 2026-12-04
+- Fingerprint `3d4cb752492b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

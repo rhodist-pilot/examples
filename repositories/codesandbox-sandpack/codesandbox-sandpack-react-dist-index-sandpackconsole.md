@@ -50,9 +50,9 @@ similar:
   - codesandbox/sandpack#dist/index.mjs:SandpackCodeEditor
   - codesandbox/sandpack#dist/unstyled/index.mjs:SandpackCodeEditor
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fef6d70ce6ac
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 772e2cb87026
 ---
 
 # SandpackConsole
@@ -82,7 +82,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 2 of 6 | 43%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 33%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 50% |
 | Composition & Integration | 0.05 | 50% | 0 of 3 | 0%, below threshold |
@@ -166,9 +166,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -261,8 +259,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
 | 0.28 | 2 | [SandpackLayout · @codesandbox/sandpack-react](codesandbox-sandpack-react-dist-index-sandpacklayout.md), [SandpackLayout · @codesandbox/sandpack-react](codesandbox-sandpack-react-dist-unstyled-index-sandpacklayout.md) |
 | 0.28 | 1 | [AjaxUploader](../react-component-upload/rc-component-upload-ajaxuploader.md) |
-| 0.29 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
 | 0.29 | 1 | [TooltipPortal](../radix-ui-primitives/radix-ui-react-tooltip-tooltipportal.md) |
+| 0.29 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
 | 0.29 | 1 | [TooltipScrollContainerTest](../sveltejs-kit/tests-tooltipscrollcontainertest.md) |
 | 0.29 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
 | 0.29 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-hover-card-page-page.md) |
@@ -270,12 +268,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-form-page-page.md) |
 | 0.29 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-tooltip-page-page.md) |
 | 0.29 | 2 | [DialogForm](../leboncoin-spark-web/spark-dialogform.md), [DrawerForm](../leboncoin-spark-web/spark-drawerform.md) |
+| 0.29 | 1 | [NzUploadBtn](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzuploadbtn.md) |
 | 0.29 | 1 | [A11yButton](../leboncoin-spark-web/spark-a11ybutton.md) |
 | 0.29 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
-| 0.29 | 1 | [NzUploadBtn](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzuploadbtn.md) |
 | 0.29 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-toast-page-page.md) |
-| 0.29 | 1 | [PanelPicker](../ant-design-ant-design/antd-panelpicker.md) |
 | 0.29 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-dialog-page-page.md) |
+| 0.29 | 1 | [PanelPicker](../ant-design-ant-design/antd-panelpicker.md) |
 | 0.29 | 1 | [CatchAllPage](../tailwindlabs-headlessui/playground-react-catchallpage.md) |
 | 0.29 | 2 | [App · next](../vercel-next-js/next-app.md), [App · next](../vercel-next-js/next-app.md) |
 | 0.30 | 1 | [TooltipProvider](../radix-ui-primitives/radix-ui-react-tooltip-tooltipprovider.md) |
@@ -288,7 +286,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `dist/index.mjs`
-- Read on 2026-12-02
-- Fingerprint `fef6d70ce6ac`
+- Read on 2026-12-04
+- Fingerprint `772e2cb87026`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -39,9 +39,9 @@ similar:
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialogAction
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialogCancel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9c557a862d31
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 97576bb5739a
 ---
 
 # PortalGroup
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 99% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -109,7 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -136,8 +135,8 @@ quadrantChart
     y-axis Low quality --> High quality
     PortalGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     Fieldset: [0.82, 0.76]
-    CollapsibleContent: [0.44, 0.10]
-    MenuItem: [0.44, 0.59]
+    CollapsibleContent: [0.49, 0.10]
+    MenuItem: [0.39, 0.59]
     AlertDialogAction +36 tied: [0.08, 0.23]
 ```
 
@@ -159,7 +158,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/portal/portal.tsx`
-- Read on 2026-12-02
-- Fingerprint `9c557a862d31`
+- Read on 2026-12-04
+- Fingerprint `97576bb5739a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

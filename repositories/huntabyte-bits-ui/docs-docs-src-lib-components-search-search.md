@@ -47,9 +47,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/props/props-table.svelte:PropsTable
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/data-attrs/data-attrs-table.svelte:DataAttrsTable
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 33e0c2a69ac3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4c34aeb9fd33
 ---
 
 # Search
@@ -156,13 +156,13 @@ Dialog.Root
 | Command.Input | `bits-ui` | _not audited_ |
 | Command.List | `bits-ui` | _not audited_ |
 | Command.Root | `bits-ui` | _not audited_ |
-| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 81.6 |
-| [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md) | `bits-ui` | 72.5 |
-| [Dialog.Overlay](../leboncoin-spark-web/spark-ui-components-dialog-overlay.md) | `bits-ui` | 73.9 |
-| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 66.8 |
+| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 82.3 |
+| [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md) | `bits-ui` | 73.3 |
+| [Dialog.Overlay](../leboncoin-spark-web/spark-ui-components-dialog-overlay.md) | `bits-ui` | 74.6 |
+| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 67.6 |
 | Dialog.Root | `bits-ui` | _not audited_ |
-| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `bits-ui` | 73.9 |
-| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `bits-ui` | 80.3 |
+| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `bits-ui` | 74.6 |
+| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `bits-ui` | 81.1 |
 | [MagnifyingGlass](../haruaki07-phosphor-svelte/m/phosphor-svelte-magnifyingglass.md) | `phosphor-svelte/lib/MagnifyingGlass` | 57.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -178,10 +178,10 @@ quadrantChart
     DropdownMenuDemoNested: [0.82, 0.10]
     TooltipDemoSkipDelay: [0.57, 0.10]
     ContextMenuDemoNested: [0.50, 0.10]
-    PropsTable: [0.28, 0.54]
+    PropsTable: [0.29, 0.54]
     DataAttrsTable: [0.18, 0.47]
-    CssVarsTable: [0.11, 0.47]
     CommandGridDemo: [0.11, 0.29]
+    CssVarsTable: [0.11, 0.47]
     AccordionDemo: [0.08, 0.10]
 ```
 
@@ -198,13 +198,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [ContextMenuDemoNested](docs-contextmenudemonested.md) |
 | 0.28 | 1 | [PropsTable](docs-propstable.md) |
 | 0.28 | 1 | [DataAttrsTable](docs-dataattrstable.md) |
-| 0.29 | 1 | [CssVarsTable](docs-cssvarstable.md) |
 | 0.29 | 1 | [CommandGridDemo](docs-commandgriddemo.md) |
+| 0.29 | 1 | [CssVarsTable](docs-cssvarstable.md) |
 | 0.29 | 1 | [AccordionDemo](docs-accordiondemo.md) |
 | 0.29 | 1 | [LinearCommand](docs-linearcommand.md) |
 | 0.29 | 1 | [AccordionDemoTransitions](docs-accordiondemotransitions.md) |
 | 0.29 | 2 | [ComboboxDemo](docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](docs-comboboxdemoautoscrolldelay.md) |
-| 0.30 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
+| 0.29 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
 | 0.30 | 1 | [DialogDemoNested](docs-dialogdemonested.md) |
 | 0.30 | 1 | [TooltipDemoDelayDuration](docs-tooltipdemodelayduration.md) |
 | 0.30 | 1 | [HomeSelect](docs-homeselect.md) |
@@ -222,7 +222,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [VercelCommand](docs-vercelcommand.md) |
 | 0.31 | 1 | [SelectScrollButtonsTest](../sveltejs-kit/tests-selectscrollbuttonstest.md) |
 | 0.31 | 1 | [DateFieldDemoCustom](docs-datefielddemocustom.md) |
-| 0.32 | 1 | [PropsTypeContentMobile](docs-propstypecontentmobile.md) |
+| 0.31 | 1 | [PropsTypeContentMobile](docs-propstypecontentmobile.md) |
 | 0.32 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-radio-group-page-page.md) |
 | 0.32 | 1 | [ToolbarDemo](docs-toolbardemo.md) |
 | 0.32 | 1 | [ContextMenuDemo](docs-contextmenudemo.md) |
@@ -230,8 +230,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [CalendarDemoPresets](docs-calendardemopresets.md) |
 | 0.32 | 1 | [A11yReport](../leboncoin-spark-web/spark-a11yreport.md) |
 | 0.32 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-menubar-page-page.md) |
+| 0.32 | 1 | [SubCommand](docs-subcommand.md) |
 | 0.32 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-alert-dialog-page-page.md) |
-| 0.32 | 1 | [MeterDemoCustom](docs-meterdemocustom.md) |
 
 > [!NOTE]
 >
@@ -240,7 +240,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/search.svelte`
-- Read on 2026-12-02
-- Fingerprint `33e0c2a69ac3`
+- Read on 2026-12-04
+- Fingerprint `4c34aeb9fd33`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

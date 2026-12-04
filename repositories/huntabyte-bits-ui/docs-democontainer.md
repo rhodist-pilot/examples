@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/skeleton/Node.tsx:Skeleton.Node
   - leboncoin/spark-web#packages/components/src/carousel/CarouselPagePicker.tsx:Carousel.PagePicker
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a0d9a50d31dc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d2b7b7c634cd
 ---
 
 # DemoContainer
@@ -147,14 +147,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DemoContainer: [0.93, 0.50] radius: 8, color: #1a7f37
-    ScrollingList.Controls: [0.82, 0.86]
-    Carousel.Slides: [0.39, 0.78]
+    ScrollingList.Controls: [0.82, 0.88]
+    Carousel.Slides: [0.39, 0.79]
     DemoCodeContainer: [0.20, 0.43]
-    Skeleton.Node: [0.20, 0.74]
-    Carousel.PagePicker: [0.14, 0.59]
+    Skeleton.Node: [0.19, 0.74]
+    Carousel.PagePicker: [0.14, 0.61]
     WaCallout: [0.13, 0.64]
-    Stack: [0.09, 0.90]
-    Icon: [0.08, 0.73]
+    Stack: [0.10, 0.90]
+    Icon: [0.08, 0.74]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -181,24 +181,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [WaSkeleton](../shoelace-style-webawesome/awesome-me-webawesome-waskeleton.md) |
 | 0.27 | 1 | [PurePanel](../ant-design-ant-design/antd-components-notification-purepanel-purepanel.md) |
 | 0.27 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
-| 0.28 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
+| 0.27 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.28 | 2 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md), [Carousel.Viewport](../leboncoin-spark-web/spark-ui-components-carousel-viewport.md) |
-| 0.28 | 1 | [Overlay](../ant-design-ant-design/antd-components-popover-purepanel-overlay.md) |
 | 0.28 | 1 | [WaButtonGroup](../shoelace-style-webawesome/awesome-me-webawesome-wabuttongroup.md) |
-| 0.28 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.28 | 1 | [Avatar.Group](../ant-design-ant-design/antd-avatar-group.md) |
+| 0.28 | 1 | [Overlay](../ant-design-ant-design/antd-components-popover-purepanel-overlay.md) |
+| 0.28 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
+| 0.28 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
 | 0.28 | 1 | [Carousel.Slide](../leboncoin-spark-web/spark-ui-components-carousel-slide.md) |
 | 0.28 | 1 | [Tag](../acme-design-system/acmetag-tag.md) |
-| 0.28 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
 | 0.28 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
 | 0.28 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
-| 0.28 | 1 | [ComponentPreview](docs-componentpreview.md) |
-| 0.28 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.28 | 1 | [Skeleton.Avatar](../ant-design-ant-design/antd-skeleton-avatar.md) |
+| 0.28 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
+| 0.28 | 1 | [ComponentPreview](docs-componentpreview.md) |
 | 0.28 | 1 | [NavigationBarItemLayout](../leboncoin-spark-android/spark-catalog-navigationbaritemlayout.md) |
 | 0.28 | 1 | [Logo](docs-docs-src-lib-components-examples-command-logo-logo.md) |
-| 0.29 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.29 | 1 | [LabelledDivider](../leboncoin-spark-android/spark-labelleddivider.md) |
+| 0.29 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.29 | 1 | [AlertDescription](docs-alertdescription.md) |
 | 0.29 | 1 | [OpenInStackblitz](docs-openinstackblitz.md) |
 | 0.29 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
@@ -211,7 +211,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demo-container.svelte`
-- Read on 2026-12-02
-- Fingerprint `a0d9a50d31dc`
+- Read on 2026-12-04
+- Fingerprint `d2b7b7c634cd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

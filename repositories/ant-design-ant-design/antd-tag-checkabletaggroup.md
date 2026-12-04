@@ -45,9 +45,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/message/message-container.component.ts:NzMessageContainer
   - tusen-ai/naive-ui#src/data-table/src/DataTable.tsx:DataTable
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d4b87437ec9a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 95f13e7bcfef
 ---
 
 # Tag.CheckableTagGroup
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -109,7 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,10 +143,10 @@ quadrantChart
     Home · playground-react: [0.48, 0.10]
     SelectPopup: [0.39, 0.34]
     NzMessageContainer: [0.17, 0.45]
-    DataTable: [0.15, 0.42]
+    DataTable: [0.15, 0.46]
     Home · playground-react: [0.15, 0.11]
     SingleContent: [0.09, 0.26]
-    Combobox.SelectedItems: [0.08, 0.47]
+    Combobox.SelectedItems: [0.08, 0.48]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -189,10 +188,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [AccordionItem](../radix-ui-primitives/radix-ui-react-accordion-accordionitem.md) |
 | 0.37 | 1 | [FocusTrap](../tailwindlabs-headlessui/headlessui-react-focustrap.md) |
 | 0.37 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
-| 0.37 | 1 | [ResponseBodyLine](../react-component-table/rc-component-table-responsebodyline.md) |
-| 0.37 | 1 | [AccordionTrigger](../radix-ui-primitives/radix-ui-react-accordion-accordiontrigger.md) |
 | 0.37 | 1 | [Looper](antd-looper.md) |
 | 0.37 | 1 | [Listy](antd-listy.md) |
+| 0.37 | 1 | [ResponseBodyLine](../react-component-table/rc-component-table-responsebodyline.md) |
+| 0.37 | 1 | [AccordionTrigger](../radix-ui-primitives/radix-ui-react-accordion-accordiontrigger.md) |
 | 0.37 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.37 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 | 0.37 | 1 | [ForwardBubbleList](../ant-design-x/ant-design-x-forwardbubblelist.md) |
@@ -204,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tag/CheckableTagGroup.tsx`
-- Read on 2026-12-02
-- Fingerprint `d4b87437ec9a`
+- Read on 2026-12-04
+- Fingerprint `95f13e7bcfef`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

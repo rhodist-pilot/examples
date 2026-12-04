@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.46
+score: 79.09
 dimensions:
   accessibility: 1
   api-design: 0.875
   code-quality: 0.75
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.7125
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.5385
   token-compliance: 1
   versioning: 1
-findings: 14
+findings: 13
 failing:
   - component-description
   - composed-content
@@ -33,7 +33,6 @@ failing:
   - interaction-tests
   - no-debug-output
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -44,14 +43,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/tabs/Tabs.tsx:Tabs
   - leboncoin/spark-web#packages/components/src/form-field/FormField.tsx:FormField
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0499c7faabbb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: de19d850b896
 ---
 
 # Progress
 
-[← all components](../../README.md) · 78.5 · react · leboncoin/spark-web
+[← all components](../../README.md) · 79.1 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -61,7 +60,7 @@ fingerprint: 0499c7faabbb
 radar-beta
   title Progress
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Progress"]{1.000, 1.000, 0.875, 0.713, 0.538, 0.167, 0.750, 0.792, 1.000, 0.400, 0.750, 1.000, 1.000}
+  curve c["Progress"]{1.000, 1.000, 0.875, 0.713, 0.538, 0.167, 0.750, 0.882, 1.000, 0.400, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -95,7 +94,6 @@ radar-beta
 | Debug leftovers | Code Quality | 0% | The component ships no debugging output. | Remove the 1 debug artifact(s). They pollute the console, risk leaking information, and signal unfinished work. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Input defaults | API Design | 25% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Missing optional inputs | Resilience & Error Handling | 40% | Every optional input can be left out without breaking the component. | Add defensive access for the 3 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
@@ -108,6 +106,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
@@ -119,12 +118,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `packages/components/src/progress/Progress.stories.tsx:32` | `no-unused-expressions` | error | Expected expression to be used |
 | `packages/components/src/progress/Progress.stories.tsx:37` | `no-unused-expressions` | error | Expected expression to be used |
 | `packages/components/src/progress/Progress.stories.tsx:96` | `react/jsx-key` | error | Missing "key" prop for element in iterator. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,7 +144,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [FileUpload.AcceptedFile](spark-ui-components-fileupload-acceptedfile.md) | 80.0 |
+| [FileUpload.AcceptedFile](spark-ui-components-fileupload-acceptedfile.md) | 80.7 |
 
 ## How it compares
 
@@ -164,11 +157,11 @@ quadrantChart
     Meter: [0.82, 0.68]
     CircularMeter: [0.80, 0.76]
     InputGroup: [0.54, 0.10]
-    Tabs: [0.33, 0.72]
-    FormField: [0.25, 0.76]
-    Divider: [0.19, 0.86]
-    Chip: [0.10, 0.32]
-    Card: [0.08, 0.77]
+    Tabs: [0.33, 0.73]
+    FormField: [0.25, 0.77]
+    Divider: [0.20, 0.87]
+    Chip: [0.10, 0.33]
+    Card: [0.08, 0.78]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -195,13 +188,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 2 | [Menu.CheckboxItem](spark-ui-components-menu-checkboxitem.md), [Menu.RadioItem](spark-ui-components-menu-radioitem.md) |
 | 0.32 | 1 | [Popover.Content](spark-ui-components-popover-content.md) |
 | 0.32 | 2 | [Popover.Anchor](spark-ui-components-popover-anchor.md), [Popover.Trigger](spark-ui-components-popover-trigger.md) |
-| 0.33 | 13 | [Accordion.Item](spark-ui-components-accordion-item.md), [Accordion.ItemContent](spark-ui-components-accordion-itemcontent.md), [AlertDialog.Action](spark-ui-components-alertdialog-action.md), [AlertDialog.Cancel](spark-ui-components-alertdialog-cancel.md), [AlertDialog.Trigger](spark-ui-components-alertdialog-trigger.md), [Dialog.Close](spark-ui-components-dialog-close.md) and 7 more |
 | 0.33 | 1 | [Popover](spark-ui-components-packages-components-src-popover-popover-popover.md) |
+| 0.33 | 13 | [Accordion.Item](spark-ui-components-accordion-item.md), [Accordion.ItemContent](spark-ui-components-accordion-itemcontent.md), [AlertDialog.Action](spark-ui-components-alertdialog-action.md), [AlertDialog.Cancel](spark-ui-components-alertdialog-cancel.md), [AlertDialog.Trigger](spark-ui-components-alertdialog-trigger.md), [Dialog.Close](spark-ui-components-dialog-close.md) and 7 more |
 | 0.33 | 1 | [ProgressTracker](spark-ui-components-progresstracker.md) |
 | 0.33 | 1 | [Combobox.Popover](spark-ui-components-combobox-popover.md) |
 | 0.33 | 1 | [NzSpaceCompact](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzspacecompact.md) |
-| 0.34 | 1 | [AlertDialog](spark-ui-components-alertdialog.md) |
 | 0.34 | 1 | [Pagination](spark-ui-components-pagination.md) |
+| 0.34 | 1 | [AlertDialog](spark-ui-components-alertdialog.md) |
 | 0.34 | 1 | [LinkBox](spark-ui-components-linkbox.md) |
 | 0.34 | 1 | [Root](spark-ui-components-root.md) |
 | 0.34 | 1 | [RadioIndicator](spark-ui-components-radioindicator.md) |
@@ -213,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/progress/Progress.tsx`
-- Read on 2026-12-02
-- Fingerprint `0499c7faabbb`
+- Read on 2026-12-04
+- Fingerprint `de19d850b896`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

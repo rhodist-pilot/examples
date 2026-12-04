@@ -41,9 +41,9 @@ similar:
   - mui/base-ui#navigation-menu/positioner/NavigationMenuPositioner.mjs:NavigationMenuPositioner
   - mui/base-ui#preview-card/positioner/PreviewCardPositioner.mjs:PreviewCardPositioner
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 41e443d86f56
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 700c202f0768
 ---
 
 # PopoverPositioner
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -126,9 +126,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -160,11 +158,11 @@ quadrantChart
     PopoverPositioner: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxPositioner: [0.82, 0.42]
     SelectPositioner: [0.74, 0.34]
-    MenuPositioner: [0.30, 0.43]
-    NavigationMenuPositioner: [0.20, 0.61]
+    MenuPositioner: [0.29, 0.43]
+    NavigationMenuPositioner: [0.19, 0.61]
     PreviewCardPositioner: [0.19, 0.59]
     Tour: [0.16, 0.90]
-    TooltipPositioner: [0.14, 0.59]
+    TooltipPositioner: [0.13, 0.59]
     ForwardSystemBubble: [0.08, 0.46]
 ```
 
@@ -178,11 +176,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.03 | 1 | [ComboboxPositioner](base-ui-react-comboboxpositioner.md) |
 | 0.04 | 1 | [SelectPositioner](base-ui-react-selectpositioner.md) |
-| 0.09 | 1 | [MenuPositioner](base-ui-react-menupositioner.md) |
+| 0.10 | 1 | [MenuPositioner](base-ui-react-menupositioner.md) |
 | 0.11 | 1 | [NavigationMenuPositioner](base-ui-react-navigationmenupositioner.md) |
 | 0.11 | 1 | [PreviewCardPositioner](base-ui-react-previewcardpositioner.md) |
 | 0.11 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
-| 0.11 | 1 | [TooltipPositioner](base-ui-react-tooltippositioner.md) |
+| 0.12 | 1 | [TooltipPositioner](base-ui-react-tooltippositioner.md) |
 | 0.12 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
 | 0.12 | 1 | [Welcome](../ant-design-x/ant-design-x-welcome.md) |
 | 0.14 | 1 | [ForwardDividerBubble](../ant-design-x/ant-design-x-forwarddividerbubble.md) |
@@ -196,15 +194,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
 | 0.19 | 1 | [FieldItem](base-ui-react-fielditem.md) |
 | 0.19 | 1 | [ScrollAreaRoot](base-ui-react-scrollarearoot.md) |
-| 0.19 | 1 | [Content](../react-component-dialog/rc-component-dialog-content.md) |
 | 0.19 | 1 | [ComboboxGroup](base-ui-react-comboboxgroup.md) |
+| 0.19 | 1 | [Content](../react-component-dialog/rc-component-dialog-content.md) |
 | 0.19 | 1 | [SelectItem](base-ui-react-selectitem.md) |
 | 0.19 | 2 | [FieldsetRoot](base-ui-react-fieldsetroot.md), [ToolbarGroup](base-ui-react-toolbargroup.md) |
 | 0.19 | 1 | [MenuPopupPlain](base-ui-react-menupopupplain.md) |
 | 0.20 | 1 | [NumberFieldScrubArea](base-ui-react-numberfieldscrubarea.md) |
 | 0.20 | 2 | [MeterRoot](base-ui-react-meterroot.md), [ProgressRoot](base-ui-react-progressroot.md) |
 | 0.20 | 1 | [ComboboxPopup](base-ui-react-comboboxpopup.md) |
-| 0.21 | 1 | [ComboboxChips](base-ui-react-comboboxchips.md) |
+| 0.20 | 1 | [ComboboxChips](base-ui-react-comboboxchips.md) |
 | 0.21 | 1 | [PopoverPopup](base-ui-react-popoverpopup.md) |
 | 0.21 | 1 | [Tooltip](../react-component-tooltip/rc-component-tooltip-tooltip.md) |
 | 0.21 | 5 | [AvatarRoot](base-ui-react-avatarroot.md), [ComboboxChip](base-ui-react-comboboxchip.md), [ComboboxRow](base-ui-react-comboboxrow.md), [MenuGroupPlain](base-ui-react-menugroupplain.md), [SelectGroup](base-ui-react-selectgroup.md) |
@@ -217,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `popover/positioner/PopoverPositioner.mjs`
-- Read on 2026-12-02
-- Fingerprint `41e443d86f56`
+- Read on 2026-12-04
+- Fingerprint `700c202f0768`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

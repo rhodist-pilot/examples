@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 78.2
+version: 5.1.0
+score: 76.31
 dimensions:
   accessibility: 0.8125
   api-design: 0.8
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0.8923
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/stepper/internal/IconButton.kt:IconButton
   - leboncoin/spark-android#spark/src/samples/kotlin/com/adevinta/spark/components/fileupload/FileUploadSamples.kt:FileUploadWrapperSamples
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e332ed386a04
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3ed3b71d013e
 ---
 
 # PreviewFileClearButton
 
-[← all components](../../README.md) · 78.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 76.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: e332ed386a04
 radar-beta
   title PreviewFileClearButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
-  curve c["PreviewFileClearButton"]{0.813, 1.000, 0.800, 0.375, 0.892, 0.333, 0.954, 1.000, 0.375, 1.000}
+  curve c["PreviewFileClearButton"]{0.813, 1.000, 0.800, 0.375, 0.892, 0.000, 0.954, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,7 +128,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [PreviewFile](spark-previewfile.md) | 80.6 |
+| [PreviewFile](spark-previewfile.md) | 81.2 |
 
 ## How it compares
 
@@ -139,12 +138,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PreviewFileClearButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    PreviewFileIcon: [0.82, 0.45]
-    IconButton · spark: [0.60, 0.63]
-    FileUploadMultipleSamples: [0.39, 0.51]
-    IconButton · spark: [0.37, 0.37]
-    FileUploadWrapperSamples: [0.34, 0.43]
-    CloseIconButton: [0.15, 0.47]
+    PreviewFileIcon: [0.82, 0.62]
+    IconButton · spark: [0.61, 0.63]
+    FileUploadMultipleSamples: [0.39, 0.58]
+    IconButton · spark: [0.36, 0.62]
+    FileUploadWrapperSamples: [0.35, 0.49]
+    CloseIconButton: [0.15, 0.61]
     MultipleFilesConcatenatedExample +1 tied: [0.12, 0.10]
     RouteToRebrandedIconButton: [0.08, 0.63]
 ```
@@ -158,7 +157,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.32 | 1 | [PreviewFileIcon](spark-previewfileicon.md) |
-| 0.34 | 1 | [IconButton · spark](spark-adevinta-spark-components-image-avataraddonscope-d2f8bf03-iconbutton.md) |
+| 0.33 | 1 | [IconButton · spark](spark-adevinta-spark-components-image-avataraddonscope-d2f8bf03-iconbutton.md) |
 | 0.35 | 1 | [FileUploadMultipleSamples](spark-fileuploadmultiplesamples.md) |
 | 0.35 | 1 | [IconButton · spark](spark-spark-components-stepper-internal-iconbutton-80c85e91-iconbutton.md) |
 | 0.35 | 1 | [FileUploadWrapperSamples](spark-fileuploadwrappersamples.md) |
@@ -170,16 +169,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [CompanyAvatarPlaceholder](spark-companyavatarplaceholder.md) |
 | 0.39 | 1 | [TextFieldWithIconButton](spark-catalog-textfieldwithiconbutton.md) |
 | 0.39 | 1 | [OnlineIndicator](spark-onlineindicator.md) |
-| 0.39 | 1 | [IconButtonBellShakeScenario](spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.39 | 1 | [CustomColorItem](spark-catalog-customcoloritem.md) |
+| 0.39 | 1 | [IconButtonBellShakeScenario](spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.39 | 1 | [SegmentedGaugeSegmentUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentuiview.md) |
-| 0.39 | 2 | [FileUploadCustomButtonSamples](spark-fileuploadcustombuttonsamples.md), [FileUploadSamples](spark-fileuploadsamples.md) |
 | 0.39 | 1 | [ButtonStaticScenario](spark-catalog-buttonstaticscenario.md) |
-| 0.40 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
+| 0.39 | 2 | [FileUploadCustomButtonSamples](spark-fileuploadcustombuttonsamples.md), [FileUploadSamples](spark-fileuploadsamples.md) |
+| 0.39 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
 | 0.40 | 1 | [ShapeSample](spark-catalog-shapesample.md) |
 | 0.40 | 1 | [TextFieldWithIcon](spark-catalog-textfieldwithicon.md) |
-| 0.40 | 1 | [Colors](spark-core-colors.md) |
 | 0.40 | 1 | [ButtonToggle](spark-catalog-buttontoggle.md) |
+| 0.40 | 1 | [Colors](spark-core-colors.md) |
 | 0.40 | 3 | [TextFieldMandatoryWithHelper](spark-catalog-textfieldmandatorywithhelper.md), [TextFieldWithCounter](spark-catalog-textfieldwithcounter.md), [TextFieldWithState](spark-catalog-textfieldwithstate.md) |
 | 0.40 | 1 | [TextFieldWithPrefixSuffixButton](spark-catalog-textfieldwithprefixsuffixbutton.md) |
 | 0.40 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
@@ -189,8 +188,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [FilePreviewStatesExample](spark-catalog-filepreviewstatesexample.md) |
 | 0.41 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
 | 0.41 | 1 | [CheckboxStates](spark-checkboxstates.md) |
-| 0.41 | 1 | [TextFieldWithButton](spark-catalog-textfieldwithbutton.md) |
-| 0.41 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
+| 0.41 | 1 | [RadioButtonContentSideExample](spark-catalog-radiobuttoncontentsideexample.md) |
+| 0.41 | 1 | [PreviewFile](spark-previewfile.md) |
 
 > [!NOTE]
 >
@@ -199,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/fileupload/PreviewFile.kt`
-- Read on 2026-12-02
-- Fingerprint `e332ed386a04`
+- Read on 2026-12-04
+- Fingerprint `3ed3b71d013e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

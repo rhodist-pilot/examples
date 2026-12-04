@@ -45,11 +45,11 @@ similar:
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-tether-test.svelte:TooltipTetherTest
   - sveltejs/kit#tests/src/tests/select/select-test.svelte:SelectTest
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-singleton-edge-test.svelte:TooltipSingletonEdgeTest
-  - sveltejs/kit#tests/src/tests/rating-group/rating-group-test.svelte:RatingGroupTest
+  - sveltejs/kit#tests/src/tests/navigation-menu/navigation-menu-force-mount-test.svelte:NavigationMenuForceMountTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a93c06b4125a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4b9db68d86fd
 ---
 
 # SelectValueLabelPersistTest
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -110,12 +110,6 @@ radar-beta
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 11 elements, nested 6 deep: 3 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -144,11 +138,11 @@ main
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Select.Content | `bits-ui` | _not audited_ |
-| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 79.2 |
+| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `bits-ui` | 80.0 |
 | Select.Portal | `bits-ui` | _not audited_ |
 | Select.Root | `bits-ui` | _not audited_ |
-| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 75.9 |
-| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `bits-ui` | 73.5 |
+| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `bits-ui` | 76.7 |
+| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `bits-ui` | 74.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -164,8 +158,8 @@ quadrantChart
     TooltipTetherTest: [0.26, 0.73]
     SelectTest: [0.18, 0.10]
     TooltipSingletonEdgeTest: [0.17, 0.73]
-    RatingGroupTest: [0.14, 0.69]
     NavigationMenuForceMountTest: [0.14, 0.16]
+    RatingGroupTest: [0.14, 0.69]
     TooltipSingletonControlledTest: [0.14, 0.73]
     FocusScopeScrollTest: [0.08, 0.67]
 ```
@@ -182,8 +176,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [TooltipTetherTest](tests-tooltiptethertest.md) |
 | 0.21 | 1 | [SelectTest](tests-selecttest.md) |
 | 0.21 | 1 | [TooltipSingletonEdgeTest](tests-tooltipsingletonedgetest.md) |
-| 0.21 | 1 | [RatingGroupTest](tests-ratinggrouptest.md) |
 | 0.21 | 1 | [NavigationMenuForceMountTest](tests-navigationmenuforcemounttest.md) |
+| 0.21 | 1 | [RatingGroupTest](tests-ratinggrouptest.md) |
 | 0.21 | 1 | [TooltipSingletonControlledTest](tests-tooltipsingletoncontrolledtest.md) |
 | 0.22 | 1 | [FocusScopeScrollTest](tests-focusscopescrolltest.md) |
 | 0.22 | 1 | [PopoverHoverTest](tests-popoverhovertest.md) |
@@ -207,8 +201,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [RangeCalendarTest](tests-rangecalendartest.md) |
 | 0.26 | 1 | [PopoverTest](tests-popovertest.md) |
 | 0.26 | 1 | [LinkPreviewTest](tests-linkpreviewtest.md) |
-| 0.26 | 1 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) |
 | 0.26 | 2 | [ComboboxTriggerInputTest](tests-comboboxtriggerinputtest.md), [SelectChildTriggerTest](tests-selectchildtriggertest.md) |
+| 0.26 | 1 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) |
 | 0.26 | 1 | [AlertDialogTest](tests-alertdialogtest.md) |
 | 0.26 | 1 | [DialogTest](tests-dialogtest.md) |
 | 0.27 | 1 | [TooltipTest](tests-tooltiptest.md) |
@@ -223,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/select/select-value-label-persist-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `a93c06b4125a`
+- Read on 2026-12-04
+- Fingerprint `4b9db68d86fd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

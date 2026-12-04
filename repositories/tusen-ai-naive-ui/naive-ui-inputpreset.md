@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 63.1
+score: 65.56
 dimensions:
   accessibility: null
   api-design: 0.8095
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 12
+  versioning: 1
+findings: 11
 failing:
   - changelog
   - component-description
@@ -31,7 +31,6 @@ failing:
   - few-runtime-dependencies
   - input-documentation
   - required-input-defaults
-  - semver-compliance
   - test-existence
   - usage-examples
   - usage-guidance
@@ -42,14 +41,14 @@ similar:
   - tusen-ai/naive-ui#src/color-picker/src/ColorInput.tsx:ColorInput
   - tusen-ai/naive-ui#src/legacy-transfer/src/TransferListItem.tsx:TransferListItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ca78bbca5b3f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 14c1bb038a3c
 ---
 
 # InputPreset
 
-[← all components](../../README.md) · 63.1 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 65.6 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -59,7 +58,7 @@ fingerprint: ca78bbca5b3f
 radar-beta
   title InputPreset
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["InputPreset"]{1.000, 0.809, 0.143, 0.000, 0.500, 1.000, 1.000, 0.667, 0.750, 0.333, 1.000}
+  curve c["InputPreset"]{1.000, 0.809, 0.143, 0.000, 0.500, 1.000, 1.000, 0.667, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,11 +73,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -97,7 +96,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: clsPrefix, value, disabled, parentPath, path, onUpdateValue. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'onUpdateValue', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -117,9 +115,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -148,11 +144,11 @@ quadrantChart
     InputPreset: [0.93, 0.50] radius: 8, color: #1a7f37
     PairPreset: [0.82, 0.46]
     TransferFilter: [0.37, 0.48]
-    PanelHeader: [0.34, 0.53]
+    PanelHeader: [0.35, 0.53]
     ColorInput: [0.20, 0.36]
     TransferListItem · naive-ui: [0.10, 0.90]
     TransferListItem · naive-ui: [0.09, 0.70]
-    ColorPickerTrigger: [0.09, 0.54]
+    ColorPickerTrigger: [0.08, 0.54]
     Result: [0.08, 0.59]
 ```
 
@@ -170,7 +166,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [ColorInput](naive-ui-colorinput.md) |
 | 0.19 | 1 | [TransferListItem · naive-ui](naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.19 | 1 | [TransferListItem · naive-ui](naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
-| 0.19 | 1 | [ColorPickerTrigger](naive-ui-colorpickertrigger.md) |
+| 0.20 | 1 | [ColorPickerTrigger](naive-ui-colorpickertrigger.md) |
 | 0.20 | 1 | [Result](naive-ui-result.md) |
 | 0.20 | 1 | [Empty](naive-ui-src-empty-src-empty-empty.md) |
 | 0.21 | 1 | [ColorInputUnit](naive-ui-colorinputunit.md) |
@@ -188,14 +184,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [Statistic](naive-ui-statistic.md) |
 | 0.24 | 1 | [TimelineItem](naive-ui-timelineitem.md) |
 | 0.24 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
-| 0.24 | 1 | [Col](naive-ui-col.md) |
 | 0.24 | 1 | [CascaderSubmenu](naive-ui-cascadersubmenu.md) |
+| 0.24 | 1 | [Col](naive-ui-col.md) |
 | 0.24 | 1 | [Wave](naive-ui-wave.md) |
 | 0.25 | 1 | [Message](naive-ui-message.md) |
 | 0.25 | 1 | [LogLoader](naive-ui-logloader.md) |
 | 0.25 | 1 | [Clear](naive-ui-clear.md) |
-| 0.25 | 1 | [MainTable](naive-ui-maintable.md) |
 | 0.25 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
+| 0.25 | 1 | [MainTable](naive-ui-maintable.md) |
 | 0.25 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
 | 0.25 | 1 | [Equation](naive-ui-equation.md) |
 | 0.25 | 1 | [TreeNode](naive-ui-treenode.md) |
@@ -208,7 +204,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/dynamic-input/src/InputPreset.tsx`
-- Read on 2026-12-02
-- Fingerprint `ca78bbca5b3f`
+- Read on 2026-12-04
+- Fingerprint `14c1bb038a3c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

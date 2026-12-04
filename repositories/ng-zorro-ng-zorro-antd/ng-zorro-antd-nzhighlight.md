@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/skeleton/skeleton-element.component.ts:NzSkeletonElementButton
   - tusen-ai/naive-ui#src/typography/src/p.tsx:P
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5ca5ac6a82e3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 90b5b3553157
 ---
 
 # NzHighlight
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -98,12 +98,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -125,14 +119,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzHighlight: [0.93, 0.50] radius: 8, color: #1a7f37
-    LogLine: [0.82, 0.61]
-    NzSkeletonElementInput: [0.50, 0.77]
-    NzSkeletonElementAvatar +1 tied: [0.28, 0.77]
-    P · naive-ui: [0.22, 0.37]
-    NzSkeletonElementImage: [0.19, 0.74]
-    Blockquote · naive-ui: [0.17, 0.64]
-    A11YLabel: [0.09, 0.90]
-    Label +1 tied: [0.08, 0.77]
+    LogLine: [0.82, 0.74]
+    NzSkeletonElementInput: [0.51, 0.90]
+    NzSkeletonElementAvatar +1 tied: [0.30, 0.90]
+    P · naive-ui: [0.22, 0.38]
+    A11YLabel: [0.19, 0.83]
+    NzSkeletonElementImage: [0.19, 0.85]
+    Blockquote · naive-ui: [0.17, 0.79]
+    Label +1 tied: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -147,17 +141,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.08 | 1 | [NzSkeletonElementInput](ng-zorro-antd-nzskeletonelementinput.md) |
 | 0.10 | 2 | [NzSkeletonElementAvatar](ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](ng-zorro-antd-nzskeletonelementbutton.md) |
 | 0.11 | 1 | [P · naive-ui](../tusen-ai-naive-ui/naive-ui-p.md) |
+| 0.12 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.12 | 1 | [NzSkeletonElementImage](ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.12 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
-| 0.13 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.13 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
-| 0.14 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
+| 0.13 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
 | 0.14 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.14 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
 | 0.15 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
 | 0.15 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
-| 0.16 | 6 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote · docs](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P · docs](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
 | 0.16 | 1 | [AvatarFallback](../radix-ui-primitives/radix-ui-react-avatar-avatarfallback.md) |
+| 0.16 | 6 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote · docs](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P · docs](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
 | 0.18 | 1 | [SlotMachineNumber](../tusen-ai-naive-ui/naive-ui-slotmachinenumber.md) |
 | 0.19 | 1 | [RadioGroup.Radio](../leboncoin-spark-web/spark-ui-components-radiogroup-radio.md) |
 | 0.19 | 2 | [DialogDescription](../radix-ui-primitives/radix-ui-react-dialog-dialogdescription.md), [PopoverDescription](../radix-ui-primitives/radix-ui-react-popover-popoverdescription.md) |
@@ -167,11 +161,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 2 | [RatingDisplay.Count](../leboncoin-spark-web/spark-ui-components-ratingdisplay-count.md), [RatingDisplay.Value](../leboncoin-spark-web/spark-ui-components-ratingdisplay-value.md) |
 | 0.20 | 1 | [FormFieldMessage](../leboncoin-spark-web/spark-ui-components-formfieldmessage.md) |
 | 0.20 | 1 | [Checkbox](../leboncoin-spark-web/spark-ui-components-checkbox.md) |
-| 0.20 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
 | 0.20 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
-| 0.21 | 2 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](../huntabyte-bits-ui/bits-ui-scrollareascrollbary.md) |
 | 0.21 | 1 | [NzBreadCrumbItem](ng-zorro-antd-nzbreadcrumbitem.md) |
+| 0.21 | 2 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](../huntabyte-bits-ui/bits-ui-scrollareascrollbary.md) |
 | 0.21 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
+| 0.21 | 1 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md) |
 
 > [!NOTE]
 >
@@ -180,7 +174,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `scripts/site/doc/app/codebox/highlight.component.ts`
-- Read on 2026-12-02
-- Fingerprint `5ca5ac6a82e3`
+- Read on 2026-12-04
+- Fingerprint `90b5b3553157`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

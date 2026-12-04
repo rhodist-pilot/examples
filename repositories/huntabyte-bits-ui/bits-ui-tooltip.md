@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/context-menu/components/context-menu.svelte:ContextMenu
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-sub.svelte:MenuSub
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9ef13cbabc1c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 220da56d9e42
 ---
 
 # Tooltip
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 36%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -104,12 +104,6 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -135,9 +129,9 @@ quadrantChart
     Tooltip: [0.93, 0.50] radius: 8, color: #1a7f37
     Menu: [0.82, 0.75]
     LinkPreview: [0.78, 0.84]
-    TimeField: [0.69, 0.66]
+    TimeField: [0.68, 0.66]
     ContextMenu: [0.55, 0.67]
-    MenuSub +1 tied: [0.39, 0.77]
+    MenuSub +1 tied: [0.40, 0.77]
     AlertDialog +1 tied: [0.35, 0.77]
     TooltipProvider: [0.09, 0.90]
     DatePicker: [0.08, 0.76]
@@ -184,17 +178,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [Pagination](bits-ui-pagination.md) |
 | 0.27 | 1 | [Tabs](bits-ui-tabs.md) |
 | 0.27 | 1 | [Menubar](bits-ui-menubar.md) |
-| 0.27 | 2 | [Collapsible](bits-ui-collapsible.md), [ToolbarGroup](bits-ui-toolbargroup.md) |
-| 0.27 | 2 | [RangeCal](docs-rangecal.md), [RangeCalendarDemo](docs-rangecalendardemo.md) |
+| 0.27 | 4 | [RangeCal](docs-rangecal.md), [RangeCalendarDemo](docs-rangecalendardemo.md), [RangeCalendarDemoExcludeDisabled](docs-rangecalendardemoexcludedisabled.md), [RangeCalendarDemoMax](docs-rangecalendardemomax.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/tooltip/components/tooltip.svelte`
-- Read on 2026-12-02
-- Fingerprint `9ef13cbabc1c`
+- Read on 2026-12-04
+- Fingerprint `220da56d9e42`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

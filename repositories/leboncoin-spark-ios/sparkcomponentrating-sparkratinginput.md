@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 68.77
+score: 75.97
 dimensions:
   accessibility: 0.75
   api-design: 0.75
@@ -19,9 +19,9 @@ dimensions:
   resilience: 0
   security: 1
   testing: 0.7077
-  token-compliance: 0.4
+  token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - composed-content
   - controlled-uncontrolled-support
@@ -31,7 +31,6 @@ failing:
   - interaction-tests
   - keyboard-operability
   - pluralization
-  - spacing-tokens
   - style-overrides
   - usage-examples
 similar:
@@ -41,14 +40,14 @@ similar:
   - leboncoin/spark-ios#Modules/Components/SelectionControls/Sources/Core/Components/RadioButton/View/SwiftUI/SparkRadioGroup.swift:SparkRadioGroup
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Type/PickerConfigurationItemView.swift:PickerConfigurationItemView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3293dd46afcf
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 50eb984ddd2d
 ---
 
 # SparkRatingInput
 
-[← all components](../../README.md) · 68.8 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 76.0 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 3293dd46afcf
 radar-beta
   title SparkRatingInput
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SparkRatingInput"]{0.750, 0.400, 0.750, 0.786, 0.708, 1.000, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000, 1.000}
+  curve c["SparkRatingInput"]{0.750, 1.000, 0.750, 0.786, 0.708, 1.000, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -66,14 +65,14 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 3 of 4 · 1 could not be checked | 75%, below threshold |
-| Design Token Compliance | 0.12 | 60% | 1 of 2 | 40%, below threshold |
+| Accessibility | 0.15 | 80% | 3 of 4 | 75%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 3 of 5 | 75% |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -91,17 +90,9 @@ radar-beta
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
 | Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,8 +112,8 @@ SparkHStack           accessibilityElement="ignore"  ·  accessibilityIdentifier
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [RatingStarView](sparkcomponentrating-ratingstarview.md) | — | 84.0 |
-| [SparkHStack](sparkcommon-sparkhstack.md) | — | 69.5 |
+| [RatingStarView](sparkcomponentrating-ratingstarview.md) | — | 83.4 |
+| [SparkHStack](sparkcommon-sparkhstack.md) | — | 81.1 |
 
 ## How it compares
 
@@ -132,14 +123,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkRatingInput: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkFileUploadPreviewGroup: [0.82, 0.50]
-    ToggleConfigurationItemView: [0.40, 0.71]
-    SparkCheckboxGroup +1 tied: [0.29, 0.75]
-    PickerConfigurationItemView: [0.24, 0.51]
-    ColorSchemeConfigurationItemView: [0.12, 0.84]
+    SparkFileUploadPreviewGroup: [0.82, 0.56]
+    ToggleConfigurationItemView: [0.40, 0.53]
+    SparkCheckboxGroup +1 tied: [0.30, 0.57]
+    PickerConfigurationItemView: [0.24, 0.38]
+    ColorSchemeConfigurationItemView: [0.12, 0.62]
     LinkButton · repo/ssr-testing +1 tied: [0.09, 0.10]
-    SparkSegmentedControl: [0.09, 0.73]
-    ThemeConfigurationItemView: [0.08, 0.65]
+    SparkSegmentedControl: [0.08, 0.71]
+    ThemeConfigurationItemView: [0.08, 0.49]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,7 +145,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [ToggleConfigurationItemView](sparkdemo-toggleconfigurationitemview.md) |
 | 0.37 | 2 | [SparkCheckboxGroup](sparkcomponentselectioncontrols-sparkcheckboxgroup.md), [SparkRadioGroup](sparkcomponentselectioncontrols-sparkradiogroup.md) |
 | 0.38 | 1 | [PickerConfigurationItemView](sparkdemo-pickerconfigurationitemview.md) |
-| 0.40 | 1 | [ColorSchemeConfigurationItemView](sparkdemo-colorschemeconfigurationitemview.md) |
+| 0.39 | 1 | [ColorSchemeConfigurationItemView](sparkdemo-colorschemeconfigurationitemview.md) |
 | 0.40 | 2 | [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-linkbutton.md), [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-linkbutton.md) |
 | 0.40 | 1 | [SparkSegmentedControl](sparkcomponentsegmentedcontrol-sparksegmentedcontrol.md) |
 | 0.40 | 1 | [ThemeConfigurationItemView](sparkdemo-themeconfigurationitemview.md) |
@@ -165,17 +156,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [TextFieldConfigurationItemView](sparkdemo-textfieldconfigurationitemview.md) |
 | 0.42 | 1 | [AccordionDemoCustom](../huntabyte-bits-ui/docs-accordiondemocustom.md) |
 | 0.42 | 1 | [OptionalEnumConfigurationItemView](sparkdemo-optionalenumconfigurationitemview.md) |
-| 0.42 | 1 | [FileUploadComponentsView](sparkdemo-fileuploadcomponentsview.md) |
 | 0.42 | 1 | [EnumConfigurationItemView](sparkdemo-enumconfigurationitemview.md) |
+| 0.42 | 1 | [FileUploadComponentsView](sparkdemo-fileuploadcomponentsview.md) |
 | 0.42 | 6 | [RangeCal](../huntabyte-bits-ui/docs-rangecal.md), [RangeCalendarDemo](../huntabyte-bits-ui/docs-rangecalendardemo.md), [RangeCalendarDemoExcludeDisabled](../huntabyte-bits-ui/docs-rangecalendardemoexcludedisabled.md), [RangeCalendarDemoMax](../huntabyte-bits-ui/docs-rangecalendardemomax.md), [RangeCalendarDemoMin](../huntabyte-bits-ui/docs-rangecalendardemomin.md), [RangeCalendarDemoMinMax](../huntabyte-bits-ui/docs-rangecalendardemominmax.md) |
 | 0.42 | 1 | [TextField](sparkdemo-textfield.md) |
 | 0.43 | 1 | [HomeSelect](../huntabyte-bits-ui/docs-homeselect.md) |
 | 0.43 | 1 | [SparkRadioButton](sparkcomponentselectioncontrols-sparkradiobutton.md) |
-| 0.43 | 1 | [IconButtonNestedSlottable](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-iconbuttonnestedslottable.md) |
-| 0.43 | 1 | [TagList](../acme-design-system/acmetag-taglist.md) |
-| 0.43 | 4 | [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md), [CheckboxIndicator](../leboncoin-spark-web/spark-ui-components-checkboxindicator.md), [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md), [Drawer.Description](../leboncoin-spark-web/spark-ui-components-drawer-description.md) |
-| 0.43 | 1 | [SparkToggle](sparkcomponentselectioncontrols-sparktoggle.md) |
 | 0.43 | 1 | [SparkCheckbox](sparkcomponentselectioncontrols-sparkcheckbox.md) |
+| 0.43 | 1 | [SparkToggle](sparkcomponentselectioncontrols-sparktoggle.md) |
+| 0.43 | 1 | [IconButtonNestedSlottable](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-iconbuttonnestedslottable.md) |
+| 0.43 | 4 | [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md), [CheckboxIndicator](../leboncoin-spark-web/spark-ui-components-checkboxindicator.md), [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md), [Drawer.Description](../leboncoin-spark-web/spark-ui-components-drawer-description.md) |
+| 0.43 | 1 | [TagList](../acme-design-system/acmetag-taglist.md) |
 | 0.43 | 1 | [SparkFileUploadDropzone](sparkcomponentfileupload-sparkfileuploaddropzone.md) |
 | 0.43 | 2 | [DimsView](sparkdemo-dimsview.md), [ElevationView](sparkdemo-elevationview.md) |
 
@@ -186,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Rating/Sources/Core/Input/View/SparkRatingInput.swift`
-- Read on 2026-12-02
-- Fingerprint `3293dd46afcf`
+- Read on 2026-12-04
+- Fingerprint `50eb984ddd2d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

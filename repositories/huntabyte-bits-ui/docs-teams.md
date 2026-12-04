@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/vercel/icons/docs.svelte:Docs
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/icons/figma.svelte:Figma
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2b444446fefc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0fe371a90d4b
 ---
 
 # Teams
@@ -138,7 +138,7 @@ quadrantChart
     AssignToMe +3 tied: [0.82, 0.50]
     ChangeStatus +4 tied: [0.71, 0.50]
     AssignTo +21 tied: [0.59, 0.50]
-    MobileMenuIcon: [0.49, 0.73]
+    MobileMenuIcon: [0.50, 0.73]
     Slack: [0.48, 0.50]
     Vercel: [0.37, 0.82]
     Simple: [0.17, 0.90]
@@ -171,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/vercel/icons/teams.svelte`
-- Read on 2026-12-02
-- Fingerprint `2b444446fefc`
+- Read on 2026-12-04
+- Fingerprint `0fe371a90d4b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

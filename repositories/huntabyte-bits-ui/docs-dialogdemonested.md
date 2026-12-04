@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/toolbar-demo.svelte:ToolbarDemo
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/css-vars/css-vars-details-mobile.svelte:CssVarsDetailsMobile
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 16118c2676ff
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 267fb6be8fd6
 ---
 
 # DialogDemoNested
@@ -141,14 +141,14 @@ Dialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Dialog.Close](../leboncoin-spark-web/spark-ui-components-dialog-close.md) | `bits-ui` | 80.3 |
-| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 81.6 |
-| [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md) | `bits-ui` | 72.5 |
-| [Dialog.Overlay](../leboncoin-spark-web/spark-ui-components-dialog-overlay.md) | `bits-ui` | 73.9 |
-| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 66.8 |
+| [Dialog.Close](../leboncoin-spark-web/spark-ui-components-dialog-close.md) | `bits-ui` | 81.1 |
+| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 82.3 |
+| [Dialog.Description](../leboncoin-spark-web/spark-ui-components-dialog-description.md) | `bits-ui` | 73.3 |
+| [Dialog.Overlay](../leboncoin-spark-web/spark-ui-components-dialog-overlay.md) | `bits-ui` | 74.6 |
+| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 67.6 |
 | Dialog.Root | `bits-ui` | _not audited_ |
-| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `bits-ui` | 73.9 |
-| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `bits-ui` | 80.3 |
+| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `bits-ui` | 74.6 |
+| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `bits-ui` | 81.1 |
 | [X](../haruaki07-phosphor-svelte/x/phosphor-svelte-x.md) | `phosphor-svelte/lib/X` | 57.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -162,13 +162,13 @@ quadrantChart
     y-axis Low quality --> High quality
     DialogDemoNested: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogTooltipTest: [0.82, 0.90]
-    DataAttrsValueContentMobile: [0.62, 0.57]
+    DataAttrsValueContentMobile: [0.63, 0.57]
     TooltipDemoTether: [0.39, 0.53]
-    ToolbarDemo: [0.31, 0.50]
+    ToolbarDemo: [0.30, 0.50]
     CssVarsDetailsMobile: [0.25, 0.71]
     PopoverDemoHover: [0.13, 0.65]
-    PropsTypeContentMobile: [0.08, 0.46]
     Toc: [0.08, 0.60]
+    PropsTypeContentMobile: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -185,8 +185,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.12 | 1 | [ToolbarDemo](docs-toolbardemo.md) |
 | 0.12 | 1 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) |
 | 0.14 | 1 | [PopoverDemoHover](docs-popoverdemohover.md) |
-| 0.14 | 1 | [PropsTypeContentMobile](docs-propstypecontentmobile.md) |
 | 0.14 | 1 | [Toc](docs-toc.md) |
+| 0.14 | 1 | [PropsTypeContentMobile](docs-propstypecontentmobile.md) |
 | 0.14 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
 | 0.15 | 1 | [ContextMenuDemoNested](docs-contextmenudemonested.md) |
 | 0.16 | 1 | [DialogDemo](docs-dialogdemo.md) |
@@ -220,7 +220,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/dialog-demo-nested.svelte`
-- Read on 2026-12-02
-- Fingerprint `16118c2676ff`
+- Read on 2026-12-04
+- Fingerprint `267fb6be8fd6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

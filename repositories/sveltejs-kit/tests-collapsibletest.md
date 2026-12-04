@@ -43,9 +43,9 @@ similar:
   - sveltejs/kit#tests/src/tests/radio-group/radio-group-test.svelte:RadioGroupTest
   - sveltejs/kit#tests/src/tests/avatar/avatar-test.svelte:AvatarTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 14bdab9adaa8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 73f17435cbce
 ---
 
 # CollapsibleTest
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -102,12 +102,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 3 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -131,9 +125,9 @@ main
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md) | `bits-ui` | 82.4 |
+| [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md) | `bits-ui` | 83.2 |
 | Collapsible.Root | `bits-ui` | _not audited_ |
-| [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) | `bits-ui` | 82.4 |
+| [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) | `bits-ui` | 83.2 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -189,9 +183,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [PopoverTest](tests-popovertest.md) |
 | 0.22 | 1 | [TooltipTest](tests-tooltiptest.md) |
 | 0.22 | 1 | [MenubarTest](tests-menubartest.md) |
-| 0.23 | 1 | [TooltipSingletonForceMountTest](tests-tooltipsingletonforcemounttest.md) |
-| 0.23 | 1 | [RadioGroupPopoverTest](tests-radiogrouppopovertest.md) |
+| 0.22 | 1 | [TooltipSingletonForceMountTest](tests-tooltipsingletonforcemounttest.md) |
 | 0.23 | 1 | [RatingGroupTest](tests-ratinggrouptest.md) |
+| 0.23 | 1 | [RadioGroupPopoverTest](tests-radiogrouppopovertest.md) |
 | 0.23 | 1 | [AccordionMultiHiddenUntilFoundTest](tests-accordionmultihiddenuntilfoundtest.md) |
 | 0.23 | 1 | [PopoverEditorToolbarTest](tests-popovereditortoolbartest.md) |
 | 0.24 | 1 | [TooltipSingletonEdgeTest](tests-tooltipsingletonedgetest.md) |
@@ -207,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/collapsible/collapsible-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `14bdab9adaa8`
+- Read on 2026-12-04
+- Fingerprint `73f17435cbce`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 66.39
+version: 5.1.0
+score: 64.31
 dimensions:
   accessibility: null
   api-design: 0.6
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.3571
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0
@@ -40,14 +40,14 @@ similar:
   - ant-design/ant-design#components/skeleton/Node.tsx:Skeleton.Node
   - leboncoin/spark-android#spark-core/src/commonMain/kotlin/com/adevinta/spark/tools/modifiers/UsageOverlay.kt:SlotArea
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f7a38572fffa
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fc652ebbe93d
 ---
 
 # NavigationBarItemLayout
 
-[← all components](../../README.md) · 66.4 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 64.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: f7a38572fffa
 radar-beta
   title NavigationBarItemLayout
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["NavigationBarItemLayout"]{1.000, 0.600, 0.357, 0.000, 0.333, 1.000, 1.000, 1.000, 0.625, 1.000}
+  curve c["NavigationBarItemLayout"]{1.000, 0.600, 0.357, 0.000, 0.000, 1.000, 1.000, 1.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 2 of 6 | 36%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,13 +125,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NavigationBarItemLayout: [0.93, 0.50] radius: 8, color: #1a7f37
-    CommandWrapper: [0.82, 0.56]
-    AnimatedButtons +1 tied: [0.77, 0.63]
+    CommandWrapper: [0.82, 0.60]
+    AnimatedButtons +1 tied: [0.76, 0.66]
     Skeleton.Node: [0.44, 0.81]
-    SlotArea: [0.38, 0.36]
-    AccessibleIcon: [0.30, 0.78]
-    Carousel.Slides: [0.15, 0.86]
-    Providers: [0.11, 0.17]
+    SlotArea: [0.41, 0.46]
+    AccessibleIcon: [0.31, 0.78]
+    Carousel.Slides: [0.16, 0.87]
+    Providers: [0.11, 0.27]
     Carousel.Controls: [0.08, 0.90]
 ```
 
@@ -169,11 +168,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
 | 0.20 | 1 | [BackdropStack](spark-catalog-backdropstack.md) |
 | 0.20 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
-| 0.20 | 1 | [Logo](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-logo-logo.md) |
 | 0.20 | 1 | [CardHeading](spark-cardheading.md) |
+| 0.20 | 1 | [Logo](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-logo-logo.md) |
 | 0.20 | 1 | [LabelledDivider](spark-labelleddivider.md) |
-| 0.20 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
-| 0.21 | 1 | [HoistFormFields](../tailwindlabs-headlessui/headlessui-react-hoistformfields.md) |
+| 0.21 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
+| 0.21 | 1 | [ScenarioShowcase](catalog-scenarioshowcase.md) |
 
 > [!NOTE]
 >
@@ -182,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/icons/IconsExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `f7a38572fffa`
+- Read on 2026-12-04
+- Fingerprint `fc652ebbe93d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

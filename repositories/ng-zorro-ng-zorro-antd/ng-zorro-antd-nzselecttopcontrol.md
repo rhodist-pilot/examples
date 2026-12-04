@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/cascader/cascader-option.component.ts:NzCascaderOption
   - NG-ZORRO/ng-zorro-antd#components/float-button/float-button-top.component.ts:NzFloatButtonTop
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 53279f3ed00c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bf93a72ab89c
 ---
 
 # NzSelectTopControl
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 37%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 60% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -120,12 +120,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 38% | Raw bundle is 68857 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Dependency weight | Performance | 56% | The component delivers 79.9 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -168,9 +162,9 @@ quadrantChart
     NzSelectTopControl: [0.93, 0.50] radius: 8, color: #1a7f37
     NzOptionItem: [0.82, 0.44]
     NzOptionContainer: [0.57, 0.62]
-    NzUpload: [0.48, 0.37]
-    NzCascaderOption: [0.42, 0.90]
-    NzFloatButtonTop: [0.27, 0.62]
+    NzUpload: [0.48, 0.48]
+    NzCascaderOption: [0.41, 0.90]
+    NzFloatButtonTop: [0.26, 0.62]
     Slider: [0.13, 0.29]
     NzSelectItem: [0.12, 0.67]
     NgAntdColorPreset: [0.08, 0.70]
@@ -202,14 +196,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
 | 0.46 | 1 | [NzPaginationDefault](ng-zorro-antd-nzpaginationdefault.md) |
 | 0.46 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
-| 0.46 | 1 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) |
 | 0.46 | 1 | [NzTableSelection](ng-zorro-antd-nztableselection.md) |
+| 0.46 | 1 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) |
 | 0.46 | 1 | [NzSliderHandle](ng-zorro-antd-nzsliderhandle.md) |
 | 0.47 | 1 | [NzSelectArrow](ng-zorro-antd-nzselectarrow.md) |
 | 0.47 | 1 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) |
 | 0.47 | 1 | [NzSubmenuNoneInlineChild](ng-zorro-antd-nzsubmenunoneinlinechild.md) |
 | 0.47 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
-| 0.48 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
+| 0.47 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
 | 0.48 | 2 | [NzSliderMarks](ng-zorro-antd-nzslidermarks.md), [NzSliderStep](ng-zorro-antd-nzsliderstep.md) |
 | 0.48 | 1 | [NzTableInnerScroll](ng-zorro-antd-nztableinnerscroll.md) |
 | 0.48 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
@@ -231,7 +225,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/select/select-top-control.component.ts`
-- Read on 2026-12-02
-- Fingerprint `53279f3ed00c`
+- Read on 2026-12-04
+- Fingerprint `bf93a72ab89c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

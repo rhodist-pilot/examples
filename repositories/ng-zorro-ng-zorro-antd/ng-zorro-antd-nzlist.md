@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/card/card.component.ts:NzCard
   - NG-ZORRO/ng-zorro-antd#components/space/space.component.ts:NzSpace
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 086190db9a77
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c763c0882956
 ---
 
 # NzList
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 56% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 136990 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 22435 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -165,10 +159,10 @@ quadrantChart
     NzListItem: [0.82, 0.56]
     NzListItemMeta: [0.58, 0.53]
     NzResult: [0.57, 0.77]
-    NzCard: [0.48, 0.49]
+    NzCard: [0.47, 0.49]
     NzSpace: [0.34, 0.52]
     NzSpin: [0.13, 0.90]
-    NzCheckList: [0.11, 0.73]
+    NzCheckList: [0.12, 0.73]
     NzBadge: [0.08, 0.85]
 ```
 
@@ -189,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.37 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
 | 0.37 | 1 | [NzSkeleton](ng-zorro-antd-nzskeleton.md) |
-| 0.38 | 1 | [NzComment](ng-zorro-antd-nzcomment.md) |
+| 0.37 | 1 | [NzComment](ng-zorro-antd-nzcomment.md) |
 | 0.38 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
 | 0.38 | 1 | [StatusProvider](../ant-design-ant-design/antd-statusprovider.md) |
 | 0.38 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
@@ -201,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
 | 0.39 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
 | 0.39 | 1 | [NzTableContent](ng-zorro-antd-nztablecontent.md) |
-| 0.39 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
+| 0.40 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.40 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.40 | 1 | [NzSelectArrow](ng-zorro-antd-nzselectarrow.md) |
 | 0.40 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
@@ -212,11 +206,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [NzUpload](ng-zorro-antd-nzupload.md) |
 | 0.40 | 1 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) |
 | 0.40 | 1 | [NzTreeNode](ng-zorro-antd-nztreenode.md) |
-| 0.41 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.41 | 2 | [Combobox](../leboncoin-spark-web/spark-ui-components-combobox.md), [Dropdown](../leboncoin-spark-web/spark-ui-components-dropdown.md) |
+| 0.41 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.41 | 1 | [Avatar](../leboncoin-spark-web/spark-ui-components-avatar.md) |
-| 0.41 | 1 | [NzEmpty](ng-zorro-antd-nzempty.md) |
 | 0.41 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
+| 0.41 | 1 | [NzEmpty](ng-zorro-antd-nzempty.md) |
 | 0.41 | 1 | [Tree](../ant-design-ant-design/antd-tree.md) |
 | 0.41 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
 
@@ -227,7 +221,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/list/list.component.ts`
-- Read on 2026-12-02
-- Fingerprint `086190db9a77`
+- Read on 2026-12-04
+- Fingerprint `c763c0882956`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

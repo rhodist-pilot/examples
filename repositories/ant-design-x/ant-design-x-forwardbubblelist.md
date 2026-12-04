@@ -45,9 +45,9 @@ similar:
   - mui/base-ui#combobox/input/ComboboxInput.mjs:ComboboxInput
   - react-component/table#es/VirtualTable/BodyLine.js:ResponseBodyLine
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 147b28bc3299
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 60a3c1276296
 ---
 
 # ForwardBubbleList
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 43%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -112,7 +112,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
-| Dependency weight | Performance | 37% | The component delivers 173.7 KB of code from outside its repository, most of it from @ant-design/cssinjs, @rc-component/util, @ant-design/cssinjs-utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Dependency weight | Performance | 37% | The component delivers 173.8 KB of code from outside its repository, most of it from @ant-design/cssinjs, @rc-component/util, @ant-design/cssinjs-utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Bundle size | Performance | 54% | Raw bundle is 59258 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
 ## What the linter found
@@ -128,9 +128,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -161,7 +159,7 @@ quadrantChart
     ForwardBubbleList: [0.93, 0.50] radius: 8, color: #1a7f37
     FixedHolder: [0.82, 0.40]
     RawListWithRef: [0.79, 0.56]
-    PtgCircle: [0.59, 0.60]
+    PtgCircle: [0.60, 0.60]
     ComboboxInput: [0.49, 0.70]
     ResponseBodyLine: [0.48, 0.44]
     Notifications: [0.25, 0.47]
@@ -198,8 +196,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [Menubar](../mui-base-ui/base-ui-react-menubar.md) |
 | 0.31 | 1 | [ThoughtChain.Item](ant-design-x-thoughtchain-item.md) |
 | 0.31 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
-| 0.31 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
 | 0.31 | 1 | [Looper](../ant-design-ant-design/antd-looper.md) |
+| 0.31 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
 | 0.31 | 1 | [Combobox.SelectedItems](../leboncoin-spark-web/spark-ui-components-combobox-selecteditems.md) |
 | 0.31 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.31 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
@@ -221,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/bubble/BubbleList.js`
-- Read on 2026-12-02
-- Fingerprint `147b28bc3299`
+- Read on 2026-12-04
+- Fingerprint `60a3c1276296`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

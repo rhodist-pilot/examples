@@ -43,9 +43,9 @@ similar:
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-trigger-detach-test.svelte:TooltipTriggerDetachTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/context-menu-demo.svelte:ContextMenuDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f4972e2892ff
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 17a434ff73d7
 ---
 
 # TabsInDialog
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -101,12 +101,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Dependency tree size | Dependencies | 59% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 79 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -160,9 +154,9 @@ quadrantChart
     y-axis Low quality --> High quality
     TabsInDialog: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogShadowFieldTest: [0.82, 0.81]
-    DropdownMenuMultipleTest: [0.45, 0.90]
-    TooltipScrollContainerTest: [0.43, 0.80]
-    TooltipTriggerDetachTest: [0.36, 0.80]
+    DropdownMenuMultipleTest: [0.46, 0.90]
+    TooltipScrollContainerTest: [0.42, 0.80]
+    TooltipTriggerDetachTest: [0.37, 0.80]
     ContextMenuDemo: [0.30, 0.54]
     DropdownMenuDemo: [0.30, 0.54]
     PopoverOverlayTest: [0.22, 0.80]
@@ -188,8 +182,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
 | 0.29 | 1 | [App · playground-react](playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) |
 | 0.29 | 1 | [LinkPreviewTest](../sveltejs-kit/tests-linkpreviewtest.md) |
-| 0.29 | 1 | [App · playground-react](playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) |
 | 0.29 | 1 | [TooltipTest](../sveltejs-kit/tests-tooltiptest.md) |
+| 0.29 | 1 | [App · playground-react](playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) |
 | 0.29 | 1 | [PopoverTest](../sveltejs-kit/tests-popovertest.md) |
 | 0.29 | 1 | [TooltipForceMountTest](../sveltejs-kit/tests-tooltipforcemounttest.md) |
 | 0.30 | 1 | [RegistrationLifecycleTest](../sveltejs-kit/tests-registrationlifecycletest.md) |
@@ -199,8 +193,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accordion-page-page.md) |
 | 0.30 | 1 | [TooltipTriggerTeardownTest](../sveltejs-kit/tests-tooltiptriggerteardowntest.md) |
 | 0.30 | 2 | [OneSlidePerMove](../leboncoin-spark-web/spark-oneslidepermove.md), [TwoSlidesPerPage](../leboncoin-spark-web/spark-twoslidesperpage.md) |
-| 0.30 | 1 | [FocusTrap](playground-vue-focustrap.md) |
 | 0.30 | 1 | [AccordionMultiTestControlled](../sveltejs-kit/tests-accordionmultitestcontrolled.md) |
+| 0.30 | 1 | [FocusTrap](playground-vue-focustrap.md) |
 | 0.30 | 1 | [Example](playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
 | 0.31 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
 | 0.31 | 1 | [Popover](playground-vue-popover.md) |
@@ -210,8 +204,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [Home · playground-react](playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.32 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-menubar-page-page.md) |
 | 0.32 | 1 | [AlertDialogDemo](../huntabyte-bits-ui/docs-alertdialogdemo.md) |
-| 0.32 | 1 | [TooltipDemoTether](../huntabyte-bits-ui/docs-tooltipdemotether.md) |
 | 0.32 | 1 | [PopoverForceMountTest](../sveltejs-kit/tests-popoverforcemounttest.md) |
+| 0.32 | 1 | [TooltipDemoTether](../huntabyte-bits-ui/docs-tooltipdemotether.md) |
 | 0.32 | 1 | [TooltipTetherTest](../sveltejs-kit/tests-tooltiptethertest.md) |
 | 0.32 | 1 | [DialogShadowRootTest](../sveltejs-kit/tests-dialogshadowroottest.md) |
 | 0.32 | 2 | [Home · playground-react](playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
@@ -223,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/vue/src/components/combinations/tabs-in-dialog.vue`
-- Read on 2026-12-02
-- Fingerprint `f4972e2892ff`
+- Read on 2026-12-04
+- Fingerprint `17a434ff73d7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

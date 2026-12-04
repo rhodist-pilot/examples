@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 62.1
+version: 5.1.0
+score: 60.31
 dimensions:
   accessibility: 1
   api-design: 0.5
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.1
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 0.5
   security: 1
   testing: 0
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/fileupload/FileUploadExamples.kt:ButtonCustomizationExample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/fileupload/FileUploadExamples.kt:CustomButtonContentExample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 68a0ea64e461
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 32d0ecbd5984
 ---
 
 # MultipleFilesConcatenatedExample
 
-[← all components](../../README.md) · 62.1 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 60.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -59,7 +59,7 @@ fingerprint: 68a0ea64e461
 radar-beta
   title MultipleFilesConcatenatedExample
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["MultipleFilesConcatenatedExample"]{1.000, 1.000, 0.500, 0.100, 0.000, 0.333, 0.964, 1.000, 0.500, 0.375, 1.000}
+  curve c["MultipleFilesConcatenatedExample"]{1.000, 1.000, 0.500, 0.100, 0.000, 0.000, 0.964, 1.000, 0.500, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 3 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,7 +125,7 @@ Column             1 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [FileUploadList](spark-fileuploadlist.md) | — | 75.0 |
+| [FileUploadList](spark-fileuploadlist.md) | — | 84.8 |
 | VerticalSpacer | — | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -148,13 +147,13 @@ quadrantChart
     y-axis Low quality --> High quality
     MultipleFilesConcatenatedExample +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     FileUploadMultipleSamples: [0.82, 0.90]
-    FileUploadWrapperSamples: [0.77, 0.82]
-    ButtonCustomizationExample +1 tied: [0.56, 0.39]
-    SingleFileUploadExample: [0.55, 0.39]
-    FileUploadCustomButtonSamples +1 tied: [0.26, 0.79]
-    FilePreviewStatesExample: [0.11, 0.39]
-    FilePreviewStatesSamples: [0.10, 0.74]
-    UploadProgressErrorExample: [0.08, 0.39]
+    FileUploadWrapperSamples: [0.77, 0.83]
+    ButtonCustomizationExample +1 tied: [0.56, 0.40]
+    SingleFileUploadExample: [0.56, 0.40]
+    FileUploadCustomButtonSamples +1 tied: [0.26, 0.81]
+    FilePreviewStatesExample: [0.11, 0.40]
+    FilePreviewStatesSamples: [0.10, 0.77]
+    UploadProgressErrorExample: [0.08, 0.40]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -187,11 +186,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 2 | [ImageContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-imagecontent.md), [ImageContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-imagecontent.md) |
 | 0.33 | 1 | [SingleExampleShowcase](catalog-singleexampleshowcase.md) |
 | 0.33 | 1 | [TextFieldWithPrefixSuffixButton](spark-catalog-textfieldwithprefixsuffixbutton.md) |
-| 0.33 | 1 | [TextFieldWithIcon](spark-catalog-textfieldwithicon.md) |
 | 0.33 | 1 | [PreviewFileIcon](spark-previewfileicon.md) |
-| 0.34 | 5 | [CustomItemsDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-customitemsdropdown.md), [CustomItemsDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-customitemsdropdown.md), [MultiSelectDropdown](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-multiselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-singleselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-singleselectdropdown.md) |
+| 0.33 | 1 | [TextFieldWithIcon](spark-catalog-textfieldwithicon.md) |
+| 0.33 | 5 | [CustomItemsDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-customitemsdropdown.md), [CustomItemsDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-customitemsdropdown.md), [MultiSelectDropdown](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-multiselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-singleselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-singleselectdropdown.md) |
+| 0.33 | 2 | [StepperAnimateScenario](spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](spark-catalog-stepperinputanimatescenario.md) |
 | 0.34 | 3 | [TextFieldMandatoryWithHelper](spark-catalog-textfieldmandatorywithhelper.md), [TextFieldWithCounter](spark-catalog-textfieldwithcounter.md), [TextFieldWithState](spark-catalog-textfieldwithstate.md) |
-| 0.34 | 2 | [StepperAnimateScenario](spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](spark-catalog-stepperinputanimatescenario.md) |
 | 0.34 | 1 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md) |
 
 > [!NOTE]
@@ -201,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/fileupload/FileUploadExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `68a0ea64e461`
+- Read on 2026-12-04
+- Fingerprint `32d0ecbd5984`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

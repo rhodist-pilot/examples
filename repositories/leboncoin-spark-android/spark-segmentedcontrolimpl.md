@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 73.35
+version: 5.1.0
+score: 71.24
 dimensions:
   accessibility: null
   api-design: 0.6667
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0.86
@@ -38,17 +38,17 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/segmentedcontrol/SegmentedControl.kt:Horizontal
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/segmentedcontrol/SegmentedControl.kt:Vertical
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/TabGroup.kt:SparkTabGroup
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/Chip.kt:ChipContent
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/toggles/IconToggleButtonsExamples.kt:IconToggleButtonSample
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/tags/TagsExamples.kt:TagSample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 63966dc9dfc4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3f9cd5a133ad
 ---
 
 # SegmentedControlImpl
 
-[← all components](../../README.md) · 73.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 71.2 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -58,7 +58,7 @@ fingerprint: 63966dc9dfc4
 radar-beta
   title SegmentedControlImpl
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["SegmentedControlImpl"]{1.000, 0.667, 0.375, 0.860, 0.333, 0.833, 1.000, 0.000, 0.625, 1.000}
+  curve c["SegmentedControlImpl"]{1.000, 0.667, 0.375, 0.860, 0.000, 0.833, 1.000, 0.000, 0.625, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -107,7 +107,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,14 +126,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SegmentedControlImpl: [0.93, 0.50] radius: 8, color: #1a7f37
-    Horizontal: [0.82, 0.71]
-    Vertical: [0.60, 0.71]
-    SparkTabGroup: [0.34, 0.61]
-    ChipContent: [0.21, 0.69]
-    IconToggleButtonSample +1 tied: [0.21, 0.10]
-    ContextIsolator: [0.21, 0.50]
-    TooltipBox: [0.09, 0.79]
-    SparkTenantTheme: [0.08, 0.13]
+    Horizontal: [0.82, 0.79]
+    Vertical: [0.60, 0.79]
+    SparkTabGroup: [0.34, 0.62]
+    IconToggleButtonSample +1 tied: [0.23, 0.10]
+    ContextIsolator: [0.23, 0.57]
+    SparkTenantTheme: [0.10, 0.13]
+    TooltipBox: [0.09, 0.87]
+    SparkFeatureFlagProvider: [0.08, 0.26]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -148,25 +147,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [Horizontal](spark-horizontal.md) |
 | 0.18 | 1 | [Vertical](spark-vertical.md) |
 | 0.20 | 1 | [SparkTabGroup](spark-sparktabgroup.md) |
-| 0.22 | 1 | [ChipContent](spark-chipcontent.md) |
-| 0.22 | 2 | [IconToggleButtonSample](spark-catalog-icontogglebuttonsample.md), [TagSample](spark-catalog-tagsample.md) |
-| 0.22 | 1 | [ContextIsolator](../ant-design-ant-design/antd-contextisolator.md) |
-| 0.23 | 1 | [TooltipBox](spark-tooltipbox.md) |
+| 0.21 | 2 | [IconToggleButtonSample](spark-catalog-icontogglebuttonsample.md), [TagSample](spark-catalog-tagsample.md) |
+| 0.21 | 1 | [ContextIsolator](../ant-design-ant-design/antd-contextisolator.md) |
 | 0.23 | 1 | [SparkTenantTheme](spark-catalog-sparktenanttheme.md) |
+| 0.23 | 1 | [TooltipBox](spark-tooltipbox.md) |
+| 0.23 | 1 | [SparkFeatureFlagProvider](spark-core-sparkfeatureflagprovider.md) |
 | 0.23 | 5 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](spark-sparkpermanentdrawersheet.md) |
 | 0.23 | 2 | [MemoChildren](../react-component-dialog/rc-component-dialog-memochildren.md), [PopupContent](../react-component-trigger/rc-component-trigger-popupcontent.md) |
 | 0.24 | 1 | [BadgeIntentPreview](spark-badgeintentpreview.md) |
 | 0.24 | 1 | [FontScaleItem](spark-catalog-fontscaleitem.md) |
-| 0.24 | 1 | [TabGroup](spark-tabgroup.md) |
 | 0.24 | 8 | [EmphasizeDim1](spark-core-emphasizedim1.md), [EmphasizeDim2](spark-core-emphasizedim2.md), [EmphasizeDim3](spark-core-emphasizedim3.md), [EmphasizeDim4](spark-core-emphasizedim4.md), [EmphasizeDim5](spark-core-emphasizedim5.md), [EmphasizeDisable](spark-core-emphasizedisable.md) and 2 more |
+| 0.24 | 1 | [TabGroup](spark-tabgroup.md) |
 | 0.24 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
 | 0.24 | 1 | [Illustration](spark-illustration.md) |
-| 0.25 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
+| 0.24 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
 | 0.25 | 4 | [ButtonSample](spark-catalog-buttonsample.md), [IconButtonSample](spark-catalog-iconbuttonsample.md), [RebrandedButtonSample](spark-catalog-rebrandedbuttonsample.md), [RebrandedIconButtonSample](spark-catalog-rebrandediconbuttonsample.md) |
 | 0.25 | 1 | [PopoverSample](spark-catalog-popoversample.md) |
-| 0.25 | 2 | [ListItem](spark-listitem.md), [SparkListItem](spark-sparklistitem.md) |
 | 0.25 | 2 | [ToastDescription](../mui-base-ui/base-ui-react-toastdescription.md), [ToastTitle](../mui-base-ui/base-ui-react-toasttitle.md) |
-| 0.25 | 1 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md) |
+| 0.25 | 2 | [ListItem](spark-listitem.md), [SparkListItem](spark-sparklistitem.md) |
+| 0.25 | 1 | [DraggableCore](../react-grid-layout-react-draggable/react-draggable-draggablecore.md) |
 
 > [!NOTE]
 >
@@ -175,7 +174,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/segmentedcontrol/SegmentedControl.kt`
-- Read on 2026-12-02
-- Fingerprint `63966dc9dfc4`
+- Read on 2026-12-04
+- Fingerprint `3f9cd5a133ad`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

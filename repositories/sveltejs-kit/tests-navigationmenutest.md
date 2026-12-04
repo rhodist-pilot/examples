@@ -44,9 +44,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dialog/dialog-test.svelte:DialogTest
   - sveltejs/kit#tests/src/tests/alert-dialog/alert-dialog-test.svelte:AlertDialogTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e3e45cc41654
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5ee883bdd6cc
 ---
 
 # NavigationMenuTest
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 45%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -103,12 +103,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Input defaults | API Design | 45% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Missing optional inputs | Resilience & Error Handling | 45% | Every optional input can be left out without breaking the component. | Add defensive access for the 6 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -215,8 +209,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 2 | [ComboboxTriggerInputTest](tests-comboboxtriggerinputtest.md), [SelectChildTriggerTest](tests-selectchildtriggertest.md) |
 | 0.25 | 1 | [PopoverOverlayTest](tests-popoveroverlaytest.md) |
 | 0.25 | 1 | [SelectForceMountTest](tests-selectforcemounttest.md) |
-| 0.25 | 1 | [TooltipForceMountTest](tests-tooltipforcemounttest.md) |
 | 0.25 | 1 | [ToolbarTest](tests-toolbartest.md) |
+| 0.25 | 1 | [TooltipForceMountTest](tests-tooltipforcemounttest.md) |
 | 0.25 | 1 | [DateRangePickerTest](tests-daterangepickertest.md) |
 | 0.26 | 1 | [TabsTest](tests-tabstest.md) |
 | 0.26 | 1 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) |
@@ -246,7 +240,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/navigation-menu/navigation-menu-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `e3e45cc41654`
+- Read on 2026-12-04
+- Fingerprint `5ee883bdd6cc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

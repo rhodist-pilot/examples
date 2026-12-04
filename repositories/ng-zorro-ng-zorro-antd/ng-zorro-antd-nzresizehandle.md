@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/list/list-item-cell.ts:NzListItemExtra
   - NG-ZORRO/ng-zorro-antd#components/space/space-compact.component.ts:NzSpaceCompact
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3986d11e03ac
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a157aa639ec7
 ---
 
 # NzResizeHandle
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 34%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -104,12 +104,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -136,9 +130,9 @@ quadrantChart
     y-axis Low quality --> High quality
     NzResizeHandle: [0.93, 0.50] radius: 8, color: #1a7f37
     NzLayout: [0.82, 0.59]
-    NzGraphNode: [0.66, 0.41]
+    NzGraphNode: [0.65, 0.41]
     CdkStep: [0.58, 0.10]
-    NzListItemExtra: [0.51, 0.48]
+    NzListItemExtra: [0.52, 0.48]
     NzSpaceCompact: [0.41, 0.63]
     NzRadioGroup: [0.22, 0.53]
     NzOption: [0.15, 0.47]
@@ -156,7 +150,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
 | 0.24 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.24 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
-| 0.25 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
+| 0.24 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
 | 0.25 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
 | 0.26 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
 | 0.26 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
@@ -165,12 +159,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
 | 0.27 | 11 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 5 more |
 | 0.27 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
-| 0.28 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.28 | 1 | [ThemeEditor](../tusen-ai-naive-ui/naive-ui-themeeditor.md) |
+| 0.28 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.28 | 1 | [PasswordToggleField](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefield.md) |
 | 0.28 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
-| 0.28 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.28 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
+| 0.28 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.28 | 1 | [NzListItemAction](ng-zorro-antd-nzlistitemaction.md) |
 | 0.28 | 1 | [Form](../ant-design-compatible/ant-design-compatible-form.md) |
 | 0.28 | 1 | [InfiniteScroll](../tusen-ai-naive-ui/naive-ui-infinitescroll.md) |
@@ -179,9 +173,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Menu](../tailwindlabs-headlessui/headlessui-react-menu.md) |
 | 0.29 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.29 | 1 | [NotificationEnvironment](../tusen-ai-naive-ui/naive-ui-notificationenvironment.md) |
-| 0.29 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
 | 0.29 | 1 | [Transition](../tailwindlabs-headlessui/headlessui-react-transition.md) |
-| 0.29 | 1 | [AlertDialog](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialog.md) |
+| 0.29 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
+| 0.29 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
 
 > [!NOTE]
 >
@@ -190,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/resizable/resize-handle.component.ts`
-- Read on 2026-12-02
-- Fingerprint `3986d11e03ac`
+- Read on 2026-12-04
+- Fingerprint `a157aa639ec7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

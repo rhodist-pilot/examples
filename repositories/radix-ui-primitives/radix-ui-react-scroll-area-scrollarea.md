@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/checkbox/src/checkbox.tsx:Checkbox
   - radix-ui/primitives#packages/react/radio-group/src/radio.tsx:Radio
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1ecf91d12224
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ece1d4610d9c
 ---
 
 # ScrollArea
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 73% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -123,12 +123,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `packages/react/scroll-area/src/scroll-area.tsx:338` | `no-unused-expressions` | error | Expected expression to be used |
 | `packages/react/scroll-area/src/scroll-area.tsx:340` | `no-unused-expressions` | error | Expected expression to be used |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -161,7 +155,7 @@ quadrantChart
     Tabs: [0.82, 0.79]
     SliderThumb: [0.46, 0.65]
     Popper: [0.43, 0.53]
-    Checkbox +2 tied: [0.28, 0.36]
+    Checkbox +2 tied: [0.29, 0.36]
     Collapsible: [0.14, 0.79]
     Select: [0.13, 0.55]
     NzTreeView: [0.09, 0.90]
@@ -208,8 +202,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [SelectContent](radix-ui-react-select-selectcontent.md) |
 | 0.24 | 3 | [ContextMenu](radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](radix-ui-react-hover-card-hovercard.md) |
 | 0.24 | 3 | [ContextMenuSub](radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](radix-ui-react-menubar-menubarsub.md) |
+| 0.24 | 1 | [Table](../ant-design-ant-design/antd-table.md) |
 | 0.25 | 1 | [PasswordToggleField](radix-ui-react-password-toggle-field-passwordtogglefield.md) |
-| 0.25 | 1 | [Table](../ant-design-ant-design/antd-table.md) |
 
 > [!NOTE]
 >
@@ -218,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/scroll-area/src/scroll-area.tsx`
-- Read on 2026-12-02
-- Fingerprint `1ecf91d12224`
+- Read on 2026-12-04
+- Fingerprint `ece1d4610d9c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

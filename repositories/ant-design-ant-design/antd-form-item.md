@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/typography/Base/index.tsx:Base
   - ant-design/ant-design#components/badge/ScrollNumber.tsx:ScrollNumber
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 795e11e184c6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 31a1739e2e1d
 ---
 
 # Form.Item
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 73% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 7%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -109,7 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,7 +139,7 @@ quadrantChart
     DefaultLoadingIcon: [0.49, 0.77]
     Base: [0.45, 0.48]
     ScrollNumber: [0.15, 0.90]
-    Indicator: [0.10, 0.56]
+    Indicator: [0.11, 0.56]
     SwitcherIconCom: [0.09, 0.54]
     Menu.Divider: [0.08, 0.85]
 ```
@@ -168,36 +167,36 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [FormItemLabel](antd-formitemlabel.md) |
 | 0.32 | 1 | [NoCompactStyle](antd-nocompactstyle.md) |
 | 0.32 | 1 | [BorderBeamEffect](antd-borderbeameffect.md) |
-| 0.32 | 1 | [PurePanel · antd](antd-components-popconfirm-purepanel-purepanel.md) |
 | 0.32 | 1 | [Table.Header](../leboncoin-spark-web/spark-ui-components-table-header.md) |
+| 0.32 | 1 | [PurePanel · antd](antd-components-popconfirm-purepanel-purepanel.md) |
 | 0.32 | 1 | [Carousel](antd-carousel.md) |
 | 0.32 | 1 | [UserAvatar](../leboncoin-spark-android/spark-useravatar.md) |
 | 0.32 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
+| 0.32 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
 | 0.32 | 1 | [SparkUserAvatar](../leboncoin-spark-android/spark-sparkuseravatar.md) |
-| 0.33 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
-| 0.33 | 1 | [Form](antd-form.md) |
 | 0.33 | 1 | [Circle](antd-circle.md) |
+| 0.33 | 1 | [Form](antd-form.md) |
 | 0.33 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
 | 0.33 | 1 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) |
 | 0.33 | 1 | [Collapse](antd-collapse.md) |
 | 0.34 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.34 | 1 | [Input.TextArea](antd-input-textarea.md) |
 | 0.34 | 1 | [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) |
-| 0.34 | 1 | [FormItemInput](antd-formiteminput.md) |
 | 0.34 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
+| 0.34 | 1 | [FormItemInput](antd-formiteminput.md) |
 | 0.34 | 1 | [Drawer](antd-drawer.md) |
-| 0.34 | 1 | [NzTreeNodeSwitcher](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.34 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
-| 0.34 | 1 | [PurePanel · antd](antd-components-modal-purepanel-purepanel.md) |
+| 0.34 | 1 | [NzTreeNodeSwitcher](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.34 | 1 | [NavigationMenuViewport](../mui-base-ui/base-ui-react-navigationmenuviewport.md) |
+| 0.34 | 1 | [PurePanel · antd](antd-components-modal-purepanel-purepanel.md) |
+| 0.34 | 1 | [ComboboxList](../mui-base-ui/base-ui-react-comboboxlist.md) |
 | 0.34 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
 | 0.34 | 1 | [Tree](antd-tree.md) |
-| 0.34 | 1 | [ComboboxList](../mui-base-ui/base-ui-react-comboboxlist.md) |
 
 ## Where these numbers came from
 
 - Source: `components/form/FormItem/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `795e11e184c6`
+- Read on 2026-12-04
+- Fingerprint `31a1739e2e1d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

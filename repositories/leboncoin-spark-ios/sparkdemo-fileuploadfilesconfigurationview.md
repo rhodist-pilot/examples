@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 80.51
+score: 79.77
 dimensions:
   accessibility: null
   api-design: 0.8
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.92
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 7
 failing:
   - component-description
@@ -37,14 +37,14 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/ColorTokensConfigurationItemView.swift:ColorTokensConfigurationItemView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/EnumConfigurationItemView.swift:OptionalEnumConfigurationItemView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a50543330145
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a34e10046654
 ---
 
 # FileUploadFilesConfigurationView
 
-[← all components](../../README.md) · 80.5 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 79.8 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -53,8 +53,8 @@ fingerprint: a50543330145
 ```mermaid
 radar-beta
   title FileUploadFilesConfigurationView
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["FileUploadFilesConfigurationView"]{1.000, 0.800, 0.286, 0.920, 1.000, 1.000, 1.000, 0.000, 0.375, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
+  curve c["FileUploadFilesConfigurationView"]{1.000, 0.800, 0.286, 0.920, 1.000, 1.000, 1.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -62,23 +62,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 3 of 6 | 29%, below threshold |
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -91,13 +89,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 2 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -122,9 +113,9 @@ Section                          "Files"
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [EnumConfigurationItemView](sparkdemo-enumconfigurationitemview.md) | — | 75.9 |
-| [StepperConfigurationItemView](sparkdemo-stepperconfigurationitemview.md) | — | 76.1 |
-| [ToggleConfigurationItemView](sparkdemo-toggleconfigurationitemview.md) | — | 78.8 |
+| [EnumConfigurationItemView](sparkdemo-enumconfigurationitemview.md) | — | 75.0 |
+| [StepperConfigurationItemView](sparkdemo-stepperconfigurationitemview.md) | — | 75.3 |
+| [ToggleConfigurationItemView](sparkdemo-toggleconfigurationitemview.md) | — | 78.1 |
 
 ## How it compares
 
@@ -135,12 +126,12 @@ quadrantChart
     y-axis Low quality --> High quality
     FileUploadFilesConfigurationView: [0.93, 0.50] radius: 8, color: #1a7f37
     TextFieldCommonConfigurationView: [0.82, 0.58]
-    Drawer.Footer: [0.67, 0.42]
+    Drawer.Footer: [0.67, 0.44]
     ColorSchemeConfigurationItemView: [0.63, 0.56]
-    ColorTokensConfigurationItemView: [0.34, 0.36]
+    ColorTokensConfigurationItemView: [0.33, 0.56]
     OptionalEnumConfigurationItemView: [0.26, 0.41]
     EnumConfigurationItemView: [0.25, 0.43]
-    AccordionContent: [0.21, 0.42]
+    AccordionContent: [0.21, 0.43]
     A11yChip: [0.08, 0.10]
 ```
 
@@ -179,7 +170,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Demo/Sources/Core/Scene/Components/Components/FileUpload/Common/Configuration/FileUploadFilesConfigurationView.swift`
-- Read on 2026-12-02
-- Fingerprint `a50543330145`
+- Read on 2026-12-04
+- Fingerprint `a34e10046654`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

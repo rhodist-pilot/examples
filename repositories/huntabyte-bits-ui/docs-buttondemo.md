@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/Viewer/FileUploadPreviewPDFViewer.swift:FileUploadPreviewPDFViewer
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/Viewer/FileUploadPreviewVideoViewer.swift:FileUploadPreviewVideoViewer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d4938607e262
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 93b6aab781df
 ---
 
 # ButtonDemo
@@ -126,14 +126,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ButtonDemo: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccordionDemoMultiple +2 tied: [0.82, 0.77]
-    FileUploadPreviewPDFViewer +2 tied: [0.57, 0.90]
-    DialogOpenOnMountTest +1 tied: [0.43, 0.66]
-    DropdownMenuDemoTransition: [0.37, 0.56]
-    ToggleGroupDemo: [0.32, 0.56]
-    DropdownMenuInitiallyOpenTest +1 tied: [0.12, 0.69]
-    PopoverMultipleTriggersTest +3 tied: [0.09, 0.83]
-    AspectRatioDemo: [0.08, 0.72]
+    AccordionDemoMultiple +2 tied: [0.82, 0.79]
+    FileUploadPreviewPDFViewer +2 tied: [0.59, 0.90]
+    DialogOpenOnMountTest +1 tied: [0.43, 0.67]
+    DropdownMenuDemoTransition: [0.37, 0.57]
+    ToggleGroupDemo: [0.32, 0.57]
+    DropdownMenuInitiallyOpenTest +1 tied: [0.12, 0.71]
+    PopoverMultipleTriggersTest +3 tied: [0.09, 0.86]
+    AspectRatioDemo: [0.08, 0.74]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,7 +167,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/button-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `d4938607e262`
+- Read on 2026-12-04
+- Fingerprint `93b6aab781df`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

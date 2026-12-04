@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/select/src/select.tsx:SelectArrow
   - radix-ui/primitives#packages/react/scroll-area/src/scroll-area.tsx:ScrollArea
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9c548705a375
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 405ae1943e56
 ---
 
 # Select
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -127,12 +127,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `packages/react/select/src/select.tsx:1547` | `no-unused-vars` | error | Variable 'className' is declared but never used. Unused variables should start with a '_'. |
 | `packages/react/select/src/select.tsx:1547` | `no-unused-vars` | error | Variable 'style' is declared but never used. Unused variables should start with a '_'. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -159,7 +153,7 @@ quadrantChart
     Select: [0.93, 0.50] radius: 8, color: #1a7f37
     Toast: [0.82, 0.31]
     SelectPortal: [0.44, 0.50]
-    NavigationMenu: [0.41, 0.90]
+    NavigationMenu: [0.40, 0.90]
     SelectArrow: [0.29, 0.67]
     ScrollArea: [0.29, 0.39]
     SelectContent: [0.28, 0.45]
@@ -183,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [SelectContent](radix-ui-react-select-selectcontent.md) |
 | 0.20 | 1 | [SliderThumb](radix-ui-react-slider-sliderthumb.md) |
 | 0.21 | 3 | [NavigationMenuContent](radix-ui-react-navigation-menu-navigationmenucontent.md), [NavigationMenuIndicator](radix-ui-react-navigation-menu-navigationmenuindicator.md), [NavigationMenuViewport](radix-ui-react-navigation-menu-navigationmenuviewport.md) |
-| 0.22 | 3 | [Checkbox](radix-ui-react-checkbox-checkbox.md), [Radio](radix-ui-react-radio-group-radio.md), [Switch](radix-ui-react-switch-switch.md) |
+| 0.21 | 3 | [Checkbox](radix-ui-react-checkbox-checkbox.md), [Radio](radix-ui-react-radio-group-radio.md), [Switch](radix-ui-react-switch-switch.md) |
 | 0.22 | 2 | [SelectScrollDownButton](radix-ui-react-select-selectscrolldownbutton.md), [SelectScrollUpButton](radix-ui-react-select-selectscrollupbutton.md) |
 | 0.22 | 1 | [ToastAction](radix-ui-react-toast-toastaction.md) |
 | 0.22 | 1 | [Popper](radix-ui-react-popper-popper.md) |
@@ -207,8 +201,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [Avatar](radix-ui-react-avatar-avatar.md) |
 | 0.27 | 1 | [Dialog · @radix-ui/react-dialog](radix-ui-react-dialog-dialog.md) |
 | 0.27 | 1 | [TabsContent](radix-ui-react-tabs-tabscontent.md) |
-| 0.27 | 1 | [Popover](radix-ui-react-popover-popover.md) |
 | 0.27 | 1 | [ToastProvider](radix-ui-react-toast-toastprovider.md) |
+| 0.27 | 1 | [Popover](radix-ui-react-popover-popover.md) |
 | 0.27 | 1 | [Collapsible](radix-ui-react-collapsible-collapsible.md) |
 
 > [!NOTE]
@@ -218,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/select/src/select.tsx`
-- Read on 2026-12-02
-- Fingerprint `9c548705a375`
+- Read on 2026-12-04
+- Fingerprint `405ae1943e56`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

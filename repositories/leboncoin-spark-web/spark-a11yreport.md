@@ -49,9 +49,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/navigation-menu-demo-force-mount.svelte:NavigationMenuDemoForceMount
   - huntabyte/bits-ui#docs/src/lib/components/demos/navigation-menu-no-hover-demo.svelte:NavigationMenuNoHoverDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e23f5520790e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c044023e9cee
 ---
 
 # A11yReport
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 40%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 4 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -113,12 +113,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -159,8 +153,8 @@ quadrantChart
     y-axis Low quality --> High quality
     A11yReport: [0.93, 0.50] radius: 8, color: #1a7f37
     TooltipDemoSkipDelay: [0.82, 0.71]
-    NavigationMenuNoViewportDemo: [0.80, 0.73]
-    NavigationMenuDemo +2 tied: [0.74, 0.73]
+    NavigationMenuNoViewportDemo: [0.81, 0.73]
+    NavigationMenuDemo +2 tied: [0.75, 0.73]
     NavigationMenuSubmenuDemo: [0.41, 0.73]
     Page · repo/ssr-testing: [0.33, 0.69]
     NavigationMenuSubmenuViewportDemo: [0.29, 0.73]
@@ -198,15 +192,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [Side](../ng-zorro-ng-zorro-antd/ng-zorro-antd-side.md) |
 | 0.33 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-tabs-page-page.md) |
 | 0.33 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-toast-page-page.md) |
-| 0.33 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.33 | 1 | [PopoverDemoHover](../huntabyte-bits-ui/docs-popoverdemohover.md) |
+| 0.33 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.33 | 1 | [DataAttrsValueContentMobile](../huntabyte-bits-ui/docs-dataattrsvaluecontentmobile.md) |
 | 0.33 | 1 | [AdaptativeStackIllustrationView](../leboncoin-spark-ios/sparkdemo-adaptativestackillustrationview.md) |
 | 0.33 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) |
 | 0.34 | 1 | [A11yTextLink](spark-a11ytextlink.md) |
 | 0.34 | 2 | [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) |
-| 0.34 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-tooltip-page-page.md) |
 | 0.34 | 1 | [PropsTable](../huntabyte-bits-ui/docs-propstable.md) |
+| 0.34 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-tooltip-page-page.md) |
 | 0.34 | 1 | [ContextMenuDemoNested](../huntabyte-bits-ui/docs-contextmenudemonested.md) |
 | 0.34 | 1 | [NzListItemActions](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemactions.md) |
 | 0.34 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-form-page-page.md) |
@@ -220,7 +214,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `documentation/helpers/A11yReport/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `e23f5520790e`
+- Read on 2026-12-04
+- Fingerprint `c044023e9cee`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

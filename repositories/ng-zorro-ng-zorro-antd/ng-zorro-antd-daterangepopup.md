@@ -51,9 +51,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/calendar/calendar-header.component.ts:NzCalendarHeader
   - NG-ZORRO/ng-zorro-antd#components/cron-expression/cron-expression-preview.component.ts:NzCronExpressionPreview
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d4f25e8c0b36
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b1f69d5b139f
 ---
 
 # DateRangePopup
@@ -83,7 +83,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 70% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 4 | 18%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -125,12 +125,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 288578 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 41289 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 11 elements, nested 3 deep: 1 interactive, 5 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -168,13 +162,13 @@ quadrantChart
     y-axis Low quality --> High quality
     DateRangePopup: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCascaderOption: [0.82, 0.43]
-    NzSelectTopControl: [0.48, 0.14]
-    NzOptionItem: [0.28, 0.10]
+    NzSelectTopControl: [0.49, 0.14]
+    NzOptionItem: [0.29, 0.10]
     NzCalendarHeader: [0.23, 0.12]
-    NzCronExpressionPreview: [0.15, 0.24]
+    NzCronExpressionPreview: [0.14, 0.24]
     InnerPopup: [0.10, 0.26]
-    Statistic: [0.09, 0.22]
-    TransferListItem · naive-ui: [0.08, 0.21]
+    Statistic: [0.09, 0.30]
+    TransferListItem · naive-ui: [0.08, 0.29]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -196,40 +190,40 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.51 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.51 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
 | 0.51 | 1 | [NzSliderHandle](ng-zorro-antd-nzsliderhandle.md) |
-| 0.51 | 1 | [CalendarFooter](ng-zorro-antd-calendarfooter.md) |
 | 0.51 | 1 | [ColorSelector](../leboncoin-spark-android/spark-catalog-colorselector.md) |
+| 0.51 | 1 | [CalendarFooter](ng-zorro-antd-calendarfooter.md) |
 | 0.51 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.51 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
 | 0.52 | 1 | [NgAntdColorPicker](ng-zorro-antd-ngantdcolorpicker.md) |
 | 0.52 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.52 | 1 | [FixedWidgets](ng-zorro-antd-fixedwidgets.md) |
 | 0.52 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
-| 0.52 | 1 | [Transfer.Operation](../ant-design-ant-design/antd-transfer-operation.md) |
 | 0.52 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
+| 0.52 | 1 | [Transfer.Operation](../ant-design-ant-design/antd-transfer-operation.md) |
 | 0.52 | 1 | [ColorInput](../ant-design-ant-design/antd-colorinput.md) |
 | 0.52 | 1 | [NzTreeNodeCheckbox](ng-zorro-antd-nztreenodecheckbox.md) |
 | 0.52 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
 | 0.52 | 1 | [UploadFile](../tusen-ai-naive-ui/naive-ui-uploadfile.md) |
 | 0.52 | 1 | [PanelHeader](../tusen-ai-naive-ui/naive-ui-panelheader.md) |
 | 0.52 | 1 | [NzTreeNodeTitle](ng-zorro-antd-nztreenodetitle.md) |
-| 0.52 | 1 | [NzRateItem](ng-zorro-antd-nzrateitem.md) |
 | 0.52 | 1 | [Tab](../tusen-ai-naive-ui/naive-ui-tab.md) |
 | 0.52 | 1 | [NzTableFilter](ng-zorro-antd-nztablefilter.md) |
 | 0.52 | 1 | [NzTableSelection](ng-zorro-antd-nztableselection.md) |
+| 0.52 | 1 | [NzRateItem](ng-zorro-antd-nzrateitem.md) |
 | 0.52 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.52 | 1 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) |
 | 0.53 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
 | 0.53 | 1 | [ListItem](../ant-design-ant-design/antd-components-upload-uploadlist-listitem-listitem.md) |
 | 0.53 | 1 | [ColorTrigger](../ant-design-ant-design/antd-colortrigger.md) |
-| 0.53 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.53 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
+| 0.53 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.53 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.53 | 1 | [QRCode](../ant-design-ant-design/antd-qrcode.md) |
 
 ## Where these numbers came from
 
 - Source: `components/date-picker/date-range-popup.component.ts`
-- Read on 2026-12-02
-- Fingerprint `d4f25e8c0b36`
+- Read on 2026-12-04
+- Fingerprint `b1f69d5b139f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

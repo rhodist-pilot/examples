@@ -42,9 +42,9 @@ similar:
   - sveltejs/kit#tests/src/tests/utilities/bits-config/bits-config-dir-inherit-test.svelte:BitsConfigDirInheritTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-custom-anchor.svelte:TooltipDemoCustomAnchor
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9c6ad3d5bcbc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1796a4d73a95
 ---
 
 # ToggleDemo
@@ -130,11 +130,11 @@ quadrantChart
     ToggleDemo: [0.93, 0.50] radius: 8, color: #1a7f37
     SwitchDemo: [0.82, 0.51]
     CheckboxDemo +1 tied: [0.62, 0.50]
-    BitsConfigDirInheritTest: [0.54, 0.67]
-    TooltipDemoCustomAnchor: [0.25, 0.50]
+    BitsConfigDirInheritTest: [0.53, 0.67]
+    TooltipDemoCustomAnchor: [0.24, 0.50]
     DateTimePicker: [0.23, 0.61]
-    BorderIllustrationView +2 tied: [0.20, 0.90]
-    LabeledSwitchGroupExample: [0.19, 0.59]
+    BorderIllustrationView +2 tied: [0.19, 0.90]
+    LabeledSwitchGroupExample: [0.18, 0.56]
     ColorItemShape: [0.08, 0.89]
 ```
 
@@ -173,9 +173,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 2 | [LabeledCheckboxGroupExample](../leboncoin-spark-android/spark-catalog-labeledcheckboxgroupexample.md), [LabeledRadioButtonGroupExample](../leboncoin-spark-android/spark-catalog-labeledradiobuttongroupexample.md) |
 | 0.13 | 2 | [ContextMenuDemoTransition](docs-contextmenudemotransition.md), [TooltipDemo](docs-tooltipdemo.md) |
 | 0.13 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
+| 0.13 | 1 | [OpenInStackblitz](docs-openinstackblitz.md) |
 | 0.13 | 1 | [FileUploadPreviewGroupComponentView](../leboncoin-spark-ios/sparkdemo-fileuploadpreviewgroupcomponentview.md) |
 | 0.13 | 4 | [SliderDemoMultiple](docs-sliderdemomultiple.md), [SliderDemoThumbLabels](docs-sliderdemothumblabels.md), [SliderDemoTickLabels](docs-sliderdemoticklabels.md), [SliderDemoTicks](docs-sliderdemoticks.md) |
-| 0.13 | 1 | [OpenInStackblitz](docs-openinstackblitz.md) |
 
 > [!NOTE]
 >
@@ -184,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/toggle-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `9c6ad3d5bcbc`
+- Read on 2026-12-04
+- Fingerprint `1796a4d73a95`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

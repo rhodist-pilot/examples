@@ -43,9 +43,9 @@ similar:
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-scroll-container-test.svelte:TooltipScrollContainerTest
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-close.component.ts:NzModalClose
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 27378196f522
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b762f24ac687
 ---
 
 # NzModalContainer
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Dependency weight | Performance | 21% | The component delivers 371.4 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Compressed bundle size | Performance | 24% | Gzipped bundle is 25859 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 8 elements, nested 5 deep: 2 interactive, 4 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -152,12 +146,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzModalContainer: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogShadowFieldTest: [0.82, 0.45]
-    CarouselArrow: [0.55, 0.16]
+    CarouselArrow: [0.54, 0.22]
     Button · playground-vue: [0.48, 0.21]
     TooltipScrollContainerTest: [0.44, 0.43]
     NzModalClose: [0.40, 0.64]
-    CopyCodeButton: [0.23, 0.16]
-    NDialog: [0.18, 0.26]
+    CopyCodeButton: [0.24, 0.16]
+    NDialog: [0.18, 0.32]
     FocusTrap: [0.08, 0.10]
 ```
 
@@ -193,16 +187,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [TooltipDemoCustom](../huntabyte-bits-ui/docs-tooltipdemocustom.md) |
 | 0.37 | 1 | [LinkPreviewForceMountTest](../sveltejs-kit/tests-linkpreviewforcemounttest.md) |
 | 0.37 | 2 | [ComboboxTriggerInputTest](../sveltejs-kit/tests-comboboxtriggerinputtest.md), [SelectChildTriggerTest](../sveltejs-kit/tests-selectchildtriggertest.md) |
-| 0.37 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
 | 0.37 | 1 | [PortalDemo](../huntabyte-bits-ui/docs-portaldemo.md) |
 | 0.37 | 1 | [AvatarTest](../sveltejs-kit/tests-avatartest.md) |
-| 0.38 | 1 | [TextFieldAddonsUIView](../leboncoin-spark-ios/spark-textfieldaddonsuiview.md) |
 | 0.38 | 1 | [TooltipTriggerTeardownTest](../sveltejs-kit/tests-tooltiptriggerteardowntest.md) |
 | 0.38 | 1 | [LinkPreviewTest](../sveltejs-kit/tests-linkpreviewtest.md) |
 | 0.38 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
-| 0.38 | 5 | [DateHeader](ng-zorro-antd-dateheader.md), [DecadeHeader](ng-zorro-antd-decadeheader.md), [MonthHeader](ng-zorro-antd-monthheader.md), [QuarterHeader](ng-zorro-antd-quarterheader.md), [YearHeader](ng-zorro-antd-yearheader.md) |
 | 0.38 | 1 | [DialogShadowRootTest](../sveltejs-kit/tests-dialogshadowroottest.md) |
+| 0.38 | 5 | [DateHeader](ng-zorro-antd-dateheader.md), [DecadeHeader](ng-zorro-antd-decadeheader.md), [MonthHeader](ng-zorro-antd-monthheader.md), [QuarterHeader](ng-zorro-antd-quarterheader.md), [YearHeader](ng-zorro-antd-yearheader.md) |
 | 0.38 | 2 | [MeterTest](../sveltejs-kit/tests-metertest.md), [ProgressTest](../sveltejs-kit/tests-progresstest.md) |
+| 0.38 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
+| 0.38 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 
 > [!NOTE]
 >
@@ -211,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/modal/modal-container.component.ts`
-- Read on 2026-12-02
-- Fingerprint `27378196f522`
+- Read on 2026-12-04
+- Fingerprint `b762f24ac687`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

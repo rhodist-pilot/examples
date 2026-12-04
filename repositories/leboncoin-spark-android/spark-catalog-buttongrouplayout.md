@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 56.4
+version: 5.1.0
+score: 54.29
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: 0.4444
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -43,14 +43,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/card/CardConfigurator.kt:CardContent
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/card/CardHighlightedConfigurator.kt:CardContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 71e2909ad784
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: be6aa8d1561e
 ---
 
 # ButtonGroupLayout
 
-[← all components](../../README.md) · 56.4 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 54.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -60,7 +60,7 @@ fingerprint: 71e2909ad784
 radar-beta
   title ButtonGroupLayout
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["ButtonGroupLayout"]{0.629, 0.833, 0.071, 0.000, 0.333, 1.000, 1.000, 0.444, 1.000, 1.000}
+  curve c["ButtonGroupLayout"]{0.629, 0.833, 0.071, 0.000, 0.000, 1.000, 1.000, 0.444, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 3 | 44%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -94,7 +94,7 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: title, modifier, content. |
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: content (slot). |
 | Right-to-left layout | Internationalization | 0% | Every directional style follows the direction of the text. | Replace the 1 physical directional propert(ies) with logical equivalents (inline-start, inline-end), which follow text direction automatically. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
@@ -108,7 +108,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,7 +132,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ButtonGroup](spark-catalog-buttongroup.md) | 63.6 |
+| [ButtonGroup](spark-catalog-buttongroup.md) | 61.3 |
 
 ## How it compares
 
@@ -143,14 +142,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ButtonGroupLayout: [0.93, 0.50] radius: 8, color: #1a7f37
-    CatalogTabBar: [0.82, 0.44]
-    WipIllustration: [0.74, 0.58]
-    BenchmarkExampleItem: [0.72, 0.41]
-    CardContent · spark-catalog +1 tied: [0.47, 0.56]
-    ColorItemView: [0.21, 0.79]
-    Carousel.Slides: [0.18, 0.90]
-    SparkUITag: [0.13, 0.68]
-    SparkUISegmentedGauge: [0.08, 0.88]
+    CatalogTabBar: [0.82, 0.45]
+    WipIllustration: [0.74, 0.65]
+    BenchmarkExampleItem: [0.73, 0.49]
+    CardContent · spark-catalog +1 tied: [0.48, 0.63]
+    ColorItemView: [0.22, 0.77]
+    Carousel.Slides: [0.18, 0.89]
+    SparkUIDivider: [0.08, 0.90]
+    LabeledCheckboxGroupHorizontalExample +1 tied: [0.08, 0.63]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,13 +166,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 2 | [CardContent · spark-catalog](spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
 | 0.24 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
 | 0.24 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
-| 0.24 | 1 | [SparkUITag](../leboncoin-spark-ios/spark-sparkuitag.md) |
-| 0.24 | 1 | [SparkUISegmentedGauge](../leboncoin-spark-ios/spark-sparkuisegmentedgauge.md) |
 | 0.24 | 1 | [SparkUIDivider](../leboncoin-spark-ios/spark-sparkuidivider.md) |
 | 0.24 | 2 | [LabeledCheckboxGroupHorizontalExample](spark-catalog-labeledcheckboxgrouphorizontalexample.md), [LabeledRadioButtonGroupHorizontalExample](spark-catalog-labeledradiobuttongrouphorizontalexample.md) |
 | 0.24 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
 | 0.24 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
 | 0.24 | 1 | [EnergyRatingExample](spark-catalog-energyratingexample.md) |
+| 0.25 | 1 | [SparkUITag](../leboncoin-spark-ios/spark-sparkuitag.md) |
 | 0.25 | 1 | [FilterExample](spark-catalog-filterexample.md) |
 | 0.25 | 1 | [MultiRowExample](spark-catalog-multirowexample.md) |
 | 0.25 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
@@ -189,13 +187,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [LabelledDivider](spark-labelleddivider.md) |
 | 0.26 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.26 | 1 | [ScenarioShowcase](catalog-scenarioshowcase.md) |
+| 0.26 | 1 | [SparkUISegmentedGauge](../leboncoin-spark-ios/spark-sparkuisegmentedgauge.md) |
 | 0.26 | 3 | [PulseColorsExample](spark-catalog-pulsecolorsexample.md), [PulseShapesExample](spark-catalog-pulseshapesexample.md), [PulseTimingExample](spark-catalog-pulsetimingexample.md) |
 | 0.26 | 1 | [ShakePresetsExample](spark-catalog-shakepresetsexample.md) |
 | 0.26 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
 | 0.26 | 1 | [PriceLevelExample](spark-catalog-pricelevelexample.md) |
-| 0.27 | 1 | [SparkUISnackbar](../leboncoin-spark-ios/spark-sparkuisnackbar.md) |
-| 0.27 | 1 | [BasicPulseExample](spark-catalog-basicpulseexample.md) |
+| 0.26 | 1 | [BasicPulseExample](spark-catalog-basicpulseexample.md) |
 | 0.27 | 1 | [IconWrapper](../ant-design-ant-design/antd-iconwrapper.md) |
+| 0.27 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 
 > [!NOTE]
 >
@@ -204,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/ButtonGroup.kt`
-- Read on 2026-12-02
-- Fingerprint `71e2909ad784`
+- Read on 2026-12-04
+- Fingerprint `be6aa8d1561e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

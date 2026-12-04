@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/input-otp/InputOTPSeparator.tsx:InputOTP.Separator
   - tusen-ai/naive-ui#src/data-table/src/MainTable.tsx:MainTable
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 05e767912a66
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 173ff74df242
 ---
 
 # Skeleton.Button
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,14 +125,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Skeleton.Button: [0.93, 0.50] radius: 8, color: #1a7f37
-    Skeleton.Input: [0.82, 0.45]
-    DropdownMenu: [0.26, 0.34]
-    NotificationContainer: [0.20, 0.26]
-    InputOTP.Separator: [0.13, 0.49]
-    MainTable: [0.11, 0.36]
-    Message: [0.11, 0.21]
-    Skeleton.Avatar: [0.08, 0.53]
-    Home · playground-react +2 tied: [0.08, 0.10]
+    Skeleton.Input: [0.82, 0.42]
+    DropdownMenu: [0.26, 0.30]
+    NotificationContainer: [0.20, 0.18]
+    InputOTP.Separator: [0.13, 0.50]
+    MainTable: [0.11, 0.33]
+    Message: [0.10, 0.10]
+    Skeleton.Avatar: [0.08, 0.55]
+    CascaderSubmenu: [0.08, 0.18]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -151,10 +150,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
 | 0.16 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 | 0.17 | 1 | [Skeleton.Avatar](antd-skeleton-avatar.md) |
-| 0.17 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.17 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
-| 0.17 | 1 | [PurePanel](antd-components-tooltip-purepanel-purepanel.md) |
+| 0.17 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.17 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
+| 0.17 | 1 | [PurePanel](antd-components-tooltip-purepanel-purepanel.md) |
 | 0.17 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.17 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.17 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
@@ -177,8 +176,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [NzAutocompleteOptgroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzautocompleteoptgroup.md) |
 | 0.19 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
 | 0.19 | 1 | [NzMessageContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) |
-| 0.19 | 1 | [Stepper.Input](../leboncoin-spark-web/spark-ui-components-stepper-input.md) |
 | 0.19 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
+| 0.19 | 1 | [Stepper.Input](../leboncoin-spark-web/spark-ui-components-stepper-input.md) |
 | 0.19 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
 | 0.19 | 1 | [DataTable](../tusen-ai-naive-ui/naive-ui-datatable.md) |
 
@@ -189,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/skeleton/Button.tsx`
-- Read on 2026-12-02
-- Fingerprint `05e767912a66`
+- Read on 2026-12-04
+- Fingerprint `173ff74df242`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

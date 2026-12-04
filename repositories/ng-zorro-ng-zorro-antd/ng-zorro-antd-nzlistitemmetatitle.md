@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/markdown/h3.svelte:H3
   - huntabyte/bits-ui#docs/src/lib/components/markdown/h4.svelte:H4
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4f08399bad27
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7a8085223f69
 ---
 
 # NzListItemMetaTitle
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -105,12 +105,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 57001 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 49% | Gzipped bundle is 10333 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -133,8 +127,8 @@ quadrantChart
     y-axis Low quality --> High quality
     NzListItemMetaTitle: [0.93, 0.50] radius: 8, color: #1a7f37
     AlertTitle +7 tied: [0.82, 0.10]
-    AccordionHeader: [0.34, 0.43]
-    NzCardTab: [0.32, 0.50]
+    AccordionHeader: [0.35, 0.43]
+    NzCardTab: [0.31, 0.50]
     RenderBlock: [0.29, 0.14]
     NzImageGroup: [0.19, 0.54]
     NzOptionGroup: [0.09, 0.54]
@@ -174,7 +168,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/list/list-item-meta-cell.ts`
-- Read on 2026-12-02
-- Fingerprint `4f08399bad27`
+- Read on 2026-12-04
+- Fingerprint `7a8085223f69`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

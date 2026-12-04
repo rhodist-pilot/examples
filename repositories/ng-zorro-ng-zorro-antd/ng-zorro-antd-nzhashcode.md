@@ -47,9 +47,9 @@ similar:
   - ant-design/antd-token-previewer#es/ThemeEditor.js:ThemeEditor
   - NG-ZORRO/ng-zorro-antd#components/breadcrumb/breadcrumb.component.ts:NzBreadCrumb
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 557a3944c518
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 50e5f0318313
 ---
 
 # NzHashCode
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 60% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -107,12 +107,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -243,11 +237,11 @@ quadrantChart
     y-axis Low quality --> High quality
     NzHashCode: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCheckList: [0.82, 0.60]
-    Layout: [0.43, 0.90]
-    NzQRCode: [0.35, 0.86]
+    Layout: [0.42, 0.90]
+    NzQRCode: [0.34, 0.86]
     ThemeEditor: [0.33, 0.37]
     NzBreadCrumb: [0.24, 0.80]
-    Toast: [0.12, 0.37]
+    Toast: [0.12, 0.39]
     NzGraphEdge: [0.10, 0.55]
     NzResult: [0.08, 0.61]
 ```
@@ -270,15 +264,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [NzResult](ng-zorro-antd-nzresult.md) |
 | 0.41 | 1 | [Popover · playground-vue](../tailwindlabs-headlessui/playground-vue-popover.md) |
 | 0.41 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
-| 0.42 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.42 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.42 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.42 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.42 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.42 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.42 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
-| 0.43 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
-| 0.43 | 1 | [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) |
-| 0.43 | 2 | [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackconsole.md), [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackconsole.md) |
+| 0.42 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
+| 0.42 | 2 | [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackconsole.md), [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackconsole.md) |
+| 0.42 | 1 | [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) |
 | 0.43 | 1 | [Popover · @spark-ui/components](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.43 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.43 | 1 | [DropdownMenuMultipleTest](../sveltejs-kit/tests-dropdownmenumultipletest.md) |
@@ -297,7 +291,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 2 | [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackpreview.md), [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackpreview.md) |
 | 0.44 | 1 | [PropsTable](../huntabyte-bits-ui/docs-propstable.md) |
 | 0.44 | 1 | [AppearExample](../tailwindlabs-headlessui/playground-react-appearexample.md) |
-| 0.44 | 1 | [Callout](../leboncoin-spark-web/spark-callout.md) |
+| 0.44 | 1 | [Radio](../ant-design-ant-design/antd-radio.md) |
 
 > [!NOTE]
 >
@@ -306,7 +300,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/hash-code/hash-code.component.ts`
-- Read on 2026-12-02
-- Fingerprint `557a3944c518`
+- Read on 2026-12-04
+- Fingerprint `50e5f0318313`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

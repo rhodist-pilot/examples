@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/affix/index.tsx:Affix
   - ant-design/ant-design#components/button/ButtonGroup.tsx:Button.Group
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4c4b3c0db656
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 720a368c012a
 ---
 
 # BackTop
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 68% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,9 +133,9 @@ quadrantChart
     Breadcrumb.Item: [0.62, 0.55]
     Indicator: [0.60, 0.10]
     Affix: [0.31, 0.53]
-    Button.Group: [0.16, 0.57]
-    NotificationProvider: [0.15, 0.28]
-    LinkBox.Raised: [0.15, 0.60]
+    Button.Group: [0.17, 0.57]
+    NotificationProvider: [0.16, 0.35]
+    LinkBox.Raised: [0.15, 0.62]
     ScrollNumber: [0.08, 0.61]
 ```
 
@@ -157,8 +156,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.29 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.29 | 1 | [Dropdown.Button](antd-dropdown-button.md) |
-| 0.29 | 1 | [FileUploadButton](../leboncoin-spark-android/spark-fileuploadbutton.md) |
 | 0.29 | 1 | [NzTextareaCount](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztextareacount.md) |
+| 0.29 | 1 | [FileUploadButton](../leboncoin-spark-android/spark-fileuploadbutton.md) |
 | 0.29 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.30 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.30 | 1 | [TabsButton](../tusen-ai-naive-ui/naive-ui-tabsbutton.md) |
@@ -174,15 +173,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [NzColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcolorblock.md) |
 | 0.31 | 2 | [ListItem](../leboncoin-spark-android/spark-listitem.md), [SparkListItem](../leboncoin-spark-android/spark-sparklistitem.md) |
 | 0.31 | 1 | [NzTreeDropIndicator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreedropindicator.md) |
-| 0.31 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
 | 0.31 | 1 | [NzCountdown](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcountdown.md) |
+| 0.31 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
 | 0.31 | 1 | [Vertical](../leboncoin-spark-android/spark-vertical.md) |
 | 0.31 | 1 | [Horizontal](../leboncoin-spark-android/spark-horizontal.md) |
-| 0.32 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
+| 0.31 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.32 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
 | 0.32 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
-| 0.32 | 1 | [NavigationBar](../leboncoin-spark-android/spark-navigationbar.md) |
 | 0.32 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
+| 0.32 | 1 | [NavigationBar](../leboncoin-spark-android/spark-navigationbar.md) |
 
 > [!NOTE]
 >
@@ -191,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/float-button/BackTop.tsx`
-- Read on 2026-12-02
-- Fingerprint `4c4b3c0db656`
+- Read on 2026-12-04
+- Fingerprint `720a368c012a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

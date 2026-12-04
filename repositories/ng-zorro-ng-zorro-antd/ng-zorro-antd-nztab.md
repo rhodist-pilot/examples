@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/descriptions/descriptions-item.component.ts:NzDescriptionsItem
   - NG-ZORRO/ng-zorro-antd#components/splitter/splitter-panel.component.ts:NzSplitterPanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 59288b4ab0f8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 49b6493ca0a9
 ---
 
 # NzTab
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -100,12 +100,6 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Typed inputs | API Design | 67% | Every input declares its type. | Add types to every public input. Untyped: nzClosable, nzDisabled, nzForceRender. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 1 deep: 0 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -128,11 +122,11 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTab: [0.93, 0.50] radius: 8, color: #1a7f37
     CdkStep: [0.82, 0.10]
-    NzOption: [0.50, 0.37]
-    NzAnchor: [0.48, 0.36]
+    NzOption: [0.51, 0.37]
+    NzAnchor: [0.49, 0.36]
     NzDescriptionsItem: [0.18, 0.45]
     NzSplitterPanel: [0.18, 0.38]
-    NzResizeHandle: [0.14, 0.39]
+    NzResizeHandle: [0.15, 0.39]
     NzOptionGroup: [0.08, 0.50]
     NzAffix: [0.08, 0.23]
 ```
@@ -156,22 +150,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [NzCommentAction](ng-zorro-antd-nzcommentaction.md) |
 | 0.42 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.42 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
-| 0.43 | 1 | [NzListItemMeta](ng-zorro-antd-nzlistitemmeta.md) |
 | 0.43 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
+| 0.43 | 1 | [NzListItemMeta](ng-zorro-antd-nzlistitemmeta.md) |
 | 0.43 | 1 | [ScrollAreaScrollbarShared](../huntabyte-bits-ui/bits-ui-scrollareascrollbarshared.md) |
 | 0.43 | 1 | [NzCardTab](ng-zorro-antd-nzcardtab.md) |
 | 0.43 | 1 | [NzWatermark](ng-zorro-antd-nzwatermark.md) |
-| 0.44 | 1 | [NzImageGroup](ng-zorro-antd-nzimagegroup.md) |
+| 0.43 | 1 | [NzImageGroup](ng-zorro-antd-nzimagegroup.md) |
 | 0.44 | 1 | [Popover](../tailwindlabs-headlessui/headlessui-vue-popover.md) |
 | 0.44 | 1 | [VisuallyHidden](../huntabyte-bits-ui/bits-ui-visuallyhidden.md) |
+| 0.44 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.44 | 1 | [AccordionItem](../huntabyte-bits-ui/bits-ui-accordionitem.md) |
 | 0.44 | 1 | [NzThead](ng-zorro-antd-nzthead.md) |
-| 0.44 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.44 | 3 | [MenuItem](../huntabyte-bits-ui/bits-ui-menuitem.md), [Meter](../huntabyte-bits-ui/bits-ui-meter.md), [Progress](../huntabyte-bits-ui/bits-ui-progress.md) |
 | 0.44 | 5 | [AccordionContent](../huntabyte-bits-ui/bits-ui-accordioncontent.md), [CollapsibleContent](../huntabyte-bits-ui/bits-ui-collapsiblecontent.md), [CommandGroup](../huntabyte-bits-ui/bits-ui-commandgroup.md), [Separator](../huntabyte-bits-ui/bits-ui-separator.md), [Toolbar](../huntabyte-bits-ui/bits-ui-toolbar.md) |
 | 0.44 | 1 | [ScrollArea · docs](../huntabyte-bits-ui/docs-scrollarea.md) |
-| 0.44 | 1 | [ScrollArea · bits-ui](../huntabyte-bits-ui/bits-ui-scrollarea.md) |
 | 0.44 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
+| 0.44 | 1 | [ScrollArea · bits-ui](../huntabyte-bits-ui/bits-ui-scrollarea.md) |
 | 0.44 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
 | 0.44 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
 | 0.44 | 1 | [MenuRadioItem](../huntabyte-bits-ui/bits-ui-menuradioitem.md) |
@@ -185,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tabs/tab.component.ts`
-- Read on 2026-12-02
-- Fingerprint `59288b4ab0f8`
+- Read on 2026-12-04
+- Fingerprint `49b6493ca0a9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

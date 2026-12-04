@@ -42,9 +42,9 @@ similar:
   - ant-design/ant-design#components/empty/index.tsx:Empty
   - ant-design/ant-design#components/color-picker/components/ColorTrigger.tsx:ColorTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 748c50f5a6f4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 182ec31a41c5
 ---
 
 # Statistic
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 60% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 13%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -145,11 +144,11 @@ quadrantChart
     Statistic: [0.93, 0.50] radius: 8, color: #1a7f37
     Result: [0.82, 0.49]
     Badge.Ribbon: [0.74, 0.51]
-    DrawerPanel: [0.65, 0.28]
+    DrawerPanel: [0.64, 0.28]
     Empty: [0.55, 0.42]
     ColorTrigger: [0.54, 0.10]
-    InternalBreadcrumbItem: [0.40, 0.53]
-    Item: [0.29, 0.50]
+    InternalBreadcrumbItem: [0.39, 0.53]
+    Item: [0.30, 0.50]
     Card.Meta: [0.08, 0.58]
 ```
 
@@ -185,27 +184,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [OverrideProvider](antd-overrideprovider.md) |
 | 0.45 | 1 | [Meta](antd-meta.md) |
 | 0.45 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
-| 0.45 | 1 | [Carousel](antd-carousel.md) |
-| 0.45 | 1 | [FloatButtonGroup](antd-floatbuttongroup.md) |
 | 0.45 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
+| 0.45 | 1 | [FloatButtonGroup](antd-floatbuttongroup.md) |
 | 0.45 | 1 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) |
+| 0.45 | 1 | [Carousel](antd-carousel.md) |
 | 0.45 | 1 | [Space](antd-space.md) |
 | 0.45 | 1 | [Sources](../ant-design-x/ant-design-x-sources.md) |
 | 0.45 | 1 | [Popconfirm](antd-popconfirm.md) |
-| 0.46 | 1 | [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) |
+| 0.45 | 1 | [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) |
 | 0.46 | 1 | [Input.Group](antd-input-group.md) |
 | 0.46 | 1 | [BackTop](antd-components-float-button-backtop-backtop.md) |
 | 0.46 | 1 | [Editable](antd-editable.md) |
 | 0.46 | 1 | [Space.Addon](antd-space-addon.md) |
 | 0.46 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
-| 0.46 | 1 | [ConfirmContent](antd-confirmcontent.md) |
-| 0.46 | 1 | [ItemHolder](antd-itemholder.md) |
 | 0.46 | 1 | [Think](../ant-design-x/ant-design-x-think.md) |
+| 0.46 | 1 | [ConfirmContent](antd-confirmcontent.md) |
+| 0.46 | 1 | [IconWrapper](antd-iconwrapper.md) |
 
 ## Where these numbers came from
 
 - Source: `components/statistic/Statistic.tsx`
-- Read on 2026-12-02
-- Fingerprint `748c50f5a6f4`
+- Read on 2026-12-04
+- Fingerprint `182ec31a41c5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

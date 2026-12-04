@@ -39,9 +39,9 @@ similar:
   - ant-design/x#es/attachments/SilentUploader.js:SilentUploader
   - mui/base-ui#drawer/viewport/DrawerViewport.mjs:DrawerViewport
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8e5d82476c8b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d020675f2a02
 ---
 
 # App
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -100,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,7 +134,7 @@ quadrantChart
     CollapsePanel: [0.19, 0.43]
     SilentUploader: [0.16, 0.12]
     DrawerViewport: [0.15, 0.16]
-    LocaleProvider: [0.14, 0.30]
+    LocaleProvider: [0.13, 0.30]
     Indicator: [0.11, 0.10]
     Row: [0.08, 0.49]
 ```
@@ -161,24 +160,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Circle](antd-circle.md) |
 | 0.30 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-vue-dialogpanel.md) |
 | 0.30 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
-| 0.30 | 3 | [Combobox.Group](../leboncoin-spark-web/spark-ui-components-combobox-group.md), [Dropdown.Group](../leboncoin-spark-web/spark-ui-components-dropdown-group.md), [Select.Group](../leboncoin-spark-web/spark-ui-components-select-group.md) |
 | 0.30 | 1 | [InputNumber](antd-inputnumber.md) |
 | 0.30 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
 | 0.30 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
+| 0.30 | 3 | [Combobox.Group](../leboncoin-spark-web/spark-ui-components-combobox-group.md), [Dropdown.Group](../leboncoin-spark-web/spark-ui-components-dropdown-group.md), [Select.Group](../leboncoin-spark-web/spark-ui-components-select-group.md) |
 | 0.30 | 1 | [MotionWrapper](antd-motionwrapper.md) |
 | 0.30 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.30 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.30 | 1 | [SizeContextProvider](antd-sizecontextprovider.md) |
 | 0.30 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
-| 0.30 | 1 | [IconWrapper](antd-iconwrapper.md) |
 | 0.30 | 1 | [Table.Header](../leboncoin-spark-web/spark-ui-components-table-header.md) |
+| 0.30 | 1 | [IconWrapper](antd-iconwrapper.md) |
 | 0.31 | 1 | [NzMenuGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmenugroup.md) |
-| 0.31 | 1 | [FileUpload.Trigger](../leboncoin-spark-web/spark-ui-components-fileupload-trigger.md) |
-| 0.31 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
 | 0.31 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
+| 0.31 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
+| 0.31 | 1 | [FileUpload.Trigger](../leboncoin-spark-web/spark-ui-components-fileupload-trigger.md) |
+| 0.31 | 1 | [Carousel](antd-carousel.md) |
 | 0.31 | 1 | [DisabledContextProvider](antd-disabledcontextprovider.md) |
 | 0.31 | 2 | [HoverCardPortal](../radix-ui-primitives/radix-ui-react-hover-card-hovercardportal.md), [MenuPortal](../radix-ui-primitives/radix-ui-react-menu-menuportal.md) |
-| 0.31 | 1 | [Carousel](antd-carousel.md) |
 | 0.31 | 1 | [DialogOverlay](../tailwindlabs-headlessui/headlessui-vue-dialogoverlay.md) |
 | 0.31 | 1 | [Listy](antd-listy.md) |
 
@@ -189,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/app/App.tsx`
-- Read on 2026-12-02
-- Fingerprint `8e5d82476c8b`
+- Read on 2026-12-04
+- Fingerprint `d020675f2a02`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

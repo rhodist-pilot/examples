@@ -46,9 +46,9 @@ similar:
   - svecosystem/mode-watcher#dist/components/mode-watcher-lite.svelte:ModeWatcherLite
   - leboncoin/spark-web#e2e/components/carousel/index.tsx:CarouselImplementation
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ebea3d9647aa
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 24f969c556d7
 ---
 
 # AppDevOverlayErrorBoundary
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 45%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -116,9 +116,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,14 +142,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     AppDevOverlayErrorBoundary: [0.93, 0.50] radius: 8, color: #1a7f37
-    PageLoader +1 tied: [0.82, 0.42]
-    GradientColorBar: [0.52, 0.74]
-    ModeWatcherLite: [0.49, 0.76]
-    CarouselImplementation +3 tied: [0.38, 0.68]
-    TextareaGroup.LeadingIcon +2 tied: [0.35, 0.90]
+    PageLoader +1 tied: [0.82, 0.43]
+    GradientColorBar: [0.53, 0.74]
+    ModeWatcherLite: [0.50, 0.75]
+    CarouselImplementation +3 tied: [0.37, 0.68]
+    TextareaGroup.LeadingIcon +2 tied: [0.34, 0.90]
     Page · repo/ssr-testing +1 tied: [0.28, 0.52]
-    DumiDemo: [0.26, 0.53]
-    Form.Provider: [0.08, 0.89]
+    DumiDemo: [0.25, 0.53]
+    Form.Provider: [0.08, 0.88]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -176,7 +174,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) |
 | 0.16 | 1 | [MenuItem](../react-component-menu/rc-component-menu-menuitem.md) |
 | 0.16 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-checkbox-page-page.md) |
-| 0.17 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-collapsible-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-toggle-group-page-page.md) |
+| 0.16 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-collapsible-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-toggle-group-page-page.md) |
 | 0.17 | 2 | [ComboboxItem](../mui-base-ui/base-ui-react-comboboxitem.md), [SelectContent](../react-component-select/rc-component-select-selectcontent.md) |
 | 0.17 | 1 | [NPerformantEllipsis](../tusen-ai-naive-ui/naive-ui-nperformantellipsis.md) |
 | 0.17 | 13 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 7 more |
@@ -196,7 +194,7 @@ This page describes version 16.2.11 (installed). The organization also uses thes
 ## Where these numbers came from
 
 - Source: `dist/esm/next-devtools/userspace/app/app-dev-overlay-error-boundary.js`
-- Read on 2026-12-02
-- Fingerprint `ebea3d9647aa`
+- Read on 2026-12-04
+- Fingerprint `24f969c556d7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

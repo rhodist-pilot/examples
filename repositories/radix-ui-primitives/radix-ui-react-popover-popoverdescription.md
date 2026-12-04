@@ -42,9 +42,9 @@ similar:
   - radix-ui/primitives#packages/react/slider/src/slider.tsx:SliderRange
   - radix-ui/primitives#packages/react/slider/src/slider.tsx:SliderTrack
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e56f39150bd5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b03d1e8e1d81
 ---
 
 # PopoverDescription
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -107,12 +107,6 @@ radar-beta
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `packages/react/popover/src/popover.tsx:510` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,12 +141,12 @@ quadrantChart
     y-axis Low quality --> High quality
     PopoverDescription +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     AvatarFallback: [0.82, 0.54]
-    NzSkeletonElementInput: [0.21, 0.66]
-    SliderRange +1 tied: [0.20, 0.41]
-    NzSkeletonElementAvatar +1 tied: [0.18, 0.66]
-    PopperArrow: [0.16, 0.36]
-    LogLine: [0.15, 0.44]
-    NzHighlight: [0.14, 0.28]
+    NzSkeletonElementInput: [0.21, 0.70]
+    SliderRange +1 tied: [0.20, 0.40]
+    NzSkeletonElementAvatar +1 tied: [0.18, 0.70]
+    PopperArrow: [0.16, 0.33]
+    LogLine: [0.15, 0.51]
+    NzHighlight: [0.14, 0.24]
     P: [0.08, 0.10]
 ```
 
@@ -170,26 +164,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 2 | [SliderRange](radix-ui-react-slider-sliderrange.md), [SliderTrack](radix-ui-react-slider-slidertrack.md) |
 | 0.18 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
 | 0.18 | 1 | [PopperArrow](radix-ui-react-popper-popperarrow.md) |
-| 0.19 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
+| 0.18 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
 | 0.19 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.20 | 1 | [P](../tusen-ai-naive-ui/naive-ui-p.md) |
 | 0.20 | 1 | [SwitchThumb](radix-ui-react-switch-switchthumb.md) |
 | 0.20 | 1 | [Blockquote](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
 | 0.21 | 2 | [Label](radix-ui-react-label-label.md), [VisuallyHidden](radix-ui-react-visually-hidden-visuallyhidden.md) |
-| 0.21 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.21 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
-| 0.21 | 1 | [AvatarImage](radix-ui-react-avatar-avatarimage.md) |
 | 0.21 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
+| 0.21 | 1 | [AvatarImage](radix-ui-react-avatar-avatarimage.md) |
 | 0.21 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.21 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
 | 0.22 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
+| 0.22 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.22 | 1 | [MenuItemIndicator](radix-ui-react-menu-menuitemindicator.md) |
 | 0.22 | 1 | [SelectItemIndicator](radix-ui-react-select-selectitemindicator.md) |
 | 0.22 | 1 | [TooltipPanel](../tailwindlabs-headlessui/headlessui-react-tooltippanel.md) |
 | 0.22 | 1 | [SelectIcon](radix-ui-react-select-selecticon.md) |
 | 0.22 | 1 | [TooltipArrow](radix-ui-react-tooltip-tooltiparrow.md) |
-| 0.22 | 2 | [DialogContent](radix-ui-react-dialog-dialogcontent.md), [PopoverContent](radix-ui-react-popover-popovercontent.md) |
 | 0.22 | 1 | [FormFieldMessage](../leboncoin-spark-web/spark-ui-components-formfieldmessage.md) |
+| 0.22 | 2 | [DialogContent](radix-ui-react-dialog-dialogcontent.md), [PopoverContent](radix-ui-react-popover-popovercontent.md) |
 | 0.22 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
 | 0.22 | 1 | [DisclosurePanel](../tailwindlabs-headlessui/headlessui-react-disclosurepanel.md) |
 | 0.22 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
@@ -207,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/popover/src/popover.tsx`
-- Read on 2026-12-02
-- Fingerprint `e56f39150bd5`
+- Read on 2026-12-04
+- Fingerprint `b03d1e8e1d81`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

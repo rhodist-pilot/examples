@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/tabs/tab-add-button.component.ts:NzTabAddButton
   - NG-ZORRO/ng-zorro-antd#components/tabs/tab-close-button.component.ts:NzTabCloseButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d358f5f16aeb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 38c4f93db2f2
 ---
 
 # NzFloatButtonContent
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 61693 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 45% | Gzipped bundle is 10749 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,12 +143,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzFloatButtonContent: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCardMeta: [0.82, 0.50]
-    Row: [0.30, 0.55]
+    Row: [0.31, 0.55]
     Typography.Text: [0.29, 0.49]
     NzTabAddButton +1 tied: [0.19, 0.56]
     NzTableTitleFooter: [0.17, 0.50]
     NzOptionItemGroup: [0.14, 0.52]
-    NzFormItemFeedbackIcon: [0.09, 0.50]
+    NzFormItemFeedbackIcon: [0.08, 0.50]
     App: [0.08, 0.10]
 ```
 
@@ -166,7 +160,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.12 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
+| 0.11 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.19 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.19 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
 | 0.21 | 2 | [NzTabAddButton](ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](ng-zorro-antd-nztabclosebutton.md) |
@@ -177,26 +171,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [Skeleton.Rectangle](../leboncoin-spark-web/spark-ui-components-skeleton-rectangle.md) |
 | 0.23 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.23 | 1 | [Typography.Paragraph](../ant-design-ant-design/antd-typography-paragraph.md) |
-| 0.23 | 1 | [RatingStarView](../leboncoin-spark-ios/sparkcomponentrating-ratingstarview.md) |
 | 0.23 | 1 | [Header](../tusen-ai-naive-ui/naive-ui-header.md) |
+| 0.23 | 1 | [RatingStarView](../leboncoin-spark-ios/sparkcomponentrating-ratingstarview.md) |
 | 0.23 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
 | 0.23 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.23 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
 | 0.23 | 1 | [NzEmptySimple](ng-zorro-antd-nzemptysimple.md) |
 | 0.23 | 1 | [FloatingProvider](../tailwindlabs-headlessui/headlessui-react-floatingprovider.md) |
-| 0.23 | 1 | [Skeleton.Circle](../leboncoin-spark-web/spark-ui-components-skeleton-circle.md) |
 | 0.23 | 1 | [NzEmptyDefault](ng-zorro-antd-nzemptydefault.md) |
+| 0.23 | 1 | [Skeleton.Circle](../leboncoin-spark-web/spark-ui-components-skeleton-circle.md) |
 | 0.23 | 1 | [NzGraphMinimap](ng-zorro-antd-nzgraphminimap.md) |
 | 0.23 | 1 | [NzTreeVirtualScrollView](ng-zorro-antd-nztreevirtualscrollview.md) |
-| 0.24 | 1 | [Marquee](../tusen-ai-naive-ui/naive-ui-marquee.md) |
-| 0.24 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
-| 0.24 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
+| 0.23 | 1 | [Marquee](../tusen-ai-naive-ui/naive-ui-marquee.md) |
+| 0.23 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
+| 0.23 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
 | 0.24 | 1 | [NzListEmpty](ng-zorro-antd-nzlistempty.md) |
 | 0.24 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.24 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
 | 0.24 | 4 | [Menu.Group](../leboncoin-spark-web/spark-ui-components-menu-group.md), [Menu.Portal](../leboncoin-spark-web/spark-ui-components-menu-portal.md), [Menu.Positioner](../leboncoin-spark-web/spark-ui-components-menu-positioner.md), [Menu.RadioGroup](../leboncoin-spark-web/spark-ui-components-menu-radiogroup.md) |
 | 0.24 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
-| 0.24 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
+| 0.24 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 
 > [!NOTE]
 >
@@ -205,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/float-button/float-button-content.component.ts`
-- Read on 2026-12-02
-- Fingerprint `d358f5f16aeb`
+- Read on 2026-12-04
+- Fingerprint `38c4f93db2f2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

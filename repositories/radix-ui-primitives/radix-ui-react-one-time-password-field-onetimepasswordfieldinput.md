@@ -43,11 +43,11 @@ similar:
   - radix-ui/primitives#packages/react/hover-card/src/hover-card.tsx:HoverCardContent
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuRadioGroup
   - radix-ui/primitives#packages/react/collapsible/src/collapsible.tsx:CollapsibleContent
-  - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialogAction
+  - tailwindlabs/headlessui#packages/@headlessui-react/src/components/fieldset/fieldset.tsx:Fieldset
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 53128ee80ba9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: beb342094db6
 ---
 
 # OneTimePasswordFieldInput
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 55%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -114,12 +114,6 @@ radar-beta
 | :--- | :--- | :--- | :--- |
 | `packages/react/one-time-password-field/src/one-time-password-field.tsx:476` | `jsx-a11y/no-autofocus` | error | The `autoFocus` attribute is found here, which can cause usability issues for sighted and non-sighted users. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -145,10 +139,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     OneTimePasswordFieldInput: [0.93, 0.50] radius: 8, color: #1a7f37
-    ToolbarToggleItem: [0.82, 0.90]
-    HoverCardContent +1 tied: [0.64, 0.34]
-    CollapsibleContent: [0.34, 0.73]
-    AlertDialogAction +35 tied: [0.08, 0.81]
+    ToolbarToggleItem: [0.82, 0.75]
+    HoverCardContent +1 tied: [0.64, 0.40]
+    CollapsibleContent: [0.34, 0.64]
+    Fieldset: [0.13, 0.90]
+    AlertDialogAction +34 tied: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -160,16 +155,17 @@ quadrantChart
 | 0.02 | 1 | [ToolbarToggleItem](radix-ui-react-toolbar-toolbartoggleitem.md) |
 | 0.03 | 2 | [HoverCardContent](radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](radix-ui-react-menu-menuradiogroup.md) |
 | 0.03 | 1 | [CollapsibleContent](radix-ui-react-collapsible-collapsiblecontent.md) |
-| 0.04 | 36 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) and 30 more |
+| 0.04 | 1 | [Fieldset](../tailwindlabs-headlessui/headlessui-react-fieldset.md) |
+| 0.04 | 35 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) and 29 more |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 36. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 35. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `packages/react/one-time-password-field/src/one-time-password-field.tsx`
-- Read on 2026-12-02
-- Fingerprint `53128ee80ba9`
+- Read on 2026-12-04
+- Fingerprint `beb342094db6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -49,9 +49,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/cascader/cascader-option.component.ts:NzCascaderOption
   - NG-ZORRO/ng-zorro-antd#components/color-picker/src/components/picker.component.ts:Picker
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c5b71f8e7d0d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 812607d7b4b4
 ---
 
 # NzCalendarHeader
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 29%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -123,12 +123,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 260642 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 38717 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 9 elements, nested 4 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -169,12 +163,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzCalendarHeader: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTreeNodeCheckbox: [0.82, 0.85]
-    NzRibbon: [0.77, 0.89]
-    NzSelectItem: [0.75, 0.64]
-    NzCascaderOption: [0.41, 0.79]
-    Picker: [0.38, 0.60]
-    NzFormLabel: [0.24, 0.57]
-    NzSider: [0.24, 0.60]
+    NzRibbon: [0.78, 0.89]
+    NzSelectItem: [0.77, 0.64]
+    NzCascaderOption: [0.47, 0.79]
+    Picker: [0.39, 0.60]
+    NzSider: [0.29, 0.60]
+    NzFormLabel: [0.27, 0.57]
     NzTreeNodeOption: [0.08, 0.90]
 ```
 
@@ -191,8 +185,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.40 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.40 | 1 | [Picker](ng-zorro-antd-picker.md) |
-| 0.40 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.40 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
+| 0.40 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.41 | 1 | [NzTreeNodeOption](ng-zorro-antd-nztreenodeoption.md) |
 | 0.41 | 1 | [NzCheckboxGroup](ng-zorro-antd-nzcheckboxgroup.md) |
 | 0.41 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
@@ -207,21 +201,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [NgAntdColorPreset](ng-zorro-antd-ngantdcolorpreset.md) |
 | 0.42 | 1 | [TooltipDemoSkipDelay](../huntabyte-bits-ui/docs-tooltipdemoskipdelay.md) |
 | 0.42 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
-| 0.43 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
-| 0.43 | 1 | [Popover](../ant-design-ant-design/antd-popover.md) |
+| 0.42 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
 | 0.43 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
-| 0.43 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
 | 0.43 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
-| 0.43 | 1 | [ConfiguredBottomSheet](../leboncoin-spark-android/spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-configuredbottomsheet.md) |
+| 0.43 | 1 | [Popover](../ant-design-ant-design/antd-popover.md) |
+| 0.43 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
 | 0.43 | 1 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) |
+| 0.43 | 1 | [ConfiguredBottomSheet](../leboncoin-spark-android/spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-configuredbottomsheet.md) |
 | 0.43 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
 | 0.43 | 1 | [ResizableTableContainer](../leboncoin-spark-web/spark-ui-components-resizabletablecontainer.md) |
 | 0.43 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
 | 0.43 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.43 | 1 | [SimpleTabs](../tailwindlabs-headlessui/playground-vue-simpletabs.md) |
 | 0.43 | 1 | [NzCountdown](ng-zorro-antd-nzcountdown.md) |
-| 0.43 | 1 | [TooltipDemoDelayDuration](../huntabyte-bits-ui/docs-tooltipdemodelayduration.md) |
 | 0.43 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
+| 0.43 | 1 | [TooltipDemoDelayDuration](../huntabyte-bits-ui/docs-tooltipdemodelayduration.md) |
 | 0.43 | 1 | [ColorPickerPanel](../ant-design-ant-design/antd-colorpickerpanel.md) |
 | 0.43 | 1 | [NzSelectArrow](ng-zorro-antd-nzselectarrow.md) |
 | 0.44 | 1 | [Combobox](../huntabyte-bits-ui/docs-combobox.md) |
@@ -230,7 +224,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/calendar/calendar-header.component.ts`
-- Read on 2026-12-02
-- Fingerprint `c5b71f8e7d0d`
+- Read on 2026-12-04
+- Fingerprint `812607d7b4b4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

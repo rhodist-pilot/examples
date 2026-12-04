@@ -232,6 +232,7 @@
 | [RangeCalendarDay](bits-ui-rangecalendarday.md) | `bits-ui` | 60.2 | 13 |
 | [SelectGroup](bits-ui-selectgroup.md) | `bits-ui` | 60.2 | 13 |
 | [SelectGroupHeading](bits-ui-selectgroupheading.md) | `bits-ui` | 60.2 | 13 |
+| [SelectViewport](bits-ui-selectviewport.md) | `bits-ui` | 60.2 | 13 |
 | [SliderRange](bits-ui-sliderrange.md) | `bits-ui` | 60.2 | 13 |
 | [SwitchThumb](bits-ui-switchthumb.md) | `bits-ui` | 60.2 | 13 |
 | [TabsList](bits-ui-tabslist.md) | `bits-ui` | 60.2 | 13 |
@@ -255,7 +256,6 @@
 | [SliderDemo](docs-sliderdemo.md) | `docs` | 60.6 | 11 |
 | [ToggleGroupDemo](docs-togglegroupdemo.md) | `docs` | 60.6 | 11 |
 | [TooltipDemoTransition](docs-tooltipdemotransition.md) | `docs` | 60.6 | 11 |
-| [SelectViewport](bits-ui-selectviewport.md) | `bits-ui` | 60.6 | 13 |
 | [HomeSelect](docs-homeselect.md) | `docs` | 60.7 | 16 |
 | [HomeSlider](docs-homeslider.md) | `docs` | 60.7 | 15 |
 | [SidebarNav](docs-sidebarnav.md) | `docs` | 60.7 | 16 |
@@ -269,6 +269,7 @@
 | [CommandLabel](bits-ui-commandlabel.md) | `bits-ui` | 60.9 | 13 |
 | [DateRangeFieldInput](bits-ui-daterangefieldinput.md) | `bits-ui` | 60.9 | 13 |
 | [RatingGroupItem](bits-ui-ratinggroupitem.md) | `bits-ui` | 60.9 | 13 |
+| [ScrollAreaViewport](bits-ui-scrollareaviewport.md) | `bits-ui` | 60.9 | 13 |
 | [SliderThumb](bits-ui-sliderthumb.md) | `bits-ui` | 60.9 | 13 |
 | [TabsContent](bits-ui-tabscontent.md) | `bits-ui` | 60.9 | 13 |
 | [TimeRangeFieldInput](bits-ui-timerangefieldinput.md) | `bits-ui` | 60.9 | 13 |
@@ -279,7 +280,6 @@
 | [SvgCustomizable](docs-svgcustomizable.md) | `docs` | 61.2 | 10 |
 | [ToolbarGroup](bits-ui-toolbargroup.md) | `bits-ui` | 61.2 | 13 |
 | [Menu](bits-ui-menu.md) | `bits-ui` | 61.3 | 12 |
-| [ScrollAreaViewport](bits-ui-scrollareaviewport.md) | `bits-ui` | 61.3 | 13 |
 | [DatePickerContent](bits-ui-datepickercontent.md) | `bits-ui` | 61.3 | 13 |
 | [DatePickerContentStatic](bits-ui-datepickercontentstatic.md) | `bits-ui` | 61.3 | 13 |
 | [FloatingLayerArrow](bits-ui-floatinglayerarrow.md) | `bits-ui` | 61.3 | 13 |

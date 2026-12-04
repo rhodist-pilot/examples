@@ -42,9 +42,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dialog/dialog-tooltip-test.svelte:DialogTooltipTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/avatar-demo-link-preview.svelte:AvatarDemoLinkPreview
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 09df3ae1dbce
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 697f9de90709
 ---
 
 # PopoverDemoHover
@@ -144,10 +144,10 @@ Popover.Root
 | Button.Root | `bits-ui` | _not audited_ |
 | Calendar | `phosphor-svelte/lib/Calendar` | _not audited_ |
 | [MapPin](../haruaki07-phosphor-svelte/m/phosphor-svelte-mappin.md) | `phosphor-svelte/lib/MapPin` | 57.5 |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.0 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 72.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 76.6 |
 | Separator.Root | `bits-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -161,11 +161,11 @@ quadrantChart
     y-axis Low quality --> High quality
     PopoverDemoHover: [0.93, 0.50] radius: 8, color: #1a7f37
     TooltipDemoTether: [0.82, 0.30]
-    DataAttrsValueContentMobile: [0.50, 0.37]
+    DataAttrsValueContentMobile: [0.51, 0.37]
     DialogDemoNested: [0.41, 0.26]
     DialogTooltipTest: [0.38, 0.90]
     AvatarDemoLinkPreview +1 tied: [0.37, 0.26]
-    CssVarsDetailsMobile: [0.21, 0.60]
+    CssVarsDetailsMobile: [0.22, 0.60]
     PropsTypeContentMobile: [0.09, 0.19]
     DialogDemo: [0.08, 0.32]
 ```
@@ -220,7 +220,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/popover-demo-hover.svelte`
-- Read on 2026-12-02
-- Fingerprint `09df3ae1dbce`
+- Read on 2026-12-04
+- Fingerprint `697f9de90709`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -46,9 +46,9 @@ similar:
   - tusen-ai/naive-ui#src/code/src/Code.tsx:Code
   - NG-ZORRO/ng-zorro-antd#components/table/src/addon/filter-trigger.component.ts:NzFilterTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e398bfd7ba9b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6464e614fbad
 ---
 
 # WaNumberTicker
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 2 of 2 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -108,12 +108,6 @@ radar-beta
 | Input count | API Design | 40% | The component takes few enough inputs to be understood at a glance. | The component takes 16 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -137,8 +131,8 @@ quadrantChart
     WaFormatNumber: [0.82, 0.74]
     WaCounter: [0.57, 0.54]
     WaQrCode: [0.52, 0.69]
-    Code: [0.41, 0.15]
-    NzFilterTrigger: [0.32, 0.10]
+    Code: [0.41, 0.31]
+    NzFilterTrigger: [0.33, 0.10]
     WaFormatBytes: [0.21, 0.48]
     WaFormatDate: [0.09, 0.60]
     WaStepper: [0.08, 0.79]
@@ -171,25 +165,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [Badge](../leboncoin-spark-android/spark-badge.md) |
 | 0.41 | 1 | [RatingSimple](../leboncoin-spark-android/spark-ratingsimple.md) |
 | 0.41 | 1 | [ComponentItem](../leboncoin-spark-android/spark-catalog-componentitem.md) |
-| 0.41 | 1 | [TransferList](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
 | 0.41 | 1 | [NzDivider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdivider.md) |
 | 0.41 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
+| 0.41 | 1 | [TransferList](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
 | 0.41 | 1 | [Avatar](../tusen-ai-naive-ui/naive-ui-avatar.md) |
 | 0.41 | 1 | [RatingDisplayView](../leboncoin-spark-ios/sparkcomponentrating-ratingdisplayview.md) |
 | 0.41 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
 | 0.41 | 1 | [Blockquote](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
-| 0.41 | 2 | [NzSliderMarks](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidermarks.md), [NzSliderStep](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderstep.md) |
 | 0.41 | 1 | [NzFloatButtonTop](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfloatbuttontop.md) |
-| 0.42 | 1 | [RatingSimpleLarge](../leboncoin-spark-android/spark-ratingsimplelarge.md) |
+| 0.41 | 2 | [NzSliderMarks](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidermarks.md), [NzSliderStep](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderstep.md) |
+| 0.41 | 1 | [RatingSimpleLarge](../leboncoin-spark-android/spark-ratingsimplelarge.md) |
 | 0.42 | 1 | [Skeleton](../tusen-ai-naive-ui/naive-ui-skeleton.md) |
 | 0.42 | 1 | [WaPagination](awesome-me-webawesome-wapagination.md) |
 | 0.42 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.42 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.42 | 1 | [WaPopup](awesome-me-webawesome-wapopup.md) |
+| 0.42 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
 | 0.42 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
 | 0.42 | 1 | [Spin](../tusen-ai-naive-ui/naive-ui-spin.md) |
 | 0.42 | 1 | [NumberAnimation](../tusen-ai-naive-ui/naive-ui-numberanimation.md) |
-| 0.42 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
 
 > [!NOTE]
 >
@@ -198,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/number-ticker/number-ticker.ts`
-- Read on 2026-12-02
-- Fingerprint `e398bfd7ba9b`
+- Read on 2026-12-04
+- Fingerprint `6464e614fbad`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

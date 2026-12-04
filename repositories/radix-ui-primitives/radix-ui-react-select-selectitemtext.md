@@ -44,9 +44,9 @@ similar:
   - radix-ui/primitives#packages/react/toast/src/toast.tsx:ToastTitle
   - radix-ui/primitives#packages/react/navigation-menu/src/navigation-menu.tsx:NavigationMenuList
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 81d0984fa50c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ab6eb3c58de8
 ---
 
 # SelectItemText
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -125,12 +125,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `packages/react/select/src/select.tsx:1547` | `no-unused-vars` | error | Variable 'className' is declared but never used. Unused variables should start with a '_'. |
 | `packages/react/select/src/select.tsx:1547` | `no-unused-vars` | error | Variable 'style' is declared but never used. Unused variables should start with a '_'. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -157,7 +151,7 @@ quadrantChart
     y-axis Low quality --> High quality
     SelectItemText: [0.93, 0.50] radius: 8, color: #1a7f37
     SelectLabel: [0.82, 0.50]
-    SelectSeparator: [0.60, 0.71]
+    SelectSeparator: [0.59, 0.71]
     ToastDescription +1 tied: [0.42, 0.21]
     NavigationMenuList: [0.31, 0.43]
     PopperAnchor: [0.23, 0.44]
@@ -203,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [NavigationMenuItem](radix-ui-react-navigation-menu-navigationmenuitem.md) |
 | 0.28 | 1 | [WipIllustration](../leboncoin-spark-android/spark-catalog-wipillustration.md) |
 | 0.28 | 1 | [AspectRatio](radix-ui-react-aspect-ratio-aspectratio.md) |
-| 0.29 | 2 | [CheckboxIndicator](radix-ui-react-checkbox-checkboxindicator.md), [RadioIndicator](radix-ui-react-radio-group-radioindicator.md) |
+| 0.28 | 2 | [CheckboxIndicator](radix-ui-react-checkbox-checkboxindicator.md), [RadioIndicator](radix-ui-react-radio-group-radioindicator.md) |
 | 0.29 | 1 | [SwitchThumb](radix-ui-react-switch-switchthumb.md) |
 | 0.29 | 1 | [PopoverButton](../tailwindlabs-headlessui/headlessui-react-popoverbutton.md) |
 | 0.29 | 1 | [ScrollAreaContent](radix-ui-react-scroll-area-scrollareacontent.md) |
@@ -215,7 +209,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/select/src/select.tsx`
-- Read on 2026-12-02
-- Fingerprint `81d0984fa50c`
+- Read on 2026-12-04
+- Fingerprint `ab6eb3c58de8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

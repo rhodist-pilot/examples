@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 62.96
+version: 5.1.0
+score: 70.52
 dimensions:
   accessibility: 0.3333
   api-design: 0.7945
@@ -15,16 +15,14 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.8923
-  token-compliance: 0.25
+  token-compliance: 1
   versioning: null
-findings: 12
+findings: 10
 failing:
-  - border-tokens
-  - color-tokens
   - component-description
   - few-inputs
   - few-runtime-dependencies
@@ -42,14 +40,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/card/Card.kt:HighlightOutlined
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/list/ListItem.kt:ListItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 041905a9317a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: "5232006e3320"
 ---
 
 # SparkAlertDialog
 
-[← all components](../../README.md) · 63.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 70.5 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -59,7 +57,7 @@ fingerprint: 041905a9317a
 radar-beta
   title SparkAlertDialog
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["SparkAlertDialog"]{0.333, 0.250, 0.794, 0.375, 0.892, 0.333, 1.000, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["SparkAlertDialog"]{0.333, 1.000, 0.794, 0.375, 0.892, 0.000, 1.000, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,13 +66,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 0 of 1 | 33%, below threshold |
-| Design Token Compliance | 0.12 | 60% | 1 of 3 | 25%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 3 of 3 | 100% |
 | API Design | 0.10 | 70% | 3 of 5 | 79% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -87,8 +85,6 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: onDismissRequest, confirmButton, modifier, dismissButton, icon, title, text, shape, containerColor, iconContentColor, titleContentColor, textContentColor, tonalElevation, properties. |
@@ -106,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,7 +121,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [AlertDialog](spark-alertdialog.md) | 71.4 |
+| [AlertDialog](spark-alertdialog.md) | 83.0 |
 
 ## How it compares
 
@@ -136,14 +131,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkAlertDialog: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog: [0.82, 0.67]
-    DropdownMenu: [0.24, 0.81]
-    SparkNavigationRail: [0.18, 0.67]
-    HighlightOutlined: [0.15, 0.56]
-    ListItem +1 tied: [0.12, 0.90]
-    SegmentedGauge +1 tied: [0.09, 0.72]
-    OutlinedCard: [0.08, 0.73]
-    HighlightElevated +1 tied: [0.08, 0.64]
+    AlertDialog: [0.82, 0.79]
+    DropdownMenu: [0.23, 0.71]
+    SparkNavigationRail: [0.18, 0.78]
+    HighlightOutlined: [0.15, 0.74]
+    ListItem +1 tied: [0.12, 0.77]
+    SegmentedGauge +1 tied: [0.09, 0.90]
+    OutlinedCard: [0.08, 0.85]
+    HighlightElevated +1 tied: [0.08, 0.85]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -164,15 +159,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 2 | [HighlightElevated](spark-highlightelevated.md), [HighlightFlat](spark-highlightflat.md) |
 | 0.32 | 1 | [Outlined](spark-outlined.md) |
 | 0.32 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
-| 0.32 | 5 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](spark-sparkpermanentdrawersheet.md) |
 | 0.32 | 1 | [Card](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
+| 0.32 | 5 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](spark-sparkpermanentdrawersheet.md) |
 | 0.32 | 1 | [Scaffold](spark-scaffold.md) |
-| 0.33 | 1 | [ElevatedCard](spark-elevatedcard.md) |
+| 0.32 | 1 | [ElevatedCard](spark-elevatedcard.md) |
 | 0.33 | 1 | [SparkTag](spark-sparktag.md) |
 | 0.33 | 1 | [SparkAvatarCompany](spark-sparkavatarcompany.md) |
 | 0.33 | 1 | [SparkAvatarUser](spark-sparkavataruser.md) |
 | 0.33 | 1 | [SparkUserAvatar](spark-sparkuseravatar.md) |
-| 0.34 | 2 | [CenterAlignedTopAppBar](spark-centeralignedtopappbar.md), [TopAppBar](spark-topappbar.md) |
+| 0.33 | 2 | [CenterAlignedTopAppBar](spark-centeralignedtopappbar.md), [TopAppBar](spark-topappbar.md) |
 | 0.34 | 1 | [TooltipBox](spark-tooltipbox.md) |
 | 0.34 | 1 | [Ai](spark-ai.md) |
 | 0.34 | 1 | [BottomAppBar](spark-bottomappbar.md) |
@@ -182,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [ModalNavigationDrawer](spark-modalnavigationdrawer.md) |
 | 0.35 | 1 | [SparkCard](spark-sparkcard.md) |
 | 0.35 | 1 | [Illustration](spark-illustration.md) |
-| 0.36 | 1 | [NavigationBar](spark-navigationbar.md) |
+| 0.36 | 1 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md) |
 
 > [!NOTE]
 >
@@ -191,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/dialog/AlertDialog.kt`
-- Read on 2026-12-02
-- Fingerprint `041905a9317a`
+- Read on 2026-12-04
+- Fingerprint `5232006e3320`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

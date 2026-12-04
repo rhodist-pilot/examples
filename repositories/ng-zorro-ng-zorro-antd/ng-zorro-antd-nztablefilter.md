@@ -46,9 +46,9 @@ similar:
   - codesandbox/sandpack#dist/index.mjs:SandpackPreview
   - codesandbox/sandpack#dist/unstyled/index.mjs:SandpackPreview
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b36f2af0fb9d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 792d6bc8c1e0
 ---
 
 # NzTableFilter
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -114,12 +114,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 253224 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 37374 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -163,11 +157,11 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTableFilter: [0.93, 0.50] radius: 8, color: #1a7f37
     NzPaginationSimple: [0.82, 0.57]
-    NzCronExpressionPreview: [0.45, 0.43]
-    SlideOver: [0.36, 0.23]
-    SandpackPreview · codesandbox/sandpack-react +1 tied: [0.28, 0.10]
+    NzCronExpressionPreview: [0.44, 0.43]
+    SlideOver: [0.37, 0.23]
+    SandpackPreview · codesandbox/sandpack-react +1 tied: [0.29, 0.10]
     NzTableSelection: [0.20, 0.47]
-    NzTimePickerPanel: [0.15, 0.68]
+    NzTimePickerPanel: [0.14, 0.68]
     App: [0.11, 0.12]
     FixedWidgets: [0.08, 0.60]
 ```
@@ -184,47 +178,46 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [NzCronExpressionPreview](ng-zorro-antd-nzcronexpressionpreview.md) |
 | 0.38 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
 | 0.39 | 2 | [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackpreview.md), [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackpreview.md) |
-| 0.40 | 1 | [NzTableSelection](ng-zorro-antd-nztableselection.md) |
+| 0.39 | 1 | [NzTableSelection](ng-zorro-antd-nztableselection.md) |
 | 0.40 | 1 | [NzTimePickerPanel](ng-zorro-antd-nztimepickerpanel.md) |
 | 0.40 | 1 | [App](ng-zorro-antd-app.md) |
-| 0.41 | 1 | [FixedWidgets](ng-zorro-antd-fixedwidgets.md) |
+| 0.40 | 1 | [FixedWidgets](ng-zorro-antd-fixedwidgets.md) |
 | 0.41 | 1 | [A11yReport](../leboncoin-spark-web/spark-a11yreport.md) |
 | 0.41 | 1 | [NzPopconfirm](ng-zorro-antd-nzpopconfirm.md) |
 | 0.41 | 1 | [ThemeEditor](../ant-design-antd-token-previewer/antd-token-previewer-themeeditor.md) |
 | 0.41 | 1 | [NzCarousel](ng-zorro-antd-nzcarousel.md) |
 | 0.41 | 1 | [NzPaginationItem](ng-zorro-antd-nzpaginationitem.md) |
-| 0.41 | 1 | [NzUploadList](ng-zorro-antd-nzuploadlist.md) |
 | 0.41 | 1 | [Popover](../tailwindlabs-headlessui/playground-vue-popover.md) |
+| 0.41 | 1 | [NzUploadList](ng-zorro-antd-nzuploadlist.md) |
+| 0.41 | 1 | [Navigation](ng-zorro-antd-navigation.md) |
 | 0.42 | 1 | [NzTransferList](ng-zorro-antd-nztransferlist.md) |
-| 0.42 | 1 | [Navigation](ng-zorro-antd-navigation.md) |
 | 0.42 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
 | 0.42 | 2 | [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackconsole.md), [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackconsole.md) |
-| 0.42 | 1 | [CalendarFooter](ng-zorro-antd-calendarfooter.md) |
 | 0.42 | 1 | [DialogTest](../sveltejs-kit/tests-dialogtest.md) |
+| 0.42 | 1 | [CalendarFooter](ng-zorro-antd-calendarfooter.md) |
 | 0.42 | 1 | [Side](ng-zorro-antd-side.md) |
 | 0.42 | 1 | [Listbox](../tailwindlabs-headlessui/playground-vue-listbox.md) |
 | 0.42 | 1 | [AlertDialogTest](../sveltejs-kit/tests-alertdialogtest.md) |
 | 0.42 | 1 | [TabsTest](../sveltejs-kit/tests-tabstest.md) |
 | 0.42 | 2 | [AlertDialogForceMountTest](../sveltejs-kit/tests-alertdialogforcemounttest.md), [DialogForceMountTest](../sveltejs-kit/tests-dialogforcemounttest.md) |
-| 0.43 | 1 | [NzCollapsePanel](ng-zorro-antd-nzcollapsepanel.md) |
-| 0.43 | 1 | [NzTransfer](ng-zorro-antd-nztransfer.md) |
+| 0.42 | 1 | [NzCollapsePanel](ng-zorro-antd-nzcollapsepanel.md) |
 | 0.43 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.43 | 1 | [Radio](../ant-design-ant-design/antd-radio.md) |
+| 0.43 | 1 | [NzTransfer](ng-zorro-antd-nztransfer.md) |
 | 0.43 | 1 | [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) |
-| 0.43 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.43 | 1 | [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) |
-| 0.43 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
+| 0.43 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.43 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
-| 0.43 | 2 | [ComboboxCountries](../tailwindlabs-headlessui/playground-vue-comboboxcountries.md), [ComboboxOpenOnFocus](../tailwindlabs-headlessui/playground-vue-comboboxopenonfocus.md) |
+| 0.43 | 3 | [ComboboxCountries](../tailwindlabs-headlessui/playground-vue-comboboxcountries.md), [ComboboxOpenOnFocus](../tailwindlabs-headlessui/playground-vue-comboboxopenonfocus.md), [ComboboxWithPureTailwind](../tailwindlabs-headlessui/playground-vue-comboboxwithpuretailwind.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `components/table/src/addon/filter.component.ts`
-- Read on 2026-12-02
-- Fingerprint `b36f2af0fb9d`
+- Read on 2026-12-04
+- Fingerprint `792d6bc8c1e0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -49,9 +49,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/appear.tsx:AppearExample
   - sveltejs/kit#tests/src/tests/accordion/accordion-single-test-controlled.svelte:AccordionSingleTestControlled
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c8f1662d24dd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1d8bdc83f1d1
 ---
 
 # ScrollAreaTest
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -113,12 +113,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -188,7 +182,7 @@ quadrantChart
     Home · playground-react: [0.69, 0.19]
     AccordionMultiTestControlled: [0.39, 0.72]
     AppearExample: [0.18, 0.10]
-    AccordionSingleTestControlled: [0.17, 0.68]
+    AccordionSingleTestControlled: [0.16, 0.68]
     Home · playground-react: [0.12, 0.10]
     DocsPager: [0.12, 0.47]
     ComboboxCountries +2 tied: [0.08, 0.24]
@@ -210,8 +204,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) |
 | 0.37 | 1 | [DocsPager](../huntabyte-bits-ui/docs-docspager.md) |
 | 0.37 | 3 | [ComboboxCountries](../tailwindlabs-headlessui/playground-vue-comboboxcountries.md), [ComboboxOpenOnFocus](../tailwindlabs-headlessui/playground-vue-comboboxopenonfocus.md), [ComboboxWithPureTailwind](../tailwindlabs-headlessui/playground-vue-comboboxwithpuretailwind.md) |
-| 0.38 | 1 | [Popover](../tailwindlabs-headlessui/playground-vue-popover.md) |
 | 0.38 | 1 | [DropdownMenuMultipleTest](tests-dropdownmenumultipletest.md) |
+| 0.38 | 1 | [Popover](../tailwindlabs-headlessui/playground-vue-popover.md) |
 | 0.38 | 5 | [DateHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-dateheader.md), [DecadeHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-decadeheader.md), [MonthHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-monthheader.md), [QuarterHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-quarterheader.md), [YearHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-yearheader.md) |
 | 0.38 | 1 | [SidebarNavItems](../huntabyte-bits-ui/docs-sidebarnavitems.md) |
 | 0.38 | 1 | [ThemeSwitcher](../huntabyte-bits-ui/docs-themeswitcher.md) |
@@ -241,7 +235,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/scroll-area/scroll-area-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `c8f1662d24dd`
+- Read on 2026-12-04
+- Fingerprint `1d8bdc83f1d1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

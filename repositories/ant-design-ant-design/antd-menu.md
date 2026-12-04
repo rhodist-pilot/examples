@@ -45,9 +45,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/menu/menu.tsx:Menu
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialog
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c3295005cb1d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 89531a682dbf
 ---
 
 # Menu
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -111,7 +111,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -141,7 +140,7 @@ quadrantChart
     Menu · headlessui/react: [0.25, 0.68]
     AlertDialog: [0.19, 0.55]
     Form: [0.16, 0.35]
-    TextareaGroup: [0.11, 0.70]
+    TextareaGroup: [0.11, 0.72]
     Transition: [0.08, 0.63]
 ```
 
@@ -161,7 +160,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [Form](../ant-design-compatible/ant-design-compatible-form.md) |
 | 0.23 | 1 | [TextareaGroup](../leboncoin-spark-web/spark-ui-components-textareagroup.md) |
 | 0.23 | 1 | [Transition](../tailwindlabs-headlessui/headlessui-react-transition.md) |
-| 0.24 | 3 | [ContextMenuSub](../radix-ui-primitives/radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](../radix-ui-primitives/radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](../radix-ui-primitives/radix-ui-react-menubar-menubarsub.md) |
+| 0.23 | 3 | [ContextMenuSub](../radix-ui-primitives/radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](../radix-ui-primitives/radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](../radix-ui-primitives/radix-ui-react-menubar-menubarsub.md) |
 | 0.24 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
 | 0.24 | 3 | [ContextMenu](../radix-ui-primitives/radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](../radix-ui-primitives/radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](../radix-ui-primitives/radix-ui-react-hover-card-hovercard.md) |
 | 0.24 | 1 | [NzResizeHandles](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzresizehandles.md) |
@@ -175,15 +174,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [Tooltip · @radix-ui/react-tooltip](../radix-ui-primitives/radix-ui-react-tooltip-tooltip.md) |
 | 0.25 | 1 | [Menu · @radix-ui/react-menu](../radix-ui-primitives/radix-ui-react-menu-menu.md) |
 | 0.25 | 1 | [Portal](../tailwindlabs-headlessui/headlessui-react-portal.md) |
-| 0.25 | 1 | [Dialog · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-dialog.md) |
 | 0.25 | 1 | [MenuSub](../radix-ui-primitives/radix-ui-react-menu-menusub.md) |
+| 0.25 | 1 | [Dialog · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-dialog.md) |
 | 0.25 | 1 | [CommonGroup](../leboncoin-spark-ios/sparkcomponentselectioncontrols-commongroup.md) |
 | 0.25 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-react-popovergroup.md) |
 | 0.26 | 1 | [Avatar](../radix-ui-primitives/radix-ui-react-avatar-avatar.md) |
 | 0.26 | 1 | [RovingFocusGroup](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroup.md) |
 | 0.26 | 1 | [Dialog · @radix-ui/react-dialog](../radix-ui-primitives/radix-ui-react-dialog-dialog.md) |
-| 0.26 | 1 | [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) |
 | 0.26 | 3 | [Checkbox](../radix-ui-primitives/radix-ui-react-checkbox-checkbox.md), [Radio](../radix-ui-primitives/radix-ui-react-radio-group-radio.md), [Switch](../radix-ui-primitives/radix-ui-react-switch-switch.md) |
+| 0.26 | 1 | [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) |
 | 0.26 | 1 | [Toolbar](../radix-ui-primitives/radix-ui-react-toolbar-toolbar.md) |
 | 0.26 | 1 | [SwitchGroup](../tailwindlabs-headlessui/headlessui-react-switchgroup.md) |
 | 0.27 | 1 | [Tabs](../radix-ui-primitives/radix-ui-react-tabs-tabs.md) |
@@ -195,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/menu/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `c3295005cb1d`
+- Read on 2026-12-04
+- Fingerprint `89531a682dbf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

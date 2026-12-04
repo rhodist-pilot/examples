@@ -42,9 +42,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/disclosure/disclosure.vue:Disclosure
   - react-component/tree-select#es/OptionList.js:RefOptionList
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 84fb1d89004e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8570571ff94b
 ---
 
 # Portal
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -99,12 +99,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Dependency tree size | Dependencies | 59% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 79 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,7 +145,7 @@ quadrantChart
     RefOptionList: [0.24, 0.90]
     SimpleTabs: [0.24, 0.61]
     Page: [0.17, 0.49]
-    LogLoader: [0.08, 0.59]
+    LogLoader: [0.08, 0.65]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -173,8 +167,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [A11yFileUpload](../leboncoin-spark-web/spark-a11yfileupload.md) |
 | 0.28 | 1 | [RadioGroupScrollLayoutTest](../sveltejs-kit/tests-radiogroupscrolllayouttest.md) |
 | 0.28 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
-| 0.28 | 1 | [Menu](playground-vue-menu.md) |
 | 0.28 | 1 | [ConfirmContent](../ant-design-ant-design/antd-confirmcontent.md) |
+| 0.28 | 1 | [Menu](playground-vue-menu.md) |
 | 0.28 | 1 | [ComboboxVirtualized](playground-vue-comboboxvirtualized.md) |
 | 0.28 | 1 | [MenuWithTransition](playground-vue-menuwithtransition.md) |
 | 0.28 | 1 | [A11yProgress](../leboncoin-spark-web/spark-a11yprogress.md) |
@@ -192,9 +186,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Home · playground-react](playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
 | 0.30 | 1 | [AccordionDemoCustomItem](../huntabyte-bits-ui/docs-accordiondemocustomitem.md) |
 | 0.30 | 1 | [ProgressDemo](../huntabyte-bits-ui/docs-progressdemo.md) |
-| 0.31 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
-| 0.31 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
+| 0.30 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.31 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
+| 0.31 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.31 | 1 | [SeparatorDemo](../huntabyte-bits-ui/docs-separatordemo.md) |
 | 0.31 | 1 | [TimelineItem](../tusen-ai-naive-ui/naive-ui-timelineitem.md) |
 | 0.31 | 1 | [RadioGroupPopoverTest](../sveltejs-kit/tests-radiogrouppopovertest.md) |
@@ -206,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/vue/src/components/portal/portal.vue`
-- Read on 2026-12-02
-- Fingerprint `84fb1d89004e`
+- Read on 2026-12-04
+- Fingerprint `8570571ff94b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

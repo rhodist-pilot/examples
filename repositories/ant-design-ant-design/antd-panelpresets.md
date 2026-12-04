@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/modal/components/NormalCancelBtn.tsx:NormalCancelBtn
   - ant-design/ant-design#components/modal/components/NormalOkBtn.tsx:NormalOkBtn
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a5e02878fb6d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7036eb985c4d
 ---
 
 # PanelPresets
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,14 +131,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PanelPresets: [0.93, 0.50] radius: 8, color: #1a7f37
-    PickerButton: [0.82, 0.75]
+    PickerButton: [0.82, 0.74]
     CloseButton: [0.26, 0.61]
-    Steps: [0.25, 0.65]
-    NormalCancelBtn +1 tied: [0.23, 0.51]
-    IconButtonBellShakeScenario: [0.15, 0.61]
+    Steps: [0.26, 0.65]
+    NormalCancelBtn +1 tied: [0.24, 0.51]
+    IconButtonBellShakeScenario: [0.15, 0.57]
     FileUpload.ItemDeleteTrigger +1 tied: [0.09, 0.90]
-    OneTimePasswordFieldHiddenInput: [0.08, 0.66]
-    TextArea: [0.08, 0.74]
+    OneTimePasswordFieldHiddenInput: [0.08, 0.65]
+    TextArea: [0.08, 0.73]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -181,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/color-picker/components/PanelPresets.tsx`
-- Read on 2026-12-02
-- Fingerprint `a5e02878fb6d`
+- Read on 2026-12-04
+- Fingerprint `7036eb985c4d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 71.42
+version: 5.1.0
+score: 69.62
 dimensions:
   accessibility: 1
   api-design: 0.9286
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0
@@ -36,18 +36,18 @@ failing:
 similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/buttons/ButtonsConfigurator.kt:ConfiguredButton
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/buttons/IconButtonsConfigurator.kt:ConfiguredIconButton
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/NavigationRailItem.kt:NavigationRailItem
   - tusen-ai/naive-ui#src/carousel/src/CarouselArrow.tsx:CarouselArrow
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/NavigationRailItem.kt:NavigationRailItem
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/iconbuttons/IconButtonStyleMapper.kt:RouteToRebrandedIconButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 86dc9d098d55
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f39e5eb2f693
 ---
 
 # ButtonToggle
 
-[← all components](../../README.md) · 71.4 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 69.6 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +57,7 @@ fingerprint: 86dc9d098d55
 radar-beta
   title ButtonToggle
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ButtonToggle"]{1.000, 1.000, 0.929, 0.071, 0.000, 0.333, 1.000, 1.000, 1.000, 0.750, 1.000}
+  curve c["ButtonToggle"]{1.000, 1.000, 0.929, 0.071, 0.000, 0.000, 1.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,9 +70,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 93% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -123,8 +122,8 @@ Box
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ButtonFilled](spark-buttonfilled.md) | — | 92.9 |
-| [ButtonOutlined](spark-buttonoutlined.md) | — | 83.3 |
+| [ButtonFilled](spark-buttonfilled.md) | — | 93.2 |
+| [ButtonOutlined](spark-buttonoutlined.md) | — | 83.8 |
 
 ## How it compares
 
@@ -134,14 +133,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ButtonToggle: [0.93, 0.50] radius: 8, color: #1a7f37
-    ConfiguredButton: [0.82, 0.31]
-    ConfiguredIconButton: [0.58, 0.31]
-    NavigationRailItem: [0.46, 0.89]
-    CarouselArrow: [0.46, 0.31]
-    RouteToRebrandedIconButton: [0.41, 0.78]
-    RatingInput: [0.21, 0.68]
-    FileUploadMultipleSamples: [0.13, 0.67]
-    SingleContent: [0.08, 0.10]
+    ConfiguredButton: [0.82, 0.43]
+    ConfiguredIconButton: [0.54, 0.43]
+    CarouselArrow: [0.54, 0.41]
+    NavigationRailItem: [0.40, 0.90]
+    RouteToRebrandedIconButton: [0.35, 0.76]
+    RatingInput: [0.18, 0.71]
+    FileUploadMultipleSamples: [0.14, 0.71]
+    SingleContent: [0.08, 0.17]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,37 +153,37 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.36 | 1 | [ConfiguredButton](spark-catalog-configuredbutton.md) |
 | 0.36 | 1 | [ConfiguredIconButton](spark-catalog-configurediconbutton.md) |
-| 0.36 | 1 | [NavigationRailItem](spark-navigationrailitem.md) |
 | 0.36 | 1 | [CarouselArrow](../tusen-ai-naive-ui/naive-ui-carouselarrow.md) |
+| 0.36 | 1 | [NavigationRailItem](spark-navigationrailitem.md) |
 | 0.36 | 1 | [RouteToRebrandedIconButton](spark-routetorebrandediconbutton.md) |
 | 0.37 | 1 | [RatingInput](spark-ratinginput.md) |
 | 0.37 | 1 | [FileUploadMultipleSamples](spark-fileuploadmultiplesamples.md) |
 | 0.37 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
 | 0.37 | 1 | [PanelPicker](../ant-design-ant-design/antd-panelpicker.md) |
-| 0.37 | 1 | [IconButton](spark-spark-components-stepper-internal-iconbutton-80c85e91-iconbutton.md) |
-| 0.37 | 1 | [ConfiguredChip](spark-catalog-configuredchip.md) |
 | 0.37 | 1 | [FileUploadWrapperSamples](spark-fileuploadwrappersamples.md) |
 | 0.37 | 1 | [ComponentItemWidthPreview](spark-catalog-componentitemwidthpreview.md) |
+| 0.37 | 1 | [IconButton](spark-spark-components-stepper-internal-iconbutton-80c85e91-iconbutton.md) |
+| 0.37 | 1 | [ConfiguredChip](spark-catalog-configuredchip.md) |
+| 0.37 | 1 | [SlotTextArea](../ant-design-x/ant-design-x-slottextarea.md) |
 | 0.38 | 3 | [IconButtonFilled](spark-iconbuttonfilled.md), [IconButtonOutlined](spark-iconbuttonoutlined.md), [IconButtonTinted](spark-iconbuttontinted.md) |
-| 0.38 | 2 | [IconButtonContrast](spark-iconbuttoncontrast.md), [IconButtonGhost](spark-iconbuttonghost.md) |
-| 0.38 | 1 | [SlotTextArea](../ant-design-x/ant-design-x-slottextarea.md) |
 | 0.38 | 1 | [ExpandTrigger](../tusen-ai-naive-ui/naive-ui-expandtrigger.md) |
-| 0.38 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
+| 0.38 | 2 | [IconButtonContrast](spark-iconbuttoncontrast.md), [IconButtonGhost](spark-iconbuttonghost.md) |
 | 0.38 | 1 | [Month](../tusen-ai-naive-ui/naive-ui-month.md) |
-| 0.38 | 1 | [OutlinedBorderContainerBox](spark-outlinedbordercontainerbox.md) |
+| 0.38 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
 | 0.38 | 2 | [ButtonIntentScenario](spark-catalog-buttonintentscenario.md), [ButtonLoadingScenario](spark-catalog-buttonloadingscenario.md) |
-| 0.38 | 2 | [Checkbox](spark-checkbox.md), [Standalone · spark](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
+| 0.38 | 1 | [OutlinedBorderContainerBox](spark-outlinedbordercontainerbox.md) |
 | 0.38 | 1 | [SegmentWrapper](spark-segmentwrapper.md) |
 | 0.38 | 2 | [RadioButton](spark-radiobutton.md), [Standalone · spark](spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-standalone.md) |
+| 0.38 | 2 | [Checkbox](spark-checkbox.md), [Standalone · spark](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
 | 0.38 | 2 | [Indicator · spark](spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
-| 0.38 | 1 | [Surface](spark-core-surface.md) |
 | 0.38 | 1 | [DotsIndicatorDot](../leboncoin-spark-ios/sparkcomponentdotsindicator-dotsindicatordot.md) |
+| 0.38 | 1 | [Surface](spark-core-surface.md) |
 | 0.38 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
-| 0.39 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
-| 0.39 | 1 | [Col](../ant-design-ant-design/antd-col.md) |
-| 0.39 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
-| 0.39 | 1 | [SparkButtonContrast](spark-sparkbuttoncontrast.md) |
+| 0.38 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
 | 0.39 | 1 | [MicroAnimationContentUIView](../leboncoin-spark-ios/spark-microanimationcontentuiview.md) |
+| 0.39 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
+| 0.39 | 1 | [Col](../ant-design-ant-design/antd-col.md) |
+| 0.39 | 1 | [SparkButtonContrast](spark-sparkbuttoncontrast.md) |
 
 > [!NOTE]
 >
@@ -193,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/buttons/ButtonsExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `86dc9d098d55`
+- Read on 2026-12-04
+- Fingerprint `f39e5eb2f693`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

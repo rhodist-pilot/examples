@@ -35,9 +35,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/ui/badge.svelte:Badge
   - huntabyte/bits-ui#docs/src/lib/components/markdown/blockquote.svelte:Blockquote
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: baa78a47b740
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e10030600829
 ---
 
 # Badge
@@ -67,7 +67,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -91,7 +91,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -114,14 +113,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Badge · fixture/feature-react-wrapper: [0.93, 0.50] radius: 8, color: #1a7f37
-    Table.BulkBarSelectedCount: [0.82, 0.42]
+    Table.BulkBarSelectedCount: [0.82, 0.43]
     IconWrapper: [0.59, 0.40]
-    ProgressTracker.StepLabel: [0.53, 0.43]
+    ProgressTracker.StepLabel: [0.53, 0.44]
     Badge · docs +5 tied: [0.33, 0.10]
-    Blockquote · naive-ui: [0.12, 0.29]
-    RatingDisplay.Count +1 tied: [0.11, 0.46]
-    TableRootWrapper: [0.10, 0.23]
-    P · naive-ui: [0.08, 0.11]
+    Blockquote · naive-ui: [0.12, 0.32]
+    RatingDisplay.Count +1 tied: [0.11, 0.47]
+    TableRootWrapper: [0.09, 0.24]
+    P · naive-ui: [0.08, 0.15]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -144,14 +143,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [ProgressTracker.StepIndicator](../leboncoin-spark-web/spark-ui-components-progresstracker-stepindicator.md) |
 | 0.26 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.26 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
-| 0.27 | 1 | [CommandLabel](../huntabyte-bits-ui/bits-ui-commandlabel.md) |
+| 0.26 | 1 | [CommandLabel](../huntabyte-bits-ui/bits-ui-commandlabel.md) |
 | 0.27 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
 | 0.27 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
 | 0.27 | 1 | [Callout](../huntabyte-bits-ui/docs-callout.md) |
 | 0.27 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
 | 0.27 | 1 | [Carousel](../leboncoin-spark-web/spark-ui-components-carousel.md) |
 | 0.27 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
-| 0.28 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
+| 0.27 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
 | 0.28 | 1 | [Divider.Content](../leboncoin-spark-web/spark-ui-components-divider-content.md) |
 | 0.28 | 1 | [AccordionDemoCustomItem](../huntabyte-bits-ui/docs-accordiondemocustomitem.md) |
 | 0.28 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
@@ -159,8 +158,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [Combobox.ItemText](../leboncoin-spark-web/spark-ui-components-combobox-itemtext.md) |
 | 0.28 | 1 | [Button.Group](../ant-design-ant-design/antd-button-group.md) |
 | 0.28 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
-| 0.28 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.28 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
+| 0.28 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.28 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
 | 0.28 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
 | 0.28 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
@@ -172,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `feature-react-wrapper/src/Badge/Badge.tsx`
-- Read on 2026-12-02
-- Fingerprint `baa78a47b740`
+- Read on 2026-12-04
+- Fingerprint `e10030600829`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

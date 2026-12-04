@@ -33,15 +33,15 @@ failing:
   - usage-examples
   - usage-guidance
 similar:
-  - adobe/react-spectrum#src/Pressable.tsx:Pressable
   - react-component/resize-observer#es/index.js:RefResizeObserver
+  - adobe/react-spectrum#src/Pressable.tsx:Pressable
   - react-component/field-form#es/index.js:RefForm
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/toggles/IconToggleButtonsExamples.kt:IconToggleButtonSample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/tags/TagsExamples.kt:TagSample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9ca1e325eb1c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cfa266ad91b7
 ---
 
 # Focusable
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -102,9 +102,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -122,14 +120,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Focusable: [0.93, 0.50] radius: 8, color: #1a7f37
+    RefResizeObserver: [0.82, 0.22]
     Pressable: [0.82, 0.50]
-    RefResizeObserver: [0.82, 0.27]
-    RefForm: [0.32, 0.60]
-    IconToggleButtonSample +1 tied: [0.20, 0.29]
-    IconSwitchTransition +1 tied: [0.16, 0.31]
+    RefForm: [0.32, 0.63]
+    IconToggleButtonSample +1 tied: [0.20, 0.17]
+    IconSwitchTransition +1 tied: [0.16, 0.37]
     NModalProvider: [0.15, 0.10]
-    NzCommentAction: [0.14, 0.73]
-    AcmeElement: [0.08, 0.73]
+    NzCommentAction: [0.14, 0.78]
+    AcmeElement: [0.08, 0.79]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -140,11 +138,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.15 | 1 | [Pressable](react-aria-interactions-pressable.md) |
 | 0.15 | 1 | [RefResizeObserver](../react-component-resize-observer/rc-component-resize-observer-refresizeobserver.md) |
+| 0.15 | 1 | [Pressable](react-aria-interactions-pressable.md) |
 | 0.19 | 1 | [RefForm](../react-component-field-form/rc-component-form-refform.md) |
 | 0.20 | 2 | [IconToggleButtonSample](../leboncoin-spark-android/spark-catalog-icontogglebuttonsample.md), [TagSample](../leboncoin-spark-android/spark-catalog-tagsample.md) |
-| 0.21 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
+| 0.20 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
 | 0.21 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
 | 0.21 | 1 | [NzCommentAction](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcommentaction.md) |
 | 0.21 | 1 | [AcmeElement](../acme-design-system/fixture-feature-lit-base-class-acmeelement.md) |
@@ -161,11 +159,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [ContextIsolator](../ant-design-ant-design/antd-contextisolator.md) |
 | 0.22 | 1 | [NzCardTab](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcardtab.md) |
 | 0.23 | 2 | [PermanentNavigationDrawer](../leboncoin-spark-android/spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](../leboncoin-spark-android/spark-sparkpermanentnavigationdrawer.md) |
-| 0.23 | 1 | [NavigationRail](../leboncoin-spark-android/spark-navigationrail.md) |
 | 0.23 | 1 | [SliderValue](../mui-base-ui/base-ui-react-slidervalue.md) |
-| 0.23 | 1 | [BadgedBox](../leboncoin-spark-android/spark-badgedbox.md) |
+| 0.23 | 1 | [NavigationRail](../leboncoin-spark-android/spark-navigationrail.md) |
 | 0.23 | 1 | [RenderSorter](../tusen-ai-naive-ui/naive-ui-rendersorter.md) |
-| 0.23 | 1 | [EmphasizeDim1](../leboncoin-spark-android/spark-core-emphasizedim1.md) |
+| 0.23 | 1 | [BadgedBox](../leboncoin-spark-android/spark-badgedbox.md) |
+| 0.23 | 1 | [ToastDescription](../mui-base-ui/base-ui-react-toastdescription.md) |
 
 > [!NOTE]
 >
@@ -174,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/useFocusable.tsx`
-- Read on 2026-12-02
-- Fingerprint `9ca1e325eb1c`
+- Read on 2026-12-04
+- Fingerprint `cfa266ad91b7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

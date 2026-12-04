@@ -41,9 +41,9 @@ similar:
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuSubTrigger
   - radix-ui/primitives#packages/react/accordion/src/accordion.tsx:AccordionTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1c40b8e698b0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fa05683f8ebf
 ---
 
 # TabsTrigger
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 64% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -97,12 +97,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Runtime dependencies | Performance | 29% | The component depends on few packages at run time. | The component declares 8 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,7 +125,7 @@ quadrantChart
     y-axis Low quality --> High quality
     TabsTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
     MenuItem: [0.82, 0.14]
-    MenubarTrigger: [0.77, 0.46]
+    MenubarTrigger: [0.76, 0.46]
     TooltipTrigger: [0.45, 0.42]
     MenuSubTrigger: [0.36, 0.10]
     AccordionTrigger: [0.26, 0.48]
@@ -160,9 +154,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [TabsList](radix-ui-react-tabs-tabslist.md) |
 | 0.31 | 1 | [RadioGroupItemTrigger](radix-ui-react-radio-group-radiogroupitemtrigger.md) |
 | 0.31 | 1 | [AccordionItem](radix-ui-react-accordion-accordionitem.md) |
+| 0.31 | 3 | [CheckboxBubbleInput](radix-ui-react-checkbox-checkboxbubbleinput.md), [RadioBubbleInput](radix-ui-react-radio-group-radiobubbleinput.md), [SwitchBubbleInput](radix-ui-react-switch-switchbubbleinput.md) |
 | 0.31 | 1 | [TabsContent](radix-ui-react-tabs-tabscontent.md) |
 | 0.31 | 1 | [SliderBubbleInput](radix-ui-react-slider-sliderbubbleinput.md) |
-| 0.31 | 3 | [CheckboxBubbleInput](radix-ui-react-checkbox-checkboxbubbleinput.md), [RadioBubbleInput](radix-ui-react-radio-group-radiobubbleinput.md), [SwitchBubbleInput](radix-ui-react-switch-switchbubbleinput.md) |
 | 0.31 | 1 | [SliderThumbTrigger](radix-ui-react-slider-sliderthumbtrigger.md) |
 | 0.32 | 1 | [MenuRadioItem](radix-ui-react-menu-menuradioitem.md) |
 | 0.32 | 1 | [MenuCheckboxItem](radix-ui-react-menu-menucheckboxitem.md) |
@@ -191,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/tabs/src/tabs.tsx`
-- Read on 2026-12-02
-- Fingerprint `1c40b8e698b0`
+- Read on 2026-12-04
+- Fingerprint `fa05683f8ebf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

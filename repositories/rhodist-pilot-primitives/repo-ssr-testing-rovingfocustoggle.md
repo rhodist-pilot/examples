@@ -51,9 +51,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/components/button.tsx:Button
   - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3ffbd7efd3c5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e357ad58a40e
 ---
 
 # RovingFocusToggle
@@ -83,7 +83,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -96,7 +96,7 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
+| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded border properties with border tokens. |
 | Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
@@ -104,10 +104,10 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: defaultValue. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -117,12 +117,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -157,12 +151,12 @@ quadrantChart
     y-axis Low quality --> High quality
     RovingFocusToggle: [0.93, 0.50] radius: 8, color: #1a7f37
     Button · repo/ssr-testing: [0.82, 0.54]
-    SliderHandleUIControlDeprecated: [0.53, 0.76]
-    ProgressTrackerAccessibilityUIControl: [0.47, 0.86]
-    Button · playground-react: [0.21, 0.63]
-    CopyCodeButton: [0.20, 0.72]
-    AddButton: [0.18, 0.72]
-    ButtonGroup: [0.15, 0.45]
+    SliderHandleUIControlDeprecated: [0.54, 0.76]
+    ProgressTrackerAccessibilityUIControl: [0.49, 0.86]
+    Button · playground-react: [0.23, 0.63]
+    CopyCodeButton: [0.22, 0.72]
+    AddButton: [0.19, 0.72]
+    ButtonGroup: [0.14, 0.45]
     Button · fixture/feature-react-composition: [0.08, 0.90]
 ```
 
@@ -177,33 +171,33 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) |
 | 0.29 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
 | 0.29 | 1 | [ProgressTrackerAccessibilityUIControl](../leboncoin-spark-ios/spark-progresstrackeraccessibilityuicontrol.md) |
-| 0.31 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
-| 0.31 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
+| 0.30 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
+| 0.30 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
 | 0.31 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
 | 0.31 | 1 | [ButtonGroup](repo-ssr-testing-buttongroup.md) |
 | 0.31 | 1 | [Button · @fixture/feature-react-composition](../acme-design-system/fixture-feature-react-composition-button.md) |
 | 0.32 | 2 | [LinkButton · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-linkbutton.md), [LinkButton · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-linkbutton.md) |
 | 0.32 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
-| 0.33 | 1 | [AppIcon](../leboncoin-spark-android/spark-catalog-appicon.md) |
 | 0.33 | 1 | [Page](repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
-| 0.33 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
+| 0.33 | 1 | [AppIcon](../leboncoin-spark-android/spark-catalog-appicon.md) |
 | 0.33 | 1 | [RovingFocusProvider](repo-ssr-testing-rovingfocusprovider.md) |
-| 0.33 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
 | 0.33 | 1 | [CollapsibleReplacementTest](../sveltejs-kit/tests-collapsiblereplacementtest.md) |
-| 0.34 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
-| 0.34 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
+| 0.33 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
+| 0.33 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
 | 0.34 | 1 | [TabItemViewDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabitemviewdeprecated.md) |
 | 0.34 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
 | 0.34 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
 | 0.34 | 1 | [TextFieldClearButton](../leboncoin-spark-ios/sparkcomponenttextinput-textfieldclearbutton.md) |
-| 0.35 | 5 | [CustomItemsDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-customitemsdropdown.md), [CustomItemsDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-customitemsdropdown.md), [MultiSelectDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-multiselectdropdown.md), [SingleSelectDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-singleselectdropdown.md), [SingleSelectDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-singleselectdropdown.md) |
-| 0.35 | 2 | [DialogClose](../radix-ui-primitives/radix-ui-react-dialog-dialogclose.md), [PopoverClose](../radix-ui-primitives/radix-ui-react-popover-popoverclose.md) |
+| 0.34 | 5 | [CustomItemsDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-customitemsdropdown.md), [CustomItemsDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-customitemsdropdown.md), [MultiSelectDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-multiselectdropdown.md), [SingleSelectDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-singleselectdropdown.md), [SingleSelectDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-singleselectdropdown.md) |
+| 0.34 | 2 | [DialogClose](../radix-ui-primitives/radix-ui-react-dialog-dialogclose.md), [PopoverClose](../radix-ui-primitives/radix-ui-react-popover-popoverclose.md) |
 | 0.35 | 1 | [ExternalOverlayTrigger](repo-storybook-externaloverlaytrigger.md) |
 | 0.35 | 5 | [IconsTabsSample](../leboncoin-spark-android/spark-catalog-iconstabssample.md), [MultiSelectDropdown · spark-catalog](../leboncoin-spark-android/spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-multiselectdropdown.md), [ScrollableTabsSample](../leboncoin-spark-android/spark-catalog-scrollabletabssample.md), [TabSimpleSample](../leboncoin-spark-android/spark-catalog-tabsimplesample.md), [TabWithBadgeSample](../leboncoin-spark-android/spark-catalog-tabwithbadgesample.md) |
-| 0.35 | 1 | [SparkUICard](../leboncoin-spark-ios/spark-sparkuicard.md) |
-| 0.35 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
 | 0.35 | 1 | [Example](../leboncoin-spark-android/spark-catalog-example.md) |
-| 0.36 | 1 | [TooltipTriggerTeardownTest](../sveltejs-kit/tests-tooltiptriggerteardowntest.md) |
+| 0.35 | 1 | [TooltipTriggerTeardownTest](../sveltejs-kit/tests-tooltiptriggerteardowntest.md) |
+| 0.35 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
+| 0.36 | 1 | [ButtonContainerView](../leboncoin-spark-ios/sparkcomponentbutton-buttoncontainerview.md) |
+| 0.36 | 1 | [CloseIconButton](../leboncoin-spark-android/spark-com-adevinta-spark-components-dialog-modalscaffold-f93cdaf2-closeiconbutton.md) |
+| 0.36 | 1 | [DialogShadowRootTest](../sveltejs-kit/tests-dialogshadowroottest.md) |
 
 > [!NOTE]
 >
@@ -212,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `apps/ssr-testing/app/roving-focus-group/roving-focus.client.tsx`
-- Read on 2026-12-02
-- Fingerprint `3ffbd7efd3c5`
+- Read on 2026-12-04
+- Fingerprint `e357ad58a40e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design-icons#es/icons/AccountBookFilled.js:AccountBookFilled
   - ant-design/ant-design-icons#es/icons/AccountBookOutlined.js:AccountBookOutlined
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9805429cd0aa
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6ae40251ae0d
 ---
 
 # ResponseGrid
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 52%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 84% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -126,9 +126,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,7 +142,7 @@ GridContext.Provider
 | Component | From | Score |
 | :--- | :--- | ---: |
 | GridContext.Provider | `./context` | _not audited_ |
-| [VirtualList](../tusen-ai-naive-ui/naive-ui-virtuallist.md) | `@rc-component/virtual-list` | 63.8 |
+| [VirtualList](../tusen-ai-naive-ui/naive-ui-virtuallist.md) | `@rc-component/virtual-list` | 66.3 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -157,7 +155,7 @@ quadrantChart
     y-axis Low quality --> High quality
     ResponseGrid: [0.93, 0.50] radius: 8, color: #1a7f37
     MenuItem: [0.82, 0.79]
-    FieldRoot: [0.66, 0.90]
+    FieldRoot: [0.67, 0.90]
     MultipleContent: [0.41, 0.59]
     AccountBookFilled +36 tied: [0.08, 0.84]
 ```
@@ -169,7 +167,7 @@ quadrantChart
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.15 | 1 | [MenuItem](../react-component-menu/rc-component-menu-menuitem.md) |
-| 0.16 | 1 | [FieldRoot](../mui-base-ui/base-ui-react-fieldroot.md) |
+| 0.15 | 1 | [FieldRoot](../mui-base-ui/base-ui-react-fieldroot.md) |
 | 0.16 | 1 | [MultipleContent](../react-component-select/rc-component-select-multiplecontent.md) |
 | 0.16 | 37 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 31 more |
 
@@ -180,7 +178,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `es/VirtualTable/BodyGrid.js`
-- Read on 2026-12-02
-- Fingerprint `9805429cd0aa`
+- Read on 2026-12-04
+- Fingerprint `6ae40251ae0d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

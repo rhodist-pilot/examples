@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 78.71
+score: 79.47
 dimensions:
   accessibility: null
   api-design: 0.6667
   code-quality: 0.8917
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -21,14 +21,13 @@ dimensions:
   testing: 0.78
   token-compliance: 1
   versioning: 1
-findings: 10
+findings: 9
 failing:
   - component-description
   - edge-case-coverage
   - few-runtime-dependencies
   - import-hygiene
   - input-documentation
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - typed-inputs
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/slider/SliderIndicator.tsx:Slider.Indicator
   - leboncoin/spark-web#packages/components/src/slider/SliderTrack.tsx:Slider.Track
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0834633bcbbd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5a7bd2bd1d55
 ---
 
 # Stepper.IncrementButton
 
-[← all components](../../README.md) · 78.7 · react · leboncoin/spark-web
+[← all components](../../README.md) · 79.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +56,7 @@ fingerprint: 0834633bcbbd
 radar-beta
   title Stepper.IncrementButton
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Stepper.IncrementButton"]{1.000, 0.667, 0.563, 0.780, 0.167, 0.892, 0.792, 0.833, 1.000, 1.000, 1.000}
+  curve c["Stepper.IncrementButton"]{1.000, 0.667, 0.563, 0.780, 0.167, 0.892, 0.882, 0.833, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 83% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -92,7 +91,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children, design, intent, className, ref, disabled. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: children, design, intent, className, ref, disabled. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: disabled, overflow, boundary. |
@@ -105,13 +103,13 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 50193 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -154,13 +152,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Stepper.IncrementButton +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     CircularMeter.Label: [0.82, 0.36]
-    Slider.Control +2 tied: [0.72, 0.32]
-    NavigationMenuViewport: [0.67, 0.12]
+    Slider.Control +2 tied: [0.73, 0.32]
+    NavigationMenuViewport: [0.67, 0.11]
     ComboboxList: [0.62, 0.10]
     Dropdown.Popover: [0.56, 0.50]
     Meter.Label +1 tied: [0.40, 0.36]
     Slider.Thumb: [0.27, 0.44]
-    Dialog.CloseButton +1 tied: [0.08, 0.55]
+    Dialog.CloseButton +1 tied: [0.08, 0.54]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -181,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [Slider.Thumb](spark-ui-components-slider-thumb.md) |
 | 0.17 | 2 | [Dialog.CloseButton](spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](spark-ui-components-drawer-closebutton.md) |
 | 0.18 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
-| 0.19 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
+| 0.18 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
 | 0.19 | 2 | [NavigationMenuLink](../mui-base-ui/base-ui-react-navigationmenulink.md), [ToolbarInput](../mui-base-ui/base-ui-react-toolbarinput.md) |
 | 0.19 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.19 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
@@ -193,11 +191,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
 | 0.19 | 1 | [AlertDialogProvider](spark-ui-components-alertdialogprovider.md) |
 | 0.19 | 1 | [ToolbarLink](../mui-base-ui/base-ui-react-toolbarlink.md) |
-| 0.19 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
 | 0.19 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
-| 0.19 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
+| 0.19 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
 | 0.19 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
-| 0.20 | 5 | [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md), [ComboboxChip](../mui-base-ui/base-ui-react-comboboxchip.md), [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md), [MenuGroupPlain](../mui-base-ui/base-ui-react-menugroupplain.md), [SelectGroup](../mui-base-ui/base-ui-react-selectgroup.md) |
+| 0.19 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
+| 0.19 | 5 | [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md), [ComboboxChip](../mui-base-ui/base-ui-react-comboboxchip.md), [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md), [MenuGroupPlain](../mui-base-ui/base-ui-react-menugroupplain.md), [SelectGroup](../mui-base-ui/base-ui-react-selectgroup.md) |
 | 0.20 | 1 | [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) |
 | 0.20 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 
@@ -208,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/stepper/StepperButton.tsx`
-- Read on 2026-12-02
-- Fingerprint `0834633bcbbd`
+- Read on 2026-12-04
+- Fingerprint `5a7bd2bd1d55`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

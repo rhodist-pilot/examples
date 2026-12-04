@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverContent
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/disclosure/disclosure.tsx:DisclosurePanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c22c054c44c6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f0d486745fa3
 ---
 
 # DialogOverlay
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 84% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -101,12 +101,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | File size | Code Quality | 62% | The component is small enough to read in one sitting. | The component is 531 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -136,11 +130,11 @@ quadrantChart
     DialogOverlay: [0.93, 0.50] radius: 8, color: #1a7f37
     PopoverAnchor +1 tied: [0.82, 0.51]
     DialogContent +1 tied: [0.70, 0.37]
-    DisclosurePanel: [0.61, 0.79]
+    DisclosurePanel: [0.62, 0.79]
     TooltipArrow: [0.58, 0.43]
     TooltipContent: [0.50, 0.30]
-    DialogBackdrop: [0.44, 0.75]
-    DialogPanel: [0.40, 0.75]
+    DialogBackdrop: [0.45, 0.75]
+    DialogPanel: [0.41, 0.75]
     HoverCardContent +1 tied: [0.08, 0.10]
 ```
 
@@ -171,7 +165,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/dialog/src/dialog.tsx`
-- Read on 2026-12-02
-- Fingerprint `c22c054c44c6`
+- Read on 2026-12-04
+- Fingerprint `f0d486745fa3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

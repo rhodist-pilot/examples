@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 67.39
+version: 5.1.0
+score: 75.28
 dimensions:
   accessibility: 0.8125
   api-design: 0.9286
@@ -15,16 +15,14 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0.8923
-  token-compliance: 0.25
+  token-compliance: 1
   versioning: null
-findings: 13
+findings: 11
 failing:
-  - border-tokens
-  - color-tokens
   - component-description
   - composed-content
   - controlled-uncontrolled-support
@@ -43,14 +41,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/CheckBox.kt:Standalone
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/buttons/FloatingActionButton.kt:FloatingActionButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: db5f915c772b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 811a6fd5f7a9
 ---
 
 # InputStepperButton
 
-[← all components](../../README.md) · 67.4 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 75.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -60,7 +58,7 @@ fingerprint: db5f915c772b
 radar-beta
   title InputStepperButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["InputStepperButton"]{0.813, 0.250, 0.929, 0.375, 0.892, 0.333, 0.916, 1.000, 0.000, 0.750, 1.000}
+  curve c["InputStepperButton"]{0.813, 1.000, 0.929, 0.375, 0.892, 0.000, 0.916, 1.000, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,13 +67,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 4 of 5 | 81% |
-| Design Token Compliance | 0.12 | 60% | 1 of 3 | 25%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 3 of 3 | 100% |
 | API Design | 0.10 | 70% | 5 of 6 | 93% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -88,8 +86,6 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
@@ -108,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,7 +124,7 @@ Surface            clickable  ·  disabled="(dynamic)"  ·  3 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [RepeatOnLongPress](spark-repeatonlongpress.md) | — | 71.3 |
+| [RepeatOnLongPress](spark-repeatonlongpress.md) | — | 69.2 |
 
 ## What is built on it
 
@@ -137,7 +132,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SparkStepperInput](spark-sparkstepperinput.md) | 67.5 |
+| [SparkStepperInput](spark-sparkstepperinput.md) | 69.6 |
 
 ## How it compares
 
@@ -147,14 +142,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     InputStepperButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    RepeatableIconButton: [0.82, 0.56]
-    IconButton · spark: [0.61, 0.59]
+    RepeatableIconButton: [0.82, 0.51]
+    IconButton · spark: [0.61, 0.64]
     Checkbox +1 tied: [0.28, 0.90]
-    FloatingActionButton +1 tied: [0.17, 0.59]
-    ConfigedCheckbox: [0.16, 0.55]
+    FloatingActionButton +1 tied: [0.17, 0.70]
+    ConfigedCheckbox: [0.16, 0.35]
     SparkChip: [0.16, 0.75]
-    LargeFloatingActionButton: [0.14, 0.60]
-    RouteToRebrandedIconButton: [0.08, 0.76]
+    LargeFloatingActionButton: [0.14, 0.70]
+    RouteToRebrandedIconButton: [0.08, 0.65]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -178,7 +173,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 2 | [FilledIconButton](spark-fillediconbutton.md), [FilledTonalIconButton](spark-filledtonaliconbutton.md) |
 | 0.39 | 1 | [OutlinedIconButton](spark-outlinediconbutton.md) |
 | 0.39 | 1 | [IconButton · spark](spark-adevinta-spark-components-image-avataraddonscope-d2f8bf03-iconbutton.md) |
-| 0.40 | 1 | [SparkSelectTrailingIcon](spark-sparkselecttrailingicon.md) |
+| 0.39 | 1 | [SparkSelectTrailingIcon](spark-sparkselecttrailingicon.md) |
 | 0.40 | 2 | [RadioButton](spark-radiobutton.md), [Standalone · spark](spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-standalone.md) |
 | 0.40 | 1 | [SparkButtonBoost](spark-sparkbuttonboost.md) |
 | 0.40 | 3 | [IconButtonFilled](spark-iconbuttonfilled.md), [IconButtonOutlined](spark-iconbuttonoutlined.md), [IconButtonTinted](spark-iconbuttontinted.md) |
@@ -189,14 +184,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [ButtonFilled](spark-buttonfilled.md) |
 | 0.41 | 1 | [SparkChipSelectable](spark-sparkchipselectable.md) |
 | 0.41 | 1 | [SnackbarAction](spark-snackbaraction.md) |
-| 0.42 | 1 | [NavigationRailItem](spark-navigationrailitem.md) |
 | 0.42 | 1 | [PreviewFileClearButton](spark-previewfileclearbutton.md) |
+| 0.42 | 1 | [NavigationRailItem](spark-navigationrailitem.md) |
 | 0.42 | 1 | [SparkButtonDanger](spark-sparkbuttondanger.md) |
-| 0.42 | 1 | [SparkRadioButton](spark-sparkradiobutton.md) |
 | 0.42 | 1 | [ConfiguredRadioButton](spark-catalog-configuredradiobutton.md) |
-| 0.42 | 1 | [SparkNavigationRailItem](spark-sparknavigationrailitem.md) |
+| 0.42 | 1 | [SparkRadioButton](spark-sparkradiobutton.md) |
 | 0.42 | 1 | [ExtendedFloatingActionButton](spark-extendedfloatingactionbutton.md) |
 | 0.42 | 2 | [SparkButtonPrimary](spark-sparkbuttonprimary.md), [SparkButtonSecondary](spark-sparkbuttonsecondary.md) |
+| 0.42 | 1 | [SparkNavigationRailItem](spark-sparknavigationrailitem.md) |
 
 > [!NOTE]
 >
@@ -205,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/stepper/internal/SparkStepperInput.kt`
-- Read on 2026-12-02
-- Fingerprint `db5f915c772b`
+- Read on 2026-12-04
+- Fingerprint `811a6fd5f7a9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

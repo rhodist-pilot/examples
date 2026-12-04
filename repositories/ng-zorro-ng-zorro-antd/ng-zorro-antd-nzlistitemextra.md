@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/check-list/check-list-button.component.ts:NzCheckListButton
   - NG-ZORRO/ng-zorro-antd#components/layout/content.component.ts:NzContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f58df0f79a00
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2b3d42c14793
 ---
 
 # NzListItemExtra
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -99,12 +99,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,11 +128,11 @@ quadrantChart
     RootCmp: [0.82, 0.34]
     NzAvatarGroup +10 tied: [0.68, 0.63]
     NzFormItem: [0.59, 0.46]
-    ThemeEditor: [0.57, 0.18]
+    ThemeEditor: [0.57, 0.25]
     NzListItemAction: [0.46, 0.50]
     RouterView · vue-router +1 tied: [0.24, 0.33]
-    TableCaption: [0.13, 0.10]
-    CollapseItemContent: [0.08, 0.38]
+    TableCaption: [0.12, 0.10]
+    CollapseItemContent: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -160,7 +154,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
 | 0.16 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.16 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
-| 0.17 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
+| 0.16 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.17 | 1 | [InfiniteScroll](../tusen-ai-naive-ui/naive-ui-infinitescroll.md) |
 | 0.17 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
 | 0.17 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
@@ -168,8 +162,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
 | 0.17 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.17 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.17 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.17 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
+| 0.17 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 
 > [!NOTE]
 >
@@ -178,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/list/list-item-cell.ts`
-- Read on 2026-12-02
-- Fingerprint `f58df0f79a00`
+- Read on 2026-12-04
+- Fingerprint `2b3d42c14793`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

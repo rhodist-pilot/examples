@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.02
+score: 75.65
 dimensions:
   accessibility: 0.8125
   api-design: 0.75
   code-quality: 0.8042
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.8125
   i18n: 0.2
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8
   token-compliance: 1
   versioning: 1
-findings: 19
+findings: 18
 failing:
   - component-description
   - composed-content
@@ -34,7 +34,6 @@ failing:
   - import-hygiene
   - input-defaults
   - keyboard-operability
-  - peer-dependency-correctness
   - pluralization
   - semantic-elements
   - simple-functions
@@ -49,14 +48,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/switch/SwitchInput.tsx:SwitchInput
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/toggles/SwitchConfigurator.kt:ConfiguredSwitch
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f73d5b8d1f03
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9a5e64dc038d
 ---
 
 # Rating
 
-[← all components](../../README.md) · 75.0 · react · leboncoin/spark-web
+[← all components](../../README.md) · 75.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -66,7 +65,7 @@ fingerprint: f73d5b8d1f03
 radar-beta
   title Rating
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Rating"]{0.813, 1.000, 0.750, 0.813, 0.800, 0.167, 0.804, 0.792, 0.200, 0.250, 0.750, 1.000, 1.000}
+  curve c["Rating"]{0.813, 1.000, 0.750, 0.813, 0.800, 0.167, 0.804, 0.882, 0.200, 0.250, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -81,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 80% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 20%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -102,7 +101,6 @@ radar-beta
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Translatable text | Internationalization | 25% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
@@ -112,11 +110,13 @@ radar-beta
 | Semantic elements | Accessibility | 50% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Complexity | Code Quality | 55% | No function in the component is too complex to follow. | The most complex function scores 19 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -139,7 +139,7 @@ div               text from computed  ·  role="radiogroup"  ·  aria-label="(dy
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [RatingStar](spark-ui-components-ratingstar.md) | `./RatingStar` | 76.4 |
+| [RatingStar](spark-ui-components-ratingstar.md) | `./RatingStar` | 77.1 |
 
 ## What is built on it
 
@@ -157,14 +157,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Rating: [0.93, 0.50] radius: 8, color: #1a7f37
-    SegmentedControl: [0.82, 0.60]
+    SegmentedControl: [0.82, 0.59]
     Combobox.Input: [0.74, 0.57]
     InputField: [0.62, 0.10]
-    SwitchInput: [0.38, 0.62]
-    ConfiguredSwitch: [0.18, 0.40]
-    ButtonToggle: [0.13, 0.44]
-    ColorInput: [0.10, 0.20]
-    NzTableSelection: [0.08, 0.39]
+    SwitchInput: [0.38, 0.61]
+    ConfiguredSwitch: [0.17, 0.37]
+    ButtonToggle: [0.12, 0.40]
+    ColorInput: [0.08, 0.20]
+    DropdownField: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -177,13 +177,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.48 | 1 | [SegmentedControl](spark-ui-components-segmentedcontrol.md) |
 | 0.49 | 1 | [Combobox.Input](spark-ui-components-combobox-input.md) |
-| 0.50 | 1 | [InputField](spark-inputfield.md) |
+| 0.49 | 1 | [InputField](spark-inputfield.md) |
 | 0.51 | 1 | [SwitchInput](spark-ui-components-switchinput.md) |
 | 0.52 | 1 | [ConfiguredSwitch](../leboncoin-spark-android/spark-catalog-configuredswitch.md) |
 | 0.52 | 1 | [ButtonToggle](../leboncoin-spark-android/spark-catalog-buttontoggle.md) |
-| 0.52 | 1 | [ColorInput](../ant-design-ant-design/antd-colorinput.md) |
-| 0.53 | 1 | [NzTableSelection](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztableselection.md) |
+| 0.53 | 1 | [ColorInput](../ant-design-ant-design/antd-colorinput.md) |
 | 0.53 | 1 | [DropdownField](spark-dropdownfield.md) |
+| 0.53 | 1 | [NzTableSelection](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztableselection.md) |
 | 0.53 | 1 | [ConfiguredRadioButton](../leboncoin-spark-android/spark-catalog-configuredradiobutton.md) |
 | 0.53 | 1 | [CustomStepper](../leboncoin-spark-android/spark-catalog-customstepper.md) |
 | 0.53 | 1 | [Input.OTP](../ant-design-ant-design/antd-input-otp.md) |
@@ -191,24 +191,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.53 | 1 | [RadioGroup](spark-ui-components-radiogroup.md) |
 | 0.53 | 1 | [ConfigedCheckbox](../leboncoin-spark-android/spark-catalog-configedcheckbox.md) |
 | 0.54 | 1 | [Slider](spark-ui-components-slider.md) |
-| 0.54 | 1 | [SparkIconToggleButton](../leboncoin-spark-android/spark-sparkicontogglebutton.md) |
 | 0.54 | 1 | [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-tabs-tabs-with-pure-tailwind-home.md) |
+| 0.54 | 1 | [SparkIconToggleButton](../leboncoin-spark-android/spark-sparkicontogglebutton.md) |
 | 0.54 | 2 | [ColorHsbInput](../ant-design-ant-design/antd-colorhsbinput.md), [ColorRgbInput](../ant-design-ant-design/antd-colorrgbinput.md) |
 | 0.54 | 1 | [Radio](../tusen-ai-naive-ui/naive-ui-radio.md) |
 | 0.54 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
 | 0.54 | 1 | [Switch](../acme-design-system/acme-react-switch.md) |
 | 0.54 | 1 | [FileUpload.Dropzone](spark-ui-components-fileupload-dropzone.md) |
 | 0.54 | 1 | [Combobox](../huntabyte-bits-ui/docs-combobox.md) |
+| 0.55 | 1 | [Checkbox](../acme-design-system/acme-react-checkbox.md) |
 | 0.55 | 1 | [ComponentGuide](spark-componentguide.md) |
-| 0.55 | 1 | [Banner](../acme-design-system/fixture-feature-rhodist-ignore-banner.md) |
-| 0.55 | 1 | [Input](spark-ui-components-input.md) |
 | 0.55 | 1 | [DropdownMultipleField](spark-dropdownmultiplefield.md) |
+| 0.55 | 1 | [Input](spark-ui-components-input.md) |
+| 0.55 | 1 | [Banner](../acme-design-system/fixture-feature-rhodist-ignore-banner.md) |
 | 0.55 | 1 | [InputOTP](spark-ui-components-inputotp.md) |
 | 0.55 | 1 | [ThemeSwitcher](../huntabyte-bits-ui/docs-themeswitcher.md) |
-| 0.55 | 1 | [Checkbox](../acme-design-system/acme-react-checkbox.md) |
 | 0.55 | 1 | [ColorClear](../ant-design-ant-design/antd-colorclear.md) |
-| 0.55 | 1 | [SparkNudger](../leboncoin-spark-android/spark-sparknudger.md) |
 | 0.55 | 5 | [DateHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-dateheader.md), [DecadeHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-decadeheader.md), [MonthHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-monthheader.md), [QuarterHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-quarterheader.md), [YearHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-yearheader.md) |
+| 0.55 | 1 | [SparkNudger](../leboncoin-spark-android/spark-sparknudger.md) |
 | 0.55 | 1 | [SegmentedControl.Item](spark-ui-components-segmentedcontrol-item.md) |
 
 > [!NOTE]
@@ -218,7 +218,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/rating/Rating.tsx`
-- Read on 2026-12-02
-- Fingerprint `f73d5b8d1f03`
+- Read on 2026-12-04
+- Fingerprint `9a5e64dc038d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

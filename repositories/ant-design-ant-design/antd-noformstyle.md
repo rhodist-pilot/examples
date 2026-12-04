@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/modal/PurePanel.tsx:PurePanel
   - timolins/react-hot-toast#src/components/toast-bar.tsx:ToastBar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b5a306197f9a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0a9cf1cbe8c1
 ---
 
 # NoFormStyle
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -109,7 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -146,12 +145,12 @@ quadrantChart
     NoFormStyle: [0.93, 0.50] radius: 8, color: #1a7f37
     Input.TextArea: [0.82, 0.47]
     NoCompactStyle: [0.67, 0.34]
-    Segmented: [0.46, 0.45]
-    PurePanel · antd: [0.35, 0.40]
+    Segmented: [0.45, 0.45]
+    PurePanel: [0.34, 0.40]
     ToastBar: [0.28, 0.10]
-    Listy: [0.21, 0.34]
     Placeholder: [0.20, 0.14]
-    CircularMeter.Label: [0.08, 0.41]
+    Listy: [0.19, 0.34]
+    CircularMeter.Label: [0.08, 0.43]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -165,10 +164,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [Input.TextArea](antd-input-textarea.md) |
 | 0.27 | 1 | [NoCompactStyle](antd-nocompactstyle.md) |
 | 0.28 | 1 | [Segmented](antd-segmented.md) |
-| 0.28 | 1 | [PurePanel · antd](antd-components-modal-purepanel-purepanel.md) |
+| 0.28 | 1 | [PurePanel](antd-components-modal-purepanel-purepanel.md) |
 | 0.29 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
-| 0.29 | 1 | [Listy](antd-listy.md) |
 | 0.29 | 1 | [Placeholder](../react-component-tour/rc-component-tour-placeholder.md) |
+| 0.29 | 1 | [Listy](antd-listy.md) |
 | 0.30 | 1 | [CircularMeter.Label](../leboncoin-spark-web/spark-ui-components-circularmeter-label.md) |
 | 0.30 | 1 | [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) |
 | 0.30 | 1 | [Typography.Title](antd-typography-title.md) |
@@ -176,8 +175,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Dropdown.Popover](../leboncoin-spark-web/spark-ui-components-dropdown-popover.md) |
 | 0.30 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.30 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
-| 0.30 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
 | 0.30 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
+| 0.30 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
 | 0.30 | 1 | [Slider.Thumb](../leboncoin-spark-web/spark-ui-components-slider-thumb.md) |
 | 0.30 | 3 | [Slider.Control](../leboncoin-spark-web/spark-ui-components-slider-control.md), [Slider.Indicator](../leboncoin-spark-web/spark-ui-components-slider-indicator.md), [Slider.Track](../leboncoin-spark-web/spark-ui-components-slider-track.md) |
 | 0.31 | 1 | [NzTreeNodeSwitcher](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodeswitcher.md) |
@@ -186,17 +185,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
 | 0.31 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
 | 0.31 | 1 | [TabsList](../mui-base-ui/base-ui-react-tabslist.md) |
-| 0.31 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
 | 0.31 | 2 | [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md), [ToolbarGroup](../mui-base-ui/base-ui-react-toolbargroup.md) |
+| 0.31 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
 | 0.31 | 1 | [Typography.Link](antd-typography-link.md) |
 | 0.31 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
 | 0.31 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
 | 0.31 | 2 | [NavigationMenuLink](../mui-base-ui/base-ui-react-navigationmenulink.md), [ToolbarInput](../mui-base-ui/base-ui-react-toolbarinput.md) |
-| 0.31 | 1 | [Row](antd-components-grid-row-row.md) |
 | 0.31 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
-| 0.32 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
-| 0.32 | 1 | [PurePanel · antd](antd-components-popconfirm-purepanel-purepanel.md) |
-| 0.32 | 1 | [PureList](antd-components-notification-purelist-purelist.md) |
+| 0.31 | 1 | [Row](antd-components-grid-row-row.md) |
+| 0.31 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
+| 0.31 | 2 | [Meter.Label](../leboncoin-spark-web/spark-ui-components-meter-label.md), [Progress.Label](../leboncoin-spark-web/spark-ui-components-progress-label.md) |
 
 > [!NOTE]
 >
@@ -205,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/form/context.tsx`
-- Read on 2026-12-02
-- Fingerprint `b5a306197f9a`
+- Read on 2026-12-04
+- Fingerprint `0a9cf1cbe8c1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

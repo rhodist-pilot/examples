@@ -46,9 +46,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo-custom.svelte:AccordionDemoCustom
   - sveltejs/kit#tests/src/tests/accordion/accordion-multi-test.svelte:AccordionMultiTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 794ea10965e0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 84766eddd244
 ---
 
 # DateFieldDemoCustom
@@ -177,8 +177,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [HomeSelect](docs-homeselect.md) |
 | 0.22 | 1 | [SliderInAccordionTest](../sveltejs-kit/tests-sliderinaccordiontest.md) |
 | 0.23 | 1 | [DateRangeFieldTest](../sveltejs-kit/tests-daterangefieldtest.md) |
-| 0.23 | 2 | [DateRangeFieldDemo](docs-daterangefielddemo.md), [TimeRangeFieldDemo](docs-timerangefielddemo.md) |
 | 0.23 | 1 | [HomeSlider](docs-homeslider.md) |
+| 0.23 | 2 | [DateRangeFieldDemo](docs-daterangefielddemo.md), [TimeRangeFieldDemo](docs-timerangefielddemo.md) |
 | 0.24 | 1 | [VercelCommand](docs-vercelcommand.md) |
 | 0.24 | 1 | [DateRangePickerDemo](docs-daterangepickerdemo.md) |
 | 0.24 | 1 | [AccordionSingleForceMountTest](../sveltejs-kit/tests-accordionsingleforcemounttest.md) |
@@ -192,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/date-field-demo-custom.svelte`
-- Read on 2026-12-02
-- Fingerprint `794ea10965e0`
+- Read on 2026-12-04
+- Fingerprint `84766eddd244`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

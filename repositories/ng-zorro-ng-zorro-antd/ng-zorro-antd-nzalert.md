@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/statistic/statistic.component.ts:NzStatistic
   - NG-ZORRO/ng-zorro-antd#components/select/select-item.component.ts:NzSelectItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 91b66e0911d1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5b4ec4cc1fcc
 ---
 
 # NzAlert
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -95,12 +95,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 5 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,13 +131,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzAlert: [0.93, 0.50] radius: 8, color: #1a7f37
     NzQRCode: [0.82, 0.44]
-    NzDivider: [0.56, 0.23]
-    NzCascaderOption: [0.25, 0.25]
-    NzStatistic: [0.25, 0.18]
-    NzSelectItem: [0.15, 0.14]
-    DropdownMenu: [0.15, 0.10]
-    Statistic: [0.11, 0.10]
-    NzRibbon: [0.08, 0.33]
+    NzDivider: [0.57, 0.20]
+    NzCascaderOption: [0.26, 0.23]
+    NzStatistic: [0.26, 0.14]
+    NzSelectItem: [0.15, 0.10]
+    DropdownMenu: [0.15, 0.12]
+    Statistic: [0.11, 0.12]
+    NzRibbon: [0.08, 0.32]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -162,19 +156,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.40 | 1 | [Statistic](../tusen-ai-naive-ui/naive-ui-statistic.md) |
 | 0.41 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
-| 0.41 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.41 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
+| 0.41 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.41 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
-| 0.41 | 1 | [WaTag](../shoelace-style-webawesome/awesome-me-webawesome-watag.md) |
-| 0.41 | 1 | [NzProgress](ng-zorro-antd-nzprogress.md) |
-| 0.41 | 1 | [ProgressTracker](../leboncoin-spark-web/spark-ui-components-progresstracker.md) |
-| 0.41 | 1 | [NzHashCode](ng-zorro-antd-nzhashcode.md) |
 | 0.41 | 1 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) |
+| 0.41 | 1 | [WaTag](../shoelace-style-webawesome/awesome-me-webawesome-watag.md) |
+| 0.41 | 1 | [ProgressTracker](../leboncoin-spark-web/spark-ui-components-progresstracker.md) |
+| 0.41 | 1 | [NzProgress](ng-zorro-antd-nzprogress.md) |
+| 0.41 | 1 | [NzHashCode](ng-zorro-antd-nzhashcode.md) |
 | 0.42 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.42 | 1 | [NzEmpty](ng-zorro-antd-nzempty.md) |
 | 0.42 | 1 | [NzMessage](ng-zorro-antd-nzmessage.md) |
-| 0.42 | 1 | [NzNotification](ng-zorro-antd-nznotification.md) |
 | 0.42 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
+| 0.42 | 1 | [NzNotification](ng-zorro-antd-nznotification.md) |
 | 0.42 | 1 | [NzDrawer](ng-zorro-antd-nzdrawer.md) |
 | 0.42 | 1 | [NzPageHeader](ng-zorro-antd-nzpageheader.md) |
 | 0.42 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
@@ -182,15 +176,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [LogLoader](../tusen-ai-naive-ui/naive-ui-logloader.md) |
 | 0.42 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
 | 0.43 | 1 | [NzSwitch](ng-zorro-antd-nzswitch.md) |
+| 0.43 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.43 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.43 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.43 | 1 | [NzPopconfirm](ng-zorro-antd-nzpopconfirm.md) |
-| 0.43 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.43 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
 | 0.43 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.43 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
-| 0.43 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
 | 0.43 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
+| 0.43 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
 | 0.43 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.43 | 1 | [Skeleton.Avatar](../ant-design-ant-design/antd-skeleton-avatar.md) |
 
@@ -201,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/alert/alert.component.ts`
-- Read on 2026-12-02
-- Fingerprint `91b66e0911d1`
+- Read on 2026-12-04
+- Fingerprint `5b4ec4cc1fcc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

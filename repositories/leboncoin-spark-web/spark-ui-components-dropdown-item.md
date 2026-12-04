@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.94
+score: 76.66
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - edge-case-coverage
@@ -30,7 +30,6 @@ failing:
   - input-defaults
   - input-documentation
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -41,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownGroup.tsx:Dropdown.Group
   - leboncoin/spark-web#packages/components/src/select/SelectGroup.tsx:Select.Group
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c2ba9e94380c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d4fd6c731a31
 ---
 
 # Dropdown.Item
 
-[← all components](../../README.md) · 75.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: c2ba9e94380c
 radar-beta
   title Dropdown.Item
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Dropdown.Item"]{1.000, 0.833, 0.563, 0.700, 0.167, 0.917, 0.792, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Dropdown.Item"]{1.000, 0.833, 0.563, 0.700, 0.167, 0.917, 0.882, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -93,7 +92,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: disabled, value, children, className, ref. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 3 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
@@ -105,12 +103,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 55893 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -126,7 +119,7 @@ DropdownItemProvider
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [DropdownItemProvider](spark-ui-components-dropdownitemprovider.md) | `./DropdownItemContext` | 75.4 |
+| [DropdownItemProvider](spark-ui-components-dropdownitemprovider.md) | `./DropdownItemContext` | 76.1 |
 | ItemContent | — | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -162,11 +155,11 @@ quadrantChart
     FileUpload.Trigger: [0.82, 0.90]
     Combobox.Group +2 tied: [0.81, 0.56]
     FormField.Label +1 tied: [0.45, 0.75]
-    Combobox.Disclosure: [0.32, 0.58]
-    Select.Item: [0.12, 0.72]
-    Slider.Thumb: [0.09, 0.54]
-    Drawer.Body: [0.08, 0.50]
+    Combobox.Disclosure: [0.31, 0.58]
+    Select.Item: [0.11, 0.72]
+    Slider.Thumb: [0.09, 0.53]
     CircularMeter.Label: [0.08, 0.32]
+    Drawer.Body: [0.08, 0.50]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -180,27 +173,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.00 | 1 | [Combobox.Item](spark-ui-components-combobox-item.md) |
 | 0.19 | 1 | [FileUpload.Trigger](spark-ui-components-fileupload-trigger.md) |
 | 0.19 | 3 | [Combobox.Group](spark-ui-components-combobox-group.md), [Dropdown.Group](spark-ui-components-dropdown-group.md), [Select.Group](spark-ui-components-select-group.md) |
-| 0.23 | 2 | [FormField.Label](spark-ui-components-formfield-label.md), [Slider.Label](spark-ui-components-slider-label.md) |
+| 0.22 | 2 | [FormField.Label](spark-ui-components-formfield-label.md), [Slider.Label](spark-ui-components-slider-label.md) |
 | 0.24 | 1 | [Combobox.Disclosure](spark-ui-components-combobox-disclosure.md) |
 | 0.26 | 1 | [Select.Item](spark-ui-components-select-item.md) |
 | 0.26 | 1 | [Slider.Thumb](spark-ui-components-slider-thumb.md) |
-| 0.26 | 1 | [Drawer.Body](spark-ui-components-drawer-body.md) |
 | 0.26 | 1 | [CircularMeter.Label](spark-ui-components-circularmeter-label.md) |
+| 0.26 | 1 | [Drawer.Body](spark-ui-components-drawer-body.md) |
 | 0.27 | 2 | [Meter.Label](spark-ui-components-meter-label.md), [Progress.Label](spark-ui-components-progress-label.md) |
 | 0.27 | 2 | [Popover.Anchor](spark-ui-components-popover-anchor.md), [Popover.Trigger](spark-ui-components-popover-trigger.md) |
 | 0.27 | 2 | [AlertDialog.Body](spark-ui-components-alertdialog-body.md), [Dialog.Body](spark-ui-components-dialog-body.md) |
 | 0.27 | 1 | [Popover.Content](spark-ui-components-popover-content.md) |
-| 0.28 | 1 | [Combobox.Empty](spark-ui-components-combobox-empty.md) |
+| 0.27 | 1 | [Combobox.Empty](spark-ui-components-combobox-empty.md) |
 | 0.28 | 1 | [Combobox.Popover](spark-ui-components-combobox-popover.md) |
 | 0.28 | 2 | [Dialog.CloseButton](spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](spark-ui-components-drawer-closebutton.md) |
 | 0.28 | 1 | [Dropdown.Popover](spark-ui-components-dropdown-popover.md) |
 | 0.28 | 1 | [Tabs.Trigger](spark-ui-components-tabs-trigger.md) |
-| 0.28 | 1 | [Dropdown.Items](spark-ui-components-dropdown-items.md) |
 | 0.28 | 1 | [Tabs.Content](spark-ui-components-tabs-content.md) |
+| 0.28 | 1 | [Dropdown.Items](spark-ui-components-dropdown-items.md) |
 | 0.28 | 5 | [AlertDialog.Footer](spark-ui-components-alertdialog-footer.md), [AlertDialog.Header](spark-ui-components-alertdialog-header.md), [Dialog.Footer](spark-ui-components-dialog-footer.md), [Dialog.Header](spark-ui-components-dialog-header.md), [Drawer.Header](spark-ui-components-drawer-header.md) |
 | 0.28 | 2 | [Combobox.Label](spark-ui-components-combobox-label.md), [Dropdown.Label](spark-ui-components-dropdown-label.md) |
-| 0.28 | 1 | [Select.Trigger](spark-ui-components-select-trigger.md) |
 | 0.28 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
+| 0.28 | 1 | [Select.Trigger](spark-ui-components-select-trigger.md) |
 | 0.28 | 1 | [Popover.CloseButton](spark-ui-components-popover-closebutton.md) |
 | 0.28 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.29 | 1 | [NzSubmenuInlineChild](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenuinlinechild.md) |
@@ -213,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/dropdown/DropdownItem.tsx`
-- Read on 2026-12-02
-- Fingerprint `c2ba9e94380c`
+- Read on 2026-12-04
+- Fingerprint `d4fd6c731a31`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

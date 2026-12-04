@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/rating-group/components/rating-group.svelte:RatingGroup
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/pagination/components/pagination.svelte:Pagination
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a8ceaf7d7975
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6cef7d8f16e0
 ---
 
 # PinInput
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 71% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 54% | The component delivers 83.9 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 3 deep: 1 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -143,11 +137,11 @@ quadrantChart
     PinInput: [0.93, 0.50] radius: 8, color: #1a7f37
     CommandItem: [0.82, 0.21]
     MenuCheckboxItem: [0.38, 0.23]
-    DateRangePicker: [0.28, 0.26]
-    RatingGroup: [0.26, 0.11]
+    DateRangePicker: [0.29, 0.26]
+    RatingGroup: [0.27, 0.11]
     Pagination: [0.24, 0.17]
     ToggleGroup: [0.17, 0.10]
-    RadioGroup: [0.16, 0.23]
+    RadioGroup: [0.17, 0.23]
     Tabs: [0.08, 0.23]
 ```
 
@@ -186,16 +180,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Slider](bits-ui-slider.md) |
 | 0.30 | 1 | [PopperLayerInner](bits-ui-popperlayerinner.md) |
 | 0.30 | 1 | [PopoverTrigger](bits-ui-popovertrigger.md) |
-| 0.30 | 1 | [Toggle](bits-ui-toggle.md) |
 | 0.30 | 1 | [PopperLayer](bits-ui-popperlayer.md) |
+| 0.30 | 1 | [Toggle](bits-ui-toggle.md) |
 | 0.30 | 1 | [CommandGroupItems](bits-ui-commandgroupitems.md) |
 | 0.30 | 1 | [SelectItem](bits-ui-selectitem.md) |
 | 0.31 | 1 | [NavigationMenu](bits-ui-navigationmenu.md) |
-| 0.31 | 1 | [TimeRangeField](bits-ui-timerangefield.md) |
 | 0.31 | 1 | [AlertDialogContent](bits-ui-alertdialogcontent.md) |
+| 0.31 | 1 | [TimeRangeField](bits-ui-timerangefield.md) |
 | 0.31 | 1 | [HomeSwitch](docs-homeswitch.md) |
-| 0.31 | 1 | [MenuRadioItem](bits-ui-menuradioitem.md) |
 | 0.31 | 1 | [DialogContent](bits-ui-dialogcontent.md) |
+| 0.31 | 1 | [MenuRadioItem](bits-ui-menuradioitem.md) |
 
 > [!NOTE]
 >
@@ -204,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/pin-input/components/pin-input.svelte`
-- Read on 2026-12-02
-- Fingerprint `a8ceaf7d7975`
+- Read on 2026-12-04
+- Fingerprint `6cef7d8f16e0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

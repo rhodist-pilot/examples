@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/select/src/select.tsx:SelectProvider
   - radix-ui/primitives#packages/react/scroll-area/src/scroll-area.tsx:ScrollAreaCorner
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6a197c4a8f7a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bbdb4861a6d6
 ---
 
 # SelectScrollUpButton
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -126,12 +126,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `packages/react/select/src/select.tsx:1235` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
 | `packages/react/select/src/select.tsx:1547` | `no-unused-vars` | error | Variable 'className' is declared but never used. Unused variables should start with a '_'. |
 | `packages/react/select/src/select.tsx:1547` | `no-unused-vars` | error | Variable 'style' is declared but never used. Unused variables should start with a '_'. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -200,16 +194,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [SliderThumbProvider](radix-ui-react-slider-sliderthumbprovider.md) |
 | 0.21 | 1 | [SliderBubbleInput](radix-ui-react-slider-sliderbubbleinput.md) |
 | 0.22 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-react-popovergroup.md) |
-| 0.22 | 1 | [RovingFocusGroup](radix-ui-react-roving-focus-rovingfocusgroup.md) |
 | 0.22 | 3 | [CheckboxProvider](radix-ui-react-checkbox-checkboxprovider.md), [RadioProvider](radix-ui-react-radio-group-radioprovider.md), [SwitchProvider](radix-ui-react-switch-switchprovider.md) |
+| 0.22 | 1 | [RovingFocusGroup](radix-ui-react-roving-focus-rovingfocusgroup.md) |
 | 0.22 | 1 | [DialogPortal](radix-ui-react-dialog-dialogportal.md) |
 | 0.22 | 1 | [Select](radix-ui-react-select-select.md) |
 | 0.22 | 1 | [TabsContent](radix-ui-react-tabs-tabscontent.md) |
 | 0.23 | 1 | [FormFieldsProvider](../tailwindlabs-headlessui/headlessui-react-formfieldsprovider.md) |
 | 0.23 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
 | 0.23 | 1 | [SelectLabel](radix-ui-react-select-selectlabel.md) |
-| 0.23 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
 | 0.23 | 1 | [Toast](radix-ui-react-toast-toast.md) |
+| 0.23 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
 | 0.23 | 1 | [SelectValue](radix-ui-react-select-selectvalue.md) |
 | 0.24 | 1 | [PortalGroup](../tailwindlabs-headlessui/headlessui-react-portalgroup.md) |
 | 0.24 | 1 | [TooltipArrow](radix-ui-react-tooltip-tooltiparrow.md) |
@@ -225,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/select/src/select.tsx`
-- Read on 2026-12-02
-- Fingerprint `6a197c4a8f7a`
+- Read on 2026-12-04
+- Fingerprint `bbdb4861a6d6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 50.73
+version: 5.1.0
+score: 51.49
 dimensions:
   accessibility: 0.7647
   api-design: 0.5
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.1
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
-  token-compliance: 0.8
+  token-compliance: 1
   versioning: null
-findings: 18
+findings: 17
 failing:
   - button-name
   - component-description
@@ -33,7 +33,6 @@ failing:
   - few-runtime-dependencies
   - few-todos
   - pluralization
-  - spacing-tokens
   - state-coverage
   - style-overrides
   - test-existence
@@ -48,14 +47,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:PulseColorsExample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:PulseShapesExample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 845be80fafee
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fad51235c83c
 ---
 
 # EdgeToEdgeExample
 
-[← all components](../../README.md) · 50.7 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 51.5 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -65,7 +64,7 @@ fingerprint: 845be80fafee
 radar-beta
   title EdgeToEdgeExample
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["EdgeToEdgeExample"]{0.765, 0.800, 0.500, 0.100, 0.000, 0.333, 0.950, 1.000, 0.000, 0.000, 0.375, 1.000}
+  curve c["EdgeToEdgeExample"]{0.765, 1.000, 0.500, 0.100, 0.000, 0.000, 0.950, 1.000, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,13 +73,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 4 of 5 | 76%, below threshold |
-| Design Token Compliance | 0.12 | 60% | 5 of 6 | 80% |
+| Design Token Compliance | 0.12 | 60% | 6 of 6 | 100% |
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 3 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,7 +101,6 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 19 runtime dependencies against a threshold of 3. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -118,7 +116,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -157,7 +154,7 @@ Box                         2 styles, 1 hardcoded
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ModalScaffold](spark-modalscaffold.md) | — | 78.0 |
+| [ModalScaffold](spark-modalscaffold.md) | — | 87.8 |
 | VerticalSpacer | — | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -170,13 +167,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     EdgeToEdgeExample: [0.93, 0.50] radius: 8, color: #1a7f37
-    PromoBanner: [0.82, 0.71]
-    ModalSample: [0.71, 0.45]
-    ShakePresetsExample: [0.22, 0.50]
-    PulseColorsExample +2 tied: [0.21, 0.50]
-    Home · playground-react: [0.16, 0.52]
-    Home · playground-react +1 tied: [0.14, 0.56]
-    BasicPulseExample: [0.13, 0.53]
+    PromoBanner: [0.82, 0.70]
+    ModalSample: [0.72, 0.60]
+    ShakePresetsExample: [0.18, 0.53]
+    PulseColorsExample +2 tied: [0.17, 0.53]
+    Home · playground-react: [0.16, 0.49]
+    Home · playground-react +1 tied: [0.14, 0.54]
+    BasicPulseExample: [0.09, 0.53]
     ThemeSwitcher: [0.08, 0.90]
 ```
 
@@ -201,23 +198,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [Example · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) |
 | 0.37 | 1 | [ShakeRetriggerExample](spark-catalog-shakeretriggerexample.md) |
 | 0.37 | 1 | [CheckboxStates](spark-checkboxstates.md) |
-| 0.38 | 1 | [CounterFormattedExample](spark-catalog-counterformattedexample.md) |
 | 0.38 | 1 | [Item](spark-core-item.md) |
-| 0.38 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
+| 0.38 | 1 | [CounterFormattedExample](spark-catalog-counterformattedexample.md) |
 | 0.38 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
 | 0.38 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) |
+| 0.38 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
 | 0.38 | 1 | [ColorItem](spark-core-coloritem.md) |
 | 0.38 | 1 | [CardTimer](../huntabyte-bits-ui/docs-cardtimer.md) |
 | 0.38 | 1 | [RadioButtonContentSideExample](spark-catalog-radiobuttoncontentsideexample.md) |
-| 0.38 | 1 | [ChipSuggestion](spark-catalog-chipsuggestion.md) |
 | 0.38 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combinations-form-app.md) |
-| 0.38 | 1 | [CodeSyntaxView](../leboncoin-spark-ios/sparkdemo-codesyntaxview.md) |
-| 0.38 | 1 | [CounterComponentsExample](spark-catalog-countercomponentsexample.md) |
-| 0.38 | 1 | [LabeledCheckboxGroupVerticalExample](spark-catalog-labeledcheckboxgroupverticalexample.md) |
+| 0.38 | 1 | [ChipSuggestion](spark-catalog-chipsuggestion.md) |
+| 0.38 | 1 | [ConfiguredPopover](spark-catalog-configuredpopover.md) |
 | 0.38 | 1 | [BadgedBoxIntentPreview](spark-badgedboxintentpreview.md) |
-| 0.39 | 1 | [ConfiguredPopover](spark-catalog-configuredpopover.md) |
-| 0.39 | 1 | [TextContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-textcontent.md) |
+| 0.38 | 1 | [LabeledCheckboxGroupVerticalExample](spark-catalog-labeledcheckboxgroupverticalexample.md) |
+| 0.38 | 1 | [CounterComponentsExample](spark-catalog-countercomponentsexample.md) |
+| 0.38 | 1 | [CodeSyntaxView](../leboncoin-spark-ios/sparkdemo-codesyntaxview.md) |
 | 0.39 | 1 | [AvatarLetterState](spark-avatarletterstate.md) |
+| 0.39 | 1 | [TextContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-textcontent.md) |
 | 0.39 | 5 | [DateHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-dateheader.md), [DecadeHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-decadeheader.md), [MonthHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-monthheader.md), [QuarterHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-quarterheader.md), [YearHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-yearheader.md) |
 | 0.39 | 1 | [TextContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-textcontent.md) |
 | 0.39 | 1 | [Example · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
@@ -229,7 +226,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/dialog/modal/EdgeToEdgeExample.kt`
-- Read on 2026-12-02
-- Fingerprint `845be80fafee`
+- Read on 2026-12-04
+- Fingerprint `fad51235c83c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

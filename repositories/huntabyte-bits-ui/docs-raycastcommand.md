@@ -41,9 +41,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combinations/tabs-in-dialog.tsx:App
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/dialog-with-shadow-children.tsx:App
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a80587267f90
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e5f60316c2e3
 ---
 
 # RaycastCommand
@@ -213,8 +213,8 @@ quadrantChart
     Example: [0.82, 0.28]
     Home · playground-react +1 tied: [0.78, 0.28]
     App · playground-react: [0.73, 0.10]
-    App · playground-react: [0.72, 0.25]
-    ComboboxWithinDialog: [0.47, 0.52]
+    App · playground-react: [0.73, 0.25]
+    ComboboxWithinDialog: [0.46, 0.52]
     LinearCommand: [0.33, 0.39]
     Home · playground-react: [0.32, 0.25]
     DropdownWithinDialog: [0.08, 0.52]
@@ -236,8 +236,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [LinearCommand](docs-linearcommand.md) |
 | 0.26 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.26 | 1 | [DropdownWithinDialog](../leboncoin-spark-web/spark-dropdownwithindialog.md) |
+| 0.26 | 1 | [DropdownMenuMultipleTest](../sveltejs-kit/tests-dropdownmenumultipletest.md) |
 | 0.27 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-select-page-page.md) |
-| 0.27 | 1 | [DropdownMenuMultipleTest](../sveltejs-kit/tests-dropdownmenumultipletest.md) |
 | 0.27 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.27 | 1 | [PropCopy](docs-propcopy.md) |
 | 0.27 | 1 | [AppearExample](../tailwindlabs-headlessui/playground-react-appearexample.md) |
@@ -273,7 +273,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/raycast/raycast-command.svelte`
-- Read on 2026-12-02
-- Fingerprint `a80587267f90`
+- Read on 2026-12-04
+- Fingerprint `e5f60316c2e3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

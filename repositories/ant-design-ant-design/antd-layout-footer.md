@@ -39,9 +39,9 @@ similar:
   - tusen-ai/naive-ui#src/data-table/src/TableParts/SelectionMenu.tsx:SelectionMenu
   - tusen-ai/naive-ui#src/anchor/src/BaseAnchor.tsx:BaseAnchor
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 643056712a88
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c8be35d57c4d
 ---
 
 # Layout.Footer
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -99,7 +99,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,14 +129,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Layout.Footer +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    DropdownGroup: [0.82, 0.22]
-    SelectionMenu: [0.81, 0.27]
-    BaseAnchor: [0.44, 0.20]
-    DropdownOption: [0.34, 0.15]
-    WaRelativeTime: [0.25, 0.36]
-    CollapseItemContent: [0.11, 0.26]
+    DropdownGroup: [0.82, 0.26]
+    SelectionMenu: [0.81, 0.31]
+    BaseAnchor: [0.43, 0.24]
+    DropdownOption: [0.33, 0.19]
+    WaRelativeTime: [0.26, 0.36]
+    CollapseItemContent: [0.09, 0.30]
     ImageIcon: [0.09, 0.10]
-    FilterButton: [0.08, 0.19]
+    FilterButton: [0.08, 0.23]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -158,9 +157,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
 | 0.19 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.19 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
-| 0.19 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.19 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.19 | 1 | [RadioButton](antd-radiobutton.md) |
+| 0.19 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.19 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.19 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
 | 0.19 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
@@ -173,10 +172,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
 | 0.21 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
 | 0.21 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
-| 0.21 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
 | 0.21 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
-| 0.21 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
+| 0.21 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
 | 0.21 | 1 | [PurePanel](antd-components-tour-purepanel-purepanel.md) |
+| 0.21 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.21 | 1 | [Form.Provider](antd-form-provider.md) |
 | 0.21 | 1 | [NzEmptySimple](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzemptysimple.md) |
 
@@ -187,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/layout/layout.tsx`
-- Read on 2026-12-02
-- Fingerprint `643056712a88`
+- Read on 2026-12-04
+- Fingerprint `c8be35d57c4d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -46,9 +46,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/switch/switch.vue:Switch
   - tusen-ai/naive-ui#src/log/src/LogLoader.tsx:LogLoader
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 496790cfc163
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6408d717219f
 ---
 
 # NzNotification
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -115,12 +115,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 37% | Raw bundle is 69660 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -172,12 +166,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzNotification: [0.93, 0.50] radius: 8, color: #1a7f37
     NzMessage: [0.82, 0.68]
-    UploadFile: [0.24, 0.19]
+    UploadFile: [0.24, 0.26]
     Callout: [0.15, 0.27]
     Switch: [0.12, 0.10]
-    LogLoader: [0.11, 0.20]
+    LogLoader: [0.11, 0.28]
     NzModalTitle: [0.09, 0.85]
-    Monthrange: [0.09, 0.13]
+    Monthrange: [0.09, 0.20]
     NzPopconfirm: [0.08, 0.64]
 ```
 
@@ -194,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [Callout](../leboncoin-spark-web/spark-callout.md) |
 | 0.38 | 1 | [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) |
 | 0.38 | 1 | [LogLoader](../tusen-ai-naive-ui/naive-ui-logloader.md) |
-| 0.39 | 1 | [NzModalTitle](ng-zorro-antd-nzmodaltitle.md) |
+| 0.38 | 1 | [NzModalTitle](ng-zorro-antd-nzmodaltitle.md) |
 | 0.39 | 1 | [Monthrange](../tusen-ai-naive-ui/naive-ui-monthrange.md) |
 | 0.39 | 1 | [NzPopconfirm](ng-zorro-antd-nzpopconfirm.md) |
 | 0.39 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
@@ -204,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [Datetime](../tusen-ai-naive-ui/naive-ui-datetime.md) |
 | 0.39 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
 | 0.39 | 1 | [Daterange](../tusen-ai-naive-ui/naive-ui-daterange.md) |
-| 0.40 | 1 | [Month](../tusen-ai-naive-ui/naive-ui-month.md) |
+| 0.39 | 1 | [Month](../tusen-ai-naive-ui/naive-ui-month.md) |
 | 0.40 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
 | 0.40 | 1 | [PageHeader](../tusen-ai-naive-ui/naive-ui-pageheader.md) |
 | 0.40 | 1 | [NzPopover](ng-zorro-antd-nzpopover.md) |
@@ -215,15 +209,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.40 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
 | 0.40 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
-| 0.40 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.40 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.40 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.40 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
 | 0.40 | 1 | [App](ng-zorro-antd-app.md) |
 | 0.40 | 1 | [ColorPreview](../tusen-ai-naive-ui/naive-ui-colorpreview.md) |
 | 0.40 | 1 | [Date](../tusen-ai-naive-ui/naive-ui-date.md) |
 | 0.40 | 1 | [Statistic](../tusen-ai-naive-ui/naive-ui-statistic.md) |
 | 0.40 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
-| 0.41 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
+| 0.40 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
 | 0.41 | 1 | [ColorIndicator](../tusen-ai-naive-ui/naive-ui-colorindicator.md) |
 | 0.41 | 1 | [ContextMenuTrigger](../radix-ui-primitives/radix-ui-react-context-menu-contextmenutrigger.md) |
 | 0.41 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
@@ -235,7 +229,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/notification/notification.component.ts`
-- Read on 2026-12-02
-- Fingerprint `496790cfc163`
+- Read on 2026-12-04
+- Fingerprint `6408d717219f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/meter/MeterTrack.tsx:Meter.Track
   - radix-ui/primitives#packages/react/slider/src/slider.tsx:SliderBubbleInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 72aff470d787
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7d9f113b1c04
 ---
 
 # NavProgressBar
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -96,15 +96,9 @@ radar-beta
 | Token resolution safety | Design Token Compliance | 0% | Every token the component references renders something sensible if the token is missing. | 1 token references are resolved by name while the component runs and have nothing to fall back on. Give them a fallback value, or reference the token through something the build resolves, so a renamed token cannot silently render the wrong thing. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Color tokens | Design Token Compliance | 50% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
+| Color tokens | Design Token Compliance | 50% | Every color value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Theme compatibility | Design Token Compliance | 50% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,12 +125,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NavProgressBar: [0.93, 0.50] radius: 8, color: #1a7f37
     Page: [0.82, 0.10]
-    ScrollAreaScrollbar: [0.61, 0.61]
-    ScrollAreaThumb: [0.54, 0.61]
-    Meter.Track: [0.51, 0.71]
-    SliderBubbleInput: [0.45, 0.72]
-    TabsContent: [0.14, 0.74]
-    FormItemCol +3 tied: [0.12, 0.72]
+    ScrollAreaScrollbar: [0.62, 0.61]
+    ScrollAreaThumb: [0.55, 0.61]
+    Meter.Track: [0.51, 0.72]
+    SliderBubbleInput: [0.46, 0.72]
+    TabsContent: [0.15, 0.74]
+    FormItemCol +3 tied: [0.12, 0.78]
     ImageIcon: [0.08, 0.49]
 ```
 
@@ -164,7 +158,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.19 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
 | 0.19 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
-| 0.20 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
+| 0.19 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.20 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.20 | 1 | [ScrollAreaCorner](../radix-ui-primitives/radix-ui-react-scroll-area-scrollareacorner.md) |
 | 0.20 | 1 | [ProgressTrackerTrackView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackertrackview.md) |
@@ -187,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `scripts/site/doc/app/nav-progress-bar/nav-progress-bar.component.ts`
-- Read on 2026-12-02
-- Fingerprint `72aff470d787`
+- Read on 2026-12-04
+- Fingerprint `7d9f113b1c04`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

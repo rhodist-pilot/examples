@@ -46,9 +46,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/slider/marks.component.ts:NzSliderMarks
   - NG-ZORRO/ng-zorro-antd#components/slider/step.component.ts:NzSliderStep
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 737a00593dfa
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3b8e06c1ae8a
 ---
 
 # NzCheckList
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 2 of 3 | 86% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 217421 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 33494 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 7 elements, nested 4 deep: 0 interactive, 4 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -157,11 +151,11 @@ quadrantChart
     y-axis Low quality --> High quality
     NzCheckList: [0.93, 0.50] radius: 8, color: #1a7f37
     NzGraphEdge: [0.82, 0.41]
-    NzCardMeta: [0.56, 0.74]
-    Row: [0.55, 0.90]
-    NzSliderMarks +1 tied: [0.45, 0.45]
-    NzSelectArrow: [0.43, 0.34]
-    NgAntdColorPreset: [0.13, 0.40]
+    NzCardMeta: [0.55, 0.74]
+    Row: [0.53, 0.90]
+    NzSliderMarks +1 tied: [0.42, 0.45]
+    NzSelectArrow: [0.41, 0.34]
+    NgAntdColorPreset: [0.12, 0.40]
     NzSpace: [0.10, 0.40]
     NzFloatButtonContent: [0.08, 0.74]
 ```
@@ -179,30 +173,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.33 | 2 | [NzSliderMarks](ng-zorro-antd-nzslidermarks.md), [NzSliderStep](ng-zorro-antd-nzsliderstep.md) |
 | 0.34 | 1 | [NzSelectArrow](ng-zorro-antd-nzselectarrow.md) |
-| 0.35 | 1 | [NgAntdColorPreset](ng-zorro-antd-ngantdcolorpreset.md) |
+| 0.34 | 1 | [NgAntdColorPreset](ng-zorro-antd-ngantdcolorpreset.md) |
 | 0.35 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.35 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.35 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
-| 0.35 | 1 | [Card](../leboncoin-spark-web/spark-ui-components-card.md) |
 | 0.35 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
+| 0.35 | 1 | [Card](../leboncoin-spark-web/spark-ui-components-card.md) |
 | 0.35 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
-| 0.35 | 1 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) |
 | 0.35 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
+| 0.35 | 1 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) |
 | 0.35 | 1 | [Form.List](../ant-design-ant-design/antd-form-list.md) |
 | 0.35 | 1 | [NzResizeHandles](ng-zorro-antd-nzresizehandles.md) |
 | 0.35 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
 | 0.35 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
+| 0.35 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
 | 0.36 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
-| 0.36 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
 | 0.36 | 1 | [Toast](../leboncoin-spark-web/spark-ui-components-toast.md) |
 | 0.36 | 1 | [NzTreeIndent](ng-zorro-antd-nztreeindent.md) |
 | 0.36 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
 | 0.36 | 1 | [ProgressTracker](../leboncoin-spark-web/spark-ui-components-progresstracker.md) |
 | 0.36 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
+| 0.36 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.36 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.36 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.36 | 1 | [Menu · antd](../ant-design-ant-design/antd-menu.md) |
-| 0.36 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.36 | 1 | [Menu · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-menu.md) |
 | 0.36 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
 | 0.36 | 1 | [NzList](ng-zorro-antd-nzlist.md) |
@@ -210,8 +204,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 2 | [NzTabAddButton](ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](ng-zorro-antd-nztabclosebutton.md) |
 | 0.37 | 1 | [NzTreeView](ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
 | 0.37 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
-| 0.37 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
 | 0.37 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
+| 0.37 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
 
 > [!NOTE]
 >
@@ -220,7 +214,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/check-list/check-list.component.ts`
-- Read on 2026-12-02
-- Fingerprint `737a00593dfa`
+- Read on 2026-12-04
+- Fingerprint `3b8e06c1ae8a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

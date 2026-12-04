@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 67.53
+score: 79.79
 dimensions:
   accessibility: null
   api-design: 0.6
@@ -19,11 +19,10 @@ dimensions:
   resilience: 0
   security: 1
   testing: 0.92
-  token-compliance: 0.3333
+  token-compliance: 1
   versioning: 1
-findings: 9
+findings: 8
 failing:
-  - color-tokens
   - element-access
   - empty-state-handling
   - error-containment
@@ -39,14 +38,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/raycast/sub-item.svelte:SubItem
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Elevation/DropShadow/DropShadowView.swift:DropShadowView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d8919ac759e8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8028fba37391
 ---
 
 # MainView
 
-[← all components](../../README.md) · 67.5 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 79.8 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +55,7 @@ fingerprint: d8919ac759e8
 radar-beta
   title MainView
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["MainView"]{0.333, 0.600, 0.750, 0.920, 1.000, 1.000, 1.000, 0.000, 0.000, 0.625, 1.000, 1.000}
+  curve c["MainView"]{1.000, 0.600, 0.750, 0.920, 1.000, 1.000, 1.000, 0.000, 0.000, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -64,27 +63,26 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 2 | 33%, below threshold |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
+| Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 6 of 7 | 75% |
 | Testing | 0.12 | 60% | 4 of 4 | 92% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Empty state | Resilience & Error Handling | 0% | The component shows something meaningful when it has no data. | Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
@@ -93,13 +91,6 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -122,9 +113,9 @@ TabView               1 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ComponentsView](sparkdemo-componentsview.md) | — | 75.1 |
-| [IconographyView](sparkdemo-iconographyview.md) | — | 73.8 |
-| [OtherView](sparkdemo-otherview.md) | — | 63.3 |
+| [ComponentsView](sparkdemo-componentsview.md) | — | 74.3 |
+| [IconographyView](sparkdemo-iconographyview.md) | — | 72.8 |
+| [OtherView](sparkdemo-otherview.md) | — | 65.7 |
 
 ## How it compares
 
@@ -134,14 +125,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MainView: [0.93, 0.50] radius: 8, color: #1a7f37
-    AdaptativeStackIllustrationView: [0.82, 0.72]
-    FeatureTogglesView: [0.70, 0.66]
-    Page: [0.46, 0.14]
-    SubItem: [0.37, 0.29]
-    DropShadowView: [0.35, 0.66]
-    BorderView: [0.33, 0.66]
-    TextFieldAddon: [0.17, 0.90]
-    Combobox.SelectedItems: [0.08, 0.51]
+    AdaptativeStackIllustrationView: [0.82, 0.43]
+    FeatureTogglesView: [0.70, 0.39]
+    Page: [0.45, 0.10]
+    SubItem: [0.37, 0.19]
+    DropShadowView: [0.35, 0.39]
+    BorderView: [0.33, 0.39]
+    TextFieldAddon: [0.16, 0.55]
+    Combobox.SelectedItems: [0.08, 0.33]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,8 +158,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [SparkButtonImage](sparkcomponentbutton-sparkbuttonimage.md) |
 | 0.35 | 1 | [FileUploadComponentsView](sparkdemo-fileuploadcomponentsview.md) |
 | 0.35 | 1 | [SelectDemoTransition](../huntabyte-bits-ui/docs-selectdemotransition.md) |
-| 0.36 | 2 | [DateFieldDemo](../huntabyte-bits-ui/docs-datefielddemo.md), [TimeFieldDemo](../huntabyte-bits-ui/docs-timefielddemo.md) |
-| 0.36 | 1 | [ComboboxDemoTransition](../huntabyte-bits-ui/docs-comboboxdemotransition.md) |
+| 0.35 | 2 | [DateFieldDemo](../huntabyte-bits-ui/docs-datefielddemo.md), [TimeFieldDemo](../huntabyte-bits-ui/docs-timefielddemo.md) |
+| 0.35 | 1 | [ComboboxDemoTransition](../huntabyte-bits-ui/docs-comboboxdemotransition.md) |
 | 0.36 | 1 | [ToggleGroupItem](../radix-ui-primitives/radix-ui-react-toggle-group-togglegroupitem.md) |
 | 0.36 | 1 | [CommandFlatScrollTest](../sveltejs-kit/tests-commandflatscrolltest.md) |
 | 0.36 | 3 | [DateField](../huntabyte-bits-ui/docs-datefield.md), [TooltipDemoSingleton](../huntabyte-bits-ui/docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](../huntabyte-bits-ui/docs-tooltipdemosingletonforcemount.md) |
@@ -190,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Demo/Sources/Core/Scene/Main/MainView.swift`
-- Read on 2026-12-02
-- Fingerprint `d8919ac759e8`
+- Read on 2026-12-04
+- Fingerprint `8028fba37391`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

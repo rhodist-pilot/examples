@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/skeleton/SkeletonItem.tsx:Skeleton.Rectangle
   - leboncoin/spark-web#packages/components/src/skeleton/SkeletonItem.tsx:Skeleton.Circle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9e5b360cff43
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 81cb7b43278c
 ---
 
 # NzTabCloseButton
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -107,12 +107,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 35% | Raw bundle is 35350 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -148,13 +142,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzTabCloseButton +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzOptionItemGroup: [0.82, 0.43]
-    NzTableTitleFooter: [0.77, 0.40]
-    Skeleton.Rectangle: [0.38, 0.43]
-    Skeleton.Circle: [0.37, 0.49]
-    ComboboxPortal +5 tied: [0.12, 0.23]
-    RadioButton: [0.10, 0.32]
-    NzGraphDefs: [0.10, 0.39]
+    NzOptionItemGroup: [0.82, 0.42]
+    NzTableTitleFooter: [0.77, 0.39]
+    Skeleton.Rectangle: [0.38, 0.44]
+    Skeleton.Circle: [0.37, 0.51]
+    ComboboxPortal +5 tied: [0.12, 0.18]
+    RadioButton: [0.10, 0.29]
+    NzGraphDefs: [0.10, 0.36]
     TsConfigProvider: [0.08, 0.10]
 ```
 
@@ -177,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.12 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.12 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
 | 0.12 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
-| 0.13 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.13 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
+| 0.13 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.13 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.13 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
 | 0.13 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
@@ -193,8 +187,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.14 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
 | 0.15 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
-| 0.15 | 1 | [NzEmptyDefault](ng-zorro-antd-nzemptydefault.md) |
 | 0.15 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
+| 0.15 | 1 | [NzEmptyDefault](ng-zorro-antd-nzemptydefault.md) |
 | 0.15 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
 | 0.15 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
 
@@ -205,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tabs/tab-close-button.component.ts`
-- Read on 2026-12-02
-- Fingerprint `9e5b360cff43`
+- Read on 2026-12-04
+- Fingerprint `81cb7b43278c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

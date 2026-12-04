@@ -41,9 +41,9 @@ similar:
   - mui/base-ui#combobox/input/ComboboxInput.mjs:ComboboxInput
   - react-component/listy#es/RawList/index.js:RawListWithRef
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4f3c460755b4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8145edaf9f9f
 ---
 
 # GroupHeaderWithRef
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 45%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -106,9 +106,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,11 +131,11 @@ quadrantChart
     Content: [0.82, 0.65]
     InternalPanel: [0.61, 0.90]
     PtgCircle: [0.47, 0.55]
-    ComboboxInput: [0.37, 0.58]
-    RawListWithRef: [0.36, 0.53]
+    ComboboxInput: [0.36, 0.58]
+    RawListWithRef: [0.35, 0.53]
     PanelContent: [0.31, 0.43]
-    ExtraContent: [0.08, 0.46]
     TabsIndicator: [0.08, 0.76]
+    ExtraContent: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,35 +152,35 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
 | 0.15 | 1 | [RawListWithRef](rc-component-listy-rawlistwithref.md) |
 | 0.16 | 1 | [PanelContent](../react-component-collapse/rc-component-collapse-panelcontent.md) |
-| 0.18 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.18 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
+| 0.18 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.19 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.19 | 1 | [Placeholder](../ant-design-x/ant-design-x-placeholder.md) |
 | 0.19 | 1 | [RawOptionList](../react-component-cascader/rc-component-cascader-rawoptionlist.md) |
 | 0.20 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.20 | 1 | [SelectPopup](../mui-base-ui/base-ui-react-selectpopup.md) |
 | 0.20 | 1 | [ComputedValue](../leboncoin-spark-web/spark-computedvalue.md) |
-| 0.20 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
 | 0.20 | 1 | [FloatingPortalLite](../mui-base-ui/base-ui-react-floatingportallite.md) |
-| 0.21 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
+| 0.20 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
+| 0.20 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.21 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.21 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.21 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
+| 0.21 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
 | 0.21 | 1 | [OutlinedBorderContainerBox](../leboncoin-spark-android/spark-outlinedbordercontainerbox.md) |
 | 0.21 | 1 | [FilterDropdownInput](../mui-base-ui/base-ui-react-filterdropdowninput.md) |
-| 0.21 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
 | 0.22 | 1 | [RelativeLineHeight](../leboncoin-spark-web/spark-relativelineheight.md) |
 | 0.22 | 2 | [AccordionPanel](../mui-base-ui/base-ui-react-accordionpanel.md), [CollapsiblePanel](../mui-base-ui/base-ui-react-collapsiblepanel.md) |
-| 0.22 | 1 | [AccordionTrigger](../mui-base-ui/base-ui-react-accordiontrigger.md) |
 | 0.22 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
+| 0.22 | 1 | [AccordionTrigger](../mui-base-ui/base-ui-react-accordiontrigger.md) |
 | 0.22 | 1 | [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) |
-| 0.22 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
 | 0.22 | 1 | [ColorPickerSwatches](../tusen-ai-naive-ui/naive-ui-colorpickerswatches.md) |
-| 0.22 | 4 | [FieldError](../mui-base-ui/base-ui-react-fielderror.md), [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md), [OTPFieldInput](../mui-base-ui/base-ui-react-otpfieldinput.md), [SelectScrollArrow](../mui-base-ui/base-ui-react-selectscrollarrow.md) |
+| 0.22 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
 | 0.22 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
+| 0.22 | 4 | [FieldError](../mui-base-ui/base-ui-react-fielderror.md), [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md), [OTPFieldInput](../mui-base-ui/base-ui-react-otpfieldinput.md), [SelectScrollArrow](../mui-base-ui/base-ui-react-selectscrollarrow.md) |
 | 0.22 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.22 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
-| 0.22 | 1 | [ComboboxTrigger](../mui-base-ui/base-ui-react-comboboxtrigger.md) |
+| 0.22 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
 
 > [!NOTE]
 >
@@ -191,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/GroupHeader.js`
-- Read on 2026-12-02
-- Fingerprint `4f3c460755b4`
+- Read on 2026-12-04
+- Fingerprint `8145edaf9f9f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

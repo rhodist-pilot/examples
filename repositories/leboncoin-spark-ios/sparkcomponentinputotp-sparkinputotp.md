@@ -6,9 +6,9 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 71.97
+score: 78.41
 dimensions:
-  accessibility: 0.8125
+  accessibility: 0.8421
   api-design: 0.8571
   code-quality: 1
   composition: 0.5
@@ -19,9 +19,9 @@ dimensions:
   resilience: 0.5
   security: 1
   testing: 0.4462
-  token-compliance: 0.5
+  token-compliance: 1
   versioning: 1
-findings: 15
+findings: 14
 failing:
   - accessibility-tests
   - composed-content
@@ -34,7 +34,6 @@ failing:
   - keyboard-operability
   - pluralization
   - semantic-elements
-  - spacing-tokens
   - style-overrides
   - translatable-text
   - usage-examples
@@ -45,14 +44,14 @@ similar:
   - leboncoin/spark-ios#Modules/Components/RadioButton/Sources/Core/View/SwiftUI/RadioButtonGroupView.swift:RadioButtonGroupView
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/PreviewGroup/View/SparkFileUploadPreviewGroup.swift:SparkFileUploadPreviewGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a600f51049d0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 22690321d1ed
 ---
 
 # SparkInputOTP
 
-[← all components](../../README.md) · 72.0 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 78.4 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +61,7 @@ fingerprint: a600f51049d0
 radar-beta
   title SparkInputOTP
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SparkInputOTP"]{0.813, 0.500, 0.857, 0.786, 0.446, 1.000, 1.000, 1.000, 0.000, 0.500, 0.500, 1.000, 1.000}
+  curve c["SparkInputOTP"]{0.842, 1.000, 0.857, 0.786, 0.446, 1.000, 1.000, 1.000, 0.000, 0.500, 0.500, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -70,14 +69,14 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 3 of 5 · 1 could not be checked | 81% |
-| Design Token Compliance | 0.12 | 60% | 2 of 3 | 50%, below threshold |
+| Accessibility | 0.15 | 80% | 4 of 6 | 84% |
+| Design Token Compliance | 0.12 | 60% | 3 of 3 | 100% |
 | API Design | 0.10 | 70% | 4 of 6 | 86% |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 2 of 5 | 45%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
@@ -94,7 +93,6 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 1 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -103,13 +101,6 @@ radar-beta
 | Input naming | API Design | 50% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: value (ref). |
 | Keyboard operability | Accessibility | 50% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
 | Semantic elements | Accessibility | 50% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,7 +128,7 @@ ZStack          accessibilityIdentifier="(dynamic)"  ·  accessibilityElement="c
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [SparkHStack](sparkcommon-sparkhstack.md) | — | 69.5 |
+| [SparkHStack](sparkcommon-sparkhstack.md) | — | 81.1 |
 
 ## How it compares
 
@@ -147,14 +138,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkInputOTP: [0.93, 0.50] radius: 8, color: #1a7f37
-    SwitchView: [0.82, 0.55]
-    SparkRatingInput: [0.35, 0.34]
-    SparkTextEditor: [0.24, 0.52]
+    SwitchView: [0.82, 0.35]
+    SparkRatingInput: [0.35, 0.43]
+    SparkTextEditor: [0.25, 0.60]
     RadioButtonGroupView: [0.24, 0.10]
-    SparkFileUploadPreviewGroup: [0.21, 0.34]
-    TextFieldConfigurationItemView: [0.10, 0.86]
-    SparkSegmentedControl: [0.08, 0.87]
-    TextFieldAddons: [0.08, 0.34]
+    SparkFileUploadPreviewGroup: [0.21, 0.54]
+    TextFieldConfigurationItemView: [0.11, 0.50]
+    SparkSegmentedControl: [0.08, 0.80]
+    TextFieldAddons: [0.08, 0.44]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,8 +158,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.37 | 1 | [SwitchView](sparkcomponentswitch-switchview.md) |
 | 0.45 | 1 | [SparkRatingInput](sparkcomponentrating-sparkratinginput.md) |
-| 0.47 | 1 | [SparkTextEditor](sparkcomponenttextinput-sparktexteditor.md) |
-| 0.47 | 1 | [RadioButtonGroupView](sparkcomponentradiobutton-radiobuttongroupview.md) |
+| 0.46 | 1 | [SparkTextEditor](sparkcomponenttextinput-sparktexteditor.md) |
+| 0.46 | 1 | [RadioButtonGroupView](sparkcomponentradiobutton-radiobuttongroupview.md) |
 | 0.47 | 1 | [SparkFileUploadPreviewGroup](sparkcomponentfileupload-sparkfileuploadpreviewgroup.md) |
 | 0.49 | 1 | [TextFieldConfigurationItemView](sparkdemo-textfieldconfigurationitemview.md) |
 | 0.49 | 1 | [SparkSegmentedControl](sparkcomponentsegmentedcontrol-sparksegmentedcontrol.md) |
@@ -182,7 +173,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.51 | 1 | [AdaptativeStackIllustrationView](sparkdemo-adaptativestackillustrationview.md) |
 | 0.51 | 1 | [RatingDisplay.Stars](../leboncoin-spark-web/spark-ui-components-ratingdisplay-stars.md) |
 | 0.51 | 1 | [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) |
-| 0.52 | 1 | [ProgressTrackerView](sparkcomponentprogresstracker-progresstrackerview.md) |
+| 0.51 | 1 | [ProgressTrackerView](sparkcomponentprogresstracker-progresstrackerview.md) |
 | 0.52 | 1 | [ProgressBarView](sparkcomponentprogressbar-progressbarview.md) |
 | 0.52 | 1 | [TagView](sparkcomponenttag-tagview.md) |
 | 0.52 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-multiple-elements-home.md) |
@@ -197,9 +188,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.53 | 1 | [TagList](../acme-design-system/acmetag-taglist.md) |
 | 0.53 | 1 | [FileUploadPreviewFileViewer](sparkcomponentfileupload-fileuploadpreviewfileviewer.md) |
 | 0.53 | 1 | [SparkTab](sparkcomponenttab-sparktab.md) |
-| 0.53 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-tabs-tabs-with-pure-tailwind-home.md) |
-| 0.53 | 1 | [TextFieldCommonContentSideConfigurationView](sparkdemo-textfieldcommoncontentsideconfigurationview.md) |
 | 0.53 | 1 | [RadioButtonView](sparkcomponentradiobutton-radiobuttonview.md) |
+| 0.53 | 1 | [TextFieldCommonContentSideConfigurationView](sparkdemo-textfieldcommoncontentsideconfigurationview.md) |
+| 0.53 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-tabs-tabs-with-pure-tailwind-home.md) |
 | 0.53 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md) |
 | 0.53 | 1 | [CheckboxStates](../leboncoin-spark-android/spark-checkboxstates.md) |
 | 0.53 | 1 | [ModalSample](../leboncoin-spark-android/spark-catalog-modalsample.md) |
@@ -211,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/InputOTP/Sources/Core/View/Public/SparkInputOTP.swift`
-- Read on 2026-12-02
-- Fingerprint `a600f51049d0`
+- Read on 2026-12-04
+- Fingerprint `22690321d1ed`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

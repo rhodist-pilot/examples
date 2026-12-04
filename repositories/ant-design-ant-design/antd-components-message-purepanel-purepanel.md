@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/notification/PurePanel.tsx:PurePanel
   - ant-design/ant-design#components/card/CardMeta.tsx:Card.Meta
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c217456fb415
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 706372b3d1dd
 ---
 
 # PurePanel
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -109,7 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,14 +137,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PurePanel · antd: [0.93, 0.50] radius: 8, color: #1a7f37
-    Overlay: [0.82, 0.68]
-    Table.Grid: [0.64, 0.34]
+    Overlay: [0.82, 0.67]
+    Table.Grid: [0.64, 0.37]
     Icon: [0.47, 0.82]
-    PurePanel · antd: [0.46, 0.66]
-    Card.Meta: [0.38, 0.78]
+    PurePanel · antd: [0.46, 0.65]
+    Card.Meta: [0.39, 0.76]
     Carousel.Slides: [0.34, 0.90]
-    Avatar.Placeholder: [0.34, 0.80]
-    AccessibleIcon: [0.08, 0.81]
+    Avatar.Placeholder: [0.34, 0.81]
+    AccessibleIcon: [0.08, 0.80]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -166,11 +165,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.21 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.21 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
-| 0.22 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.22 | 1 | [Button.Group](antd-button-group.md) |
+| 0.22 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.22 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
-| 0.22 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.22 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
+| 0.22 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.23 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
 | 0.23 | 1 | [Result](antd-result.md) |
 | 0.23 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
@@ -179,8 +178,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
 | 0.24 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.24 | 1 | [Carousel.Slide](../leboncoin-spark-web/spark-ui-components-carousel-slide.md) |
-| 0.24 | 1 | [Skeleton.Node](antd-skeleton-node.md) |
 | 0.24 | 1 | [Circle](antd-circle.md) |
+| 0.24 | 1 | [Skeleton.Node](antd-skeleton-node.md) |
 | 0.24 | 1 | [Space.Addon](antd-space-addon.md) |
 | 0.24 | 1 | [Empty](antd-components-empty-index-empty.md) |
 | 0.24 | 1 | [Item](antd-item.md) |
@@ -200,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/message/PurePanel.tsx`
-- Read on 2026-12-02
-- Fingerprint `c217456fb415`
+- Read on 2026-12-04
+- Fingerprint `706372b3d1dd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -41,9 +41,9 @@ similar:
   - react-component/mentions#es/Mentions.js:Mentions
   - mui/base-ui#accordion/root/AccordionRoot.mjs:AccordionRoot
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 81bde488b400
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ead4356dc1f7
 ---
 
 # GenericTreeSelect
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 71% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 76% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -104,7 +104,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
-| Dependency weight | Performance | 18% | The component delivers 441.3 KB of code from outside its repository, most of it from @rc-component/select, @rc-component/tree, @rc-component/trigger. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Dependency weight | Performance | 18% | The component delivers 442.1 KB of code from outside its repository, most of it from @rc-component/select, @rc-component/tree, @rc-component/trigger. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
@@ -122,9 +122,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -175,7 +173,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Cascader](../react-component-cascader/rc-component-cascader-cascader.md) |
 | 0.29 | 1 | [TypedSelect](../react-component-select/rc-component-select-typedselect.md) |
 | 0.41 | 1 | [SliderRoot](../mui-base-ui/base-ui-react-sliderroot.md) |
-| 0.41 | 1 | [Mentions](../react-component-mentions/rc-component-mentions-mentions.md) |
+| 0.42 | 1 | [Mentions](../react-component-mentions/rc-component-mentions-mentions.md) |
 | 0.42 | 1 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) |
 | 0.43 | 1 | [ToggleGroup](../mui-base-ui/base-ui-react-togglegroup.md) |
 | 0.43 | 1 | [ColorPicker · antd](../ant-design-ant-design/antd-colorpicker.md) |
@@ -201,8 +199,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [SelectProvider](../leboncoin-spark-web/spark-ui-components-selectprovider.md) |
 | 0.46 | 1 | [DropdownProvider](../leboncoin-spark-web/spark-ui-components-dropdownprovider.md) |
 | 0.46 | 1 | [FieldControl](../mui-base-ui/base-ui-react-fieldcontrol.md) |
-| 0.47 | 1 | [Actions](../ant-design-x/ant-design-x-actions.md) |
 | 0.47 | 1 | [Combobox](../tailwindlabs-headlessui/headlessui-react-combobox.md) |
+| 0.47 | 1 | [Actions](../ant-design-x/ant-design-x-actions.md) |
 | 0.47 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
 | 0.47 | 1 | [ResizableTextArea](../react-component-input/rc-component-input-resizabletextarea.md) |
 | 0.47 | 1 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) |
@@ -219,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/TreeSelect.js`
-- Read on 2026-12-02
-- Fingerprint `81bde488b400`
+- Read on 2026-12-04
+- Fingerprint `ead4356dc1f7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

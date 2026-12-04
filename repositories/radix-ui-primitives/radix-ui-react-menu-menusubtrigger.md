@@ -42,12 +42,12 @@ similar:
   - radix-ui/primitives#packages/react/menubar/src/menubar.tsx:MenubarTrigger
   - radix-ui/primitives#packages/react/tooltip/src/tooltip.tsx:TooltipTrigger
   - radix-ui/primitives#packages/react/menubar/src/menubar.tsx:MenubarContent
-  - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuSubContent
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/close-button/close-button.tsx:CloseButton
+  - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuSubContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9354667ee64b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d067967b899d
 ---
 
 # MenuSubTrigger
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 0 of 3 | 0%, below threshold |
@@ -105,12 +105,6 @@ radar-beta
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -141,10 +135,10 @@ quadrantChart
     MenubarTrigger: [0.82, 0.90]
     TooltipTrigger: [0.60, 0.85]
     MenubarContent: [0.54, 0.87]
-    MenuSubContent: [0.41, 0.55]
-    CloseButton: [0.40, 0.63]
+    CloseButton: [0.41, 0.63]
+    MenuSubContent: [0.40, 0.55]
     ToggleGroupItem: [0.21, 0.83]
-    RadioGroupItemTrigger: [0.17, 0.88]
+    RadioGroupItemTrigger: [0.16, 0.88]
     Legend: [0.08, 0.76]
 ```
 
@@ -159,13 +153,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [MenubarTrigger](radix-ui-react-menubar-menubartrigger.md) |
 | 0.23 | 1 | [TooltipTrigger](radix-ui-react-tooltip-tooltiptrigger.md) |
 | 0.24 | 1 | [MenubarContent](radix-ui-react-menubar-menubarcontent.md) |
-| 0.24 | 1 | [MenuSubContent](radix-ui-react-menu-menusubcontent.md) |
 | 0.24 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
+| 0.24 | 1 | [MenuSubContent](radix-ui-react-menu-menusubcontent.md) |
 | 0.25 | 1 | [ToggleGroupItem](radix-ui-react-toggle-group-togglegroupitem.md) |
 | 0.25 | 1 | [RadioGroupItemTrigger](radix-ui-react-radio-group-radiogroupitemtrigger.md) |
-| 0.26 | 1 | [Legend](../tailwindlabs-headlessui/headlessui-react-legend.md) |
-| 0.26 | 1 | [DropdownMenuTrigger](radix-ui-react-dropdown-menu-dropdownmenutrigger.md) |
+| 0.25 | 1 | [Legend](../tailwindlabs-headlessui/headlessui-react-legend.md) |
 | 0.26 | 1 | [MenuSection](../tailwindlabs-headlessui/headlessui-react-menusection.md) |
+| 0.26 | 1 | [DropdownMenuTrigger](radix-ui-react-dropdown-menu-dropdownmenutrigger.md) |
 | 0.26 | 1 | [DropdownMenuContent](radix-ui-react-dropdown-menu-dropdownmenucontent.md) |
 | 0.26 | 1 | [RovingFocusGroup](radix-ui-react-roving-focus-rovingfocusgroup.md) |
 | 0.26 | 1 | [MenuRadioItem](radix-ui-react-menu-menuradioitem.md) |
@@ -191,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/menu/src/menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `9354667ee64b`
+- Read on 2026-12-04
+- Fingerprint `d067967b899d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

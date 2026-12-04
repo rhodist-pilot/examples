@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/date-picker/src/panel/month.tsx:Month
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuLabel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fd5b9258bae8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7f4008967dfe
 ---
 
 # PopoverButton
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 53%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -130,7 +130,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -155,13 +154,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PopoverButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    FocusTrap: [0.82, 0.60]
-    DatePicker: [0.38, 0.29]
-    MainTable: [0.23, 0.40]
-    Month: [0.22, 0.31]
-    MenuLabel +1 tied: [0.21, 0.32]
-    NotificationContainer: [0.15, 0.21]
-    PopperContent: [0.10, 0.35]
+    FocusTrap: [0.82, 0.61]
+    DatePicker: [0.38, 0.33]
+    MainTable: [0.23, 0.46]
+    Month: [0.22, 0.35]
+    MenuLabel +1 tied: [0.22, 0.29]
+    NotificationContainer: [0.15, 0.22]
+    PopperContent: [0.10, 0.32]
     Message: [0.08, 0.10]
 ```
 
@@ -184,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [ContextMenuTrigger](../radix-ui-primitives/radix-ui-react-context-menu-contextmenutrigger.md) |
 | 0.20 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
 | 0.20 | 1 | [Monthrange](../tusen-ai-naive-ui/naive-ui-monthrange.md) |
-| 0.21 | 1 | [NzTreeVirtualScrollView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreevirtualscrollview.md) |
+| 0.20 | 1 | [NzTreeVirtualScrollView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreevirtualscrollview.md) |
 | 0.21 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.21 | 1 | [Datetime](../tusen-ai-naive-ui/naive-ui-datetime.md) |
 | 0.21 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
@@ -197,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [Date](../tusen-ai-naive-ui/naive-ui-date.md) |
 | 0.21 | 1 | [ScrollAreaViewport](../radix-ui-primitives/radix-ui-react-scroll-area-scrollareaviewport.md) |
 | 0.21 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
-| 0.22 | 1 | [KeyCaster](playground-vue-keycaster.md) |
+| 0.21 | 1 | [KeyCaster](playground-vue-keycaster.md) |
 | 0.22 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.22 | 1 | [PopperAnchor](../radix-ui-primitives/radix-ui-react-popper-popperanchor.md) |
 | 0.22 | 1 | [MenubarContent](../radix-ui-primitives/radix-ui-react-menubar-menubarcontent.md) |
@@ -209,9 +208,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
 | 0.22 | 1 | [MenuSubContent](../radix-ui-primitives/radix-ui-react-menu-menusubcontent.md) |
 | 0.22 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
-| 0.23 | 1 | [NzMessageContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) |
+| 0.22 | 1 | [NzMessageContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) |
 | 0.23 | 1 | [DialogBackdrop](headlessui-react-dialogbackdrop.md) |
-| 0.23 | 1 | [Daterange](../tusen-ai-naive-ui/naive-ui-daterange.md) |
+| 0.23 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 
 > [!NOTE]
 >
@@ -220,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/popover/popover.tsx`
-- Read on 2026-12-02
-- Fingerprint `fd5b9258bae8`
+- Read on 2026-12-04
+- Fingerprint `7f4008967dfe`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

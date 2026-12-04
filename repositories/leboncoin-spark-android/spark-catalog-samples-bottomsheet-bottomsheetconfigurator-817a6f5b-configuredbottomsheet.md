@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 53.16
+version: 5.1.0
+score: 51.12
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -45,14 +45,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/stepper/StepperConfigurator.kt:StatusButtonGroup
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/Backdrop.kt:Scrim
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cd80fd0fbc86
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fcde5682ffe8
 ---
 
 # ConfiguredBottomSheet
 
-[← all components](../../README.md) · 53.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 51.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -62,7 +62,7 @@ fingerprint: cd80fd0fbc86
 radar-beta
   title ConfiguredBottomSheet
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ConfiguredBottomSheet"]{1.000, 0.833, 0.071, 0.000, 0.333, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000}
+  curve c["ConfiguredBottomSheet"]{1.000, 0.833, 0.071, 0.000, 0.000, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,9 +75,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -112,7 +112,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,7 +129,7 @@ BottomSheet             when openBottomSheet is true
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [BottomSheet](spark-bottomsheet.md) | — | 80.7 |
+| [BottomSheet](spark-bottomsheet.md) | — | 81.3 |
 | IllustrationContent | — | _not audited_ |
 | ImageContent | — | _not audited_ |
 | ListContent | — | _not audited_ |
@@ -147,13 +146,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ConfiguredBottomSheet: [0.93, 0.50] radius: 8, color: #1a7f37
     ListContent · spark-catalog +1 tied: [0.82, 0.49]
-    RepeatOnLongPress: [0.45, 0.81]
-    StatusButtonGroup: [0.41, 0.67]
-    Scrim: [0.26, 0.50]
-    DropdownMenuScrollItemsTest: [0.15, 0.75]
-    IconButtonView: [0.11, 0.73]
-    FileUploadPreviewImageViewer: [0.09, 0.90]
-    ChangeSelectedNavControllerOnPageChange: [0.08, 0.62]
+    RepeatOnLongPress: [0.44, 0.79]
+    StatusButtonGroup: [0.40, 0.66]
+    Scrim: [0.25, 0.50]
+    DropdownMenuScrollItemsTest: [0.15, 0.77]
+    IconButtonView: [0.10, 0.76]
+    FileUploadPreviewImageViewer: [0.08, 0.90]
+    ChangeSelectedNavControllerOnPageChange: [0.08, 0.61]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -170,10 +169,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [Scrim](spark-catalog-scrim.md) |
 | 0.36 | 1 | [DropdownMenuScrollItemsTest](../sveltejs-kit/tests-dropdownmenuscrollitemstest.md) |
 | 0.36 | 1 | [IconButtonView](../leboncoin-spark-ios/sparkcomponentbutton-iconbuttonview.md) |
-| 0.37 | 1 | [FileUploadPreviewImageViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewimageviewer.md) |
+| 0.36 | 1 | [FileUploadPreviewImageViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewimageviewer.md) |
 | 0.37 | 1 | [ChangeSelectedNavControllerOnPageChange](spark-catalog-changeselectednavcontrolleronpagechange.md) |
-| 0.37 | 1 | [MonitorPagerChanges](spark-catalog-monitorpagerchanges.md) |
 | 0.37 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
+| 0.37 | 1 | [MonitorPagerChanges](spark-catalog-monitorpagerchanges.md) |
 | 0.37 | 1 | [Projects](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-projects-projects.md) |
 | 0.37 | 1 | [AccordionSingleForceMountTest](../sveltejs-kit/tests-accordionsingleforcemounttest.md) |
 | 0.37 | 3 | [DateField](../huntabyte-bits-ui/docs-datefield.md), [TooltipDemoSingleton](../huntabyte-bits-ui/docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](../huntabyte-bits-ui/docs-tooltipdemosingletonforcemount.md) |
@@ -185,12 +184,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 2 | [IllustrationContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-illustrationcontent.md), [IllustrationContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-illustrationcontent.md) |
 | 0.37 | 1 | [BottomSheet](spark-bottomsheet.md) |
 | 0.37 | 1 | [DialogOpenOnMountOpener](../sveltejs-kit/tests-dialogopenonmountopener.md) |
-| 0.38 | 1 | [ButtonView](../leboncoin-spark-ios/sparkcomponentbutton-buttonview.md) |
 | 0.38 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
+| 0.38 | 1 | [ButtonView](../leboncoin-spark-ios/sparkcomponentbutton-buttonview.md) |
 | 0.38 | 4 | [SelectDemo](../huntabyte-bits-ui/docs-selectdemo.md), [SelectDemoAutoScrollDelay](../huntabyte-bits-ui/docs-selectdemoautoscrolldelay.md), [SelectDemoCustomValue](../huntabyte-bits-ui/docs-selectdemocustomvalue.md), [SelectDemoMultiple](../huntabyte-bits-ui/docs-selectdemomultiple.md) |
-| 0.38 | 1 | [HomeTabBar](spark-catalog-hometabbar.md) |
 | 0.38 | 1 | [AlertDialogReplaceContentTest](../sveltejs-kit/tests-alertdialogreplacecontenttest.md) |
 | 0.38 | 1 | [IconExampleScreen](spark-catalog-iconexamplescreen.md) |
+| 0.38 | 1 | [HomeTabBar](spark-catalog-hometabbar.md) |
 
 > [!NOTE]
 >
@@ -199,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/bottomsheet/BottomSheetConfigurator.kt`
-- Read on 2026-12-02
-- Fingerprint `cd80fd0fbc86`
+- Read on 2026-12-04
+- Fingerprint `fcde5682ffe8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

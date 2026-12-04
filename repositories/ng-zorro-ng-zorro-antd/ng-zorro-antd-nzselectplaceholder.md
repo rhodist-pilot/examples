@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/tabs/tab-add-button.component.ts:NzTabAddButton
   - NG-ZORRO/ng-zorro-antd#components/tabs/tab-close-button.component.ts:NzTabCloseButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7fb2a0f6ed97
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d69106445899
 ---
 
 # NzSelectPlaceholder
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -100,12 +100,6 @@ radar-beta
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -130,14 +124,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzSelectPlaceholder: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzListEmpty: [0.82, 0.22]
+    NzListEmpty: [0.82, 0.16]
     NzOptionItemGroup: [0.33, 0.50]
     NzTableTitleFooter: [0.32, 0.46]
-    NzTabAddButton +1 tied: [0.27, 0.58]
-    Skeleton.Rectangle: [0.19, 0.49]
-    Skeleton.Circle: [0.19, 0.57]
+    NzTabAddButton +1 tied: [0.27, 0.60]
+    Skeleton.Rectangle: [0.19, 0.52]
+    Skeleton.Circle: [0.19, 0.61]
     TsConfigProvider: [0.08, 0.10]
-    FormItemCol +3 tied: [0.08, 0.23]
+    FormItemCol +3 tied: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -168,8 +162,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [ListboxSelectedOption](../tailwindlabs-headlessui/headlessui-react-listboxselectedoption.md) |
 | 0.17 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.18 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
-| 0.18 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.18 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
+| 0.18 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.18 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
 | 0.18 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
 | 0.18 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
@@ -177,7 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
 | 0.19 | 1 | [NzEmptySimple](ng-zorro-antd-nzemptysimple.md) |
 | 0.19 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
-| 0.19 | 2 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) |
+| 0.19 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
+| 0.19 | 1 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) |
 
 > [!NOTE]
 >
@@ -186,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/select/select-placeholder.component.ts`
-- Read on 2026-12-02
-- Fingerprint `7fb2a0f6ed97`
+- Read on 2026-12-04
+- Fingerprint `d69106445899`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

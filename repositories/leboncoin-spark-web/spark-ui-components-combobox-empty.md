@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.26
+score: 77.98
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 10
+findings: 9
 failing:
   - component-description
   - edge-case-coverage
@@ -29,7 +29,6 @@ failing:
   - input-defaults
   - input-documentation
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialogBody.tsx:AlertDialog.Body
   - leboncoin/spark-web#packages/components/src/dialog/DialogBody.tsx:Dialog.Body
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cb0df8017287
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 02bbfb19d1b8
 ---
 
 # Combobox.Empty
 
-[← all components](../../README.md) · 77.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 78.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +56,7 @@ fingerprint: cb0df8017287
 radar-beta
   title Combobox.Empty
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Combobox.Empty"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.792, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Combobox.Empty"]{1.000, 0.833, 0.563, 0.740, 0.167, 1.000, 0.882, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -92,7 +91,6 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
@@ -103,12 +101,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 52994 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -141,13 +134,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Combobox.Empty: [0.93, 0.50] radius: 8, color: #1a7f37
     Drawer.Body: [0.82, 0.43]
-    Combobox.Label +1 tied: [0.65, 0.49]
+    Combobox.Label +1 tied: [0.66, 0.49]
     AlertDialog.Body +1 tied: [0.53, 0.53]
-    FileUpload.PreviewImage: [0.29, 0.63]
-    Dropdown.Divider: [0.21, 0.36]
+    FileUpload.PreviewImage: [0.29, 0.62]
+    Dropdown.Divider: [0.21, 0.37]
     Combobox.Trigger: [0.15, 0.10]
-    Select.Trigger: [0.08, 0.43]
     SegmentedGauge.Track: [0.08, 0.45]
+    Select.Trigger: [0.08, 0.43]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -164,8 +157,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [FileUpload.PreviewImage](spark-ui-components-fileupload-previewimage.md) |
 | 0.17 | 1 | [Dropdown.Divider](spark-ui-components-dropdown-divider.md) |
 | 0.18 | 1 | [Combobox.Trigger](spark-ui-components-combobox-trigger.md) |
-| 0.19 | 1 | [Select.Trigger](spark-ui-components-select-trigger.md) |
 | 0.19 | 1 | [SegmentedGauge.Track](spark-ui-components-segmentedgauge-track.md) |
+| 0.19 | 1 | [Select.Trigger](spark-ui-components-select-trigger.md) |
 | 0.20 | 3 | [Combobox.Group](spark-ui-components-combobox-group.md), [Dropdown.Group](spark-ui-components-dropdown-group.md), [Select.Group](spark-ui-components-select-group.md) |
 | 0.20 | 1 | [Carousel.Slides](spark-ui-components-carousel-slides.md) |
 | 0.20 | 1 | [FileUpload.Trigger](spark-ui-components-fileupload-trigger.md) |
@@ -175,16 +168,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [SegmentedGauge.Segment](spark-ui-components-segmentedgauge-segment.md) |
 | 0.22 | 1 | [Carousel.Controls](spark-ui-components-carousel-controls.md) |
 | 0.22 | 2 | [AnimatedButtons](spark-animatedbuttons.md), [Carousel.Viewport](spark-ui-components-carousel-viewport.md) |
-| 0.23 | 2 | [InputGroup.LeadingAddon](spark-ui-components-inputgroup-leadingaddon.md), [InputGroup.TrailingAddon](spark-ui-components-inputgroup-trailingaddon.md) |
+| 0.22 | 2 | [InputGroup.LeadingAddon](spark-ui-components-inputgroup-leadingaddon.md), [InputGroup.TrailingAddon](spark-ui-components-inputgroup-trailingaddon.md) |
 | 0.23 | 2 | [FormField.Label](spark-ui-components-formfield-label.md), [Slider.Label](spark-ui-components-slider-label.md) |
 | 0.23 | 1 | [Dropdown.Items](spark-ui-components-dropdown-items.md) |
 | 0.23 | 1 | [Carousel.PagePicker](spark-ui-components-carousel-pagepicker.md) |
-| 0.23 | 5 | [AlertDialog.Footer](spark-ui-components-alertdialog-footer.md), [AlertDialog.Header](spark-ui-components-alertdialog-header.md), [Dialog.Footer](spark-ui-components-dialog-footer.md), [Dialog.Header](spark-ui-components-dialog-header.md), [Drawer.Header](spark-ui-components-drawer-header.md) |
 | 0.23 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
+| 0.23 | 5 | [AlertDialog.Footer](spark-ui-components-alertdialog-footer.md), [AlertDialog.Header](spark-ui-components-alertdialog-header.md), [Dialog.Footer](spark-ui-components-dialog-footer.md), [Dialog.Header](spark-ui-components-dialog-header.md), [Drawer.Header](spark-ui-components-drawer-header.md) |
 | 0.23 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.23 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
-| 0.23 | 1 | [Avatar.Placeholder](spark-ui-components-avatar-placeholder.md) |
 | 0.23 | 1 | [CircularMeter.Content](spark-ui-components-circularmeter-content.md) |
+| 0.23 | 1 | [Avatar.Placeholder](spark-ui-components-avatar-placeholder.md) |
 | 0.24 | 1 | [Popover.Header](spark-ui-components-popover-header.md) |
 
 > [!NOTE]
@@ -194,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/combobox/ComboboxEmpty.tsx`
-- Read on 2026-12-02
-- Fingerprint `cb0df8017287`
+- Read on 2026-12-04
+- Fingerprint `02bbfb19d1b8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

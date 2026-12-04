@@ -42,9 +42,9 @@ similar:
   - ant-design/ant-design#components/tag/CheckableTagGroup.tsx:Tag.CheckableTagGroup
   - leboncoin/spark-web#packages/components/src/pagination/Pagination.tsx:Pagination
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 648f6bfd4a6d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 34eec1f633a8
 ---
 
 # Checkbox
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -111,7 +111,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,7 +134,7 @@ Wave
 | Component | From | Score |
 | :--- | :--- | ---: |
 | RcCheckbox | `@rc-component/checkbox` | _not audited_ |
-| [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) | `../_util/wave` | 67.8 |
+| [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) | `../_util/wave` | 70.0 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -158,10 +157,10 @@ quadrantChart
     Radio · antd: [0.82, 0.72]
     ThemeEditor: [0.23, 0.12]
     Slider: [0.11, 0.55]
-    Tag.CheckableTagGroup: [0.11, 0.43]
-    Pagination: [0.10, 0.56]
-    TableSelectionCheckbox: [0.09, 0.30]
-    Radio · naive-ui: [0.08, 0.27]
+    Tag.CheckableTagGroup: [0.10, 0.43]
+    Pagination: [0.10, 0.59]
+    TableSelectionCheckbox: [0.09, 0.32]
+    Radio · naive-ui: [0.08, 0.35]
     Typography.Title: [0.08, 0.90]
 ```
 
@@ -183,31 +182,31 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [Typography.Title](antd-typography-title.md) |
 | 0.36 | 1 | [Home](../tailwindlabs-headlessui/playground-react-page-examples-switch-switch-with-pure-tailwind-50fa8f3c-home.md) |
 | 0.36 | 1 | [NzRadio](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzradio.md) |
-| 0.37 | 1 | [AjaxUploader](../react-component-upload/rc-component-upload-ajaxuploader.md) |
+| 0.36 | 1 | [AjaxUploader](../react-component-upload/rc-component-upload-ajaxuploader.md) |
 | 0.37 | 1 | [Tooltip](antd-tooltip.md) |
 | 0.37 | 1 | [Toast](../leboncoin-spark-web/spark-ui-components-toast.md) |
 | 0.37 | 1 | [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) |
 | 0.37 | 1 | [Group](../framer-motion/framer-motion-group.md) |
 | 0.37 | 1 | [DocsPager](../huntabyte-bits-ui/docs-docspager.md) |
+| 0.37 | 1 | [Input.TextArea](antd-input-textarea.md) |
 | 0.37 | 1 | [Menu.LinkItem](../leboncoin-spark-web/spark-ui-components-menu-linkitem.md) |
 | 0.37 | 1 | [OneTimePasswordField](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfield.md) |
 | 0.37 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
-| 0.38 | 1 | [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) |
-| 0.38 | 1 | [Typography.Link](antd-typography-link.md) |
-| 0.38 | 1 | [PropsTypeContentMobile](../huntabyte-bits-ui/docs-propstypecontentmobile.md) |
-| 0.38 | 1 | [Input.TextArea](antd-input-textarea.md) |
+| 0.37 | 1 | [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) |
+| 0.37 | 1 | [Typography.Link](antd-typography-link.md) |
+| 0.37 | 1 | [PropsTypeContentMobile](../huntabyte-bits-ui/docs-propstypecontentmobile.md) |
 | 0.38 | 1 | [NzAnchorLink](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzanchorlink.md) |
 | 0.38 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
 | 0.38 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
-| 0.38 | 1 | [RadioButton](../tusen-ai-naive-ui/naive-ui-radiobutton.md) |
 | 0.38 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
 | 0.38 | 1 | [Typography.Paragraph](antd-typography-paragraph.md) |
-| 0.38 | 1 | [FooterItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-footeritem.md) |
+| 0.38 | 1 | [RadioButton](../tusen-ai-naive-ui/naive-ui-radiobutton.md) |
 | 0.38 | 1 | [Item](../framer-motion/framer-motion-item.md) |
+| 0.38 | 1 | [FooterItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-footeritem.md) |
 | 0.38 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
-| 0.38 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.38 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.38 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
+| 0.38 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.38 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.38 | 2 | [DialogPopup](../mui-base-ui/base-ui-react-dialogpopup.md), [DrawerPopup](../mui-base-ui/base-ui-react-drawerpopup.md) |
 | 0.38 | 1 | [PanelPicker](antd-panelpicker.md) |
@@ -219,7 +218,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/checkbox/Checkbox.tsx`
-- Read on 2026-12-02
-- Fingerprint `648f6bfd4a6d`
+- Read on 2026-12-04
+- Fingerprint `34eec1f633a8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

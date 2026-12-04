@@ -39,14 +39,14 @@ failing:
   - usage-guidance
 similar:
   - radix-ui/primitives#packages/react/progress/src/progress.tsx:ProgressIndicator
-  - radix-ui/primitives#packages/react/separator/src/separator.tsx:Separator
   - tusen-ai/naive-ui#src/menu/src/MenuDivider.tsx:MenuDivider
   - tusen-ai/naive-ui#src/dropdown/src/DropdownRenderOption.tsx:DropdownRenderOption
+  - radix-ui/primitives#packages/react/separator/src/separator.tsx:Separator
   - tailwindlabs/headlessui#playgrounds/vue/src/KeyCaster.vue:KeyCaster
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f94bec3fa1cd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8208c9868bea
 ---
 
 # MenuLabel
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 32% | Raw bundle is 36253 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -150,14 +144,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     MenuLabel +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Separator: [0.82, 0.90]
-    MenuDivider: [0.82, 0.67]
-    DropdownRenderOption: [0.81, 0.53]
+    MenuDivider: [0.82, 0.70]
+    DropdownRenderOption: [0.81, 0.56]
+    Separator: [0.81, 0.90]
     KeyCaster: [0.77, 0.55]
-    DropdownDivider: [0.50, 0.66]
-    InputOTP.Separator: [0.19, 0.81]
-    PopperAnchor: [0.10, 0.64]
-    Col: [0.08, 0.62]
+    DropdownDivider: [0.51, 0.69]
+    InputOTP.Separator: [0.19, 0.82]
+    PopperAnchor: [0.09, 0.64]
+    Col: [0.08, 0.65]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,9 +163,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.00 | 1 | [ProgressIndicator](radix-ui-react-progress-progressindicator.md) |
-| 0.13 | 1 | [Separator](radix-ui-react-separator-separator.md) |
 | 0.13 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.13 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
+| 0.13 | 1 | [Separator](radix-ui-react-separator-separator.md) |
 | 0.13 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.14 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.15 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
@@ -184,22 +178,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
 | 0.17 | 1 | [DismissableLayerBranch](radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
 | 0.17 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
-| 0.18 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
+| 0.17 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.18 | 1 | [PopoverButton](../tailwindlabs-headlessui/headlessui-react-popoverbutton.md) |
-| 0.18 | 1 | [ContextMenuTrigger](radix-ui-react-context-menu-contextmenutrigger.md) |
 | 0.18 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
+| 0.18 | 1 | [ContextMenuTrigger](radix-ui-react-context-menu-contextmenutrigger.md) |
 | 0.18 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.18 | 1 | [WaSkeleton](../shoelace-style-webawesome/awesome-me-webawesome-waskeleton.md) |
-| 0.18 | 2 | [ToastDescription](radix-ui-react-toast-toastdescription.md), [ToastTitle](radix-ui-react-toast-toasttitle.md) |
-| 0.18 | 1 | [FormValidityState](radix-ui-react-form-formvaliditystate.md) |
 | 0.18 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
 | 0.18 | 1 | [FocusTrap](../tailwindlabs-headlessui/headlessui-react-focustrap.md) |
+| 0.18 | 2 | [ToastDescription](radix-ui-react-toast-toastdescription.md), [ToastTitle](radix-ui-react-toast-toasttitle.md) |
 | 0.18 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
+| 0.18 | 1 | [FormValidityState](radix-ui-react-form-formvaliditystate.md) |
 | 0.18 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.19 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
 | 0.19 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
-| 0.19 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.19 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
+| 0.19 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.19 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
 
 > [!NOTE]
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/menu/src/menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `f94bec3fa1cd`
+- Read on 2026-12-04
+- Fingerprint `8208c9868bea`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

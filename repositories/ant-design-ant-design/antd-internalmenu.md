@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/table/src/table/title-footer.component.ts:NzTableTitleFooter
   - leboncoin/spark-web#packages/components/src/skeleton/SkeletonItem.tsx:Skeleton.Circle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bb22ebf2cff6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 531f2916ff6f
 ---
 
 # InternalMenu
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 5 of 5 | 94% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 77% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,14 +146,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     InternalMenu: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTabAddButton +1 tied: [0.82, 0.90]
-    NzOptionItemGroup: [0.72, 0.79]
-    NzTableTitleFooter: [0.65, 0.74]
-    Skeleton.Circle: [0.31, 0.88]
-    Skeleton.Rectangle: [0.29, 0.78]
+    NzTabAddButton +1 tied: [0.82, 0.88]
+    NzOptionItemGroup: [0.72, 0.78]
+    NzTableTitleFooter: [0.65, 0.73]
+    Skeleton.Circle: [0.31, 0.90]
+    Skeleton.Rectangle: [0.29, 0.80]
     RadioButton: [0.08, 0.61]
     ComboboxPortal +5 tied: [0.08, 0.46]
-    NzGraphDefs: [0.08, 0.71]
+    NzGraphDefs: [0.08, 0.70]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -174,7 +173,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 | 0.16 | 1 | [NzGraphDefs](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphdefs.md) |
 | 0.16 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.17 | 1 | [NzEmptySimple](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzemptysimple.md) |
+| 0.16 | 1 | [NzEmptySimple](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzemptysimple.md) |
 | 0.17 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.17 | 1 | [NzListEmpty](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistempty.md) |
 | 0.17 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
@@ -188,8 +187,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [NzSelectPlaceholder](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectplaceholder.md) |
 | 0.18 | 1 | [NzGraphMinimap](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphminimap.md) |
 | 0.18 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
-| 0.18 | 1 | [PurePanel](antd-components-tour-purepanel-purepanel.md) |
 | 0.18 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
+| 0.18 | 1 | [PurePanel](antd-components-tour-purepanel-purepanel.md) |
 | 0.18 | 2 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](../leboncoin-spark-web/spark-ui-components-carousel-prevbutton.md) |
 | 0.18 | 1 | [NzCardMeta](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcardmeta.md) |
 | 0.19 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
@@ -203,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/menu/menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `bb22ebf2cff6`
+- Read on 2026-12-04
+- Fingerprint `531f2916ff6f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

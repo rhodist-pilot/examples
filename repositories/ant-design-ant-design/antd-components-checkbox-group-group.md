@@ -43,9 +43,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/switch/switch.tsx:Switch
   - ant-design/ant-design#components/list/Item.tsx:Meta
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 15b05c363b65
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2329509b7e8b
 ---
 
 # Group
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 21%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,8 +136,8 @@ quadrantChart
     PurePanel · antd: [0.46, 0.50]
     Switch: [0.33, 0.90]
     Meta: [0.22, 0.64]
-    Table.Body: [0.12, 0.75]
-    Card.Meta: [0.10, 0.83]
+    Table.Body: [0.12, 0.77]
+    Card.Meta: [0.11, 0.83]
     Overlay: [0.08, 0.71]
 ```
 
@@ -165,15 +164,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [Transfer.Operation](antd-transfer-operation.md) |
 | 0.41 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.41 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
-| 0.41 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.41 | 1 | [Result](antd-result.md) |
+| 0.41 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.42 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
 | 0.42 | 1 | [TransferHeader](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
 | 0.42 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.42 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.42 | 1 | [ColorPicker](../react-component-color-picker/rc-component-color-picker-colorpicker.md) |
-| 0.42 | 1 | [AnimatedNullableVisibility](../leboncoin-spark-android/spark-catalog-animatednullablevisibility.md) |
 | 0.42 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
+| 0.42 | 1 | [AnimatedNullableVisibility](../leboncoin-spark-android/spark-catalog-animatednullablevisibility.md) |
 | 0.42 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.42 | 1 | [NzMessageContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) |
 | 0.42 | 1 | [SenderSwitch](../ant-design-x/ant-design-x-senderswitch.md) |
@@ -181,14 +180,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [FadeInFadeOutWithScale](../leboncoin-spark-android/spark-fadeinfadeoutwithscale.md) |
 | 0.42 | 1 | [TabsRoot](../mui-base-ui/base-ui-react-tabsroot.md) |
 | 0.42 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
-| 0.43 | 1 | [PureList](antd-components-message-purelist-purelist.md) |
-| 0.43 | 1 | [CollapsibleRoot](../mui-base-ui/base-ui-react-collapsibleroot.md) |
+| 0.42 | 1 | [PureList](antd-components-message-purelist-purelist.md) |
+| 0.42 | 1 | [CollapsibleRoot](../mui-base-ui/base-ui-react-collapsibleroot.md) |
 | 0.43 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
-| 0.43 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.43 | 1 | [Listy](antd-listy.md) |
+| 0.43 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.43 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
-| 0.43 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 | 0.43 | 1 | [Space.Addon](antd-space-addon.md) |
+| 0.43 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 
 > [!NOTE]
 >
@@ -197,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/checkbox/Group.tsx`
-- Read on 2026-12-02
-- Fingerprint `15b05c363b65`
+- Read on 2026-12-04
+- Fingerprint `2329509b7e8b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

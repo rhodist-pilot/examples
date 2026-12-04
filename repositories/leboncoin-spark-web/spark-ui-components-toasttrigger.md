@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 73.3
+score: 73.93
 dimensions:
   accessibility: 0.5
   api-design: 0.7778
   code-quality: 0.9167
   composition: 0.625
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7692
   token-compliance: 1
   versioning: 1
-findings: 13
+findings: 12
 failing:
   - component-description
   - edge-case-coverage
@@ -31,7 +31,6 @@ failing:
   - input-defaults
   - input-documentation
   - keyboard-operability
-  - peer-dependency-correctness
   - small-dependency-tree
   - style-overrides
   - tree-shakability
@@ -43,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/TableBulkBar.tsx:Table.BulkBarClearButton
   - leboncoin/spark-web#packages/components/src/table/TableBulkBar.tsx:Table.BulkBarSelectAllButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5190f9a2fc20
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 99dc06c56419
 ---
 
 # ToastTrigger
 
-[← all components](../../README.md) · 73.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 73.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +59,7 @@ fingerprint: 5190f9a2fc20
 radar-beta
   title ToastTrigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["ToastTrigger"]{0.500, 1.000, 0.778, 0.563, 0.769, 0.167, 0.917, 0.792, 1.000, 0.667, 0.625, 1.000, 1.000}
+  curve c["ToastTrigger"]{0.500, 1.000, 0.778, 0.563, 0.769, 0.167, 0.917, 0.882, 1.000, 0.667, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -94,17 +93,18 @@ radar-beta
 | Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Input defaults | API Design | 67% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -133,12 +133,12 @@ quadrantChart
     ToastTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
     NormalCancelBtn +1 tied: [0.82, 0.10]
     ScrollingList.SkipButton: [0.58, 0.51]
-    Table.BulkBarClearButton +1 tied: [0.38, 0.55]
-    DisabledContextProvider: [0.20, 0.62]
+    Table.BulkBarClearButton +1 tied: [0.40, 0.55]
+    DisabledContextProvider: [0.20, 0.60]
     ClearPressResponder +2 tied: [0.13, 0.56]
-    DirectionProvider +1 tied: [0.13, 0.38]
-    SizeContextProvider: [0.11, 0.62]
-    MotionWrapper: [0.08, 0.58]
+    DirectionProvider +1 tied: [0.13, 0.37]
+    SizeContextProvider: [0.11, 0.60]
+    MotionWrapper: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,21 +159,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
 | 0.28 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.28 | 1 | [Input.Password](../ant-design-ant-design/antd-input-password.md) |
-| 0.29 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
-| 0.29 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
+| 0.28 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
+| 0.28 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
 | 0.29 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
 | 0.29 | 1 | [FloatingProvider](../tailwindlabs-headlessui/headlessui-react-floatingprovider.md) |
 | 0.29 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
 | 0.29 | 8 | [Combobox.LeadingIcon](spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](spark-ui-components-select-leadingicon.md), [SelectGroupProvider](spark-ui-components-selectgroupprovider.md) and 2 more |
-| 0.29 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-vue-popovergroup.md) |
 | 0.29 | 1 | [ActionButton](../ant-design-ant-design/antd-actionbutton.md) |
+| 0.29 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-vue-popovergroup.md) |
 | 0.29 | 1 | [SwitcherIconCom](../ant-design-ant-design/antd-switchericoncom.md) |
 | 0.30 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.30 | 1 | [Menu.Submenu](spark-ui-components-menu-submenu.md) |
 | 0.30 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
 | 0.31 | 1 | [EllipsisTooltip](../ant-design-ant-design/antd-ellipsistooltip.md) |
 | 0.31 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
-| 0.31 | 1 | [Menu.Item](../ant-design-ant-design/antd-menu-item.md) |
+| 0.31 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 
 > [!NOTE]
 >
@@ -182,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/toast/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `5190f9a2fc20`
+- Read on 2026-12-04
+- Fingerprint `99dc06c56419`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

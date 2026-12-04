@@ -47,9 +47,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/space/space.component.ts:NzSpace
   - NG-ZORRO/ng-zorro-antd#components/collapse/collapse-panel.component.ts:NzCollapsePanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 181b95bbe77a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d2cccc197e63
 ---
 
 # NzPageHeader
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 30%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -109,12 +109,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 8 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -162,9 +156,9 @@ quadrantChart
     y-axis Low quality --> High quality
     NzPageHeader: [0.93, 0.50] radius: 8, color: #1a7f37
     NzListItemMeta: [0.82, 0.49]
-    NzSpin: [0.61, 0.69]
+    NzSpin: [0.63, 0.69]
     NzInputWrapper: [0.60, 0.90]
-    NzSpace: [0.39, 0.49]
+    NzSpace: [0.40, 0.49]
     NzCollapsePanel: [0.27, 0.55]
     NzComment: [0.17, 0.30]
     NzResult: [0.16, 0.63]
@@ -200,8 +194,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
 | 0.41 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
 | 0.41 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
+| 0.41 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
 | 0.41 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
-| 0.42 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
 | 0.42 | 1 | [NzButton](ng-zorro-antd-nzbutton.md) |
 | 0.42 | 1 | [NzRadio](ng-zorro-antd-nzradio.md) |
 | 0.42 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
@@ -210,12 +204,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
 | 0.42 | 1 | [ThemeEditor](../ant-design-antd-token-previewer/antd-token-previewer-themeeditor.md) |
 | 0.42 | 2 | [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackconsole.md), [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackconsole.md) |
-| 0.43 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
+| 0.42 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.43 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
-| 0.43 | 1 | [NzMenuItem](ng-zorro-antd-nzmenuitem.md) |
-| 0.43 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
-| 0.43 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.43 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.43 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
+| 0.43 | 1 | [NzMenuItem](ng-zorro-antd-nzmenuitem.md) |
+| 0.43 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.43 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 
 > [!NOTE]
@@ -225,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/page-header/page-header.component.ts`
-- Read on 2026-12-02
-- Fingerprint `181b95bbe77a`
+- Read on 2026-12-04
+- Fingerprint `d2cccc197e63`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -39,9 +39,9 @@ similar:
   - mui/base-ui#combobox/list/ComboboxList.mjs:ComboboxList
   - mui/base-ui#navigation-menu/item/NavigationMenuItem.mjs:NavigationMenuItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1f50d29c1708
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9fd4522222d8
 ---
 
 # MeterRoot
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 75% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -120,9 +120,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -157,12 +155,12 @@ quadrantChart
     y-axis Low quality --> High quality
     MeterRoot +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     SelectItem: [0.82, 0.25]
-    NavigationMenuViewport: [0.67, 0.21]
+    NavigationMenuViewport: [0.66, 0.21]
     ComboboxList: [0.47, 0.18]
     NavigationMenuItem: [0.47, 0.10]
     ForwardSystemBubble: [0.31, 0.12]
     ForwardDividerBubble: [0.24, 0.12]
-    ToolbarButton: [0.10, 0.31]
+    ToolbarButton: [0.11, 0.31]
     Toggle: [0.08, 0.17]
 ```
 
@@ -183,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [ForwardDividerBubble](../ant-design-x/ant-design-x-forwarddividerbubble.md) |
 | 0.19 | 1 | [ToolbarButton](base-ui-react-toolbarbutton.md) |
 | 0.19 | 1 | [Toggle](base-ui-react-toggle.md) |
-| 0.20 | 1 | [ToolbarRoot](base-ui-react-toolbarroot.md) |
+| 0.19 | 1 | [ToolbarRoot](base-ui-react-toolbarroot.md) |
 | 0.20 | 1 | [ComboboxPositioner](base-ui-react-comboboxpositioner.md) |
 | 0.20 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
 | 0.20 | 1 | [PopoverPositioner](base-ui-react-popoverpositioner.md) |
@@ -193,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 2 | [Stepper.DecrementButton](../leboncoin-spark-web/spark-ui-components-stepper-decrementbutton.md), [Stepper.IncrementButton](../leboncoin-spark-web/spark-ui-components-stepper-incrementbutton.md) |
 | 0.20 | 1 | [TabsList](base-ui-react-tabslist.md) |
 | 0.20 | 1 | [ComboboxGroup](base-ui-react-comboboxgroup.md) |
-| 0.21 | 1 | [ScrollAreaRoot](base-ui-react-scrollarearoot.md) |
+| 0.20 | 1 | [ScrollAreaRoot](base-ui-react-scrollarearoot.md) |
 | 0.21 | 1 | [SelectPositioner](base-ui-react-selectpositioner.md) |
 | 0.21 | 2 | [FieldsetRoot](base-ui-react-fieldsetroot.md), [ToolbarGroup](base-ui-react-toolbargroup.md) |
 | 0.21 | 1 | [Menubar](base-ui-react-menubar.md) |
@@ -214,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `meter/root/MeterRoot.mjs`
-- Read on 2026-12-02
-- Fingerprint `1f50d29c1708`
+- Read on 2026-12-04
+- Fingerprint `9fd4522222d8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

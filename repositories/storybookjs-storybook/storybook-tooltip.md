@@ -47,9 +47,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/dialog/DialogCloseButton.tsx:Dialog.CloseButton
   - leboncoin/spark-web#packages/components/src/drawer/DrawerCloseButton.tsx:Drawer.CloseButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8e8fa3fcbb3f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5ae4d1d7e768
 ---
 
 # Tooltip
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 50%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 64% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -159,9 +159,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -178,7 +176,7 @@ Wrapper      text from computed
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Arrow | — | _not audited_ |
-| [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) | — | 62.2 |
+| [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) | — | 64.7 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -195,7 +193,7 @@ quadrantChart
     Dialog.CloseButton +1 tied: [0.61, 0.90]
     Dropdown.Popover: [0.58, 0.87]
     Slider.Thumb: [0.40, 0.84]
-    EdgeText: [0.33, 0.54]
+    EdgeText: [0.34, 0.54]
     DndContext: [0.19, 0.52]
     AlertDialogProvider: [0.08, 0.85]
 ```
@@ -223,20 +221,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
 | 0.26 | 1 | [ManagerProvider](storybook-managerprovider.md) |
 | 0.26 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
-| 0.26 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
 | 0.26 | 1 | [NzListItemExtra](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemextra.md) |
+| 0.26 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
 | 0.26 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.26 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.26 | 1 | [Composite](../floating-ui-floating-ui/floating-ui-react-composite.md) |
 | 0.27 | 2 | [FormField.Label](../leboncoin-spark-web/spark-ui-components-formfield-label.md), [Slider.Label](../leboncoin-spark-web/spark-ui-components-slider-label.md) |
-| 0.27 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
 | 0.27 | 1 | [FileUpload.Trigger](../leboncoin-spark-web/spark-ui-components-fileupload-trigger.md) |
+| 0.27 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
 | 0.27 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
 | 0.27 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
 | 0.27 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
 | 0.27 | 3 | [Combobox.Group](../leboncoin-spark-web/spark-ui-components-combobox-group.md), [Dropdown.Group](../leboncoin-spark-web/spark-ui-components-dropdown-group.md), [Select.Group](../leboncoin-spark-web/spark-ui-components-select-group.md) |
-| 0.27 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
 | 0.27 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
+| 0.27 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
 
 > [!NOTE]
 >
@@ -245,7 +243,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `dist/_browser-chunks/WithTooltip-7X4HQR7L.js`
-- Read on 2026-12-02
-- Fingerprint `8e8fa3fcbb3f`
+- Read on 2026-12-04
+- Fingerprint `5ae4d1d7e768`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

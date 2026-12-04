@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 76.74
+version: 5.1.0
+score: 74.76
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: 0.6667
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.86
@@ -36,20 +36,20 @@ failing:
   - usage-guidance
   - visual-regression-baseline
 similar:
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/textfields/SparkTextField.kt:Label
   - leboncoin/spark-ios#Modules/Components/InputOTP/Sources/Core/View/Internal/InputOTPSlot.swift:InputOTPSlot
   - huntabyte/bits-ui#docs/src/lib/components/icons/switch-off.svelte:SwitchOff
   - huntabyte/bits-ui#docs/src/lib/components/icons/switch-on.svelte:SwitchOn
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo.svelte:SliderDemo
-  - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-vertical.svelte:SliderDemoVertical
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cc8f1523edc4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0523d8ef8c18
 ---
 
 # PlaceHolder
 
-[← all components](../../README.md) · 76.7 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 74.8 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -59,7 +59,7 @@ fingerprint: cc8f1523edc4
 radar-beta
   title PlaceHolder
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["PlaceHolder"]{1.000, 0.750, 0.375, 0.860, 0.333, 0.679, 1.000, 0.667, 1.000, 0.375, 1.000}
+  curve c["PlaceHolder"]{1.000, 0.750, 0.375, 0.860, 0.000, 0.679, 1.000, 0.667, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 68%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,7 +126,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SparkTextField](spark-sparktextfield.md) | 76.0 |
+| [SparkTextField](spark-sparktextfield.md) | 74.3 |
 
 ## How it compares
 
@@ -137,14 +136,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PlaceHolder: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputOTPSlot: [0.82, 0.44]
-    SwitchOff +1 tied: [0.80, 0.24]
-    SliderDemo +1 tied: [0.56, 0.24]
-    Colors: [0.55, 0.24]
-    DotsIndicatorDot: [0.48, 0.51]
-    MeterDemo: [0.48, 0.19]
-    ProgressDemo: [0.21, 0.18]
-    CustomPortalContainer: [0.08, 0.10]
+    Label: [0.82, 0.17]
+    InputOTPSlot: [0.37, 0.44]
+    SwitchOff +1 tied: [0.36, 0.19]
+    SliderDemo +1 tied: [0.25, 0.18]
+    Colors: [0.24, 0.14]
+    DotsIndicatorDot: [0.21, 0.56]
+    MeterDemo: [0.21, 0.12]
+    ProgressDemo: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -155,6 +154,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
+| 0.14 | 1 | [Label](spark-label.md) |
 | 0.18 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
 | 0.18 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
 | 0.19 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
@@ -181,13 +181,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [SupportingText](spark-supportingtext.md) |
 | 0.23 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.24 | 1 | [RatingSimpleSample](spark-catalog-ratingsimplesample.md) |
-| 0.24 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
 | 0.24 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
+| 0.24 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
 | 0.24 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
+| 0.24 | 1 | [ShakePresetsExample](spark-catalog-shakepresetsexample.md) |
 | 0.24 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
-| 0.24 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
-| 0.24 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
-| 0.24 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
+| 0.24 | 1 | [PulseColorsExample](spark-catalog-pulsecolorsexample.md) |
 
 > [!NOTE]
 >
@@ -196,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/textfields/SparkTextField.kt`
-- Read on 2026-12-02
-- Fingerprint `cc8f1523edc4`
+- Read on 2026-12-04
+- Fingerprint `0523d8ef8c18`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

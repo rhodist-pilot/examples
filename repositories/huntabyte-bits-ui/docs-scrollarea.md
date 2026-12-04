@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/props/props-required-badge.svelte:PropsRequiredBadge
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/portal/portal.svelte:Portal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2e7a6d6b9f21
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 57a6f916f202
 ---
 
 # ScrollArea
@@ -146,12 +146,12 @@ quadrantChart
     y-axis Low quality --> High quality
     ScrollArea: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCardTab: [0.82, 0.90]
-    PopoverContent: [0.59, 0.44]
-    PropsBindableBadge +1 tied: [0.43, 0.38]
-    Portal: [0.37, 0.46]
-    TableCaption: [0.29, 0.46]
+    PopoverContent: [0.58, 0.44]
+    PropsBindableBadge +1 tied: [0.42, 0.38]
+    Portal: [0.36, 0.46]
+    TableCaption: [0.28, 0.46]
     AccordionTestIsolated: [0.28, 0.63]
-    MenubarMenu: [0.19, 0.56]
+    MenubarMenu: [0.18, 0.56]
     RangeCalendarSpreadPropsTest: [0.08, 0.90]
 ```
 
@@ -169,19 +169,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [Portal](bits-ui-portal.md) |
 | 0.15 | 1 | [TableCaption](docs-tablecaption.md) |
 | 0.15 | 1 | [AccordionTestIsolated](../sveltejs-kit/tests-accordiontestisolated.md) |
-| 0.16 | 1 | [MenubarMenu](bits-ui-menubarmenu.md) |
+| 0.15 | 1 | [MenubarMenu](bits-ui-menubarmenu.md) |
 | 0.16 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
 | 0.16 | 1 | [Callout](docs-callout.md) |
 | 0.16 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
 | 0.16 | 3 | [ScrollAreaScrollbarAuto](bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](bits-ui-scrollareascrollbarscroll.md) |
 | 0.16 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
-| 0.17 | 6 | [CheckboxInput](bits-ui-checkboxinput.md), [DateFieldHiddenInput](bits-ui-datefieldhiddeninput.md), [RadioGroupInput](bits-ui-radiogroupinput.md), [RatingGroupInput](bits-ui-ratinggroupinput.md), [SwitchInput](bits-ui-switchinput.md), [TimeFieldHiddenInput](bits-ui-timefieldhiddeninput.md) |
 | 0.17 | 1 | [NzImageGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimagegroup.md) |
+| 0.17 | 6 | [CheckboxInput](bits-ui-checkboxinput.md), [DateFieldHiddenInput](bits-ui-datefieldhiddeninput.md), [RadioGroupInput](bits-ui-radiogroupinput.md), [RatingGroupInput](bits-ui-ratinggroupinput.md), [SwitchInput](bits-ui-switchinput.md), [TimeFieldHiddenInput](bits-ui-timefieldhiddeninput.md) |
 | 0.17 | 2 | [ScrollAreaScrollbarX](bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](bits-ui-scrollareascrollbary.md) |
 | 0.18 | 1 | [TooltipProvider](bits-ui-tooltipprovider.md) |
 | 0.18 | 1 | [NzDescriptionsItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdescriptionsitem.md) |
-| 0.18 | 1 | [PopperContent](bits-ui-poppercontent.md) |
 | 0.18 | 1 | [TooltipDemoCustom](docs-tooltipdemocustom.md) |
+| 0.18 | 1 | [PopperContent](bits-ui-poppercontent.md) |
 | 0.18 | 1 | [PreviewSwitch](docs-previewswitch.md) |
 | 0.18 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
 | 0.18 | 1 | [NzOptionGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptiongroup.md) |
@@ -200,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/ui/scroll-area.svelte`
-- Read on 2026-12-02
-- Fingerprint `2e7a6d6b9f21`
+- Read on 2026-12-04
+- Fingerprint `57a6f916f202`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

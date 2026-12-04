@@ -38,13 +38,13 @@ failing:
 similar:
   - NG-ZORRO/ng-zorro-antd#components/tree-view/checkbox.ts:NzTreeNodeCheckbox
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuItemIndicator
-  - NG-ZORRO/ng-zorro-antd#components/list/list-item-cell.ts:NzListItemExtra
   - radix-ui/primitives#packages/react/form/src/form.tsx:FormLabel
+  - NG-ZORRO/ng-zorro-antd#components/list/list-item-cell.ts:NzListItemExtra
   - radix-ui/primitives#packages/react/form/src/form.tsx:FormMessage
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d0ae2a918f8f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2335e3de3560
 ---
 
 # NzTreeNodeOption
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 63% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 59% | The component delivers 70.8 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -142,10 +136,10 @@ quadrantChart
     NzTreeNodeOption: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTreeNodeCheckbox: [0.82, 0.47]
     MenuItemIndicator: [0.22, 0.10]
-    NzListItemExtra: [0.15, 0.40]
     FormLabel: [0.15, 0.40]
+    NzListItemExtra: [0.14, 0.40]
     FormMessage: [0.14, 0.33]
-    NzFormLabel: [0.09, 0.30]
+    NzFormLabel: [0.10, 0.30]
     FormField: [0.08, 0.40]
     RovingFocusGroupItem: [0.08, 0.10]
 ```
@@ -160,16 +154,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.17 | 1 | [NzTreeNodeCheckbox](ng-zorro-antd-nztreenodecheckbox.md) |
 | 0.26 | 1 | [MenuItemIndicator](../radix-ui-primitives/radix-ui-react-menu-menuitemindicator.md) |
-| 0.27 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
 | 0.27 | 1 | [FormLabel](../radix-ui-primitives/radix-ui-react-form-formlabel.md) |
+| 0.27 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
 | 0.27 | 1 | [FormMessage](../radix-ui-primitives/radix-ui-react-form-formmessage.md) |
 | 0.28 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.28 | 1 | [FormField](../radix-ui-primitives/radix-ui-react-form-formfield.md) |
 | 0.28 | 1 | [RovingFocusGroupItem](../radix-ui-primitives/radix-ui-react-roving-focus-rovingfocusgroupitem.md) |
 | 0.28 | 1 | [NzThead](ng-zorro-antd-nzthead.md) |
 | 0.28 | 1 | [NzTreeNodeBuiltinCheckbox](ng-zorro-antd-nztreenodebuiltincheckbox.md) |
-| 0.29 | 1 | [DisclosurePanel](../tailwindlabs-headlessui/headlessui-react-disclosurepanel.md) |
 | 0.29 | 1 | [TooltipContent](../radix-ui-primitives/radix-ui-react-tooltip-tooltipcontent.md) |
+| 0.29 | 1 | [DisclosurePanel](../tailwindlabs-headlessui/headlessui-react-disclosurepanel.md) |
 | 0.29 | 1 | [DialogBackdrop](../tailwindlabs-headlessui/headlessui-react-dialogbackdrop.md) |
 | 0.29 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-react-dialogpanel.md) |
 | 0.29 | 1 | [DialogOverlay](../radix-ui-primitives/radix-ui-react-dialog-dialogoverlay.md) |
@@ -186,17 +180,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [OneTimePasswordFieldInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
 | 0.29 | 2 | [PopoverAnchor](../radix-ui-primitives/radix-ui-react-popover-popoveranchor.md), [PopoverArrow](../radix-ui-primitives/radix-ui-react-popover-popoverarrow.md) |
 | 0.30 | 1 | [ListboxOptions](../tailwindlabs-headlessui/headlessui-react-listboxoptions.md) |
-| 0.30 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
-| 0.30 | 8 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 2 more |
+| 0.30 | 9 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 3 more |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 8. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 9. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `components/tree-view/option.ts`
-- Read on 2026-12-02
-- Fingerprint `d0ae2a918f8f`
+- Read on 2026-12-04
+- Fingerprint `2335e3de3560`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverAnchor
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverArrow
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5c3f8bb36b49
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 77442b3be5e3
 ---
 
 # AvatarImage
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 71% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -102,12 +102,6 @@ radar-beta
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -133,12 +127,12 @@ quadrantChart
     y-axis Low quality --> High quality
     AvatarImage: [0.93, 0.50] radius: 8, color: #1a7f37
     TooltipPanel: [0.82, 0.11]
-    TooltipArrow: [0.70, 0.34]
+    TooltipArrow: [0.69, 0.34]
     DialogBackdrop: [0.38, 0.54]
-    PopoverAnchor +1 tied: [0.33, 0.39]
+    PopoverAnchor +1 tied: [0.31, 0.39]
     DialogPanel: [0.28, 0.54]
-    TooltipContent: [0.23, 0.25]
-    DialogOverlay: [0.19, 0.38]
+    TooltipContent: [0.21, 0.25]
+    DialogOverlay: [0.18, 0.38]
     Img: [0.08, 0.10]
 ```
 
@@ -153,7 +147,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [TooltipPanel](../tailwindlabs-headlessui/headlessui-react-tooltippanel.md) |
 | 0.17 | 1 | [TooltipArrow](radix-ui-react-tooltip-tooltiparrow.md) |
 | 0.17 | 1 | [DialogBackdrop](../tailwindlabs-headlessui/headlessui-react-dialogbackdrop.md) |
-| 0.18 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
+| 0.17 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
 | 0.18 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-react-dialogpanel.md) |
 | 0.18 | 1 | [TooltipContent](radix-ui-react-tooltip-tooltipcontent.md) |
 | 0.18 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
@@ -167,7 +161,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/avatar/src/avatar.tsx`
-- Read on 2026-12-02
-- Fingerprint `5c3f8bb36b49`
+- Read on 2026-12-04
+- Fingerprint `77442b3be5e3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

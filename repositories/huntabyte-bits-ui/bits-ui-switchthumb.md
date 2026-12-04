@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/slider/components/slider-range.svelte:SliderRange
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/time-range-field/components/time-range-field-label.svelte:TimeRangeFieldLabel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 04ad9aabeb26
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8101b05b0c46
 ---
 
 # SwitchThumb
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -154,7 +148,7 @@ quadrantChart
     SliderThumbLabel +1 tied: [0.73, 0.43]
     SliderThumb: [0.72, 0.57]
     SelectValue: [0.26, 0.46]
-    VisuallyHidden: [0.25, 0.10]
+    VisuallyHidden: [0.24, 0.10]
     CommandGroupHeading +14 tied: [0.08, 0.51]
     CommandList +2 tied: [0.08, 0.49]
     CalendarDay +2 tied: [0.08, 0.50]
@@ -187,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/switch/components/switch-thumb.svelte`
-- Read on 2026-12-02
-- Fingerprint `04ad9aabeb26`
+- Read on 2026-12-04
+- Fingerprint `8101b05b0c46`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

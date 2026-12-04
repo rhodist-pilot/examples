@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/select/select-placeholder.component.ts:NzSelectPlaceholder
   - tusen-ai/naive-ui#src/dropdown/src/DropdownGroup.tsx:DropdownGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cee2bde35592
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3c4c3a045cf3
 ---
 
 # NzEmbedEmpty
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -113,12 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 92191 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 15752 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 1 deep: 0 interactive, 3 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -148,12 +142,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzEmbedEmpty: [0.93, 0.50] radius: 8, color: #1a7f37
     App: [0.82, 0.10]
-    SelectionMenu: [0.34, 0.49]
-    NzFormItemFeedbackIcon: [0.29, 0.69]
-    NzSelectPlaceholder: [0.26, 0.72]
-    DropdownGroup: [0.25, 0.41]
+    SelectionMenu: [0.33, 0.55]
+    NzFormItemFeedbackIcon: [0.28, 0.69]
+    NzSelectPlaceholder: [0.25, 0.72]
+    DropdownGroup: [0.24, 0.47]
     NzListEmpty: [0.21, 0.50]
-    FormItemCol +3 tied: [0.08, 0.51]
+    FormItemCol +3 tied: [0.08, 0.57]
     ImageIcon: [0.08, 0.24]
 ```
 
@@ -169,14 +163,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.22 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.22 | 1 | [NzSelectPlaceholder](ng-zorro-antd-nzselectplaceholder.md) |
-| 0.23 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
+| 0.22 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.23 | 1 | [NzListEmpty](ng-zorro-antd-nzlistempty.md) |
 | 0.23 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
 | 0.23 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
 | 0.23 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.23 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
-| 0.23 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
 | 0.23 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
+| 0.23 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
 | 0.23 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
 | 0.23 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.23 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
@@ -189,8 +183,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [NavigationMenuContent](../mui-base-ui/base-ui-react-navigationmenucontent.md) |
 | 0.24 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
 | 0.24 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
-| 0.25 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
-| 0.25 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
+| 0.24 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
+| 0.24 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
 | 0.25 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.25 | 1 | [ScrollAreaScrollbarVisible](../huntabyte-bits-ui/bits-ui-scrollareascrollbarvisible.md) |
 | 0.25 | 1 | [NzEmptySimple](ng-zorro-antd-nzemptysimple.md) |
@@ -205,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/empty/embed-empty.component.ts`
-- Read on 2026-12-02
-- Fingerprint `cee2bde35592`
+- Read on 2026-12-04
+- Fingerprint `3c4c3a045cf3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -35,14 +35,14 @@ failing:
   - visual-regression-baseline
 similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/menu/menu.tsx:Menu
-  - tailwindlabs/headlessui#packages/@headlessui-react/src/components/tooltip/tooltip.tsx:Tooltip
   - radix-ui/primitives#packages/react/radio-group/src/radio-group.tsx:RadioGroupItem
-  - tailwindlabs/headlessui#packages/@headlessui-react/src/components/disclosure/disclosure.tsx:Disclosure
+  - tailwindlabs/headlessui#packages/@headlessui-react/src/components/tooltip/tooltip.tsx:Tooltip
   - radix-ui/primitives#packages/react/accordion/src/accordion.tsx:Accordion
+  - tailwindlabs/headlessui#packages/@headlessui-react/src/components/disclosure/disclosure.tsx:Disclosure
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a7944697039e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d9693f4eaf33
 ---
 
 # Dialog
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -104,12 +104,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 103025 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 6% | Gzipped bundle is 14728 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,12 +145,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Dialog: [0.93, 0.50] radius: 8, color: #1a7f37
     Menu: [0.82, 0.50]
+    RadioGroupItem: [0.77, 0.40]
     Tooltip: [0.76, 0.10]
-    RadioGroupItem: [0.76, 0.40]
+    Accordion: [0.71, 0.14]
     Disclosure: [0.70, 0.62]
-    Accordion: [0.70, 0.14]
     AlertDialog: [0.39, 0.27]
-    NzTreeView: [0.15, 0.51]
+    NzTreeView: [0.14, 0.51]
     Collapsible: [0.08, 0.33]
 ```
 
@@ -169,10 +163,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.15 | 1 | [Menu](headlessui-react-menu.md) |
-| 0.15 | 1 | [Tooltip](headlessui-react-tooltip.md) |
 | 0.15 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
-| 0.15 | 1 | [Disclosure](headlessui-react-disclosure.md) |
+| 0.15 | 1 | [Tooltip](headlessui-react-tooltip.md) |
 | 0.15 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
+| 0.15 | 1 | [Disclosure](headlessui-react-disclosure.md) |
 | 0.17 | 1 | [AlertDialog](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.18 | 1 | [NzTreeView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
 | 0.18 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
@@ -191,9 +185,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [TooltipArrow](../radix-ui-primitives/radix-ui-react-tooltip-tooltiparrow.md) |
 | 0.22 | 1 | [DisclosurePanel](headlessui-react-disclosurepanel.md) |
 | 0.22 | 1 | [Tabs](../radix-ui-primitives/radix-ui-react-tabs-tabs.md) |
+| 0.22 | 3 | [Checkbox](../radix-ui-primitives/radix-ui-react-checkbox-checkbox.md), [Radio](../radix-ui-primitives/radix-ui-react-radio-group-radio.md), [Switch](../radix-ui-primitives/radix-ui-react-switch-switch.md) |
 | 0.22 | 1 | [TooltipContent](../radix-ui-primitives/radix-ui-react-tooltip-tooltipcontent.md) |
 | 0.22 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
-| 0.22 | 3 | [Checkbox](../radix-ui-primitives/radix-ui-react-checkbox-checkbox.md), [Radio](../radix-ui-primitives/radix-ui-react-radio-group-radio.md), [Switch](../radix-ui-primitives/radix-ui-react-switch-switch.md) |
 | 0.22 | 1 | [DialogOverlay](../radix-ui-primitives/radix-ui-react-dialog-dialogoverlay.md) |
 | 0.22 | 1 | [MenuItem](headlessui-react-menuitem.md) |
 | 0.22 | 1 | [Fieldset](headlessui-react-fieldset.md) |
@@ -211,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/dialog/dialog.tsx`
-- Read on 2026-12-02
-- Fingerprint `a7944697039e`
+- Read on 2026-12-04
+- Fingerprint `d9693f4eaf33`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

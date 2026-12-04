@@ -47,9 +47,9 @@ similar:
   - ant-design/ant-design#components/color-picker/components/ColorHsbInput.tsx:ColorHsbInput
   - ant-design/ant-design#components/color-picker/components/ColorRgbInput.tsx:ColorRgbInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 960cb9ac3382
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 61ec8caaaa5b
 ---
 
 # NzCronExpressionInput
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -102,7 +102,7 @@ radar-beta
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: value, label, disabled, onFocusEffect, onBlurEffect, onGetValue. |
 | Interaction tests | Testing | 0% | The component's tests drive it the way a person would, in at least `requiredCount` tests. | Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 112349 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -150,12 +144,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzCronExpressionInput: [0.93, 0.50] radius: 8, color: #1a7f37
     Searchbar: [0.82, 0.47]
-    NgAntdColorBlock: [0.34, 0.45]
-    ColorInput: [0.25, 0.12]
-    ColorHsbInput +1 tied: [0.24, 0.27]
-    SlotTextArea: [0.20, 0.34]
+    NgAntdColorBlock: [0.34, 0.46]
+    ColorInput: [0.25, 0.14]
+    ColorHsbInput +1 tied: [0.23, 0.28]
+    SlotTextArea: [0.20, 0.35]
     NzRateItem: [0.18, 0.54]
-    ColorPreview: [0.16, 0.32]
+    ColorPreview: [0.16, 0.40]
     RatingInput: [0.08, 0.90]
 ```
 
@@ -181,25 +175,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [DatePicker](../tusen-ai-naive-ui/naive-ui-datepicker.md) |
 | 0.43 | 1 | [InputPreset](../tusen-ai-naive-ui/naive-ui-inputpreset.md) |
 | 0.43 | 1 | [ColorPickerTrigger](../tusen-ai-naive-ui/naive-ui-colorpickertrigger.md) |
-| 0.43 | 1 | [PairPreset](../tusen-ai-naive-ui/naive-ui-pairpreset.md) |
 | 0.43 | 1 | [FilterSearch](../ant-design-ant-design/antd-filtersearch.md) |
 | 0.43 | 1 | [DataTable](../tusen-ai-naive-ui/naive-ui-datatable.md) |
+| 0.43 | 1 | [PairPreset](../tusen-ai-naive-ui/naive-ui-pairpreset.md) |
 | 0.43 | 1 | [NzSelectSearch](ng-zorro-antd-nzselectsearch.md) |
-| 0.43 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.43 | 2 | [Checkbox](../leboncoin-spark-android/spark-checkbox.md), [Standalone · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
+| 0.43 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.43 | 1 | [FocusDetector](../tusen-ai-naive-ui/naive-ui-focusdetector.md) |
 | 0.43 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
-| 0.44 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
+| 0.43 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
 | 0.44 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.44 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.44 | 1 | [TransferFilter](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferfilter-transferfilter.md) |
 | 0.44 | 1 | [ConfiguredRating](../leboncoin-spark-android/spark-catalog-configuredrating.md) |
-| 0.44 | 1 | [IconButton · spark](../leboncoin-spark-android/spark-adevinta-spark-components-image-avataraddonscope-d2f8bf03-iconbutton.md) |
-| 0.44 | 1 | [Picker](ng-zorro-antd-picker.md) |
 | 0.44 | 1 | [Datetimerange](../tusen-ai-naive-ui/naive-ui-datetimerange.md) |
+| 0.44 | 1 | [IconButton · spark](../leboncoin-spark-android/spark-adevinta-spark-components-image-avataraddonscope-d2f8bf03-iconbutton.md) |
 | 0.44 | 1 | [Badge](../tusen-ai-naive-ui/naive-ui-badge.md) |
-| 0.44 | 1 | [IconButton · spark](../leboncoin-spark-android/spark-spark-components-stepper-internal-iconbutton-80c85e91-iconbutton.md) |
+| 0.44 | 1 | [Picker](ng-zorro-antd-picker.md) |
 | 0.44 | 2 | [RadioButton](../leboncoin-spark-android/spark-radiobutton.md), [Standalone · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-standalone.md) |
+| 0.44 | 1 | [IconButton · spark](../leboncoin-spark-android/spark-spark-components-stepper-internal-iconbutton-80c85e91-iconbutton.md) |
 | 0.44 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.44 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.44 | 1 | [ToggleBar](../tusen-ai-naive-ui/naive-ui-togglebar.md) |
@@ -212,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/cron-expression/cron-expression-input.component.ts`
-- Read on 2026-12-02
-- Fingerprint `960cb9ac3382`
+- Read on 2026-12-04
+- Fingerprint `61ec8caaaa5b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

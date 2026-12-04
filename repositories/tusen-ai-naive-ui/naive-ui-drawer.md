@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 56.78
+score: 58.43
 dimensions:
   accessibility: null
   api-design: 0.6309
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.2222
-findings: 16
+  versioning: 0.6667
+findings: 15
 failing:
   - changelog
   - component-description
@@ -32,7 +32,6 @@ failing:
   - few-inputs
   - few-runtime-dependencies
   - input-documentation
-  - semver-compliance
   - simple-functions
   - style-overrides
   - test-existence
@@ -46,14 +45,14 @@ similar:
   - tusen-ai/naive-ui#src/image/src/ImageGroup.tsx:ImageGroup
   - tusen-ai/naive-ui#src/virtual-list/src/VirtualList.tsx:VirtualList
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 38797c23b960
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 343d87b7ba0c
 ---
 
 # Drawer
 
-[← all components](../../README.md) · 56.8 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 58.4 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -63,7 +62,7 @@ fingerprint: 38797c23b960
 radar-beta
   title Drawer
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Drawer"]{1.000, 0.631, 0.143, 0.000, 0.500, 0.748, 1.000, 0.846, 0.375, 0.222, 1.000}
+  curve c["Drawer"]{1.000, 0.631, 0.143, 0.000, 0.500, 0.748, 1.000, 0.846, 0.375, 0.667, 1.000}
   max 1
   min 0
   showLegend false
@@ -78,11 +77,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 85% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 1 of 3 | 22%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 3 | 67% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -101,7 +100,6 @@ radar-beta
 | Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 39 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: show, width, height, placement, maskClosable, showMask, to, displayDirective, nativeScrollbar, zIndex, onMaskClick, scrollbarProps, contentClass, contentStyle, trapFocus, onEsc, autoFocus, closeOnEsc, blockScroll, maxWidth, maxHeight, minWidth, minHeight, resizable, defaultWidth, defaultHeight, onUpdateWidth, onUpdateHeight, onUpdate:width, onUpdate:height, onUpdate:show, onUpdateShow, onAfterEnter, onAfterLeave, drawerStyle, drawerClass, target, onShow, onHide. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -132,9 +130,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -160,14 +156,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Drawer: [0.93, 0.50] radius: 8, color: #1a7f37
-    Modal: [0.82, 0.37]
-    PopoverBody: [0.76, 0.49]
-    DrawerBodyWrapper: [0.75, 0.47]
-    ImageGroup: [0.70, 0.84]
+    Modal: [0.82, 0.42]
+    PopoverBody: [0.76, 0.53]
+    DrawerBodyWrapper: [0.74, 0.50]
+    ImageGroup: [0.70, 0.85]
     VirtualList: [0.35, 0.90]
-    ColorPicker: [0.30, 0.37]
+    ColorPicker: [0.31, 0.42]
     Skeleton: [0.24, 0.84]
-    ImagePreview: [0.08, 0.71]
+    ImagePreview: [0.08, 0.73]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -190,8 +186,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.50 | 1 | [DynamicTags](naive-ui-dynamictags.md) |
 | 0.50 | 1 | [Time](naive-ui-time.md) |
 | 0.50 | 1 | [NotificationProvider](naive-ui-notificationprovider.md) |
-| 0.51 | 1 | [Menu](naive-ui-menu.md) |
 | 0.51 | 1 | [BackTop](naive-ui-backtop.md) |
+| 0.51 | 1 | [Menu](naive-ui-menu.md) |
 | 0.51 | 1 | [MotionWrapper](naive-ui-motionwrapper.md) |
 | 0.51 | 1 | [TabsButton](naive-ui-tabsbutton.md) |
 | 0.51 | 1 | [Badge](naive-ui-badge.md) |
@@ -212,11 +208,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.53 | 1 | [TreeNodeCheckbox](naive-ui-treenodecheckbox.md) |
 | 0.53 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
 | 0.53 | 1 | [PanelHeader](naive-ui-panelheader.md) |
-| 0.53 | 1 | [Spin](naive-ui-spin.md) |
 | 0.53 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
+| 0.53 | 1 | [Spin](naive-ui-spin.md) |
 | 0.53 | 1 | [NavigationMenuPositioner](../mui-base-ui/base-ui-react-navigationmenupositioner.md) |
 | 0.53 | 1 | [Grid](naive-ui-grid.md) |
-| 0.53 | 1 | [Equation](naive-ui-equation.md) |
+| 0.53 | 1 | [QRCodeSVG](../react-component-qrcode/rc-component-qrcode-qrcodesvg.md) |
 
 > [!NOTE]
 >
@@ -225,7 +221,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/drawer/src/Drawer.tsx`
-- Read on 2026-12-02
-- Fingerprint `38797c23b960`
+- Read on 2026-12-04
+- Fingerprint `343d87b7ba0c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

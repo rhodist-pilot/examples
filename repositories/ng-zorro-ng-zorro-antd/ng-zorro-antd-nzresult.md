@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/graph/graph-edge.component.ts:NzGraphEdge
   - leboncoin/spark-web#packages/components/src/combobox/Combobox.tsx:Combobox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6019fd44be47
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 114b2a9e05c4
 ---
 
 # NzResult
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 20%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 87912 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 23819 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -160,13 +154,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzResult: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzListItemMeta: [0.82, 0.40]
-    NzMenuGroup: [0.23, 0.40]
+    NzListItemMeta: [0.82, 0.41]
+    NzMenuGroup: [0.23, 0.41]
     Popover: [0.21, 0.90]
-    NzGraphEdge: [0.19, 0.41]
-    Combobox +1 tied: [0.13, 0.48]
-    Pagination: [0.11, 0.61]
-    NzList: [0.09, 0.39]
+    NzGraphEdge: [0.19, 0.42]
+    Combobox +1 tied: [0.13, 0.51]
+    Pagination: [0.11, 0.63]
+    NzList: [0.09, 0.40]
     NzListItem: [0.08, 0.42]
 ```
 
@@ -191,8 +185,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [Carousel](../leboncoin-spark-web/spark-ui-components-carousel.md) |
 | 0.33 | 1 | [TableRootWrapper](../leboncoin-spark-web/spark-ui-components-tablerootwrapper.md) |
 | 0.33 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
-| 0.33 | 1 | [NzComment](ng-zorro-antd-nzcomment.md) |
 | 0.33 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
+| 0.33 | 1 | [NzComment](ng-zorro-antd-nzcomment.md) |
 | 0.33 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
 | 0.33 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.33 | 1 | [Card](../leboncoin-spark-web/spark-ui-components-card.md) |
@@ -205,16 +199,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.34 | 1 | [AvatarGroup](../tusen-ai-naive-ui/naive-ui-generic-avatargroup-avatargroup.md) |
 | 0.35 | 1 | [Menu · @radix-ui/react-menu](../radix-ui-primitives/radix-ui-react-menu-menu.md) |
-| 0.35 | 1 | [MenuSub](../radix-ui-primitives/radix-ui-react-menu-menusub.md) |
 | 0.35 | 1 | [Callout](../leboncoin-spark-web/spark-callout.md) |
+| 0.35 | 1 | [MenuSub](../radix-ui-primitives/radix-ui-react-menu-menusub.md) |
 | 0.35 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
 | 0.35 | 3 | [ContextMenu](../radix-ui-primitives/radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](../radix-ui-primitives/radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](../radix-ui-primitives/radix-ui-react-hover-card-hovercard.md) |
 | 0.35 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.35 | 1 | [FloatingProvider](../tailwindlabs-headlessui/headlessui-react-floatingprovider.md) |
 | 0.35 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
+| 0.35 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
+| 0.35 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
 | 0.35 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
-| 0.36 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
-| 0.36 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
 
 > [!NOTE]
 >
@@ -223,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/result/result.component.ts`
-- Read on 2026-12-02
-- Fingerprint `6019fd44be47`
+- Read on 2026-12-04
+- Fingerprint `114b2a9e05c4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -40,9 +40,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/menu/menu.tsx:Menu
   - radix-ui/primitives#packages/react/radio-group/src/radio-group.tsx:RadioGroupItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 29cb41dce32f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9bac01dc6d3b
 ---
 
 # RadioGroup
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 82% |
 | Performance | 0.05 | 60% | 1 of 2 | 57%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -95,12 +95,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Runtime dependencies | Performance | 14% | The component depends on few packages at run time. | The component declares 9 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,7 +125,7 @@ quadrantChart
     RadioGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     Slider: [0.82, 0.23]
     Toolbar: [0.72, 0.46]
-    Accordion: [0.40, 0.10]
+    Accordion: [0.39, 0.10]
     Menu · headlessui/react: [0.39, 0.44]
     RadioGroupItem: [0.30, 0.35]
     Menubar: [0.28, 0.34]
@@ -155,8 +149,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [Menubar](radix-ui-react-menubar-menubar.md) |
 | 0.26 | 1 | [AccordionTrigger](radix-ui-react-accordion-accordiontrigger.md) |
 | 0.27 | 1 | [Collapsible](radix-ui-react-collapsible-collapsible.md) |
-| 0.27 | 1 | [AlertDialog](radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.27 | 1 | [NzTreeView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
+| 0.27 | 1 | [AlertDialog](radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.28 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
 | 0.28 | 1 | [OneTimePasswordField](radix-ui-react-one-time-password-field-onetimepasswordfield.md) |
 | 0.28 | 1 | [AccordionItem](radix-ui-react-accordion-accordionitem.md) |
@@ -166,15 +160,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Avatar](radix-ui-react-avatar-avatar.md) |
 | 0.29 | 1 | [Progress](radix-ui-react-progress-progress.md) |
 | 0.29 | 1 | [SliderThumb](radix-ui-react-slider-sliderthumb.md) |
-| 0.29 | 1 | [DropdownMenuContent](radix-ui-react-dropdown-menu-dropdownmenucontent.md) |
 | 0.29 | 1 | [Dialog](../tailwindlabs-headlessui/headlessui-react-dialog.md) |
+| 0.29 | 1 | [DropdownMenuContent](radix-ui-react-dropdown-menu-dropdownmenucontent.md) |
 | 0.30 | 1 | [Tabs](radix-ui-react-tabs-tabs.md) |
 | 0.30 | 1 | [Portal](../tailwindlabs-headlessui/headlessui-react-portal.md) |
 | 0.30 | 1 | [Mentions](../ant-design-ant-design/antd-mentions.md) |
 | 0.31 | 1 | [TabPanel](../tailwindlabs-headlessui/headlessui-react-tabpanel.md) |
+| 0.31 | 3 | [Checkbox](radix-ui-react-checkbox-checkbox.md), [Radio](radix-ui-react-radio-group-radio.md), [Switch](radix-ui-react-switch-switch.md) |
 | 0.31 | 1 | [ToolbarToggleItem](radix-ui-react-toolbar-toolbartoggleitem.md) |
 | 0.31 | 2 | [HoverCardContent](radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](radix-ui-react-menu-menuradiogroup.md) |
-| 0.31 | 3 | [Checkbox](radix-ui-react-checkbox-checkbox.md), [Radio](radix-ui-react-radio-group-radio.md), [Switch](radix-ui-react-switch-switch.md) |
 | 0.31 | 1 | [OneTimePasswordFieldInput](radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
 | 0.31 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
 | 0.31 | 3 | [ContextMenu](radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](radix-ui-react-hover-card-hovercard.md) |
@@ -190,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/radio-group/src/radio-group.tsx`
-- Read on 2026-12-02
-- Fingerprint `29cb41dce32f`
+- Read on 2026-12-04
+- Fingerprint `9bac01dc6d3b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

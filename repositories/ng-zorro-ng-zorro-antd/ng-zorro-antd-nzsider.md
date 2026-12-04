@@ -46,9 +46,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/select/select-item.component.ts:NzSelectItem
   - NG-ZORRO/ng-zorro-antd#components/float-button/float-button-group.component.ts:NzFloatButtonGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dcb73ec768b9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 220252ac9269
 ---
 
 # NzSider
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 126951 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 57% | Gzipped bundle is 19076 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 3 deep: 1 interactive, 1 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -155,10 +149,10 @@ quadrantChart
     NzSider: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSteps: [0.82, 0.90]
     NzFloatButtonTop: [0.32, 0.49]
-    NzFormControl: [0.24, 0.58]
-    NzSelectItem: [0.21, 0.54]
+    NzFormControl: [0.25, 0.58]
+    NzSelectItem: [0.20, 0.54]
     NzFloatButtonGroup: [0.20, 0.80]
-    NzCardMeta: [0.13, 0.85]
+    NzCardMeta: [0.14, 0.85]
     NzRadioGroup: [0.11, 0.74]
     NzCascaderOption: [0.08, 0.73]
 ```
@@ -178,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.32 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.32 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
-| 0.33 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.32 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.33 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.33 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.33 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
@@ -186,30 +180,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [NzSubmenuNoneInlineChild](ng-zorro-antd-nzsubmenunoneinlinechild.md) |
 | 0.34 | 1 | [NzUploadBtn](ng-zorro-antd-nzuploadbtn.md) |
 | 0.34 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
-| 0.34 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.34 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
-| 0.34 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
+| 0.34 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.34 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
 | 0.34 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
+| 0.34 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.34 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
-| 0.35 | 1 | [NzMenuItem](ng-zorro-antd-nzmenuitem.md) |
+| 0.34 | 1 | [NzMenuItem](ng-zorro-antd-nzmenuitem.md) |
 | 0.35 | 1 | [NzSliderHandle](ng-zorro-antd-nzsliderhandle.md) |
 | 0.35 | 1 | [Input.Password](../ant-design-ant-design/antd-input-password.md) |
 | 0.35 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
-| 0.35 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.35 | 1 | [NzAlertMarquee](ng-zorro-antd-nzalertmarquee.md) |
-| 0.35 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
 | 0.35 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
-| 0.35 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
+| 0.35 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
+| 0.35 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.35 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
+| 0.35 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
+| 0.35 | 1 | [DndContext](../clauderic-dnd-kit/dnd-kit-core-dndcontext.md) |
 | 0.36 | 1 | [NzSplitterPanel](ng-zorro-antd-nzsplitterpanel.md) |
-| 0.36 | 1 | [DndContext](../clauderic-dnd-kit/dnd-kit-core-dndcontext.md) |
 | 0.36 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.36 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
 | 0.36 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
 | 0.36 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
-| 0.36 | 1 | [FormField](../radix-ui-primitives/radix-ui-react-form-formfield.md) |
 | 0.36 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
+| 0.36 | 1 | [FormField](../radix-ui-primitives/radix-ui-react-form-formfield.md) |
 
 > [!NOTE]
 >
@@ -218,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/layout/sider.component.ts`
-- Read on 2026-12-02
-- Fingerprint `dcb73ec768b9`
+- Read on 2026-12-04
+- Fingerprint `220252ac9269`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

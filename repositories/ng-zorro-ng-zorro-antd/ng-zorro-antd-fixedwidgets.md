@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/AdaptativeStack/Illustration/AdaptativeStackIllustrationView.swift:AdaptativeStackIllustrationView
   - tailwindlabs/headlessui#playgrounds/vue/src/components/disclosure/disclosure.vue:Disclosure
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 989eb780e05d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 546ac52ca865
 ---
 
 # FixedWidgets
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -108,12 +108,6 @@ radar-beta
 | :--- | :--- | :--- | :--- |
 | `scripts/site/doc/app/fixed-widgets/fixed-widgets.component.ts:1` | `no-unused-vars` | error | Identifier 'input' is imported but never used. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 4 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -146,13 +140,13 @@ quadrantChart
     y-axis Low quality --> High quality
     FixedWidgets: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCronExpressionPreview: [0.82, 0.37]
-    NzMessageContainer: [0.60, 0.36]
-    Home · playground-vue: [0.59, 0.15]
-    AdaptativeStackIllustrationView: [0.30, 0.57]
+    NzMessageContainer: [0.59, 0.36]
+    Home · playground-vue: [0.58, 0.15]
+    AdaptativeStackIllustrationView: [0.30, 0.55]
     Disclosure: [0.25, 0.10]
-    Message: [0.24, 0.12]
+    Message: [0.24, 0.17]
     NzNotificationContainer: [0.18, 0.35]
-    NotificationContainer: [0.08, 0.21]
+    NotificationContainer: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -176,7 +170,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.31 | 1 | [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) |
 | 0.31 | 1 | [SimpleTabs](../tailwindlabs-headlessui/playground-vue-simpletabs.md) |
-| 0.32 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
+| 0.31 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
 | 0.32 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 | 0.32 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
 | 0.32 | 1 | [Month](../tusen-ai-naive-ui/naive-ui-month.md) |
@@ -190,16 +184,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
 | 0.32 | 1 | [TransferHeader](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
 | 0.32 | 1 | [DropdownMenuScrollPaddingTest](../sveltejs-kit/tests-dropdownmenuscrollpaddingtest.md) |
-| 0.32 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-multiple-elements-home.md) |
 | 0.32 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
+| 0.32 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-multiple-elements-home.md) |
 | 0.33 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
-| 0.33 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
 | 0.33 | 1 | [NzListItemMetaAvatar](ng-zorro-antd-nzlistitemmetaavatar.md) |
+| 0.33 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
+| 0.33 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.33 | 1 | [Datetime](../tusen-ai-naive-ui/naive-ui-datetime.md) |
 | 0.33 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) |
-| 0.33 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
 | 0.33 | 1 | [Stepper.Input](../leboncoin-spark-web/spark-ui-components-stepper-input.md) |
-| 0.33 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
+| 0.33 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
 | 0.33 | 1 | [ToggleButton](../tusen-ai-naive-ui/naive-ui-togglebutton.md) |
 | 0.33 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
 
@@ -210,7 +204,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `scripts/site/doc/app/fixed-widgets/fixed-widgets.component.ts`
-- Read on 2026-12-02
-- Fingerprint `989eb780e05d`
+- Read on 2026-12-04
+- Fingerprint `546ac52ca865`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

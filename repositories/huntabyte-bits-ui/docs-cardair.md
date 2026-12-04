@@ -46,9 +46,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/combobox-countries.vue:ComboboxCountries
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/combobox-open-on-focus.vue:ComboboxOpenOnFocus
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 24a3604cb5c1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b871381f905e
 ---
 
 # CardAir
@@ -76,7 +76,7 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
 | Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
@@ -156,10 +156,10 @@ div
 | :--- | :--- | ---: |
 | [Fan](../haruaki07-phosphor-svelte/f/phosphor-svelte-fan.md) | `phosphor-svelte/lib/Fan` | 57.5 |
 | [HomeSlider](docs-homeslider.md) | `#lib/components/homepage/home-slider.svelte` | 60.7 |
-| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 81.1 |
-| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 81.0 |
+| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 81.8 |
+| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 81.7 |
 | Tabs.Root | `bits-ui` | _not audited_ |
-| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 82.7 |
+| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 83.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -217,9 +217,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [CollapsibleHiddenUntilFoundDemo](docs-collapsiblehiddenuntilfounddemo.md) |
 | 0.30 | 1 | [CommandPaletteWithGroups](../tailwindlabs-headlessui/playground-vue-commandpalettewithgroups.md) |
 | 0.30 | 1 | [CommandPalette](../tailwindlabs-headlessui/playground-vue-commandpalette.md) |
+| 0.30 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
 | 0.30 | 1 | [PropsTable](docs-propstable.md) |
 | 0.30 | 1 | [BitsConfigTest](../sveltejs-kit/tests-bitsconfigtest.md) |
-| 0.30 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
 | 0.30 | 1 | [OutlineColorPreview](../leboncoin-spark-web/spark-outlinecolorpreview.md) |
 | 0.31 | 2 | [RatingGroupDemoNoHover](docs-ratinggroupdemonohover.md), [RatingGroupDemoRtl](docs-ratinggroupdemortl.md) |
 | 0.31 | 1 | [LinearCommand](docs-linearcommand.md) |
@@ -231,7 +231,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/homepage/card-air.svelte`
-- Read on 2026-12-02
-- Fingerprint `24a3604cb5c1`
+- Read on 2026-12-04
+- Fingerprint `b871381f905e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

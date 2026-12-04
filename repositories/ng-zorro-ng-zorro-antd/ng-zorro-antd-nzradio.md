@@ -46,9 +46,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/space/space.component.ts:NzSpace
   - NG-ZORRO/ng-zorro-antd#components/menu/menu-item.component.ts:NzMenuItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2f6c3585448b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fa55c1f5c4dc
 ---
 
 # NzRadio
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 4 of 4 | 100% |
@@ -97,7 +97,7 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzValue, nzDisabled, nzAutoFocus, nz-radio-button. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -115,12 +115,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 54% | The component delivers 84.8 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -179,8 +173,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [Avatar](../radix-ui-primitives/radix-ui-react-avatar-avatar.md) |
 | 0.34 | 1 | [Radio · antd](../ant-design-ant-design/antd-radio.md) |
 | 0.34 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
-| 0.35 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.35 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
+| 0.35 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.35 | 1 | [NzTreeNode](ng-zorro-antd-nztreenode.md) |
 | 0.36 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
 | 0.36 | 1 | [NzSwitch](ng-zorro-antd-nzswitch.md) |
@@ -192,14 +186,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [RadioButton](../tusen-ai-naive-ui/naive-ui-radiobutton.md) |
 | 0.36 | 1 | [NzEmpty](ng-zorro-antd-nzempty.md) |
 | 0.37 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
-| 0.37 | 1 | [PasswordToggleField](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefield.md) |
 | 0.37 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
+| 0.37 | 1 | [PasswordToggleField](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefield.md) |
 | 0.37 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.37 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.37 | 1 | [Mentions](../ant-design-ant-design/antd-mentions.md) |
 | 0.37 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
-| 0.37 | 1 | [Menu](../tailwindlabs-headlessui/headlessui-react-menu.md) |
 | 0.37 | 1 | [NzButton](ng-zorro-antd-nzbutton.md) |
+| 0.37 | 1 | [Menu](../tailwindlabs-headlessui/headlessui-react-menu.md) |
 | 0.38 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.38 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
 | 0.38 | 1 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) |
@@ -214,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/radio/radio.component.ts`
-- Read on 2026-12-02
-- Fingerprint `2f6c3585448b`
+- Read on 2026-12-04
+- Fingerprint `fa55c1f5c4dc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

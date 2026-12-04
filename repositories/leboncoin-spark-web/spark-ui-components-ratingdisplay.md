@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.3
+score: 82.03
 dimensions:
   accessibility: null
   api-design: 0.75
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.8125
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 10
+findings: 9
 failing:
   - component-description
   - composed-content
@@ -29,7 +29,6 @@ failing:
   - element-access
   - few-runtime-dependencies
   - import-hygiene
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/collapsible/Root.tsx:Root
   - leboncoin/spark-web#packages/components/src/link-box/LinkBox.tsx:LinkBox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 409985b9d6e6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 14a0a17352fc
 ---
 
 # RatingDisplay
 
-[← all components](../../README.md) · 81.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 82.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -57,7 +56,7 @@ fingerprint: 409985b9d6e6
 radar-beta
   title RatingDisplay
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["RatingDisplay"]{1.000, 0.750, 0.813, 0.700, 0.167, 0.917, 0.792, 1.000, 0.750, 0.750, 1.000, 1.000}
+  curve c["RatingDisplay"]{1.000, 0.750, 0.813, 0.700, 0.167, 0.917, 0.882, 1.000, 0.750, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -91,16 +90,17 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -116,7 +116,7 @@ RatingDisplayProvider
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [RatingDisplayProvider](spark-ui-components-ratingdisplayprovider.md) | `./RatingDisplayContext` | 77.3 |
+| [RatingDisplayProvider](spark-ui-components-ratingdisplayprovider.md) | `./RatingDisplayContext` | 78.1 |
 
 ## How it compares
 
@@ -153,8 +153,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 2 | [Combobox](spark-ui-components-combobox.md), [Dropdown](spark-ui-components-dropdown.md) |
 | 0.30 | 1 | [Card.Content](spark-ui-components-card-content.md) |
 | 0.30 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
-| 0.30 | 1 | [Avatar.User](spark-ui-components-avatar-user.md) |
 | 0.30 | 1 | [Carousel](spark-ui-components-carousel.md) |
+| 0.30 | 1 | [Avatar.User](spark-ui-components-avatar-user.md) |
 | 0.30 | 1 | [Menu · @spark-ui/components](spark-ui-components-menu.md) |
 | 0.31 | 1 | [Typography.Title](../ant-design-ant-design/antd-typography-title.md) |
 | 0.31 | 1 | [TableRootWrapper](spark-ui-components-tablerootwrapper.md) |
@@ -162,23 +162,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [Avatar.Action](spark-ui-components-avatar-action.md) |
 | 0.32 | 1 | [Meter](spark-ui-components-meter.md) |
 | 0.32 | 1 | [Skeleton](spark-ui-components-skeleton.md) |
-| 0.32 | 1 | [Tag](spark-ui-components-tag.md) |
 | 0.32 | 1 | [Avatar](spark-ui-components-avatar.md) |
+| 0.32 | 1 | [Tag](spark-ui-components-tag.md) |
 | 0.32 | 1 | [Tabs](spark-ui-components-tabs.md) |
 | 0.32 | 1 | [Toast](spark-ui-components-toast.md) |
 | 0.32 | 1 | [Dialog](../tailwindlabs-headlessui/headlessui-react-dialog.md) |
 | 0.32 | 1 | [Select](spark-ui-components-select.md) |
 | 0.32 | 1 | [TextareaGroup](spark-ui-components-textareagroup.md) |
-| 0.32 | 1 | [NzTreeView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
 | 0.32 | 1 | [Typography](../ant-design-ant-design/antd-typography.md) |
+| 0.32 | 1 | [NzTreeView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
 | 0.32 | 3 | [ContextMenu](../radix-ui-primitives/radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](../radix-ui-primitives/radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](../radix-ui-primitives/radix-ui-react-hover-card-hovercard.md) |
 | 0.32 | 1 | [ProgressTracker](spark-ui-components-progresstracker.md) |
 | 0.32 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
+| 0.32 | 1 | [Menu · @radix-ui/react-menu](../radix-ui-primitives/radix-ui-react-menu-menu.md) |
 | 0.33 | 2 | [RadioLabel](spark-ui-components-radiolabel.md), [SwitchLabel](spark-ui-components-switchlabel.md) |
-| 0.33 | 1 | [Menu · @radix-ui/react-menu](../radix-ui-primitives/radix-ui-react-menu-menu.md) |
+| 0.33 | 1 | [ScrollingList](spark-ui-components-scrollinglist.md) |
 | 0.33 | 2 | [Collapsible.Content](spark-ui-components-collapsible-content.md), [Collapsible.Trigger](spark-ui-components-collapsible-trigger.md) |
 | 0.33 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
-| 0.33 | 1 | [Menu.Group](spark-ui-components-menu-group.md) |
 
 > [!NOTE]
 >
@@ -187,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/rating-display/RatingDisplay.tsx`
-- Read on 2026-12-02
-- Fingerprint `409985b9d6e6`
+- Read on 2026-12-04
+- Fingerprint `14a0a17352fc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

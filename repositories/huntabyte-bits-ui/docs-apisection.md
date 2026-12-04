@@ -47,9 +47,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/css-vars/css-vars-table.svelte:CssVarsTable
   - huntabyte/bits-ui#docs/src/lib/components/demos/combobox-demo.svelte:ComboboxDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b5c5c100ee33
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: aedc3a03b2f4
 ---
 
 # ApiSection
@@ -190,8 +190,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [AccordionDemoTransitions](docs-accordiondemotransitions.md) |
 | 0.26 | 1 | [Toc](docs-toc.md) |
 | 0.26 | 1 | [AccordionDemoHorizontalCards](docs-accordiondemohorizontalcards.md) |
-| 0.26 | 1 | [CollapsibleDemoTransitions](docs-collapsibledemotransitions.md) |
 | 0.26 | 1 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) |
+| 0.26 | 1 | [CollapsibleDemoTransitions](docs-collapsibledemotransitions.md) |
 | 0.26 | 1 | [SeparatorDemo](docs-separatordemo.md) |
 | 0.26 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
 | 0.26 | 1 | [DialogDemoNested](docs-dialogdemonested.md) |
@@ -215,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/api-section.svelte`
-- Read on 2026-12-02
-- Fingerprint `b5c5c100ee33`
+- Read on 2026-12-04
+- Fingerprint `aedc3a03b2f4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

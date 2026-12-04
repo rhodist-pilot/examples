@@ -44,9 +44,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/mutation-observer/mutation-observer.ts:WaMutationObserver
   - NG-ZORRO/ng-zorro-antd#components/list/list-item-meta-cell.ts:NzListItemMetaDescription
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ed1127eec6ff
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: "67e046547384"
 ---
 
 # WaResizeObserver
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -104,12 +104,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -131,12 +125,12 @@ quadrantChart
     y-axis Low quality --> High quality
     WaResizeObserver: [0.93, 0.50] radius: 8, color: #1a7f37
     WaMarkdown: [0.82, 0.51]
-    WaIntersectionObserver: [0.64, 0.32]
-    UploadTrigger: [0.47, 0.34]
-    WaMutationObserver: [0.46, 0.63]
-    NzListItemMetaDescription: [0.24, 0.70]
-    NzDropdownMenu: [0.17, 0.70]
-    A +3 tied: [0.14, 0.43]
+    WaIntersectionObserver: [0.65, 0.26]
+    UploadTrigger: [0.47, 0.42]
+    WaMutationObserver: [0.46, 0.67]
+    NzListItemMetaDescription: [0.24, 0.77]
+    NzDropdownMenu: [0.17, 0.77]
+    A +3 tied: [0.14, 0.55]
     InputGroupLabel: [0.08, 0.10]
 ```
 
@@ -163,9 +157,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 2 | [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md), [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) |
 | 0.22 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.22 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
+| 0.22 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.22 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.22 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
-| 0.22 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.22 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.22 | 1 | [NzListItemAction](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemaction.md) |
 | 0.22 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
@@ -181,8 +175,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
 | 0.24 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.24 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
-| 0.24 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
 | 0.24 | 1 | [FooterCol](../ng-zorro-ng-zorro-antd/ng-zorro-antd-footercol.md) |
+| 0.24 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
 
 > [!NOTE]
 >
@@ -191,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/resize-observer/resize-observer.ts`
-- Read on 2026-12-02
-- Fingerprint `ed1127eec6ff`
+- Read on 2026-12-04
+- Fingerprint `67e046547384`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

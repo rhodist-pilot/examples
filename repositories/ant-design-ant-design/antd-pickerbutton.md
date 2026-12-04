@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/modal/components/NormalCancelBtn.tsx:NormalCancelBtn
   - ant-design/ant-design#components/modal/components/NormalOkBtn.tsx:NormalOkBtn
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f64f9b80a2e6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ea912db0f769
 ---
 
 # PickerButton
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,8 +128,8 @@ quadrantChart
     CloseButton: [0.26, 0.28]
     Steps: [0.26, 0.34]
     NormalCancelBtn +1 tied: [0.24, 0.12]
-    IconButtonBellShakeScenario: [0.15, 0.27]
-    FileUpload.ItemDeleteTrigger +1 tied: [0.09, 0.73]
+    IconButtonBellShakeScenario: [0.15, 0.21]
+    FileUpload.ItemDeleteTrigger +1 tied: [0.09, 0.75]
     OneTimePasswordFieldHiddenInput: [0.08, 0.35]
     TextArea: [0.08, 0.48]
 ```
@@ -148,7 +147,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [Steps](antd-components-steps-index-steps.md) |
 | 0.15 | 2 | [NormalCancelBtn](antd-normalcancelbtn.md), [NormalOkBtn](antd-normalokbtn.md) |
 | 0.17 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
-| 0.19 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
+| 0.18 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
 | 0.19 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
 | 0.19 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
 | 0.19 | 3 | [TextareaGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-leadingicon.md), [TextareaGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-trailingicon.md), [Upload](../react-component-upload/rc-component-upload-upload.md) |
@@ -172,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/date-picker/PickerButton.tsx`
-- Read on 2026-12-02
-- Fingerprint `f64f9b80a2e6`
+- Read on 2026-12-04
+- Fingerprint `ea912db0f769`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

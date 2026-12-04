@@ -47,9 +47,9 @@ similar:
   - codesandbox/sandpack#dist/unstyled/index.mjs:SandpackConsole
   - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/app.component.ts:App
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a830247893d7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 22ce68f2afe9
 ---
 
 # NzColorFormat
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -100,7 +100,7 @@ radar-beta
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: format, colorValue, clearColor, nzDisabledAlpha, onFormatChange, onNzOnFormatChange. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -118,12 +118,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 325199 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 48478 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -188,11 +182,11 @@ quadrantChart
     y-axis Low quality --> High quality
     NzColorFormat: [0.93, 0.50] radius: 8, color: #1a7f37
     Picker: [0.82, 0.43]
-    NzTreeNodeCheckbox: [0.41, 0.58]
+    NzTreeNodeCheckbox: [0.40, 0.58]
     SandpackConsole · codesandbox/sandpack-react +1 tied: [0.21, 0.10]
     App: [0.19, 0.23]
     Searchbar: [0.18, 0.44]
-    NzColorBlock: [0.17, 0.57]
+    NzColorBlock: [0.16, 0.57]
     NzCascaderOption: [0.13, 0.54]
     NzSider: [0.08, 0.43]
 ```
@@ -211,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [App](ng-zorro-antd-app.md) |
 | 0.38 | 1 | [Searchbar](ng-zorro-antd-searchbar.md) |
 | 0.38 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
-| 0.39 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.38 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.39 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.39 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
 | 0.39 | 1 | [NzCountdown](ng-zorro-antd-nzcountdown.md) |
@@ -222,15 +216,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [NzGraphMinimap](ng-zorro-antd-nzgraphminimap.md) |
 | 0.40 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.40 | 1 | [Marquee](../tusen-ai-naive-ui/naive-ui-marquee.md) |
-| 0.40 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.40 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
+| 0.40 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.40 | 1 | [FormField](../radix-ui-primitives/radix-ui-react-form-formfield.md) |
 | 0.40 | 1 | [ResizableTableContainer](../leboncoin-spark-web/spark-ui-components-resizabletablecontainer.md) |
 | 0.40 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
-| 0.40 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
-| 0.40 | 1 | [StatisticTimer](../ant-design-ant-design/antd-statistictimer.md) |
 | 0.40 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
+| 0.40 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
 | 0.40 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
+| 0.40 | 1 | [StatisticTimer](../ant-design-ant-design/antd-statistictimer.md) |
 | 0.41 | 1 | [NzTreeNodeSwitcher](ng-zorro-antd-nztreenodeswitcher.md) |
 | 0.41 | 1 | [NgAntdColorPreset](ng-zorro-antd-ngantdcolorpreset.md) |
 | 0.41 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
@@ -252,7 +246,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/color-picker/color-format.component.ts`
-- Read on 2026-12-02
-- Fingerprint `a830247893d7`
+- Read on 2026-12-04
+- Fingerprint `22ce68f2afe9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

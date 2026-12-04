@@ -45,9 +45,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/callout/callout.ts:WaCallout
   - shoelace-style/webawesome#packages/webawesome/src/components/scroller/scroller.ts:WaScroller
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: bf1c330da168
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a898b7c0a788
 ---
 
 # WaSplitPanel
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 80% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -114,12 +114,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 49% | Raw bundle is 30989 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 3 places where it accepts other content. Read from the source code; the component was never run.
@@ -149,7 +143,7 @@ quadrantChart
     WaCallout: [0.64, 0.40]
     WaScroller: [0.63, 0.71]
     WaComparison: [0.37, 0.48]
-    WaDivider: [0.15, 0.90]
+    WaDivider: [0.16, 0.90]
     WaAccordion: [0.08, 0.44]
 ```
 
@@ -195,17 +189,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [Affix](../tusen-ai-naive-ui/naive-ui-affix.md) |
 | 0.42 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
 | 0.42 | 1 | [WaIntersectionObserver](awesome-me-webawesome-waintersectionobserver.md) |
-| 0.42 | 1 | [WaProgressBar](awesome-me-webawesome-waprogressbar.md) |
 | 0.42 | 1 | [Spin](../tusen-ai-naive-ui/naive-ui-spin.md) |
+| 0.42 | 1 | [WaProgressBar](awesome-me-webawesome-waprogressbar.md) |
 | 0.42 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.42 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
-| 0.42 | 1 | [WaMutationObserver](awesome-me-webawesome-wamutationobserver.md) |
 | 0.42 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
+| 0.42 | 1 | [WaMutationObserver](awesome-me-webawesome-wamutationobserver.md) |
 
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/split-panel/split-panel.ts`
-- Read on 2026-12-02
-- Fingerprint `bf1c330da168`
+- Read on 2026-12-04
+- Fingerprint `a898b7c0a788`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

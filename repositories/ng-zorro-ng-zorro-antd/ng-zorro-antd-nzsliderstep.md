@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/tree-view/indent.ts:NzTreeNodeIndents
   - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handles.component.ts:NzResizeHandles
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1b86a0a2fdf1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0927cd713ffa
 ---
 
 # NzSliderStep
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -103,12 +103,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,10 +138,10 @@ quadrantChart
     y-axis Low quality --> High quality
     NzSliderStep +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTreeIndent: [0.82, 0.58]
-    NzTableSorters: [0.58, 0.10]
+    NzTableSorters: [0.59, 0.10]
     NzTreeNodeIndents: [0.38, 0.52]
-    NzResizeHandles: [0.30, 0.53]
-    UploadProgress: [0.12, 0.29]
+    NzResizeHandles: [0.31, 0.53]
+    UploadProgress: [0.12, 0.41]
     NzTreeNodeBuiltinCheckbox: [0.11, 0.39]
     NzTreeDropIndicator: [0.10, 0.67]
     NzSelectArrow: [0.08, 0.37]
@@ -182,16 +176,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
 | 0.27 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.28 | 1 | [MotionWrapper](../tusen-ai-naive-ui/naive-ui-motionwrapper.md) |
-| 0.28 | 1 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) |
-| 0.28 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
-| 0.28 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 | 0.28 | 1 | [PurePanel](../ant-design-ant-design/antd-components-float-button-purepanel-purepanel.md) |
+| 0.28 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
+| 0.28 | 1 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) |
+| 0.28 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 | 0.28 | 1 | [SortButton](../tusen-ai-naive-ui/naive-ui-sortbutton.md) |
 | 0.28 | 1 | [TransferList · naive-ui](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlist-transferlist.md) |
 | 0.28 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.28 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
-| 0.28 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
 | 0.28 | 1 | [MenuItemIndicator](../radix-ui-primitives/radix-ui-react-menu-menuitemindicator.md) |
+| 0.28 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
 | 0.28 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.28 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
 | 0.28 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
@@ -204,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/slider/step.component.ts`
-- Read on 2026-12-02
-- Fingerprint `1b86a0a2fdf1`
+- Read on 2026-12-04
+- Fingerprint `0927cd713ffa`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 67.54
+version: 5.1.0
+score: 79.54
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,16 +15,15 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0.86
-  token-compliance: 0.3333
+  token-compliance: 1
   versioning: null
-findings: 9
+findings: 8
 failing:
   - boolean-input-hygiene
-  - color-tokens
   - component-description
   - composed-content
   - few-runtime-dependencies
@@ -39,14 +38,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/LinearProgressIndicator.kt:LinearProgressIndicator
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/CircularProgressIndicator.kt:CircularProgressIndicator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9a6f5e766078
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4ede1dc48f5b
 ---
 
 # SparkProgressbar
 
-[← all components](../../README.md) · 67.5 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 79.5 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -56,7 +55,7 @@ fingerprint: 9a6f5e766078
 radar-beta
   title SparkProgressbar
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["SparkProgressbar"]{0.333, 0.833, 0.375, 0.860, 0.333, 1.000, 1.000, 0.750, 1.000}
+  curve c["SparkProgressbar"]{1.000, 0.833, 0.375, 0.860, 0.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -65,13 +64,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 2 | 33%, below threshold |
+| Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -85,7 +84,6 @@ radar-beta
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
 | Boolean inputs | API Design | 0% | Booleans that describe one choice between states are a single input listing the states. | Replace mutually exclusive boolean inputs with a single enum: isIndeterminate / isRounded. |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
@@ -100,7 +98,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -125,8 +122,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Progressbar](spark-progressbar.md) | 87.3 |
-| [ProgressbarIndeterminate](spark-progressbarindeterminate.md) | 87.3 |
+| [Progressbar](spark-progressbar.md) | 87.8 |
+| [ProgressbarIndeterminate](spark-progressbarindeterminate.md) | 87.8 |
 
 ## How it compares
 
@@ -136,12 +133,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkProgressbar: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkLinearProgressIndicator: [0.82, 0.84]
-    SparkCircularProgressIndicator: [0.44, 0.82]
-    Progressbar: [0.27, 0.88]
+    SparkLinearProgressIndicator: [0.82, 0.63]
+    SparkCircularProgressIndicator: [0.43, 0.60]
+    Progressbar: [0.26, 0.86]
     LinearProgressIndicator: [0.18, 0.90]
-    CircularProgressIndicator: [0.18, 0.88]
-    ProgressbarIndeterminate: [0.17, 0.88]
+    CircularProgressIndicator: [0.18, 0.86]
+    ProgressbarIndeterminate: [0.16, 0.86]
     Spinner: [0.09, 0.90]
     LinearProgressIndicatorIndeterminate: [0.08, 0.90]
 ```
@@ -176,16 +173,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [SparkSpinner](spark-sparkspinner.md) |
 | 0.27 | 1 | [ButtonImageView](../leboncoin-spark-ios/sparkcomponentbutton-buttonimageview.md) |
 | 0.27 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
-| 0.27 | 1 | [IconDemoScreen](spark-catalog-icondemoscreen.md) |
 | 0.27 | 1 | [PopoverContent](../huntabyte-bits-ui/docs-popovercontent.md) |
-| 0.28 | 2 | [PropsBindableBadge](../huntabyte-bits-ui/docs-propsbindablebadge.md), [PropsRequiredBadge](../huntabyte-bits-ui/docs-propsrequiredbadge.md) |
+| 0.27 | 1 | [IconDemoScreen](spark-catalog-icondemoscreen.md) |
+| 0.27 | 2 | [PropsBindableBadge](../huntabyte-bits-ui/docs-propsbindablebadge.md), [PropsRequiredBadge](../huntabyte-bits-ui/docs-propsrequiredbadge.md) |
+| 0.28 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
+| 0.28 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.28 | 1 | [SparkUIIcon](../leboncoin-spark-ios/spark-sparkuiicon.md) |
 | 0.28 | 1 | [FileUploadPreviewWebViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewwebviewer.md) |
-| 0.28 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.28 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
 | 0.28 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
 | 0.28 | 3 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](../huntabyte-bits-ui/bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](../huntabyte-bits-ui/bits-ui-scrollareascrollbarscroll.md) |
-| 0.28 | 1 | [CheckboxInput](../huntabyte-bits-ui/bits-ui-checkboxinput.md) |
 
 > [!NOTE]
 >
@@ -194,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/progressbar/Progressbar.kt`
-- Read on 2026-12-02
-- Fingerprint `9a6f5e766078`
+- Read on 2026-12-04
+- Fingerprint `4ede1dc48f5b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

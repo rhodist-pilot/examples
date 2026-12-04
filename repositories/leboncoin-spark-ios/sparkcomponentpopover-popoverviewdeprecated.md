@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 60.43
+score: 73.23
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -19,16 +19,15 @@ dimensions:
   resilience: null
   security: 1
   testing: 0.4
-  token-compliance: 0.4
+  token-compliance: 1
   versioning: null
-findings: 9
+findings: 8
 failing:
   - accessibility-tests
   - component-description
   - composed-content
   - edge-case-coverage
   - element-access
-  - spacing-tokens
   - style-overrides
   - usage-examples
   - visual-regression-baseline
@@ -39,14 +38,14 @@ similar:
   - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarContentViewDeprecated.swift:ProgressBarContentViewDeprecated
   - rhodist-pilot/primitives#apps/ssr-testing/app/password-toggle-field/page.tsx:Page
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e64029e794a3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c03256a6b301
 ---
 
 # PopoverViewDeprecated
 
-[← all components](../../README.md) · 60.4 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 73.2 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +55,7 @@ fingerprint: e64029e794a3
 radar-beta
   title PopoverViewDeprecated
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["PopoverViewDeprecated"]{0.400, 0.500, 0.400, 0.400, 1.000, 1.000, 1.000, 0.375, 1.000}
+  curve c["PopoverViewDeprecated"]{1.000, 0.500, 0.400, 0.400, 1.000, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -64,23 +63,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 2 | 40%, below threshold |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
+| Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 5 | 40%, below threshold |
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
 | Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+4 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -91,17 +88,9 @@ radar-beta
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,14 +120,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     PopoverViewDeprecated: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkSegmentedControlItemAccessibilityRenderer +1 tied: [0.82, 0.69]
-    SparkSegmentedControlItemRenderer: [0.78, 0.68]
-    ProgressBarContentViewDeprecated: [0.36, 0.85]
-    Page · repo/ssr-testing: [0.24, 0.15]
-    ComponentDisplayView: [0.15, 0.90]
-    SparkHStack +3 tied: [0.11, 0.68]
-    LabeledCheckboxGroupExample +1 tied: [0.08, 0.33]
-    RatingInputSample: [0.08, 0.24]
+    SparkSegmentedControlItemAccessibilityRenderer +1 tied: [0.82, 0.59]
+    SparkSegmentedControlItemRenderer: [0.78, 0.59]
+    ProgressBarContentViewDeprecated: [0.36, 0.58]
+    Page · repo/ssr-testing: [0.24, 0.10]
+    ComponentDisplayView: [0.15, 0.61]
+    SparkHStack +3 tied: [0.11, 0.61]
+    LabeledCheckboxGroupExample +1 tied: [0.08, 0.36]
+    RatingInputSample: [0.08, 0.29]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -160,8 +149,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [FileUploadPreviewGroupComponentView](sparkdemo-fileuploadpreviewgroupcomponentview.md) |
 | 0.20 | 3 | [CheckboxProvider](../radix-ui-primitives/radix-ui-react-checkbox-checkboxprovider.md), [RadioProvider](../radix-ui-primitives/radix-ui-react-radio-group-radioprovider.md), [SwitchProvider](../radix-ui-primitives/radix-ui-react-switch-switchprovider.md) |
 | 0.20 | 1 | [RatingFull](../leboncoin-spark-android/spark-catalog-ratingfull.md) |
-| 0.20 | 2 | [ButtonSample](../leboncoin-spark-android/spark-buttonsample.md), [RatingsScenario](../leboncoin-spark-android/spark-catalog-ratingsscenario.md) |
 | 0.20 | 2 | [SparkOptionalHStack](sparkcommon-sparkoptionalhstack.md), [SparkOptionalVStack](sparkcommon-sparkoptionalvstack.md) |
+| 0.20 | 2 | [ButtonSample](../leboncoin-spark-android/spark-buttonsample.md), [RatingsScenario](../leboncoin-spark-android/spark-catalog-ratingsscenario.md) |
 | 0.21 | 1 | [AllComponentsShowcase](../leboncoin-spark-android/catalog-allcomponentsshowcase.md) |
 | 0.21 | 1 | [OnlineIndicator](../leboncoin-spark-android/spark-onlineindicator.md) |
 | 0.21 | 1 | [PopperContent](../radix-ui-primitives/radix-ui-react-popper-poppercontent.md) |
@@ -170,11 +159,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.22 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
 | 0.22 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
+| 0.22 | 1 | [SingleExampleShowcase](../leboncoin-spark-android/catalog-singleexampleshowcase.md) |
 | 0.22 | 1 | [InternalTable](../ant-design-ant-design/antd-internaltable.md) |
 | 0.22 | 1 | [ScrollAreaViewport](../radix-ui-primitives/radix-ui-react-scroll-area-scrollareaviewport.md) |
-| 0.22 | 1 | [SingleExampleShowcase](../leboncoin-spark-android/catalog-singleexampleshowcase.md) |
-| 0.22 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.22 | 1 | [TextFieldViewInternal](sparkcomponenttextinput-textfieldviewinternal.md) |
+| 0.22 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.22 | 1 | [RatingDisplayStar](../leboncoin-spark-web/spark-ui-components-ratingdisplaystar.md) |
 | 0.23 | 1 | [AspectRatio](../radix-ui-primitives/radix-ui-react-aspect-ratio-aspectratio.md) |
 | 0.23 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
@@ -186,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Popover/Sources/Core/View/SwiftUI/Deprecated/PopoverViewDeprecated.swift`
-- Read on 2026-12-02
-- Fingerprint `e64029e794a3`
+- Read on 2026-12-04
+- Fingerprint `c03256a6b301`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

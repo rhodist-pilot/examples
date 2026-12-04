@@ -41,9 +41,9 @@ similar:
   - radix-ui/primitives#packages/react/hover-card/src/hover-card.tsx:HoverCardContent
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuRadioGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b1ab42fcc409
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 740941da67d1
 ---
 
 # MenuItem
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -123,7 +123,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -155,11 +154,11 @@ quadrantChart
     y-axis Low quality --> High quality
     MenuItem: [0.93, 0.50] radius: 8, color: #1a7f37
     Fieldset: [0.82, 0.56]
-    OneTimePasswordFieldInput: [0.34, 0.19]
-    ToolbarToggleItem: [0.26, 0.43]
-    HoverCardContent +1 tied: [0.22, 0.10]
-    ListboxOptions: [0.15, 0.50]
+    OneTimePasswordFieldInput: [0.36, 0.19]
+    ToolbarToggleItem: [0.27, 0.43]
+    HoverCardContent +1 tied: [0.23, 0.10]
     CollapsibleContent: [0.15, 0.33]
+    ListboxOptions: [0.14, 0.50]
     AlertDialogAction +32 tied: [0.08, 0.37]
 ```
 
@@ -173,8 +172,8 @@ quadrantChart
 | 0.05 | 1 | [OneTimePasswordFieldInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
 | 0.05 | 1 | [ToolbarToggleItem](../radix-ui-primitives/radix-ui-react-toolbar-toolbartoggleitem.md) |
 | 0.06 | 2 | [HoverCardContent](../radix-ui-primitives/radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](../radix-ui-primitives/radix-ui-react-menu-menuradiogroup.md) |
-| 0.06 | 1 | [ListboxOptions](headlessui-react-listboxoptions.md) |
 | 0.06 | 1 | [CollapsibleContent](../radix-ui-primitives/radix-ui-react-collapsible-collapsiblecontent.md) |
+| 0.06 | 1 | [ListboxOptions](headlessui-react-listboxoptions.md) |
 | 0.06 | 33 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 27 more |
 
 > [!NOTE]
@@ -184,7 +183,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/menu/menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `b1ab42fcc409`
+- Read on 2026-12-04
+- Fingerprint `740941da67d1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

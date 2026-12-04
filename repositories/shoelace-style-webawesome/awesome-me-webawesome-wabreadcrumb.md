@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/breadcrumb/breadcrumb-item.component.ts:NzBreadCrumbItem
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-scrollbar-shared.svelte:ScrollAreaScrollbarShared
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a5d54b122837
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2ad9a2e4b78e
 ---
 
 # WaBreadcrumb
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -113,12 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 133349 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 27436 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 5 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -148,13 +142,13 @@ quadrantChart
     y-axis Low quality --> High quality
     WaBreadcrumb: [0.93, 0.50] radius: 8, color: #1a7f37
     Arrow: [0.82, 0.21]
-    WaTabPanel: [0.81, 0.56]
+    WaTabPanel: [0.80, 0.56]
     VisuallyHidden: [0.74, 0.14]
-    NzBreadCrumbItem: [0.71, 0.46]
+    NzBreadCrumbItem: [0.72, 0.46]
     ScrollAreaScrollbarShared: [0.33, 0.16]
     Switch: [0.24, 0.10]
-    NzAlertMarquee: [0.18, 0.72]
-    Breadcrumb: [0.08, 0.50]
+    NzAlertMarquee: [0.19, 0.72]
+    Breadcrumb: [0.08, 0.55]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -187,11 +181,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 2 | [SliderThumbLabel](../huntabyte-bits-ui/bits-ui-sliderthumblabel.md), [SliderTickLabel](../huntabyte-bits-ui/bits-ui-sliderticklabel.md) |
 | 0.36 | 1 | [SliderThumb](../huntabyte-bits-ui/bits-ui-sliderthumb.md) |
 | 0.36 | 1 | [SortButton](../tusen-ai-naive-ui/naive-ui-sortbutton.md) |
-| 0.36 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
-| 0.36 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
 | 0.36 | 1 | [NzFormLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformlabel.md) |
+| 0.36 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
 | 0.36 | 1 | [AvatarGroup](../tusen-ai-naive-ui/naive-ui-generic-avatargroup-avatargroup.md) |
 | 0.36 | 1 | [Typography.Paragraph](../ant-design-ant-design/antd-typography-paragraph.md) |
+| 0.36 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.36 | 2 | [CommandGroupHeading](../huntabyte-bits-ui/bits-ui-commandgroupheading.md), [CommandViewport](../huntabyte-bits-ui/bits-ui-commandviewport.md) |
 
 > [!NOTE]
@@ -201,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/breadcrumb/breadcrumb.ts`
-- Read on 2026-12-02
-- Fingerprint `a5d54b122837`
+- Read on 2026-12-04
+- Fingerprint `2ad9a2e4b78e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

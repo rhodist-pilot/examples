@@ -47,9 +47,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/layout/sider-trigger.component.ts:NzSiderTrigger
   - NG-ZORRO/ng-zorro-antd#components/table/src/addon/sorters.component.ts:NzTableSorters
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c01e81728fcb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 244326781a29
 ---
 
 # NzTableInnerScroll
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 38%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -119,12 +119,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 143404 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 23210 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 12 elements, nested 4 deep: 0 interactive, 5 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -162,8 +156,8 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTableInnerScroll: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTableInnerDefault: [0.82, 0.68]
-    NzTableContent: [0.71, 0.72]
-    NzBadgeSup: [0.40, 0.77]
+    NzTableContent: [0.70, 0.72]
+    NzBadgeSup: [0.39, 0.77]
     NzSiderTrigger: [0.20, 0.90]
     NzTableSorters: [0.13, 0.33]
     NzCronExpression: [0.11, 0.66]
@@ -193,14 +187,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 2 | [NzSliderMarks](ng-zorro-antd-nzslidermarks.md), [NzSliderStep](ng-zorro-antd-nzsliderstep.md) |
 | 0.42 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.42 | 1 | [NzTreeIndent](ng-zorro-antd-nztreeindent.md) |
-| 0.42 | 1 | [Listy](../ant-design-ant-design/antd-listy.md) |
+| 0.42 | 1 | [NzTreeNodeIndents](ng-zorro-antd-nztreenodeindents.md) |
 | 0.42 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
-| 0.43 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
-| 0.43 | 1 | [NzTreeNodeIndents](ng-zorro-antd-nztreenodeindents.md) |
+| 0.43 | 1 | [Listy](../ant-design-ant-design/antd-listy.md) |
 | 0.43 | 1 | [NzSelectArrow](ng-zorro-antd-nzselectarrow.md) |
-| 0.43 | 1 | [Masonry](../ant-design-ant-design/antd-masonry.md) |
+| 0.43 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
 | 0.43 | 1 | [PopoverPanel](../tailwindlabs-headlessui/headlessui-react-popoverpanel.md) |
 | 0.43 | 1 | [ListboxOptions](../tailwindlabs-headlessui/headlessui-react-listboxoptions.md) |
+| 0.43 | 1 | [Masonry](../ant-design-ant-design/antd-masonry.md) |
 | 0.43 | 1 | [TimelineItem](../tusen-ai-naive-ui/naive-ui-timelineitem.md) |
 | 0.43 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.43 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
@@ -213,8 +207,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [FormItem](../tusen-ai-naive-ui/naive-ui-formitem.md) |
 | 0.43 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.43 | 1 | [NzSliderHandle](ng-zorro-antd-nzsliderhandle.md) |
-| 0.43 | 1 | [Rate](../ant-design-ant-design/antd-rate.md) |
 | 0.43 | 1 | [PureList](../ant-design-ant-design/antd-components-notification-purelist-purelist.md) |
+| 0.43 | 1 | [Rate](../ant-design-ant-design/antd-rate.md) |
 | 0.43 | 1 | [StatusProvider](../ant-design-ant-design/antd-statusprovider.md) |
 | 0.43 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.43 | 1 | [NoFormStyle](../ant-design-ant-design/antd-noformstyle.md) |
@@ -226,7 +220,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/table/src/table/table-inner-scroll.component.ts`
-- Read on 2026-12-02
-- Fingerprint `c01e81728fcb`
+- Read on 2026-12-04
+- Fingerprint `244326781a29`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

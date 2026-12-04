@@ -37,9 +37,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/internal/TableHeaderSelectionCheckbox.tsx:TableHeaderSelectionCheckbox
   - leboncoin/spark-web#e2e/components/carousel/index.tsx:CarouselImplementation
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a282d64f0c85
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7876c08c97b4
 ---
 
 # SparkButtonImage
@@ -62,23 +62,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -91,13 +89,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -124,13 +115,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SparkButtonImage: [0.93, 0.50] radius: 8, color: #1a7f37
     ForcePortalRoot: [0.82, 0.33]
-    SparkIcon: [0.76, 0.46]
+    SparkIcon: [0.74, 0.49]
     PageLoader +1 tied: [0.28, 0.10]
-    CarouselImplementation +3 tied: [0.27, 0.26]
-    TextareaGroup.LeadingIcon +2 tied: [0.24, 0.39]
-    Page · repo/ssr-testing +1 tied: [0.16, 0.16]
-    DumiDemo: [0.13, 0.16]
-    GradientColorBar: [0.08, 0.30]
+    CarouselImplementation +3 tied: [0.27, 0.25]
+    TextareaGroup.LeadingIcon +2 tied: [0.23, 0.40]
+    Page · repo/ssr-testing +1 tied: [0.14, 0.16]
+    DumiDemo: [0.11, 0.16]
+    GradientColorBar: [0.08, 0.29]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -149,9 +140,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.12 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
 | 0.12 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
 | 0.12 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
-| 0.13 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
-| 0.13 | 1 | [MotionContent](../ant-design-ant-design/antd-motioncontent.md) |
+| 0.12 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
 | 0.13 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-progress-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-switch-page-page.md) |
+| 0.13 | 1 | [MotionContent](../ant-design-ant-design/antd-motioncontent.md) |
 | 0.13 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) |
 | 0.13 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
 | 0.13 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
@@ -170,7 +161,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Button/Sources/Core/View/SwiftUI/SparkButtonImage.swift`
-- Read on 2026-12-02
-- Fingerprint `a282d64f0c85`
+- Read on 2026-12-04
+- Fingerprint `7876c08c97b4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

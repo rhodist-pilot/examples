@@ -40,14 +40,14 @@ failing:
   - visual-regression-baseline
 similar:
   - sveltejs/kit#tests/src/tests/date-range-picker/date-range-picker-test.svelte:DateRangePickerTest
-  - sveltejs/kit#tests/src/tests/calendar/calendar-test.svelte:CalendarTest
   - sveltejs/kit#tests/src/tests/date-field/date-field-test.svelte:DateFieldTest
   - sveltejs/kit#tests/src/tests/time-field/time-field-test.svelte:TimeFieldTest
+  - sveltejs/kit#tests/src/tests/calendar/calendar-test.svelte:CalendarTest
   - sveltejs/kit#tests/src/tests/range-calendar/range-calendar-test.svelte:RangeCalendarTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 779913b565a9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 57241819d9f4
 ---
 
 # DatePickerTest
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -105,12 +105,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -159,8 +153,8 @@ quadrantChart
     y-axis Low quality --> High quality
     DatePickerTest: [0.93, 0.50] radius: 8, color: #1a7f37
     DateRangePickerTest: [0.82, 0.33]
-    CalendarTest: [0.50, 0.45]
     DateFieldTest +1 tied: [0.49, 0.26]
+    CalendarTest: [0.49, 0.45]
     RangeCalendarTest: [0.39, 0.26]
     PinInputTest: [0.25, 0.51]
     RatingGroupTest: [0.22, 0.63]
@@ -177,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.04 | 1 | [DateRangePickerTest](tests-daterangepickertest.md) |
-| 0.11 | 1 | [CalendarTest](tests-calendartest.md) |
 | 0.11 | 2 | [DateFieldTest](tests-datefieldtest.md), [TimeFieldTest](tests-timefieldtest.md) |
+| 0.11 | 1 | [CalendarTest](tests-calendartest.md) |
 | 0.13 | 1 | [RangeCalendarTest](tests-rangecalendartest.md) |
 | 0.16 | 1 | [PinInputTest](tests-pininputtest.md) |
 | 0.16 | 1 | [RatingGroupTest](tests-ratinggrouptest.md) |
@@ -219,7 +213,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/date-picker/date-picker-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `779913b565a9`
+- Read on 2026-12-04
+- Fingerprint `57241819d9f4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

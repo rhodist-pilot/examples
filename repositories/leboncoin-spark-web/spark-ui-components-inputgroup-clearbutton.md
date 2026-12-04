@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 81.62
+score: 82.27
 dimensions:
   accessibility: 1
   api-design: 0.9167
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - composed-content
@@ -30,7 +30,6 @@ failing:
   - import-hygiene
   - input-defaults
   - input-documentation
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -41,14 +40,14 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-close.component.ts:NzModalClose
   - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0776194ce13a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 64c7e449c341
 ---
 
 # InputGroup.ClearButton
 
-[← all components](../../README.md) · 81.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 82.3 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 0776194ce13a
 radar-beta
   title InputGroup.ClearButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["InputGroup.ClearButton"]{1.000, 1.000, 0.917, 0.563, 0.800, 0.167, 0.917, 0.792, 0.500, 0.750, 1.000, 1.000}
+  curve c["InputGroup.ClearButton"]{1.000, 1.000, 0.917, 0.563, 0.800, 0.167, 0.917, 0.882, 0.500, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -92,17 +91,18 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: aria-label, inline, ref. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -119,7 +119,7 @@ button
 | Component | From | Score |
 | :--- | :--- | ---: |
 | [DeleteOutline](spark-ui-icons-deleteoutline.md) | `@spark-ui/icons/DeleteOutline` | 61.9 |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 77.6 |
 
 ## What is built on it
 
@@ -128,7 +128,7 @@ Fixing this component improves these too. They do not affect this component's ow
 | Component | Score |
 | :--- | ---: |
 | [A11yInput](spark-a11yinput.md) | 55.6 |
-| [TextareaGroup.ClearButton](spark-ui-components-textareagroup-clearbutton.md) | 73.9 |
+| [TextareaGroup.ClearButton](spark-ui-components-textareagroup-clearbutton.md) | 74.7 |
 
 ## How it compares
 
@@ -139,12 +139,12 @@ quadrantChart
     y-axis Low quality --> High quality
     InputGroup.ClearButton: [0.93, 0.50] radius: 8, color: #1a7f37
     Combobox.ClearButton: [0.82, 0.45]
-    Button · antd: [0.21, 0.51]
+    Button · antd: [0.21, 0.50]
     Button · playground-react: [0.18, 0.10]
-    NzModalClose: [0.17, 0.50]
-    CopyCodeButton: [0.15, 0.23]
-    AddButton: [0.10, 0.22]
-    Button · playground-vue: [0.10, 0.26]
+    NzModalClose: [0.18, 0.49]
+    CopyCodeButton: [0.15, 0.22]
+    AddButton: [0.11, 0.22]
+    Button · playground-vue: [0.10, 0.25]
     IconButton: [0.08, 0.34]
 ```
 
@@ -159,12 +159,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.04 | 1 | [Combobox.ClearButton](spark-ui-components-combobox-clearbutton.md) |
 | 0.22 | 1 | [Button · antd](../ant-design-ant-design/antd-button.md) |
 | 0.23 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
-| 0.24 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
+| 0.23 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
 | 0.24 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
 | 0.26 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
 | 0.26 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
 | 0.26 | 1 | [IconButton](spark-ui-components-iconbutton.md) |
-| 0.27 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
+| 0.26 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
 | 0.27 | 1 | [ProgressTrackerAccessibilityUIControl](../leboncoin-spark-ios/spark-progresstrackeraccessibilityuicontrol.md) |
 | 0.27 | 1 | [Popover.CloseButton](spark-ui-components-popover-closebutton.md) |
 | 0.27 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
@@ -186,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/input/InputClearButton.tsx`
-- Read on 2026-12-02
-- Fingerprint `0776194ce13a`
+- Read on 2026-12-04
+- Fingerprint `64c7e449c341`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

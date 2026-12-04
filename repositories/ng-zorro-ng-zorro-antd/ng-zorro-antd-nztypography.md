@@ -46,9 +46,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/steps/steps.component.ts:NzSteps
   - NG-ZORRO/ng-zorro-antd#components/menu/submenu.component.ts:NzSubMenu
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c792a0609351
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4f6290e418ba
 ---
 
 # NzTypography
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 91% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 36%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -115,12 +115,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 260020 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 39562 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 2 deep: 1 interactive, 5 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -153,12 +147,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTypography: [0.93, 0.50] radius: 8, color: #1a7f37
     NzAvatar: [0.82, 0.51]
-    NzSpin: [0.35, 0.48]
-    NzSider: [0.33, 0.29]
-    NzSteps: [0.30, 0.63]
-    NzSubMenu: [0.27, 0.55]
-    NzBadge: [0.16, 0.46]
-    NzFloatButtonGroup: [0.09, 0.55]
+    NzSpin: [0.36, 0.47]
+    NzSider: [0.34, 0.23]
+    NzSteps: [0.32, 0.67]
+    NzSubMenu: [0.28, 0.56]
+    NzBadge: [0.17, 0.45]
+    NzFloatButtonGroup: [0.11, 0.56]
     NzUpload: [0.08, 0.10]
 ```
 
@@ -183,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [NzTdAddOn](ng-zorro-antd-nztdaddon.md) |
 | 0.46 | 1 | [NzAnchor](ng-zorro-antd-nzanchor.md) |
 | 0.46 | 1 | [NzPagination](ng-zorro-antd-nzpagination.md) |
-| 0.47 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
+| 0.46 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
 | 0.47 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
 | 0.47 | 1 | [NzCheckbox](ng-zorro-antd-nzcheckbox.md) |
 | 0.48 | 1 | [NzTag](ng-zorro-antd-nztag.md) |
@@ -195,26 +189,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.49 | 1 | [NzSubmenuNoneInlineChild](ng-zorro-antd-nzsubmenunoneinlinechild.md) |
 | 0.49 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.49 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
-| 0.49 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
 | 0.49 | 1 | [WaPopup](../shoelace-style-webawesome/awesome-me-webawesome-wapopup.md) |
-| 0.49 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
+| 0.49 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
 | 0.49 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
+| 0.49 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
 | 0.50 | 1 | [WaNumberTicker](../shoelace-style-webawesome/awesome-me-webawesome-wanumberticker.md) |
 | 0.50 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
 | 0.50 | 1 | [NzCalendarHeader](ng-zorro-antd-nzcalendarheader.md) |
 | 0.50 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
 | 0.50 | 1 | [NzTransfer](ng-zorro-antd-nztransfer.md) |
-| 0.50 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
 | 0.50 | 1 | [Select](../ant-design-ant-design/antd-select.md) |
+| 0.50 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
 | 0.50 | 1 | [NzGraph](ng-zorro-antd-nzgraph.md) |
 | 0.50 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
-| 0.51 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.51 | 1 | [WaQrCode](../shoelace-style-webawesome/awesome-me-webawesome-waqrcode.md) |
+| 0.51 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 
 ## Where these numbers came from
 
 - Source: `components/typography/typography.component.ts`
-- Read on 2026-12-02
-- Fingerprint `c792a0609351`
+- Read on 2026-12-04
+- Fingerprint `4f6290e418ba`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/dialog/dialog.tsx:DialogPanel
   - radix-ui/primitives#packages/react/tooltip/src/tooltip.tsx:TooltipContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6c3526a5f185
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 545d62726009
 ---
 
 # TooltipArrow
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -110,12 +110,6 @@ radar-beta
 | :--- | :--- | :--- | :--- |
 | `packages/react/tooltip/src/tooltip.tsx:588` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -141,10 +135,10 @@ quadrantChart
     y-axis Low quality --> High quality
     TooltipArrow: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogBackdrop: [0.82, 0.90]
-    PopoverAnchor +1 tied: [0.69, 0.60]
-    DialogPanel: [0.57, 0.90]
-    TooltipContent: [0.45, 0.34]
-    DialogOverlay: [0.37, 0.59]
+    PopoverAnchor +1 tied: [0.66, 0.60]
+    DialogPanel: [0.58, 0.90]
+    TooltipContent: [0.43, 0.34]
+    DialogOverlay: [0.36, 0.59]
     AlertDialogAction +33 tied: [0.08, 0.60]
 ```
 
@@ -168,7 +162,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `packages/react/tooltip/src/tooltip.tsx`
-- Read on 2026-12-02
-- Fingerprint `6c3526a5f185`
+- Read on 2026-12-04
+- Fingerprint `545d62726009`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

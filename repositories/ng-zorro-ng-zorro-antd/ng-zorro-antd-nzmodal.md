@@ -42,12 +42,12 @@ similar:
   - ant-design/ant-design#components/select/index.tsx:Select
   - NG-ZORRO/ng-zorro-antd#components/steps/steps.component.ts:NzSteps
   - NG-ZORRO/ng-zorro-antd#components/tree-view/tree.ts:NzTreeView
-  - NG-ZORRO/ng-zorro-antd#components/float-button/float-button-top.component.ts:NzFloatButtonTop
   - ant-design/ant-design#components/tree-select/index.tsx:TreeSelect
+  - NG-ZORRO/ng-zorro-antd#components/float-button/float-button-top.component.ts:NzFloatButtonTop
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 09a35349638a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e9e7fd350ce8
 ---
 
 # NzModal
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 32%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -116,12 +116,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 31461 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 21% | The component delivers 371.4 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 No elements. Rhodist read the component, and it renders nothing itself, like a provider or a component that only adds behavior.
@@ -138,14 +132,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzModal: [0.93, 0.50] radius: 8, color: #1a7f37
-    Select: [0.82, 0.55]
-    NzSteps: [0.46, 0.58]
-    NzTreeView: [0.27, 0.53]
-    NzFloatButtonTop: [0.25, 0.37]
-    TreeSelect: [0.24, 0.51]
-    NzSlider: [0.14, 0.27]
-    Collapse: [0.10, 0.58]
-    Chip: [0.08, 0.90]
+    Select: [0.82, 0.59]
+    NzSteps: [0.48, 0.65]
+    NzTreeView: [0.30, 0.55]
+    TreeSelect: [0.28, 0.52]
+    NzFloatButtonTop: [0.28, 0.28]
+    NzSlider: [0.18, 0.10]
+    Collapse: [0.16, 0.63]
+    FileUploadButton: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,26 +153,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [Select](../ant-design-ant-design/antd-select.md) |
 | 0.47 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.48 | 1 | [NzTreeView](ng-zorro-antd-components-tree-view-tree-nztreeview.md) |
-| 0.48 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.48 | 1 | [TreeSelect](../ant-design-ant-design/antd-treeselect.md) |
+| 0.48 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.49 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
 | 0.49 | 1 | [Collapse](../ant-design-ant-design/antd-collapse.md) |
-| 0.49 | 1 | [Chip](../leboncoin-spark-android/spark-chip.md) |
-| 0.50 | 1 | [NzPagination](ng-zorro-antd-nzpagination.md) |
 | 0.50 | 1 | [FileUploadButton](../leboncoin-spark-android/spark-fileuploadbutton.md) |
+| 0.50 | 1 | [NzPagination](ng-zorro-antd-nzpagination.md) |
 | 0.50 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.50 | 1 | [Form](../ant-design-ant-design/antd-form.md) |
-| 0.50 | 1 | [ChipSelectable](../leboncoin-spark-android/spark-chipselectable.md) |
 | 0.50 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
 | 0.50 | 1 | [WaPagination](../shoelace-style-webawesome/awesome-me-webawesome-wapagination.md) |
-| 0.50 | 1 | [NzWatermark](ng-zorro-antd-nzwatermark.md) |
+| 0.51 | 1 | [NzWatermark](ng-zorro-antd-nzwatermark.md) |
 | 0.51 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
-| 0.51 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
 | 0.51 | 1 | [ProgressTracker](../leboncoin-spark-android/spark-progresstracker.md) |
-| 0.51 | 1 | [NzImageView](ng-zorro-antd-nzimageview.md) |
+| 0.51 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
 | 0.51 | 1 | [Segmented](../ant-design-ant-design/antd-segmented.md) |
-| 0.51 | 1 | [ComponentItem](../leboncoin-spark-android/spark-catalog-componentitem.md) |
+| 0.51 | 1 | [NzImageView](ng-zorro-antd-nzimageview.md) |
 | 0.51 | 1 | [TransitionChild](../tailwindlabs-headlessui/headlessui-vue-transitionchild.md) |
+| 0.51 | 1 | [ComponentItem](../leboncoin-spark-android/spark-catalog-componentitem.md) |
 | 0.52 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
 | 0.52 | 1 | [ConfiguredRebrandedButton](../leboncoin-spark-android/spark-catalog-configuredrebrandedbutton.md) |
 | 0.52 | 1 | [WaFormatNumber](../shoelace-style-webawesome/awesome-me-webawesome-waformatnumber.md) |
@@ -187,20 +179,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.52 | 1 | [WebAwesomeElement](../shoelace-style-webawesome/awesome-me-webawesome-webawesomeelement.md) |
 | 0.52 | 1 | [NzUpload](ng-zorro-antd-nzupload.md) |
 | 0.52 | 1 | [Skeleton](../ant-design-ant-design/antd-skeleton.md) |
+| 0.52 | 1 | [Cascader](../ant-design-ant-design/antd-cascader.md) |
 | 0.52 | 1 | [NumberAnimation](../tusen-ai-naive-ui/naive-ui-numberanimation.md) |
+| 0.52 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.52 | 1 | [WaCounter](../shoelace-style-webawesome/awesome-me-webawesome-wacounter.md) |
 | 0.52 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
-| 0.52 | 1 | [Cascader](../ant-design-ant-design/antd-cascader.md) |
-| 0.52 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
-| 0.52 | 1 | [Anchor](../ant-design-ant-design/antd-anchor.md) |
-| 0.52 | 1 | [Base](../ant-design-ant-design/antd-base.md) |
+| 0.53 | 1 | [Anchor](../ant-design-ant-design/antd-anchor.md) |
 | 0.53 | 1 | [StepperForm](../leboncoin-spark-android/spark-stepperform.md) |
-| 0.53 | 1 | [ProgressTrackerColumn](../leboncoin-spark-android/spark-progresstrackercolumn.md) |
+| 0.53 | 1 | [Base](../ant-design-ant-design/antd-base.md) |
+| 0.53 | 2 | [ProgressTrackerColumn](../leboncoin-spark-android/spark-progresstrackercolumn.md), [ProgressTrackerRow](../leboncoin-spark-android/spark-progresstrackerrow.md) |
+| 0.53 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
+
+> [!NOTE]
+>
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `components/modal/modal.component.ts`
-- Read on 2026-12-02
-- Fingerprint `09a35349638a`
+- Read on 2026-12-04
+- Fingerprint `e9e7fd350ce8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

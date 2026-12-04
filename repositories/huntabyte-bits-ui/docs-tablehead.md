@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/card/card-tab.component.ts:NzCardTab
   - huntabyte/bits-ui#docs/src/lib/components/ui/popover/popover-content.svelte:PopoverContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f785d2f4bd25
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ec0e3d7c9e07
 ---
 
 # TableHead
@@ -140,7 +140,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TableHead +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Th · naive-ui: [0.82, 0.76]
+    Th · naive-ui: [0.82, 0.81]
     ScrollArea: [0.30, 0.53]
     NzCardTab: [0.17, 0.90]
     PopoverContent: [0.16, 0.48]
@@ -179,8 +179,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [CalendarHeadCell](bits-ui-calendarheadcell.md) |
 | 0.22 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
 | 0.23 | 1 | [Img](docs-img.md) |
-| 0.23 | 1 | [Callout](docs-callout.md) |
 | 0.23 | 1 | [AlertDescription](docs-alertdescription.md) |
+| 0.23 | 1 | [Callout](docs-callout.md) |
 | 0.23 | 1 | [NzOptionGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptiongroup.md) |
 | 0.23 | 6 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md), [NzContent](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcontent.md), [NzFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfooter.md), [NzFormSplit](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformsplit.md) |
 
@@ -191,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/ui/table/table-head.svelte`
-- Read on 2026-12-02
-- Fingerprint `f785d2f4bd25`
+- Read on 2026-12-04
+- Fingerprint `ec0e3d7c9e07`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

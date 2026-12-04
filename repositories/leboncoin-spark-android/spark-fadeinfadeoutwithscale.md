@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 80.49
+version: 5.1.0
+score: 78.41
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.3571
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 0.5
   security: 1
   testing: 0.86
@@ -39,14 +39,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/carousel/CarouselSlides.tsx:Carousel.Slides
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/drawer/DismissibleNavigationDrawer.kt:DismissibleNavigationDrawer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "321573181557"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b426e1c9af38
 ---
 
 # FadeInFadeOutWithScale
 
-[← all components](../../README.md) · 80.5 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 78.4 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -56,7 +56,7 @@ fingerprint: "321573181557"
 radar-beta
   title FadeInFadeOutWithScale
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["FadeInFadeOutWithScale"]{1.000, 0.833, 0.357, 0.860, 0.333, 1.000, 1.000, 0.500, 1.000, 1.000}
+  curve c["FadeInFadeOutWithScale"]{1.000, 0.833, 0.357, 0.860, 0.000, 1.000, 1.000, 0.500, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 2 of 6 | 36%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -100,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -120,7 +119,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SnackbarHost](spark-snackbarhost.md) | 82.9 |
+| [SnackbarHost](spark-snackbarhost.md) | 83.5 |
 
 ## How it compares
 
@@ -131,13 +130,13 @@ quadrantChart
     y-axis Low quality --> High quality
     FadeInFadeOutWithScale: [0.93, 0.50] radius: 8, color: #1a7f37
     BackdropStack: [0.82, 0.10]
-    SlotArea: [0.33, 0.15]
-    LabelledDivider: [0.26, 0.50]
-    Carousel.Slides: [0.23, 0.48]
-    DismissibleNavigationDrawer: [0.14, 0.50]
-    LargeTopAppBar +1 tied: [0.13, 0.51]
-    SnackbarHost: [0.08, 0.54]
-    TabGroup: [0.08, 0.44]
+    SlotArea: [0.33, 0.21]
+    LabelledDivider: [0.27, 0.50]
+    Carousel.Slides: [0.24, 0.53]
+    DismissibleNavigationDrawer: [0.13, 0.55]
+    LargeTopAppBar +1 tied: [0.11, 0.56]
+    TabGroup: [0.08, 0.49]
+    SnackbarHost: [0.08, 0.59]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -154,33 +153,33 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.23 | 1 | [DismissibleNavigationDrawer](spark-dismissiblenavigationdrawer.md) |
 | 0.23 | 2 | [LargeTopAppBar](spark-largetopappbar.md), [MediumTopAppBar](spark-mediumtopappbar.md) |
-| 0.23 | 1 | [SnackbarHost](spark-snackbarhost.md) |
 | 0.23 | 1 | [TabGroup](spark-tabgroup.md) |
+| 0.23 | 1 | [SnackbarHost](spark-snackbarhost.md) |
 | 0.23 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
-| 0.23 | 1 | [SparkBadgedBox](spark-sparkbadgedbox.md) |
 | 0.23 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
+| 0.23 | 1 | [SparkBadgedBox](spark-sparkbadgedbox.md) |
 | 0.23 | 1 | [ModalNavigationDrawer](spark-modalnavigationdrawer.md) |
 | 0.23 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
 | 0.23 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
+| 0.23 | 1 | [WaMarkdown](../shoelace-style-webawesome/awesome-me-webawesome-wamarkdown.md) |
 | 0.23 | 1 | [CatalogTabBar](spark-catalog-catalogtabbar.md) |
-| 0.24 | 1 | [WaMarkdown](../shoelace-style-webawesome/awesome-me-webawesome-wamarkdown.md) |
-| 0.24 | 1 | [SparkSegmentedGauge](spark-sparksegmentedgauge.md) |
 | 0.24 | 1 | [BackLayerTransition](spark-catalog-backlayertransition.md) |
-| 0.24 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
+| 0.24 | 1 | [SparkSegmentedGauge](spark-sparksegmentedgauge.md) |
 | 0.24 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
+| 0.24 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
 | 0.24 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
 | 0.24 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.24 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.24 | 1 | [NavigationBarItemLayout](spark-catalog-navigationbaritemlayout.md) |
 | 0.24 | 2 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md), [Carousel.Viewport](../leboncoin-spark-web/spark-ui-components-carousel-viewport.md) |
-| 0.25 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
+| 0.24 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
 | 0.25 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
 | 0.25 | 2 | [Indicator · spark](spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.25 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.25 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
 | 0.25 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.25 | 1 | [Track](spark-track.md) |
-| 0.25 | 1 | [SparkTabGroup](spark-sparktabgroup.md) |
+| 0.25 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
 
 > [!NOTE]
 >
@@ -189,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/snackbars/SnackbarHostAnimationUtils.kt`
-- Read on 2026-12-02
-- Fingerprint `321573181557`
+- Read on 2026-12-04
+- Fingerprint `b426e1c9af38`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -39,9 +39,9 @@ similar:
   - leboncoin/spark-ios#Modules/Components/Card/Sources/Core/View/SwiftUI/SparkCard.swift:SparkCard
   - leboncoin/spark-web#packages/components/src/carousel/CarouselPageIndicator.tsx:Carousel.PageIndicator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e44a4a784d89
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: aeda1dec2607
 ---
 
 # SparkChip
@@ -64,14 +64,14 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 3 of 4 · 1 could not be checked | 69%, below threshold |
+| Accessibility | 0.15 | 80% | 3 of 4 | 69%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 6 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 2 of 5 | 42%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 56% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -93,13 +93,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
 | Input defaults | API Design | 67% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,10 +121,10 @@ quadrantChart
     y-axis Low quality --> High quality
     SparkChip: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkTextLink: [0.82, 0.69]
-    Avatar: [0.39, 0.42]
+    Avatar: [0.39, 0.39]
     TextLinkView: [0.24, 0.37]
     SparkCard: [0.20, 0.52]
-    Carousel.PageIndicator: [0.15, 0.61]
+    Carousel.PageIndicator: [0.15, 0.63]
     ChipView: [0.11, 0.35]
     ButtonView: [0.08, 0.10]
     SparkCompanyAvatar: [0.08, 0.13]
@@ -152,7 +145,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
 | 0.38 | 1 | [ChipView](sparkcomponentchip-chipview.md) |
 | 0.38 | 1 | [ButtonView](sparkcomponentbutton-buttonview.md) |
-| 0.39 | 1 | [SparkCompanyAvatar](sparkcomponentavatar-sparkcompanyavatar.md) |
+| 0.38 | 1 | [SparkCompanyAvatar](sparkcomponentavatar-sparkcompanyavatar.md) |
 | 0.40 | 1 | [IconButtonView](sparkcomponentbutton-iconbuttonview.md) |
 | 0.40 | 1 | [SparkUserAvatar](sparkcomponentavatar-sparkuseravatar.md) |
 | 0.40 | 1 | [Input.Password](../ant-design-ant-design/antd-input-password.md) |
@@ -166,8 +159,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [ClearButton](sparkcomponentformfield-clearbutton.md) |
 | 0.44 | 1 | [DemoContainer](../huntabyte-bits-ui/docs-democontainer.md) |
 | 0.44 | 1 | [DividerView](sparkcomponentdivider-dividerview.md) |
-| 0.44 | 1 | [ComponentPreview](../huntabyte-bits-ui/docs-componentpreview.md) |
 | 0.44 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
+| 0.44 | 1 | [ComponentPreview](../huntabyte-bits-ui/docs-componentpreview.md) |
 | 0.45 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
 | 0.45 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
 | 0.45 | 2 | [Table.BulkBarClearButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectallbutton.md) |
@@ -189,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Chip/Sources/Core/View/SwiftUI/SparkChip.swift`
-- Read on 2026-12-02
-- Fingerprint `e44a4a784d89`
+- Read on 2026-12-04
+- Fingerprint `aeda1dec2607`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

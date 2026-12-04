@@ -39,9 +39,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/table/TableBulkBar.tsx:Table.BulkBarClearButton
   - leboncoin/spark-web#packages/components/src/table/TableBulkBar.tsx:Table.BulkBarSelectAllButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1541a4aaf909
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 461b2e8749c7
 ---
 
 # Input
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 5 of 5 | 94% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 10%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -99,7 +99,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -139,12 +138,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Input: [0.93, 0.50] radius: 8, color: #1a7f37
     FloatButton: [0.82, 0.10]
-    IconButton: [0.27, 0.75]
+    IconButton: [0.27, 0.77]
     Tabs: [0.20, 0.17]
-    Table.BulkBarClearButton +1 tied: [0.12, 0.33]
+    Table.BulkBarClearButton +1 tied: [0.13, 0.35]
     List.Item: [0.10, 0.21]
-    FilledIconButton +1 tied: [0.10, 0.75]
-    OutlinedIconButton: [0.09, 0.78]
+    FilledIconButton +1 tied: [0.10, 0.77]
+    OutlinedIconButton: [0.08, 0.80]
     Input.TextArea: [0.08, 0.34]
 ```
 
@@ -157,7 +156,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.27 | 1 | [FloatButton](antd-floatbutton.md) |
-| 0.34 | 1 | [IconButton](../leboncoin-spark-android/spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
+| 0.33 | 1 | [IconButton](../leboncoin-spark-android/spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
 | 0.34 | 1 | [Tabs](antd-tabs.md) |
 | 0.35 | 2 | [Table.BulkBarClearButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectallbutton.md) |
 | 0.36 | 1 | [List.Item](antd-list-item.md) |
@@ -170,27 +169,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.37 | 1 | [SparkButtonContrast](../leboncoin-spark-android/spark-sparkbuttoncontrast.md) |
 | 0.37 | 1 | [DropdownMenuItem](../leboncoin-spark-android/spark-dropdownmenuitem.md) |
+| 0.38 | 1 | [ChipDashed](../leboncoin-spark-android/spark-chipdashed.md) |
 | 0.38 | 1 | [MenuItem](../radix-ui-primitives/radix-ui-react-menu-menuitem.md) |
 | 0.38 | 2 | [NormalCancelBtn](antd-normalcancelbtn.md), [NormalOkBtn](antd-normalokbtn.md) |
-| 0.38 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
 | 0.38 | 1 | [Input.Password](antd-input-password.md) |
-| 0.38 | 1 | [Button.Group](antd-button-group.md) |
+| 0.38 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
 | 0.38 | 1 | [Steps](antd-components-steps-index-steps.md) |
+| 0.38 | 1 | [Button.Group](antd-button-group.md) |
+| 0.38 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
 | 0.39 | 1 | [Surface](../leboncoin-spark-android/spark-core-surface.md) |
 | 0.39 | 2 | [SparkButtonPrimary](../leboncoin-spark-android/spark-sparkbuttonprimary.md), [SparkButtonSecondary](../leboncoin-spark-android/spark-sparkbuttonsecondary.md) |
 | 0.39 | 1 | [Space](antd-space.md) |
-| 0.39 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
-| 0.39 | 1 | [Collapse](antd-collapse.md) |
 | 0.39 | 1 | [Mentions](antd-mentions.md) |
-| 0.39 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
 | 0.39 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
-| 0.39 | 1 | [Tab](../leboncoin-spark-android/spark-tab.md) |
+| 0.39 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
 | 0.39 | 1 | [Indicator](antd-indicator.md) |
+| 0.39 | 1 | [Collapse](antd-collapse.md) |
+| 0.39 | 1 | [Tab](../leboncoin-spark-android/spark-tab.md) |
 | 0.39 | 1 | [SparkButtonAi](../leboncoin-spark-android/spark-sparkbuttonai.md) |
 | 0.39 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
 | 0.39 | 1 | [FormItemInput](antd-formiteminput.md) |
 | 0.39 | 1 | [ScrollNumber](antd-scrollnumber.md) |
-| 0.39 | 1 | [Slider](antd-slider.md) |
 
 > [!NOTE]
 >
@@ -199,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/input/Input.tsx`
-- Read on 2026-12-02
-- Fingerprint `1541a4aaf909`
+- Read on 2026-12-04
+- Fingerprint `461b2e8749c7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

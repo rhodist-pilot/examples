@@ -43,9 +43,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/menu/menu.tsx:Menu
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/tooltip/tooltip.tsx:Tooltip
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d252a94cb55c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0e687412982a
 ---
 
 # Avatar
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 71% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -101,12 +101,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,11 +129,11 @@ quadrantChart
     Avatar: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioGroupItem: [0.82, 0.54]
     Accordion: [0.74, 0.43]
-    MenuItemIndicator: [0.66, 0.10]
-    Menu: [0.57, 0.59]
-    Tooltip: [0.53, 0.41]
+    MenuItemIndicator: [0.65, 0.10]
+    Menu: [0.58, 0.59]
+    Tooltip: [0.54, 0.41]
     Collapsible: [0.38, 0.51]
-    AlertDialog: [0.33, 0.48]
+    AlertDialog: [0.32, 0.48]
     NzTreeView: [0.08, 0.59]
 ```
 
@@ -165,8 +159,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [Typography](../ant-design-ant-design/antd-typography.md) |
 | 0.20 | 1 | [SliderThumb](radix-ui-react-slider-sliderthumb.md) |
 | 0.20 | 1 | [TooltipArrow](radix-ui-react-tooltip-tooltiparrow.md) |
-| 0.20 | 1 | [TooltipContent](radix-ui-react-tooltip-tooltipcontent.md) |
 | 0.20 | 1 | [Portal](../tailwindlabs-headlessui/headlessui-react-portal.md) |
+| 0.20 | 1 | [TooltipContent](radix-ui-react-tooltip-tooltipcontent.md) |
 | 0.21 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
 | 0.21 | 1 | [DialogBackdrop](../tailwindlabs-headlessui/headlessui-react-dialogbackdrop.md) |
 | 0.21 | 1 | [Toolbar](radix-ui-react-toolbar-toolbar.md) |
@@ -187,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/avatar/src/avatar.tsx`
-- Read on 2026-12-02
-- Fingerprint `d252a94cb55c`
+- Read on 2026-12-04
+- Fingerprint `0e687412982a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

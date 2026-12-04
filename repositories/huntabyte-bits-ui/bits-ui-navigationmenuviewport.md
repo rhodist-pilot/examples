@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/floating-layer/components/floating-layer-arrow.svelte:FloatingLayerArrow
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-corner.svelte:ScrollAreaCorner
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1f3858f0ca65
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 042429c0bc60
 ---
 
 # NavigationMenuViewport
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 40%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 55% | The component delivers 82.2 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -142,10 +136,10 @@ quadrantChart
     NavigationMenuViewport: [0.93, 0.50] radius: 8, color: #1a7f37
     ScrollAreaThumb: [0.82, 0.68]
     DatePickerContent +2 tied: [0.67, 0.57]
-    ScrollAreaCorner: [0.64, 0.57]
+    ScrollAreaCorner: [0.65, 0.57]
     MenuArrow +2 tied: [0.54, 0.90]
     MenubarContent +1 tied: [0.52, 0.81]
-    NavigationMenuContentImpl: [0.13, 0.58]
+    NavigationMenuContentImpl: [0.14, 0.58]
     NavigationMenuContent: [0.09, 0.50]
     NavigationMenuIndicator: [0.08, 0.50]
 ```
@@ -179,8 +173,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
 | 0.16 | 1 | [EscapeLayer](bits-ui-escapelayer.md) |
 | 0.16 | 1 | [FloatingLayerAnchor](bits-ui-floatinglayeranchor.md) |
-| 0.16 | 4 | [DropdownMenuContentStatic](bits-ui-dropdownmenucontentstatic.md), [MenuContent](bits-ui-menucontent.md), [MenuContentStatic](bits-ui-menucontentstatic.md), [SelectContent](bits-ui-selectcontent.md) |
 | 0.16 | 1 | [PopoverContent](docs-popovercontent.md) |
+| 0.16 | 4 | [DropdownMenuContentStatic](bits-ui-dropdownmenucontentstatic.md), [MenuContent](bits-ui-menucontent.md), [MenuContentStatic](bits-ui-menucontentstatic.md), [SelectContent](bits-ui-selectcontent.md) |
 
 > [!NOTE]
 >
@@ -189,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/navigation-menu/components/navigation-menu-viewport.svelte`
-- Read on 2026-12-02
-- Fingerprint `1f3858f0ca65`
+- Read on 2026-12-04
+- Fingerprint `042429c0bc60`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

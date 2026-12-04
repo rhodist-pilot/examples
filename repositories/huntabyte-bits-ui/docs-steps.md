@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/input/src/InputGroupLabel.tsx:InputGroupLabel
   - tusen-ai/naive-ui#src/typography/src/a.tsx:A
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 624dda1d739f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0f069cfe15ca
 ---
 
 # Steps
@@ -124,13 +124,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Steps: [0.93, 0.50] radius: 8, color: #1a7f37
     AlertDescription: [0.82, 0.50]
-    NzListItemMetaDescription: [0.60, 0.83]
-    NzDropdownMenu: [0.50, 0.83]
-    InputGroupLabel: [0.31, 0.59]
-    A +3 tied: [0.27, 0.72]
-    InputOTP.Group: [0.27, 0.90]
+    NzListItemMetaDescription: [0.60, 0.82]
+    NzDropdownMenu: [0.50, 0.82]
+    InputGroupLabel: [0.31, 0.63]
+    A +3 tied: [0.26, 0.76]
+    InputOTP.Group: [0.26, 0.90]
     InputOTP.Separator: [0.19, 0.88]
-    CircularMeter.Content: [0.08, 0.77]
+    CircularMeter.Content: [0.08, 0.78]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,8 +159,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.14 | 2 | [Table · docs](docs-docs-src-lib-components-markdown-table-table.md), [Table · docs](docs-docs-src-lib-components-ui-table-table-table.md) |
 | 0.15 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
-| 0.15 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
 | 0.15 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
+| 0.15 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
 | 0.15 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.15 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.15 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
@@ -170,9 +170,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.16 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
 | 0.16 | 1 | [FooterCol](../ng-zorro-ng-zorro-antd/ng-zorro-antd-footercol.md) |
+| 0.16 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
 | 0.16 | 1 | [SwitchDemo](docs-switchdemo.md) |
 | 0.16 | 1 | [ToggleDemo](docs-toggledemo.md) |
-| 0.16 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
 | 0.16 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 
 > [!NOTE]
@@ -182,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/steps.svelte`
-- Read on 2026-12-02
-- Fingerprint `624dda1d739f`
+- Read on 2026-12-04
+- Fingerprint `0f069cfe15ca`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

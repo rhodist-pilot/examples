@@ -45,9 +45,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/textarea/textarea.ts:WaTextarea
   - shoelace-style/webawesome#packages/webawesome/src/components/otp-input/otp-input.ts:WaOtpInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dbff65d75b0b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f75ba76bda86
 ---
 
 # WaKnownDate
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 86% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 70% |
@@ -111,12 +111,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 55% | Raw bundle is 58346 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -154,7 +148,7 @@ quadrantChart
     WaTextarea: [0.42, 0.23]
     WaOtpInput: [0.37, 0.29]
     WaSlider: [0.32, 0.10]
-    WaNumberInput: [0.20, 0.45]
+    WaNumberInput: [0.21, 0.45]
     WaRadioGroup: [0.08, 0.33]
 ```
 
@@ -187,30 +181,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.55 | 1 | [WaTagInput](awesome-me-webawesome-wataginput.md) |
 | 0.56 | 1 | [WaRadio](awesome-me-webawesome-waradio.md) |
 | 0.56 | 1 | [NzAlert](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalert.md) |
-| 0.56 | 1 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) |
 | 0.56 | 1 | [CustomStepper](../leboncoin-spark-android/spark-catalog-customstepper.md) |
+| 0.56 | 1 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) |
 | 0.56 | 1 | [Checkbox](../tailwindlabs-headlessui/headlessui-react-checkbox.md) |
 | 0.57 | 1 | [WaDropdownItem](awesome-me-webawesome-wadropdownitem.md) |
 | 0.57 | 1 | [Progress](../tusen-ai-naive-ui/naive-ui-progress.md) |
-| 0.57 | 1 | [SenderSwitch](../ant-design-x/ant-design-x-senderswitch.md) |
 | 0.57 | 1 | [NzRibbon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzribbon.md) |
+| 0.57 | 1 | [SenderSwitch](../ant-design-x/ant-design-x-senderswitch.md) |
 | 0.57 | 1 | [WaPopup](awesome-me-webawesome-wapopup.md) |
 | 0.57 | 1 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) |
 | 0.57 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.57 | 1 | [Group](../ant-design-ant-design/antd-components-radio-group-group.md) |
 | 0.57 | 1 | [Sources](../ant-design-x/ant-design-x-sources.md) |
 | 0.57 | 1 | [NzCollapsePanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapsepanel.md) |
+| 0.58 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
 | 0.58 | 1 | [DialogDemoCustom](../huntabyte-bits-ui/docs-dialogdemocustom.md) |
 | 0.58 | 1 | [TextField](../acme-design-system/acme-react-textfield.md) |
-| 0.58 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
 | 0.58 | 1 | [WaMutationObserver](awesome-me-webawesome-wamutationobserver.md) |
-| 0.58 | 1 | [FormItem](../tusen-ai-naive-ui/naive-ui-formitem.md) |
 | 0.58 | 1 | [WaTag](awesome-me-webawesome-watag.md) |
+| 0.58 | 1 | [FormItem](../tusen-ai-naive-ui/naive-ui-formitem.md) |
 
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/known-date/known-date.ts`
-- Read on 2026-12-02
-- Fingerprint `dbff65d75b0b`
+- Read on 2026-12-04
+- Fingerprint `f75ba76bda86`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

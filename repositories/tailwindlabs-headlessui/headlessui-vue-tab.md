@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/listbox/listbox.ts:ListboxOptions
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/disclosure/disclosure.ts:DisclosureButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e6d7efd98ff7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 942674c71548
 ---
 
 # Tab
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 71% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -107,7 +107,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -145,12 +144,12 @@ quadrantChart
     Tab: [0.93, 0.50] radius: 8, color: #1a7f37
     MenuItem · headlessui/vue: [0.82, 0.43]
     ListboxOption: [0.79, 0.25]
-    ComboboxOption: [0.58, 0.10]
+    ComboboxOption: [0.59, 0.10]
     ListboxOptions: [0.46, 0.39]
-    DisclosureButton: [0.27, 0.65]
+    DisclosureButton: [0.26, 0.65]
     RadioGroupOption: [0.21, 0.33]
     Menu: [0.12, 0.38]
-    MenuItems: [0.08, 0.47]
+    ComboboxOptions: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -168,8 +167,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [DisclosureButton](headlessui-vue-disclosurebutton.md) |
 | 0.37 | 1 | [RadioGroupOption](headlessui-vue-radiogroupoption.md) |
 | 0.38 | 1 | [Menu](headlessui-vue-menu.md) |
-| 0.38 | 1 | [MenuItems](headlessui-vue-menuitems.md) |
 | 0.38 | 1 | [ComboboxOptions](headlessui-vue-comboboxoptions.md) |
+| 0.38 | 1 | [MenuItems](headlessui-vue-menuitems.md) |
 | 0.39 | 1 | [MenuButton](headlessui-vue-menubutton.md) |
 | 0.39 | 1 | [TabsTrigger](../radix-ui-primitives/radix-ui-react-tabs-tabstrigger.md) |
 | 0.39 | 1 | [ComboboxButton](headlessui-vue-comboboxbutton.md) |
@@ -178,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [Mentions](../ant-design-ant-design/antd-mentions.md) |
 | 0.40 | 1 | [MenuItem · @radix-ui/react-menu](../radix-ui-primitives/radix-ui-react-menu-menuitem.md) |
 | 0.40 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
-| 0.41 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
+| 0.40 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
 | 0.41 | 1 | [PopoverButton](headlessui-vue-popoverbutton.md) |
 | 0.41 | 1 | [Hidden](headlessui-vue-hidden.md) |
 | 0.41 | 1 | [DialogOverlay](headlessui-vue-dialogoverlay.md) |
@@ -191,8 +190,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [RouterLink](../vuejs-router/vue-router-routerlink.md) |
 | 0.41 | 2 | [Description](headlessui-vue-description.md), [DisclosurePanel](headlessui-vue-disclosurepanel.md) |
 | 0.41 | 1 | [LinkBox](../leboncoin-spark-web/spark-ui-components-linkbox.md) |
-| 0.41 | 1 | [TabPanel](headlessui-vue-tabpanel.md) |
 | 0.41 | 1 | [NzOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoption.md) |
+| 0.41 | 1 | [TabPanel](headlessui-vue-tabpanel.md) |
 | 0.41 | 1 | [Popover](headlessui-vue-popover.md) |
 | 0.41 | 1 | [DialogPanel](headlessui-vue-dialogpanel.md) |
 | 0.41 | 1 | [ForcePortalRoot](headlessui-vue-forceportalroot.md) |
@@ -207,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/tabs/tabs.ts`
-- Read on 2026-12-02
-- Fingerprint `e6d7efd98ff7`
+- Read on 2026-12-04
+- Fingerprint `942674c71548`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

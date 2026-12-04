@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/toolbar-demo.svelte:ToolbarDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/dialog-demo-nested.svelte:DialogDemoNested
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9f622b27f071
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8218f0bc06db
 ---
 
 # CssVarsDetailsMobile
@@ -135,7 +135,7 @@ Popover.Root
 | :--- | :--- | ---: |
 | [Info](../haruaki07-phosphor-svelte/i/phosphor-svelte-info.md) | `phosphor-svelte/lib/Info` | 57.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 76.6 |
 | PopoverContent | `#lib/components/ui/popover/popover-content.svelte` | _not audited_ |
 | ScrollArea | `#lib/components/ui/scroll-area.svelte` | _not audited_ |
 | Separator.Root | `bits-ui` | _not audited_ |
@@ -164,7 +164,7 @@ quadrantChart
     ToolbarDemo: [0.27, 0.16]
     DialogDemoNested: [0.26, 0.16]
     TooltipDemoTether: [0.19, 0.20]
-    DataAttrsValueContent +1 tied: [0.09, 0.54]
+    DataAttrsValueContent +1 tied: [0.08, 0.54]
     MeterDemoCustom +1 tied: [0.08, 0.10]
 ```
 
@@ -177,13 +177,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.09 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
-| 0.11 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
+| 0.10 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.12 | 1 | [Toc](docs-toc.md) |
 | 0.12 | 1 | [ToolbarDemo](docs-toolbardemo.md) |
 | 0.12 | 1 | [DialogDemoNested](docs-dialogdemonested.md) |
 | 0.13 | 1 | [TooltipDemoTether](docs-tooltipdemotether.md) |
-| 0.14 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
-| 0.14 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
+| 0.13 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
+| 0.13 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
 | 0.16 | 1 | [PopoverDemoHover](docs-popoverdemohover.md) |
 | 0.16 | 1 | [PropsTypeContentMobile](docs-propstypecontentmobile.md) |
 | 0.16 | 1 | [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) |
@@ -216,7 +216,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/api-ref/css-vars/css-vars-details-mobile.svelte`
-- Read on 2026-12-02
-- Fingerprint `9f622b27f071`
+- Read on 2026-12-04
+- Fingerprint `8218f0bc06db`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

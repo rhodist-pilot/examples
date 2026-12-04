@@ -48,9 +48,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/badge/ribbon.component.ts:NzRibbon
   - NG-ZORRO/ng-zorro-antd#components/form/form-control.component.ts:NzFormControl
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c49f6c2a0433
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5f7c9baeeaed
 ---
 
 # NzCollapsePanel
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 21%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -111,12 +111,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Missing optional inputs | Resilience & Error Handling | 43% | Every optional input can be left out without breaking the component. | Add defensive access for the 4 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 7 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -157,7 +151,7 @@ quadrantChart
     NzCollapsePanel: [0.93, 0.50] radius: 8, color: #1a7f37
     WaStep: [0.82, 0.90]
     NzPageHeader: [0.51, 0.46]
-    NzSider: [0.32, 0.39]
+    NzSider: [0.33, 0.39]
     NzRibbon: [0.30, 0.76]
     NzFormControl: [0.18, 0.48]
     NzFormLabel: [0.16, 0.35]
@@ -178,17 +172,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.39 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
 | 0.40 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
-| 0.41 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
+| 0.40 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.41 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
 | 0.41 | 1 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) |
 | 0.41 | 2 | [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackpreview.md), [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackpreview.md) |
 | 0.42 | 1 | [App](ng-zorro-antd-app.md) |
 | 0.42 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
-| 0.42 | 1 | [NzInputWrapper](ng-zorro-antd-nzinputwrapper.md) |
 | 0.42 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.42 | 1 | [NzInputWrapper](ng-zorro-antd-nzinputwrapper.md) |
 | 0.42 | 1 | [NzSegmentedItem](ng-zorro-antd-nzsegmenteditem.md) |
 | 0.42 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
-| 0.43 | 1 | [NzTableFilter](ng-zorro-antd-nztablefilter.md) |
+| 0.42 | 1 | [NzTableFilter](ng-zorro-antd-nztablefilter.md) |
 | 0.43 | 1 | [WaTab](../shoelace-style-webawesome/awesome-me-webawesome-watab.md) |
 | 0.43 | 1 | [FileUpload.Dropzone](../leboncoin-spark-web/spark-ui-components-fileupload-dropzone.md) |
 | 0.43 | 1 | [NzButton](ng-zorro-antd-nzbutton.md) |
@@ -197,14 +191,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [AjaxUploader](../react-component-upload/rc-component-upload-ajaxuploader.md) |
 | 0.43 | 1 | [NzUploadBtn](ng-zorro-antd-nzuploadbtn.md) |
 | 0.43 | 1 | [NzTreeNodeOption](ng-zorro-antd-nztreenodeoption.md) |
-| 0.44 | 2 | [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackconsole.md), [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackconsole.md) |
+| 0.43 | 2 | [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackconsole.md), [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackconsole.md) |
 | 0.44 | 1 | [NzSwitch](ng-zorro-antd-nzswitch.md) |
 | 0.44 | 1 | [NzTreeNodeCheckbox](ng-zorro-antd-nztreenodecheckbox.md) |
 | 0.44 | 1 | [Chip](../acme-design-system/fixture-feature-vue-indirection-chip.md) |
-| 0.44 | 1 | [WaPopup](../shoelace-style-webawesome/awesome-me-webawesome-wapopup.md) |
+| 0.44 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.44 | 1 | [NavigationMenuTrigger](../radix-ui-primitives/radix-ui-react-navigation-menu-navigationmenutrigger.md) |
 | 0.44 | 1 | [Radio](../ant-design-ant-design/antd-radio.md) |
-| 0.44 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
+| 0.44 | 1 | [WaPopup](../shoelace-style-webawesome/awesome-me-webawesome-wapopup.md) |
 | 0.44 | 1 | [NzCheckboxGroup](ng-zorro-antd-nzcheckboxgroup.md) |
 | 0.44 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.44 | 1 | [Banner](../acme-design-system/fixture-feature-rhodist-ignore-banner.md) |
@@ -217,7 +211,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/collapse/collapse-panel.component.ts`
-- Read on 2026-12-02
-- Fingerprint `c49f6c2a0433`
+- Read on 2026-12-04
+- Fingerprint `5f7c9baeeaed`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

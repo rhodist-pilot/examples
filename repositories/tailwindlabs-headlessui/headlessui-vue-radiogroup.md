@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/dialog/dialog.ts:DialogOverlay
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/combobox/combobox.ts:ComboboxLabel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 82e38fff644b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 99d5e2988693
 ---
 
 # RadioGroup
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 78% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 78% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,7 +137,7 @@ quadrantChart
     RadioGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     Listbox: [0.82, 0.36]
     Combobox: [0.78, 0.10]
-    DialogBackdrop: [0.18, 0.76]
+    DialogBackdrop: [0.17, 0.76]
     DialogOverlay: [0.13, 0.85]
     ComboboxLabel +1 tied: [0.13, 0.59]
     DialogPanel: [0.11, 0.70]
@@ -176,11 +175,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [ListboxButton](headlessui-vue-listboxbutton.md) |
 | 0.41 | 1 | [NzRadioGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzradiogroup.md) |
 | 0.41 | 1 | [DialogTitle](headlessui-vue-dialogtitle.md) |
-| 0.41 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 | 0.41 | 1 | [Input](../leboncoin-spark-android/spark-input.md) |
+| 0.41 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 | 0.41 | 5 | [IconToggleButtonContrast](../leboncoin-spark-android/spark-icontogglebuttoncontrast.md), [IconToggleButtonFilled](../leboncoin-spark-android/spark-icontogglebuttonfilled.md), [IconToggleButtonGhost](../leboncoin-spark-android/spark-icontogglebuttonghost.md), [IconToggleButtonOutlined](../leboncoin-spark-android/spark-icontogglebuttonoutlined.md), [IconToggleButtonTinted](../leboncoin-spark-android/spark-icontogglebuttontinted.md) |
-| 0.41 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.41 | 1 | [Nudger](../leboncoin-spark-android/spark-nudger.md) |
+| 0.41 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.42 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.42 | 1 | [NIcon](../tusen-ai-naive-ui/naive-ui-nicon.md) |
 | 0.42 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
@@ -197,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/radio-group/radio-group.ts`
-- Read on 2026-12-02
-- Fingerprint `82e38fff644b`
+- Read on 2026-12-04
+- Fingerprint `99d5e2988693`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

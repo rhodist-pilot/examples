@@ -42,9 +42,9 @@ similar:
   - mui/base-ui#menu/radio-group/MenuRadioGroup.mjs:MenuRadioGroupPlain
   - mui/base-ui#checkbox-group/CheckboxGroup.mjs:CheckboxGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0e8070ce223e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d5088504499d
 ---
 
 # TypedSegmented
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 93% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 82% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -121,9 +121,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -204,10 +202,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
 | 0.40 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
 | 0.40 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
-| 0.40 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.40 | 1 | [Menubar](../mui-base-ui/base-ui-react-menubar.md) |
+| 0.40 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.40 | 1 | [Group](../ant-design-ant-design/antd-components-radio-group-group.md) |
-| 0.40 | 1 | [NavigationMenuPositioner](../mui-base-ui/base-ui-react-navigationmenupositioner.md) |
+| 0.40 | 1 | [Mentions](../react-component-mentions/rc-component-mentions-mentions.md) |
 
 > [!NOTE]
 >
@@ -216,7 +214,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/index.js`
-- Read on 2026-12-02
-- Fingerprint `0e8070ce223e`
+- Read on 2026-12-04
+- Fingerprint `d5088504499d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

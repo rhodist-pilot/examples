@@ -48,9 +48,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/dialog/scrollable-page-with-dialog.tsx:Home
   - leboncoin/spark-web#e2e/components/dropdown-within-dialog/index.tsx:DropdownWithinDialog
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 427d28f012eb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d4ed34bffe93
 ---
 
 # Home
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 23%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -111,12 +111,6 @@ radar-beta
 | Keyboard operability | Accessibility | 22% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
 | Dependency tree size | Dependencies | 23% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 123 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Translatable text | Internationalization | 29% | Every piece of text the component shows can be translated. | Wrap the 10 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -188,7 +182,7 @@ quadrantChart
     y-axis Low quality --> High quality
     Home · playground-react: [0.93, 0.50] radius: 8, color: #1a7f37
     Example · playground-react: [0.82, 0.51]
-    Popover: [0.54, 0.61]
+    Popover: [0.53, 0.61]
     App · playground-react: [0.34, 0.53]
     Home · playground-react: [0.22, 0.45]
     DropdownWithinDialog: [0.20, 0.69]
@@ -216,8 +210,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 2 | [Home · playground-react](playground-react-react-page-examples-combobox-combobox-open-on-focus-1c87aa2d-home.md), [Home · playground-react](playground-react-page-examples-combobox-combobox-with-pure-tailwind-7d0de562-home.md) |
 | 0.26 | 1 | [Home · playground-react](playground-react-playgrounds-react-page-examples-combobox-combobox-countries-home.md) |
 | 0.26 | 1 | [App · playground-react](playground-react-playgrounds-react-page-examples-dialog-sibling-dialogs-app.md) |
-| 0.26 | 1 | [App · playground-react](playground-react-playgrounds-react-page-examples-dialog-dialog-scroll-issue-app.md) |
 | 0.26 | 1 | [ComponentDecisionGuide](../leboncoin-spark-web/spark-componentdecisionguide.md) |
+| 0.26 | 1 | [App · playground-react](playground-react-playgrounds-react-page-examples-dialog-dialog-scroll-issue-app.md) |
 | 0.27 | 1 | [App · playground-react](playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) |
 | 0.27 | 1 | [AppearExample](playground-react-appearexample.md) |
 | 0.27 | 2 | [Home · playground-react](playground-react-playgrounds-react-page-examples-listbox-listbox-overlaps-home.md), [Home · playground-react](playground-react-page-examples-listbox-listbox-with-pure-tailwind-ba307042-home.md) |
@@ -249,7 +243,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/react/page-examples/popover/popover.tsx`
-- Read on 2026-12-02
-- Fingerprint `427d28f012eb`
+- Read on 2026-12-04
+- Fingerprint `d4ed34bffe93`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

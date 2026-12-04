@@ -42,9 +42,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/tooltip/tooltip.tsx:Tooltip
   - radix-ui/primitives#packages/react/collapsible/src/collapsible.tsx:Collapsible
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ca48ffaaeaca
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bb36c58f7622
 ---
 
 # Accordion
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 82% |
 | Performance | 0.05 | 60% | 1 of 2 | 57%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -99,12 +99,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Runtime dependencies | Performance | 14% | The component depends on few packages at run time. | The component declares 9 runtime dependencies against a threshold of 3. |
 | Complexity | Code Quality | 60% | No function in the component is too complex to follow. | The most complex function scores 18 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,12 +128,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Accordion: [0.93, 0.50] radius: 8, color: #1a7f37
     Menu: [0.82, 0.69]
-    RadioGroupItem: [0.73, 0.63]
+    RadioGroupItem: [0.72, 0.63]
     AlertDialog: [0.43, 0.56]
-    Tooltip: [0.20, 0.48]
+    Tooltip: [0.21, 0.48]
     Collapsible: [0.20, 0.60]
     NzTreeView: [0.11, 0.69]
-    Table: [0.08, 0.90]
+    Table: [0.09, 0.90]
     Typography: [0.08, 0.64]
 ```
 
@@ -167,23 +161,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [Portal](../tailwindlabs-headlessui/headlessui-react-portal.md) |
 | 0.16 | 1 | [Menubar](radix-ui-react-menubar-menubar.md) |
 | 0.17 | 1 | [Tabs](radix-ui-react-tabs-tabs.md) |
-| 0.17 | 1 | [OneTimePasswordFieldInput](radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
 | 0.17 | 3 | [Checkbox](radix-ui-react-checkbox-checkbox.md), [Radio](radix-ui-react-radio-group-radio.md), [Switch](radix-ui-react-switch-switch.md) |
+| 0.17 | 1 | [OneTimePasswordFieldInput](radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
 | 0.17 | 1 | [ToolbarToggleItem](radix-ui-react-toolbar-toolbartoggleitem.md) |
 | 0.18 | 2 | [HoverCardContent](radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](radix-ui-react-menu-menuradiogroup.md) |
 | 0.18 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
 | 0.18 | 1 | [Fieldset](../tailwindlabs-headlessui/headlessui-react-fieldset.md) |
 | 0.18 | 1 | [CollapsibleContent](radix-ui-react-collapsible-collapsiblecontent.md) |
-| 0.18 | 14 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) and 8 more |
+| 0.18 | 1 | [NzGraphEdge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphedge.md) |
+| 0.18 | 1 | [MenuItem](../tailwindlabs-headlessui/headlessui-react-menuitem.md) |
+| 0.18 | 12 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) and 6 more |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 14. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 12. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `packages/react/accordion/src/accordion.tsx`
-- Read on 2026-12-02
-- Fingerprint `ca48ffaaeaca`
+- Read on 2026-12-04
+- Fingerprint `bb36c58f7622`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

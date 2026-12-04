@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 61.14
+version: 5.1.0
+score: 64.56
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,20 +15,19 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
-  token-compliance: 0.7273
+  token-compliance: 1
   versioning: null
-findings: 11
+findings: 10
 failing:
   - component-description
   - composed-content
   - edge-case-coverage
   - few-runtime-dependencies
   - input-documentation
-  - spacing-tokens
   - test-existence
   - text-overflow-handling
   - translatable-text
@@ -38,17 +37,17 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Color/ColorItemView.swift:ColorItemView
   - leboncoin/spark-android#catalog/src/main/kotlin/com/adevinta/spark/catalog/BenchmarkActivity.kt:BenchmarkExampleItem
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:BasicPulseExample
-  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:ShakePresetsExample
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/fileupload/PreviewFile.kt:PreviewFileTexts
+  - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Layout/LayoutSpacingItemView.swift:LayoutSpacingItemView
+  - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Dims/DimItemView.swift:DimItemView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2f12f1e1ec5a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 70d2433c46a8
 ---
 
 # WipIllustration
 
-[← all components](../../README.md) · 61.1 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 64.6 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -58,7 +57,7 @@ fingerprint: 2f12f1e1ec5a
 radar-beta
   title WipIllustration
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["WipIllustration"]{0.727, 1.000, 0.375, 0.000, 0.333, 1.000, 1.000, 0.000, 0.750, 1.000}
+  curve c["WipIllustration"]{1.000, 1.000, 0.375, 0.000, 0.000, 1.000, 1.000, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -67,13 +66,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 4 of 5 | 73% |
+| Design Token Compliance | 0.16 | 60% | 5 of 5 | 100% |
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -91,7 +90,6 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 19 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: modifier. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 1 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
@@ -104,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,7 +123,7 @@ Column           2 styles, 1 hardcoded
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Illustration](spark-illustration.md) | — | 83.8 |
+| [Illustration](spark-illustration.md) | — | 84.4 |
 
 ## How it compares
 
@@ -136,14 +133,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WipIllustration: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorItemView: [0.82, 0.77]
-    BenchmarkExampleItem: [0.27, 0.28]
-    BasicPulseExample: [0.16, 0.29]
-    ShakePresetsExample: [0.10, 0.26]
-    PreviewFileTexts: [0.09, 0.90]
-    PulseColorsExample +2 tied: [0.09, 0.26]
-    LayoutSpacingItemView: [0.08, 0.59]
-    DimItemView: [0.08, 0.59]
+    ColorItemView: [0.82, 0.67]
+    BenchmarkExampleItem: [0.27, 0.25]
+    BasicPulseExample: [0.15, 0.22]
+    LayoutSpacingItemView: [0.10, 0.60]
+    DimItemView: [0.10, 0.60]
+    ShakePresetsExample: [0.09, 0.22]
+    PreviewFileTexts: [0.08, 0.90]
+    PulseColorsExample +2 tied: [0.08, 0.22]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -157,37 +154,37 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
 | 0.18 | 1 | [BenchmarkExampleItem](catalog-benchmarkexampleitem.md) |
 | 0.19 | 1 | [BasicPulseExample](spark-catalog-basicpulseexample.md) |
+| 0.19 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
+| 0.19 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
 | 0.19 | 1 | [ShakePresetsExample](spark-catalog-shakepresetsexample.md) |
 | 0.19 | 1 | [PreviewFileTexts](spark-previewfiletexts.md) |
 | 0.19 | 3 | [PulseColorsExample](spark-catalog-pulsecolorsexample.md), [PulseShapesExample](spark-catalog-pulseshapesexample.md), [PulseTimingExample](spark-catalog-pulsetimingexample.md) |
-| 0.19 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
-| 0.19 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
 | 0.19 | 2 | [CardContent · spark-catalog](spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
-| 0.20 | 1 | [EmptyExamplesState](spark-catalog-emptyexamplesstate.md) |
 | 0.20 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
-| 0.21 | 1 | [ButtonGroupLayout](spark-catalog-buttongrouplayout.md) |
+| 0.20 | 1 | [EmptyExamplesState](spark-catalog-emptyexamplesstate.md) |
 | 0.21 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
+| 0.21 | 1 | [ButtonGroupLayout](spark-catalog-buttongrouplayout.md) |
 | 0.22 | 1 | [EnergyRatingExample](spark-catalog-energyratingexample.md) |
 | 0.22 | 1 | [MultiRowExample](spark-catalog-multirowexample.md) |
 | 0.22 | 1 | [FilterExample](spark-catalog-filterexample.md) |
 | 0.22 | 2 | [LabeledCheckboxGroupHorizontalExample](spark-catalog-labeledcheckboxgrouphorizontalexample.md), [LabeledRadioButtonGroupHorizontalExample](spark-catalog-labeledradiobuttongrouphorizontalexample.md) |
 | 0.22 | 1 | [SectionHeader](spark-catalog-sectionheader.md) |
 | 0.22 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
+| 0.22 | 1 | [AspectRatio](../radix-ui-primitives/radix-ui-react-aspect-ratio-aspectratio.md) |
 | 0.23 | 1 | [SingleRowExample](spark-catalog-singlerowexample.md) |
-| 0.23 | 1 | [AspectRatio](../radix-ui-primitives/radix-ui-react-aspect-ratio-aspectratio.md) |
 | 0.23 | 1 | [BadgedBoxIntentPreview](spark-badgedboxintentpreview.md) |
-| 0.23 | 1 | [CounterComponentsExample](spark-catalog-countercomponentsexample.md) |
 | 0.23 | 1 | [AvatarLetterState](spark-avatarletterstate.md) |
+| 0.23 | 1 | [CounterComponentsExample](spark-catalog-countercomponentsexample.md) |
 | 0.23 | 2 | [ShapeItem · spark-catalog](spark-catalog-shapeitem.md), [ShapeItem · spark-core](spark-core-shapeitem.md) |
-| 0.23 | 1 | [RatingSimpleSample](spark-catalog-ratingsimplesample.md) |
 | 0.23 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
-| 0.24 | 1 | [PriceLevelExample](spark-catalog-pricelevelexample.md) |
-| 0.24 | 1 | [CircularSmall](spark-circularsmall.md) |
+| 0.23 | 1 | [RatingSimpleSample](spark-catalog-ratingsimplesample.md) |
 | 0.24 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
+| 0.24 | 1 | [CircularSmall](spark-circularsmall.md) |
+| 0.24 | 1 | [PriceLevelExample](spark-catalog-pricelevelexample.md) |
 | 0.24 | 1 | [CounterFormattedExample](spark-catalog-counterformattedexample.md) |
 | 0.24 | 1 | [ShakeRetriggerExample](spark-catalog-shakeretriggerexample.md) |
-| 0.24 | 1 | [CatalogTabBar](spark-catalog-catalogtabbar.md) |
 | 0.24 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
+| 0.24 | 1 | [CatalogTabBar](spark-catalog-catalogtabbar.md) |
 | 0.24 | 1 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md) |
 
 > [!NOTE]
@@ -197,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/WipIllustration.kt`
-- Read on 2026-12-02
-- Fingerprint `2f12f1e1ec5a`
+- Read on 2026-12-04
+- Fingerprint `70d2433c46a8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

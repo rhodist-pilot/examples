@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/slider/components/slider-range.svelte:SliderRange
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/switch/components/switch-thumb.svelte:SwitchThumb
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4b7773049c37
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0dec30d7b779
 ---
 
 # ScrollAreaDemoCustom
@@ -155,7 +155,7 @@ quadrantChart
     SliderThumb: [0.78, 0.73]
     SliderThumbLabel +1 tied: [0.76, 0.61]
     ContextMenuTrigger: [0.26, 0.78]
-    SelectValue: [0.17, 0.63]
+    SelectValue: [0.16, 0.63]
     MenuSubTrigger: [0.12, 0.90]
     CommandLabel: [0.08, 0.73]
 ```
@@ -190,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/scroll-area-demo-custom.svelte`
-- Read on 2026-12-02
-- Fingerprint `4b7773049c37`
+- Read on 2026-12-04
+- Fingerprint `0dec30d7b779`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

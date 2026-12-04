@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/slider/src/slider.tsx:SliderRange
   - radix-ui/primitives#packages/react/slider/src/slider.tsx:SliderTrack
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 53368a3947ba
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5cc8a1f50afe
 ---
 
 # AvatarFallback
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 71% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -102,12 +102,6 @@ radar-beta
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -133,13 +127,13 @@ quadrantChart
     y-axis Low quality --> High quality
     AvatarFallback: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogDescription +1 tied: [0.82, 0.46]
-    NzSkeletonElementInput: [0.27, 0.62]
-    SliderRange +1 tied: [0.26, 0.39]
-    NzSkeletonElementAvatar +1 tied: [0.22, 0.62]
-    LogLine: [0.18, 0.41]
-    NzHighlight: [0.16, 0.27]
-    P · naive-ui: [0.09, 0.10]
-    SwitchThumb: [0.08, 0.14]
+    NzSkeletonElementInput: [0.27, 0.63]
+    SliderRange +1 tied: [0.25, 0.38]
+    NzSkeletonElementAvatar +1 tied: [0.22, 0.63]
+    LogLine: [0.18, 0.47]
+    NzHighlight: [0.16, 0.24]
+    P · naive-ui: [0.08, 0.13]
+    SwitchThumb: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -161,10 +155,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [PopperArrow](radix-ui-react-popper-popperarrow.md) |
 | 0.18 | 1 | [Blockquote · naive-ui](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
 | 0.18 | 2 | [Label](radix-ui-react-label-label.md), [VisuallyHidden](radix-ui-react-visually-hidden-visuallyhidden.md) |
-| 0.18 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.19 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.19 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
 | 0.19 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
+| 0.19 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.19 | 1 | [MenuItemIndicator](radix-ui-react-menu-menuitemindicator.md) |
 | 0.20 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
 | 0.20 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
@@ -173,7 +167,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 6 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote · docs](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P · docs](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
 | 0.21 | 1 | [TooltipPanel](../tailwindlabs-headlessui/headlessui-react-tooltippanel.md) |
 | 0.21 | 1 | [TooltipArrow](radix-ui-react-tooltip-tooltiparrow.md) |
-| 0.22 | 1 | [FormFieldMessage](../leboncoin-spark-web/spark-ui-components-formfieldmessage.md) |
+| 0.21 | 1 | [FormFieldMessage](../leboncoin-spark-web/spark-ui-components-formfieldmessage.md) |
 | 0.22 | 1 | [DialogBackdrop](../tailwindlabs-headlessui/headlessui-react-dialogbackdrop.md) |
 | 0.22 | 1 | [RovingFocusGroupItem](radix-ui-react-roving-focus-rovingfocusgroupitem.md) |
 | 0.22 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
@@ -188,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/avatar/src/avatar.tsx`
-- Read on 2026-12-02
-- Fingerprint `53368a3947ba`
+- Read on 2026-12-04
+- Fingerprint `5cc8a1f50afe`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

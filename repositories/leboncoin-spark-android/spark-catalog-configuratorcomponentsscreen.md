@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 59.08
+version: 5.1.0
+score: 57.1
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/icons/IconDemoScreen.kt:IconDemoScreen
   - ant-design/ant-design#components/notification/PureList.tsx:PureList
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 89b30bc77b81
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 54d8f034302d
 ---
 
 # ConfiguratorComponentsScreen
 
-[← all components](../../README.md) · 59.1 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 57.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -59,7 +59,7 @@ fingerprint: 89b30bc77b81
 radar-beta
   title ConfiguratorComponentsScreen
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ConfiguratorComponentsScreen"]{1.000, 1.000, 0.071, 0.000, 0.333, 1.000, 1.000, 0.000, 0.000, 0.750, 1.000}
+  curve c["ConfiguratorComponentsScreen"]{1.000, 1.000, 0.071, 0.000, 0.000, 1.000, 1.000, 0.000, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -123,9 +122,9 @@ SharedTransitionLayout
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ChangeSelectedNavControllerOnPageChange](spark-catalog-changeselectednavcontrolleronpagechange.md) | — | 60.2 |
+| [ChangeSelectedNavControllerOnPageChange](spark-catalog-changeselectednavcontrolleronpagechange.md) | — | 58.1 |
 | CompositionLocalProvider | — | _not audited_ |
-| [NavHostSpark](spark-catalog-navhostspark.md) | — | 67.2 |
+| [NavHostSpark](spark-catalog-navhostspark.md) | — | 65.0 |
 | SharedTransitionLayout | — | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -139,12 +138,12 @@ quadrantChart
     y-axis Low quality --> High quality
     ConfiguratorComponentsScreen: [0.93, 0.50] radius: 8, color: #1a7f37
     ComponentsScreen: [0.82, 0.54]
-    PurePanel: [0.31, 0.62]
-    Icon: [0.26, 0.45]
-    IconDemoScreen: [0.24, 0.54]
-    PureList · antd: [0.23, 0.65]
-    Spacer: [0.17, 0.65]
-    PureList · antd: [0.15, 0.59]
+    PurePanel: [0.31, 0.63]
+    Icon: [0.27, 0.65]
+    IconDemoScreen: [0.24, 0.53]
+    PureList · antd: [0.22, 0.67]
+    Spacer: [0.17, 0.68]
+    PureList · antd: [0.14, 0.61]
     Spinner: [0.08, 0.90]
 ```
 
@@ -160,11 +159,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [PurePanel](../ant-design-ant-design/antd-components-float-button-purepanel-purepanel.md) |
 | 0.21 | 1 | [Icon](spark-core-icon.md) |
 | 0.21 | 1 | [IconDemoScreen](spark-catalog-icondemoscreen.md) |
-| 0.21 | 1 | [PureList · antd](../ant-design-ant-design/antd-components-notification-purelist-purelist.md) |
+| 0.22 | 1 | [PureList · antd](../ant-design-ant-design/antd-components-notification-purelist-purelist.md) |
 | 0.22 | 1 | [Spacer](spark-core-spacer.md) |
 | 0.23 | 1 | [PureList · antd](../ant-design-ant-design/antd-components-message-purelist-purelist.md) |
 | 0.24 | 1 | [Spinner](spark-spinner.md) |
-| 0.24 | 1 | [ChipDashed](spark-chipdashed.md) |
 | 0.24 | 1 | [ComponentsListScreen](spark-catalog-spark-catalog-configurator-componentsscreen-b250e923-componentslistscreen.md) |
 | 0.24 | 1 | [ConfirmDialogWrapper](../ant-design-ant-design/antd-confirmdialogwrapper.md) |
 | 0.25 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
@@ -176,27 +174,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [SelectDemoTransition](../huntabyte-bits-ui/docs-selectdemotransition.md) |
 | 0.25 | 2 | [DatePickerSpreadPropsTest](../sveltejs-kit/tests-datepickerspreadpropstest.md), [TimeFieldSpreadPropsTest](../sveltejs-kit/tests-timefieldspreadpropstest.md) |
 | 0.25 | 3 | [DateRangeFieldSpreadPropsTest](../sveltejs-kit/tests-daterangefieldspreadpropstest.md), [DateRangePickerSpreadPropsTest](../sveltejs-kit/tests-daterangepickerspreadpropstest.md), [TimeRangeFieldSpreadPropsTest](../sveltejs-kit/tests-timerangefieldspreadpropstest.md) |
-| 0.26 | 3 | [DateField](../huntabyte-bits-ui/docs-datefield.md), [TooltipDemoSingleton](../huntabyte-bits-ui/docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](../huntabyte-bits-ui/docs-tooltipdemosingletonforcemount.md) |
+| 0.25 | 3 | [DateField](../huntabyte-bits-ui/docs-datefield.md), [TooltipDemoSingleton](../huntabyte-bits-ui/docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](../huntabyte-bits-ui/docs-tooltipdemosingletonforcemount.md) |
 | 0.26 | 1 | [LinearProgressIndicatorIndeterminate](spark-linearprogressindicatorindeterminate.md) |
 | 0.26 | 1 | [CommandFlatScrollTest](../sveltejs-kit/tests-commandflatscrolltest.md) |
 | 0.26 | 1 | [NavHostSpark](spark-catalog-navhostspark.md) |
 | 0.26 | 2 | [AccordionMultiTest](../sveltejs-kit/tests-accordionmultitest.md), [AccordionSingleTest](../sveltejs-kit/tests-accordionsingletest.md) |
 | 0.26 | 1 | [RatingGroupDemoCustom](../huntabyte-bits-ui/docs-ratinggroupdemocustom.md) |
 | 0.26 | 2 | [ProgressTrackerColumn](spark-progresstrackercolumn.md), [ProgressTrackerRow](spark-progresstrackerrow.md) |
-| 0.26 | 1 | [CircularProgressIndicator](spark-circularprogressindicator.md) |
-| 0.26 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
 | 0.26 | 1 | [Illustration](spark-illustration.md) |
-| 0.26 | 1 | [LinearProgressIndicator](spark-linearprogressindicator.md) |
-| 0.26 | 2 | [CalendarDemo](../huntabyte-bits-ui/docs-calendardemo.md), [CalendarDemoMax](../huntabyte-bits-ui/docs-calendardemomax.md) |
+| 0.26 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
+| 0.26 | 1 | [CircularProgressIndicator](spark-circularprogressindicator.md) |
+| 0.26 | 4 | [CalendarDemo](../huntabyte-bits-ui/docs-calendardemo.md), [CalendarDemoMax](../huntabyte-bits-ui/docs-calendardemomax.md), [CalendarDemoSelects](../huntabyte-bits-ui/docs-calendardemoselects.md), [PaginationDemo](../huntabyte-bits-ui/docs-paginationdemo.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/ComponentsScreen.kt`
-- Read on 2026-12-02
-- Fingerprint `89b30bc77b81`
+- Read on 2026-12-04
+- Fingerprint `54d8f034302d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

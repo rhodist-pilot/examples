@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 77.09
+score: 77.74
 dimensions:
   accessibility: 0.75
   api-design: 0.6667
   code-quality: 1
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.6875
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.78
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - edge-case-coverage
@@ -30,7 +30,6 @@ failing:
   - input-defaults
   - input-documentation
   - null-tolerance
-  - peer-dependency-correctness
   - semantic-elements
   - small-dependency-tree
   - tree-shakability
@@ -42,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/menu/Menu.tsx:Menu
   - ant-design/ant-design#components/button/ButtonGroup.tsx:Button.Group
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6a3f4b070a35
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a940f6f16bbf
 ---
 
 # Table.BulkBar
 
-[← all components](../../README.md) · 77.1 · react · leboncoin/spark-web
+[← all components](../../README.md) · 77.7 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: 6a3f4b070a35
 radar-beta
   title Table.BulkBar
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Table.BulkBar"]{0.750, 1.000, 0.667, 0.688, 0.780, 0.167, 1.000, 0.792, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Table.BulkBar"]{0.750, 1.000, 0.667, 0.688, 0.780, 0.167, 1.000, 0.882, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -92,7 +91,6 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 3 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow. |
@@ -104,13 +102,8 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Bundle size | Performance | 52% | Raw bundle is 29983 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -142,10 +135,10 @@ quadrantChart
     Carousel: [0.72, 0.33]
     Pagination: [0.54, 0.38]
     Menu: [0.35, 0.67]
-    Button.Group: [0.28, 0.42]
-    Combobox +1 tied: [0.18, 0.26]
-    Menu.Submenu: [0.11, 0.73]
-    LocaleProvider: [0.08, 0.24]
+    Button.Group: [0.28, 0.40]
+    Combobox +1 tied: [0.19, 0.26]
+    Menu.Submenu: [0.12, 0.74]
+    LocaleProvider: [0.08, 0.21]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -162,16 +155,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [Menu](spark-ui-components-menu.md) |
 | 0.25 | 1 | [Button.Group](../ant-design-ant-design/antd-button-group.md) |
 | 0.26 | 2 | [Combobox](spark-ui-components-combobox.md), [Dropdown](spark-ui-components-dropdown.md) |
-| 0.27 | 1 | [Menu.Submenu](spark-ui-components-menu-submenu.md) |
+| 0.26 | 1 | [Menu.Submenu](spark-ui-components-menu-submenu.md) |
 | 0.27 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.27 | 1 | [Popover](spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.27 | 2 | [CircularMeter.Value](spark-ui-components-circularmeter-value.md), [Progress.Value](spark-ui-components-progress-value.md) |
-| 0.28 | 1 | [InputIcon](spark-ui-components-inputicon.md) |
-| 0.28 | 1 | [Tabs](../ant-design-ant-design/antd-tabs.md) |
-| 0.28 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
+| 0.27 | 1 | [InputIcon](spark-ui-components-inputicon.md) |
 | 0.28 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
+| 0.28 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
 | 0.28 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.28 | 1 | [Toolbar](../radix-ui-primitives/radix-ui-react-toolbar-toolbar.md) |
+| 0.28 | 1 | [Tabs](../ant-design-ant-design/antd-tabs.md) |
 | 0.28 | 1 | [ToastProvider](spark-ui-components-toastprovider.md) |
 | 0.28 | 3 | [Combobox.Portal](spark-ui-components-combobox-portal.md), [Dropdown.Portal](spark-ui-components-dropdown-portal.md), [Popover.Portal](spark-ui-components-popover-portal.md) |
 | 0.28 | 1 | [LinkBox.Raised](spark-ui-components-linkbox-raised.md) |
@@ -185,8 +178,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
 | 0.29 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
 | 0.30 | 1 | [ConfigProvider](../ant-design-ant-design/antd-configprovider.md) |
-| 0.30 | 2 | [Table.BulkBarClearButton](spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](spark-ui-components-table-bulkbarselectallbutton.md) |
 | 0.30 | 1 | [Select](spark-ui-components-select.md) |
+| 0.30 | 2 | [Table.BulkBarClearButton](spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](spark-ui-components-table-bulkbarselectallbutton.md) |
 | 0.30 | 1 | [Card](spark-ui-components-card.md) |
 
 > [!NOTE]
@@ -196,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/table/TableBulkBar.tsx`
-- Read on 2026-12-02
-- Fingerprint `6a3f4b070a35`
+- Read on 2026-12-04
+- Fingerprint `a940f6f16bbf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

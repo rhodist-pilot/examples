@@ -46,9 +46,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/segmented/segmented-item.component.ts:NzSegmentedItem
   - tusen-ai/naive-ui#src/carousel/src/CarouselItem.tsx:CarouselItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ee239935d26d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7c89577e614d
 ---
 
 # WaOption
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 139334 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 10% | Gzipped bundle is 28718 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 2 deep: 1 interactive, 2 shown only under a condition, and 3 places where it accepts other content. Read from the source code; the component was never run.
@@ -157,7 +151,7 @@ quadrantChart
     WaTab: [0.63, 0.69]
     WaLightboxItem: [0.37, 0.68]
     NzSegmentedItem: [0.28, 0.32]
-    CarouselItem: [0.27, 0.40]
+    CarouselItem: [0.27, 0.48]
     WaTabPanel: [0.26, 0.63]
     NzMenuItem: [0.11, 0.23]
     NzAlertMarquee: [0.08, 0.90]
@@ -172,7 +166,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.38 | 1 | [WaBreadcrumb](awesome-me-webawesome-wabreadcrumb.md) |
-| 0.40 | 1 | [WaTab](awesome-me-webawesome-watab.md) |
+| 0.39 | 1 | [WaTab](awesome-me-webawesome-watab.md) |
 | 0.41 | 1 | [WaLightboxItem](awesome-me-webawesome-walightboxitem.md) |
 | 0.42 | 1 | [NzSegmentedItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsegmenteditem.md) |
 | 0.42 | 1 | [CarouselItem](../tusen-ai-naive-ui/naive-ui-carouselitem.md) |
@@ -183,8 +177,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [WaCheckboxGroup](awesome-me-webawesome-wacheckboxgroup.md) |
 | 0.45 | 1 | [WaTimelineItem](awesome-me-webawesome-watimelineitem.md) |
 | 0.45 | 1 | [GithubButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-githubbutton.md) |
-| 0.45 | 1 | [NzFormControl](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformcontrol.md) |
 | 0.45 | 1 | [NzFormLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformlabel.md) |
+| 0.45 | 1 | [NzFormControl](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformcontrol.md) |
 | 0.45 | 1 | [WaStep](awesome-me-webawesome-wastep.md) |
 | 0.46 | 1 | [FocusScope](../adobe-react-spectrum/react-aria-focus-focusscope.md) |
 | 0.46 | 1 | [Arrow](../huntabyte-bits-ui/bits-ui-arrow.md) |
@@ -192,30 +186,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [NzMenuGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmenugroup.md) |
 | 0.46 | 1 | [Tab](../tusen-ai-naive-ui/naive-ui-tab.md) |
 | 0.46 | 1 | [NzUploadBtn](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzuploadbtn.md) |
+| 0.46 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
 | 0.46 | 1 | [AjaxUploader](../react-component-upload/rc-component-upload-ajaxuploader.md) |
 | 0.46 | 1 | [ListboxOption](../tailwindlabs-headlessui/headlessui-vue-listboxoption.md) |
 | 0.46 | 1 | [CdkTable](../angular-components/angular-cdk-cdktable.md) |
 | 0.46 | 1 | [WaProgressBar](awesome-me-webawesome-waprogressbar.md) |
 | 0.46 | 1 | [PasswordToggleFieldToggle](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldtoggle.md) |
 | 0.46 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
-| 0.46 | 1 | [WaBreadcrumbItem](awesome-me-webawesome-wabreadcrumbitem.md) |
 | 0.46 | 1 | [Select.Placeholder](../leboncoin-spark-web/spark-ui-components-select-placeholder.md) |
-| 0.46 | 1 | [VisuallyHidden](../huntabyte-bits-ui/bits-ui-visuallyhidden.md) |
+| 0.46 | 1 | [WaBreadcrumbItem](awesome-me-webawesome-wabreadcrumbitem.md) |
 | 0.46 | 1 | [ComboboxOption](../tailwindlabs-headlessui/headlessui-vue-comboboxoption.md) |
+| 0.46 | 1 | [VisuallyHidden](../huntabyte-bits-ui/bits-ui-visuallyhidden.md) |
 | 0.46 | 1 | [Loading](../tusen-ai-naive-ui/naive-ui-loading.md) |
 | 0.46 | 1 | [NzRibbon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzribbon.md) |
-| 0.47 | 1 | [NzSpin](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzspin.md) |
+| 0.46 | 1 | [NzSpin](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzspin.md) |
 | 0.47 | 1 | [NzListItemExtra](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemextra.md) |
 | 0.47 | 1 | [NzCollapsePanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapsepanel.md) |
 | 0.47 | 1 | [DialogDemoCustom](../huntabyte-bits-ui/docs-dialogdemocustom.md) |
-| 0.47 | 1 | [BreadcrumbItem](../tusen-ai-naive-ui/naive-ui-breadcrumbitem.md) |
-| 0.47 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
 | 0.47 | 1 | [NzButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbutton.md) |
+| 0.47 | 1 | [BreadcrumbItem](../tusen-ai-naive-ui/naive-ui-breadcrumbitem.md) |
 
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/option/option.ts`
-- Read on 2026-12-02
-- Fingerprint `ee239935d26d`
+- Read on 2026-12-04
+- Fingerprint `7c89577e614d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

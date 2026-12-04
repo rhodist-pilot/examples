@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/tabs/tabs.ts:TabPanels
   - NG-ZORRO/ng-zorro-antd#components/select/option-group.component.ts:NzOptionGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 99030c845e6a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8f5e5b83e5dd
 ---
 
 # TabList
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 71% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -107,7 +107,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -143,7 +142,7 @@ quadrantChart
     Hidden: [0.26, 0.10]
     Portal +1 tied: [0.17, 0.41]
     NzOptionGroup: [0.16, 0.36]
-    PortalGroup: [0.16, 0.30]
+    PortalGroup: [0.15, 0.30]
     NzDescriptionsItem: [0.14, 0.26]
     ForcePortalRoot: [0.12, 0.12]
     PopoverOverlay: [0.08, 0.52]
@@ -197,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/tabs/tabs.ts`
-- Read on 2026-12-02
-- Fingerprint `99030c845e6a`
+- Read on 2026-12-04
+- Fingerprint `8f5e5b83e5dd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

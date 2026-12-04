@@ -42,9 +42,9 @@ similar:
   - mui/base-ui#checkbox/root/CheckboxRoot.mjs:CheckboxRoot
   - ant-design/x#es/sender/SenderSwitch.js:SenderSwitch
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 248c4a8cd593
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6a8c0e229174
 ---
 
 # Checkbox
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 67% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 78% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -113,9 +113,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -178,28 +176,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [SlotMachineNumber](../tusen-ai-naive-ui/naive-ui-slotmachinenumber.md) |
 | 0.41 | 1 | [SelectItem](../mui-base-ui/base-ui-react-selectitem.md) |
 | 0.41 | 1 | [ComboboxInput](../huntabyte-bits-ui/bits-ui-comboboxinput.md) |
+| 0.41 | 1 | [StatisticNumber](../ant-design-ant-design/antd-statisticnumber.md) |
 | 0.41 | 1 | [MenuPopupPlain](../mui-base-ui/base-ui-react-menupopupplain.md) |
 | 0.41 | 1 | [TabsTab](../mui-base-ui/base-ui-react-tabstab.md) |
 | 0.41 | 1 | [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) |
-| 0.41 | 1 | [StatisticNumber](../ant-design-ant-design/antd-statisticnumber.md) |
 | 0.41 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
 | 0.41 | 2 | [DialogPopup](../mui-base-ui/base-ui-react-dialogpopup.md), [DrawerPopup](../mui-base-ui/base-ui-react-drawerpopup.md) |
 | 0.41 | 1 | [RadioButton](../tusen-ai-naive-ui/naive-ui-radiobutton.md) |
-| 0.42 | 1 | [Toggle](../mui-base-ui/base-ui-react-toggle.md) |
 | 0.42 | 1 | [NzSelectSearch](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectsearch.md) |
+| 0.42 | 1 | [Toggle](../mui-base-ui/base-ui-react-toggle.md) |
 | 0.42 | 1 | [TabsPanel](../mui-base-ui/base-ui-react-tabspanel.md) |
 | 0.42 | 1 | [Input](../react-component-select/rc-component-select-input.md) |
-| 0.42 | 1 | [NavigationMenuItem](../mui-base-ui/base-ui-react-navigationmenuitem.md) |
-| 0.42 | 5 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md) |
+| 0.42 | 6 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 5. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 6. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `es/index.js`
-- Read on 2026-12-02
-- Fingerprint `248c4a8cd593`
+- Read on 2026-12-04
+- Fingerprint `6a8c0e229174`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

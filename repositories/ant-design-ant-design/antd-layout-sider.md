@@ -42,9 +42,9 @@ similar:
   - ankeetmaini/react-infinite-scroll-component#src/index.tsx:InfiniteScroll
   - ant-design/ant-design#components/popover/index.tsx:Popover
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ed16ce4cb8a6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 26ddd5f98f94
 ---
 
 # Layout.Sider
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 85% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 74% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -135,12 +134,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Layout.Sider: [0.93, 0.50] radius: 8, color: #1a7f37
     Popconfirm: [0.82, 0.45]
-    Collapse: [0.71, 0.49]
-    List: [0.59, 0.40]
+    Collapse: [0.70, 0.49]
+    List: [0.58, 0.40]
     InfiniteScroll: [0.52, 0.10]
-    Popover: [0.24, 0.45]
+    Popover: [0.28, 0.45]
     NzFloatButtonGroup: [0.10, 0.45]
-    Masonry: [0.09, 0.33]
+    Masonry: [0.10, 0.33]
     NoFormStyle: [0.08, 0.51]
 ```
 
@@ -161,10 +160,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [Masonry](antd-masonry.md) |
 | 0.43 | 1 | [NoFormStyle](antd-noformstyle.md) |
 | 0.43 | 1 | [Affix](antd-affix.md) |
-| 0.43 | 1 | [Watermark](antd-watermark.md) |
 | 0.43 | 1 | [OverrideProvider](antd-overrideprovider.md) |
-| 0.43 | 1 | [TreeSelect](antd-treeselect.md) |
+| 0.43 | 1 | [Watermark](antd-watermark.md) |
 | 0.43 | 1 | [BackTop](antd-components-float-button-backtop-backtop.md) |
+| 0.43 | 1 | [TreeSelect](antd-treeselect.md) |
 | 0.43 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
 | 0.44 | 1 | [InputNumber](antd-inputnumber.md) |
 | 0.44 | 1 | [Spin](antd-spin.md) |
@@ -174,29 +173,29 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [Picker](../ng-zorro-ng-zorro-antd/ng-zorro-antd-picker.md) |
 | 0.44 | 1 | [DrawerPanel](antd-drawerpanel.md) |
 | 0.44 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
-| 0.45 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.45 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
+| 0.45 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.45 | 1 | [Badge](antd-badge.md) |
 | 0.45 | 1 | [Tree](antd-tree.md) |
 | 0.45 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.45 | 1 | [Anchor](antd-anchor.md) |
-| 0.45 | 1 | [Result](antd-result.md) |
+| 0.45 | 1 | [Row](antd-components-grid-row-row.md) |
 | 0.45 | 1 | [Button.Group](antd-button-group.md) |
-| 0.46 | 1 | [Row](antd-components-grid-row-row.md) |
-| 0.46 | 1 | [Divider](antd-divider.md) |
+| 0.45 | 1 | [Result](antd-result.md) |
 | 0.46 | 1 | [PaginationProvider](../leboncoin-spark-web/spark-ui-components-paginationprovider.md) |
+| 0.46 | 1 | [Divider](antd-divider.md) |
 | 0.46 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
 | 0.46 | 1 | [App](antd-app.md) |
 | 0.46 | 1 | [NzFloatButtonTop](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.46 | 1 | [Tag](antd-tag.md) |
 | 0.46 | 1 | [NzFormControl](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformcontrol.md) |
-| 0.46 | 1 | [NzSelectItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectitem.md) |
-| 0.47 | 1 | [Dropdown.Popover](../leboncoin-spark-web/spark-ui-components-dropdown-popover.md) |
+| 0.46 | 1 | [Dropdown.Popover](../leboncoin-spark-web/spark-ui-components-dropdown-popover.md) |
+| 0.46 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
 
 ## Where these numbers came from
 
 - Source: `components/layout/Sider.tsx`
-- Read on 2026-12-02
-- Fingerprint `ed16ce4cb8a6`
+- Read on 2026-12-04
+- Fingerprint `26ddd5f98f94`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - mui/base-ui#slider/root/SliderRoot.mjs:SliderRoot
   - ant-design/x#es/attachments/index.js:Attachments
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 370e826d3219
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c218d3e69038
 ---
 
 # TypedSelect
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 52%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 72% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 44%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -109,7 +109,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 7% | Raw bundle is 88152 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Dependency weight | Performance | 29% | The component delivers 240.6 KB of code from outside its repository, most of it from @rc-component/trigger, @rc-component/virtual-list, @rc-component/util. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+| Dependency weight | Performance | 29% | The component delivers 241.5 KB of code from outside its repository, most of it from @rc-component/trigger, @rc-component/virtual-list, @rc-component/util. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 | Lint violations | Code Quality | 40% | Fix the 4 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
 
 ## What the linter found
@@ -128,9 +128,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -162,7 +160,7 @@ quadrantChart
     Cascader: [0.81, 0.80]
     Mentions: [0.22, 0.55]
     SliderRoot: [0.18, 0.70]
-    Attachments: [0.17, 0.64]
+    Attachments: [0.16, 0.64]
     AccordionRoot: [0.16, 0.82]
     ToggleGroup: [0.11, 0.62]
     Dropdown: [0.08, 0.90]
@@ -189,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [RadioGroup · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-radiogroup.md) |
 | 0.41 | 1 | [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) |
 | 0.41 | 1 | [Input](rc-component-select-input.md) |
-| 0.41 | 1 | [RadioGroup · @base-ui/react](../mui-base-ui/base-ui-react-radiogroup.md) |
+| 0.42 | 1 | [RadioGroup · @base-ui/react](../mui-base-ui/base-ui-react-radiogroup.md) |
 | 0.42 | 1 | [TabsRoot](../mui-base-ui/base-ui-react-tabsroot.md) |
 | 0.42 | 1 | [CollapsibleRoot](../mui-base-ui/base-ui-react-collapsibleroot.md) |
 | 0.42 | 1 | [Tabs](../react-component-tabs/rc-component-tabs-tabs.md) |
@@ -208,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [Combobox](../tailwindlabs-headlessui/headlessui-react-combobox.md) |
 | 0.44 | 1 | [SenderSwitch](../ant-design-x/ant-design-x-senderswitch.md) |
 | 0.44 | 1 | [DropdownProvider](../leboncoin-spark-web/spark-ui-components-dropdownprovider.md) |
-| 0.44 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
+| 0.45 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
 | 0.45 | 1 | [ResizableTextArea](../react-component-input/rc-component-input-resizabletextarea.md) |
 | 0.45 | 1 | [BaseInput](../react-component-input/rc-component-input-baseinput.md) |
 | 0.45 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
@@ -223,7 +221,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/Select.js`
-- Read on 2026-12-02
-- Fingerprint `370e826d3219`
+- Read on 2026-12-04
+- Fingerprint `c218d3e69038`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

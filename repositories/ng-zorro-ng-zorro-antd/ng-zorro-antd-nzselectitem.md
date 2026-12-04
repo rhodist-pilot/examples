@@ -46,9 +46,9 @@ similar:
   - ant-design/ant-design#components/menu/menu.tsx:InternalMenu
   - NG-ZORRO/ng-zorro-antd#components/anchor/anchor-link.component.ts:NzAnchorLink
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d06f30cb8694
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 66137ef42b94
 ---
 
 # NzSelectItem
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 37%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -105,12 +105,6 @@ radar-beta
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Typed inputs | API Design | 63% | Every input declares its type. | Add types to every public input. Untyped: disabled, displayLabelInHtml, deletable. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,13 +138,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzSelectItem: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCascaderOption: [0.82, 0.74]
-    NzStatisticContentValue: [0.38, 0.57]
-    NzCardMeta: [0.33, 0.89]
+    NzStatisticContentValue: [0.37, 0.57]
+    NzCardMeta: [0.32, 0.89]
     InternalMenu: [0.20, 0.59]
     NzAnchorLink: [0.20, 0.90]
-    NzFloatButtonContent: [0.14, 0.89]
-    NzBadgeSup: [0.08, 0.66]
+    NzFloatButtonContent: [0.12, 0.89]
     NzTableTitleFooter: [0.08, 0.89]
+    NzBadgeSup: [0.08, 0.66]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -164,29 +158,29 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.26 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.27 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
-| 0.28 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
-| 0.28 | 1 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) |
+| 0.27 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
+| 0.27 | 1 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) |
 | 0.28 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
-| 0.28 | 1 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) |
 | 0.28 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
+| 0.28 | 1 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) |
 | 0.28 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.29 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.29 | 2 | [NzTabAddButton](ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](ng-zorro-antd-nztabclosebutton.md) |
 | 0.29 | 1 | [NzOptionItemGroup](ng-zorro-antd-nzoptionitemgroup.md) |
-| 0.30 | 1 | [NzSelectArrow](ng-zorro-antd-nzselectarrow.md) |
+| 0.29 | 1 | [NzSelectArrow](ng-zorro-antd-nzselectarrow.md) |
 | 0.30 | 1 | [NzTreeNodeBuiltinCheckbox](ng-zorro-antd-nztreenodebuiltincheckbox.md) |
-| 0.30 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
 | 0.30 | 1 | [Skeleton.Rectangle](../leboncoin-spark-web/spark-ui-components-skeleton-rectangle.md) |
+| 0.30 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
 | 0.30 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.30 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.30 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.30 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
+| 0.30 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
+| 0.30 | 1 | [MenuItemIndicator](../radix-ui-primitives/radix-ui-react-menu-menuitemindicator.md) |
 | 0.30 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.30 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
-| 0.30 | 1 | [MenuItemIndicator](../radix-ui-primitives/radix-ui-react-menu-menuitemindicator.md) |
-| 0.30 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
-| 0.30 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.30 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
+| 0.30 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.31 | 1 | [Skeleton.Circle](../leboncoin-spark-web/spark-ui-components-skeleton-circle.md) |
 | 0.31 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
 | 0.31 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
@@ -203,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/select/select-item.component.ts`
-- Read on 2026-12-02
-- Fingerprint `d06f30cb8694`
+- Read on 2026-12-04
+- Fingerprint `66137ef42b94`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

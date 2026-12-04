@@ -45,9 +45,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/combobox/combobox.ts:ComboboxOption
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/listbox/listbox.ts:ListboxButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6797d5220958
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8fc6a46d2d1e
 ---
 
 # ComboboxInput
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 53%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 86% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
@@ -127,7 +127,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -168,7 +167,7 @@ quadrantChart
     RadioGroupOption: [0.82, 0.63]
     ListboxOption: [0.81, 0.56]
     ListboxOptions: [0.51, 0.68]
-    ComboboxOption: [0.42, 0.44]
+    ComboboxOption: [0.43, 0.44]
     ListboxButton: [0.35, 0.83]
     ComboboxButton: [0.35, 0.73]
     DisclosureButton: [0.10, 0.90]
@@ -192,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [DisclosureButton](headlessui-vue-disclosurebutton.md) |
 | 0.40 | 1 | [MenuItem](headlessui-vue-menuitem.md) |
 | 0.41 | 1 | [ComboboxOptions](headlessui-vue-comboboxoptions.md) |
-| 0.42 | 1 | [MenuButton](headlessui-vue-menubutton.md) |
+| 0.41 | 1 | [MenuButton](headlessui-vue-menubutton.md) |
 | 0.43 | 1 | [TabGroup](headlessui-vue-tabgroup.md) |
 | 0.43 | 1 | [Switch](headlessui-vue-switch.md) |
 | 0.43 | 1 | [Tab · spark](../leboncoin-spark-android/spark-tab.md) |
@@ -200,24 +199,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [ColorClear](../ant-design-ant-design/antd-colorclear.md) |
 | 0.44 | 1 | [MenuItems](headlessui-vue-menuitems.md) |
 | 0.44 | 1 | [NavigationRailItem](../leboncoin-spark-android/spark-navigationrailitem.md) |
-| 0.45 | 2 | [RadioButton](../leboncoin-spark-android/spark-radiobutton.md), [Standalone · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-standalone.md) |
+| 0.44 | 2 | [RadioButton](../leboncoin-spark-android/spark-radiobutton.md), [Standalone · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-standalone.md) |
 | 0.45 | 1 | [RadioGroup](headlessui-vue-radiogroup.md) |
 | 0.46 | 1 | [RouterLink · vue-router](../vuejs-router/vue-router-routerlink.md) |
 | 0.46 | 1 | [DialogOverlay](headlessui-vue-dialogoverlay.md) |
+| 0.46 | 2 | [Checkbox](../leboncoin-spark-android/spark-checkbox.md), [Standalone · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
 | 0.46 | 1 | [RouterLink · vue-router](../vuejs-router/vue-router-routerlink.md) |
 | 0.46 | 1 | [Transfer.Search](../ant-design-ant-design/antd-transfer-search.md) |
-| 0.46 | 2 | [Checkbox](../leboncoin-spark-android/spark-checkbox.md), [Standalone · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
 | 0.46 | 2 | [ComboboxLabel](headlessui-vue-comboboxlabel.md), [ListboxLabel](headlessui-vue-listboxlabel.md) |
-| 0.46 | 1 | [Dialog](headlessui-vue-dialog.md) |
 | 0.46 | 1 | [ConfiguredChip](../leboncoin-spark-android/spark-catalog-configuredchip.md) |
+| 0.46 | 1 | [Dialog](headlessui-vue-dialog.md) |
+| 0.46 | 1 | [IconButton](../leboncoin-spark-android/spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
 | 0.46 | 1 | [DialogPanel](headlessui-vue-dialogpanel.md) |
 | 0.46 | 1 | [PopoverPanel](headlessui-vue-popoverpanel.md) |
-| 0.46 | 1 | [IconButton](../leboncoin-spark-android/spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
 | 0.47 | 1 | [SparkNavigationRailItem](../leboncoin-spark-android/spark-sparknavigationrailitem.md) |
+| 0.47 | 1 | [ButtonToggle](../leboncoin-spark-android/spark-catalog-buttontoggle.md) |
 | 0.47 | 1 | [TabPanel](headlessui-vue-tabpanel.md) |
 | 0.47 | 1 | [PopoverButton](headlessui-vue-popoverbutton.md) |
 | 0.47 | 1 | [DialogTitle](headlessui-vue-dialogtitle.md) |
-| 0.47 | 1 | [ButtonToggle](../leboncoin-spark-android/spark-catalog-buttontoggle.md) |
 | 0.47 | 1 | [ConfiguredRadioButton](../leboncoin-spark-android/spark-catalog-configuredradiobutton.md) |
 | 0.47 | 1 | [DisclosurePanel](headlessui-vue-disclosurepanel.md) |
 
@@ -228,7 +227,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/combobox/combobox.ts`
-- Read on 2026-12-02
-- Fingerprint `6797d5220958`
+- Read on 2026-12-04
+- Fingerprint `8fc6a46d2d1e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

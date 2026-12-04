@@ -45,9 +45,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/date-picker/lib/year-header.component.ts:YearHeader
   - tusen-ai/naive-ui#src/carousel/src/CarouselArrow.tsx:CarouselArrow
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 604004872e6c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e2baef44b059
 ---
 
 # DateHeader
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -103,12 +103,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,14 +145,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DateHeader +4 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    CarouselArrow: [0.82, 0.33]
+    CarouselArrow: [0.82, 0.37]
     FocusTrap: [0.49, 0.28]
-    ThemeSwitcher: [0.38, 0.35]
+    ThemeSwitcher: [0.39, 0.35]
     ConditionalPortal: [0.23, 0.24]
-    SimpleTabs: [0.22, 0.25]
+    SimpleTabs: [0.23, 0.25]
     Home · playground-react: [0.20, 0.10]
     Popover: [0.18, 0.22]
-    MicroAnimationContentUIView: [0.08, 0.63]
+    MicroAnimationContentUIView: [0.08, 0.62]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -179,16 +173,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [Popover](../tailwindlabs-headlessui/playground-vue-popover.md) |
 | 0.29 | 1 | [MicroAnimationContentUIView](../leboncoin-spark-ios/spark-microanimationcontentuiview.md) |
 | 0.29 | 1 | [AccordionMultiTestControlled](../sveltejs-kit/tests-accordionmultitestcontrolled.md) |
-| 0.30 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
+| 0.29 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
 | 0.30 | 1 | [RadioGroupTest](../sveltejs-kit/tests-radiogrouptest.md) |
 | 0.30 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) |
 | 0.30 | 1 | [Example · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) |
 | 0.30 | 1 | [App · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
 | 0.30 | 1 | [Example · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
 | 0.30 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
-| 0.30 | 1 | [PropCopy](../huntabyte-bits-ui/docs-propcopy.md) |
 | 0.30 | 3 | [ComboboxCountries](../tailwindlabs-headlessui/playground-vue-comboboxcountries.md), [ComboboxOpenOnFocus](../tailwindlabs-headlessui/playground-vue-comboboxopenonfocus.md), [ComboboxWithPureTailwind](../tailwindlabs-headlessui/playground-vue-comboboxwithpuretailwind.md) |
-| 0.31 | 1 | [CalendarDemoPresets](../huntabyte-bits-ui/docs-calendardemopresets.md) |
+| 0.30 | 1 | [PropCopy](../huntabyte-bits-ui/docs-propcopy.md) |
+| 0.30 | 1 | [CalendarDemoPresets](../huntabyte-bits-ui/docs-calendardemopresets.md) |
 | 0.31 | 1 | [DropdownMenuMultipleTest](../sveltejs-kit/tests-dropdownmenumultipletest.md) |
 | 0.31 | 1 | [SidebarNavMainItems](../huntabyte-bits-ui/docs-sidebarnavmainitems.md) |
 | 0.31 | 1 | [SidebarNavItems](../huntabyte-bits-ui/docs-sidebarnavitems.md) |
@@ -200,8 +194,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [RatingGroupTest](../sveltejs-kit/tests-ratinggrouptest.md) |
 | 0.32 | 1 | [PinInputTest](../sveltejs-kit/tests-pininputtest.md) |
 | 0.32 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
-| 0.32 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-popover-popover-home.md) |
 | 0.32 | 1 | [TabsTest](../sveltejs-kit/tests-tabstest.md) |
+| 0.32 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-popover-popover-home.md) |
 | 0.32 | 1 | [RatingGroupDemoNoHover](../huntabyte-bits-ui/docs-ratinggroupdemonohover.md) |
 
 > [!NOTE]
@@ -211,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/date-picker/lib/date-header.component.ts`
-- Read on 2026-12-02
-- Fingerprint `604004872e6c`
+- Read on 2026-12-04
+- Fingerprint `e2baef44b059`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

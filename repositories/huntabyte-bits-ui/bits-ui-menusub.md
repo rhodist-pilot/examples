@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/dialog/components/dialog.svelte:Dialog
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu.svelte:Menu
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c3af01d68f10
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4ca1af4d61e7
 ---
 
 # MenuSub
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 75% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -99,12 +99,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,7 +138,7 @@ quadrantChart
     Portal: [0.24, 0.10]
     IconContext: [0.23, 0.24]
     TooltipProvider: [0.21, 0.61]
-    SelectHiddenInput: [0.08, 0.13]
+    Tooltip: [0.08, 0.28]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -163,8 +157,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [Portal](bits-ui-portal.md) |
 | 0.14 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
 | 0.14 | 1 | [TooltipProvider](bits-ui-tooltipprovider.md) |
-| 0.17 | 1 | [SelectHiddenInput](bits-ui-selecthiddeninput.md) |
 | 0.17 | 1 | [Tooltip](bits-ui-tooltip.md) |
+| 0.17 | 1 | [SelectHiddenInput](bits-ui-selecthiddeninput.md) |
 | 0.18 | 1 | [PreviewSwitch](docs-previewswitch.md) |
 | 0.18 | 1 | [EscapeLayer](bits-ui-escapelayer.md) |
 | 0.18 | 1 | [FloatingLayerAnchor](bits-ui-floatinglayeranchor.md) |
@@ -173,16 +167,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [TextSelectionLayer](bits-ui-textselectionlayer.md) |
 | 0.18 | 1 | [SparkUIProgressBarIndeterminate](../leboncoin-spark-ios/spark-sparkuiprogressbarindeterminate.md) |
 | 0.18 | 3 | [AccordionDemoMultiple](docs-accordiondemomultiple.md), [AccordionDemoSingle](docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
+| 0.18 | 1 | [Blueprint](docs-blueprint.md) |
 | 0.18 | 1 | [DropdownMenuDemoTransition](docs-dropdownmenudemotransition.md) |
-| 0.19 | 1 | [Blueprint](docs-blueprint.md) |
 | 0.19 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
 | 0.19 | 1 | [ButtonDemo](docs-buttondemo.md) |
 | 0.19 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](docs-popoverdemotransition.md) |
 | 0.19 | 1 | [ToggleGroupDemo](docs-togglegroupdemo.md) |
-| 0.19 | 1 | [DismissibleLayer](bits-ui-dismissiblelayer.md) |
 | 0.19 | 1 | [FloatingLayer](bits-ui-floatinglayer.md) |
-| 0.19 | 1 | [ScrollArea](docs-scrollarea.md) |
+| 0.19 | 1 | [DismissibleLayer](bits-ui-dismissiblelayer.md) |
 | 0.19 | 1 | [PortalConsumer](bits-ui-portalconsumer.md) |
+| 0.19 | 1 | [ScrollArea](docs-scrollarea.md) |
 | 0.19 | 1 | [TooltipDemoTransition](docs-tooltipdemotransition.md) |
 
 > [!NOTE]
@@ -192,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/menu/components/menu-sub.svelte`
-- Read on 2026-12-02
-- Fingerprint `c3af01d68f10`
+- Read on 2026-12-04
+- Fingerprint `4ca1af4d61e7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -42,9 +42,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/disclosure/disclosure.tsx:Home
   - vercel/next.js#dist/esm/pages/_error.js:Error
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e35317fd3241
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 378dfed1fe36
 ---
 
 # Page
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -107,12 +107,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 43% | The component delivers 133.1 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, tslib. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -186,15 +180,15 @@ Fragment
 | :--- | :--- | ---: |
 | Select.Content | `radix-ui` | _not audited_ |
 | Select.Icon | `radix-ui` | _not audited_ |
-| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `radix-ui` | 79.2 |
+| [Select.Item](../leboncoin-spark-web/spark-ui-components-select-item.md) | `radix-ui` | 80.0 |
 | Select.ItemIndicator | `radix-ui` | _not audited_ |
 | Select.ItemText | `radix-ui` | _not audited_ |
 | Select.Portal | `radix-ui` | _not audited_ |
 | Select.Root | `radix-ui` | _not audited_ |
 | Select.ScrollDownButton | `radix-ui` | _not audited_ |
 | Select.ScrollUpButton | `radix-ui` | _not audited_ |
-| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `radix-ui` | 75.9 |
-| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `radix-ui` | 73.5 |
+| [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) | `radix-ui` | 76.7 |
+| [Select.Value](../leboncoin-spark-web/spark-ui-components-select-value.md) | `radix-ui` | 74.1 |
 | Select.Viewport | `radix-ui` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -258,8 +252,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [ExampleMenu](../tailwindlabs-headlessui/playground-react-examplemenu.md) |
 | 0.25 | 1 | [A11yDropdown](../leboncoin-spark-web/spark-a11ydropdown.md) |
 | 0.25 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
-| 0.26 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.26 | 2 | [DataAttrsValueContent](../huntabyte-bits-ui/docs-dataattrsvaluecontent.md), [PropsTypeContent](../huntabyte-bits-ui/docs-propstypecontent.md) |
+| 0.26 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.26 | 1 | [DataAttrsValueContentMobile](../huntabyte-bits-ui/docs-dataattrsvaluecontentmobile.md) |
 | 0.26 | 1 | [SeparatorDemo](../huntabyte-bits-ui/docs-separatordemo.md) |
 
@@ -270,7 +264,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `apps/ssr-testing/app/select/page.tsx`
-- Read on 2026-12-02
-- Fingerprint `e35317fd3241`
+- Read on 2026-12-04
+- Fingerprint `378dfed1fe36`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

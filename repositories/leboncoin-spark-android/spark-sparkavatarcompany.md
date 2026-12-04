@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 83.49
+version: 5.1.0
+score: 81.41
 dimensions:
   accessibility: null
   api-design: 0.8055
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.86
@@ -33,18 +33,18 @@ failing:
 similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/image/UserAvatar.kt:SparkUserAvatar
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/card/Card.kt:OutlinedCard
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/card/Card.kt:Card
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/card/Card.kt:ElevatedCard
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/card/Card.kt:Card
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/image/AvatarUser.kt:SparkAvatarUser
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8235bb398a6e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d82c55cec672
 ---
 
 # SparkAvatarCompany
 
-[← all components](../../README.md) · 83.5 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 81.4 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -54,7 +54,7 @@ fingerprint: 8235bb398a6e
 radar-beta
   title SparkAvatarCompany
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["SparkAvatarCompany"]{1.000, 0.805, 0.375, 0.860, 0.333, 1.000, 1.000, 1.000, 1.000, 1.000}
+  curve c["SparkAvatarCompany"]{1.000, 0.805, 0.375, 0.860, 0.000, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -67,9 +67,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 81% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -96,7 +96,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -111,8 +110,8 @@ SparkAvatar                  1 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [CompanyAvatarPlaceholder](spark-companyavatarplaceholder.md) | — | 78.2 |
-| [SparkAvatar](spark-sparkavatar.md) | — | 73.3 |
+| [CompanyAvatarPlaceholder](spark-companyavatarplaceholder.md) | — | 79.6 |
+| [SparkAvatar](spark-sparkavatar.md) | — | 81.3 |
 
 ## How it compares
 
@@ -122,14 +121,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkAvatarCompany: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkUserAvatar: [0.82, 0.51]
-    OutlinedCard: [0.31, 0.23]
-    Card: [0.29, 0.26]
-    ElevatedCard: [0.29, 0.23]
+    SparkUserAvatar: [0.82, 0.52]
+    OutlinedCard: [0.31, 0.81]
+    ElevatedCard: [0.29, 0.81]
+    Card: [0.29, 0.84]
     SparkAvatarUser: [0.21, 0.50]
-    PermanentDrawerSheet: [0.17, 0.58]
-    DismissibleDrawerSheet +4 tied: [0.12, 0.39]
-    Elevated +1 tied: [0.08, 0.10]
+    PermanentDrawerSheet: [0.17, 0.90]
+    DismissibleDrawerSheet +4 tied: [0.12, 0.30]
+    Elevated +1 tied: [0.08, 0.81]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -142,8 +141,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.09 | 1 | [SparkUserAvatar](spark-sparkuseravatar.md) |
 | 0.18 | 1 | [OutlinedCard](spark-outlinedcard.md) |
-| 0.18 | 1 | [Card](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
 | 0.18 | 1 | [ElevatedCard](spark-elevatedcard.md) |
+| 0.18 | 1 | [Card](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
 | 0.19 | 1 | [SparkAvatarUser](spark-sparkavataruser.md) |
 | 0.20 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
 | 0.21 | 5 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](spark-sparkpermanentdrawersheet.md) |
@@ -154,20 +153,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.23 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
 | 0.23 | 1 | [HighlightOutlined](spark-highlightoutlined.md) |
-| 0.24 | 1 | [Illustration](spark-illustration.md) |
+| 0.23 | 1 | [Illustration](spark-illustration.md) |
 | 0.24 | 1 | [NavigationRail](spark-navigationrail.md) |
-| 0.24 | 1 | [SparkNavigationRail](spark-sparknavigationrail.md) |
-| 0.24 | 1 | [ModalNavigationDrawer](spark-modalnavigationdrawer.md) |
 | 0.24 | 2 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](spark-sparkpermanentnavigationdrawer.md) |
 | 0.24 | 1 | [BadgedBox](spark-badgedbox.md) |
+| 0.24 | 1 | [ModalNavigationDrawer](spark-modalnavigationdrawer.md) |
+| 0.24 | 1 | [SparkNavigationRail](spark-sparknavigationrail.md) |
 | 0.24 | 1 | [Ai](spark-ai.md) |
 | 0.24 | 1 | [Horizontal](spark-horizontal.md) |
 | 0.24 | 1 | [TabGroup](spark-tabgroup.md) |
 | 0.24 | 1 | [Vertical](spark-vertical.md) |
 | 0.25 | 1 | [DismissibleNavigationDrawer](spark-dismissiblenavigationdrawer.md) |
 | 0.25 | 1 | [SparkTag](spark-sparktag.md) |
-| 0.25 | 1 | [NavHostSpark](spark-catalog-navhostspark.md) |
 | 0.25 | 1 | [NavigationBar](spark-navigationbar.md) |
+| 0.25 | 1 | [NavHostSpark](spark-catalog-navhostspark.md) |
 | 0.26 | 1 | [UserAvatar](spark-useravatar.md) |
 | 0.26 | 1 | [CenterAlignedTopAppBar](spark-centeralignedtopappbar.md) |
 
@@ -178,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/image/AvatarCompany.kt`
-- Read on 2026-12-02
-- Fingerprint `8235bb398a6e`
+- Read on 2026-12-04
+- Fingerprint `d82c55cec672`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

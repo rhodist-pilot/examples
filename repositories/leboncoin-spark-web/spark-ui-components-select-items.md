@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.8
+score: 76.43
 dimensions:
   accessibility: 0.9048
   api-design: 0.6
   code-quality: 1
   composition: 0.8
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7692
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - edge-case-coverage
@@ -29,7 +29,6 @@ failing:
   - focus-management
   - form-integration
   - input-documentation
-  - peer-dependency-correctness
   - required-input-defaults
   - small-dependency-tree
   - tree-shakability
@@ -42,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/meter/MeterLabel.tsx:Meter.Label
   - leboncoin/spark-web#packages/components/src/progress/ProgressLabel.tsx:Progress.Label
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f26847e0bf4c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 60a69cf764cf
 ---
 
 # Select.Items
 
-[← all components](../../README.md) · 75.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.4 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: f26847e0bf4c
 radar-beta
   title Select.Items
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Select.Items"]{0.905, 1.000, 0.600, 0.563, 0.769, 0.167, 1.000, 0.792, 1.000, 0.000, 0.800, 1.000, 1.000}
+  curve c["Select.Items"]{0.905, 1.000, 0.600, 0.563, 0.769, 0.167, 1.000, 0.882, 1.000, 0.000, 0.800, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 4 | 80% |
@@ -94,15 +93,16 @@ radar-beta
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'children', 'className', 'ref', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: children, className, ref. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -133,14 +133,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Select.Items: [0.93, 0.50] radius: 8, color: #1a7f37
-    ScrollingList.SkipButton: [0.82, 0.42]
+    ScrollingList.SkipButton: [0.82, 0.43]
     Slider.Thumb: [0.56, 0.53]
-    CircularMeter.Label: [0.51, 0.41]
-    Meter.Label +1 tied: [0.34, 0.41]
+    CircularMeter.Label: [0.50, 0.42]
+    Meter.Label +1 tied: [0.34, 0.42]
     Button · playground-vue: [0.15, 0.10]
-    Table.BulkBarClearButton +1 tied: [0.10, 0.48]
+    Table.BulkBarClearButton +1 tied: [0.13, 0.48]
     Dropdown.Popover: [0.09, 0.60]
-    Dialog.CloseButton +1 tied: [0.08, 0.67]
+    Dialog.CloseButton +1 tied: [0.08, 0.66]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -162,8 +162,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 2 | [FileUpload.ItemDeleteTrigger](spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
 | 0.35 | 1 | [IconButton](spark-ui-components-iconbutton.md) |
 | 0.36 | 1 | [AlertDialogProvider](spark-ui-components-alertdialogprovider.md) |
-| 0.36 | 1 | [FileUpload.Dropzone](spark-ui-components-fileupload-dropzone.md) |
 | 0.36 | 1 | [ContextMenuTrigger](../huntabyte-bits-ui/bits-ui-contextmenutrigger.md) |
+| 0.36 | 1 | [FileUpload.Dropzone](spark-ui-components-fileupload-dropzone.md) |
 | 0.36 | 1 | [Breadcrumb.CurrentPage](spark-ui-components-breadcrumb-currentpage.md) |
 | 0.36 | 1 | [A](../huntabyte-bits-ui/docs-a.md) |
 | 0.36 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
@@ -177,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
 | 0.36 | 2 | [MenubarTrigger](../huntabyte-bits-ui/bits-ui-menubartrigger.md), [SelectTrigger](../huntabyte-bits-ui/bits-ui-selecttrigger.md) |
 | 0.36 | 1 | [CircularMeter.Content](spark-ui-components-circularmeter-content.md) |
-| 0.37 | 1 | [MenuSubTrigger](../huntabyte-bits-ui/bits-ui-menusubtrigger.md) |
+| 0.36 | 1 | [MenuSubTrigger](../huntabyte-bits-ui/bits-ui-menusubtrigger.md) |
 | 0.37 | 6 | [CommandGroupHeading](../huntabyte-bits-ui/bits-ui-commandgroupheading.md), [CommandViewport](../huntabyte-bits-ui/bits-ui-commandviewport.md), [DateFieldLabel](../huntabyte-bits-ui/bits-ui-datefieldlabel.md), [DatePickerCalendar](../huntabyte-bits-ui/bits-ui-datepickercalendar.md), [DateRangePickerCalendar](../huntabyte-bits-ui/bits-ui-daterangepickercalendar.md), [DialogDescription](../huntabyte-bits-ui/bits-ui-dialogdescription.md) |
 
 > [!NOTE]
@@ -187,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/select/SelectItems.tsx`
-- Read on 2026-12-02
-- Fingerprint `f26847e0bf4c`
+- Read on 2026-12-04
+- Fingerprint `60a69cf764cf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

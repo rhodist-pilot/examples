@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxLeadingIcon.tsx:Combobox.LeadingIcon
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxItemsGroupContext.tsx:ComboboxGroupProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cb990087e061
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 03953077b131
 ---
 
 # MainTreeProvider
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 25%, below threshold |
@@ -97,12 +97,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Complexity | Code Quality | 60% | No function in the component is too complex to follow. | The most complex function scores 18 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -142,12 +136,12 @@ quadrantChart
     y-axis Low quality --> High quality
     MainTreeProvider: [0.93, 0.50] radius: 8, color: #1a7f37
     IdProvider +2 tied: [0.82, 0.31]
-    Combobox.LeadingIcon +7 tied: [0.74, 0.44]
-    ClearPressResponder +2 tied: [0.24, 0.54]
-    DirectionProvider +1 tied: [0.19, 0.43]
+    Combobox.LeadingIcon +7 tied: [0.74, 0.45]
+    ClearPressResponder +2 tied: [0.25, 0.55]
+    DirectionProvider +1 tied: [0.20, 0.43]
     MotionWrapper: [0.18, 0.55]
-    SizeContextProvider: [0.17, 0.57]
-    DisabledContextProvider: [0.16, 0.57]
+    SizeContextProvider: [0.18, 0.57]
+    DisabledContextProvider: [0.17, 0.57]
     RootLayout: [0.08, 0.10]
 ```
 
@@ -167,14 +161,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.10 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
 | 0.10 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
 | 0.11 | 1 | [RootLayout](playground-react-rootlayout.md) |
-| 0.12 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
+| 0.11 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.12 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
 | 0.12 | 2 | [CloseProvider](headlessui-react-closeprovider.md), [DisabledProvider](headlessui-react-disabledprovider.md) |
 | 0.13 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
 | 0.13 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
+| 0.13 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
 | 0.13 | 1 | [MotionContent](../ant-design-ant-design/antd-motioncontent.md) |
 | 0.13 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
-| 0.13 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
 | 0.13 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
 | 0.14 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
 | 0.14 | 2 | [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md), [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md) |
@@ -187,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/hooks/use-root-containers.tsx`
-- Read on 2026-12-02
-- Fingerprint `cb990087e061`
+- Read on 2026-12-04
+- Fingerprint `03953077b131`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

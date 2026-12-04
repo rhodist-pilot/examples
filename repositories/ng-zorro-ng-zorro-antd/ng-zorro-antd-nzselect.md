@@ -51,9 +51,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/slider/slider.component.ts:NzSlider
   - NG-ZORRO/ng-zorro-antd#components/select/option-item.component.ts:NzOptionItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e892e8915336
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5bf111248a88
 ---
 
 # NzSelect
@@ -83,7 +83,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 37%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 62%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -136,12 +136,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | :--- | :--- |
 | `components/select/select.component.ts:816` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new array unnecessarily. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 3 deep: 0 interactive, 4 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -176,9 +170,9 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzSelect: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzUpload: [0.82, 0.53]
-    NzColorPicker: [0.81, 0.68]
-    NzPagination: [0.78, 0.66]
+    NzUpload: [0.82, 0.60]
+    NzColorPicker: [0.80, 0.68]
+    NzPagination: [0.77, 0.66]
     NzSlider: [0.72, 0.54]
     NzOptionItem: [0.69, 0.57]
     NzOptionContainer: [0.44, 0.68]
@@ -212,8 +206,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.53 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
 | 0.53 | 1 | [NzCalendar](ng-zorro-antd-nzcalendar.md) |
 | 0.54 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
-| 0.54 | 1 | [NzCheckbox](ng-zorro-antd-nzcheckbox.md) |
 | 0.54 | 1 | [NzSelectTopControl](ng-zorro-antd-nzselecttopcontrol.md) |
+| 0.54 | 1 | [NzCheckbox](ng-zorro-antd-nzcheckbox.md) |
 | 0.54 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.54 | 1 | [Slider](ng-zorro-antd-slider.md) |
 | 0.54 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
@@ -224,21 +218,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.55 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
 | 0.55 | 1 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) |
 | 0.55 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
-| 0.55 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.55 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
+| 0.55 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.55 | 1 | [Select](../ant-design-ant-design/antd-select.md) |
 | 0.55 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.55 | 1 | [NzRate](ng-zorro-antd-nzrate.md) |
+| 0.56 | 1 | [Actions](../ant-design-x/ant-design-x-actions.md) |
 | 0.56 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.56 | 1 | [NzInputOtp](ng-zorro-antd-nzinputotp.md) |
-| 0.56 | 1 | [Actions](../ant-design-x/ant-design-x-actions.md) |
 | 0.56 | 1 | [NzMention](ng-zorro-antd-nzmention.md) |
 | 0.56 | 1 | [Cascader](../ant-design-ant-design/antd-cascader.md) |
 
 ## Where these numbers came from
 
 - Source: `components/select/select.component.ts`
-- Read on 2026-12-02
-- Fingerprint `e892e8915336`
+- Read on 2026-12-04
+- Fingerprint `5bf111248a88`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

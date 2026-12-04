@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 60.8
+score: 63.27
 dimensions:
   accessibility: null
   api-design: 0.6
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 12
+  versioning: 1
+findings: 11
 failing:
   - changelog
   - component-description
@@ -29,7 +29,6 @@ failing:
   - edge-case-coverage
   - few-runtime-dependencies
   - input-documentation
-  - semver-compliance
   - state-coverage
   - test-existence
   - typed-inputs
@@ -42,14 +41,14 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/KeyCaster.vue:KeyCaster
   - tusen-ai/naive-ui#src/dropdown/src/DropdownDivider.tsx:DropdownDivider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f3ab9e24dacd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 33c15587d65d
 ---
 
 # FocusDetector
 
-[← all components](../../README.md) · 60.8 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 63.3 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -59,7 +58,7 @@ fingerprint: f3ab9e24dacd
 radar-beta
   title FocusDetector
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["FocusDetector"]{1.000, 0.600, 0.000, 0.000, 0.500, 1.000, 1.000, 1.000, 0.750, 0.333, 1.000}
+  curve c["FocusDetector"]{1.000, 0.600, 0.000, 0.000, 0.500, 1.000, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,11 +73,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -95,7 +94,6 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: onFocus, onBlur. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: onFocus, onBlur. |
@@ -116,9 +114,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,14 +136,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     FocusDetector: [0.93, 0.50] radius: 8, color: #1a7f37
-    DatePicker: [0.82, 0.54]
-    DropdownRenderOption: [0.55, 0.44]
-    MenuDivider: [0.52, 0.61]
-    KeyCaster: [0.46, 0.46]
-    DropdownDivider: [0.29, 0.60]
+    DatePicker: [0.82, 0.55]
+    DropdownRenderOption: [0.55, 0.43]
+    MenuDivider: [0.52, 0.63]
+    KeyCaster: [0.46, 0.41]
+    DropdownDivider: [0.30, 0.61]
     Separator: [0.29, 0.90]
-    Month: [0.24, 0.55]
-    Col: [0.08, 0.55]
+    Month: [0.24, 0.56]
+    Col: [0.08, 0.56]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -184,8 +180,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.27 | 2 | [MenuLabel](../radix-ui-primitives/radix-ui-react-menu-menulabel.md), [ProgressIndicator](../radix-ui-primitives/radix-ui-react-progress-progressindicator.md) |
 | 0.27 | 1 | [FocusTrap](../tailwindlabs-headlessui/headlessui-react-focustrap.md) |
-| 0.27 | 1 | [WaSkeleton](../shoelace-style-webawesome/awesome-me-webawesome-waskeleton.md) |
 | 0.27 | 1 | [LayoutFooter](naive-ui-layoutfooter.md) |
+| 0.27 | 1 | [WaSkeleton](../shoelace-style-webawesome/awesome-me-webawesome-waskeleton.md) |
 | 0.27 | 1 | [CascaderSubmenu](naive-ui-cascadersubmenu.md) |
 | 0.27 | 1 | [PopoverButton](../tailwindlabs-headlessui/headlessui-react-popoverbutton.md) |
 | 0.27 | 1 | [Date](naive-ui-date.md) |
@@ -200,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/_internal/focus-detector/src/FocusDetector.tsx`
-- Read on 2026-12-02
-- Fingerprint `f3ab9e24dacd`
+- Read on 2026-12-04
+- Fingerprint `33c15587d65d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

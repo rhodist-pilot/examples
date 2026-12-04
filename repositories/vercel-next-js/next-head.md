@@ -47,9 +47,9 @@ similar:
   - vercel/next.js#dist/esm/pages/_document.js:NextScript
   - storybookjs/storybook#dist/manager-api/index.js:ManagerProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b052107a7d37
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0685adb0a803
 ---
 
 # Head
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 45%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 59%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 26%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -118,9 +118,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -164,8 +162,8 @@ quadrantChart
     Document · next +1 tied: [0.82, 0.50]
     NextScript · next +1 tied: [0.59, 0.50]
     ManagerProvider: [0.28, 0.55]
-    MeterRoot +1 tied: [0.20, 0.77]
-    RemoveScroll: [0.14, 0.78]
+    MeterRoot +1 tied: [0.20, 0.76]
+    RemoveScroll: [0.14, 0.77]
     ComboboxItemProvider +1 tied: [0.12, 0.84]
     InputIcon: [0.09, 0.82]
     Dialog.CloseButton +1 tied: [0.08, 0.90]
@@ -187,9 +185,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
 | 0.28 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
 | 0.28 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
-| 0.28 | 2 | [CloseProvider](../tailwindlabs-headlessui/headlessui-react-closeprovider.md), [DisabledProvider](../tailwindlabs-headlessui/headlessui-react-disabledprovider.md) |
-| 0.29 | 1 | [EdgeText](../xyflow-xyflow/xyflow-react-edgetext.md) |
+| 0.29 | 2 | [CloseProvider](../tailwindlabs-headlessui/headlessui-react-closeprovider.md), [DisabledProvider](../tailwindlabs-headlessui/headlessui-react-disabledprovider.md) |
 | 0.29 | 1 | [Dropdown](../react-component-dropdown/rc-component-dropdown-dropdown.md) |
+| 0.29 | 1 | [EdgeText](../xyflow-xyflow/xyflow-react-edgetext.md) |
 | 0.29 | 1 | [Cell](../react-component-table/rc-component-table-cell.md) |
 | 0.30 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
 | 0.30 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
@@ -199,8 +197,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [SelectProvider](../leboncoin-spark-web/spark-ui-components-selectprovider.md) |
 | 0.30 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
 | 0.30 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
-| 0.30 | 1 | [Dropdown.Popover](../leboncoin-spark-web/spark-ui-components-dropdown-popover.md) |
 | 0.30 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
+| 0.30 | 1 | [Dropdown.Popover](../leboncoin-spark-web/spark-ui-components-dropdown-popover.md) |
 | 0.31 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
 | 0.31 | 1 | [CircularMeter.Label](../leboncoin-spark-web/spark-ui-components-circularmeter-label.md) |
 | 0.31 | 1 | [PopoverPositioner](../mui-base-ui/base-ui-react-popoverpositioner.md) |
@@ -223,7 +221,7 @@ This page describes version 16.2.11 (installed). The organization also uses thes
 ## Where these numbers came from
 
 - Source: `dist/esm/pages/_document.js`
-- Read on 2026-12-02
-- Fingerprint `b052107a7d37`
+- Read on 2026-12-04
+- Fingerprint `0685adb0a803`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

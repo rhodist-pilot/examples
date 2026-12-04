@@ -46,9 +46,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/anchor/anchor-link.component.ts:NzAnchorLink
   - NG-ZORRO/ng-zorro-antd#components/cascader/cascader-option.component.ts:NzCascaderOption
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 286c2bca4710
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2ed4791f00e1
 ---
 
 # NzFloatButton
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 31%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -116,12 +116,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 98481 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 2 deep: 2 interactive, 3 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -155,11 +149,11 @@ quadrantChart
     NzBreadCrumb: [0.82, 0.90]
     NzSelectItem: [0.39, 0.44]
     NzGraphEdge: [0.26, 0.48]
-    NzAnchorLink: [0.23, 0.79]
-    NzCascaderOption: [0.20, 0.65]
+    NzAnchorLink: [0.24, 0.79]
+    NzCascaderOption: [0.19, 0.65]
     NzColorBlock: [0.13, 0.72]
     NgAntdColorBlock: [0.12, 0.38]
-    NzFloatButtonTop: [0.08, 0.39]
+    InternalMenu: [0.08, 0.52]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -177,44 +171,44 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.38 | 1 | [NzColorBlock](ng-zorro-antd-nzcolorblock.md) |
 | 0.38 | 1 | [NgAntdColorBlock](ng-zorro-antd-ngantdcolorblock.md) |
-| 0.38 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.38 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
+| 0.38 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
 | 0.39 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
 | 0.39 | 1 | [ConfigProvider](../ant-design-ant-design/antd-configprovider.md) |
 | 0.40 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
 | 0.40 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
-| 0.40 | 1 | [Button](../ant-design-ant-design/antd-button.md) |
 | 0.40 | 1 | [FooterItem](ng-zorro-antd-footeritem.md) |
+| 0.40 | 1 | [Button](../ant-design-ant-design/antd-button.md) |
 | 0.40 | 1 | [NzSelectClear](ng-zorro-antd-nzselectclear.md) |
 | 0.40 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.40 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.41 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
-| 0.41 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.41 | 1 | [TooltipTrigger](../radix-ui-primitives/radix-ui-react-tooltip-tooltiptrigger.md) |
+| 0.41 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.41 | 1 | [Link](../tusen-ai-naive-ui/naive-ui-link.md) |
 | 0.41 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
-| 0.41 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.41 | 1 | [Input.Password](../ant-design-ant-design/antd-input-password.md) |
 | 0.41 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
-| 0.41 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
-| 0.41 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
+| 0.41 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.41 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
+| 0.41 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
+| 0.41 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
 | 0.41 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
-| 0.42 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
-| 0.42 | 1 | [NzDivider](ng-zorro-antd-nzdivider.md) |
-| 0.42 | 1 | [NzTag](ng-zorro-antd-nztag.md) |
-| 0.42 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
-| 0.42 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
+| 0.41 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
+| 0.41 | 1 | [NzDivider](ng-zorro-antd-nzdivider.md) |
+| 0.41 | 1 | [NzTag](ng-zorro-antd-nztag.md) |
+| 0.41 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
 | 0.42 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
+| 0.42 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.42 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
-| 0.42 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.42 | 1 | [Chip](../acme-design-system/fixture-feature-vue-indirection-chip.md) |
-| 0.42 | 1 | [RouterLink](../vuejs-router/vue-router-routerlink.md) |
+| 0.42 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
+| 0.42 | 1 | [NzOptionItemGroup](ng-zorro-antd-nzoptionitemgroup.md) |
 
 ## Where these numbers came from
 
 - Source: `components/float-button/float-button.component.ts`
-- Read on 2026-12-02
-- Fingerprint `286c2bca4710`
+- Read on 2026-12-04
+- Fingerprint `2ed4791f00e1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

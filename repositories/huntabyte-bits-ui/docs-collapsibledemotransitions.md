@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/select-demo-custom-anchor.svelte:SelectDemoCustomAnchor
   - huntabyte/bits-ui#docs/src/lib/components/demos/link-preview-demo-transition.svelte:LinkPreviewDemoTransition
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3feae619f889
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bd27cc31a08e
 ---
 
 # CollapsibleDemoTransitions
@@ -122,9 +122,9 @@ Collapsible.Root
 | Component | From | Score |
 | :--- | :--- | ---: |
 | [CaretUpDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretupdown.md) | `phosphor-svelte/lib/CaretUpDown` | 57.5 |
-| [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md) | `bits-ui` | 82.4 |
+| [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md) | `bits-ui` | 83.2 |
 | Collapsible.Root | `bits-ui` | _not audited_ |
-| [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) | `bits-ui` | 82.4 |
+| [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) | `bits-ui` | 83.2 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -139,7 +139,7 @@ quadrantChart
     CollapsibleDemo: [0.82, 0.50]
     ContextMenuDemoTransition +1 tied: [0.39, 0.50]
     SelectDemoCustomAnchor: [0.36, 0.58]
-    LinkPreviewDemoTransition: [0.36, 0.50]
+    LinkPreviewDemoTransition: [0.35, 0.50]
     AvatarDemo: [0.35, 0.58]
     LightSwitch: [0.29, 0.80]
     RadioGroupDemo +2 tied: [0.26, 0.58]
@@ -171,11 +171,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 2 | [DateFieldDemo](docs-datefielddemo.md), [TimeFieldDemo](docs-timefielddemo.md) |
 | 0.18 | 1 | [ContextMenuNestedTest](../sveltejs-kit/tests-contextmenunestedtest.md) |
 | 0.18 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](docs-popoverdemotransition.md) |
-| 0.18 | 1 | [ComboboxDemoTransition](docs-comboboxdemotransition.md) |
 | 0.18 | 1 | [TooltipPopoverTest](../sveltejs-kit/tests-tooltippopovertest.md) |
+| 0.18 | 1 | [ComboboxDemoTransition](docs-comboboxdemotransition.md) |
 | 0.18 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
-| 0.18 | 1 | [ToggleGroupDemo](docs-togglegroupdemo.md) |
 | 0.18 | 1 | [ToggleDemo](docs-toggledemo.md) |
+| 0.18 | 1 | [ToggleGroupDemo](docs-togglegroupdemo.md) |
 | 0.18 | 1 | [DropdownMenuDemoTransition](docs-dropdownmenudemotransition.md) |
 | 0.18 | 1 | [SliderInAccordionTest](../sveltejs-kit/tests-sliderinaccordiontest.md) |
 | 0.18 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-one-time-password-field-page-page.md) |
@@ -195,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/collapsible-demo-transitions.svelte`
-- Read on 2026-12-02
-- Fingerprint `3feae619f889`
+- Read on 2026-12-04
+- Fingerprint `bd27cc31a08e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -30,15 +30,15 @@ failing:
   - theme-compatibility
   - usage-examples
 similar:
-  - leboncoin/spark-ios#Modules/Components/Spinner/Sources/Core/View/Deprecated/SpinnerUIView.swift:SpinnerUIView
   - leboncoin/spark-ios#Modules/Components/Checkbox/Sources/Core/View/UIKit/CheckboxControlUIView.swift:CheckboxControlUIView
   - leboncoin/spark-ios#Modules/Components/Divider/Sources/Core/View/UIKit/Subview/DividerSeparatorUIView.swift:DividerSeparatorUIView
   - leboncoin/spark-ios#Modules/Components/RadioButton/Sources/Core/View/UIKit/RadioButtonToggleUIView.swift:RadioButtonToggleUIView
-  - leboncoin/spark-ios#Modules/Components/Icon/Sources/Core/View/Deprecated/IconUIView.swift:IconUIView
+  - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerTrackUIView.swift:ProgressTrackerTrackUIView
+  - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/FormField/Integration/FormFieldComponentUIView.swift:FormFieldDynamicUIView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5185f844c0d0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 70881b3864e2
 ---
 
 # ProgressBarMainUIViewDeprecated
@@ -61,41 +61,32 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 3 | 22%, below threshold |
 | API Design | 0.10 | 70% | 2 of 2 | 100% |
 | Documentation | 0.10 | 70% | 4 of 5 | 70% |
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 60% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
+| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -125,14 +116,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ProgressBarMainUIViewDeprecated: [0.93, 0.50] radius: 8, color: #1a7f37
-    SpinnerUIView: [0.82, 0.34]
-    CheckboxControlUIView: [0.38, 0.34]
-    DividerSeparatorUIView: [0.30, 0.59]
-    RadioButtonToggleUIView: [0.29, 0.28]
-    IconUIView: [0.26, 0.10]
-    ProgressTrackerTrackUIView: [0.16, 0.29]
-    FormFieldDynamicUIView: [0.14, 0.71]
-    RatingStarUIView: [0.08, 0.52]
+    CheckboxControlUIView: [0.82, 0.20]
+    DividerSeparatorUIView: [0.64, 0.62]
+    RadioButtonToggleUIView: [0.62, 0.10]
+    ProgressTrackerTrackUIView: [0.30, 0.11]
+    FormFieldDynamicUIView: [0.26, 0.83]
+    ProgressBarContainerUIView: [0.16, 0.64]
+    RatingStarUIView: [0.12, 0.51]
+    SparkUISpinner: [0.08, 0.36]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -143,20 +134,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.06 | 1 | [SpinnerUIView](spark-spinneruiview.md) |
 | 0.12 | 1 | [CheckboxControlUIView](spark-checkboxcontroluiview.md) |
 | 0.13 | 1 | [DividerSeparatorUIView](spark-dividerseparatoruiview.md) |
 | 0.13 | 1 | [RadioButtonToggleUIView](spark-radiobuttontoggleuiview.md) |
-| 0.14 | 1 | [IconUIView](spark-iconuiview.md) |
 | 0.15 | 1 | [ProgressTrackerTrackUIView](spark-progresstrackertrackuiview.md) |
 | 0.15 | 1 | [FormFieldDynamicUIView](spark-formfielddynamicuiview.md) |
-| 0.16 | 1 | [RatingStarUIView](spark-ratingstaruiview.md) |
 | 0.16 | 1 | [ProgressBarContainerUIView](spark-progressbarcontaineruiview.md) |
+| 0.16 | 1 | [RatingStarUIView](spark-ratingstaruiview.md) |
 | 0.16 | 1 | [SparkUISpinner](spark-sparkuispinner.md) |
+| 0.17 | 1 | [SpinnerUIView](spark-spinneruiview.md) |
 | 0.18 | 1 | [ButtonUIImageView](spark-buttonuiimageview.md) |
-| 0.18 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
 | 0.18 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
-| 0.19 | 1 | [ButtonUIView](spark-buttonuiview.md) |
+| 0.18 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
 | 0.19 | 1 | [PriceTag](../acme-design-system/installed-pods-sources-storefront-pricetag.md) |
 | 0.19 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.19 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
@@ -176,6 +165,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [SparkUIDivider](spark-sparkuidivider.md) |
 | 0.20 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
 | 0.21 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
+| 0.21 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
+| 0.21 | 1 | [ErrorBoundaryHandler](../vercel-next-js/next-errorboundaryhandler.md) |
 
 > [!NOTE]
 >
@@ -184,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarMainUIViewDeprecated.swift`
-- Read on 2026-12-02
-- Fingerprint `5185f844c0d0`
+- Read on 2026-12-04
+- Fingerprint `70881b3864e2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

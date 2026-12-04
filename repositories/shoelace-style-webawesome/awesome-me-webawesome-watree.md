@@ -47,9 +47,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/breadcrumb/breadcrumb.ts:WaBreadcrumb
   - shoelace-style/webawesome#packages/webawesome/src/components/lightbox-item/lightbox-item.ts:WaLightboxItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dd91fba57eb9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 862cef24d85a
 ---
 
 # WaTree
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 66%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -119,12 +119,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 188675 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 36737 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 7 elements, nested 4 deep: 0 interactive, 0 shown only under a condition, and 3 places where it accepts other content. Read from the source code; the component was never run.
@@ -155,8 +149,8 @@ quadrantChart
     WaTimelineItem: [0.45, 0.81]
     WaAccordion: [0.44, 0.70]
     WaBreadcrumb: [0.41, 0.68]
-    WaLightboxItem: [0.39, 0.90]
-    WaCheckboxGroup: [0.33, 0.83]
+    WaLightboxItem: [0.38, 0.90]
+    WaCheckboxGroup: [0.34, 0.83]
     WaSplitPanel: [0.15, 0.74]
     WaAccordionItem: [0.08, 0.46]
 ```
@@ -176,14 +170,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [WaLightboxItem](awesome-me-webawesome-walightboxitem.md) |
 | 0.39 | 1 | [WaCheckboxGroup](awesome-me-webawesome-wacheckboxgroup.md) |
 | 0.41 | 1 | [WaSplitPanel](awesome-me-webawesome-wasplitpanel.md) |
-| 0.42 | 1 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) |
+| 0.41 | 1 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) |
 | 0.42 | 1 | [WaTimeline](awesome-me-webawesome-watimeline.md) |
 | 0.42 | 1 | [WaScroller](awesome-me-webawesome-wascroller.md) |
 | 0.42 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
 | 0.42 | 1 | [WaBadge](awesome-me-webawesome-wabadge.md) |
 | 0.43 | 1 | [WaDivider](awesome-me-webawesome-wadivider.md) |
-| 0.43 | 1 | [WaRandomContent](awesome-me-webawesome-warandomcontent.md) |
 | 0.43 | 1 | [WaButtonGroup](awesome-me-webawesome-wabuttongroup.md) |
+| 0.43 | 1 | [WaRandomContent](awesome-me-webawesome-warandomcontent.md) |
 | 0.43 | 1 | [NzRibbon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzribbon.md) |
 | 0.43 | 1 | [WaTabPanel](awesome-me-webawesome-watabpanel.md) |
 | 0.44 | 1 | [WaBreadcrumbItem](awesome-me-webawesome-wabreadcrumbitem.md) |
@@ -192,8 +186,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [WaProgressBar](awesome-me-webawesome-waprogressbar.md) |
 | 0.44 | 1 | [WaToast](awesome-me-webawesome-watoast.md) |
 | 0.44 | 1 | [CdkTable](../angular-components/angular-cdk-cdktable.md) |
-| 0.44 | 1 | [WaStepper](awesome-me-webawesome-wastepper.md) |
 | 0.44 | 1 | [WaOption](awesome-me-webawesome-waoption.md) |
+| 0.44 | 1 | [WaStepper](awesome-me-webawesome-wastepper.md) |
 | 0.44 | 1 | [WaInclude](awesome-me-webawesome-wainclude.md) |
 | 0.45 | 1 | [VisuallyHidden](../huntabyte-bits-ui/bits-ui-visuallyhidden.md) |
 | 0.45 | 1 | [WaCallout](awesome-me-webawesome-wacallout.md) |
@@ -213,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/tree/tree.ts`
-- Read on 2026-12-02
-- Fingerprint `dd91fba57eb9`
+- Read on 2026-12-04
+- Fingerprint `862cef24d85a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

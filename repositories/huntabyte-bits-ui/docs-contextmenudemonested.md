@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/combobox-demo.svelte:ComboboxDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/combobox-demo-auto-scroll-delay.svelte:ComboboxDemoAutoScrollDelay
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: db4111a8a47d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 291f397c547c
 ---
 
 # ContextMenuDemoNested
@@ -217,10 +217,10 @@ quadrantChart
     PropsTable: [0.82, 0.90]
     DropdownMenuDemoNested: [0.74, 0.50]
     MenubarDemo: [0.40, 0.50]
-    ComboboxDemo +1 tied: [0.38, 0.50]
+    ComboboxDemo +1 tied: [0.37, 0.50]
     AccordionDemo: [0.35, 0.50]
-    DialogDemoNested: [0.23, 0.70]
-    TooltipDemoSkipDelay: [0.13, 0.50]
+    DialogDemoNested: [0.22, 0.70]
+    TooltipDemoSkipDelay: [0.12, 0.50]
     DataAttrsValueContentMobile: [0.08, 0.84]
 ```
 
@@ -275,7 +275,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/context-menu-demo-nested.svelte`
-- Read on 2026-12-02
-- Fingerprint `db4111a8a47d`
+- Read on 2026-12-04
+- Fingerprint `291f397c547c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

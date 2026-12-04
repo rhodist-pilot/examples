@@ -6,7 +6,7 @@ origin: installed
 owner: sorianorobertc@gmail.com
 ownerSource: manifest
 version: 1.2.3
-score: 52.39
+score: 53.66
 dimensions:
   accessibility: 1
   api-design: 0.1026
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.4375
   i18n: 0
-  performance: 0.7845
+  performance: 1
   resilience: 0.353
   security: 1
   testing: 0
-  token-compliance: 0.4026
+  token-compliance: 0.415
   versioning: null
-findings: 25
+findings: 24
 failing:
   - changelog
   - component-description
@@ -39,7 +39,6 @@ failing:
   - pluralization
   - rtl-layout-awareness
   - shadow-tokens
-  - small-styles
   - spacing-tokens
   - ssr-compatibility
   - test-existence
@@ -55,14 +54,14 @@ similar:
   - sveltejs/kit#tests/src/tests/slider/slider-test-with-labels.svelte:SliderTestWithLabels
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/popper-layer/popper-layer.svelte:PopperLayer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8a2d21f6c771
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b241bd82fb9c
 ---
 
 # Toaster
 
-[← all components](../../README.md) · 52.4 · svelte · wobsoriano/svelte-sonner
+[← all components](../../README.md) · 53.7 · svelte · wobsoriano/svelte-sonner
 
 **Author:** <sorianorobertc@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -72,7 +71,7 @@ fingerprint: 8a2d21f6c771
 radar-beta
   title Toaster
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Toaster"]{1.000, 0.403, 0.103, 0.438, 0.000, 0.784, 0.878, 1.000, 0.000, 0.353, 0.375, 1.000}
+  curve c["Toaster"]{1.000, 0.415, 0.103, 0.438, 0.000, 1.000, 0.878, 1.000, 0.000, 0.353, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -81,13 +80,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 2 of 2 | 100% |
-| Design Token Compliance | 0.12 | 60% | 3 of 8 | 40%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 3 of 8 | 42%, below threshold |
 | API Design | 0.10 | 70% | 0 of 5 | 10%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 7 | 44%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 | 78% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 3 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 35%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -113,25 +112,31 @@ radar-beta
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: onblur (event), onfocus (event), onmouseenter (event), onmousemove (event), onmouseleave (event), ondragend (event), onpointerdown (event), onpointerup (event). |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Right-to-left layout | Internationalization | 0% | Every directional style follows the direction of the text. | Replace the 31 physical directional propert(ies) with logical equivalents (inline-start, inline-end), which follow text direction automatically. |
-| Shadow tokens | Design Token Compliance | 0% | Every shadow value that a design token could carry comes from one. | Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. |
+| Shadow tokens | Design Token Compliance | 0% | Every shadow value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: id, invert, position, hotkey, expand, closeButton, offset, mobileOffset, theme, richColors, duration, visibleToasts, toastOptions, dir, gap, swipeDirections, pauseWhenPageIsHidden, loadingIcon, successIcon, errorIcon, warningIcon, closeIcon, infoIcon, containerAriaLabel, class, closeButtonAriaLabel, onblur, onfocus, onmouseenter, onmousemove, onmouseleave, ondragend, onpointerdown, onpointerup. |
-| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from one. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
+| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Token resolution safety | Design Token Compliance | 2% | Every token the component references renders something sensible if the token is missing. | 116 token references are resolved by name while the component runs and have nothing to fall back on. Give them a fallback value, or reference the token through something the build resolves, so a renamed token cannot silently render the wrong thing. |
-| Style footprint | Performance | 35% | The component's styles stay within the budget. | Styles weigh 18785 bytes against a 8192 byte budget. Remove unused styles, consolidate duplicates, and use token references instead of repeated literals. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Spacing tokens | Design Token Compliance | 50% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 50% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Input defaults | API Design | 62% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Style footprint | Performance | 35% | Styles weigh 18785 bytes against a 8192 byte budget. Remove unused styles, consolidate duplicates, and use token references instead of repeated literals. |
 
 ## Could not be checked
 
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -157,13 +162,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Toaster: [0.93, 0.50] radius: 8, color: #1a7f37
-    PopperLayerForceMount: [0.82, 0.58]
-    FloatingLayerContent: [0.43, 0.73]
-    PopperLayerInner: [0.28, 0.62]
-    SliderTestWithLabels: [0.24, 0.90]
-    PopperLayer: [0.23, 0.63]
-    AlertDialogContent: [0.16, 0.79]
-    DialogContent: [0.14, 0.79]
+    PopperLayerForceMount: [0.82, 0.55]
+    FloatingLayerContent: [0.43, 0.71]
+    PopperLayerInner: [0.28, 0.59]
+    SliderTestWithLabels: [0.23, 0.90]
+    PopperLayer: [0.23, 0.61]
+    AlertDialogContent: [0.15, 0.78]
+    DialogContent: [0.14, 0.78]
     PreviewCardPositioner: [0.08, 0.87]
 ```
 
@@ -189,15 +194,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.57 | 1 | [WaCodeHighlighter](../shoelace-style-webawesome/awesome-me-webawesome-wacodehighlighter.md) |
 | 0.57 | 1 | [TooltipContent](../huntabyte-bits-ui/bits-ui-tooltipcontent.md) |
 | 0.57 | 3 | [ContextMenuContent](../huntabyte-bits-ui/bits-ui-contextmenucontent.md), [LinkPreviewContent](../huntabyte-bits-ui/bits-ui-linkpreviewcontent.md), [MenuSubContent](../huntabyte-bits-ui/bits-ui-menusubcontent.md) |
-| 0.57 | 1 | [MenuSubContentStatic](../huntabyte-bits-ui/bits-ui-menusubcontentstatic.md) |
 | 0.57 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
+| 0.57 | 1 | [MenuSubContentStatic](../huntabyte-bits-ui/bits-ui-menusubcontentstatic.md) |
 | 0.57 | 1 | [NavigationMenuPositioner](../mui-base-ui/base-ui-react-navigationmenupositioner.md) |
 | 0.57 | 2 | [AccordionMultiTest](../sveltejs-kit/tests-accordionmultitest.md), [AccordionSingleTest](../sveltejs-kit/tests-accordionsingletest.md) |
 | 0.57 | 1 | [PopoverContent](../huntabyte-bits-ui/bits-ui-popovercontent.md) |
 | 0.57 | 1 | [SliderTestMulti](../sveltejs-kit/tests-slidertestmulti.md) |
 | 0.57 | 3 | [ContextMenuContentStatic](../huntabyte-bits-ui/bits-ui-contextmenucontentstatic.md), [DropdownMenuContent](../huntabyte-bits-ui/bits-ui-dropdownmenucontent.md), [PopoverContentStatic](../huntabyte-bits-ui/bits-ui-popovercontentstatic.md) |
 | 0.57 | 1 | [AccordionSingleForceMountTest](../sveltejs-kit/tests-accordionsingleforcemounttest.md) |
-| 0.58 | 1 | [DropShadowView](../leboncoin-spark-ios/sparkdemo-dropshadowview.md) |
+| 0.57 | 1 | [DropShadowView](../leboncoin-spark-ios/sparkdemo-dropshadowview.md) |
 | 0.58 | 1 | [SelectViewportTest](../sveltejs-kit/tests-selectviewporttest.md) |
 | 0.58 | 1 | [PageHeader](../huntabyte-bits-ui/docs-pageheader.md) |
 | 0.58 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
@@ -214,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `dist/Toaster.svelte`
-- Read on 2026-12-02
-- Fingerprint `8a2d21f6c771`
+- Read on 2026-12-04
+- Fingerprint `b241bd82fb9c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

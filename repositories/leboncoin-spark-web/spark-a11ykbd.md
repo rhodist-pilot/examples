@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Divider.tsx:A11yDivider
   - leboncoin/spark-web#e2e/a11y/pages/Chip.tsx:A11yChip
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 286824eaaf5b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8287aa717711
 ---
 
 # A11yKbd
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,12 +100,6 @@ radar-beta
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -124,7 +118,7 @@ section
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Kbd](spark-ui-components-kbd.md) | `@spark-ui/components/kbd` | 70.3 |
+| [Kbd](spark-ui-components-kbd.md) | `@spark-ui/components/kbd` | 71.1 |
 
 ## How it compares
 
@@ -171,14 +165,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [A11yAvatar](spark-a11yavatar.md) |
 | 0.18 | 1 | [A11yFileUpload](spark-a11yfileupload.md) |
 | 0.18 | 1 | [A11ySlider](spark-a11yslider.md) |
-| 0.19 | 1 | [NavBottom](../ng-zorro-ng-zorro-antd/ng-zorro-antd-navbottom.md) |
 | 0.19 | 1 | [A11yButton](spark-a11ybutton.md) |
+| 0.19 | 1 | [NavBottom](../ng-zorro-ng-zorro-antd/ng-zorro-antd-navbottom.md) |
 | 0.20 | 1 | [A11yLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.20 | 1 | [A11yTextLink](spark-a11ytextlink.md) |
 | 0.20 | 1 | [SiteHeader](../huntabyte-bits-ui/docs-siteheader.md) |
 | 0.20 | 1 | [A11yTextarea](spark-a11ytextarea.md) |
-| 0.21 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](spark-ui-components-ratingdisplayprovider.md) |
 | 0.21 | 1 | [PortalDemo](../huntabyte-bits-ui/docs-portaldemo.md) |
+| 0.21 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](spark-ui-components-ratingdisplayprovider.md) |
 | 0.21 | 1 | [SelectDemoCustomAnchor](../huntabyte-bits-ui/docs-selectdemocustomanchor.md) |
 | 0.21 | 1 | [A11yIconButton](spark-a11yiconbutton.md) |
 | 0.21 | 1 | [AvatarDemo](../huntabyte-bits-ui/docs-avatardemo.md) |
@@ -188,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 2 | [ContextMenuDemoTransition](../huntabyte-bits-ui/docs-contextmenudemotransition.md), [TooltipDemo](../huntabyte-bits-ui/docs-tooltipdemo.md) |
 | 0.21 | 1 | [LightSwitch](../huntabyte-bits-ui/docs-lightswitch.md) |
 | 0.21 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
-| 0.22 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
+| 0.21 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.22 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
 
 > [!NOTE]
@@ -198,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Kbd.tsx`
-- Read on 2026-12-02
-- Fingerprint `286824eaaf5b`
+- Read on 2026-12-04
+- Fingerprint `8287aa717711`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

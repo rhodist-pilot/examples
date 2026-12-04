@@ -44,9 +44,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combobox/combobox-with-pure-tailwind.vue:ComboboxWithPureTailwind
   - tailwindlabs/headlessui#playgrounds/vue/src/components/switch/switch.vue:Switch
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a9d20c0d0777
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 264ab669a433
 ---
 
 # Tabs
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 43%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 43%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 2 | 40%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -112,12 +112,6 @@ radar-beta
 | :--- | :--- | :--- | :--- |
 | `playgrounds/vue/src/components/tabs/tabs.vue:74` | `vue/no-reserved-component-names` | error | Name "Switch" is reserved. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 13 elements, nested 5 deep: 0 interactive, 1 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -149,7 +143,7 @@ div
 | :--- | :--- | ---: |
 | [Switch](headlessui-vue-switch.md) | `@headlessui/vue` | 80.9 |
 | [SwitchGroup](headlessui-vue-switchgroup.md) | `@headlessui/vue` | 82.0 |
-| [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) | `@headlessui/vue` | 76.3 |
+| [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) | `@headlessui/vue` | 77.0 |
 | [Tab](headlessui-vue-tab.md) | `@headlessui/vue` | 82.2 |
 | [TabGroup](headlessui-vue-tabgroup.md) | `@headlessui/vue` | 78.8 |
 | [TabList](headlessui-vue-tablist.md) | `@headlessui/vue` | 80.8 |
@@ -184,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.14 | 1 | [SimpleTabs](playground-vue-simpletabs.md) |
 | 0.23 | 3 | [ComboboxCountries](playground-vue-comboboxcountries.md), [ComboboxOpenOnFocus](playground-vue-comboboxopenonfocus.md), [ComboboxWithPureTailwind](playground-vue-comboboxwithpuretailwind.md) |
-| 0.23 | 1 | [Switch](playground-vue-switch.md) |
+| 0.24 | 1 | [Switch](playground-vue-switch.md) |
 | 0.24 | 1 | [Listbox](playground-vue-listbox.md) |
 | 0.24 | 1 | [Menu](playground-vue-menu.md) |
 | 0.24 | 1 | [MenuWithTransition](playground-vue-menuwithtransition.md) |
@@ -205,8 +199,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [ComboboxVirtualWithEmptyStates](playground-vue-comboboxvirtualwithemptystates.md) |
 | 0.28 | 1 | [DropdownMenuScrollPaddingTest](../sveltejs-kit/tests-dropdownmenuscrollpaddingtest.md) |
 | 0.28 | 1 | [MultipleElements · playground-vue](playground-vue-playgrounds-vue-src-components-menu-multiple-elements-multipleelements.md) |
-| 0.29 | 2 | [DataAttrsValueContent](../huntabyte-bits-ui/docs-dataattrsvaluecontent.md), [PropsTypeContent](../huntabyte-bits-ui/docs-propstypecontent.md) |
 | 0.29 | 1 | [ConfirmContent](../ant-design-ant-design/antd-confirmcontent.md) |
+| 0.29 | 2 | [DataAttrsValueContent](../huntabyte-bits-ui/docs-dataattrsvaluecontent.md), [PropsTypeContent](../huntabyte-bits-ui/docs-propstypecontent.md) |
 | 0.29 | 2 | [MenuWithFloatingUi](playground-vue-menuwithfloatingui.md), [MenuWithPopper](playground-vue-menuwithpopper.md) |
 | 0.29 | 2 | [RatingGroupDemoNoHover](../huntabyte-bits-ui/docs-ratinggroupdemonohover.md), [RatingGroupDemoRtl](../huntabyte-bits-ui/docs-ratinggroupdemortl.md) |
 | 0.29 | 1 | [TextColorPreview](../leboncoin-spark-web/spark-textcolorpreview.md) |
@@ -225,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/vue/src/components/tabs/tabs.vue`
-- Read on 2026-12-02
-- Fingerprint `a9d20c0d0777`
+- Read on 2026-12-04
+- Fingerprint `264ab669a433`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

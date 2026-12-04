@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/ui/scroll-area.svelte:ScrollArea
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListItems.tsx:ScrollingList.Items
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 638d995a68be
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7bf8ffeeda59
 ---
 
 # Ul
@@ -140,11 +140,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Ul · docs +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Ol · naive-ui +1 tied: [0.82, 0.75]
+    Ol · naive-ui +1 tied: [0.82, 0.78]
     ScrollArea: [0.26, 0.53]
     ScrollingList.Items: [0.25, 0.90]
     Legend: [0.24, 0.73]
-    NzCardTab: [0.12, 0.84]
+    NzCardTab: [0.12, 0.83]
     PopoverContent: [0.10, 0.48]
     PropsBindableBadge +1 tied: [0.09, 0.44]
     TableCaption: [0.08, 0.50]
@@ -181,8 +181,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [AccordionTestIsolated](../sveltejs-kit/tests-accordiontestisolated.md) |
 | 0.23 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
 | 0.23 | 1 | [Img](docs-img.md) |
-| 0.23 | 1 | [Callout](docs-callout.md) |
 | 0.23 | 1 | [AlertDescription](docs-alertdescription.md) |
+| 0.23 | 1 | [Callout](docs-callout.md) |
 | 0.23 | 1 | [NzOptionGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptiongroup.md) |
 | 0.23 | 1 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md) |
 
@@ -193,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/markdown/ul.svelte`
-- Read on 2026-12-02
-- Fingerprint `638d995a68be`
+- Read on 2026-12-04
+- Fingerprint `7bf8ffeeda59`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

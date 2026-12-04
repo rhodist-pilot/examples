@@ -6,7 +6,7 @@ origin: written
 owner: Hunter Johnston
 ownerSource: manifest
 version: 2.22.0
-score: 61.31
+score: 60.88
 dimensions:
   accessibility: null
   api-design: 0.3889
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.8571
+  performance: 0.7857
   resilience: 0.3333
   security: 1
   testing: 0
@@ -43,14 +43,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/steps.svelte:Steps
   - huntabyte/bits-ui#docs/src/lib/components/ui/alert/alert-description.svelte:AlertDescription
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5623f19af885
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2aefed1d9ed7
 ---
 
 # ScrollAreaViewport
 
-[← all components](../../README.md) · 61.3 · svelte · huntabyte/bits-ui
+[← all components](../../README.md) · 60.9 · svelte · huntabyte/bits-ui
 
 **Author:** `Hunter Johnston` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -60,7 +60,7 @@ fingerprint: 5623f19af885
 radar-beta
   title ScrollAreaViewport
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["ScrollAreaViewport"]{1.000, 0.389, 0.071, 0.000, 0.857, 0.917, 1.000, 0.333, 1.000, 1.000, 1.000}
+  curve c["ScrollAreaViewport"]{1.000, 0.389, 0.071, 0.000, 0.786, 0.917, 1.000, 0.333, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 5 | 39%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 | 86% |
+| Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -138,13 +132,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ScrollAreaViewport: [0.93, 0.50] radius: 8, color: #1a7f37
-    CommandGroupItems: [0.82, 0.47]
-    AspectRatio · bits-ui: [0.77, 0.50]
+    CommandGroupItems: [0.82, 0.48]
+    AspectRatio · bits-ui: [0.77, 0.52]
     SelectViewport: [0.36, 0.48]
-    Steps: [0.36, 0.33]
-    AlertDescription: [0.22, 0.33]
-    CommandItem: [0.13, 0.57]
-    ContextMenuTrigger: [0.10, 0.50]
+    Steps: [0.36, 0.35]
+    AlertDescription: [0.22, 0.35]
+    CommandItem: [0.14, 0.58]
+    ContextMenuTrigger: [0.10, 0.52]
     NzListItemMetaDescription: [0.08, 0.90]
 ```
 
@@ -175,8 +169,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
 | 0.22 | 1 | [OnlineIndicator](../leboncoin-spark-android/spark-onlineindicator.md) |
 | 0.22 | 1 | [AspectRatio · @radix-ui/react-aspect-ratio](../radix-ui-primitives/radix-ui-react-aspect-ratio-aspectratio.md) |
-| 0.23 | 15 | [CommandGroupHeading](bits-ui-commandgroupheading.md), [CommandViewport](bits-ui-commandviewport.md), [DateFieldLabel](bits-ui-datefieldlabel.md), [DatePickerCalendar](bits-ui-datepickercalendar.md), [DateRangePickerCalendar](bits-ui-daterangepickercalendar.md), [DialogDescription](bits-ui-dialogdescription.md) and 9 more |
 | 0.23 | 1 | [SegmentedGauge.Track](../leboncoin-spark-web/spark-ui-components-segmentedgauge-track.md) |
+| 0.23 | 15 | [CommandGroupHeading](bits-ui-commandgroupheading.md), [CommandViewport](bits-ui-commandviewport.md), [DateFieldLabel](bits-ui-datefieldlabel.md), [DatePickerCalendar](bits-ui-datepickercalendar.md), [DateRangePickerCalendar](bits-ui-daterangepickercalendar.md), [DialogDescription](bits-ui-dialogdescription.md) and 9 more |
 | 0.23 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.23 | 1 | [CommandList](bits-ui-commandlist.md) |
 
@@ -187,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/scroll-area/components/scroll-area-viewport.svelte`
-- Read on 2026-12-02
-- Fingerprint `5623f19af885`
+- Read on 2026-12-04
+- Fingerprint `2aefed1d9ed7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 85.88
+version: 5.1.0
+score: 86.4
 dimensions:
   accessibility: null
   api-design: 1
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.86
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 6
 failing:
   - component-description
@@ -36,14 +36,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/divider/Divider.kt:TextComposable
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/textfields/AddonScope.kt:TextFieldIcon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d2b288479b55
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9795d626d9d3
 ---
 
 # TextFieldText
 
-[← all components](../../README.md) · 85.9 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 86.4 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -52,8 +52,8 @@ fingerprint: d2b288479b55
 ```mermaid
 radar-beta
   title TextFieldText
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["TextFieldText"]{1.000, 1.000, 0.500, 0.860, 0.333, 0.951, 1.000, 1.000, 0.750, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["TextFieldText"]{1.000, 1.000, 0.500, 0.860, 0.333, 0.951, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,14 +68,14 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 95% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 2 of 2 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -94,7 +94,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -118,7 +117,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TextFieldWithPrefixSuffixButton](spark-catalog-textfieldwithprefixsuffixbutton.md) | 55.2 |
+| [TextFieldWithPrefixSuffixButton](spark-catalog-textfieldwithprefixsuffixbutton.md) | 53.3 |
 
 ## How it compares
 
@@ -128,13 +127,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TextFieldText: [0.93, 0.50] radius: 8, color: #1a7f37
-    HelperText: [0.82, 0.17]
-    SectionHeader: [0.32, 0.22]
-    TextComposable · spark-catalog: [0.28, 0.28]
-    TextComposable · spark: [0.26, 0.39]
-    TextFieldIcon: [0.25, 0.40]
-    CardTexts · spark-catalog +2 tied: [0.20, 0.25]
-    StatisticNumber: [0.20, 0.35]
+    HelperText: [0.82, 0.25]
+    SectionHeader: [0.32, 0.25]
+    TextComposable · spark-catalog: [0.28, 0.25]
+    TextComposable · spark: [0.25, 0.36]
+    TextFieldIcon: [0.25, 0.54]
+    CardTexts · spark-catalog +2 tied: [0.20, 0.22]
+    StatisticNumber: [0.20, 0.34]
     Avatar: [0.08, 0.10]
 ```
 
@@ -146,7 +145,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.19 | 1 | [HelperText](spark-catalog-helpertext.md) |
+| 0.18 | 1 | [HelperText](spark-catalog-helpertext.md) |
 | 0.26 | 1 | [SectionHeader](spark-catalog-sectionheader.md) |
 | 0.27 | 1 | [TextComposable · spark-catalog](spark-catalog-textcomposable.md) |
 | 0.27 | 1 | [TextComposable · spark](spark-textcomposable.md) |
@@ -156,23 +155,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Avatar](../acme-design-system/acme-react-avatar.md) |
 | 0.30 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
 | 0.30 | 1 | [SparkCircularProgressIndicator](spark-sparkcircularprogressindicator.md) |
+| 0.30 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.31 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.31 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
 | 0.31 | 1 | [SingleNumber](../ant-design-ant-design/antd-singlenumber.md) |
 | 0.31 | 1 | [SparkLinearProgressIndicator](spark-sparklinearprogressindicator.md) |
 | 0.31 | 1 | [LinearProgressIndicatorIndeterminate](spark-linearprogressindicatorindeterminate.md) |
 | 0.31 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
-| 0.31 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
-| 0.31 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.31 | 1 | [PriceTag](../acme-storefront/acme-storefront-pricetag.md) |
+| 0.31 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.31 | 1 | [SlotMachineNumber](../tusen-ai-naive-ui/naive-ui-slotmachinenumber.md) |
 | 0.31 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.31 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
 | 0.32 | 1 | [LinearProgressIndicator](spark-linearprogressindicator.md) |
 | 0.32 | 1 | [ToastView](../leboncoin-spark-ios/sparkdemo-toastview.md) |
+| 0.32 | 1 | [Spinner](spark-spinner.md) |
 | 0.32 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
 | 0.32 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
-| 0.32 | 1 | [Spinner](spark-spinner.md) |
 | 0.32 | 1 | [CircularProgressIndicator](spark-circularprogressindicator.md) |
 | 0.32 | 2 | [SliderRange](../radix-ui-primitives/radix-ui-react-slider-sliderrange.md), [SliderTrack](../radix-ui-primitives/radix-ui-react-slider-slidertrack.md) |
 | 0.32 | 1 | [SparkRating](spark-sparkrating.md) |
@@ -189,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/textfields/AddonScope.kt`
-- Read on 2026-12-02
-- Fingerprint `d2b288479b55`
+- Read on 2026-12-04
+- Fingerprint `9795d626d9d3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

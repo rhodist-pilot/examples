@@ -41,9 +41,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/callout/callout.ts:WaCallout
   - shoelace-style/webawesome#packages/webawesome/src/components/button-group/button-group.ts:WaButtonGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: caf3ea707bac
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9e3f026da848
 ---
 
 # WaDivider
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -98,12 +98,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -126,8 +120,8 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaDivider: [0.93, 0.50] radius: 8, color: #1a7f37
-    Divider: [0.82, 0.31]
-    Hr · naive-ui: [0.23, 0.30]
+    Divider: [0.82, 0.35]
+    Hr · naive-ui: [0.23, 0.34]
     WaSkeleton: [0.17, 0.37]
     WaCallout: [0.15, 0.38]
     WaButtonGroup: [0.14, 0.42]
@@ -157,8 +151,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Skeleton.Avatar](../ant-design-ant-design/antd-skeleton-avatar.md) |
 | 0.29 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.30 | 1 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) |
-| 0.30 | 1 | [WaTimeline](awesome-me-webawesome-watimeline.md) |
 | 0.30 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
+| 0.30 | 1 | [WaTimeline](awesome-me-webawesome-watimeline.md) |
 | 0.30 | 1 | [TooltipDemoCustom](../huntabyte-bits-ui/docs-tooltipdemocustom.md) |
 | 0.30 | 1 | [WaFormatBytes](awesome-me-webawesome-waformatbytes.md) |
 | 0.30 | 1 | [WaRelativeTime](awesome-me-webawesome-warelativetime.md) |
@@ -174,9 +168,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [WaProgressBar](awesome-me-webawesome-waprogressbar.md) |
 | 0.31 | 1 | [WaTimelineItem](awesome-me-webawesome-watimelineitem.md) |
 | 0.31 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
-| 0.31 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
 | 0.31 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
 | 0.31 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
+| 0.31 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
 | 0.31 | 1 | [NzImageGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimagegroup.md) |
 | 0.31 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
 
@@ -187,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/divider/divider.ts`
-- Read on 2026-12-02
-- Fingerprint `caf3ea707bac`
+- Read on 2026-12-04
+- Fingerprint `9e3f026da848`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

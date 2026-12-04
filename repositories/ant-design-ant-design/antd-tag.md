@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/collapse/Collapse.tsx:Collapse
   - ant-design/ant-design#components/float-button/FloatButton.tsx:FloatButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a434efe27a5d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c90c7760d99e
 ---
 
 # Tag
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 76% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 19%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -110,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -124,7 +123,7 @@ Wave  text from prop
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) | `../_util/wave` | 67.8 |
+| [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) | `../_util/wave` | 70.0 |
 
 ## What is built on it
 
@@ -145,8 +144,8 @@ quadrantChart
     Breadcrumb.Item: [0.82, 0.54]
     Alert: [0.54, 0.39]
     Space: [0.50, 0.46]
-    Collapse: [0.47, 0.60]
-    FloatButton: [0.42, 0.36]
+    Collapse: [0.46, 0.60]
+    FloatButton: [0.41, 0.36]
     Dropdown.Button: [0.28, 0.56]
     InputNumber: [0.17, 0.54]
     Timeline: [0.08, 0.10]
@@ -169,10 +168,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [InputNumber](antd-inputnumber.md) |
 | 0.34 | 1 | [Timeline](antd-timeline.md) |
 | 0.34 | 1 | [List.Item](antd-list-item.md) |
-| 0.35 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.35 | 1 | [Tabs](antd-tabs.md) |
+| 0.35 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.35 | 1 | [Avatar.Group](antd-avatar-group.md) |
-| 0.36 | 1 | [OverrideProvider](antd-overrideprovider.md) |
+| 0.35 | 1 | [OverrideProvider](antd-overrideprovider.md) |
 | 0.36 | 1 | [BackTop](antd-components-float-button-backtop-backtop.md) |
 | 0.36 | 1 | [PurePanel](antd-components-notification-purepanel-purepanel.md) |
 | 0.37 | 1 | [Input](antd-input.md) |
@@ -187,24 +186,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [Indicator](antd-indicator.md) |
 | 0.38 | 1 | [Card.Meta](antd-card-meta.md) |
 | 0.38 | 1 | [Breadcrumb](antd-breadcrumb.md) |
-| 0.38 | 1 | [Result](antd-result.md) |
 | 0.38 | 1 | [NzSpaceCompact](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzspacecompact.md) |
-| 0.39 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
+| 0.38 | 1 | [Result](antd-result.md) |
+| 0.38 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
 | 0.39 | 1 | [FormItemInput](antd-formiteminput.md) |
 | 0.39 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
 | 0.39 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
 | 0.39 | 1 | [Card](antd-card.md) |
-| 0.39 | 1 | [Badge](antd-badge.md) |
 | 0.39 | 1 | [FileUpload.Trigger](../leboncoin-spark-web/spark-ui-components-fileupload-trigger.md) |
+| 0.39 | 1 | [Badge](antd-badge.md) |
 | 0.39 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.39 | 1 | [Empty](antd-components-empty-index-empty.md) |
 | 0.39 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
-| 0.39 | 1 | [Input.TextArea](antd-input-textarea.md) |
+| 0.39 | 1 | [Stepper.DecrementButton](../leboncoin-spark-web/spark-ui-components-stepper-decrementbutton.md) |
 
 ## Where these numbers came from
 
 - Source: `components/tag/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `a434efe27a5d`
+- Read on 2026-12-04
+- Fingerprint `c90c7760d99e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

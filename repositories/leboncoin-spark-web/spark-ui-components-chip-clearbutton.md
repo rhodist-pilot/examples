@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 71.37
+score: 72
 dimensions:
   accessibility: 0.9063
   api-design: 0.8333
   code-quality: 0.9167
   composition: 0.375
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 0
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7692
   token-compliance: 1
   versioning: 1
-findings: 15
+findings: 14
 failing:
   - component-description
   - composed-content
@@ -31,7 +31,6 @@ failing:
   - input-defaults
   - input-documentation
   - null-tolerance
-  - peer-dependency-correctness
   - semantic-elements
   - small-dependency-tree
   - style-overrides
@@ -45,14 +44,14 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/accessible-icon/page.tsx:Page
   - leboncoin/spark-web#packages/components/src/chip/ChipContent.tsx:Chip.Content
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 01ba565708cb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d02fb57da8a1
 ---
 
 # Chip.ClearButton
 
-[← all components](../../README.md) · 71.4 · react · leboncoin/spark-web
+[← all components](../../README.md) · 72.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -62,7 +61,7 @@ fingerprint: 01ba565708cb
 radar-beta
   title Chip.ClearButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Chip.ClearButton"]{0.906, 1.000, 0.833, 0.563, 0.769, 0.167, 0.917, 0.792, 0.000, 0.000, 0.375, 1.000, 1.000}
+  curve c["Chip.ClearButton"]{0.906, 1.000, 0.833, 0.563, 0.769, 0.167, 0.917, 0.882, 0.000, 0.000, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -98,11 +97,18 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Semantic elements | Accessibility | 50% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What the linter found
 
@@ -111,12 +117,6 @@ radar-beta
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `packages/components/src/chip/ChipClearButton.tsx:43` | `no-unused-expressions` | error | Expected expression to be used |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,14 +151,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Chip.ClearButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    Combobox.ClearButton: [0.82, 0.67]
-    IconButton: [0.79, 0.47]
+    Combobox.ClearButton: [0.82, 0.66]
+    IconButton: [0.79, 0.48]
     InputGroup.ClearButton: [0.74, 0.75]
-    Page: [0.29, 0.10]
-    Chip.Content +1 tied: [0.26, 0.58]
+    Page: [0.30, 0.10]
+    Chip.Content +1 tied: [0.27, 0.58]
     RadioGroup.Radio: [0.17, 0.62]
-    Button · antd: [0.12, 0.78]
-    NzModalClose: [0.08, 0.76]
+    Button · antd: [0.13, 0.75]
+    NzModalClose: [0.08, 0.73]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -189,12 +189,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
 | 0.35 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
 | 0.35 | 1 | [DialogShadowRootTest](../sveltejs-kit/tests-dialogshadowroottest.md) |
+| 0.35 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.35 | 1 | [CollapsibleReplacementTest](../sveltejs-kit/tests-collapsiblereplacementtest.md) |
-| 0.35 | 1 | [TextEditorUIView](../leboncoin-spark-ios/spark-texteditoruiview.md) |
 | 0.35 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.35 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
-| 0.35 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
-| 0.35 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
 | 0.35 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
 | 0.35 | 2 | [Combobox.ItemIndicator](spark-ui-components-combobox-itemindicator.md), [Dropdown.ItemIndicator](spark-ui-components-dropdown-itemindicator.md) |
 | 0.36 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
@@ -203,8 +201,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
 | 0.36 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
 | 0.36 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
-| 0.36 | 1 | [Breadcrumb.CurrentPage](spark-ui-components-breadcrumb-currentpage.md) |
 | 0.36 | 1 | [CollapsibleTrigger](../radix-ui-primitives/radix-ui-react-collapsible-collapsibletrigger.md) |
+| 0.36 | 1 | [Breadcrumb.CurrentPage](spark-ui-components-breadcrumb-currentpage.md) |
+| 0.36 | 1 | [TooltipTriggerTeardownTest](../sveltejs-kit/tests-tooltiptriggerteardowntest.md) |
+| 0.36 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 
 > [!NOTE]
 >
@@ -213,7 +213,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/chip/ChipClearButton.tsx`
-- Read on 2026-12-02
-- Fingerprint `01ba565708cb`
+- Read on 2026-12-04
+- Fingerprint `d02fb57da8a1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 67.49
+score: 69.57
 dimensions:
   accessibility: 1
   api-design: 0.7464
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 13
+  versioning: 1
+findings: 12
 failing:
   - changelog
   - component-description
@@ -29,7 +29,6 @@ failing:
   - few-inputs
   - few-runtime-dependencies
   - input-documentation
-  - semver-compliance
   - simple-functions
   - small-files
   - test-existence
@@ -43,14 +42,14 @@ similar:
   - tusen-ai/naive-ui#src/tabs/src/TabsButton.tsx:TabsButton
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/tabs/tabs.ts:TabPanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1c92c87273df
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e0645711dec3
 ---
 
 # NButton
 
-[← all components](../../README.md) · 67.5 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 69.6 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -60,7 +59,7 @@ fingerprint: 1c92c87273df
 radar-beta
   title NButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["NButton"]{1.000, 1.000, 0.746, 0.143, 0.000, 0.500, 0.645, 1.000, 0.846, 1.000, 0.333, 1.000}
+  curve c["NButton"]{1.000, 1.000, 0.746, 0.143, 0.000, 0.500, 0.645, 1.000, 0.846, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,11 +74,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 65%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 85% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -94,7 +93,6 @@ radar-beta
 | Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 26 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: color, textColor, text, block, loading, disabled, circle, size, ghost, round, secondary, tertiary, quaternary, strong, focusable, keyboard, tag, type, dashed, renderIcon, iconPlacement, attrType, bordered, onClick, nativeFocusBehavior, spinProps. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: slot 'default' was added shipped as a patch bump; ref forwarding was added shipped as a patch bump; slot 'icon' was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 108 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -116,9 +114,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,13 +143,13 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [UploadFile](naive-ui-uploadfile.md) | 57.6 |
-| [Panel](naive-ui-panel.md) | 58.4 |
-| [DynamicInput](naive-ui-dynamicinput.md) | 59.0 |
-| [FilterMenu](naive-ui-filtermenu.md) | 60.7 |
-| [TransferHeader](naive-ui-src-transfer-src-transferheader-transferheader.md) | 61.5 |
-| [Transfer](naive-ui-src-legacy-transfer-src-transfer-transfer.md) | 62.0 |
-| [TabsButton](naive-ui-tabsbutton.md) | 63.0 |
+| [UploadFile](naive-ui-uploadfile.md) | 59.6 |
+| [Panel](naive-ui-panel.md) | 60.9 |
+| [DynamicInput](naive-ui-dynamicinput.md) | 61.4 |
+| [FilterMenu](naive-ui-filtermenu.md) | 63.1 |
+| [TransferHeader](naive-ui-src-transfer-src-transferheader-transferheader.md) | 64.0 |
+| [Transfer](naive-ui-src-legacy-transfer-src-transfer-transfer.md) | 64.5 |
+| [TabsButton](naive-ui-tabsbutton.md) | 65.5 |
 
 ## Measures the same as
 
@@ -171,14 +167,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NButton +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Close: [0.82, 0.57]
-    Icon: [0.59, 0.41]
-    TabsButton: [0.34, 0.40]
-    TabPanel: [0.30, 0.87]
+    Close: [0.82, 0.58]
+    Icon: [0.58, 0.40]
+    TabsButton: [0.34, 0.39]
+    TabPanel: [0.30, 0.86]
     DisclosureButton: [0.17, 0.90]
-    PopoverPanel: [0.10, 0.73]
-    Rect: [0.08, 0.51]
-    WaTab: [0.08, 0.72]
+    PopoverPanel: [0.09, 0.71]
+    WaTab: [0.09, 0.70]
+    Rect: [0.08, 0.52]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -196,11 +192,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [TabPanel](../tailwindlabs-headlessui/headlessui-vue-tabpanel.md) |
 | 0.37 | 1 | [DisclosureButton](../tailwindlabs-headlessui/headlessui-vue-disclosurebutton.md) |
 | 0.37 | 1 | [PopoverPanel](../tailwindlabs-headlessui/headlessui-vue-popoverpanel.md) |
-| 0.37 | 1 | [Rect](naive-ui-rect.md) |
 | 0.37 | 1 | [WaTab](../shoelace-style-webawesome/awesome-me-webawesome-watab.md) |
+| 0.37 | 1 | [Rect](naive-ui-rect.md) |
 | 0.38 | 1 | [NotificationProvider](naive-ui-notificationprovider.md) |
-| 0.38 | 1 | [ConfigProvider](naive-ui-configprovider.md) |
 | 0.38 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
+| 0.38 | 1 | [ConfigProvider](naive-ui-configprovider.md) |
 | 0.38 | 1 | [NSubmenu](naive-ui-nsubmenu.md) |
 | 0.38 | 1 | [Time](naive-ui-time.md) |
 | 0.38 | 1 | [Suffix](naive-ui-suffix.md) |
@@ -209,8 +205,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [Button](../huntabyte-bits-ui/bits-ui-button.md) |
 | 0.39 | 1 | [MenuButton](../tailwindlabs-headlessui/headlessui-vue-menubutton.md) |
 | 0.39 | 1 | [Watermark](naive-ui-watermark.md) |
-| 0.40 | 1 | [PopoverButton](../tailwindlabs-headlessui/headlessui-vue-popoverbutton.md) |
 | 0.40 | 1 | [FormItem](naive-ui-formitem.md) |
+| 0.40 | 1 | [PopoverButton](../tailwindlabs-headlessui/headlessui-vue-popoverbutton.md) |
 | 0.40 | 1 | [ExpandTrigger](naive-ui-expandtrigger.md) |
 | 0.40 | 1 | [BreadcrumbItem](naive-ui-breadcrumbitem.md) |
 | 0.40 | 1 | [DropdownOption](naive-ui-dropdownoption.md) |
@@ -233,7 +229,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/button/src/Button.tsx`
-- Read on 2026-12-02
-- Fingerprint `1c92c87273df`
+- Read on 2026-12-04
+- Fingerprint `e0645711dec3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

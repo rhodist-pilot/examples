@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/pin-input-demo.svelte:PinInputDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/rating-group-demo.svelte:RatingGroupDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: da63c3c8e188
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e265a651d3e6
 ---
 
 # CalendarDemo
@@ -192,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/calendar-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `da63c3c8e188`
+- Read on 2026-12-04
+- Fingerprint `e265a651d3e6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

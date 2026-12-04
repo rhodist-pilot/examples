@@ -40,12 +40,12 @@ similar:
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-scroll-container-test.svelte:TooltipScrollContainerTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-custom.svelte:TooltipDemoCustom
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/prop-copy.svelte:PropCopy
-  - sveltejs/kit#tests/src/tests/tooltip/tooltip-trigger-teardown-test.svelte:TooltipTriggerTeardownTest
   - sveltejs/kit#tests/src/tests/dialog/dialog-shadow-root-test.svelte:DialogShadowRootTest
+  - sveltejs/kit#tests/src/tests/tooltip/tooltip-trigger-teardown-test.svelte:TooltipTriggerTeardownTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6dde2f05744e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b5b4e7b23e27
 ---
 
 # DialogShadowFieldTest
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 83% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,12 +102,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, boundary. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 7 elements, nested 4 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -132,11 +126,11 @@ Dialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 81.6 |
-| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 66.8 |
+| [Dialog.Content](../leboncoin-spark-web/spark-ui-components-dialog-content.md) | `bits-ui` | 82.3 |
+| [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md) | `bits-ui` | 67.6 |
 | Dialog.Root | `bits-ui` | _not audited_ |
-| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `bits-ui` | 73.9 |
-| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `bits-ui` | 80.3 |
+| [Dialog.Title](../leboncoin-spark-web/spark-ui-components-dialog-title.md) | `bits-ui` | 74.6 |
+| [Dialog.Trigger](../leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | `bits-ui` | 81.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -151,8 +145,8 @@ quadrantChart
     TooltipScrollContainerTest: [0.82, 0.48]
     TooltipDemoCustom: [0.41, 0.10]
     PropCopy: [0.23, 0.30]
-    TooltipTriggerTeardownTest: [0.19, 0.48]
     DialogShadowRootTest: [0.19, 0.55]
+    TooltipTriggerTeardownTest: [0.19, 0.48]
     ComboboxTriggerInputTest +1 tied: [0.11, 0.54]
     AvatarTest: [0.08, 0.35]
     RadioGroupDemo +2 tied: [0.08, 0.15]
@@ -169,15 +163,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.12 | 1 | [TooltipScrollContainerTest](tests-tooltipscrollcontainertest.md) |
 | 0.16 | 1 | [TooltipDemoCustom](../huntabyte-bits-ui/docs-tooltipdemocustom.md) |
 | 0.18 | 1 | [PropCopy](../huntabyte-bits-ui/docs-propcopy.md) |
-| 0.19 | 1 | [TooltipTriggerTeardownTest](tests-tooltiptriggerteardowntest.md) |
 | 0.19 | 1 | [DialogShadowRootTest](tests-dialogshadowroottest.md) |
+| 0.19 | 1 | [TooltipTriggerTeardownTest](tests-tooltiptriggerteardowntest.md) |
 | 0.20 | 2 | [ComboboxTriggerInputTest](tests-comboboxtriggerinputtest.md), [SelectChildTriggerTest](tests-selectchildtriggertest.md) |
 | 0.20 | 1 | [AvatarTest](tests-avatartest.md) |
 | 0.20 | 3 | [RadioGroupDemo](../huntabyte-bits-ui/docs-radiogroupdemo.md), [RadioGroupDemoDisabled](../huntabyte-bits-ui/docs-radiogroupdemodisabled.md), [RadioGroupDemoReadonly](../huntabyte-bits-ui/docs-radiogroupdemoreadonly.md) |
 | 0.20 | 2 | [ContextMenuDemoTransition](../huntabyte-bits-ui/docs-contextmenudemotransition.md), [TooltipDemo](../huntabyte-bits-ui/docs-tooltipdemo.md) |
 | 0.20 | 1 | [AccordionDemoCustomItem](../huntabyte-bits-ui/docs-accordiondemocustomitem.md) |
-| 0.20 | 1 | [LinkPreviewDemoTransition](../huntabyte-bits-ui/docs-linkpreviewdemotransition.md) |
 | 0.20 | 1 | [AccordionTestIsolated](tests-accordiontestisolated.md) |
+| 0.20 | 1 | [LinkPreviewDemoTransition](../huntabyte-bits-ui/docs-linkpreviewdemotransition.md) |
 | 0.20 | 1 | [AvatarDemo](../huntabyte-bits-ui/docs-avatardemo.md) |
 | 0.20 | 1 | [SelectDemoCustomAnchor](../huntabyte-bits-ui/docs-selectdemocustomanchor.md) |
 | 0.20 | 1 | [AlertDialogDemo](../huntabyte-bits-ui/docs-alertdialogdemo.md) |
@@ -206,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/dialog/dialog-shadow-field-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `6dde2f05744e`
+- Read on 2026-12-04
+- Fingerprint `b5b4e7b23e27`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

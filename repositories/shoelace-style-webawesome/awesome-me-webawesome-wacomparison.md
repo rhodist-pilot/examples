@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/date-picker/src/panel/monthrange.tsx:Monthrange
   - tusen-ai/naive-ui#src/date-picker/src/panel/datetime.tsx:Datetime
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6c9467a225c6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 19d92c428d79
 ---
 
 # WaComparison
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 137394 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 28576 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 9 elements, nested 4 deep: 0 interactive, 0 shown only under a condition, and 3 places where it accepts other content. Read from the source code; the component was never run.
@@ -147,14 +141,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaComparison: [0.93, 0.50] radius: 8, color: #1a7f37
-    Date: [0.82, 0.15]
-    Month: [0.31, 0.28]
-    NzListItemMetaAvatar: [0.29, 0.38]
-    Monthrange: [0.26, 0.10]
-    Datetime: [0.25, 0.35]
-    TransferHeader: [0.15, 0.29]
-    DatePicker: [0.15, 0.27]
-    ScrollAreaScrollbarShared: [0.08, 0.14]
+    Date: [0.82, 0.17]
+    Month: [0.30, 0.32]
+    NzListItemMetaAvatar: [0.29, 0.36]
+    Monthrange: [0.26, 0.12]
+    Datetime: [0.24, 0.40]
+    TransferHeader: [0.15, 0.32]
+    DatePicker: [0.14, 0.30]
+    ScrollAreaScrollbarShared: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -175,8 +169,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [ScrollAreaScrollbarShared](../huntabyte-bits-ui/bits-ui-scrollareascrollbarshared.md) |
 | 0.36 | 1 | [Daterange](../tusen-ai-naive-ui/naive-ui-daterange.md) |
 | 0.36 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
-| 0.36 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
 | 0.36 | 1 | [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) |
+| 0.36 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
 | 0.36 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.36 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
 | 0.36 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
@@ -193,9 +187,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [CommandGroupItems](../huntabyte-bits-ui/bits-ui-commandgroupitems.md) |
 | 0.37 | 1 | [WaScroller](awesome-me-webawesome-wascroller.md) |
 | 0.37 | 1 | [AspectRatio](../huntabyte-bits-ui/bits-ui-aspectratio.md) |
-| 0.38 | 1 | [Clear](../tusen-ai-naive-ui/naive-ui-clear.md) |
-| 0.38 | 1 | [WaProgressBar](awesome-me-webawesome-waprogressbar.md) |
+| 0.37 | 1 | [Clear](../tusen-ai-naive-ui/naive-ui-clear.md) |
 | 0.38 | 1 | [FooterCol](../ng-zorro-ng-zorro-antd/ng-zorro-antd-footercol.md) |
+| 0.38 | 1 | [WaProgressBar](awesome-me-webawesome-waprogressbar.md) |
 | 0.38 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
 | 0.38 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.38 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/comparison/comparison.ts`
-- Read on 2026-12-02
-- Fingerprint `6c9467a225c6`
+- Read on 2026-12-04
+- Fingerprint `19d92c428d79`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

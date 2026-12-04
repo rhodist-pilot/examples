@@ -46,9 +46,9 @@ similar:
   - sveltejs/kit#tests/src/tests/time-field/time-field-test.svelte:TimeFieldTest
   - sveltejs/kit#tests/src/tests/range-calendar/range-calendar-test.svelte:RangeCalendarTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 38c399742b99
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 601c0a14bbf1
 ---
 
 # DateRangeFieldTest
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -107,12 +107,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -190,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 2 | [ToggleGroupMultiTest](tests-togglegroupmultitest.md), [ToggleGroupTest](tests-togglegrouptest.md) |
 | 0.24 | 1 | [DialogScrollbarGutterTest](tests-dialogscrollbarguttertest.md) |
 | 0.24 | 1 | [SeparatorTest](tests-separatortest.md) |
-| 0.25 | 1 | [SelectSettlingContentTest](tests-selectsettlingcontenttest.md) |
+| 0.24 | 1 | [SelectSettlingContentTest](tests-selectsettlingcontenttest.md) |
 | 0.25 | 1 | [DialogNestedTest](tests-dialognestedtest.md) |
 | 0.25 | 1 | [DialogSingleFocusableTest](tests-dialogsinglefocusabletest.md) |
 | 0.26 | 1 | [LinkPreviewTest](tests-linkpreviewtest.md) |
@@ -202,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [TooltipDemoCustom](../huntabyte-bits-ui/docs-tooltipdemocustom.md) |
 | 0.26 | 1 | [DatePickerDemo](../huntabyte-bits-ui/docs-datepickerdemo.md) |
 | 0.26 | 1 | [SelectViewportTest](tests-selectviewporttest.md) |
-| 0.26 | 1 | [TooltipForceMountTest](tests-tooltipforcemounttest.md) |
+| 0.26 | 1 | [DropdownMenuScrollPaddingTest](tests-dropdownmenuscrollpaddingtest.md) |
 
 > [!NOTE]
 >
@@ -211,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/date-range-field/date-range-field-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `38c399742b99`
+- Read on 2026-12-04
+- Fingerprint `601c0a14bbf1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

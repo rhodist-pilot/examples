@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 81.65
+score: 80.91
 dimensions:
   accessibility: null
   api-design: 0.5
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.88
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 6
 failing:
   - component-description
@@ -31,19 +31,19 @@ failing:
   - usage-examples
 similar:
   - leboncoin/spark-ios#Modules/Components/Tab/Sources/Core/View/Deprecated/SwiftUI/TabEqualSizeViewDeprecated.swift:TabEqualSizeViewDeprecated
-  - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarContentViewDeprecated.swift:ProgressBarContentViewDeprecated
   - rhodist-pilot/primitives#apps/ssr-testing/app/password-toggle-field/page.tsx:Page
+  - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarContentViewDeprecated.swift:ProgressBarContentViewDeprecated
   - leboncoin/spark-web#packages/components/src/rating-display/RatingDisplayStar.tsx:RatingDisplayStar
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/full-page-examples/full-page-transition.tsx:Shell
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e46cf289b7b3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9d00d1208def
 ---
 
 # TabApportionsSizeViewDeprecated
 
-[← all components](../../README.md) · 81.7 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 80.9 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -52,8 +52,8 @@ fingerprint: e46cf289b7b3
 ```mermaid
 radar-beta
   title TabApportionsSizeViewDeprecated
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
-  curve c["TabApportionsSizeViewDeprecated"]{1.000, 0.500, 0.400, 0.880, 1.000, 1.000, 1.000, 0.375, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
+  curve c["TabApportionsSizeViewDeprecated"]{1.000, 0.500, 0.400, 0.880, 1.000, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -61,23 +61,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 5 | 40%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+4 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -89,13 +87,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -119,7 +110,7 @@ ZStack                                2 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TabBackgroundLineDeprecated](sparkcomponenttab-tabbackgroundlinedeprecated.md) | — | 71.7 |
+| [TabBackgroundLineDeprecated](sparkcomponenttab-tabbackgroundlinedeprecated.md) | — | 82.7 |
 
 ## What is built on it
 
@@ -145,12 +136,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TabApportionsSizeViewDeprecated +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    ProgressBarContentViewDeprecated: [0.82, 0.49]
-    Page · repo/ssr-testing: [0.78, 0.10]
-    RatingDisplayStar: [0.53, 0.45]
-    Shell: [0.52, 0.16]
-    Home · playground-react: [0.41, 0.16]
-    Home · playground-react: [0.28, 0.13]
+    Page · repo/ssr-testing: [0.82, 0.10]
+    ProgressBarContentViewDeprecated: [0.81, 0.49]
+    RatingDisplayStar: [0.54, 0.46]
+    Shell: [0.51, 0.16]
+    Home · playground-react: [0.40, 0.16]
+    Home · playground-react: [0.28, 0.14]
     Home · playground-react +2 tied: [0.10, 0.17]
     PurePanel: [0.08, 0.41]
 ```
@@ -164,8 +155,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.00 | 1 | [TabEqualSizeViewDeprecated](sparkcomponenttab-tabequalsizeviewdeprecated.md) |
-| 0.20 | 1 | [ProgressBarContentViewDeprecated](sparkcomponentprogressbar-progressbarcontentviewdeprecated.md) |
 | 0.20 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-password-toggle-field-page-page.md) |
+| 0.20 | 1 | [ProgressBarContentViewDeprecated](sparkcomponentprogressbar-progressbarcontentviewdeprecated.md) |
 | 0.20 | 1 | [RatingDisplayStar](../leboncoin-spark-web/spark-ui-components-ratingdisplaystar.md) |
 | 0.20 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.21 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
@@ -195,7 +186,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-multiple-elements-home.md) |
 | 0.25 | 1 | [ProgressTrackerIndicatorView](sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
 | 0.25 | 1 | [SegmentedGaugeSegmentUIView](spark-segmentedgaugesegmentuiview.md) |
-| 0.25 | 2 | [BorderIllustrationView](sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](sparkdemo-borderradiusillustrationview.md) |
+| 0.25 | 1 | [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
+| 0.25 | 1 | [BorderIllustrationView](sparkdemo-borderillustrationview.md) |
 
 > [!NOTE]
 >
@@ -204,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Tab/Sources/Core/View/Deprecated/SwiftUI/TabApportionsSizeViewDeprecated.swift`
-- Read on 2026-12-02
-- Fingerprint `e46cf289b7b3`
+- Read on 2026-12-04
+- Fingerprint `9d00d1208def`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

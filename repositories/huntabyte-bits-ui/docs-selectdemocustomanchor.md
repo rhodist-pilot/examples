@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/light-switch.svelte:LightSwitch
   - huntabyte/bits-ui#docs/src/lib/components/demos/radio-group-demo.svelte:RadioGroupDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a6b278ccd500
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7b0b951c76fd
 ---
 
 # SelectDemoCustomAnchor
@@ -172,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 2 | [CheckboxDemo](docs-checkboxdemo.md), [LabelDemo](docs-labeldemo.md) |
 | 0.13 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.13 | 1 | [ComboboxDemoTransition](docs-comboboxdemotransition.md) |
-| 0.14 | 2 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md) |
+| 0.13 | 2 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md) |
 
 > [!NOTE]
 >
@@ -181,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/select-demo-custom-anchor.svelte`
-- Read on 2026-12-02
-- Fingerprint `a6b278ccd500`
+- Read on 2026-12-04
+- Fingerprint `7b0b951c76fd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

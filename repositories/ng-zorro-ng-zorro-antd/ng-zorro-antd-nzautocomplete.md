@@ -46,9 +46,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/space/space.component.ts:NzSpace
   - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handle.component.ts:NzResizeHandle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ac37bb074778
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9aace9a4a2bb
 ---
 
 # NzAutocomplete
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 31%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -107,12 +107,6 @@ radar-beta
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 6 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Typed inputs | API Design | 56% | Every input declares its type. | Add types to every public input. Untyped: nzOverlayClassName, nzDefaultActiveFirstOption, nzBackfill, nzDropdownMatchSelectWidth. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -145,10 +139,10 @@ quadrantChart
     NzCodeEditor: [0.82, 0.11]
     NzCronExpression: [0.80, 0.31]
     NzAffix: [0.36, 0.10]
-    NzSpace: [0.24, 0.31]
-    NzResizeHandle: [0.22, 0.46]
-    NzSpin: [0.15, 0.49]
-    UploadTrigger: [0.09, 0.23]
+    NzSpace: [0.23, 0.31]
+    NzResizeHandle: [0.20, 0.46]
+    NzSpin: [0.14, 0.49]
+    UploadTrigger: [0.09, 0.34]
     NzNotificationContainer: [0.08, 0.21]
 ```
 
@@ -166,45 +160,45 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.34 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.35 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
-| 0.36 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
+| 0.35 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
 | 0.36 | 1 | [NzNotificationContainer](ng-zorro-antd-nznotificationcontainer.md) |
 | 0.36 | 1 | [WaMarkdown](../shoelace-style-webawesome/awesome-me-webawesome-wamarkdown.md) |
 | 0.36 | 1 | [GridItem](../tusen-ai-naive-ui/naive-ui-griditem.md) |
 | 0.36 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
 | 0.36 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
-| 0.37 | 1 | [Affix](../tusen-ai-naive-ui/naive-ui-affix.md) |
-| 0.37 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
+| 0.36 | 1 | [Affix](../tusen-ai-naive-ui/naive-ui-affix.md) |
+| 0.36 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
 | 0.37 | 1 | [NzModalTitle](ng-zorro-antd-nzmodaltitle.md) |
-| 0.37 | 1 | [NzSliderTrack](ng-zorro-antd-nzslidertrack.md) |
-| 0.37 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.37 | 1 | [Tabs](../acme-design-system/fixture-feature-vue-compound-tabs.md) |
+| 0.37 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.37 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
+| 0.37 | 1 | [NzSliderTrack](ng-zorro-antd-nzslidertrack.md) |
 | 0.37 | 1 | [NzAnchor](ng-zorro-antd-nzanchor.md) |
 | 0.37 | 1 | [NzMessageContainer](ng-zorro-antd-nzmessagecontainer.md) |
-| 0.38 | 1 | [Col · antd](../ant-design-ant-design/antd-col.md) |
-| 0.38 | 1 | [MessageProvider](../tusen-ai-naive-ui/naive-ui-messageprovider.md) |
-| 0.38 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
-| 0.38 | 1 | [SparkAdaptiveUIStackView](../leboncoin-spark-ios/spark-sparkadaptiveuistackview.md) |
-| 0.38 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
+| 0.37 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
+| 0.37 | 1 | [MessageProvider](../tusen-ai-naive-ui/naive-ui-messageprovider.md) |
+| 0.37 | 1 | [Col · antd](../ant-design-ant-design/antd-col.md) |
 | 0.38 | 1 | [NzListItemMetaAvatar](ng-zorro-antd-nzlistitemmetaavatar.md) |
-| 0.38 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
-| 0.38 | 1 | [PasswordToggleField](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefield.md) |
+| 0.38 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
+| 0.38 | 1 | [SparkAdaptiveUIStackView](../leboncoin-spark-ios/spark-sparkadaptiveuistackview.md) |
 | 0.38 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
-| 0.38 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
+| 0.38 | 1 | [PasswordToggleField](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefield.md) |
 | 0.38 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
-| 0.38 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
 | 0.38 | 1 | [WaResizeObserver](../shoelace-style-webawesome/awesome-me-webawesome-waresizeobserver.md) |
-| 0.38 | 1 | [NzGraph](ng-zorro-antd-nzgraph.md) |
+| 0.38 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
+| 0.38 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
+| 0.38 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.38 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
+| 0.38 | 1 | [NzGraph](ng-zorro-antd-nzgraph.md) |
 | 0.38 | 1 | [NzTimeline](ng-zorro-antd-nztimeline.md) |
-| 0.38 | 1 | [Col · naive-ui](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.38 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
+| 0.38 | 1 | [Col · naive-ui](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.38 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
 
 ## Where these numbers came from
 
 - Source: `components/auto-complete/autocomplete.component.ts`
-- Read on 2026-12-02
-- Fingerprint `ac37bb074778`
+- Read on 2026-12-04
+- Fingerprint `9aace9a4a2bb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

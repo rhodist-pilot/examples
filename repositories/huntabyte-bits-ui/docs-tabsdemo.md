@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/avatar-demo-link-preview.svelte:AvatarDemoLinkPreview
   - huntabyte/bits-ui#docs/src/lib/components/demos/link-preview-demo.svelte:LinkPreviewDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 317c8739872d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fe1fc856c441
 ---
 
 # TabsDemo
@@ -160,10 +160,10 @@ div
 | Component | From | Score |
 | :--- | :--- | ---: |
 | [Airplane](../haruaki07-phosphor-svelte/a/phosphor-svelte-airplane.md) | `phosphor-svelte/lib/Airplane` | 57.5 |
-| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 81.1 |
-| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 81.0 |
+| [Tabs.Content](../leboncoin-spark-web/spark-ui-components-tabs-content.md) | `bits-ui` | 81.8 |
+| [Tabs.List](../leboncoin-spark-web/spark-ui-components-tabs-list.md) | `bits-ui` | 81.7 |
 | Tabs.Root | `bits-ui` | _not audited_ |
-| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 82.7 |
+| [Tabs.Trigger](../leboncoin-spark-web/spark-ui-components-tabs-trigger.md) | `bits-ui` | 83.5 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -178,7 +178,7 @@ quadrantChart
     Page · repo/ssr-testing: [0.82, 0.34]
     CollapsibleHiddenUntilFoundDemo: [0.72, 0.50]
     SeparatorDemo: [0.47, 0.53]
-    AvatarDemoLinkPreview +1 tied: [0.43, 0.50]
+    AvatarDemoLinkPreview +1 tied: [0.44, 0.50]
     BitsConfigTest: [0.13, 0.90]
     Page · repo/ssr-testing: [0.08, 0.39]
     PopoverDemoHover: [0.08, 0.67]
@@ -209,8 +209,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
 | 0.25 | 1 | [SizesExample](../leboncoin-spark-android/spark-catalog-sizesexample.md) |
 | 0.25 | 1 | [AppearExample](../tailwindlabs-headlessui/playground-react-appearexample.md) |
-| 0.25 | 1 | [FiveSegmentTypesExample](../leboncoin-spark-android/spark-catalog-fivesegmenttypesexample.md) |
 | 0.25 | 1 | [AccordionDemoCheckoutSteps](docs-accordiondemocheckoutsteps.md) |
+| 0.25 | 1 | [FiveSegmentTypesExample](../leboncoin-spark-android/spark-catalog-fivesegmenttypesexample.md) |
 | 0.25 | 1 | [DialogDemoNested](docs-dialogdemonested.md) |
 | 0.25 | 1 | [Index](../tailwindlabs-headlessui/playground-react-index.md) |
 | 0.25 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-portal-page-page.md) |
@@ -236,7 +236,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/tabs-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `317c8739872d`
+- Read on 2026-12-04
+- Fingerprint `fe1fc856c441`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

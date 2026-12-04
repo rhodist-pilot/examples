@@ -39,15 +39,15 @@ failing:
   - usage-examples
   - usage-guidance
 similar:
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipOutlined.kt:ChipOutlined
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/chips/ChipTinted.kt:ChipTinted
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/UpNavigationIcon.kt:UpNavigationIcon
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/NavigationRailItem.kt:NavigationRailItem
   - ant-design/ant-design#components/color-picker/components/ColorAlphaInput.tsx:ColorAlphaInput
   - ant-design/ant-design#components/color-picker/components/ColorHexInput.tsx:ColorHexInput
-  - ant-design/ant-design#components/transfer/search.tsx:Transfer.Search
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d387077d34a5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cf6204c05da3
 ---
 
 # ColorClear
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 20%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -98,7 +98,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 48 runtime dependencies against a threshold of 3. |
 | Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, value, onChange, className, style, disabled. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -111,7 +111,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,14 +132,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ColorClear: [0.93, 0.50] radius: 8, color: #1a7f37
-    UpNavigationIcon: [0.82, 0.76]
-    NavigationRailItem: [0.78, 0.90]
-    ColorAlphaInput +1 tied: [0.78, 0.46]
-    Transfer.Search: [0.71, 0.60]
-    AddButton: [0.42, 0.48]
-    CopyCodeButton: [0.38, 0.49]
-    ColorSteppers: [0.18, 0.45]
-    TextFieldIconButton: [0.08, 0.74]
+    ChipOutlined +1 tied: [0.82, 0.84]
+    UpNavigationIcon: [0.53, 0.77]
+    ColorAlphaInput +1 tied: [0.50, 0.46]
+    NavigationRailItem: [0.49, 0.90]
+    Transfer.Search: [0.46, 0.60]
+    AddButton: [0.26, 0.48]
+    CopyCodeButton: [0.24, 0.49]
+    ColorSteppers: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -151,9 +150,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
+| 0.32 | 2 | [ChipOutlined](../leboncoin-spark-android/spark-chipoutlined.md), [ChipTinted](../leboncoin-spark-android/spark-chiptinted.md) |
 | 0.34 | 1 | [UpNavigationIcon](../leboncoin-spark-android/spark-upnavigationicon.md) |
-| 0.34 | 1 | [NavigationRailItem](../leboncoin-spark-android/spark-navigationrailitem.md) |
 | 0.34 | 2 | [ColorAlphaInput](antd-coloralphainput.md), [ColorHexInput](antd-colorhexinput.md) |
+| 0.34 | 1 | [NavigationRailItem](../leboncoin-spark-android/spark-navigationrailitem.md) |
 | 0.34 | 1 | [Transfer.Search](antd-transfer-search.md) |
 | 0.35 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
 | 0.35 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
@@ -163,29 +163,28 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
 | 0.37 | 2 | [RadioButton](../leboncoin-spark-android/spark-radiobutton.md), [Standalone · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-standalone.md) |
 | 0.37 | 1 | [ConfiguredChip](../leboncoin-spark-android/spark-catalog-configuredchip.md) |
-| 0.37 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
 | 0.37 | 1 | [Tab](../leboncoin-spark-android/spark-tab.md) |
-| 0.38 | 2 | [Checkbox](../leboncoin-spark-android/spark-checkbox.md), [Standalone · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
+| 0.37 | 2 | [Checkbox](../leboncoin-spark-android/spark-checkbox.md), [Standalone · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
 | 0.38 | 1 | [IconButton](../leboncoin-spark-android/spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
 | 0.38 | 1 | [SwitchLabelled](../leboncoin-spark-android/spark-switchlabelled.md) |
 | 0.38 | 1 | [CollapsibleTrigger](../radix-ui-primitives/radix-ui-react-collapsible-collapsibletrigger.md) |
 | 0.38 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
-| 0.39 | 1 | [SparkUICard](../leboncoin-spark-ios/spark-sparkuicard.md) |
 | 0.39 | 1 | [SparkSelectTrailingIcon](../leboncoin-spark-android/spark-sparkselecttrailingicon.md) |
 | 0.39 | 1 | [RepeatableIconButton](../leboncoin-spark-android/spark-repeatableiconbutton.md) |
 | 0.39 | 1 | [NavigationDrawerItem](../leboncoin-spark-android/spark-navigationdraweritem.md) |
+| 0.39 | 1 | [SparkUICard](../leboncoin-spark-ios/spark-sparkuicard.md) |
 | 0.39 | 1 | [ConfigedCheckbox](../leboncoin-spark-android/spark-catalog-configedcheckbox.md) |
 | 0.39 | 1 | [ConfiguredRadioButton](../leboncoin-spark-android/spark-catalog-configuredradiobutton.md) |
 | 0.40 | 2 | [FilledIconButton](../leboncoin-spark-android/spark-fillediconbutton.md), [FilledTonalIconButton](../leboncoin-spark-android/spark-filledtonaliconbutton.md) |
-| 0.40 | 1 | [SparkSwitch](../leboncoin-spark-android/spark-sparkswitch.md) |
 | 0.40 | 1 | [Toggle](../radix-ui-primitives/radix-ui-react-toggle-toggle.md) |
 | 0.40 | 1 | [ProgressTrackerAccessibilityUIControl](../leboncoin-spark-ios/spark-progresstrackeraccessibilityuicontrol.md) |
+| 0.40 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
+| 0.40 | 1 | [SparkSwitch](../leboncoin-spark-android/spark-sparkswitch.md) |
 | 0.40 | 1 | [SparkRadioButton](../leboncoin-spark-android/spark-sparkradiobutton.md) |
-| 0.40 | 1 | [OutlinedIconButton](../leboncoin-spark-android/spark-outlinediconbutton.md) |
-| 0.40 | 1 | [Button · antd](antd-button.md) |
-| 0.40 | 1 | [Steps](antd-components-steps-index-steps.md) |
 | 0.40 | 1 | [Carousel.PageIndicator](../leboncoin-spark-web/spark-ui-components-carousel-pageindicator.md) |
-| 0.40 | 2 | [ColorHsbInput](antd-colorhsbinput.md), [ColorRgbInput](antd-colorrgbinput.md) |
+| 0.40 | 1 | [Button · antd](antd-button.md) |
+| 0.40 | 1 | [OutlinedIconButton](../leboncoin-spark-android/spark-outlinediconbutton.md) |
+| 0.40 | 1 | [Steps](antd-components-steps-index-steps.md) |
 
 > [!NOTE]
 >
@@ -194,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/color-picker/components/ColorClear.tsx`
-- Read on 2026-12-02
-- Fingerprint `d387077d34a5`
+- Read on 2026-12-04
+- Fingerprint `cf6204c05da3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

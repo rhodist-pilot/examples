@@ -6,7 +6,7 @@ origin: written
 owner: "@OriginRing"
 ownerSource: codeowners
 version: 22.2.1
-score: 56.76
+score: 56.07
 dimensions:
   accessibility: 0.4615
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0
   i18n: 0
-  performance: 0.7301
+  performance: 0.5952
   resilience: 1
   security: 0.8696
   testing: 0.4
@@ -48,14 +48,14 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/qr-code/qr-code.ts:WaQrCode
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/badge/Badge.kt:Badge
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d2ea1b20a058
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 66e39124b40e
 ---
 
 # NzQrcodeCanvas
 
-[← all components](../../README.md) · 56.8 · angular · NG-ZORRO/ng-zorro-antd
+[← all components](../../README.md) · 56.1 · angular · NG-ZORRO/ng-zorro-antd
 
 **Owner:** [@OriginRing](https://github.com/OriginRing) · from CODEOWNERS
 
@@ -65,7 +65,7 @@ fingerprint: d2ea1b20a058
 radar-beta
   title NzQrcodeCanvas
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["NzQrcodeCanvas"]{0.462, 0.274, 1.000, 0.000, 0.400, 0.730, 1.000, 1.000, 0.000, 1.000, 0.375, 1.000, 0.870}
+  curve c["NzQrcodeCanvas"]{0.462, 0.274, 1.000, 0.000, 0.400, 0.595, 1.000, 1.000, 0.000, 1.000, 0.375, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -78,9 +78,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
-| Performance | 0.05 | 60% | 2 of 3 | 73% |
+| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -103,7 +103,7 @@ radar-beta
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
-| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from one. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
+| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Unsafe URLs | Security | 0% | Every dynamic value placed in a URL is validated first. | Validate or sanitize dynamic values interpolated into URL-position attributes (href, src, action). Unsanitized URLs enable open redirects and injection. |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 1% | Raw bundle is 45915 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -150,13 +144,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzQrcodeCanvas: [0.93, 0.50] radius: 8, color: #1a7f37
     NzQrcodeSvg: [0.82, 0.49]
-    NzSiderTrigger: [0.20, 0.72]
+    NzSiderTrigger: [0.20, 0.73]
     NzImageView: [0.17, 0.78]
-    WaQrCode: [0.14, 0.72]
-    Badge: [0.14, 0.86]
-    Illustration: [0.12, 0.86]
+    WaQrCode: [0.15, 0.72]
+    Badge: [0.14, 0.87]
+    Illustration: [0.12, 0.87]
+    Time: [0.08, 0.67]
     SparkUIIcon: [0.08, 0.90]
-    Time: [0.08, 0.63]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -173,36 +167,36 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [WaQrCode](../shoelace-style-webawesome/awesome-me-webawesome-waqrcode.md) |
 | 0.31 | 1 | [Badge](../leboncoin-spark-android/spark-badge.md) |
 | 0.31 | 1 | [Illustration](../leboncoin-spark-android/spark-illustration.md) |
-| 0.32 | 1 | [SparkUIIcon](../leboncoin-spark-ios/spark-sparkuiicon.md) |
 | 0.32 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
+| 0.32 | 1 | [SparkUIIcon](../leboncoin-spark-ios/spark-sparkuiicon.md) |
 | 0.32 | 1 | [RatingFull](../leboncoin-spark-android/spark-ratingfull.md) |
 | 0.32 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.32 | 1 | [NzTreeDropIndicator](ng-zorro-antd-nztreedropindicator.md) |
-| 0.32 | 1 | [NzSliderTrack](ng-zorro-antd-nzslidertrack.md) |
 | 0.32 | 1 | [NIconWrapper](../tusen-ai-naive-ui/naive-ui-niconwrapper.md) |
+| 0.32 | 1 | [NzSliderTrack](ng-zorro-antd-nzslidertrack.md) |
 | 0.33 | 1 | [PopperContent](../huntabyte-bits-ui/bits-ui-poppercontent.md) |
 | 0.33 | 1 | [Loading](../tusen-ai-naive-ui/naive-ui-loading.md) |
-| 0.33 | 1 | [FileUploadPreviewWebViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewwebviewer.md) |
 | 0.33 | 1 | [Spin](../tusen-ai-naive-ui/naive-ui-spin.md) |
+| 0.33 | 1 | [FileUploadPreviewWebViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewwebviewer.md) |
 | 0.33 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.33 | 1 | [DescriptionsItem](../tusen-ai-naive-ui/naive-ui-descriptionsitem.md) |
 | 0.33 | 1 | [CarouselDots](../tusen-ai-naive-ui/naive-ui-carouseldots.md) |
 | 0.33 | 1 | [Avatar.Action](../leboncoin-spark-web/spark-ui-components-avatar-action.md) |
 | 0.33 | 1 | [MessageProvider](../tusen-ai-naive-ui/naive-ui-messageprovider.md) |
-| 0.34 | 1 | [Text](../leboncoin-spark-android/spark-core-text.md) |
 | 0.34 | 1 | [Img](../huntabyte-bits-ui/docs-img.md) |
-| 0.34 | 1 | [Circular](../leboncoin-spark-android/spark-circular.md) |
 | 0.34 | 1 | [QrCode](../tusen-ai-naive-ui/naive-ui-qrcode.md) |
-| 0.34 | 5 | [DismissibleDrawerSheet](../leboncoin-spark-android/spark-dismissibledrawersheet.md), [ModalDrawerSheet](../leboncoin-spark-android/spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](../leboncoin-spark-android/spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](../leboncoin-spark-android/spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](../leboncoin-spark-android/spark-sparkpermanentdrawersheet.md) |
+| 0.34 | 1 | [Text](../leboncoin-spark-android/spark-core-text.md) |
 | 0.34 | 1 | [NzImageGroup](ng-zorro-antd-nzimagegroup.md) |
+| 0.34 | 1 | [Circular](../leboncoin-spark-android/spark-circular.md) |
+| 0.34 | 5 | [DismissibleDrawerSheet](../leboncoin-spark-android/spark-dismissibledrawersheet.md), [ModalDrawerSheet](../leboncoin-spark-android/spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](../leboncoin-spark-android/spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](../leboncoin-spark-android/spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](../leboncoin-spark-android/spark-sparkpermanentdrawersheet.md) |
 | 0.34 | 1 | [UploadProgress](../tusen-ai-naive-ui/naive-ui-uploadprogress.md) |
 | 0.34 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
 | 0.34 | 1 | [AvatarImage](../huntabyte-bits-ui/bits-ui-avatarimage.md) |
-| 0.34 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.34 | 1 | [GridItem](../tusen-ai-naive-ui/naive-ui-griditem.md) |
-| 0.34 | 1 | [NzWatermark](ng-zorro-antd-nzwatermark.md) |
+| 0.34 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.34 | 1 | [Affix](../tusen-ai-naive-ui/naive-ui-affix.md) |
-| 0.34 | 1 | [TextFieldIcon](../leboncoin-spark-android/spark-textfieldicon.md) |
+| 0.34 | 1 | [NzWatermark](ng-zorro-antd-nzwatermark.md) |
+| 0.34 | 1 | [ScrollAreaScrollbarVisible](../huntabyte-bits-ui/bits-ui-scrollareascrollbarvisible.md) |
 
 > [!NOTE]
 >
@@ -211,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/qr-code/qrcode-canvas.component.ts`
-- Read on 2026-12-02
-- Fingerprint `d2ea1b20a058`
+- Read on 2026-12-04
+- Fingerprint `66e39124b40e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

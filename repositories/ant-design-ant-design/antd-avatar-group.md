@@ -40,9 +40,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demo-container.svelte:DemoContainer
   - timolins/react-hot-toast#src/components/toast-bar.tsx:ToastBar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: be24f5103c05
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9526bbdde77e
 ---
 
 # Avatar.Group
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 8%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -102,7 +102,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,13 +129,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Avatar.Group: [0.93, 0.50] radius: 8, color: #1a7f37
     Button.Group: [0.82, 0.55]
-    Indicator: [0.64, 0.14]
+    Indicator: [0.63, 0.14]
     Cell: [0.56, 0.48]
-    DemoContainer: [0.50, 0.28]
+    DemoContainer: [0.51, 0.28]
     ToastBar: [0.16, 0.10]
-    Carousel: [0.11, 0.61]
-    CollapsePanel: [0.09, 0.57]
-    Layout.Content +2 tied: [0.08, 0.71]
+    Carousel: [0.10, 0.61]
+    Layout.Content +2 tied: [0.09, 0.71]
+    CollapsePanel: [0.08, 0.57]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -153,8 +152,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [DemoContainer](../huntabyte-bits-ui/docs-democontainer.md) |
 | 0.30 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
 | 0.30 | 1 | [Carousel](antd-carousel.md) |
-| 0.30 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.30 | 3 | [Layout.Content](antd-layout-content.md), [Layout.Footer](antd-layout-footer.md), [Layout.Header](antd-layout-header.md) |
+| 0.30 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.31 | 1 | [Illustration](../leboncoin-spark-android/spark-illustration.md) |
 | 0.31 | 1 | [PurePanel](antd-components-notification-purepanel-purepanel.md) |
 | 0.31 | 1 | [LocaleProvider](antd-localeprovider.md) |
@@ -165,21 +164,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
 | 0.32 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.32 | 1 | [FormItemInput](antd-formiteminput.md) |
-| 0.33 | 2 | [ListItem](../leboncoin-spark-android/spark-listitem.md), [SparkListItem](../leboncoin-spark-android/spark-sparklistitem.md) |
 | 0.33 | 1 | [NoCompactStyle](antd-nocompactstyle.md) |
 | 0.33 | 1 | [App](antd-app.md) |
+| 0.33 | 2 | [ListItem](../leboncoin-spark-android/spark-listitem.md), [SparkListItem](../leboncoin-spark-android/spark-sparklistitem.md) |
 | 0.33 | 1 | [PermanentDrawerSheet](../leboncoin-spark-android/spark-permanentdrawersheet.md) |
-| 0.33 | 1 | [BackTop](antd-components-float-button-backtop-backtop.md) |
 | 0.33 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
+| 0.33 | 1 | [ConfiguredHighlightedCard](../leboncoin-spark-android/spark-catalog-configuredhighlightedcard.md) |
+| 0.33 | 1 | [BackTop](antd-components-float-button-backtop-backtop.md) |
 | 0.33 | 1 | [RatingDisplayView](../leboncoin-spark-ios/sparkcomponentrating-ratingdisplayview.md) |
 | 0.33 | 1 | [Surface](../leboncoin-spark-android/spark-core-surface.md) |
-| 0.33 | 1 | [ConfiguredHighlightedCard](../leboncoin-spark-android/spark-catalog-configuredhighlightedcard.md) |
+| 0.33 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
 | 0.33 | 1 | [Circle](antd-circle.md) |
 | 0.33 | 1 | [SparkTag](../leboncoin-spark-android/spark-sparktag.md) |
-| 0.33 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
 | 0.33 | 1 | [FormItemLabel](antd-formitemlabel.md) |
 | 0.33 | 1 | [Menu.Divider](antd-menu-divider.md) |
-| 0.33 | 1 | [Vertical](../leboncoin-spark-android/spark-vertical.md) |
+| 0.33 | 1 | [HorizontalDivider](../leboncoin-spark-android/spark-horizontaldivider.md) |
 
 > [!NOTE]
 >
@@ -188,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/avatar/AvatarGroup.tsx`
-- Read on 2026-12-02
-- Fingerprint `be24f5103c05`
+- Read on 2026-12-04
+- Fingerprint `9526bbdde77e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

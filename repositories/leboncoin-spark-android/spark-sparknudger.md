@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 82.34
+version: 5.1.0
+score: 80.63
 dimensions:
   accessibility: 1
   api-design: 0.9
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.8923
@@ -39,14 +39,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/stepper/Stepper.kt:Nudger
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/rating/RatingInput.kt:RatingInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 929dcc6d55ad
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 57203b5730e5
 ---
 
 # SparkNudger
 
-[← all components](../../README.md) · 82.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 80.6 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -56,7 +56,7 @@ fingerprint: 929dcc6d55ad
 radar-beta
   title SparkNudger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["SparkNudger"]{1.000, 1.000, 0.900, 0.375, 0.892, 0.333, 1.000, 1.000, 0.000, 1.000, 0.750, 1.000}
+  curve c["SparkNudger"]{1.000, 1.000, 0.900, 0.375, 0.892, 0.000, 1.000, 1.000, 0.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 6 of 7 | 90% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -100,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,8 +120,8 @@ Row                      disabled="(dynamic)"  ·  2 styles, 1 hardcoded
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [MiddleText](spark-middletext.md) | — | 75.2 |
-| [RepeatableIconButton](spark-repeatableiconbutton.md) | — | 71.1 |
+| [MiddleText](spark-middletext.md) | — | 73.2 |
+| [RepeatableIconButton](spark-repeatableiconbutton.md) | — | 75.8 |
 
 ## What is built on it
 
@@ -130,8 +129,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [NudgerForm](spark-nudgerform.md) | 83.9 |
-| [Nudger](spark-nudger.md) | 84.6 |
+| [NudgerForm](spark-nudgerform.md) | 84.4 |
+| [Nudger](spark-nudger.md) | 85.1 |
 
 ## How it compares
 
@@ -141,14 +140,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkNudger: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputForm +1 tied: [0.82, 0.56]
-    CustomStepper: [0.78, 0.13]
-    Nudger: [0.59, 0.58]
-    RatingInput: [0.57, 0.38]
-    SparkIconToggleButton: [0.16, 0.25]
-    SparkTextEditor: [0.16, 0.13]
+    InputForm +1 tied: [0.82, 0.64]
+    CustomStepper: [0.79, 0.13]
+    Nudger: [0.59, 0.66]
+    RatingInput: [0.58, 0.46]
+    SparkTextEditor: [0.20, 0.55]
+    SparkIconToggleButton: [0.15, 0.41]
     ButtonToggle: [0.10, 0.10]
-    MultilineTextField: [0.08, 0.55]
+    MultilineTextField: [0.08, 0.63]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -163,8 +162,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [CustomStepper](spark-catalog-customstepper.md) |
 | 0.40 | 1 | [Nudger](spark-nudger.md) |
 | 0.40 | 1 | [RatingInput](spark-ratinginput.md) |
-| 0.42 | 1 | [SparkIconToggleButton](spark-sparkicontogglebutton.md) |
 | 0.42 | 1 | [SparkTextEditor](../leboncoin-spark-ios/sparkcomponenttextinput-sparktexteditor.md) |
+| 0.42 | 1 | [SparkIconToggleButton](spark-sparkicontogglebutton.md) |
 | 0.42 | 1 | [ButtonToggle](spark-catalog-buttontoggle.md) |
 | 0.42 | 1 | [MultilineTextField](spark-multilinetextfield.md) |
 | 0.43 | 1 | [Input](spark-input.md) |
@@ -175,21 +174,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [Stepper](spark-stepper.md) |
 | 0.45 | 1 | [StepperForm](spark-stepperform.md) |
 | 0.45 | 1 | [IconButton · spark](spark-spark-components-stepper-internal-iconbutton-80c85e91-iconbutton.md) |
-| 0.45 | 1 | [SwitchLabelled](spark-switchlabelled.md) |
 | 0.45 | 1 | [NavigationRailItem](spark-navigationrailitem.md) |
+| 0.45 | 1 | [SwitchLabelled](spark-switchlabelled.md) |
 | 0.45 | 5 | [IconToggleButtonContrast](spark-icontogglebuttoncontrast.md), [IconToggleButtonFilled](spark-icontogglebuttonfilled.md), [IconToggleButtonGhost](spark-icontogglebuttonghost.md), [IconToggleButtonOutlined](spark-icontogglebuttonoutlined.md), [IconToggleButtonTinted](spark-icontogglebuttontinted.md) |
 | 0.46 | 1 | [RangeSlider](spark-rangeslider.md) |
 | 0.46 | 1 | [TextField](spark-textfield.md) |
 | 0.47 | 1 | [Tab](spark-tab.md) |
 | 0.47 | 1 | [SparkChipSelectable](spark-sparkchipselectable.md) |
 | 0.47 | 1 | [IconButton · spark](spark-adevinta-spark-components-image-avataraddonscope-d2f8bf03-iconbutton.md) |
-| 0.47 | 2 | [Standalone](spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-standalone.md), [Switch](spark-switch.md) |
-| 0.47 | 3 | [IconButtonFilled](spark-iconbuttonfilled.md), [IconButtonOutlined](spark-iconbuttonoutlined.md), [IconButtonTinted](spark-iconbuttontinted.md) |
-| 0.48 | 2 | [IconButtonContrast](spark-iconbuttoncontrast.md), [IconButtonGhost](spark-iconbuttonghost.md) |
+| 0.47 | 1 | [ConfiguredRating](spark-catalog-configuredrating.md) |
+| 0.48 | 2 | [Standalone](spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-standalone.md), [Switch](spark-switch.md) |
+| 0.48 | 3 | [IconButtonFilled](spark-iconbuttonfilled.md), [IconButtonOutlined](spark-iconbuttonoutlined.md), [IconButtonTinted](spark-iconbuttontinted.md) |
 | 0.48 | 1 | [ColorClear](../ant-design-ant-design/antd-colorclear.md) |
-| 0.48 | 1 | [SparkSwitch](spark-sparkswitch.md) |
-| 0.48 | 1 | [ConfiguredRating](spark-catalog-configuredrating.md) |
+| 0.48 | 2 | [IconButtonContrast](spark-iconbuttoncontrast.md), [IconButtonGhost](spark-iconbuttonghost.md) |
 | 0.48 | 1 | [PreviewFileClearButton](spark-previewfileclearbutton.md) |
+| 0.48 | 1 | [SparkSwitch](spark-sparkswitch.md) |
 
 > [!NOTE]
 >
@@ -198,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/stepper/internal/SparkNudger.kt`
-- Read on 2026-12-02
-- Fingerprint `929dcc6d55ad`
+- Read on 2026-12-04
+- Fingerprint `57203b5730e5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

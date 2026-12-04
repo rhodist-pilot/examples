@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/dropdown-menu/src/dropdown-menu.tsx:DropdownMenu
   - radix-ui/primitives#packages/react/hover-card/src/hover-card.tsx:HoverCard
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: deb7eb169bb6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 494f0f572173
 ---
 
 # DropdownMenuSub
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 71% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 94% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -110,12 +110,6 @@ radar-beta
 | :--- | :--- | :--- | :--- |
 | `packages/react/dropdown-menu/src/dropdown-menu.tsx:207` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
 | `packages/react/dropdown-menu/src/dropdown-menu.tsx:463` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new object unnecessarily. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -191,16 +185,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [Menu · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-menu.md) |
 | 0.20 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
 | 0.20 | 1 | [Toast](../leboncoin-spark-web/spark-ui-components-toast.md) |
-| 0.20 | 1 | [Tabs](radix-ui-react-tabs-tabs.md) |
 | 0.20 | 1 | [SwitchGroup](../tailwindlabs-headlessui/headlessui-react-switchgroup.md) |
 | 0.20 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
+| 0.20 | 1 | [Tabs](radix-ui-react-tabs-tabs.md) |
 | 0.20 | 1 | [PopoverPortal](radix-ui-react-popover-popoverportal.md) |
 | 0.20 | 1 | [CommonGroup](../leboncoin-spark-ios/sparkcomponentselectioncontrols-commongroup.md) |
 | 0.20 | 1 | [Popover · @spark-ui/components](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.20 | 1 | [Form](../ant-design-compatible/ant-design-compatible-form.md) |
 | 0.21 | 1 | [Transition](../tailwindlabs-headlessui/headlessui-react-transition.md) |
-| 0.21 | 1 | [ToggleGroupItem](radix-ui-react-toggle-group-togglegroupitem.md) |
 | 0.21 | 1 | [Item](../framer-motion/framer-motion-item.md) |
+| 0.21 | 1 | [ToggleGroupItem](radix-ui-react-toggle-group-togglegroupitem.md) |
 | 0.21 | 1 | [MenuSection](../tailwindlabs-headlessui/headlessui-react-menusection.md) |
 | 0.21 | 1 | [Group](../framer-motion/framer-motion-group.md) |
 | 0.22 | 1 | [Legend](../tailwindlabs-headlessui/headlessui-react-legend.md) |
@@ -212,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/dropdown-menu/src/dropdown-menu.tsx`
-- Read on 2026-12-02
-- Fingerprint `deb7eb169bb6`
+- Read on 2026-12-04
+- Fingerprint `494f0f572173`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

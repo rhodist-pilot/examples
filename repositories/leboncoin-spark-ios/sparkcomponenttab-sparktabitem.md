@@ -37,9 +37,9 @@ similar:
   - ant-design/ant-design#components/skeleton/Node.tsx:Skeleton.Node
   - leboncoin/spark-web#documentation/components/AnimatedHero.tsx:AnimatedButtons
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 70870ac4f2b4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 369a1d95e8e0
 ---
 
 # SparkTabItem
@@ -62,23 +62,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 5 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -91,13 +89,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Missing optional inputs | Resilience & Error Handling | 25% | Every optional input can be left out without breaking the component. | Add defensive access for the 3 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -115,8 +106,8 @@ EmptyView                          when self.context is 'accessibilityRenderer' 
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [SparkTabItemAccessibilityRenderer](sparkcomponenttab-sparktabitemaccessibilityrenderer.md) | — | 71.4 |
-| [SparkTabItemRenderer](sparkcomponenttab-sparktabitemrenderer.md) | — | 74.8 |
+| [SparkTabItemAccessibilityRenderer](sparkcomponenttab-sparktabitemaccessibilityrenderer.md) | — | 80.9 |
+| [SparkTabItemRenderer](sparkcomponenttab-sparktabitemrenderer.md) | — | 88.6 |
 
 ## How it compares
 
@@ -127,11 +118,11 @@ quadrantChart
     y-axis Low quality --> High quality
     SparkTabItem: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkSegmentedControlItem: [0.82, 0.50]
-    NavigationBarItemLayout: [0.20, 0.19]
+    NavigationBarItemLayout: [0.20, 0.13]
     SlotArea: [0.12, 0.10]
-    Skeleton.Node: [0.10, 0.39]
-    AnimatedButtons +1 tied: [0.09, 0.27]
-    CommandWrapper: [0.09, 0.23]
+    Skeleton.Node: [0.10, 0.38]
+    AnimatedButtons +1 tied: [0.09, 0.26]
+    CommandWrapper: [0.09, 0.21]
     AccessibleIcon: [0.08, 0.37]
     Carousel.Slides: [0.08, 0.43]
 ```
@@ -155,12 +146,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 2 | [SparkOptionalHStack](sparkcommon-sparkoptionalhstack.md), [SparkOptionalVStack](sparkcommon-sparkoptionalvstack.md) |
 | 0.25 | 4 | [SparkHStack](sparkcommon-sparkhstack.md), [SparkLazyHStack](sparkcommon-sparklazyhstack.md), [SparkLazyVStack](sparkcommon-sparklazyvstack.md), [SparkVStack](sparkcommon-sparkvstack.md) |
 | 0.26 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
-| 0.26 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.26 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
+| 0.26 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.26 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
 | 0.26 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
-| 0.26 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
 | 0.26 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
+| 0.26 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
 | 0.27 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
 | 0.27 | 1 | [BackLayerTransition](../leboncoin-spark-android/spark-catalog-backlayertransition.md) |
 | 0.27 | 1 | [SparkBadgedBox](../leboncoin-spark-android/spark-sparkbadgedbox.md) |
@@ -178,7 +169,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Tab/Sources/Core/View/SwiftUI/Public/SparkTabItem.swift`
-- Read on 2026-12-02
-- Fingerprint `70870ac4f2b4`
+- Read on 2026-12-04
+- Fingerprint `369a1d95e8e0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

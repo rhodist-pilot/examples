@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 92
+version: 5.1.0
+score: 92.25
 dimensions:
   accessibility: 1
   api-design: 1
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.8923
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 5
 failing:
   - composed-content
@@ -35,14 +35,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/RadioButton.kt:Standalone
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/iconbuttons/IconButtonStyleMapper.kt:RouteToRebrandedIconButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8d6dd5561179
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b5d90051468a
 ---
 
 # Checkbox
 
-[← all components](../../README.md) · 92.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 92.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -51,8 +51,8 @@ fingerprint: 8d6dd5561179
 ```mermaid
 radar-beta
   title Checkbox
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Checkbox"]{1.000, 1.000, 1.000, 0.875, 0.892, 0.333, 0.961, 1.000, 1.000, 0.750, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["Checkbox"]{1.000, 1.000, 1.000, 0.875, 0.892, 0.333, 0.961, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -67,14 +67,14 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -92,7 +92,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,13 +130,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Checkbox +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkCheckbox: [0.82, 0.10]
-    RadioButton +1 tied: [0.72, 0.35]
-    RouteToRebrandedIconButton: [0.66, 0.11]
-    IconButton: [0.44, 0.25]
-    CheckboxLabelled: [0.19, 0.33]
-    NavigationRailItem: [0.14, 0.32]
-    SparkButtonContrast: [0.09, 0.51]
-    FilledIconButton +1 tied: [0.08, 0.25]
+    RadioButton +1 tied: [0.73, 0.37]
+    RouteToRebrandedIconButton: [0.66, 0.10]
+    IconButton: [0.44, 0.30]
+    CheckboxLabelled: [0.18, 0.37]
+    NavigationRailItem: [0.14, 0.36]
+    SparkButtonContrast: [0.09, 0.44]
+    FilledIconButton +1 tied: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -172,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [SparkNavigationRailItem](spark-sparknavigationrailitem.md) |
 | 0.28 | 1 | [RouteToRebrandedButton](spark-routetorebrandedbutton.md) |
 | 0.28 | 1 | [ConfigedCheckbox](spark-catalog-configedcheckbox.md) |
-| 0.29 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
+| 0.28 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
 | 0.29 | 1 | [Tab](spark-tab.md) |
 | 0.29 | 1 | [SparkButtonTertiary](spark-sparkbuttontertiary.md) |
 | 0.29 | 1 | [SparkButtonSuccess](spark-sparkbuttonsuccess.md) |
@@ -189,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/toggles/CheckBox.kt`
-- Read on 2026-12-02
-- Fingerprint `8d6dd5561179`
+- Read on 2026-12-04
+- Fingerprint `b5d90051468a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

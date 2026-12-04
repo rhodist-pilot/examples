@@ -44,9 +44,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/components/button.tsx:Button
   - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: aa4a3534a26b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9dac4ede29f5
 ---
 
 # DialogClose
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 84% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -103,12 +103,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | File size | Code Quality | 62% | The component is small enough to read in one sitting. | The component is 531 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,7 +143,7 @@ quadrantChart
     DialogTrigger +1 tied: [0.82, 0.52]
     Button · playground-react: [0.64, 0.10]
     CopyCodeButton: [0.31, 0.30]
-    AddButton: [0.26, 0.29]
+    AddButton: [0.27, 0.29]
     CollapsibleTrigger: [0.26, 0.55]
     ProgressTrackerAccessibilityUIControl: [0.19, 0.59]
     Button · playground-vue: [0.13, 0.35]
@@ -182,11 +176,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [Toggle](radix-ui-react-toggle-toggle.md) |
 | 0.28 | 1 | [Combobox.ClearButton](../leboncoin-spark-web/spark-ui-components-combobox-clearbutton.md) |
 | 0.28 | 1 | [ToastClose](radix-ui-react-toast-toastclose.md) |
-| 0.28 | 1 | [AvatarImage](radix-ui-react-avatar-avatarimage.md) |
 | 0.28 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
+| 0.28 | 1 | [AvatarImage](radix-ui-react-avatar-avatarimage.md) |
 | 0.28 | 1 | [FormControl](radix-ui-react-form-formcontrol.md) |
 | 0.28 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
-| 0.29 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
 | 0.29 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
 | 0.29 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
 | 0.29 | 1 | [TooltipPanel](../tailwindlabs-headlessui/headlessui-react-tooltippanel.md) |
@@ -199,8 +192,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-react-dialogpanel.md) |
 | 0.29 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
 | 0.29 | 1 | [TooltipContent](radix-ui-react-tooltip-tooltipcontent.md) |
-| 0.30 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
+| 0.29 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.30 | 1 | [NzTextCopy](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztextcopy.md) |
+| 0.30 | 1 | [Input](../tailwindlabs-headlessui/playground-react-input.md) |
 
 > [!NOTE]
 >
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/dialog/src/dialog.tsx`
-- Read on 2026-12-02
-- Fingerprint `aa4a3534a26b`
+- Read on 2026-12-04
+- Fingerprint `9dac4ede29f5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

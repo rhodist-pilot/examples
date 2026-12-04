@@ -38,9 +38,9 @@ similar:
   - react-component/progress#es/Circle/PtgCircle.js:PtgCircle
   - vercel/next.js#dist/esm/pages/_document.js:NextScript
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 846843384c91
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 909158c6fe87
 ---
 
 # RemoveScroll
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 69% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -97,9 +97,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -153,8 +151,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
 | 0.25 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.26 | 1 | [Cell](../react-component-table/rc-component-table-cell.md) |
-| 0.26 | 1 | [Switch](../leboncoin-spark-web/spark-ui-components-switch.md) |
 | 0.26 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
+| 0.26 | 1 | [Switch](../leboncoin-spark-web/spark-ui-components-switch.md) |
 | 0.26 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.26 | 1 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) |
 | 0.26 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
@@ -176,7 +174,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
 | 0.28 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
 | 0.28 | 2 | [MeterRoot](../mui-base-ui/base-ui-react-meterroot.md), [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) |
-| 0.29 | 1 | [ThoughtChain](../ant-design-x/ant-design-x-thoughtchain.md) |
+| 0.28 | 1 | [ThoughtChain](../ant-design-x/ant-design-x-thoughtchain.md) |
 
 > [!NOTE]
 >
@@ -185,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `dist/es2019/UI.js`
-- Read on 2026-12-02
-- Fingerprint `846843384c91`
+- Read on 2026-12-04
+- Fingerprint `909158c6fe87`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

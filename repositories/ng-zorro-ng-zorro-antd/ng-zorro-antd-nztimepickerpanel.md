@@ -49,9 +49,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/check-list/check-list-content.component.ts:NzCheckListContent
   - codesandbox/sandpack#dist/index.mjs:SandpackPreview
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "063417821255"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5f68b885d83f
 ---
 
 # NzTimePickerPanel
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 84% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 2 of 3 | 86% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 4 | 9%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -128,12 +128,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `components/time-picker/time-picker-panel.component.ts:40` | `unicorn/no-new-array` | error | Do not use `new Array(singleArgument)`. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -186,12 +180,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTimePickerPanel: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTableFilter: [0.82, 0.37]
-    NzCarousel: [0.52, 0.46]
+    NzCarousel: [0.51, 0.46]
     NzCronExpressionPreview: [0.35, 0.33]
     NzCheckListContent: [0.25, 0.41]
     SandpackPreview · codesandbox/sandpack-react +1 tied: [0.24, 0.10]
     NzHashCode: [0.19, 0.32]
-    NzInputWrapper: [0.19, 0.51]
+    NzInputWrapper: [0.18, 0.51]
     CalendarFooter: [0.08, 0.64]
 ```
 
@@ -223,8 +217,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.50 | 1 | [ComboboxTest](../sveltejs-kit/tests-comboboxtest.md) |
 | 0.50 | 1 | [NzPaginationSimple](ng-zorro-antd-nzpaginationsimple.md) |
 | 0.50 | 1 | [FixedWidgets](ng-zorro-antd-fixedwidgets.md) |
-| 0.50 | 1 | [NzInputOtp](ng-zorro-antd-nzinputotp.md) |
 | 0.50 | 1 | [ComponentMeta](ng-zorro-antd-componentmeta.md) |
+| 0.50 | 1 | [NzInputOtp](ng-zorro-antd-nzinputotp.md) |
 | 0.50 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
 | 0.50 | 1 | [NzPaginationItem](ng-zorro-antd-nzpaginationitem.md) |
 | 0.50 | 1 | [ComboboxForceMountTest](../sveltejs-kit/tests-comboboxforcemounttest.md) |
@@ -248,7 +242,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/time-picker/time-picker-panel.component.ts`
-- Read on 2026-12-02
-- Fingerprint `063417821255`
+- Read on 2026-12-04
+- Fingerprint `5f68b885d83f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

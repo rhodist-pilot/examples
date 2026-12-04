@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/badge/Ribbon.tsx:Badge.Ribbon
   - ant-design/ant-design#components/popover/PurePanel.tsx:Overlay
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a0af1aeeb502
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 78cacad29a20
 ---
 
 # InternalBreadcrumbItem
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 65% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 22%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,7 +143,7 @@ quadrantChart
     Result: [0.47, 0.44]
     Card.Meta: [0.34, 0.56]
     Badge.Ribbon: [0.23, 0.47]
-    Overlay: [0.22, 0.40]
+    Overlay: [0.23, 0.40]
     Empty: [0.22, 0.34]
     PurePanel · antd: [0.19, 0.10]
     PurePanel · antd: [0.08, 0.36]
@@ -173,17 +172,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [OverrideProvider](antd-overrideprovider.md) |
 | 0.33 | 1 | [Combobox.Empty](../leboncoin-spark-web/spark-ui-components-combobox-empty.md) |
 | 0.34 | 1 | [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) |
-| 0.34 | 1 | [DrawerPanel](antd-drawerpanel.md) |
 | 0.34 | 1 | [FileUpload.PreviewImage](../leboncoin-spark-web/spark-ui-components-fileupload-previewimage.md) |
-| 0.34 | 1 | [Circle](antd-circle.md) |
+| 0.34 | 1 | [DrawerPanel](antd-drawerpanel.md) |
 | 0.34 | 1 | [Watermark](antd-watermark.md) |
+| 0.34 | 1 | [Circle](antd-circle.md) |
 | 0.34 | 1 | [Drawer.Body](../leboncoin-spark-web/spark-ui-components-drawer-body.md) |
 | 0.34 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.34 | 1 | [Button.Group](antd-button-group.md) |
 | 0.35 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.35 | 2 | [Combobox.Label](../leboncoin-spark-web/spark-ui-components-combobox-label.md), [Dropdown.Label](../leboncoin-spark-web/spark-ui-components-dropdown-label.md) |
-| 0.35 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.35 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
+| 0.35 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.35 | 1 | [BackTop](antd-components-float-button-backtop-backtop.md) |
 | 0.35 | 1 | [Carousel](antd-carousel.md) |
 | 0.35 | 2 | [AlertDialog.Body](../leboncoin-spark-web/spark-ui-components-alertdialog-body.md), [Dialog.Body](../leboncoin-spark-web/spark-ui-components-dialog-body.md) |
@@ -203,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/breadcrumb/BreadcrumbItem.tsx`
-- Read on 2026-12-02
-- Fingerprint `a0af1aeeb502`
+- Read on 2026-12-04
+- Fingerprint `78cacad29a20`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

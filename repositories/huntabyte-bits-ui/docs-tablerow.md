@@ -43,9 +43,9 @@ similar:
   - angular/components#fesm2022/table.mjs:CdkFooterRow
   - angular/components#fesm2022/table.mjs:CdkHeaderRow
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0f771655b03e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 648bdde8482f
 ---
 
 # TableRow
@@ -140,7 +140,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TableRow +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Tr · naive-ui: [0.82, 0.76]
+    Tr · naive-ui: [0.82, 0.81]
     ScrollArea: [0.30, 0.53]
     CdkFooterRow +2 tied: [0.19, 0.66]
     NzCardTab: [0.17, 0.90]
@@ -180,8 +180,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [AccordionTestIsolated](../sveltejs-kit/tests-accordiontestisolated.md) |
 | 0.23 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
 | 0.23 | 1 | [Img](docs-img.md) |
-| 0.23 | 1 | [Callout](docs-callout.md) |
 | 0.23 | 1 | [AlertDescription](docs-alertdescription.md) |
+| 0.23 | 1 | [Callout](docs-callout.md) |
 | 0.23 | 1 | [NzOptionGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptiongroup.md) |
 | 0.23 | 3 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md) |
 
@@ -192,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/ui/table/table-row.svelte`
-- Read on 2026-12-02
-- Fingerprint `0f771655b03e`
+- Read on 2026-12-04
+- Fingerprint `648bdde8482f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -41,11 +41,11 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/internal/ssr-ids.test.svelte:SsrIdsTest
   - sveltejs/kit#tests/src/tests/accordion/accordion-nested-test.svelte:AccordionNestedTest
   - sveltejs/kit#tests/src/tests/tabs/tabs-nested-test.svelte:TabsNestedTest
-  - sveltejs/kit#tests/src/tests/menubar/menubar-nested-test.svelte:MenubarNestedTest
+  - sveltejs/kit#tests/src/tests/utilities/bits-config/bits-config-direction-test.svelte:BitsConfigDirectionTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ee60877af13b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0ce0e1fa6773
 ---
 
 # Home
@@ -182,8 +182,8 @@ quadrantChart
     SsrIdsTest: [0.76, 0.78]
     AccordionNestedTest: [0.26, 0.88]
     TabsNestedTest: [0.23, 0.86]
+    BitsConfigDirectionTest: [0.18, 0.90]
     MenubarNestedTest: [0.17, 0.86]
-    BitsConfigDirectionTest: [0.15, 0.90]
     ContextMenuNestedSubmenuTest: [0.10, 0.88]
     ContextMenuTooltipTest: [0.08, 0.88]
 ```
@@ -200,8 +200,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [SsrIdsTest](bits-ui-ssridstest.md) |
 | 0.20 | 1 | [AccordionNestedTest](../sveltejs-kit/tests-accordionnestedtest.md) |
 | 0.20 | 1 | [TabsNestedTest](../sveltejs-kit/tests-tabsnestedtest.md) |
+| 0.20 | 1 | [BitsConfigDirectionTest](../sveltejs-kit/tests-bitsconfigdirectiontest.md) |
 | 0.20 | 1 | [MenubarNestedTest](../sveltejs-kit/tests-menubarnestedtest.md) |
-| 0.21 | 1 | [BitsConfigDirectionTest](../sveltejs-kit/tests-bitsconfigdirectiontest.md) |
 | 0.21 | 1 | [ContextMenuNestedSubmenuTest](../sveltejs-kit/tests-contextmenunestedsubmenutest.md) |
 | 0.21 | 1 | [ContextMenuTooltipTest](../sveltejs-kit/tests-contextmenutooltiptest.md) |
 | 0.22 | 4 | [PopoverMultipleTriggersTest](../sveltejs-kit/tests-popovermultipletriggerstest.md), [RadioGroupNestedTest](../sveltejs-kit/tests-radiogroupnestedtest.md), [ToggleGroupNestedTest](../sveltejs-kit/tests-togglegroupnestedtest.md), [ToolbarNestedTest](../sveltejs-kit/tests-toolbarnestedtest.md) |
@@ -236,7 +236,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/vercel/home.svelte`
-- Read on 2026-12-02
-- Fingerprint `ee60877af13b`
+- Read on 2026-12-04
+- Fingerprint `0ce0e1fa6773`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

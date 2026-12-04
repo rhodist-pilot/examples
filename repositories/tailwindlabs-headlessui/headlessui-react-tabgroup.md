@@ -42,9 +42,9 @@ similar:
   - radix-ui/primitives#packages/react/radio-group/src/radio-group.tsx:RadioGroupItemTrigger
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/listbox/listbox.tsx:ListboxOptions
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f889e721b4e8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 15947332b0d7
 ---
 
 # TabGroup
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -115,7 +115,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -150,7 +149,7 @@ quadrantChart
     PopoverPanel: [0.82, 0.37]
     ListboxSelectedOption: [0.51, 0.36]
     MenuSubContent: [0.47, 0.10]
-    RadioGroupItemTrigger: [0.40, 0.53]
+    RadioGroupItemTrigger: [0.41, 0.53]
     ListboxOptions: [0.33, 0.59]
     Field: [0.16, 0.66]
     MenuItem: [0.16, 0.59]
@@ -185,17 +184,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [ToolbarLink](../radix-ui-primitives/radix-ui-react-toolbar-toolbarlink.md) |
 | 0.26 | 1 | [HoverCardTrigger](../radix-ui-primitives/radix-ui-react-hover-card-hovercardtrigger.md) |
 | 0.26 | 1 | [CollapsibleContent](../radix-ui-primitives/radix-ui-react-collapsible-collapsiblecontent.md) |
-| 0.26 | 1 | [DialogBackdrop](headlessui-react-dialogbackdrop.md) |
-| 0.26 | 18 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 12 more |
+| 0.26 | 19 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 13 more |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 18. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 19. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/tabs/tabs.tsx`
-- Read on 2026-12-02
-- Fingerprint `f889e721b4e8`
+- Read on 2026-12-04
+- Fingerprint `15947332b0d7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

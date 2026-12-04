@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/menubar/src/menubar.tsx:MenubarContent
   - radix-ui/primitives#packages/react/form/src/form.tsx:FormField
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6ba4c7b8205d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6e92456d2dc8
 ---
 
 # PasswordToggleFieldInput
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 57%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -123,12 +123,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `packages/react/password-toggle-field/src/password-toggle-field.tsx:255` | `no-unused-vars` | error | Parameter 'onFocus' is declared but never used. Unused parameters should start with a '_'. |
 | `packages/react/password-toggle-field/src/password-toggle-field.tsx:260` | `no-unused-vars` | error | Parameter 'tabIndex' is declared but never used. Unused parameters should start with a '_'. |
 | `packages/react/password-toggle-field/src/password-toggle-field.tsx:459` | `no-unused-vars` | error | Parameter 'children' is declared but never used. Unused parameters should start with a '_'. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -184,7 +178,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `packages/react/password-toggle-field/src/password-toggle-field.tsx`
-- Read on 2026-12-02
-- Fingerprint `6ba4c7b8205d`
+- Read on 2026-12-04
+- Fingerprint `6e92456d2dc8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

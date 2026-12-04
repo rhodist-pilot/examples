@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Drawer.tsx:A11yDrawer
   - leboncoin/spark-web#e2e/a11y/pages/Input.tsx:A11yInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0bf35d35a425
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d0cb054e4f36
 ---
 
 # A11ySelect
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -101,12 +101,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -171,14 +165,14 @@ section
 | :--- | :--- | ---: |
 | [BookmarkFill](spark-ui-icons-bookmarkfill.md) | `@spark-ui/icons/BookmarkFill` | 61.9 |
 | Select | `@spark-ui/components/select` | _not audited_ |
-| [Select.Group](spark-ui-components-select-group.md) | `@spark-ui/components/select` | 76.7 |
-| [Select.Item](spark-ui-components-select-item.md) | `@spark-ui/components/select` | 79.2 |
-| [Select.Items](spark-ui-components-select-items.md) | `@spark-ui/components/select` | 75.8 |
+| [Select.Group](spark-ui-components-select-group.md) | `@spark-ui/components/select` | 77.4 |
+| [Select.Item](spark-ui-components-select-item.md) | `@spark-ui/components/select` | 80.0 |
+| [Select.Items](spark-ui-components-select-items.md) | `@spark-ui/components/select` | 76.4 |
 | Select.Label | `@spark-ui/components/select` | _not audited_ |
-| [Select.LeadingIcon](spark-ui-components-select-leadingicon.md) | `@spark-ui/components/select` | 70.4 |
-| [Select.Placeholder](spark-ui-components-select-placeholder.md) | `@spark-ui/components/select` | 79.2 |
-| [Select.Trigger](spark-ui-components-select-trigger.md) | `@spark-ui/components/select` | 75.9 |
-| [Select.Value](spark-ui-components-select-value.md) | `@spark-ui/components/select` | 73.5 |
+| [Select.LeadingIcon](spark-ui-components-select-leadingicon.md) | `@spark-ui/components/select` | 71.2 |
+| [Select.Placeholder](spark-ui-components-select-placeholder.md) | `@spark-ui/components/select` | 80.0 |
+| [Select.Trigger](spark-ui-components-select-trigger.md) | `@spark-ui/components/select` | 76.7 |
+| [Select.Value](spark-ui-components-select-value.md) | `@spark-ui/components/select` | 74.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -255,7 +249,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Select.tsx`
-- Read on 2026-12-02
-- Fingerprint `0bf35d35a425`
+- Read on 2026-12-04
+- Fingerprint `d0cb054e4f36`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

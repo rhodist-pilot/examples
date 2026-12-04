@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Main/ItemConfigurationView.swift:ItemConfigurationView
   - ant-design/ant-design#components/layout/layout.tsx:Layout.Content
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 70ed9914361a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0615038f4ec9
 ---
 
 # ChipView
@@ -65,23 +65,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.15 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 5 | 58%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 6 | 50%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 42%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -97,13 +95,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Missing optional inputs | Resilience & Error Handling | 33% | Every optional input can be left out without breaking the component. | Add defensive access for the 2 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,11 +124,11 @@ quadrantChart
     ChipView: [0.93, 0.50] radius: 8, color: #1a7f37
     TextLinkView: [0.82, 0.52]
     DividerView: [0.50, 0.63]
-    ConfigurationItemView +1 tied: [0.25, 0.78]
+    ConfigurationItemView +1 tied: [0.25, 0.77]
     Layout.Content +2 tied: [0.18, 0.64]
     SparkDivider: [0.16, 0.67]
     ButtonView: [0.15, 0.32]
-    RatingDisplayView: [0.10, 0.90]
+    RatingDisplayView: [0.11, 0.90]
     WaRelativeTime: [0.08, 0.45]
 ```
 
@@ -150,7 +141,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.19 | 1 | [TextLinkView](sparkcomponenttextlink-textlinkview.md) |
-| 0.25 | 1 | [DividerView](sparkcomponentdivider-dividerview.md) |
+| 0.24 | 1 | [DividerView](sparkcomponentdivider-dividerview.md) |
 | 0.29 | 2 | [ConfigurationItemView](sparkdemo-configurationitemview.md), [ItemConfigurationView](sparkdemo-itemconfigurationview.md) |
 | 0.30 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
 | 0.31 | 1 | [SparkDivider](sparkcomponentdivider-sparkdivider.md) |
@@ -171,17 +162,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
 | 0.35 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.35 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
-| 0.35 | 1 | [PurePanel](../ant-design-ant-design/antd-components-popover-purepanel-purepanel.md) |
 | 0.35 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
+| 0.35 | 1 | [PurePanel](../ant-design-ant-design/antd-components-popover-purepanel-purepanel.md) |
 | 0.35 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
 | 0.36 | 1 | [SparkIcon](sparkcomponenticon-sparkicon.md) |
-| 0.36 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
 | 0.36 | 1 | [NzCountdown](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcountdown.md) |
+| 0.36 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
 | 0.36 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.36 | 1 | [SwitcherIconCom](../ant-design-ant-design/antd-switchericoncom.md) |
-| 0.36 | 1 | [SparkCard](sparkcomponentcard-sparkcard.md) |
-| 0.36 | 2 | [PageLoader](../tailwindlabs-headlessui/playground-react-pageloader.md), [TableHeaderSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableheaderselectioncheckbox.md) |
 | 0.36 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
+| 0.36 | 2 | [PageLoader](../tailwindlabs-headlessui/playground-react-pageloader.md), [TableHeaderSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableheaderselectioncheckbox.md) |
+| 0.36 | 1 | [SparkCard](sparkcomponentcard-sparkcard.md) |
 | 0.36 | 2 | [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md), [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md) |
 | 0.36 | 1 | [NzColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcolorblock.md) |
 
@@ -192,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Chip/Sources/Core/View/Deprecated/ChipView.swift`
-- Read on 2026-12-02
-- Fingerprint `70ed9914361a`
+- Read on 2026-12-04
+- Fingerprint `0615038f4ec9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

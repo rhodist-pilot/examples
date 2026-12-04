@@ -47,9 +47,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/portal/portal.vue:Portal
   - react-component/tree-select#es/OptionList.js:RefOptionList
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 36eb5afa7b3a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f81b185fa2ab
 ---
 
 # LayoutChrome
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 25%, below threshold |
@@ -125,12 +125,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `playgrounds/react/app/layout-chrome.tsx:93` | `react/set-state-in-effect` | error | Calling setState synchronously within an effect can trigger cascading renders |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -178,10 +172,10 @@ quadrantChart
     y-axis Low quality --> High quality
     LayoutChrome: [0.93, 0.50] radius: 8, color: #1a7f37
     Field: [0.82, 0.90]
-    Layout: [0.72, 0.66]
+    Layout: [0.71, 0.66]
     CustomPortalContainer: [0.65, 0.62]
-    Portal: [0.46, 0.65]
-    RefOptionList · rc-component/tree-select: [0.36, 0.86]
+    Portal: [0.45, 0.65]
+    RefOptionList · rc-component/tree-select: [0.35, 0.86]
     ProgressDemo: [0.28, 0.69]
     Page · repo/ssr-testing: [0.14, 0.64]
     MeterDemo: [0.08, 0.70]
@@ -210,8 +204,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [Home · playground-react](playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
 | 0.28 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
 | 0.28 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
-| 0.28 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.28 | 1 | [SparkUIDivider](../leboncoin-spark-ios/spark-sparkuidivider.md) |
+| 0.28 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.28 | 1 | [Home · playground-react](playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.28 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
 | 0.28 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
@@ -226,11 +220,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
 | 0.29 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
 | 0.29 | 1 | [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) |
-| 0.29 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.29 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
+| 0.29 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.29 | 1 | [A11yTextLink](../leboncoin-spark-web/spark-a11ytextlink.md) |
+| 0.29 | 1 | [Toc](../huntabyte-bits-ui/docs-toc.md) |
 | 0.29 | 1 | [CalendarDemoPresets](../huntabyte-bits-ui/docs-calendardemopresets.md) |
-| 0.29 | 1 | [RootLayout](playground-react-rootlayout.md) |
 
 > [!NOTE]
 >
@@ -239,7 +233,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/react/app/layout-chrome.tsx`
-- Read on 2026-12-02
-- Fingerprint `36eb5afa7b3a`
+- Read on 2026-12-04
+- Fingerprint `f81b185fa2ab`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

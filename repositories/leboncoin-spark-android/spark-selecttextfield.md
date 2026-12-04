@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 81.25
+version: 5.1.0
+score: 81.84
 dimensions:
   accessibility: 0.7143
   api-design: 0.7179
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.8923
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 13
 failing:
   - controlled-uncontrolled-support
@@ -41,16 +41,16 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/textfields/Dropdown.kt:SingleChoiceDropdown
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/textfields/Dropdown.kt:MultiChoiceDropdown
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/textfields/TextField.kt:TextField
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/textfields/ComboBox.kt:MultiChoiceComboBox
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/textfields/ComboBox.kt:SingleChoiceComboBox
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6b6bdedcad8a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6ac2df8d62bc
 ---
 
 # SelectTextField
 
-[← all components](../../README.md) · 81.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 81.8 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -59,8 +59,8 @@ fingerprint: 6b6bdedcad8a
 ```mermaid
 radar-beta
   title SelectTextField
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SelectTextField"]{0.714, 1.000, 0.718, 0.813, 0.892, 0.333, 0.834, 1.000, 0.500, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["SelectTextField"]{0.714, 1.000, 0.718, 0.813, 0.892, 0.333, 0.834, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,14 +75,14 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 4 of 4 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -108,7 +108,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,7 +131,7 @@ ExposedDropdownMenuBox
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [SparkSelectTrailingIcon](spark-sparkselecttrailingicon.md) | — | 78.4 |
+| [SparkSelectTrailingIcon](spark-sparkselecttrailingicon.md) | — | 79.1 |
 
 ## How it compares
 
@@ -146,10 +145,10 @@ quadrantChart
     SingleChoiceDropdown: [0.70, 0.12]
     MultiChoiceDropdown: [0.31, 0.10]
     TextField: [0.19, 0.64]
-    MultiChoiceComboBox +1 tied: [0.14, 0.75]
-    SparkTextField: [0.13, 0.28]
+    SingleChoiceComboBox: [0.14, 0.75]
+    SparkTextField: [0.13, 0.17]
     MultilineTextField: [0.09, 0.60]
-    SparkSlider: [0.08, 0.44]
+    SparkSlider: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -164,17 +163,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [SingleChoiceDropdown](spark-singlechoicedropdown.md) |
 | 0.36 | 1 | [MultiChoiceDropdown](spark-multichoicedropdown.md) |
 | 0.40 | 1 | [TextField](spark-textfield.md) |
-| 0.42 | 2 | [MultiChoiceComboBox](spark-multichoicecombobox.md), [SingleChoiceComboBox](spark-singlechoicecombobox.md) |
+| 0.42 | 1 | [SingleChoiceComboBox](spark-singlechoicecombobox.md) |
 | 0.42 | 1 | [SparkTextField](spark-sparktextfield.md) |
 | 0.44 | 1 | [MultilineTextField](spark-multilinetextfield.md) |
 | 0.44 | 1 | [SparkSlider](spark-sparkslider.md) |
 | 0.45 | 1 | [SparkRangeSlider](spark-sparkrangeslider.md) |
+| 0.45 | 1 | [MultiChoiceComboBox](spark-multichoicecombobox.md) |
 | 0.48 | 1 | [Dropdown · spark](spark-com-adevinta-spark-components-textfields-addonscope-bfc770eb-dropdown.md) |
 | 0.48 | 2 | [InputForm](spark-inputform.md), [NudgerForm](spark-nudgerform.md) |
-| 0.49 | 1 | [Slider](spark-slider.md) |
-| 0.49 | 1 | [Nudger](spark-nudger.md) |
+| 0.50 | 1 | [Slider](spark-slider.md) |
+| 0.50 | 1 | [Nudger](spark-nudger.md) |
 | 0.50 | 1 | [IconToggleButton](spark-icontogglebutton.md) |
-| 0.50 | 1 | [Card](spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-card.md) |
+| 0.51 | 1 | [Card](spark-kotlin-com-adevinta-spark-components-toggles-switch-a7131650-card.md) |
 | 0.51 | 1 | [RangeSlider](spark-rangeslider.md) |
 | 0.51 | 1 | [NzSelectSearch](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectsearch.md) |
 | 0.51 | 1 | [OutlinedIconToggleButton](spark-outlinedicontogglebutton.md) |
@@ -200,7 +200,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/textfields/Dropdown.kt`
-- Read on 2026-12-02
-- Fingerprint `6b6bdedcad8a`
+- Read on 2026-12-04
+- Fingerprint `6ac2df8d62bc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

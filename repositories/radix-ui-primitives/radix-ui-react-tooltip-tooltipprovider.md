@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuPortal
   - radix-ui/primitives#packages/react/dialog/src/dialog.tsx:DialogPortal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e5c6ec82eed8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 70650927ce7d
 ---
 
 # TooltipProvider
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 86% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
@@ -121,7 +121,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,7 +148,7 @@ quadrantChart
     HoverCardPortal +1 tied: [0.57, 0.15]
     DialogPortal: [0.21, 0.57]
     ThemeSwitcher: [0.18, 0.23]
-    AntdProvider +1 tied: [0.13, 0.67]
+    AntdProvider +1 tied: [0.13, 0.68]
     PopoverGroup: [0.09, 0.90]
     SwitchGroup: [0.08, 0.87]
 ```
@@ -173,15 +172,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [RovingFocusGroup](radix-ui-react-roving-focus-rovingfocusgroup.md) |
 | 0.15 | 1 | [CommonGroup](../leboncoin-spark-ios/sparkcomponentselectioncontrols-commongroup.md) |
 | 0.16 | 3 | [ContextMenuSub](radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](radix-ui-react-menubar-menubarsub.md) |
+| 0.16 | 1 | [Item](../framer-motion/framer-motion-item.md) |
 | 0.17 | 1 | [ToggleGroupItem](radix-ui-react-toggle-group-togglegroupitem.md) |
-| 0.17 | 1 | [Item](../framer-motion/framer-motion-item.md) |
 | 0.17 | 1 | [MenuSection](../tailwindlabs-headlessui/headlessui-react-menusection.md) |
 | 0.17 | 1 | [Group](../framer-motion/framer-motion-group.md) |
 | 0.17 | 1 | [Legend](../tailwindlabs-headlessui/headlessui-react-legend.md) |
 | 0.17 | 1 | [Tooltip](radix-ui-react-tooltip-tooltip.md) |
 | 0.17 | 1 | [ToastProvider](radix-ui-react-toast-toastprovider.md) |
-| 0.18 | 1 | [MenuSub](radix-ui-react-menu-menusub.md) |
 | 0.18 | 1 | [Upload.Dragger](../ant-design-ant-design/antd-upload-dragger.md) |
+| 0.18 | 1 | [MenuSub](radix-ui-react-menu-menusub.md) |
 | 0.18 | 1 | [Dialog](radix-ui-react-dialog-dialog.md) |
 | 0.18 | 1 | [Popover](radix-ui-react-popover-popover.md) |
 | 0.18 | 1 | [NzTreeVirtualScrollView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreevirtualscrollview.md) |
@@ -198,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/tooltip/src/tooltip.tsx`
-- Read on 2026-12-02
-- Fingerprint `e5c6ec82eed8`
+- Read on 2026-12-04
+- Fingerprint `70650927ce7d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

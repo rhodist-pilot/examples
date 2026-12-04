@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 63.21
+score: 79.28
 dimensions:
   accessibility: null
   api-design: 0.5952
@@ -19,20 +19,17 @@ dimensions:
   resilience: 0.5
   security: 1
   testing: 0.5
-  token-compliance: 0.1667
+  token-compliance: 1
   versioning: 1
-findings: 11
+findings: 8
 failing:
   - accessibility-tests
-  - color-tokens
   - composed-content
   - edge-case-coverage
   - element-access
   - input-defaults
   - input-naming
-  - spacing-tokens
   - style-overrides
-  - typography-tokens
   - usage-examples
 similar:
   - leboncoin/spark-ios#Modules/Components/SegmentedGauge/Sources/Core/View/SwiftUI/SparkSegmentedGauge.swift:SparkSegmentedGauge
@@ -41,14 +38,14 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Main/ConfigurationItemView.swift:ConfigurationItemView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Main/ItemConfigurationView.swift:ItemConfigurationView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 53a174018d03
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f2471106bc84
 ---
 
 # SparkTag
 
-[← all components](../../README.md) · 63.2 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 79.3 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +55,7 @@ fingerprint: 53a174018d03
 radar-beta
   title SparkTag
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["SparkTag"]{0.167, 0.595, 0.722, 0.500, 1.000, 1.000, 1.000, 0.500, 0.375, 1.000, 1.000}
+  curve c["SparkTag"]{1.000, 0.595, 0.722, 0.500, 1.000, 1.000, 1.000, 0.500, 0.375, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -66,46 +63,34 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 4 | 17%, below threshold |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
+| Design Token Compliance | 0.16 | 60% | 4 of 4 | 100% |
 | API Design | 0.10 | 70% | 2 of 5 | 60%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 6 | 72% |
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
 | Accessibility tests | Testing | 0% | The component's tests assert that it is accessible. | Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: icon (slot). |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from one. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Input defaults | API Design | 57% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,7 +111,7 @@ SparkHStack   accessibilityElement="combine"  ·  2 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [SparkHStack](sparkcommon-sparkhstack.md) | — | 69.5 |
+| [SparkHStack](sparkcommon-sparkhstack.md) | — | 81.1 |
 
 ## How it compares
 
@@ -136,13 +121,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkTag: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkSegmentedGauge: [0.82, 0.61]
-    SparkDivider: [0.39, 0.76]
-    SparkAwarenessCard: [0.28, 0.54]
-    ConfigurationItemView +1 tied: [0.19, 0.83]
-    SparkBadge: [0.18, 0.51]
-    FormFieldView: [0.11, 0.61]
+    SparkSegmentedGauge: [0.82, 0.70]
+    SparkDivider: [0.39, 0.57]
+    SparkAwarenessCard: [0.27, 0.50]
+    ConfigurationItemView +1 tied: [0.19, 0.72]
+    SparkBadge: [0.18, 0.47]
     Snackbar: [0.11, 0.60]
+    FormFieldView: [0.10, 0.64]
     RatingDisplayView: [0.08, 0.90]
 ```
 
@@ -155,19 +140,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.22 | 1 | [SparkSegmentedGauge](sparkcomponentsegmentedgauge-sparksegmentedgauge.md) |
-| 0.30 | 1 | [SparkDivider](sparkcomponentdivider-sparkdivider.md) |
+| 0.29 | 1 | [SparkDivider](sparkcomponentdivider-sparkdivider.md) |
 | 0.32 | 1 | [SparkAwarenessCard](sparkcomponentcard-sparkawarenesscard.md) |
 | 0.33 | 2 | [ConfigurationItemView](sparkdemo-configurationitemview.md), [ItemConfigurationView](sparkdemo-itemconfigurationview.md) |
 | 0.33 | 1 | [SparkBadge](sparkcomponentbadge-sparkbadge.md) |
-| 0.35 | 1 | [FormFieldView](sparkcomponentformfield-formfieldview.md) |
 | 0.35 | 1 | [Snackbar](sparkcomponentsnackbar-snackbar.md) |
+| 0.35 | 1 | [FormFieldView](sparkcomponentformfield-formfieldview.md) |
 | 0.35 | 1 | [RatingDisplayView](sparkcomponentrating-ratingdisplayview.md) |
-| 0.35 | 1 | [SparkTabItemRenderer](sparkcomponenttab-sparktabitemrenderer.md) |
 | 0.35 | 1 | [IconView](sparkcomponenticon-iconview.md) |
+| 0.35 | 1 | [SparkTabItemRenderer](sparkcomponenttab-sparktabitemrenderer.md) |
 | 0.36 | 1 | [SparkProgressBarIndeterminate](sparkcomponentprogressbar-sparkprogressbarindeterminate.md) |
 | 0.37 | 1 | [Tag](../acme-design-system/acmetag-tag.md) |
 | 0.37 | 1 | [TagView](sparkcomponenttag-tagview.md) |
-| 0.38 | 1 | [SparkProgressBar](sparkcomponentprogressbar-sparkprogressbar.md) |
+| 0.37 | 1 | [SparkProgressBar](sparkcomponentprogressbar-sparkprogressbar.md) |
 | 0.38 | 1 | [DividerView](sparkcomponentdivider-dividerview.md) |
 | 0.38 | 1 | [SparkSpinner](sparkcomponentspinner-sparkspinner.md) |
 | 0.39 | 1 | [SparkCircularMeter](sparkcomponentcircularmeter-sparkcircularmeter.md) |
@@ -175,19 +160,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [SparkSlider](sparkcomponentslider-sparkslider.md) |
 | 0.39 | 1 | [Avatar](../acme-design-system/acme-react-avatar.md) |
 | 0.39 | 1 | [SnackbarView](sparkcomponentsnackbar-snackbarview.md) |
-| 0.40 | 1 | [TextLinkView](sparkcomponenttextlink-textlinkview.md) |
+| 0.39 | 1 | [TextLinkView](sparkcomponenttextlink-textlinkview.md) |
 | 0.40 | 1 | [AccessibleAnimationModifier](sparkcommon-accessibleanimationmodifier.md) |
 | 0.40 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
-| 0.40 | 1 | [DemoContainer](../huntabyte-bits-ui/docs-democontainer.md) |
 | 0.40 | 1 | [SpinnerView](sparkcomponentspinner-spinnerview.md) |
 | 0.40 | 1 | [SparkCard](sparkcomponentcard-sparkcard.md) |
+| 0.40 | 1 | [DemoContainer](../huntabyte-bits-ui/docs-democontainer.md) |
 | 0.40 | 1 | [SparkButton](sparkcomponentbutton-sparkbutton.md) |
-| 0.40 | 2 | [HorizontalDivider](../leboncoin-spark-android/spark-horizontaldivider.md), [VerticalDivider](../leboncoin-spark-android/spark-verticaldivider.md) |
 | 0.40 | 1 | [SparkIcon](sparkcomponenticon-sparkicon.md) |
+| 0.40 | 2 | [HorizontalDivider](../leboncoin-spark-android/spark-horizontaldivider.md), [VerticalDivider](../leboncoin-spark-android/spark-verticaldivider.md) |
 | 0.40 | 1 | [ChipView](sparkcomponentchip-chipview.md) |
 | 0.40 | 1 | [Badge](../acme-design-system/acme-react-badge.md) |
-| 0.41 | 1 | [AccessibleCounterText](../leboncoin-spark-android/spark-catalog-accessiblecountertext.md) |
-| 0.41 | 1 | [RatingSimpleLarge](../leboncoin-spark-android/spark-ratingsimplelarge.md) |
+| 0.40 | 1 | [RatingSimpleLarge](../leboncoin-spark-android/spark-ratingsimplelarge.md) |
+| 0.40 | 1 | [AccessibleCounterText](../leboncoin-spark-android/spark-catalog-accessiblecountertext.md) |
 | 0.41 | 1 | [TextFieldAddon](sparkcomponenttextinput-textfieldaddon.md) |
 | 0.41 | 1 | [Ai](../leboncoin-spark-android/spark-ai.md) |
 
@@ -198,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Tag/Sources/Core/View/SwiftUI/SparkTag.swift`
-- Read on 2026-12-02
-- Fingerprint `53a174018d03`
+- Read on 2026-12-04
+- Fingerprint `f2471106bc84`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

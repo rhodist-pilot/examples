@@ -39,11 +39,11 @@ similar:
   - sveltejs/kit#tests/src/tests/popover/popover-scroll-jitter-test.svelte:PopoverScrollJitterTest
   - sveltejs/kit#tests/src/tests/dialog/dialog-scrollbar-gutter-test.svelte:DialogScrollbarGutterTest
   - sveltejs/kit#tests/src/tests/dialog/dialog-nested-test.svelte:DialogNestedTest
-  - sveltejs/kit#tests/src/tests/tooltip/tooltip-singleton-force-mount-test.svelte:TooltipSingletonForceMountTest
+  - sveltejs/kit#tests/src/tests/dialog/dialog-single-focusable-test.svelte:DialogSingleFocusableTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 15b141ebca9f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 754d3821227f
 ---
 
 # TooltipTetherGapTest
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -97,12 +97,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,8 +141,8 @@ quadrantChart
     PopoverScrollJitterTest: [0.81, 0.62]
     DialogScrollbarGutterTest: [0.74, 0.62]
     DialogNestedTest: [0.36, 0.62]
-    TooltipSingletonForceMountTest: [0.24, 0.90]
     DialogSingleFocusableTest: [0.24, 0.62]
+    TooltipSingletonForceMountTest: [0.24, 0.90]
     DialogAlertDialogNestedTest: [0.16, 0.62]
     DialogIntegrationTest: [0.08, 0.62]
 ```
@@ -165,8 +159,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.06 | 1 | [PopoverScrollJitterTest](tests-popoverscrolljittertest.md) |
 | 0.07 | 1 | [DialogScrollbarGutterTest](tests-dialogscrollbarguttertest.md) |
 | 0.11 | 1 | [DialogNestedTest](tests-dialognestedtest.md) |
-| 0.12 | 1 | [TooltipSingletonForceMountTest](tests-tooltipsingletonforcemounttest.md) |
 | 0.12 | 1 | [DialogSingleFocusableTest](tests-dialogsinglefocusabletest.md) |
+| 0.12 | 1 | [TooltipSingletonForceMountTest](tests-tooltipsingletonforcemounttest.md) |
 | 0.13 | 1 | [DialogAlertDialogNestedTest](tests-dialogalertdialognestedtest.md) |
 | 0.14 | 1 | [DialogIntegrationTest](tests-dialogintegrationtest.md) |
 | 0.16 | 1 | [FocusScopeScrollTest](tests-focusscopescrolltest.md) |
@@ -188,12 +182,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 2 | [ComboboxTriggerInputTest](tests-comboboxtriggerinputtest.md), [SelectChildTriggerTest](tests-selectchildtriggertest.md) |
 | 0.22 | 1 | [CollapsibleDemoTransitions](../huntabyte-bits-ui/docs-collapsibledemotransitions.md) |
 | 0.22 | 1 | [MenubarNestedTest](tests-menubarnestedtest.md) |
-| 0.22 | 1 | [DateRangeFieldTest](tests-daterangefieldtest.md) |
 | 0.22 | 1 | [LabelTest](tests-labeltest.md) |
+| 0.22 | 1 | [DateRangeFieldTest](tests-daterangefieldtest.md) |
 | 0.22 | 4 | [PopoverMultipleTriggersTest](tests-popovermultipletriggerstest.md), [RadioGroupNestedTest](tests-radiogroupnestedtest.md), [ToggleGroupNestedTest](tests-togglegroupnestedtest.md), [ToolbarNestedTest](tests-toolbarnestedtest.md) |
 | 0.22 | 1 | [RadioGroupPopoverTest](tests-radiogrouppopovertest.md) |
 | 0.22 | 1 | [TooltipDemoCustomAnchor](../huntabyte-bits-ui/docs-tooltipdemocustomanchor.md) |
-| 0.22 | 1 | [DropdownMenuInitiallyOpenTest](tests-dropdownmenuinitiallyopentest.md) |
+| 0.22 | 1 | [BitsConfigDirInheritTest](tests-bitsconfigdirinherittest.md) |
 
 > [!NOTE]
 >
@@ -202,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/tooltip/tooltip-tether-gap-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `15b141ebca9f`
+- Read on 2026-12-04
+- Fingerprint `754d3821227f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

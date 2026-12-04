@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 73.26
+score: 84.83
 dimensions:
   accessibility: null
   api-design: 0.6429
@@ -19,15 +19,14 @@ dimensions:
   resilience: 0.8571
   security: 1
   testing: 0.58
-  token-compliance: 0.4
+  token-compliance: 1
   versioning: 1
-findings: 7
+findings: 6
 failing:
   - accessibility-tests
   - edge-case-coverage
   - element-access
   - input-naming
-  - spacing-tokens
   - style-overrides
   - usage-examples
 similar:
@@ -37,14 +36,14 @@ similar:
   - leboncoin/spark-ios#Modules/Common/Sources/Core/Scaled/Stack/SwiftUI/SparkLazyHStack.swift:SparkLazyHStack
   - leboncoin/spark-ios#Modules/Common/Sources/Core/Scaled/Stack/SwiftUI/SparkLazyVStack.swift:SparkLazyVStack
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 025338485f77
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7f340e159a28
 ---
 
 # SparkAdaptiveStack
 
-[← all components](../../README.md) · 73.3 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 84.8 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -54,7 +53,7 @@ fingerprint: 025338485f77
 radar-beta
   title SparkAdaptiveStack
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["SparkAdaptiveStack"]{0.400, 0.643, 0.786, 0.580, 1.000, 1.000, 1.000, 0.857, 0.625, 1.000, 1.000}
+  curve c["SparkAdaptiveStack"]{1.000, 0.643, 0.786, 0.580, 1.000, 1.000, 1.000, 0.857, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -62,23 +61,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 2 | 40%, below threshold |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
+| Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 3 of 5 | 64%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 2 of 4 | 58%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 86% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -87,17 +84,9 @@ radar-beta
 | Accessibility tests | Testing | 0% | The component's tests assert that it is accessible. | Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: content (slot). |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -120,8 +109,8 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [SparkSlider](sparkcomponentslider-sparkslider.md) | 70.7 |
-| [FormFieldView](sparkcomponentformfield-formfieldview.md) | 70.9 |
+| [SparkSlider](sparkcomponentslider-sparkslider.md) | 80.3 |
+| [FormFieldView](sparkcomponentformfield-formfieldview.md) | 83.6 |
 
 ## How it compares
 
@@ -133,11 +122,11 @@ quadrantChart
     SparkAdaptiveStack: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkOptionalHStack +1 tied: [0.82, 0.48]
     SparkHStack +3 tied: [0.63, 0.47]
-    SparkSegmentedControlItem: [0.24, 0.63]
-    SparkTabItem: [0.21, 0.63]
-    HorizontalDivider +1 tied: [0.16, 0.45]
-    ReversibleHStack: [0.11, 0.45]
-    SparkSegmentedControlItemRenderer: [0.09, 0.47]
+    SparkSegmentedControlItem: [0.23, 0.49]
+    SparkTabItem: [0.21, 0.49]
+    HorizontalDivider +1 tied: [0.15, 0.40]
+    ReversibleHStack: [0.10, 0.45]
+    SparkSegmentedControlItemRenderer: [0.09, 0.44]
     ScenarioShowcase: [0.08, 0.10]
 ```
 
@@ -150,31 +139,31 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.20 | 2 | [SparkOptionalHStack](sparkcommon-sparkoptionalhstack.md), [SparkOptionalVStack](sparkcommon-sparkoptionalvstack.md) |
-| 0.24 | 4 | [SparkHStack](sparkcommon-sparkhstack.md), [SparkLazyHStack](sparkcommon-sparklazyhstack.md), [SparkLazyVStack](sparkcommon-sparklazyvstack.md), [SparkVStack](sparkcommon-sparkvstack.md) |
+| 0.23 | 4 | [SparkHStack](sparkcommon-sparkhstack.md), [SparkLazyHStack](sparkcommon-sparklazyhstack.md), [SparkLazyVStack](sparkcommon-sparklazyvstack.md), [SparkVStack](sparkcommon-sparkvstack.md) |
 | 0.30 | 1 | [SparkSegmentedControlItem](sparkcomponentsegmentedcontrol-sparksegmentedcontrolitem.md) |
 | 0.30 | 1 | [SparkTabItem](sparkcomponenttab-sparktabitem.md) |
 | 0.31 | 2 | [HorizontalDivider](../leboncoin-spark-android/spark-horizontaldivider.md), [VerticalDivider](../leboncoin-spark-android/spark-verticaldivider.md) |
 | 0.32 | 1 | [ReversibleHStack](sparkcommon-reversiblehstack.md) |
 | 0.32 | 1 | [SparkSegmentedControlItemRenderer](sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemrenderer.md) |
 | 0.32 | 1 | [ScenarioShowcase](../leboncoin-spark-android/catalog-scenarioshowcase.md) |
-| 0.33 | 1 | [SparkTabItemRenderer](sparkcomponenttab-sparktabitemrenderer.md) |
+| 0.32 | 1 | [SparkTabItemRenderer](sparkcomponenttab-sparktabitemrenderer.md) |
 | 0.33 | 1 | [PopoverViewDeprecated](sparkcomponentpopover-popoverviewdeprecated.md) |
 | 0.33 | 1 | [CatalogTabBar](../leboncoin-spark-android/spark-catalog-catalogtabbar.md) |
 | 0.33 | 1 | [TabLayout](../leboncoin-spark-android/spark-tablayout.md) |
 | 0.33 | 2 | [SparkSegmentedControlItemAccessibilityRenderer](sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemaccessibilityrenderer.md), [SparkTabItemAccessibilityRenderer](sparkcomponenttab-sparktabitemaccessibilityrenderer.md) |
-| 0.34 | 1 | [RatingDisplay](../leboncoin-spark-android/spark-ratingdisplay.md) |
 | 0.34 | 1 | [TabBackgroundLineDeprecated](sparkcomponenttab-tabbackgroundlinedeprecated.md) |
+| 0.34 | 1 | [RatingDisplay](../leboncoin-spark-android/spark-ratingdisplay.md) |
 | 0.34 | 1 | [SingleExampleShowcase](../leboncoin-spark-android/catalog-singleexampleshowcase.md) |
 | 0.34 | 1 | [AspectRatio](../radix-ui-primitives/radix-ui-react-aspect-ratio-aspectratio.md) |
 | 0.34 | 1 | [Tag](../acme-design-system/acmetag-tag.md) |
 | 0.34 | 1 | [GridItem](../tusen-ai-naive-ui/naive-ui-griditem.md) |
-| 0.34 | 1 | [SparkSegmentedGauge](../leboncoin-spark-android/spark-sparksegmentedgauge.md) |
-| 0.35 | 1 | [SpinnerView](sparkcomponentspinner-spinnerview.md) |
-| 0.35 | 1 | [OnlineIndicator](../leboncoin-spark-android/spark-onlineindicator.md) |
-| 0.35 | 1 | [CardHeading](../leboncoin-spark-android/spark-cardheading.md) |
-| 0.35 | 1 | [SparkNavigationBar](../leboncoin-spark-android/spark-sparknavigationbar.md) |
-| 0.35 | 1 | [SparkAdaptiveUIStackView](spark-sparkadaptiveuistackview.md) |
+| 0.34 | 1 | [SpinnerView](sparkcomponentspinner-spinnerview.md) |
+| 0.34 | 1 | [OnlineIndicator](../leboncoin-spark-android/spark-onlineindicator.md) |
+| 0.34 | 1 | [CardHeading](../leboncoin-spark-android/spark-cardheading.md) |
+| 0.35 | 1 | [SparkSegmentedGauge](../leboncoin-spark-android/spark-sparksegmentedgauge.md) |
 | 0.35 | 1 | [Grid](../tusen-ai-naive-ui/naive-ui-grid.md) |
+| 0.35 | 1 | [SparkAdaptiveUIStackView](spark-sparkadaptiveuistackview.md) |
+| 0.35 | 1 | [SparkNavigationBar](../leboncoin-spark-android/spark-sparknavigationbar.md) |
 | 0.35 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
 | 0.35 | 1 | [SparkBadge](../leboncoin-spark-android/spark-sparkbadge.md) |
 | 0.35 | 1 | [Stack](../acme-ui-components/fixture-scoring-layout-primitive-stack.md) |
@@ -182,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [RatingDisplaySample](../leboncoin-spark-android/spark-catalog-ratingdisplaysample.md) |
 | 0.35 | 1 | [PreviewWrapper](../leboncoin-spark-android/spark-core-previewwrapper.md) |
 | 0.35 | 1 | [BadgeView](sparkcomponentbadge-badgeview.md) |
-| 0.36 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
+| 0.35 | 1 | [FileUploadPreviewGroupComponentView](sparkdemo-fileuploadpreviewgroupcomponentview.md) |
 
 > [!NOTE]
 >
@@ -191,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Common/Sources/Core/View/Stack/SwiftUI/AdaptiveStack.swift`
-- Read on 2026-12-02
-- Fingerprint `025338485f77`
+- Read on 2026-12-04
+- Fingerprint `7f340e159a28`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

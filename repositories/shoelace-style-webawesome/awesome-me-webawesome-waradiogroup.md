@@ -47,9 +47,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/rating/rating.ts:WaRating
   - shoelace-style/webawesome#packages/webawesome/src/components/slider/slider.ts:WaSlider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 426c1abfae1f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3528f1684e95
 ---
 
 # WaRadioGroup
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 87% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -94,7 +94,7 @@ radar-beta
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Raw markup | Security | 0% | The component never hands the renderer unsanitized text to interpret as markup. | Avoid handing the renderer a string to interpret as markup. Where it is unavoidable, pass the content through a trusted sanitization library first. |
@@ -116,12 +116,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 156413 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 5% | Gzipped bundle is 29667 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -148,12 +142,12 @@ quadrantChart
     y-axis Low quality --> High quality
     WaRadioGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     WaSwitch: [0.82, 0.65]
-    WaTextarea: [0.43, 0.41]
+    WaTextarea: [0.42, 0.41]
     WaCheckbox: [0.33, 0.48]
     WaRating: [0.23, 0.34]
     WaSlider: [0.18, 0.29]
-    WaColorPicker: [0.14, 0.10]
-    WaKnownDate: [0.14, 0.66]
+    WaKnownDate: [0.13, 0.66]
+    WaColorPicker: [0.13, 0.10]
     WaTree: [0.08, 0.28]
 ```
 
@@ -170,8 +164,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [WaCheckbox](awesome-me-webawesome-wacheckbox.md) |
 | 0.47 | 1 | [WaRating](awesome-me-webawesome-warating.md) |
 | 0.47 | 1 | [WaSlider](awesome-me-webawesome-waslider.md) |
-| 0.48 | 1 | [WaColorPicker](awesome-me-webawesome-wacolorpicker.md) |
 | 0.48 | 1 | [WaKnownDate](awesome-me-webawesome-waknowndate.md) |
+| 0.48 | 1 | [WaColorPicker](awesome-me-webawesome-wacolorpicker.md) |
 | 0.48 | 1 | [WaTree](awesome-me-webawesome-watree.md) |
 | 0.48 | 1 | [WaOtpInput](awesome-me-webawesome-waotpinput.md) |
 | 0.48 | 1 | [WaCheckboxGroup](awesome-me-webawesome-wacheckboxgroup.md) |
@@ -182,8 +176,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.51 | 1 | [WaCopyButton](awesome-me-webawesome-wacopybutton.md) |
 | 0.52 | 1 | [WaTimelineItem](awesome-me-webawesome-watimelineitem.md) |
 | 0.52 | 1 | [WaNumberInput](awesome-me-webawesome-wanumberinput.md) |
-| 0.52 | 1 | [WaInput](awesome-me-webawesome-wainput.md) |
 | 0.52 | 1 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) |
+| 0.52 | 1 | [WaInput](awesome-me-webawesome-wainput.md) |
 | 0.52 | 1 | [WaOption](awesome-me-webawesome-waoption.md) |
 | 0.53 | 1 | [WaTabGroup](awesome-me-webawesome-watabgroup.md) |
 | 0.53 | 1 | [WaTagInput](awesome-me-webawesome-wataginput.md) |
@@ -194,11 +188,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.54 | 1 | [WaBadge](awesome-me-webawesome-wabadge.md) |
 | 0.54 | 1 | [WaToastItem](awesome-me-webawesome-watoastitem.md) |
 | 0.54 | 1 | [WaBreadcrumbItem](awesome-me-webawesome-wabreadcrumbitem.md) |
-| 0.55 | 2 | [Button · @fixture/calibration-lit](../acme-design-system/fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](../acme-design-system/fixture-calibration-webcomponents-button.md) |
+| 0.54 | 2 | [Button · @fixture/calibration-lit](../acme-design-system/fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](../acme-design-system/fixture-calibration-webcomponents-button.md) |
 | 0.55 | 1 | [WaIcon](awesome-me-webawesome-waicon.md) |
 | 0.55 | 1 | [WaCard](awesome-me-webawesome-wacard.md) |
-| 0.55 | 1 | [WaInclude](awesome-me-webawesome-wainclude.md) |
 | 0.55 | 1 | [Button · @fixture/calibration-vue](../acme-design-system/fixture-calibration-vue-button.md) |
+| 0.55 | 1 | [WaInclude](awesome-me-webawesome-wainclude.md) |
 | 0.55 | 1 | [WaPopover](awesome-me-webawesome-wapopover.md) |
 | 0.56 | 1 | [WaDetails](awesome-me-webawesome-wadetails.md) |
 | 0.56 | 1 | [WaDropdown](awesome-me-webawesome-wadropdown.md) |
@@ -212,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/radio-group/radio-group.ts`
-- Read on 2026-12-02
-- Fingerprint `426c1abfae1f`
+- Read on 2026-12-04
+- Fingerprint `3528f1684e95`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

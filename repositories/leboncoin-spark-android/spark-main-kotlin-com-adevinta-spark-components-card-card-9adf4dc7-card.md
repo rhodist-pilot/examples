@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 75.34
+version: 5.1.0
+score: 85.87
 dimensions:
   accessibility: null
   api-design: 0.7917
@@ -19,11 +19,10 @@ dimensions:
   resilience: 1
   security: 1
   testing: 0.86
-  token-compliance: 0.5
-  versioning: null
-findings: 8
+  token-compliance: 1
+  versioning: 1
+findings: 7
 failing:
-  - border-tokens
   - component-description
   - few-runtime-dependencies
   - input-naming
@@ -32,20 +31,20 @@ failing:
   - usage-guidance
   - visual-regression-baseline
 similar:
-  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/card/Card.kt:ElevatedCard
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/card/Card.kt:OutlinedCard
+  - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/card/Card.kt:ElevatedCard
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/card/Card.kt:Elevated
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/card/Card.kt:Flat
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/navigation/PermanentDrawerSheet.kt:PermanentDrawerSheet
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8216f92b785c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 93a22ce1e7f5
 ---
 
 # Card
 
-[← all components](../../README.md) · 75.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 85.9 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -54,8 +53,8 @@ fingerprint: 8216f92b785c
 ```mermaid
 radar-beta
   title Card
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Card"]{0.500, 0.792, 0.750, 0.860, 0.333, 0.733, 1.000, 1.000, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["Card"]{1.000, 0.792, 0.750, 0.860, 0.333, 0.733, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -64,26 +63,25 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 2 | 50%, below threshold |
+| Design Token Compliance | 0.16 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 4 of 5 | 79% |
 | Documentation | 0.10 | 70% | 5 of 7 | 75% |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 73% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: content (slot). |
@@ -98,7 +96,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -124,14 +121,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Card: [0.93, 0.50] radius: 8, color: #1a7f37
-    ElevatedCard: [0.82, 0.46]
-    OutlinedCard: [0.82, 0.46]
-    Elevated +1 tied: [0.33, 0.29]
-    PermanentDrawerSheet: [0.23, 0.90]
-    HighlightElevated +1 tied: [0.22, 0.29]
-    Outlined: [0.18, 0.14]
-    HighlightOutlined: [0.10, 0.14]
-    DismissibleDrawerSheet +4 tied: [0.08, 0.67]
+    OutlinedCard: [0.82, 0.48]
+    ElevatedCard: [0.80, 0.48]
+    Elevated +1 tied: [0.33, 0.48]
+    PermanentDrawerSheet: [0.23, 0.54]
+    HighlightElevated +1 tied: [0.21, 0.48]
+    Outlined: [0.18, 0.22]
+    HighlightOutlined: [0.10, 0.22]
+    DismissibleDrawerSheet +4 tied: [0.08, 0.10]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -142,8 +139,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.02 | 1 | [ElevatedCard](spark-elevatedcard.md) |
 | 0.02 | 1 | [OutlinedCard](spark-outlinedcard.md) |
+| 0.02 | 1 | [ElevatedCard](spark-elevatedcard.md) |
 | 0.12 | 2 | [Elevated](spark-elevated.md), [Flat](spark-flat.md) |
 | 0.14 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
 | 0.15 | 2 | [HighlightElevated](spark-highlightelevated.md), [HighlightFlat](spark-highlightflat.md) |
@@ -178,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/card/Card.kt`
-- Read on 2026-12-02
-- Fingerprint `8216f92b785c`
+- Read on 2026-12-04
+- Fingerprint `93a22ce1e7f5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

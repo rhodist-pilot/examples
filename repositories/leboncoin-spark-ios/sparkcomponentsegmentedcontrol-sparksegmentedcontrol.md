@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 79.43
+score: 89.39
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -19,17 +19,15 @@ dimensions:
   resilience: 0.5
   security: 1
   testing: 0.84
-  token-compliance: 0.4583
+  token-compliance: 1
   versioning: 1
-findings: 8
+findings: 6
 failing:
-  - color-tokens
   - edge-case-coverage
   - empty-state-handling
   - error-containment
   - input-naming
   - pluralization
-  - spacing-tokens
   - usage-examples
 similar:
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/PreviewGroup/View/SparkFileUploadPreviewGroup.swift:SparkFileUploadPreviewGroup
@@ -38,14 +36,14 @@ similar:
   - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/SwiftUI/ProgressTrackerVerticalView.swift:ProgressTrackerVerticalView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Components/AdaptativeStack/Illustration/AdaptativeStackIllustrationView.swift:AdaptativeStackIllustrationView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 283bd6daa6bb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ded2fbae0aa4
 ---
 
 # SparkSegmentedControl
 
-[← all components](../../README.md) · 79.4 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 89.4 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -55,7 +53,7 @@ fingerprint: 283bd6daa6bb
 radar-beta
   title SparkSegmentedControl
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["SparkSegmentedControl"]{0.458, 0.833, 0.786, 0.840, 1.000, 1.000, 1.000, 0.750, 0.500, 1.000, 1.000, 1.000}
+  curve c["SparkSegmentedControl"]{1.000, 0.833, 0.786, 0.840, 1.000, 1.000, 1.000, 0.750, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -63,41 +61,32 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 3 of 5 | 46%, below threshold |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
+| Design Token Compliance | 0.16 | 60% | 5 of 5 | 100% |
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 3 of 4 | 84% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 75% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Empty state | Resilience & Error Handling | 0% | The component shows something meaningful when it has no data. | Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: content (slot), selection (ref). |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Spacing tokens | Design Token Compliance | 17% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -131,14 +120,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkSegmentedControl: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkFileUploadPreviewGroup: [0.82, 0.10]
-    SparkTab: [0.29, 0.51]
-    ProgressTrackerHorizontalView +1 tied: [0.24, 0.47]
-    AdaptativeStackIllustrationView: [0.23, 0.37]
-    SwitchView: [0.22, 0.26]
-    SparkRatingInput: [0.17, 0.10]
-    SparkFileUploadButton: [0.09, 0.58]
-    SparkSegmentedControlItemRenderer: [0.08, 0.18]
+    SparkFileUploadPreviewGroup: [0.82, 0.26]
+    SparkTab: [0.28, 0.53]
+    ProgressTrackerHorizontalView +1 tied: [0.24, 0.22]
+    AdaptativeStackIllustrationView: [0.23, 0.15]
+    SwitchView: [0.22, 0.10]
+    SparkRatingInput: [0.17, 0.17]
+    SparkFileUploadButton: [0.08, 0.31]
+    SparkSegmentedControlItemRenderer: [0.08, 0.28]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -158,26 +147,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [SparkFileUploadButton](sparkcomponentfileupload-sparkfileuploadbutton.md) |
 | 0.41 | 1 | [SparkSegmentedControlItemRenderer](sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemrenderer.md) |
 | 0.41 | 1 | [TagList](../acme-design-system/acmetag-taglist.md) |
-| 0.41 | 2 | [SparkOptionalHStack](sparkcommon-sparkoptionalhstack.md), [SparkOptionalVStack](sparkcommon-sparkoptionalvstack.md) |
 | 0.41 | 1 | [ComponentDisplayView](sparkdemo-componentdisplayview.md) |
+| 0.41 | 2 | [SparkOptionalHStack](sparkcommon-sparkoptionalhstack.md), [SparkOptionalVStack](sparkcommon-sparkoptionalvstack.md) |
 | 0.41 | 1 | [PopoverViewDeprecated](sparkcomponentpopover-popoverviewdeprecated.md) |
 | 0.41 | 4 | [SparkHStack](sparkcommon-sparkhstack.md), [SparkLazyHStack](sparkcommon-sparklazyhstack.md), [SparkLazyVStack](sparkcommon-sparklazyvstack.md), [SparkVStack](sparkcommon-sparkvstack.md) |
 | 0.41 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-password-toggle-field-page-page.md) |
 | 0.41 | 1 | [RadioButtonGroupView](sparkcomponentradiobutton-radiobuttongroupview.md) |
 | 0.41 | 1 | [PickerConfigurationItemView](sparkdemo-pickerconfigurationitemview.md) |
-| 0.42 | 2 | [SparkSegmentedControlItemAccessibilityRenderer](sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemaccessibilityrenderer.md), [SparkTabItemAccessibilityRenderer](sparkcomponenttab-sparktabitemaccessibilityrenderer.md) |
-| 0.42 | 1 | [PopperContent](../radix-ui-primitives/radix-ui-react-popper-poppercontent.md) |
+| 0.41 | 2 | [SparkSegmentedControlItemAccessibilityRenderer](sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemaccessibilityrenderer.md), [SparkTabItemAccessibilityRenderer](sparkcomponenttab-sparktabitemaccessibilityrenderer.md) |
 | 0.42 | 1 | [SparkStepper](sparkcomponentstepper-sparkstepper.md) |
+| 0.42 | 1 | [PopperContent](../radix-ui-primitives/radix-ui-react-popper-poppercontent.md) |
 | 0.42 | 1 | [DynamicTypeConfigurationItemView](sparkdemo-dynamictypeconfigurationitemview.md) |
-| 0.42 | 1 | [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) |
 | 0.42 | 2 | [SparkCheckboxGroup](sparkcomponentselectioncontrols-sparkcheckboxgroup.md), [SparkRadioGroup](sparkcomponentselectioncontrols-sparkradiogroup.md) |
+| 0.42 | 1 | [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) |
 | 0.42 | 1 | [SelectViewport](../radix-ui-primitives/radix-ui-react-select-selectviewport.md) |
 | 0.42 | 1 | [ScrollAreaViewport](../radix-ui-primitives/radix-ui-react-scroll-area-scrollareaviewport.md) |
 | 0.42 | 1 | [InternalTable](../ant-design-ant-design/antd-internaltable.md) |
 | 0.42 | 1 | [CatalogTabBar](../leboncoin-spark-android/spark-catalog-catalogtabbar.md) |
 | 0.42 | 2 | [InputGroup.LeadingAddon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingaddon.md), [InputGroup.TrailingAddon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingaddon.md) |
 | 0.42 | 1 | [NavigationMenuList](../radix-ui-primitives/radix-ui-react-navigation-menu-navigationmenulist.md) |
-| 0.43 | 1 | [IconographyView](sparkdemo-iconographyview.md) |
+| 0.42 | 1 | [IconographyView](sparkdemo-iconographyview.md) |
 | 0.43 | 1 | [TextFieldCommonContentSideConfigurationView](sparkdemo-textfieldcommoncontentsideconfigurationview.md) |
 | 0.43 | 1 | [MainView](sparkdemo-mainview.md) |
 | 0.43 | 1 | [Combobox.SelectedItems](../leboncoin-spark-web/spark-ui-components-combobox-selecteditems.md) |
@@ -189,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/SegmentedControl/Sources/Core/View/Public/SparkSegmentedControl.swift`
-- Read on 2026-12-02
-- Fingerprint `283bd6daa6bb`
+- Read on 2026-12-04
+- Fingerprint `ded2fbae0aa4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

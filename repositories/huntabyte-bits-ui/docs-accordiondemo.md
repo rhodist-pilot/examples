@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-skip-delay.svelte:TooltipDemoSkipDelay
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo-transitions.svelte:AccordionDemoTransitions
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0a45ad15f729
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7a4bdff9a573
 ---
 
 # AccordionDemo
@@ -128,7 +128,7 @@ Accordion.Root
 | :--- | :--- | ---: |
 | Accordion.Content | `bits-ui` | _not audited_ |
 | Accordion.Header | `bits-ui` | _not audited_ |
-| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 79.5 |
+| [Accordion.Item](../leboncoin-spark-web/spark-ui-components-accordion-item.md) | `bits-ui` | 80.2 |
 | Accordion.Root | `bits-ui` | _not audited_ |
 | Accordion.Trigger | `bits-ui` | _not audited_ |
 | [CaretDown](../haruaki07-phosphor-svelte/c/phosphor-svelte-caretdown.md) | `phosphor-svelte/lib/CaretDown` | 57.5 |
@@ -147,7 +147,7 @@ quadrantChart
     TooltipDemoDelayDuration: [0.71, 0.52]
     TooltipDemoSkipDelay: [0.41, 0.50]
     AccordionDemoTransitions: [0.34, 0.50]
-    CalendarDemoPresets: [0.11, 0.50]
+    CalendarDemoPresets: [0.12, 0.50]
     SliderInAccordionTest: [0.11, 0.78]
     ContextMenuDemoNested: [0.11, 0.50]
     DialogTooltipTest: [0.08, 0.90]
@@ -174,13 +174,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [Toc](docs-toc.md) |
 | 0.15 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
 | 0.16 | 1 | [ComboboxDemoTransition](docs-comboboxdemotransition.md) |
-| 0.16 | 1 | [ToolbarDemo](docs-toolbardemo.md) |
 | 0.16 | 1 | [PropsTable](docs-propstable.md) |
+| 0.16 | 1 | [ToolbarDemo](docs-toolbardemo.md) |
 | 0.16 | 1 | [CommandRerenderTest](../sveltejs-kit/tests-commandrerendertest.md) |
 | 0.16 | 1 | [DialogDemoNested](docs-dialogdemonested.md) |
 | 0.16 | 2 | [DateFieldDemo](docs-datefielddemo.md), [TimeFieldDemo](docs-timefielddemo.md) |
-| 0.17 | 1 | [DateRangePickerDemo](docs-daterangepickerdemo.md) |
 | 0.17 | 1 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) |
+| 0.17 | 1 | [DateRangePickerDemo](docs-daterangepickerdemo.md) |
 | 0.17 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
 | 0.17 | 1 | [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) |
 | 0.18 | 1 | [CssVarsTable](docs-cssvarstable.md) |
@@ -201,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/accordion-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `0a45ad15f729`
+- Read on 2026-12-04
+- Fingerprint `7a4bdff9a573`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

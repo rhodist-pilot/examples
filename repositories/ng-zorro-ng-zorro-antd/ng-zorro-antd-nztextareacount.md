@@ -40,9 +40,9 @@ similar:
   - mui/base-ui#menu/portal/MenuPortal.mjs:MenuPortal
   - mui/base-ui#navigation-menu/portal/NavigationMenuPortal.mjs:NavigationMenuPortal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9d8366be2e1f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: "449610509e32"
 ---
 
 # NzTextareaCount
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -106,12 +106,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Compressed bundle size | Performance | 43% | Gzipped bundle is 10935 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 54% | The component delivers 84.8 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -137,14 +131,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzTextareaCount: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTreeDropIndicator: [0.82, 0.32]
-    UploadProgress: [0.81, 0.17]
-    ComboboxPortal +5 tied: [0.32, 0.23]
-    ListyWithForwardRef: [0.22, 0.18]
-    TsConfigProvider: [0.19, 0.13]
-    FilterButton: [0.18, 0.10]
-    RadioButton: [0.13, 0.30]
-    NzFormItemFeedbackIcon: [0.08, 0.37]
+    NzTreeDropIndicator: [0.82, 0.30]
+    UploadProgress: [0.80, 0.18]
+    ComboboxPortal +5 tied: [0.31, 0.19]
+    ListyWithForwardRef: [0.21, 0.13]
+    TsConfigProvider: [0.18, 0.13]
+    FilterButton: [0.17, 0.10]
+    RadioButton: [0.12, 0.28]
+    NzFormItemFeedbackIcon: [0.08, 0.35]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -164,7 +158,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.17 | 1 | [NzFormItemFeedbackIcon](ng-zorro-antd-nzformitemfeedbackicon.md) |
 | 0.17 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.18 | 11 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 5 more |
+| 0.17 | 11 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 5 more |
 | 0.18 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
 | 0.18 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
 | 0.18 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
@@ -185,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/input/textarea-count.component.ts`
-- Read on 2026-12-02
-- Fingerprint `9d8366be2e1f`
+- Read on 2026-12-04
+- Fingerprint `449610509e32`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

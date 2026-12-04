@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/portal/portal.ts:PortalGroup
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/dialog/dialog.ts:DialogTitle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: da7e8be62c9b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 314afa50cff1
 ---
 
 # DisclosurePanel
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,12 +126,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DisclosurePanel: [0.93, 0.50] radius: 8, color: #1a7f37
-    Label: [0.82, 0.53]
-    ForcePortalRoot: [0.63, 0.30]
-    Description: [0.60, 0.53]
-    PortalGroup: [0.51, 0.39]
+    Label: [0.82, 0.54]
+    ForcePortalRoot: [0.64, 0.27]
+    Description: [0.60, 0.54]
+    PortalGroup: [0.51, 0.38]
     DialogTitle: [0.48, 0.46]
-    Portal +1 tied: [0.46, 0.45]
+    Portal +1 tied: [0.46, 0.44]
     SwitchGroup: [0.20, 0.52]
     NDialogProvider: [0.08, 0.10]
 ```
@@ -156,12 +155,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [RenderFilter](../tusen-ai-naive-ui/naive-ui-renderfilter.md) |
 | 0.20 | 1 | [NModalProvider](../tusen-ai-naive-ui/naive-ui-nmodalprovider.md) |
 | 0.20 | 1 | [Menu](headlessui-vue-menu.md) |
-| 0.21 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
+| 0.20 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
 | 0.21 | 1 | [Highlight](../tusen-ai-naive-ui/naive-ui-highlight.md) |
 | 0.21 | 1 | [NzSplitterPanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsplitterpanel.md) |
 | 0.21 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
 | 0.21 | 1 | [NzDescriptionsItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdescriptionsitem.md) |
-| 0.22 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
+| 0.21 | 2 | [SelectGroupHeader](../tusen-ai-naive-ui/naive-ui-selectgroupheader.md), [SelectOption](../tusen-ai-naive-ui/naive-ui-selectoption.md) |
 | 0.22 | 1 | [MenuMask](../tusen-ai-naive-ui/naive-ui-menumask.md) |
 | 0.22 | 1 | [DialogPanel](headlessui-vue-dialogpanel.md) |
 | 0.22 | 1 | [NzOptionGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptiongroup.md) |
@@ -169,8 +168,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [DropdownGroupHeader](../tusen-ai-naive-ui/naive-ui-dropdowngroupheader.md) |
 | 0.22 | 1 | [RenderSorter](../tusen-ai-naive-ui/naive-ui-rendersorter.md) |
 | 0.22 | 1 | [TabPanel](headlessui-vue-tabpanel.md) |
-| 0.23 | 1 | [DescriptionsItem](../tusen-ai-naive-ui/naive-ui-descriptionsitem.md) |
 | 0.23 | 1 | [Hidden](headlessui-vue-hidden.md) |
+| 0.23 | 1 | [DescriptionsItem](../tusen-ai-naive-ui/naive-ui-descriptionsitem.md) |
 | 0.23 | 1 | [DialogOverlay](headlessui-vue-dialogoverlay.md) |
 | 0.23 | 2 | [RadioLabel](../leboncoin-spark-web/spark-ui-components-radiolabel.md), [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) |
 | 0.23 | 1 | [AcmeElement](../acme-design-system/fixture-feature-lit-base-class-acmeelement.md) |
@@ -188,7 +187,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/disclosure/disclosure.ts`
-- Read on 2026-12-02
-- Fingerprint `da7e8be62c9b`
+- Read on 2026-12-04
+- Fingerprint `314afa50cff1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

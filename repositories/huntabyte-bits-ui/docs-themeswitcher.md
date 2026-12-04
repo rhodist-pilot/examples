@@ -47,9 +47,9 @@ similar:
   - sveltejs/kit#tests/src/tests/accordion/accordion-single-test-controlled.svelte:AccordionSingleTestControlled
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/component-examples/nested/hidden.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a7355da4e241
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6784ee99a154
 ---
 
 # ThemeSwitcher
@@ -167,7 +167,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [PropCopy](docs-propcopy.md) |
 | 0.24 | 1 | [MeterDemo](docs-meterdemo.md) |
 | 0.24 | 1 | [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
-| 0.25 | 1 | [SidebarNavItems](docs-sidebarnavitems.md) |
+| 0.24 | 1 | [SidebarNavItems](docs-sidebarnavitems.md) |
 | 0.25 | 1 | [SidebarNavMainItems](docs-sidebarnavmainitems.md) |
 | 0.25 | 1 | [TooltipDemoDelayDuration](docs-tooltipdemodelayduration.md) |
 | 0.25 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
@@ -196,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/theme-switcher.svelte`
-- Read on 2026-12-02
-- Fingerprint `a7355da4e241`
+- Read on 2026-12-04
+- Fingerprint `6784ee99a154`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,9 +44,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/field/field.tsx:Field
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/disclosure/disclosure.tsx:DisclosurePanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 068818451ac2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e20a12672240
 ---
 
 # PopoverPanel
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 53%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -132,7 +132,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -169,12 +168,12 @@ quadrantChart
     PopoverPanel: [0.93, 0.50] radius: 8, color: #1a7f37
     MenuSubContent: [0.82, 0.29]
     RadioGroupItemTrigger: [0.54, 0.63]
-    ListboxOptions: [0.52, 0.68]
+    ListboxOptions: [0.51, 0.68]
     Field: [0.38, 0.73]
-    DisclosurePanel: [0.27, 0.73]
+    DisclosurePanel: [0.26, 0.73]
     MenuContent: [0.22, 0.10]
     MenuItem: [0.15, 0.68]
-    MenuItems: [0.08, 0.68]
+    TooltipContent: [0.08, 0.42]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -192,8 +191,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [DisclosurePanel](headlessui-react-disclosurepanel.md) |
 | 0.19 | 1 | [MenuContent](../radix-ui-primitives/radix-ui-react-menu-menucontent.md) |
 | 0.19 | 1 | [MenuItem](headlessui-react-menuitem.md) |
-| 0.19 | 1 | [MenuItems](headlessui-react-menuitems.md) |
 | 0.19 | 1 | [TooltipContent](../radix-ui-primitives/radix-ui-react-tooltip-tooltipcontent.md) |
+| 0.19 | 1 | [MenuItems](headlessui-react-menuitems.md) |
 | 0.20 | 1 | [MenubarContent](../radix-ui-primitives/radix-ui-react-menubar-menubarcontent.md) |
 | 0.20 | 1 | [DialogPanel](headlessui-react-dialogpanel.md) |
 | 0.20 | 2 | [DialogContent](../radix-ui-primitives/radix-ui-react-dialog-dialogcontent.md), [PopoverContent](../radix-ui-primitives/radix-ui-react-popover-popovercontent.md) |
@@ -216,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.22 | 2 | [PopoverAnchor](../radix-ui-primitives/radix-ui-react-popover-popoveranchor.md), [PopoverArrow](../radix-ui-primitives/radix-ui-react-popover-popoverarrow.md) |
 | 0.22 | 1 | [TabPanel](headlessui-react-tabpanel.md) |
-| 0.23 | 1 | [CollapsibleContent](../radix-ui-primitives/radix-ui-react-collapsible-collapsiblecontent.md) |
+| 0.22 | 1 | [CollapsibleContent](../radix-ui-primitives/radix-ui-react-collapsible-collapsiblecontent.md) |
 | 0.23 | 1 | [MenubarMenu](../radix-ui-primitives/radix-ui-react-menubar-menubarmenu.md) |
 | 0.23 | 4 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md) |
 
@@ -227,7 +226,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/popover/popover.tsx`
-- Read on 2026-12-02
-- Fingerprint `068818451ac2`
+- Read on 2026-12-04
+- Fingerprint `e20a12672240`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

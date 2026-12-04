@@ -45,9 +45,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/cron-expression/cron-expression-preview.component.ts:NzCronExpressionPreview
   - NG-ZORRO/ng-zorro-antd#components/cascader/cascader-option.component.ts:NzCascaderOption
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e89c7d96407b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f1aff106843e
 ---
 
 # NzPaginationSimple
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -103,12 +103,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Typed inputs | API Design | 43% | Every input declares its type. | Add types to every public input. Untyped: disabled, total, pageIndex, pageSize. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -146,11 +140,11 @@ quadrantChart
     NzPaginationSimple: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTableFilter: [0.82, 0.34]
     NzSelectItem: [0.55, 0.24]
-    Radio: [0.31, 0.90]
+    Radio: [0.32, 0.90]
     NzCronExpressionPreview: [0.23, 0.19]
     NzCascaderOption: [0.18, 0.54]
     NzPaginationOptions: [0.12, 0.29]
-    NzTableSelection: [0.09, 0.28]
+    NzTableSelection: [0.10, 0.28]
     NzStatisticContentValue: [0.08, 0.33]
 ```
 
@@ -179,26 +173,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [FooterItem](ng-zorro-antd-footeritem.md) |
 | 0.40 | 1 | [ThemeEditor](../ant-design-antd-token-previewer/antd-token-previewer-themeeditor.md) |
 | 0.40 | 1 | [ColorPreview](../tusen-ai-naive-ui/naive-ui-colorpreview.md) |
-| 0.41 | 1 | [GithubButton](ng-zorro-antd-githubbutton.md) |
+| 0.40 | 1 | [GithubButton](ng-zorro-antd-githubbutton.md) |
 | 0.41 | 1 | [Textarea](../leboncoin-spark-web/spark-ui-components-textarea.md) |
 | 0.41 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
-| 0.41 | 1 | [NzSelectClear](ng-zorro-antd-nzselectclear.md) |
 | 0.41 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
+| 0.41 | 1 | [NzSelectClear](ng-zorro-antd-nzselectclear.md) |
 | 0.41 | 1 | [MultipleElements](../tailwindlabs-headlessui/playground-vue-playgrounds-vue-src-components-menu-multiple-elements-multipleelements.md) |
 | 0.41 | 1 | [DialogDemo](../huntabyte-bits-ui/docs-dialogdemo.md) |
 | 0.41 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
 | 0.41 | 1 | [Checkbox](../ant-design-ant-design/antd-checkbox.md) |
 | 0.41 | 1 | [Menu.LinkItem](../leboncoin-spark-web/spark-ui-components-menu-linkitem.md) |
 | 0.41 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
-| 0.42 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
+| 0.41 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
 | 0.42 | 2 | [AlertDialogForceMountTest](../sveltejs-kit/tests-alertdialogforcemounttest.md), [DialogForceMountTest](../sveltejs-kit/tests-dialogforcemounttest.md) |
 | 0.42 | 1 | [NzTreeNodeBuiltinCheckbox](ng-zorro-antd-nztreenodebuiltincheckbox.md) |
-| 0.42 | 1 | [CalendarFooter](ng-zorro-antd-calendarfooter.md) |
 | 0.42 | 1 | [MenuItemIndicator](../radix-ui-primitives/radix-ui-react-menu-menuitemindicator.md) |
+| 0.42 | 1 | [CalendarFooter](ng-zorro-antd-calendarfooter.md) |
 | 0.42 | 1 | [TableColumnResizer](../leboncoin-spark-web/spark-ui-components-tablecolumnresizer.md) |
 | 0.42 | 1 | [NzMenuItem](ng-zorro-antd-nzmenuitem.md) |
 | 0.42 | 1 | [RadioRoot](../mui-base-ui/base-ui-react-radioroot.md) |
-| 0.42 | 1 | [DialogTest](../sveltejs-kit/tests-dialogtest.md) |
+| 0.42 | 1 | [ProgressTracker.Step](../leboncoin-spark-web/spark-ui-components-progresstracker-step.md) |
 
 > [!NOTE]
 >
@@ -207,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/pagination/pagination-simple.component.ts`
-- Read on 2026-12-02
-- Fingerprint `e89c7d96407b`
+- Read on 2026-12-04
+- Fingerprint `f1aff106843e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

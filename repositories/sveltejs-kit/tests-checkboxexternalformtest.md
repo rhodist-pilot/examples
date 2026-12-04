@@ -41,9 +41,9 @@ similar:
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-tether-gap-test.svelte:TooltipTetherGapTest
   - sveltejs/kit#tests/src/tests/label/label-test.svelte:LabelTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1b087b6be1a9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9104691732ca
 ---
 
 # CheckboxExternalFormTest
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -97,12 +97,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,7 +127,7 @@ quadrantChart
     SeparatorTest: [0.82, 0.27]
     TooltipSingletonTest: [0.60, 0.30]
     DialogSingleFocusableTest: [0.38, 0.30]
-    TooltipTetherGapTest: [0.36, 0.28]
+    TooltipTetherGapTest: [0.37, 0.28]
     LabelTest: [0.17, 0.16]
     DialogScrollbarGutterTest: [0.14, 0.30]
     TextSelectionLayerTest: [0.10, 0.13]
@@ -160,7 +154,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [PaginationTest](tests-paginationtest.md) |
 | 0.28 | 1 | [PopoverScrollJitterTest](tests-popoverscrolljittertest.md) |
 | 0.28 | 1 | [DialogIntegrationTest](tests-dialogintegrationtest.md) |
-| 0.29 | 1 | [TooltipSafePolygonIntermediateTargetTest](tests-tooltipsafepolygonintermediatetargettest.md) |
+| 0.28 | 1 | [TooltipSafePolygonIntermediateTargetTest](tests-tooltipsafepolygonintermediatetargettest.md) |
 | 0.29 | 1 | [AspectRatioDemo](../huntabyte-bits-ui/docs-aspectratiodemo.md) |
 | 0.29 | 1 | [DropdownMenuDemoTransition](../huntabyte-bits-ui/docs-dropdownmenudemotransition.md) |
 | 0.29 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
@@ -172,16 +166,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [TooltipDemoTransition](../huntabyte-bits-ui/docs-tooltipdemotransition.md) |
 | 0.29 | 1 | [CheckboxTest](tests-checkboxtest.md) |
 | 0.29 | 1 | [AvatarTest](tests-avatartest.md) |
-| 0.29 | 1 | [HomeToolbar](../huntabyte-bits-ui/docs-hometoolbar.md) |
 | 0.29 | 1 | [SwitchTest](tests-switchtest.md) |
+| 0.29 | 1 | [HomeToolbar](../huntabyte-bits-ui/docs-hometoolbar.md) |
 | 0.29 | 1 | [LightSwitch](../huntabyte-bits-ui/docs-lightswitch.md) |
 | 0.29 | 1 | [AvatarDemo](../huntabyte-bits-ui/docs-avatardemo.md) |
 | 0.29 | 1 | [DropdownMenuInitiallyOpenTest](tests-dropdownmenuinitiallyopentest.md) |
 | 0.30 | 1 | [SelectDemoCustomAnchor](../huntabyte-bits-ui/docs-selectdemocustomanchor.md) |
 | 0.30 | 1 | [AlertDialogReplaceContentTest](tests-alertdialogreplacecontenttest.md) |
 | 0.30 | 1 | [DropdownMenuTooltipTriggerTest](tests-dropdownmenutooltiptriggertest.md) |
-| 0.30 | 2 | [Form · next](../vercel-next-js/next-form.md), [Form · next](../vercel-next-js/next-form.md) |
-| 0.30 | 1 | [MeterTest](tests-metertest.md) |
+| 0.30 | 2 | [MeterTest](tests-metertest.md), [ProgressTest](tests-progresstest.md) |
+| 0.30 | 1 | [Form](../vercel-next-js/next-form.md) |
 
 > [!NOTE]
 >
@@ -190,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/checkbox/checkbox-external-form-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `1b087b6be1a9`
+- Read on 2026-12-04
+- Fingerprint `9104691732ca`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

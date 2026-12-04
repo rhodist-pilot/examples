@@ -39,9 +39,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/portal/portal.ts:PortalGroup
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/portal/portal.ts:Portal
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1b0c783e26ea
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fb326fd16658
 ---
 
 # DialogTitle
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 72% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,7 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,13 +136,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DialogTitle: [0.93, 0.50] radius: 8, color: #1a7f37
-    Description: [0.82, 0.58]
-    SwitchGroup: [0.74, 0.56]
-    Label: [0.73, 0.58]
-    PortalGroup: [0.67, 0.42]
-    Portal +1 tied: [0.66, 0.49]
-    ForcePortalRoot: [0.62, 0.32]
-    DisclosurePanel: [0.53, 0.54]
+    Description: [0.82, 0.59]
+    SwitchGroup: [0.75, 0.57]
+    Label: [0.73, 0.59]
+    PortalGroup: [0.68, 0.41]
+    Portal +1 tied: [0.67, 0.48]
+    ForcePortalRoot: [0.63, 0.29]
+    DisclosurePanel: [0.54, 0.55]
     NDialogProvider: [0.08, 0.10]
 ```
 
@@ -195,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/dialog/dialog.ts`
-- Read on 2026-12-02
-- Fingerprint `1b0c783e26ea`
+- Read on 2026-12-04
+- Fingerprint `fb326fd16658`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

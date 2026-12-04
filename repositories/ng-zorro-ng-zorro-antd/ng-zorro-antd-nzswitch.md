@@ -47,9 +47,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/spin/spin.component.ts:NzSpin
   - NG-ZORRO/ng-zorro-antd#components/empty/empty.component.ts:NzEmpty
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7631335aedbc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a3fc037bb626
 ---
 
 # NzSwitch
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 85% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -99,7 +99,7 @@ radar-beta
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzLoading, nzDisabled, nzControl, nzCheckedChildren, nzUnCheckedChildren, nzSize, nzId. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 54% | The component delivers 84.8 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -176,7 +170,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [Button · antd](../ant-design-ant-design/antd-button.md) |
 | 0.36 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.36 | 1 | [NzEmpty](ng-zorro-antd-nzempty.md) |
-| 0.37 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
+| 0.36 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.37 | 1 | [NzModalClose](ng-zorro-antd-nzmodalclose.md) |
 | 0.38 | 1 | [NzMenuItem](ng-zorro-antd-nzmenuitem.md) |
 | 0.39 | 1 | [NzCheckbox](ng-zorro-antd-nzcheckbox.md) |
@@ -187,15 +181,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.40 | 1 | [NzPopconfirm](ng-zorro-antd-nzpopconfirm.md) |
 | 0.41 | 1 | [CheckboxGroupUIView](../leboncoin-spark-ios/spark-checkboxgroupuiview.md) |
-| 0.41 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
 | 0.41 | 1 | [NzTextCopy](ng-zorro-antd-nztextcopy.md) |
 | 0.41 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
 | 0.41 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
-| 0.41 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
 | 0.41 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
 | 0.41 | 1 | [Radio](../ant-design-ant-design/antd-radio.md) |
 | 0.41 | 1 | [NzSegmentedItem](ng-zorro-antd-nzsegmenteditem.md) |
-| 0.42 | 1 | [SparkUICheckbox](../leboncoin-spark-ios/spark-sparkuicheckbox.md) |
 | 0.42 | 1 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) |
 | 0.42 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.42 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
@@ -203,13 +194,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [NzPageHeader](ng-zorro-antd-nzpageheader.md) |
 | 0.42 | 1 | [NzDivider](ng-zorro-antd-nzdivider.md) |
 | 0.42 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
-| 0.42 | 1 | [SparkUIChip](../leboncoin-spark-ios/spark-sparkuichip.md) |
 | 0.42 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
 | 0.42 | 2 | [DialogClose](../radix-ui-primitives/radix-ui-react-dialog-dialogclose.md), [PopoverClose](../radix-ui-primitives/radix-ui-react-popover-popoverclose.md) |
 | 0.42 | 1 | [Avatar](../radix-ui-primitives/radix-ui-react-avatar-avatar.md) |
 | 0.42 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.42 | 1 | [Combobox.ClearButton](../leboncoin-spark-web/spark-ui-components-combobox-clearbutton.md) |
 | 0.42 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
+| 0.43 | 1 | [PasswordToggleFieldToggle](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldtoggle.md) |
+| 0.43 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
+| 0.43 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
+| 0.43 | 1 | [Statistic](../tusen-ai-naive-ui/naive-ui-statistic.md) |
 
 > [!NOTE]
 >
@@ -218,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/switch/switch.component.ts`
-- Read on 2026-12-02
-- Fingerprint `7631335aedbc`
+- Read on 2026-12-04
+- Fingerprint `a3fc037bb626`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

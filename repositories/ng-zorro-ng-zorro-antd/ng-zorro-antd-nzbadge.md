@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/layout/sider-trigger.component.ts:NzSiderTrigger
   - NG-ZORRO/ng-zorro-antd#components/form/form-label.component.ts:NzFormLabel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8c072babd438
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8bc369ec2960
 ---
 
 # NzBadge
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 62% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -118,12 +118,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | :--- | :--- |
 | `components/badge/badge.component.ts:96` | `unicorn/no-useless-fallback-in-spread` | error | Empty fallbacks in spreads are unnecessary |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 5 elements, nested 2 deep: 0 interactive, 3 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -154,11 +148,11 @@ quadrantChart
     y-axis Low quality --> High quality
     NzBadge: [0.93, 0.50] radius: 8, color: #1a7f37
     NzBadgeSup: [0.82, 0.47]
-    NzWatermark: [0.50, 0.57]
+    NzWatermark: [0.49, 0.53]
     NzSpin: [0.21, 0.52]
-    NzSiderTrigger: [0.18, 0.57]
-    NzFormLabel: [0.13, 0.27]
-    ScrollingList: [0.11, 0.90]
+    NzSiderTrigger: [0.17, 0.57]
+    NzFormLabel: [0.13, 0.28]
+    ScrollingList: [0.10, 0.90]
     NzStatistic: [0.10, 0.41]
     NzDivider: [0.08, 0.49]
 ```
@@ -177,45 +171,45 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.30 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.30 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
-| 0.31 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
+| 0.30 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
 | 0.31 | 1 | [NzDivider](ng-zorro-antd-nzdivider.md) |
 | 0.31 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.31 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
-| 0.32 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
+| 0.31 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.32 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
-| 0.33 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
-| 0.33 | 1 | [NzTreeNodeTitle](ng-zorro-antd-nztreenodetitle.md) |
+| 0.32 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
 | 0.33 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
-| 0.33 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
+| 0.33 | 1 | [NzTreeNodeTitle](ng-zorro-antd-nztreenodetitle.md) |
 | 0.33 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
+| 0.33 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.33 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.33 | 1 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) |
 | 0.33 | 1 | [Badge](../ant-design-ant-design/antd-badge.md) |
-| 0.33 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.33 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
+| 0.33 | 1 | [Tooltip](../ant-design-ant-design/antd-tooltip.md) |
+| 0.33 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.33 | 1 | [TabPanel](../tailwindlabs-headlessui/headlessui-vue-tabpanel.md) |
 | 0.33 | 1 | [Code](../tusen-ai-naive-ui/naive-ui-code.md) |
 | 0.33 | 1 | [Form](../ant-design-ant-design/antd-form.md) |
-| 0.33 | 1 | [Tooltip](../ant-design-ant-design/antd-tooltip.md) |
 | 0.34 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.34 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.34 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
+| 0.34 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
 | 0.34 | 1 | [ConfigProvider](../ant-design-ant-design/antd-configprovider.md) |
 | 0.34 | 1 | [Cell](../tusen-ai-naive-ui/naive-ui-cell.md) |
-| 0.34 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
-| 0.35 | 1 | [NzSplitterPanel](ng-zorro-antd-nzsplitterpanel.md) |
+| 0.34 | 1 | [NzSplitterPanel](ng-zorro-antd-nzsplitterpanel.md) |
 | 0.35 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.35 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
 | 0.35 | 1 | [Carousel](../ant-design-ant-design/antd-carousel.md) |
-| 0.35 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
-| 0.35 | 1 | [NzImageView](ng-zorro-antd-nzimageview.md) |
 | 0.35 | 1 | [Image](../ant-design-ant-design/antd-image.md) |
+| 0.35 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
 | 0.35 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
+| 0.35 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
 
 ## Where these numbers came from
 
 - Source: `components/badge/badge.component.ts`
-- Read on 2026-12-02
-- Fingerprint `8c072babd438`
+- Read on 2026-12-04
+- Fingerprint `8bc369ec2960`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

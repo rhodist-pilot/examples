@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/table/src/Tbody.tsx:Tbody
   - tusen-ai/naive-ui#src/table/src/Thead.tsx:Thead
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 144f1dcf9c02
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e7780f7cfd67
 ---
 
 # TableBody
@@ -130,7 +130,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) | 67.6 |
+| [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) | 70.2 |
 
 ## Measures the same as
 
@@ -150,7 +150,7 @@ quadrantChart
     y-axis Low quality --> High quality
     TableBody +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTfootSummary: [0.82, 0.90]
-    Tbody +1 tied: [0.75, 0.76]
+    Tbody +1 tied: [0.75, 0.81]
     ScrollArea: [0.28, 0.53]
     NzCardTab: [0.16, 0.89]
     PopoverContent: [0.15, 0.48]
@@ -189,8 +189,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [AccordionTestIsolated](../sveltejs-kit/tests-accordiontestisolated.md) |
 | 0.23 | 2 | [IconSwitchTransition](../tusen-ai-naive-ui/naive-ui-iconswitchtransition.md), [Wrapper](../tusen-ai-naive-ui/naive-ui-wrapper.md) |
 | 0.23 | 1 | [Img](docs-img.md) |
-| 0.23 | 1 | [Callout](docs-callout.md) |
 | 0.23 | 1 | [AlertDescription](docs-alertdescription.md) |
+| 0.23 | 1 | [Callout](docs-callout.md) |
 | 0.23 | 1 | [NzOptionGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptiongroup.md) |
 | 0.23 | 2 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md) |
 
@@ -201,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/ui/table/table-body.svelte`
-- Read on 2026-12-02
-- Fingerprint `144f1dcf9c02`
+- Read on 2026-12-04
+- Fingerprint `e7780f7cfd67`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

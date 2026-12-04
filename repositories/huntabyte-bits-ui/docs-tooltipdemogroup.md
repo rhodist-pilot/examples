@@ -41,9 +41,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/dialog-demo-nested.svelte:DialogDemoNested
   - huntabyte/bits-ui#docs/src/lib/components/homepage/card-toggle.svelte:CardToggle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e00e34350c59
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2c6123e39345
 ---
 
 # TooltipDemoGroup
@@ -165,9 +165,9 @@ quadrantChart
     CheckboxDemoGroup: [0.36, 0.50]
     DataAttrsValueContentMobile: [0.31, 0.55]
     DialogDemoNested: [0.28, 0.47]
-    CardToggle: [0.26, 0.50]
+    CardToggle: [0.25, 0.50]
     Toc: [0.22, 0.58]
-    DialogTooltipTest: [0.16, 0.90]
+    DialogTooltipTest: [0.15, 0.90]
     CssVarsDetailsMobile: [0.08, 0.70]
 ```
 
@@ -189,8 +189,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) |
 | 0.20 | 1 | [AccordionDemoCheckoutSteps](docs-accordiondemocheckoutsteps.md) |
 | 0.21 | 2 | [ComboboxDemo](docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](docs-comboboxdemoautoscrolldelay.md) |
-| 0.21 | 1 | [CopyPageDropdown](docs-copypagedropdown.md) |
 | 0.21 | 1 | [TooltipDemoTether](docs-tooltipdemotether.md) |
+| 0.21 | 1 | [CopyPageDropdown](docs-copypagedropdown.md) |
 | 0.21 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
 | 0.22 | 1 | [PropsTypeContentMobile](docs-propstypecontentmobile.md) |
 | 0.22 | 1 | [ContextMenuIntegrationTest](../sveltejs-kit/tests-contextmenuintegrationtest.md) |
@@ -204,8 +204,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
 | 0.24 | 2 | [SliderDemo](docs-sliderdemo.md), [SliderDemoVertical](docs-sliderdemovertical.md) |
 | 0.24 | 1 | [ContextMenuDemoNested](docs-contextmenudemonested.md) |
-| 0.24 | 1 | [MeterDemo](docs-meterdemo.md) |
 | 0.24 | 1 | [DialogDemoCustom](docs-dialogdemocustom.md) |
+| 0.24 | 1 | [MeterDemo](docs-meterdemo.md) |
 | 0.24 | 2 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md), [PropsTypeContent](docs-propstypecontent.md) |
 | 0.24 | 1 | [TooltipDemoSkipDelay](docs-tooltipdemoskipdelay.md) |
 | 0.24 | 1 | [Callout](docs-callout.md) |
@@ -220,7 +220,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/tooltip-demo-group.svelte`
-- Read on 2026-12-02
-- Fingerprint `e00e34350c59`
+- Read on 2026-12-04
+- Fingerprint `2c6123e39345`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

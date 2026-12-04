@@ -41,11 +41,11 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/toolbar/components/toolbar-group.svelte:ToolbarGroup
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menubar/components/menubar.svelte:Menubar
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/collapsible/components/collapsible.svelte:Collapsible
-  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/toggle-group/components/toggle-group.svelte:ToggleGroup
+  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/avatar/components/avatar.svelte:Avatar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1103f84b9bc6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d1fd5afd85dc
 ---
 
 # CheckboxGroup
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 30%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -139,12 +133,12 @@ quadrantChart
     y-axis Low quality --> High quality
     CheckboxGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     Accordion: [0.82, 0.70]
-    ToolbarGroup: [0.77, 0.58]
+    ToolbarGroup: [0.78, 0.58]
     Menubar: [0.69, 0.70]
     Collapsible: [0.48, 0.82]
-    ToggleGroup: [0.38, 0.72]
     Avatar: [0.38, 0.63]
-    NavigationMenuSub: [0.32, 0.77]
+    ToggleGroup: [0.38, 0.72]
+    NavigationMenuSub: [0.33, 0.77]
     Tabs: [0.08, 0.90]
 ```
 
@@ -160,8 +154,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.03 | 1 | [ToolbarGroup](bits-ui-toolbargroup.md) |
 | 0.04 | 1 | [Menubar](bits-ui-menubar.md) |
 | 0.05 | 1 | [Collapsible](bits-ui-collapsible.md) |
-| 0.05 | 1 | [ToggleGroup](bits-ui-togglegroup.md) |
 | 0.05 | 1 | [Avatar](bits-ui-avatar.md) |
+| 0.05 | 1 | [ToggleGroup](bits-ui-togglegroup.md) |
 | 0.05 | 1 | [NavigationMenuSub](bits-ui-navigationmenusub.md) |
 | 0.06 | 1 | [Tabs](bits-ui-tabs.md) |
 | 0.06 | 1 | [Pagination](bits-ui-pagination.md) |
@@ -188,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/checkbox/components/checkbox-group.svelte`
-- Read on 2026-12-02
-- Fingerprint `1103f84b9bc6`
+- Read on 2026-12-04
+- Fingerprint `d1fd5afd85dc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

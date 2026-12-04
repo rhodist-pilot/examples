@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/rating-group-demo-rtl.svelte:RatingGroupDemoRtl
   - sveltejs/kit#tests/src/tests/context-menu/context-menu-rapid-test.svelte:ContextMenuRapidTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1a6b398cf853
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c5c5fcc5c75c
 ---
 
 # CalendarDemoPresets
@@ -152,10 +152,10 @@ quadrantChart
     MeterDemo: [0.82, 0.65]
     TooltipDemoDelayDuration: [0.80, 0.53]
     RatingGroupDemoNoHover +1 tied: [0.54, 0.50]
-    ContextMenuRapidTest: [0.38, 0.90]
+    ContextMenuRapidTest: [0.37, 0.90]
     SliderDemo +1 tied: [0.34, 0.74]
     AccordionDemo: [0.30, 0.50]
-    ProgressDemo: [0.11, 0.62]
+    ProgressDemo: [0.10, 0.62]
     ComboboxDemo +1 tied: [0.08, 0.50]
 ```
 
@@ -206,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/calendar-demo-presets.svelte`
-- Read on 2026-12-02
-- Fingerprint `1a6b398cf853`
+- Read on 2026-12-04
+- Fingerprint `c5c5fcc5c75c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

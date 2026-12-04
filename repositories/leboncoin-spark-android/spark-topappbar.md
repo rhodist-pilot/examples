@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 81.03
+version: 5.1.0
+score: 81.71
 dimensions:
   accessibility: null
   api-design: 0.7917
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.86
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 9
 failing:
   - component-description
@@ -39,14 +39,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/appbar/TopAppBar.kt:LargeTopAppBar
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/appbar/TopAppBar.kt:MediumTopAppBar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 66e0f4d3aaee
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5bb23dc4da76
 ---
 
 # TopAppBar
 
-[← all components](../../README.md) · 81.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 81.7 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -55,8 +55,8 @@ fingerprint: 66e0f4d3aaee
 ```mermaid
 radar-beta
   title TopAppBar
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["TopAppBar"]{1.000, 0.792, 0.625, 0.860, 0.333, 0.771, 1.000, 0.500, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["TopAppBar"]{1.000, 0.792, 0.625, 0.860, 0.333, 0.771, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,14 +71,14 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 77% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -100,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -114,7 +113,7 @@ SingleRowTopAppBar
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [SingleRowTopAppBar](spark-singlerowtopappbar.md) | — | 65.8 |
+| [SingleRowTopAppBar](spark-singlerowtopappbar.md) | — | 78.7 |
 
 ## Measures the same as
 
@@ -137,7 +136,7 @@ quadrantChart
     LargeTopAppBar +1 tied: [0.58, 0.50]
     TabGroup: [0.24, 0.26]
     TooltipBox: [0.16, 0.61]
-    SnackbarHost: [0.13, 0.61]
+    SnackbarHost: [0.12, 0.61]
     PermanentDrawerSheet: [0.11, 0.80]
     NavigationRail: [0.08, 0.90]
 ```
@@ -154,14 +153,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.09 | 1 | [ModalNavigationDrawer](spark-modalnavigationdrawer.md) |
 | 0.11 | 1 | [DismissibleNavigationDrawer](spark-dismissiblenavigationdrawer.md) |
 | 0.12 | 2 | [LargeTopAppBar](spark-largetopappbar.md), [MediumTopAppBar](spark-mediumtopappbar.md) |
-| 0.16 | 1 | [TabGroup](spark-tabgroup.md) |
+| 0.17 | 1 | [TabGroup](spark-tabgroup.md) |
 | 0.17 | 1 | [TooltipBox](spark-tooltipbox.md) |
 | 0.18 | 1 | [SnackbarHost](spark-snackbarhost.md) |
 | 0.18 | 1 | [PermanentDrawerSheet](spark-permanentdrawersheet.md) |
-| 0.18 | 1 | [NavigationRail](spark-navigationrail.md) |
-| 0.18 | 2 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](spark-sparkpermanentnavigationdrawer.md) |
-| 0.19 | 2 | [ListItem](spark-listitem.md), [SparkListItem](spark-sparklistitem.md) |
+| 0.19 | 1 | [NavigationRail](spark-navigationrail.md) |
+| 0.19 | 2 | [PermanentNavigationDrawer](spark-permanentnavigationdrawer.md), [SparkPermanentNavigationDrawer](spark-sparkpermanentnavigationdrawer.md) |
 | 0.19 | 1 | [BadgedBox](spark-badgedbox.md) |
+| 0.19 | 2 | [ListItem](spark-listitem.md), [SparkListItem](spark-sparklistitem.md) |
 | 0.19 | 1 | [SparkNavigationRail](spark-sparknavigationrail.md) |
 | 0.19 | 1 | [SparkModalNavigationDrawer](spark-sparkmodalnavigationdrawer.md) |
 | 0.20 | 5 | [DismissibleDrawerSheet](spark-dismissibledrawersheet.md), [ModalDrawerSheet](spark-modaldrawersheet.md), [SparkDismissibleDrawerSheet](spark-sparkdismissibledrawersheet.md), [SparkModalDrawerSheet](spark-sparkmodaldrawersheet.md), [SparkPermanentDrawerSheet](spark-sparkpermanentdrawersheet.md) |
@@ -176,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
 | 0.22 | 1 | [FileUploadPattern](spark-fileuploadpattern.md) |
 | 0.22 | 1 | [SparkTag](spark-sparktag.md) |
-| 0.23 | 1 | [BottomAppBar](spark-bottomappbar.md) |
+| 0.22 | 1 | [BottomAppBar](spark-bottomappbar.md) |
 | 0.23 | 1 | [NavigationBar](spark-navigationbar.md) |
 | 0.23 | 1 | [BackdropStack](spark-catalog-backdropstack.md) |
 
@@ -187,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/appbar/TopAppBar.kt`
-- Read on 2026-12-02
-- Fingerprint `66e0f4d3aaee`
+- Read on 2026-12-04
+- Fingerprint `5bb23dc4da76`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

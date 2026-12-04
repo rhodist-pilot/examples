@@ -38,9 +38,9 @@ similar:
   - tusen-ai/naive-ui#src/dropdown/src/DropdownDivider.tsx:DropdownDivider
   - tusen-ai/naive-ui#src/legacy-grid/src/Col.tsx:Col
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 62e1804c06d7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ef28d13755be
 ---
 
 # Separator
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -91,12 +91,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -122,14 +116,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Separator: [0.93, 0.50] radius: 8, color: #1a7f37
-    DropdownRenderOption: [0.82, 0.10]
-    MenuDivider: [0.79, 0.25]
-    KeyCaster: [0.74, 0.12]
-    DropdownDivider: [0.51, 0.24]
-    Col · naive-ui: [0.35, 0.20]
-    InputOTP.Separator: [0.21, 0.40]
-    A +3 tied: [0.10, 0.27]
-    LayoutFooter: [0.08, 0.26]
+    DropdownRenderOption: [0.82, 0.11]
+    MenuDivider: [0.79, 0.28]
+    KeyCaster: [0.74, 0.10]
+    DropdownDivider: [0.51, 0.26]
+    Col · naive-ui: [0.35, 0.22]
+    InputOTP.Separator: [0.21, 0.41]
+    A +3 tied: [0.10, 0.29]
+    LayoutFooter: [0.08, 0.29]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -150,7 +144,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.11 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
 | 0.11 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
 | 0.11 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
-| 0.12 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
+| 0.11 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
 | 0.13 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.13 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
 | 0.13 | 1 | [DismissableLayerBranch](radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
@@ -163,16 +157,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [WaSkeleton](../shoelace-style-webawesome/awesome-me-webawesome-waskeleton.md) |
 | 0.14 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.14 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
+| 0.14 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
 | 0.14 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
-| 0.15 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
 | 0.15 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
 | 0.15 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.15 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
 | 0.15 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
-| 0.15 | 1 | [Col · antd](../ant-design-ant-design/antd-col.md) |
 | 0.15 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
+| 0.15 | 1 | [Col · antd](../ant-design-ant-design/antd-col.md) |
 | 0.15 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
-| 0.16 | 1 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md) |
+| 0.16 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
 
 > [!NOTE]
 >
@@ -181,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/separator/src/separator.tsx`
-- Read on 2026-12-02
-- Fingerprint `62e1804c06d7`
+- Read on 2026-12-04
+- Fingerprint `ef28d13755be`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

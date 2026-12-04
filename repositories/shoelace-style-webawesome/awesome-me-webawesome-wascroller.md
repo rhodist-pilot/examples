@@ -42,9 +42,9 @@ similar:
   - tusen-ai/naive-ui#src/layout/src/LayoutFooter.tsx:LayoutFooter
   - shoelace-style/webawesome#packages/webawesome/src/components/card/card.ts:WaCard
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: eb023d9630b5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a7835d84d867
 ---
 
 # WaScroller
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -100,12 +100,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -129,14 +123,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaScroller: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaAccordionItem: [0.82, 0.16]
-    WaCallout: [0.45, 0.31]
-    Wave: [0.27, 0.10]
-    LayoutFooter: [0.21, 0.13]
-    WaCard: [0.17, 0.22]
-    WaSkeleton: [0.12, 0.27]
-    WaButtonGroup: [0.11, 0.41]
-    NzDropdownMenu: [0.08, 0.41]
+    WaAccordionItem: [0.82, 0.10]
+    WaCallout: [0.45, 0.27]
+    Wave: [0.28, 0.14]
+    LayoutFooter: [0.20, 0.18]
+    WaCard: [0.16, 0.17]
+    WaSkeleton: [0.12, 0.23]
+    WaButtonGroup: [0.11, 0.39]
+    NzDropdownMenu: [0.08, 0.39]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -166,23 +160,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
 | 0.33 | 1 | [NzAutocompleteOptgroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzautocompleteoptgroup.md) |
 | 0.33 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
-| 0.33 | 1 | [DatePicker](../tusen-ai-naive-ui/naive-ui-datepicker.md) |
 | 0.33 | 1 | [ScrollingList.Controls](../leboncoin-spark-web/spark-ui-components-scrollinglist-controls.md) |
-| 0.33 | 1 | [Month](../tusen-ai-naive-ui/naive-ui-month.md) |
+| 0.33 | 1 | [DatePicker](../tusen-ai-naive-ui/naive-ui-datepicker.md) |
 | 0.33 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
+| 0.33 | 1 | [Month](../tusen-ai-naive-ui/naive-ui-month.md) |
 | 0.34 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.34 | 1 | [Skeleton.Avatar](../ant-design-ant-design/antd-skeleton-avatar.md) |
-| 0.34 | 1 | [WaTimelineItem](awesome-me-webawesome-watimelineitem.md) |
 | 0.34 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
-| 0.34 | 1 | [GridItem](../tusen-ai-naive-ui/naive-ui-griditem.md) |
+| 0.34 | 1 | [WaTimelineItem](awesome-me-webawesome-watimelineitem.md) |
 | 0.34 | 1 | [WaDivider](awesome-me-webawesome-wadivider.md) |
+| 0.34 | 1 | [GridItem](../tusen-ai-naive-ui/naive-ui-griditem.md) |
 | 0.34 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 | 0.34 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
 | 0.34 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.34 | 1 | [RatingStarUIView](../leboncoin-spark-ios/spark-ratingstaruiview.md) |
 | 0.34 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
+| 0.34 | 1 | [Logo](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-logo-logo.md) |
 | 0.34 | 1 | [ScrollAreaScrollbarShared](../huntabyte-bits-ui/bits-ui-scrollareascrollbarshared.md) |
-| 0.34 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
 | 0.34 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 
 > [!NOTE]
@@ -192,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/scroller/scroller.ts`
-- Read on 2026-12-02
-- Fingerprint `eb023d9630b5`
+- Read on 2026-12-04
+- Fingerprint `a7835d84d867`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

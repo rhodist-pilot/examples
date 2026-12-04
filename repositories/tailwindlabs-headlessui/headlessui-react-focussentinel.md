@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-web#e2e/components/carousel/index.tsx:CarouselImplementation
   - vercel/next.js#dist/esm/client/components/errors/graceful-degrade-boundary.js:GracefulDegradeBoundary
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8f622d9b1aca
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d7ddb2ee054f
 ---
 
 # FocusSentinel
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -95,12 +95,6 @@ radar-beta
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,11 +127,11 @@ quadrantChart
     y-axis Low quality --> High quality
     FocusSentinel · headlessui/react: [0.93, 0.50] radius: 8, color: #1a7f37
     FocusSentinel · headlessui/vue: [0.82, 0.67]
-    PageLoader +1 tied: [0.37, 0.10]
-    CarouselImplementation +3 tied: [0.36, 0.46]
-    TextareaGroup.LeadingIcon +2 tied: [0.31, 0.77]
-    Page · repo/ssr-testing +1 tied: [0.22, 0.24]
-    DumiDemo: [0.19, 0.25]
+    PageLoader +1 tied: [0.35, 0.10]
+    CarouselImplementation +3 tied: [0.34, 0.46]
+    TextareaGroup.LeadingIcon +2 tied: [0.30, 0.80]
+    Page · repo/ssr-testing +1 tied: [0.21, 0.23]
+    DumiDemo: [0.17, 0.24]
     GradientColorBar: [0.13, 0.55]
     ModeWatcherLite: [0.08, 0.57]
 ```
@@ -176,7 +170,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/internal/focus-sentinel.tsx`
-- Read on 2026-12-02
-- Fingerprint `8f622d9b1aca`
+- Read on 2026-12-04
+- Fingerprint `d7ddb2ee054f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

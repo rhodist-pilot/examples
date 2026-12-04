@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 70.22
+version: 5.1.0
+score: 68
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -34,18 +34,18 @@ failing:
 similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/card/CardConfigurator.kt:ConfiguredCard
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/textfields/SparkTextField.kt:OutlinedBorderContainerBox
+  - leboncoin/spark-ios#Modules/Components/Spinner/Sources/Core/View/Deprecated/SpinnerUIView.swift:SpinnerUIView
   - ant-design/ant-design#components/card/CardGrid.tsx:Card.Grid
   - ant-design/ant-design#components/space/Compact.tsx:Space.Compact
-  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/tags/TagsConfigurator.kt:ConfigedTag
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d0b4d954a087
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 12a87938121c
 ---
 
 # ConfiguredHighlightedCard
 
-[← all components](../../README.md) · 70.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 68.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -55,7 +55,7 @@ fingerprint: d0b4d954a087
 radar-beta
   title ConfiguredHighlightedCard
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["ConfiguredHighlightedCard"]{1.000, 1.000, 0.375, 0.000, 0.333, 1.000, 1.000, 0.750, 1.000}
+  curve c["ConfiguredHighlightedCard"]{1.000, 1.000, 0.375, 0.000, 0.000, 1.000, 1.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,9 +68,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 5 | 100% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -98,7 +98,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,13 +120,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ConfiguredHighlightedCard: [0.93, 0.50] radius: 8, color: #1a7f37
     ConfiguredCard: [0.82, 0.45]
-    OutlinedBorderContainerBox: [0.50, 0.88]
-    Card.Grid: [0.34, 0.66]
-    Space.Compact: [0.28, 0.57]
-    ConfigedTag: [0.25, 0.31]
-    Cell: [0.22, 0.52]
-    SparkUISpinner: [0.09, 0.52]
-    ConfiguredRebrandedIconButton: [0.08, 0.10]
+    OutlinedBorderContainerBox: [0.49, 0.90]
+    SpinnerUIView: [0.39, 0.54]
+    Card.Grid: [0.32, 0.72]
+    Space.Compact: [0.25, 0.63]
+    ConfigedTag: [0.22, 0.31]
+    Cell: [0.20, 0.75]
+    Indicator · spark: [0.08, 0.63]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -140,18 +139,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.23 | 1 | [ConfiguredCard](spark-catalog-configuredcard.md) |
 | 0.25 | 1 | [OutlinedBorderContainerBox](spark-outlinedbordercontainerbox.md) |
+| 0.26 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
 | 0.26 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
 | 0.27 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
 | 0.27 | 1 | [ConfigedTag](spark-catalog-configedtag.md) |
 | 0.27 | 1 | [Cell](spark-cell.md) |
+| 0.28 | 1 | [Indicator · spark](spark-com-adevinta-spark-components-gauge-segmentedgauge-1b7266ed-indicator.md) |
 | 0.28 | 1 | [SparkUISpinner](../leboncoin-spark-ios/spark-sparkuispinner.md) |
 | 0.28 | 1 | [ConfiguredRebrandedIconButton](spark-catalog-configuredrebrandediconbutton.md) |
 | 0.28 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
 | 0.28 | 1 | [ProgressBarContainerUIView](../leboncoin-spark-ios/spark-progressbarcontaineruiview.md) |
 | 0.28 | 1 | [Icon](spark-core-icon.md) |
 | 0.29 | 1 | [Steps](../ant-design-ant-design/antd-components-progress-steps-steps.md) |
-| 0.29 | 1 | [Circle](../ant-design-ant-design/antd-circle.md) |
+| 0.29 | 1 | [IconUIView](../leboncoin-spark-ios/spark-iconuiview.md) |
 | 0.29 | 1 | [Col](../ant-design-ant-design/antd-col.md) |
+| 0.29 | 1 | [Circle](../ant-design-ant-design/antd-circle.md) |
 | 0.29 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
 | 0.30 | 1 | [LabelledDivider](spark-labelleddivider.md) |
 | 0.30 | 2 | [Indicator · spark](spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
@@ -164,16 +166,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [MasonryItem](../ant-design-ant-design/antd-masonryitem.md) |
 | 0.31 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
 | 0.31 | 1 | [DemoContainer](../huntabyte-bits-ui/docs-democontainer.md) |
-| 0.31 | 1 | [DragHandle](spark-draghandle.md) |
+| 0.32 | 1 | [DragHandle](spark-draghandle.md) |
 | 0.32 | 1 | [WaSkeleton](../shoelace-style-webawesome/awesome-me-webawesome-waskeleton.md) |
+| 0.32 | 1 | [SparkUISnackbar](../leboncoin-spark-ios/spark-sparkuisnackbar.md) |
 | 0.32 | 1 | [SparkProgressbar](spark-sparkprogressbar.md) |
 | 0.32 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
-| 0.32 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
-| 0.32 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
-| 0.32 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.32 | 2 | [SegmentedGauge](spark-segmentedgauge.md), [SegmentedGaugeShort](spark-segmentedgaugeshort.md) |
 | 0.32 | 3 | [TagFilled](spark-tagfilled.md), [TagOutlined](spark-tagoutlined.md), [TagTinted](spark-tagtinted.md) |
-| 0.32 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 
 > [!NOTE]
 >
@@ -182,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/card/CardHighlightedConfigurator.kt`
-- Read on 2026-12-02
-- Fingerprint `d0b4d954a087`
+- Read on 2026-12-04
+- Fingerprint `12a87938121c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

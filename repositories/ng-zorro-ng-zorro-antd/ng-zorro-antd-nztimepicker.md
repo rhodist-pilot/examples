@@ -49,9 +49,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/switch/switch.component.ts:NzSwitch
   - NG-ZORRO/ng-zorro-antd#components/menu/submenu.component.ts:NzSubMenu
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4cb32d3a92f8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3f547a7fb58b
 ---
 
 # NzTimePicker
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 85% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 40%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
@@ -100,7 +100,7 @@ radar-beta
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 31 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: nzId, nzSize, nzStatus, nzVariant, nzHourStep, nzMinuteStep, nzSecondStep, nzClearText, nzNowText, nzOkText, nzPopupClassName, nzPlaceHolder, nzAddOn, nzDefaultOpenValue, nzDisabledHours, nzDisabledMinutes, nzDisabledSeconds, nzFormat, nzOpen, nzUse12Hours, nzSuffixIcon, onNzOpenChange, nzHideDisabledOptions, nzAllowEmpty, nzDisabled, nzAutoFocus, nzBackdrop, nzInputReadOnly, nzPrefix, nzNeedConfirm, nzPlacement. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
@@ -123,12 +123,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 195999 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 2% | Gzipped bundle is 30214 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 35% | The component delivers 184.1 KB of code from outside its repository, most of it from @angular/cdk. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -204,23 +198,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.50 | 1 | [NzCascader](ng-zorro-antd-nzcascader.md) |
 | 0.50 | 1 | [NzInputOtp](ng-zorro-antd-nzinputotp.md) |
 | 0.50 | 1 | [WaRating](../shoelace-style-webawesome/awesome-me-webawesome-warating.md) |
-| 0.50 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.50 | 1 | [NzDrawer](ng-zorro-antd-nzdrawer.md) |
+| 0.50 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.51 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.51 | 1 | [NzTransfer](ng-zorro-antd-nztransfer.md) |
-| 0.51 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
+| 0.52 | 1 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) |
 | 0.52 | 1 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) |
 | 0.52 | 1 | [NzNotification](ng-zorro-antd-nznotification.md) |
 | 0.52 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
 | 0.52 | 1 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) |
 | 0.52 | 1 | [NzSelect](ng-zorro-antd-nzselect.md) |
 | 0.52 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
-| 0.52 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
-| 0.52 | 1 | [NzRadio](ng-zorro-antd-nzradio.md) |
 | 0.52 | 1 | [NzUpload](ng-zorro-antd-nzupload.md) |
+| 0.52 | 1 | [NzRadio](ng-zorro-antd-nzradio.md) |
+| 0.52 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
+| 0.52 | 1 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) |
 | 0.52 | 1 | [NzSliderHandle](ng-zorro-antd-nzsliderhandle.md) |
 | 0.52 | 1 | [NzPageHeader](ng-zorro-antd-nzpageheader.md) |
-| 0.52 | 1 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) |
 | 0.52 | 1 | [NzTimePickerPanel](ng-zorro-antd-nztimepickerpanel.md) |
 | 0.52 | 1 | [NzAlert](ng-zorro-antd-nzalert.md) |
 | 0.52 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
@@ -230,13 +224,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.53 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.53 | 1 | [NzStep](ng-zorro-antd-nzstep.md) |
 | 0.53 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
-| 0.53 | 1 | [NzPaginationItem](ng-zorro-antd-nzpaginationitem.md) |
 | 0.53 | 1 | [NzCalendar](ng-zorro-antd-nzcalendar.md) |
+| 0.53 | 1 | [NzPaginationItem](ng-zorro-antd-nzpaginationitem.md) |
 
 ## Where these numbers came from
 
 - Source: `components/time-picker/time-picker.component.ts`
-- Read on 2026-12-02
-- Fingerprint `4cb32d3a92f8`
+- Read on 2026-12-04
+- Fingerprint `3f547a7fb58b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

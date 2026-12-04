@@ -41,9 +41,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/primitive-merge/providers.tsx:Providers
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/icons/IconsExamples.kt:NavigationBarItemLayout
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8568cb1989f3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b8ee10734830
 ---
 
 # AnimatedButtons
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -106,12 +106,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 29% | The component delivers 239.8 KB of code from outside its repository, most of it from gsap, @gsap/react. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -142,13 +136,13 @@ quadrantChart
     y-axis Low quality --> High quality
     AnimatedButtons +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     CommandWrapper: [0.82, 0.63]
-    Skeleton.Node: [0.71, 0.83]
+    Skeleton.Node: [0.71, 0.81]
     Providers: [0.49, 0.33]
-    NavigationBarItemLayout: [0.31, 0.59]
-    Carousel.Controls: [0.27, 0.90]
-    Transform: [0.13, 0.50]
-    AccessibleIcon: [0.11, 0.81]
-    SlotArea: [0.08, 0.48]
+    NavigationBarItemLayout: [0.29, 0.54]
+    Carousel.Controls: [0.26, 0.90]
+    Transform: [0.12, 0.50]
+    AccessibleIcon: [0.09, 0.80]
+    SlotArea: [0.08, 0.51]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -175,20 +169,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.16 | 1 | [CircularMeter.Content](spark-ui-components-circularmeter-content.md) |
 | 0.16 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
-| 0.16 | 1 | [ScrollingList.Controls](spark-ui-components-scrollinglist-controls.md) |
 | 0.16 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
+| 0.16 | 1 | [ScrollingList.Controls](spark-ui-components-scrollinglist-controls.md) |
 | 0.16 | 1 | [HoistFormFields](../tailwindlabs-headlessui/headlessui-react-hoistformfields.md) |
-| 0.17 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
-| 0.17 | 1 | [Logo](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-logo-logo.md) |
+| 0.16 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
 | 0.17 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
+| 0.17 | 1 | [Logo](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-logo-logo.md) |
 | 0.17 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
 | 0.17 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.17 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
 | 0.17 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.17 | 1 | [Carousel.PagePicker](spark-ui-components-carousel-pagepicker.md) |
 | 0.17 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
-| 0.18 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
 | 0.18 | 1 | [Icon](spark-ui-components-icon.md) |
+| 0.18 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
 | 0.18 | 1 | [Avatar.Placeholder](spark-ui-components-avatar-placeholder.md) |
 | 0.18 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
 | 0.18 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
@@ -202,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `documentation/components/AnimatedHero.tsx`
-- Read on 2026-12-02
-- Fingerprint `8568cb1989f3`
+- Read on 2026-12-04
+- Fingerprint `b8ee10734830`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -38,9 +38,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/internal/hidden.ts:Hidden
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/popover/popover.ts:PopoverOverlay
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0b0860b66e6d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2c44e223410c
 ---
 
 # DialogPanel
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 72% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -108,7 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -146,8 +145,8 @@ quadrantChart
     ComboboxLabel +1 tied: [0.82, 0.45]
     DialogOverlay: [0.66, 0.57]
     Hidden: [0.41, 0.10]
-    PopoverOverlay: [0.27, 0.49]
-    PopoverGroup: [0.26, 0.36]
+    PopoverOverlay: [0.28, 0.49]
+    PopoverGroup: [0.27, 0.36]
     TabPanel: [0.15, 0.57]
     NzTableTitleFooter: [0.08, 0.27]
     DialogBackdrop: [0.08, 0.53]
@@ -167,13 +166,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
 | 0.14 | 1 | [PopoverGroup](headlessui-vue-popovergroup.md) |
 | 0.16 | 1 | [TabPanel](headlessui-vue-tabpanel.md) |
-| 0.18 | 1 | [NzTableTitleFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabletitlefooter.md) |
+| 0.17 | 1 | [NzTableTitleFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabletitlefooter.md) |
 | 0.18 | 1 | [DialogBackdrop](headlessui-vue-dialogbackdrop.md) |
 | 0.18 | 1 | [NzOptionItemGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzoptionitemgroup.md) |
 | 0.18 | 1 | [PopoverButton](headlessui-vue-popoverbutton.md) |
 | 0.18 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
-| 0.18 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.18 | 2 | [NzTabAddButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabclosebutton.md) |
+| 0.18 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
 | 0.19 | 1 | [DialogTitle](headlessui-vue-dialogtitle.md) |
 | 0.19 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
 | 0.19 | 2 | [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md), [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) |
@@ -186,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [SwitchGroup](headlessui-vue-switchgroup.md) |
 | 0.20 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.20 | 1 | [Label](headlessui-vue-label.md) |
-| 0.20 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
+| 0.20 | 1 | [NzFormItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitem.md) |
 
 > [!NOTE]
 >
@@ -195,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/dialog/dialog.ts`
-- Read on 2026-12-02
-- Fingerprint `0b0860b66e6d`
+- Read on 2026-12-04
+- Fingerprint `2c44e223410c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

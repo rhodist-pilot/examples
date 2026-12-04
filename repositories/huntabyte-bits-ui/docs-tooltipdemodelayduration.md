@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-skip-delay.svelte:TooltipDemoSkipDelay
   - huntabyte/bits-ui#docs/src/lib/components/demos/accordion-demo-transitions.svelte:AccordionDemoTransitions
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 255515567ea1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e3afb8f207d8
 ---
 
 # TooltipDemoDelayDuration
@@ -184,8 +184,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 2 | [RatingGroupDemoNoHover](docs-ratinggroupdemonohover.md), [RatingGroupDemoRtl](docs-ratinggroupdemortl.md) |
 | 0.19 | 1 | [ContextMenuRapidTest](../sveltejs-kit/tests-contextmenurapidtest.md) |
 | 0.19 | 1 | [PropsTable](docs-propstable.md) |
-| 0.19 | 1 | [LightSwitch](docs-lightswitch.md) |
 | 0.19 | 1 | [SelectDemoTransition](docs-selectdemotransition.md) |
+| 0.19 | 1 | [LightSwitch](docs-lightswitch.md) |
 
 > [!NOTE]
 >
@@ -194,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/tooltip-demo-delay-duration.svelte`
-- Read on 2026-12-02
-- Fingerprint `255515567ea1`
+- Read on 2026-12-04
+- Fingerprint `e3afb8f207d8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

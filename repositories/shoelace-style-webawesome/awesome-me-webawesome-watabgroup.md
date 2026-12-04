@@ -45,9 +45,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/tree/tree.ts:WaTree
   - shoelace-style/webawesome#packages/webawesome/src/components/button-group/button-group.ts:WaButtonGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ee1045a5f92b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f9c4c3e0f489
 ---
 
 # WaTabGroup
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -114,12 +114,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 195600 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 37494 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -161,7 +155,7 @@ quadrantChart
     WaAccordion: [0.82, 0.68]
     WaAccordionItem: [0.26, 0.22]
     WaToast: [0.23, 0.53]
-    WaTree: [0.20, 0.29]
+    WaTree: [0.21, 0.29]
     WaButtonGroup: [0.16, 0.87]
     WaTimelineItem: [0.14, 0.90]
     WaInclude: [0.09, 0.11]
@@ -194,8 +188,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
 | 0.39 | 1 | [Date](../tusen-ai-naive-ui/naive-ui-date.md) |
 | 0.39 | 1 | [WaRandomContent](awesome-me-webawesome-warandomcontent.md) |
-| 0.40 | 1 | [WaScroller](awesome-me-webawesome-wascroller.md) |
 | 0.40 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
+| 0.40 | 1 | [WaScroller](awesome-me-webawesome-wascroller.md) |
 | 0.40 | 1 | [Month](../tusen-ai-naive-ui/naive-ui-month.md) |
 | 0.40 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
 | 0.40 | 1 | [Skeleton.Avatar](../ant-design-ant-design/antd-skeleton-avatar.md) |
@@ -213,14 +207,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [WaSkeleton](awesome-me-webawesome-waskeleton.md) |
 | 0.41 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 | 0.41 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
-| 0.42 | 1 | [Daterange](../tusen-ai-naive-ui/naive-ui-daterange.md) |
+| 0.41 | 1 | [Daterange](../tusen-ai-naive-ui/naive-ui-daterange.md) |
 | 0.42 | 1 | [Disclosure](../tailwindlabs-headlessui/playground-vue-disclosure.md) |
 | 0.42 | 1 | [SandpackLayout](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpacklayout.md) |
 
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/tab-group/tab-group.ts`
-- Read on 2026-12-02
-- Fingerprint `ee1045a5f92b`
+- Read on 2026-12-04
+- Fingerprint `f9c4c3e0f489`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

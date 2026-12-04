@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/checkbox-demo.svelte:CheckboxDemo
   - huntabyte/bits-ui#docs/src/lib/components/demos/label-demo.svelte:LabelDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 21738d89ab83
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: "987661439575"
 ---
 
 # TooltipDemoCustomAnchor
@@ -166,8 +166,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.11 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.11 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.12 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
-| 0.12 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.12 | 1 | [OpenInStackblitz](docs-openinstackblitz.md) |
+| 0.12 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.13 | 1 | [ContextMenuRapidTest](../sveltejs-kit/tests-contextmenurapidtest.md) |
 | 0.13 | 1 | [LinkPreviewDemoTransition](docs-linkpreviewdemotransition.md) |
 | 0.13 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
@@ -181,8 +181,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 3 | [RadioGroupDemo](docs-radiogroupdemo.md), [RadioGroupDemoDisabled](docs-radiogroupdemodisabled.md), [RadioGroupDemoReadonly](docs-radiogroupdemoreadonly.md) |
 | 0.14 | 1 | [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) |
 | 0.15 | 1 | [AlertDialogDemo](docs-alertdialogdemo.md) |
-| 0.15 | 1 | [MeterDemo](docs-meterdemo.md) |
 | 0.15 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
+| 0.15 | 1 | [MeterDemo](docs-meterdemo.md) |
 | 0.15 | 1 | [AvatarDemo](docs-avatardemo.md) |
 | 0.15 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
 | 0.15 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
@@ -196,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/tooltip-demo-custom-anchor.svelte`
-- Read on 2026-12-02
-- Fingerprint `21738d89ab83`
+- Read on 2026-12-04
+- Fingerprint `987661439575`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

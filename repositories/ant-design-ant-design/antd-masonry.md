@@ -41,15 +41,15 @@ failing:
   - usage-guidance
   - visual-regression-baseline
 similar:
-  - ant-design/ant-design#components/listy/index.tsx:Listy
   - ant-design/ant-design#components/auto-complete/AutoComplete.tsx:RefAutoComplete
+  - ant-design/ant-design#components/listy/index.tsx:Listy
   - leboncoin/spark-web#packages/components/src/table/TableBody.tsx:Table.Body
   - ant-design/ant-design#components/popover/index.tsx:Popover
   - ant-design/ant-design#components/notification/PureList.tsx:PureList
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 88a08934c809
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b15047788586
 ---
 
 # Masonry
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 2 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 17%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -134,7 +134,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -163,13 +162,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Masonry: [0.93, 0.50] radius: 8, color: #1a7f37
-    Listy: [0.82, 0.66]
     RefAutoComplete: [0.82, 0.64]
-    Table.Body: [0.57, 0.86]
-    Popover: [0.45, 0.90]
-    PureList · antd: [0.26, 0.66]
-    Pagination: [0.19, 0.20]
-    PureList · antd: [0.19, 0.39]
+    Listy: [0.82, 0.66]
+    Table.Body: [0.58, 0.90]
+    Popover: [0.46, 0.90]
+    PureList · antd: [0.28, 0.66]
+    Pagination: [0.21, 0.20]
+    PureList · antd: [0.20, 0.39]
     Transfer.Operation: [0.08, 0.68]
 ```
 
@@ -181,15 +180,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.35 | 1 | [Listy](antd-listy.md) |
 | 0.35 | 1 | [RefAutoComplete](antd-refautocomplete.md) |
+| 0.35 | 1 | [Listy](antd-listy.md) |
 | 0.35 | 1 | [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) |
 | 0.35 | 1 | [Popover](antd-popover.md) |
 | 0.36 | 1 | [PureList · antd](antd-components-notification-purelist-purelist.md) |
 | 0.36 | 1 | [Pagination](antd-pagination.md) |
 | 0.36 | 1 | [PureList · antd](antd-components-message-purelist-purelist.md) |
 | 0.36 | 1 | [Transfer.Operation](antd-transfer-operation.md) |
-| 0.36 | 1 | [NoFormStyle](antd-noformstyle.md) |
+| 0.37 | 1 | [NoFormStyle](antd-noformstyle.md) |
 | 0.37 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
 | 0.37 | 1 | [NzBadgeSup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbadgesup.md) |
 | 0.37 | 1 | [Form.List](antd-form-list.md) |
@@ -205,13 +204,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [ComboboxOptions](../tailwindlabs-headlessui/headlessui-react-comboboxoptions.md) |
 | 0.39 | 1 | [Form](antd-form.md) |
 | 0.40 | 1 | [Input.TextArea](antd-input-textarea.md) |
-| 0.40 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.40 | 1 | [Progress](antd-components-image-progress-progress.md) |
+| 0.40 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.40 | 1 | [DropdownEnum](../leboncoin-spark-android/spark-catalog-dropdownenum.md) |
-| 0.40 | 1 | [Line](antd-line.md) |
 | 0.40 | 1 | [NzTreeVirtualScrollView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreevirtualscrollview.md) |
 | 0.40 | 1 | [TabsContent](../radix-ui-primitives/radix-ui-react-tabs-tabscontent.md) |
 | 0.40 | 1 | [ColorPickerPanel](antd-colorpickerpanel.md) |
+| 0.40 | 1 | [Line](antd-line.md) |
 | 0.40 | 1 | [NgAntdColorPreset](../ng-zorro-ng-zorro-antd/ng-zorro-antd-ngantdcolorpreset.md) |
 | 0.40 | 1 | [Rate](antd-rate.md) |
 | 0.40 | 1 | [SliderBubbleInput](../radix-ui-primitives/radix-ui-react-slider-sliderbubbleinput.md) |
@@ -225,7 +224,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/masonry/Masonry.tsx`
-- Read on 2026-12-02
-- Fingerprint `88a08934c809`
+- Read on 2026-12-04
+- Fingerprint `b15047788586`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

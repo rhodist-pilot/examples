@@ -41,9 +41,9 @@ similar:
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialogAction
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialogCancel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 49640ad1425c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 39a27f42a3b8
 ---
 
 # TabPanel
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -114,12 +114,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | :--- | :--- |
 | `packages/@headlessui-react/src/components/tabs/tabs.tsx:299` | `react/exhaustive-deps` | error | React Hook useMemo has missing dependencies: 'change', 'registerTab', and 'registerPanel' |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -143,8 +137,8 @@ quadrantChart
     y-axis Low quality --> High quality
     TabPanel: [0.93, 0.50] radius: 8, color: #1a7f37
     DropdownMenuContent: [0.82, 0.33]
-    MenuItem: [0.40, 0.34]
-    Fieldset: [0.18, 0.46]
+    MenuItem: [0.34, 0.34]
+    Fieldset: [0.13, 0.46]
     AlertDialogAction +36 tied: [0.08, 0.10]
 ```
 
@@ -166,7 +160,7 @@ quadrantChart
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/tabs/tabs.tsx`
-- Read on 2026-12-02
-- Fingerprint `49640ad1425c`
+- Read on 2026-12-04
+- Fingerprint `39a27f42a3b8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

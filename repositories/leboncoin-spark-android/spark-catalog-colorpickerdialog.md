@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 45.97
+version: 5.1.0
+score: 52.72
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: 0.5714
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
-  token-compliance: 0.4
+  token-compliance: 1
   versioning: null
-findings: 18
+findings: 17
 failing:
   - component-description
   - composed-content
@@ -34,7 +34,6 @@ failing:
   - input-documentation
   - loading-state-handling
   - pluralization
-  - spacing-tokens
   - state-coverage
   - style-overrides
   - test-existence
@@ -48,14 +47,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/ComponentsScreen.kt:ComponentsListScreen
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/stepper/internal/RepeatableIconButton.kt:RepeatOnLongPress
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9365c517ff89
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2c8ab7dd43fb
 ---
 
 # ColorPickerDialog
 
-[← all components](../../README.md) · 46.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 52.7 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -65,7 +64,7 @@ fingerprint: 9365c517ff89
 radar-beta
   title ColorPickerDialog
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ColorPickerDialog"]{0.400, 0.750, 0.071, 0.000, 0.333, 0.982, 1.000, 0.571, 0.000, 0.375, 1.000}
+  curve c["ColorPickerDialog"]{1.000, 0.750, 0.071, 0.000, 0.000, 0.982, 1.000, 0.571, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,13 +73,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.12 | 60% | 1 of 2 | 40%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 3 of 5 | 75% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 3 | 57% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -103,7 +102,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: selectedColor, sparkColorTokensData, onColorSelected, onDismiss. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -118,7 +116,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,7 +131,7 @@ ModalScaffold
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ModalScaffold](spark-modalscaffold.md) | — | 78.0 |
+| [ModalScaffold](spark-modalscaffold.md) | — | 87.8 |
 
 ## What is built on it
 
@@ -142,7 +139,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ColorSelector](spark-catalog-colorselector.md) | 59.1 |
+| [ColorSelector](spark-catalog-colorselector.md) | 60.1 |
 
 ## How it compares
 
@@ -152,14 +149,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ColorPickerDialog: [0.93, 0.50] radius: 8, color: #1a7f37
-    IconPickerDialog: [0.82, 0.64]
-    ListContent · spark-catalog +1 tied: [0.50, 0.61]
+    IconPickerDialog: [0.82, 0.71]
+    ListContent · spark-catalog +1 tied: [0.51, 0.45]
     ComponentsListScreen: [0.48, 0.51]
     RepeatOnLongPress: [0.47, 0.90]
-    BenchmarkIconsGrid: [0.46, 0.38]
-    Scrim: [0.36, 0.61]
-    StatusButtonGroup: [0.08, 0.77]
-    PlaceholderScenario: [0.08, 0.45]
+    BenchmarkIconsGrid: [0.46, 0.41]
+    Scrim: [0.37, 0.46]
+    PlaceholderScenario: [0.08, 0.50]
+    StatusButtonGroup: [0.08, 0.70]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -176,31 +173,31 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [RepeatOnLongPress](spark-repeatonlongpress.md) |
 | 0.36 | 1 | [BenchmarkIconsGrid](catalog-benchmarkiconsgrid.md) |
 | 0.37 | 1 | [Scrim](spark-catalog-scrim.md) |
-| 0.40 | 1 | [StatusButtonGroup](spark-catalog-statusbuttongroup.md) |
 | 0.40 | 1 | [PlaceholderScenario](spark-catalog-placeholderscenario.md) |
-| 0.40 | 2 | [IllustrationContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-illustrationcontent.md), [IllustrationContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-illustrationcontent.md) |
+| 0.40 | 1 | [StatusButtonGroup](spark-catalog-statusbuttongroup.md) |
 | 0.40 | 1 | [TextContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-textcontent.md) |
+| 0.40 | 2 | [IllustrationContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-illustrationcontent.md), [IllustrationContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-illustrationcontent.md) |
 | 0.40 | 2 | [MultiChoiceComboBoxSample](spark-multichoicecomboboxsample.md), [SingleChoiceComboBoxSample](spark-singlechoicecomboboxsample.md) |
 | 0.40 | 1 | [TextContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-textcontent.md) |
 | 0.40 | 1 | [AppIcon](spark-catalog-appicon.md) |
 | 0.40 | 2 | [StepperAnimateScenario](spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](spark-catalog-stepperinputanimatescenario.md) |
 | 0.40 | 1 | [ConfiguredBottomSheet](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-configuredbottomsheet.md) |
 | 0.40 | 1 | [BottomSheetScaffoldSample](spark-bottomsheetscaffoldsample.md) |
-| 0.41 | 1 | [TooltipDemoDelayDuration](../huntabyte-bits-ui/docs-tooltipdemodelayduration.md) |
+| 0.40 | 1 | [TooltipDemoDelayDuration](../huntabyte-bits-ui/docs-tooltipdemodelayduration.md) |
 | 0.41 | 1 | [AccordionDemoTransitions](../huntabyte-bits-ui/docs-accordiondemotransitions.md) |
-| 0.41 | 1 | [ConfiguratorComponentScreen](spark-catalog-configuratorcomponentscreen.md) |
 | 0.41 | 1 | [ColorSelector](spark-catalog-colorselector.md) |
+| 0.41 | 1 | [ConfiguratorComponentScreen](spark-catalog-configuratorcomponentscreen.md) |
 | 0.41 | 1 | [ChangeSelectedNavControllerOnPageChange](spark-catalog-changeselectednavcontrolleronpagechange.md) |
-| 0.41 | 1 | [MonitorPagerChanges](spark-catalog-monitorpagerchanges.md) |
 | 0.41 | 3 | [DimsView](../leboncoin-spark-ios/sparkdemo-dimsview.md), [ElevationView](../leboncoin-spark-ios/sparkdemo-elevationview.md), [LayoutView](../leboncoin-spark-ios/sparkdemo-layoutview.md) |
+| 0.41 | 1 | [MonitorPagerChanges](spark-catalog-monitorpagerchanges.md) |
 | 0.41 | 1 | [FileUploadPreviewImageViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewimageviewer.md) |
 | 0.41 | 1 | [Example](spark-catalog-example.md) |
 | 0.41 | 1 | [SingleChoiceComboBoxFilteringSample](spark-singlechoicecomboboxfilteringsample.md) |
 | 0.41 | 1 | [DropdownMenuScrollItemsTest](../sveltejs-kit/tests-dropdownmenuscrollitemstest.md) |
 | 0.41 | 1 | [SingleExampleShowcase](catalog-singleexampleshowcase.md) |
 | 0.41 | 2 | [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) |
-| 0.42 | 1 | [CommandRerenderTest](../sveltejs-kit/tests-commandrerendertest.md) |
-| 0.42 | 3 | [DateField](../huntabyte-bits-ui/docs-datefield.md), [TooltipDemoSingleton](../huntabyte-bits-ui/docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](../huntabyte-bits-ui/docs-tooltipdemosingletonforcemount.md) |
+| 0.41 | 1 | [CommandRerenderTest](../sveltejs-kit/tests-commandrerendertest.md) |
+| 0.41 | 3 | [DateField](../huntabyte-bits-ui/docs-datefield.md), [TooltipDemoSingleton](../huntabyte-bits-ui/docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](../huntabyte-bits-ui/docs-tooltipdemosingletonforcemount.md) |
 
 > [!NOTE]
 >
@@ -209,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/ColorSelector.kt`
-- Read on 2026-12-02
-- Fingerprint `9365c517ff89`
+- Read on 2026-12-04
+- Fingerprint `2c8ab7dd43fb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

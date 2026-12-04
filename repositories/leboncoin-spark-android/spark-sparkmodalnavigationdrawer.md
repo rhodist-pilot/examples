@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 77.59
+version: 5.1.0
+score: 75.5
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0.86
@@ -39,14 +39,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/appbar/TopAppBar.kt:CenterAlignedTopAppBar
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/appbar/TopAppBar.kt:TopAppBar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f673f7130996
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9f3b1d1a2595
 ---
 
 # SparkModalNavigationDrawer
 
-[← all components](../../README.md) · 77.6 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 75.5 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -56,7 +56,7 @@ fingerprint: f673f7130996
 radar-beta
   title SparkModalNavigationDrawer
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["SparkModalNavigationDrawer"]{1.000, 0.833, 0.375, 0.860, 0.333, 1.000, 1.000, 0.000, 1.000, 1.000}
+  curve c["SparkModalNavigationDrawer"]{1.000, 0.833, 0.375, 0.860, 0.000, 1.000, 1.000, 0.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -69,9 +69,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -100,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -120,7 +119,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [ModalNavigationDrawer](spark-modalnavigationdrawer.md) | 80.7 |
+| [ModalNavigationDrawer](spark-modalnavigationdrawer.md) | 81.4 |
 
 ## How it compares
 
@@ -131,13 +130,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SparkModalNavigationDrawer: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkDismissibleNavigationDrawer: [0.82, 0.50]
-    ModalNavigationDrawer: [0.31, 0.74]
-    DismissibleNavigationDrawer: [0.29, 0.74]
-    CenterAlignedTopAppBar +1 tied: [0.22, 0.76]
-    TabGroup: [0.16, 0.46]
+    ModalNavigationDrawer: [0.31, 0.80]
+    DismissibleNavigationDrawer: [0.29, 0.80]
+    CenterAlignedTopAppBar +1 tied: [0.22, 0.81]
+    TabGroup: [0.16, 0.62]
     TooltipBox: [0.12, 0.90]
     SnackbarHost: [0.10, 0.90]
-    LargeTopAppBar +1 tied: [0.08, 0.76]
+    LargeTopAppBar +1 tied: [0.08, 0.81]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -172,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [Ai](spark-ai.md) |
 | 0.27 | 1 | [Vertical](spark-vertical.md) |
 | 0.27 | 1 | [OutlinedCard](spark-outlinedcard.md) |
-| 0.27 | 1 | [Card](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
 | 0.27 | 1 | [ElevatedCard](spark-elevatedcard.md) |
+| 0.27 | 1 | [Card](spark-main-kotlin-com-adevinta-spark-components-card-card-9adf4dc7-card.md) |
 | 0.27 | 1 | [SparkTag](spark-sparktag.md) |
 | 0.28 | 1 | [Illustration](spark-illustration.md) |
 | 0.28 | 1 | [NavigationBar](spark-navigationbar.md) |
@@ -185,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/drawer/ModalNavigationDrawer.kt`
-- Read on 2026-12-02
-- Fingerprint `f673f7130996`
+- Read on 2026-12-04
+- Fingerprint `9f3b1d1a2595`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

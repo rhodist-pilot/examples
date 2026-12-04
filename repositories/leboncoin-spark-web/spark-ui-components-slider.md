@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 82.2
+score: 82.83
 dimensions:
   accessibility: 1
   api-design: 0.8903
   code-quality: 0.675
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.7898
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - composed-content
@@ -31,7 +31,6 @@ failing:
   - input-defaults
   - no-debug-output
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -42,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialog.tsx:AlertDialog
   - leboncoin/spark-web#packages/components/src/accordion/Accordion.tsx:Accordion
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 305bd01b3cd2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cdfd828ee678
 ---
 
 # Slider
 
-[← all components](../../README.md) · 82.2 · react · leboncoin/spark-web
+[← all components](../../README.md) · 82.8 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: 305bd01b3cd2
 radar-beta
   title Slider
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Slider"]{1.000, 1.000, 0.890, 0.790, 0.800, 0.167, 0.675, 0.792, 1.000, 0.455, 0.750, 1.000, 1.000}
+  curve c["Slider"]{1.000, 1.000, 0.890, 0.790, 0.800, 0.167, 0.675, 0.882, 1.000, 0.455, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 68%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 45%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -92,17 +91,18 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Input defaults | API Design | 22% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Missing optional inputs | Resilience & Error Handling | 45% | Every optional input can be left out without breaking the component. | Add defensive access for the 6 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -133,8 +133,8 @@ quadrantChart
     Slider: [0.93, 0.50] radius: 8, color: #1a7f37
     SegmentedControl: [0.82, 0.41]
     RadioGroup · spark-ui/components: [0.55, 0.51]
-    ToggleGroup · spark-ui/components: [0.49, 0.41]
-    AlertDialog: [0.41, 0.30]
+    ToggleGroup · spark-ui/components: [0.49, 0.42]
+    AlertDialog: [0.41, 0.31]
     Accordion: [0.20, 0.30]
     Progress: [0.15, 0.26]
     Drawer: [0.09, 0.23]
@@ -154,12 +154,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [ToggleGroup · @spark-ui/components](spark-ui-components-togglegroup.md) |
 | 0.37 | 1 | [AlertDialog](spark-ui-components-alertdialog.md) |
 | 0.40 | 1 | [Accordion](spark-ui-components-accordion.md) |
-| 0.41 | 1 | [Progress](spark-ui-components-progress.md) |
+| 0.40 | 1 | [Progress](spark-ui-components-progress.md) |
 | 0.41 | 1 | [Drawer](spark-ui-components-drawer.md) |
 | 0.42 | 1 | [Dialog](spark-ui-components-dialog.md) |
 | 0.42 | 1 | [Stepper](spark-ui-components-stepper.md) |
 | 0.42 | 1 | [InputGroup](spark-ui-components-inputgroup.md) |
-| 0.43 | 1 | [Combobox.Input](spark-ui-components-combobox-input.md) |
+| 0.42 | 1 | [Combobox.Input](spark-ui-components-combobox-input.md) |
 | 0.43 | 1 | [InputField](spark-inputfield.md) |
 | 0.43 | 1 | [Chip](spark-ui-components-chip.md) |
 | 0.43 | 1 | [NavigationMenuRoot](../mui-base-ui/base-ui-react-navigationmenuroot.md) |
@@ -171,23 +171,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [ProgressTracker](spark-ui-components-progresstracker.md) |
 | 0.45 | 1 | [Tabs](spark-ui-components-tabs.md) |
 | 0.45 | 1 | [RatingDisplay](spark-ui-components-ratingdisplay.md) |
+| 0.45 | 1 | [Input](../leboncoin-spark-android/spark-input.md) |
 | 0.45 | 1 | [ToggleGroup · @base-ui/react](../mui-base-ui/base-ui-react-togglegroup.md) |
 | 0.45 | 1 | [FormField](spark-ui-components-formfield.md) |
-| 0.45 | 1 | [Input](../leboncoin-spark-android/spark-input.md) |
 | 0.45 | 1 | [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) |
-| 0.45 | 1 | [RadioGroup · @base-ui/react](../mui-base-ui/base-ui-react-radiogroup.md) |
 | 0.45 | 2 | [Combobox.Item](spark-ui-components-combobox-item.md), [Dropdown.Item](spark-ui-components-dropdown-item.md) |
-| 0.46 | 1 | [RangeSlider](../leboncoin-spark-android/spark-rangeslider.md) |
+| 0.45 | 1 | [RangeSlider](../leboncoin-spark-android/spark-rangeslider.md) |
+| 0.45 | 1 | [RadioGroup · @base-ui/react](../mui-base-ui/base-ui-react-radiogroup.md) |
 | 0.46 | 1 | [SegmentedGauge](spark-ui-components-segmentedgauge.md) |
 | 0.46 | 1 | [Nudger](../leboncoin-spark-android/spark-nudger.md) |
 | 0.46 | 1 | [CustomStepper](../leboncoin-spark-android/spark-catalog-customstepper.md) |
 | 0.46 | 1 | [Popover.Content](spark-ui-components-popover-content.md) |
 | 0.46 | 1 | [Label](spark-ui-components-label.md) |
-| 0.46 | 1 | [CheckboxInput](spark-ui-components-checkboxinput.md) |
+| 0.46 | 2 | [InputForm](../leboncoin-spark-android/spark-inputform.md), [NudgerForm](../leboncoin-spark-android/spark-nudgerform.md) |
 | 0.46 | 1 | [CheckboxGroup · @base-ui/react](../mui-base-ui/base-ui-react-checkboxgroup.md) |
-| 0.46 | 1 | [Combobox.Disclosure](spark-ui-components-combobox-disclosure.md) |
+| 0.46 | 1 | [CheckboxInput](spark-ui-components-checkboxinput.md) |
 | 0.46 | 1 | [TabSingleItemDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabsingleitemdeprecated.md) |
-| 0.46 | 1 | [InputForm](../leboncoin-spark-android/spark-inputform.md) |
 
 > [!NOTE]
 >
@@ -196,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/slider/Slider.tsx`
-- Read on 2026-12-02
-- Fingerprint `305bd01b3cd2`
+- Read on 2026-12-04
+- Fingerprint `cdfd828ee678`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

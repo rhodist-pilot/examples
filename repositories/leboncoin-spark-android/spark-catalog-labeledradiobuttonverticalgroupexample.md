@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 65.45
+version: 5.1.0
+score: 63.34
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: 0.6667
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-ios#Modules/Components/InputOTP/Sources/Core/View/Internal/InputOTPSlot.swift:InputOTPSlot
   - huntabyte/bits-ui#docs/src/lib/components/icons/switch-off.svelte:SwitchOff
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 48a9cbb89a70
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 90ef5f737836
 ---
 
 # LabeledRadioButtonVerticalGroupExample
 
-[← all components](../../README.md) · 65.5 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 63.3 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -58,7 +58,7 @@ fingerprint: 48a9cbb89a70
 radar-beta
   title LabeledRadioButtonVerticalGroupExample
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["LabeledRadioButtonVerticalGroupExample"]{1.000, 0.750, 0.375, 0.000, 0.333, 1.000, 1.000, 0.667, 0.375, 1.000}
+  curve c["LabeledRadioButtonVerticalGroupExample"]{1.000, 0.750, 0.375, 0.000, 0.000, 1.000, 1.000, 0.667, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -104,7 +104,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -130,7 +129,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [LabeledRadioButtonGroupExample](spark-catalog-labeledradiobuttongroupexample.md) | 50.9 |
+| [LabeledRadioButtonGroupExample](spark-catalog-labeledradiobuttongroupexample.md) | 61.5 |
 
 ## How it compares
 
@@ -140,14 +139,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     LabeledRadioButtonVerticalGroupExample: [0.93, 0.50] radius: 8, color: #1a7f37
-    LabeledCheckboxGroupHorizontalExample +1 tied: [0.82, 0.34]
-    LabeledCheckboxGroupVerticalExample: [0.49, 0.46]
-    InputOTPSlot: [0.29, 0.73]
-    SwitchOff +1 tied: [0.27, 0.39]
-    CounterBasicExample: [0.24, 0.10]
-    SliderDemo +1 tied: [0.15, 0.37]
-    MeterDemo: [0.11, 0.30]
-    TypographyItemView: [0.08, 0.49]
+    LabeledCheckboxGroupHorizontalExample +1 tied: [0.82, 0.50]
+    LabeledCheckboxGroupVerticalExample: [0.48, 0.46]
+    InputOTPSlot: [0.28, 0.82]
+    SwitchOff +1 tied: [0.26, 0.43]
+    CounterBasicExample: [0.23, 0.10]
+    SliderDemo +1 tied: [0.14, 0.42]
+    MeterDemo: [0.10, 0.32]
+    TypographyItemView: [0.08, 0.70]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -169,13 +168,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [CounterFormattedExample](spark-catalog-counterformattedexample.md) |
 | 0.23 | 1 | [ProgressDemo](../huntabyte-bits-ui/docs-progressdemo.md) |
 | 0.23 | 1 | [CounterComponentsExample](spark-catalog-countercomponentsexample.md) |
-| 0.24 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.24 | 2 | [CardContent · spark-catalog](spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
+| 0.24 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
 | 0.24 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
 | 0.24 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
+| 0.24 | 1 | [BenchmarkExampleItem](catalog-benchmarkexampleitem.md) |
 | 0.24 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
 | 0.24 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
-| 0.24 | 1 | [BenchmarkExampleItem](catalog-benchmarkexampleitem.md) |
 | 0.24 | 1 | [EnergyRatingExample](spark-catalog-energyratingexample.md) |
 | 0.24 | 1 | [FilterExample](spark-catalog-filterexample.md) |
 | 0.24 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
@@ -184,22 +183,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
 | 0.25 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
 | 0.25 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
-| 0.25 | 1 | [RadioButtonCardWithoutToggleExample](spark-catalog-radiobuttoncardwithouttoggleexample.md) |
+| 0.25 | 4 | [HorizontalRadioButtonCardGroupExample](spark-catalog-horizontalradiobuttoncardgroupexample.md), [RadioButtonCardWithoutToggleExample](spark-catalog-radiobuttoncardwithouttoggleexample.md), [SwitchCardListExample](spark-catalog-switchcardlistexample.md), [VerticalCheckboxCardGroupExample](spark-catalog-verticalcheckboxcardgroupexample.md) |
 | 0.25 | 1 | [SingleRowExample](spark-catalog-singlerowexample.md) |
 | 0.25 | 1 | [LabeledSwitchGroupExample](spark-catalog-labeledswitchgroupexample.md) |
 | 0.25 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
-| 0.25 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
-| 0.25 | 1 | [RatingSimpleSample](spark-catalog-ratingsimplesample.md) |
-| 0.25 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
+| 0.25 | 2 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/toggles/RadioButtonExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `48a9cbb89a70`
+- Read on 2026-12-04
+- Fingerprint `90ef5f737836`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 59.13
+version: 5.1.0
+score: 60.14
 dimensions:
   accessibility: 0.6667
   api-design: 0.9286
@@ -15,16 +15,14 @@ dimensions:
   dependencies: 1
   documentation: 0.5714
   i18n: 0.4
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
-  token-compliance: 0.54
+  token-compliance: 0.7606
   versioning: null
-findings: 19
+findings: 17
 failing:
-  - border-tokens
-  - color-tokens
   - composed-content
   - controlled-uncontrolled-support
   - edge-case-coverage
@@ -49,14 +47,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/bottomsheet/BottomSheetExamples.kt:TextContent
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/bottomsheet/BottomSheetConfigurator.kt:TextContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ea30c604957f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8640131be732
 ---
 
 # ColorSelector
 
-[← all components](../../README.md) · 59.1 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 60.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -66,7 +64,7 @@ fingerprint: ea30c604957f
 radar-beta
   title ColorSelector
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ColorSelector"]{0.667, 0.540, 0.929, 0.571, 0.000, 0.333, 0.982, 1.000, 0.400, 0.000, 0.750, 1.000}
+  curve c["ColorSelector"]{0.667, 0.761, 0.929, 0.571, 0.000, 0.000, 0.982, 1.000, 0.400, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,13 +73,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 2 of 3 | 67%, below threshold |
-| Design Token Compliance | 0.12 | 60% | 3 of 7 | 54%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 5 of 7 | 76% |
 | API Design | 0.10 | 70% | 5 of 6 | 93% |
 | Documentation | 0.10 | 70% | 3 of 6 | 57%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 4 | 40%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -103,14 +101,12 @@ radar-beta
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Right-to-left layout | Internationalization | 0% | Every directional style follows the direction of the text. | Replace the 2 physical directional propert(ies) with logical equivalents (inline-start, inline-end), which follow text direction automatically. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Border tokens | Design Token Compliance | 25% | Every border value that a design token could carry comes from one. | Replace hardcoded border properties with border tokens. |
-| Color tokens | Design Token Compliance | 50% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
+| Spacing tokens | Design Token Compliance | 25% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
 | Theme compatibility | Design Token Compliance | 50% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
 
@@ -120,7 +116,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -146,7 +141,7 @@ ColorPickerDialog  when showDialog is true
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [ColorPickerDialog](spark-catalog-colorpickerdialog.md) | — | 46.0 |
+| [ColorPickerDialog](spark-catalog-colorpickerdialog.md) | — | 52.7 |
 
 ## How it compares
 
@@ -156,14 +151,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ColorSelector: [0.93, 0.50] radius: 8, color: #1a7f37
-    IconPickerItem: [0.82, 0.63]
-    CustomColorItem: [0.79, 0.26]
-    ColorTokenItem: [0.77, 0.28]
+    IconPickerItem: [0.82, 0.56]
+    CustomColorItem: [0.79, 0.36]
+    ColorTokenItem: [0.77, 0.36]
     TextContent · spark-catalog: [0.18, 0.11]
     TextContent · spark-catalog: [0.17, 0.10]
-    Item: [0.13, 0.28]
-    WipIllustration: [0.10, 0.55]
-    PromoBanner: [0.08, 0.47]
+    Item: [0.13, 0.25]
+    WipIllustration: [0.10, 0.60]
+    PromoBanner: [0.08, 0.45]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -184,34 +179,34 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [PromoBanner](../acme-storefront/acme-storefront-promobanner.md) |
 | 0.40 | 1 | [LabeledCheckboxGroupVerticalExample](spark-catalog-labeledcheckboxgroupverticalexample.md) |
 | 0.40 | 2 | [ShapeItem · spark-catalog](spark-catalog-shapeitem.md), [ShapeItem · spark-core](spark-core-shapeitem.md) |
+| 0.40 | 1 | [IconButton · spark](spark-adevinta-spark-components-image-avataraddonscope-d2f8bf03-iconbutton.md) |
 | 0.40 | 1 | [BenchmarkExampleItem](catalog-benchmarkexampleitem.md) |
 | 0.40 | 1 | [EmptyExamplesState](spark-catalog-emptyexamplesstate.md) |
-| 0.40 | 1 | [IconButton · spark](spark-adevinta-spark-components-image-avataraddonscope-d2f8bf03-iconbutton.md) |
-| 0.41 | 1 | [Indicator](spark-segmentedcontrol-segmentedcontroldefaults-ded196ab-indicator.md) |
+| 0.40 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
+| 0.40 | 1 | [Indicator · spark](spark-segmentedcontrol-segmentedcontroldefaults-ded196ab-indicator.md) |
 | 0.41 | 1 | [ColorPickerDialog](spark-catalog-colorpickerdialog.md) |
 | 0.41 | 1 | [DragHandle](spark-draghandle.md) |
 | 0.41 | 1 | [ShakeRetriggerExample](spark-catalog-shakeretriggerexample.md) |
 | 0.41 | 1 | [AvatarLetterState](spark-avatarletterstate.md) |
-| 0.41 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
 | 0.41 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
+| 0.41 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
+| 0.41 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
 | 0.41 | 2 | [CardContent · spark-catalog](spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
-| 0.41 | 1 | [IconButton · spark](spark-spark-components-stepper-internal-iconbutton-80c85e91-iconbutton.md) |
 | 0.41 | 1 | [ConfiguredBottomSheet](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-configuredbottomsheet.md) |
+| 0.41 | 1 | [IconButton · spark](spark-spark-components-stepper-internal-iconbutton-80c85e91-iconbutton.md) |
 | 0.42 | 1 | [CounterComponentsExample](spark-catalog-countercomponentsexample.md) |
-| 0.42 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
+| 0.42 | 1 | [Indicator · spark](spark-com-adevinta-spark-components-gauge-segmentedgauge-1b7266ed-indicator.md) |
 | 0.42 | 1 | [CounterFormattedExample](spark-catalog-counterformattedexample.md) |
 | 0.42 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
+| 0.42 | 1 | [NavigationMenuTrigger](../mui-base-ui/base-ui-react-navigationmenutrigger.md) |
 | 0.42 | 1 | [SparkRating](spark-sparkrating.md) |
 | 0.42 | 1 | [PreviewFileTexts](spark-previewfiletexts.md) |
 | 0.42 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
 | 0.42 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.42 | 1 | [ChipSuggestion](spark-catalog-chipsuggestion.md) |
-| 0.42 | 1 | [NavigationMenuTrigger](../mui-base-ui/base-ui-react-navigationmenutrigger.md) |
 | 0.42 | 1 | [ButtonGroupLayout](spark-catalog-buttongrouplayout.md) |
-| 0.42 | 1 | [StepperFormScaffold](spark-stepperformscaffold.md) |
+| 0.42 | 1 | [CascaderOption](../tusen-ai-naive-ui/naive-ui-cascaderoption.md) |
 | 0.42 | 1 | [ColorItem](spark-core-coloritem.md) |
-| 0.42 | 1 | [Badge](../acmekit/sources-badge.md) |
-| 0.42 | 1 | [CounterBasicExample](spark-catalog-counterbasicexample.md) |
 
 > [!NOTE]
 >
@@ -220,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/ColorSelector.kt`
-- Read on 2026-12-02
-- Fingerprint `ea30c604957f`
+- Read on 2026-12-04
+- Fingerprint `8640131be732`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

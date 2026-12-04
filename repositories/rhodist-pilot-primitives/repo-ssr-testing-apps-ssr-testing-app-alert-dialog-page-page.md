@@ -42,9 +42,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/toast/page.tsx:Page
   - rhodist-pilot/primitives#apps/ssr-testing/app/tabs/page.tsx:Page
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9ad33af5a216
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7aa099444e2d
 ---
 
 # Page
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,12 +99,6 @@ radar-beta
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 5 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -134,15 +128,15 @@ AlertDialog.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [AlertDialog.Action](../leboncoin-spark-web/spark-ui-components-alertdialog-action.md) | `radix-ui` | 80.3 |
-| [AlertDialog.Cancel](../leboncoin-spark-web/spark-ui-components-alertdialog-cancel.md) | `radix-ui` | 80.3 |
-| [AlertDialog.Content](../leboncoin-spark-web/spark-ui-components-alertdialog-content.md) | `radix-ui` | 76.7 |
-| [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md) | `radix-ui` | 72.5 |
-| [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) | `radix-ui` | 73.9 |
-| [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) | `radix-ui` | 66.8 |
+| [AlertDialog.Action](../leboncoin-spark-web/spark-ui-components-alertdialog-action.md) | `radix-ui` | 81.1 |
+| [AlertDialog.Cancel](../leboncoin-spark-web/spark-ui-components-alertdialog-cancel.md) | `radix-ui` | 81.1 |
+| [AlertDialog.Content](../leboncoin-spark-web/spark-ui-components-alertdialog-content.md) | `radix-ui` | 77.4 |
+| [AlertDialog.Description](../leboncoin-spark-web/spark-ui-components-alertdialog-description.md) | `radix-ui` | 73.3 |
+| [AlertDialog.Overlay](../leboncoin-spark-web/spark-ui-components-alertdialog-overlay.md) | `radix-ui` | 74.6 |
+| [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md) | `radix-ui` | 67.6 |
 | AlertDialog.Root | `radix-ui` | _not audited_ |
-| [AlertDialog.Title](../leboncoin-spark-web/spark-ui-components-alertdialog-title.md) | `radix-ui` | 73.9 |
-| [AlertDialog.Trigger](../leboncoin-spark-web/spark-ui-components-alertdialog-trigger.md) | `radix-ui` | 80.3 |
+| [AlertDialog.Title](../leboncoin-spark-web/spark-ui-components-alertdialog-title.md) | `radix-ui` | 74.6 |
+| [AlertDialog.Trigger](../leboncoin-spark-web/spark-ui-components-alertdialog-trigger.md) | `radix-ui` | 81.1 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -187,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.12 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-context-menu-page-page.md) |
 | 0.12 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-dropdown-menu-page-page.md) |
 | 0.13 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-checkbox-page-page.md) |
-| 0.14 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) |
+| 0.15 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) |
 | 0.15 | 2 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-progress-page-page.md), [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-switch-page-page.md) |
 | 0.17 | 2 | [DialogForm](../leboncoin-spark-web/spark-dialogform.md), [DrawerForm](../leboncoin-spark-web/spark-drawerform.md) |
 | 0.17 | 2 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `apps/ssr-testing/app/alert-dialog/page.tsx`
-- Read on 2026-12-02
-- Fingerprint `9ad33af5a216`
+- Read on 2026-12-04
+- Fingerprint `7aa099444e2d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

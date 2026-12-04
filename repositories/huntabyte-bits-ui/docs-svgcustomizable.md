@@ -40,9 +40,9 @@ similar:
   - ant-design/ant-design#components/result/noFound.tsx:NoFound
   - ant-design/ant-design#components/result/serverError.tsx:ServerError
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a638800450a2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9949cf11b2ea
 ---
 
 # SvgCustomizable
@@ -355,7 +355,7 @@ quadrantChart
     SvgCustomizable +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     SvgConsistent: [0.82, 0.46]
     NoFound +2 tied: [0.66, 0.90]
-    Slack: [0.28, 0.51]
+    Slack: [0.27, 0.51]
     Empty: [0.20, 0.77]
     Docs +1 tied: [0.15, 0.51]
     Simple: [0.10, 0.77]
@@ -393,7 +393,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/homepage/svg-customizable.svelte`
-- Read on 2026-12-02
-- Fingerprint `a638800450a2`
+- Read on 2026-12-04
+- Fingerprint `9949cf11b2ea`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

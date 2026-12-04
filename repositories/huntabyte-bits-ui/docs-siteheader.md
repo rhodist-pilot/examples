@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Kbd.tsx:A11yKbd
   - leboncoin/spark-web#e2e/a11y/pages/Switch.tsx:A11ySwitch
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1acb68ae7034
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: dc8c881ee1f1
 ---
 
 # SiteHeader
@@ -217,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/site-header.svelte`
-- Read on 2026-12-02
-- Fingerprint `1acb68ae7034`
+- Read on 2026-12-04
+- Fingerprint `dc8c881ee1f1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

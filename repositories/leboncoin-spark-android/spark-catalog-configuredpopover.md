@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 59.3
+version: 5.1.0
+score: 60.95
 dimensions:
   accessibility: 1
   api-design: 0.75
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
-  token-compliance: 0.7273
+  token-compliance: 1
   versioning: null
-findings: 17
+findings: 16
 failing:
   - component-description
   - composed-content
@@ -33,7 +33,6 @@ failing:
   - input-documentation
   - loading-state-handling
   - pluralization
-  - spacing-tokens
   - style-overrides
   - test-existence
   - text-overflow-handling
@@ -45,16 +44,16 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/dialog/modal/EdgeToEdgeExample.kt:EdgeToEdgeExample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/bottomsheet/BottomSheetExamples.kt:TextContent
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/bottomsheet/BottomSheetConfigurator.kt:TextContent
-  - leboncoin/spark-android#catalog/src/main/kotlin/com/adevinta/spark/catalog/BenchmarkActivity.kt:BenchmarkExampleItem
+  - leboncoin/spark-android#spark/src/samples/kotlin/com/adevinta/spark/samples/components/bottomsheet/BottomSheetScaffoldSample.kt:BottomSheetScaffoldSample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2469947f03c3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c8cb9df4a061
 ---
 
 # ConfiguredPopover
 
-[← all components](../../README.md) · 59.3 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 61.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -64,7 +63,7 @@ fingerprint: 2469947f03c3
 radar-beta
   title ConfiguredPopover
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ConfiguredPopover"]{1.000, 0.727, 0.750, 0.375, 0.000, 0.333, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000}
+  curve c["ConfiguredPopover"]{1.000, 1.000, 0.750, 0.375, 0.000, 0.000, 1.000, 1.000, 0.000, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,13 +72,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 3 of 3 | 100% |
-| Design Token Compliance | 0.12 | 60% | 4 of 5 | 73% |
+| Design Token Compliance | 0.12 | 60% | 5 of 5 | 100% |
 | API Design | 0.10 | 70% | 2 of 3 | 75% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 3 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -102,7 +101,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: scope, intent, popoverState, isDismissButtonEnabled, popoverContentExample, popoverTriggerExample. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
@@ -116,7 +114,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -145,8 +142,8 @@ Popover
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [IconButtonFilled](spark-iconbuttonfilled.md) | — | 91.5 |
-| [Illustration](spark-illustration.md) | — | 83.8 |
+| [IconButtonFilled](spark-iconbuttonfilled.md) | — | 91.7 |
+| [Illustration](spark-illustration.md) | — | 84.4 |
 | Popover | — | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -159,14 +156,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ConfiguredPopover: [0.93, 0.50] radius: 8, color: #1a7f37
-    BadgedBoxIntentPreview: [0.82, 0.82]
-    EdgeToEdgeExample: [0.64, 0.27]
-    TextContent · spark-catalog: [0.54, 0.11]
-    TextContent · spark-catalog: [0.52, 0.10]
-    BenchmarkExampleItem: [0.13, 0.28]
-    BottomSheetScaffoldSample: [0.12, 0.43]
-    ColorItemView: [0.09, 0.88]
-    ConfiguredBottomSheet: [0.08, 0.38]
+    BadgedBoxIntentPreview: [0.82, 0.90]
+    EdgeToEdgeExample: [0.68, 0.31]
+    TextContent · spark-catalog: [0.58, 0.13]
+    TextContent · spark-catalog: [0.56, 0.12]
+    BottomSheetScaffoldSample: [0.15, 0.67]
+    BenchmarkExampleItem: [0.11, 0.34]
+    ConfiguredBottomSheet: [0.09, 0.33]
+    ColorItemView: [0.08, 0.73]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -178,41 +175,41 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.38 | 1 | [BadgedBoxIntentPreview](spark-badgedboxintentpreview.md) |
-| 0.39 | 1 | [EdgeToEdgeExample](spark-catalog-edgetoedgeexample.md) |
+| 0.38 | 1 | [EdgeToEdgeExample](spark-catalog-edgetoedgeexample.md) |
 | 0.39 | 1 | [TextContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-textcontent.md) |
 | 0.39 | 1 | [TextContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-textcontent.md) |
-| 0.40 | 1 | [BenchmarkExampleItem](catalog-benchmarkexampleitem.md) |
 | 0.40 | 1 | [BottomSheetScaffoldSample](spark-bottomsheetscaffoldsample.md) |
-| 0.40 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
+| 0.40 | 1 | [BenchmarkExampleItem](catalog-benchmarkexampleitem.md) |
 | 0.40 | 1 | [ConfiguredBottomSheet](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-configuredbottomsheet.md) |
+| 0.40 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
 | 0.41 | 1 | [EmptyExamplesState](spark-catalog-emptyexamplesstate.md) |
 | 0.41 | 1 | [ModalSample](spark-catalog-modalsample.md) |
 | 0.41 | 1 | [ColorSectionView](../leboncoin-spark-ios/sparkdemo-colorsectionview.md) |
-| 0.42 | 1 | [ColorTokenItem](spark-catalog-colortokenitem.md) |
-| 0.42 | 1 | [BadgeView](../leboncoin-spark-ios/sparkcomponentbadge-badgeview.md) |
+| 0.41 | 1 | [Avatar](../acme-design-system/acme-react-avatar.md) |
+| 0.41 | 1 | [ColorTokenItem](spark-catalog-colortokenitem.md) |
 | 0.42 | 1 | [ChipSuggestion](spark-catalog-chipsuggestion.md) |
-| 0.42 | 1 | [Avatar](../acme-design-system/acme-react-avatar.md) |
+| 0.42 | 1 | [BadgeView](../leboncoin-spark-ios/sparkcomponentbadge-badgeview.md) |
+| 0.42 | 1 | [TooltipDemoDelayDuration](../huntabyte-bits-ui/docs-tooltipdemodelayduration.md) |
 | 0.42 | 1 | [SparkRatingSmall](spark-sparkratingsmall.md) |
 | 0.42 | 1 | [CustomColorItem](spark-catalog-customcoloritem.md) |
-| 0.42 | 1 | [TooltipDemoDelayDuration](../huntabyte-bits-ui/docs-tooltipdemodelayduration.md) |
 | 0.42 | 1 | [DocPageHeader](../huntabyte-bits-ui/docs-docpageheader.md) |
 | 0.42 | 1 | [WipIllustration](spark-catalog-wipillustration.md) |
 | 0.42 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
 | 0.42 | 1 | [TooltipDemoSkipDelay](../huntabyte-bits-ui/docs-tooltipdemoskipdelay.md) |
 | 0.42 | 2 | [CardContent · spark-catalog](spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
-| 0.43 | 2 | [ImageContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-imagecontent.md), [ImageContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-imagecontent.md) |
-| 0.43 | 1 | [Item](spark-core-item.md) |
-| 0.43 | 2 | [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) |
-| 0.43 | 1 | [Tag](../acme-design-system/acmetag-tag.md) |
+| 0.42 | 2 | [ImageContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-imagecontent.md), [ImageContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-imagecontent.md) |
+| 0.42 | 1 | [Item](spark-core-item.md) |
+| 0.42 | 2 | [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) |
+| 0.42 | 1 | [Tag](../acme-design-system/acmetag-tag.md) |
 | 0.43 | 1 | [AccordionDemo](../huntabyte-bits-ui/docs-accordiondemo.md) |
 | 0.43 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
 | 0.43 | 1 | [DataAttrsValueContentMobile](../huntabyte-bits-ui/docs-dataattrsvaluecontentmobile.md) |
 | 0.43 | 1 | [ShakePresetsExample](spark-catalog-shakepresetsexample.md) |
+| 0.43 | 1 | [Badge](../acme-design-system/acme-react-badge.md) |
 | 0.43 | 1 | [AvatarLetterState](spark-avatarletterstate.md) |
 | 0.43 | 1 | [SparkTabItemRenderer](../leboncoin-spark-ios/sparkcomponenttab-sparktabitemrenderer.md) |
-| 0.43 | 1 | [Badge](../acme-design-system/acme-react-badge.md) |
 | 0.43 | 1 | [PropsTable](../huntabyte-bits-ui/docs-propstable.md) |
-| 0.43 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
+| 0.43 | 1 | [BasicPulseExample](spark-catalog-basicpulseexample.md) |
 | 0.43 | 1 | [Toc](../huntabyte-bits-ui/docs-toc.md) |
 
 > [!NOTE]
@@ -222,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/popover/PopoverConfigurator.kt`
-- Read on 2026-12-02
-- Fingerprint `2469947f03c3`
+- Read on 2026-12-04
+- Fingerprint `c8cb9df4a061`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

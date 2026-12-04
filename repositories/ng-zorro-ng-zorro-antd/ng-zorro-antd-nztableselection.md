@@ -43,12 +43,12 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/cron-expression/cron-expression-preview.component.ts:NzCronExpressionPreview
   - NG-ZORRO/ng-zorro-antd#components/color-picker/src/ng-antd-color-preset.component.ts:NgAntdColorPreset
   - NG-ZORRO/ng-zorro-antd#components/tree/tree-indent.component.ts:NzTreeIndent
-  - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/fixed-widgets/fixed-widgets.component.ts:FixedWidgets
   - NG-ZORRO/ng-zorro-antd#components/table/src/addon/sorters.component.ts:NzTableSorters
+  - NG-ZORRO/ng-zorro-antd#scripts/site/doc/app/fixed-widgets/fixed-widgets.component.ts:FixedWidgets
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d43a0c46a808
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 57060cac411b
 ---
 
 # NzTableSelection
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -115,12 +115,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 143107 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 47% | Gzipped bundle is 21167 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 8 elements, nested 5 deep: 1 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -156,13 +150,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTableSelection: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCronExpressionPreview: [0.82, 0.46]
-    NgAntdColorPreset: [0.77, 0.50]
-    NzTreeIndent: [0.47, 0.57]
-    FixedWidgets: [0.45, 0.61]
-    NzTableSorters: [0.45, 0.33]
-    Combobox: [0.42, 0.10]
-    NzSliderMarks +1 tied: [0.09, 0.52]
-    NzPaginationSimple: [0.08, 0.59]
+    NgAntdColorPreset: [0.76, 0.50]
+    NzTreeIndent: [0.46, 0.57]
+    NzTableSorters: [0.46, 0.33]
+    FixedWidgets: [0.44, 0.61]
+    Combobox: [0.41, 0.10]
+    NzPaginationSimple: [0.09, 0.59]
+    NzSliderMarks +1 tied: [0.08, 0.52]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -176,41 +170,41 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [NzCronExpressionPreview](ng-zorro-antd-nzcronexpressionpreview.md) |
 | 0.36 | 1 | [NgAntdColorPreset](ng-zorro-antd-ngantdcolorpreset.md) |
 | 0.37 | 1 | [NzTreeIndent](ng-zorro-antd-nztreeindent.md) |
-| 0.37 | 1 | [FixedWidgets](ng-zorro-antd-fixedwidgets.md) |
 | 0.37 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
+| 0.37 | 1 | [FixedWidgets](ng-zorro-antd-fixedwidgets.md) |
 | 0.38 | 1 | [Combobox](../huntabyte-bits-ui/docs-combobox.md) |
-| 0.39 | 2 | [NzSliderMarks](ng-zorro-antd-nzslidermarks.md), [NzSliderStep](ng-zorro-antd-nzsliderstep.md) |
 | 0.39 | 1 | [NzPaginationSimple](ng-zorro-antd-nzpaginationsimple.md) |
+| 0.39 | 2 | [NzSliderMarks](ng-zorro-antd-nzslidermarks.md), [NzSliderStep](ng-zorro-antd-nzsliderstep.md) |
 | 0.39 | 1 | [NzListItemActions](ng-zorro-antd-nzlistitemactions.md) |
 | 0.39 | 1 | [Slider](ng-zorro-antd-slider.md) |
-| 0.40 | 1 | [NzTableFilter](ng-zorro-antd-nztablefilter.md) |
+| 0.39 | 1 | [NzTableFilter](ng-zorro-antd-nztablefilter.md) |
 | 0.40 | 1 | [NzSelectArrow](ng-zorro-antd-nzselectarrow.md) |
 | 0.40 | 1 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) |
 | 0.40 | 1 | [NzPaginationDefault](ng-zorro-antd-nzpaginationdefault.md) |
+| 0.40 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.41 | 1 | [NzTreeNodeIndents](ng-zorro-antd-nztreenodeindents.md) |
 | 0.41 | 1 | [TooltipDemoSkipDelay](../huntabyte-bits-ui/docs-tooltipdemoskipdelay.md) |
-| 0.41 | 1 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) |
 | 0.41 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
 | 0.41 | 1 | [Side](ng-zorro-antd-side.md) |
 | 0.41 | 1 | [ColorPresets](../ant-design-ant-design/antd-colorpresets.md) |
 | 0.41 | 1 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) |
+| 0.41 | 1 | [NzCard](ng-zorro-antd-nzcard.md) |
 | 0.41 | 1 | [SimpleTabs](../tailwindlabs-headlessui/playground-vue-simpletabs.md) |
 | 0.41 | 1 | [AccordionHiddenUntilFoundTest](../sveltejs-kit/tests-accordionhiddenuntilfoundtest.md) |
-| 0.41 | 1 | [NzCard](ng-zorro-antd-nzcard.md) |
 | 0.41 | 1 | [Statistic](../tusen-ai-naive-ui/naive-ui-statistic.md) |
+| 0.41 | 1 | [NgAntdColorPicker](ng-zorro-antd-ngantdcolorpicker.md) |
 | 0.42 | 1 | [SlideOver](../tailwindlabs-headlessui/playground-vue-slideover.md) |
 | 0.42 | 1 | [A11yReport](../leboncoin-spark-web/spark-a11yreport.md) |
-| 0.42 | 1 | [NgAntdColorPicker](ng-zorro-antd-ngantdcolorpicker.md) |
-| 0.42 | 1 | [Menu.LinkItem](../leboncoin-spark-web/spark-ui-components-menu-linkitem.md) |
 | 0.42 | 1 | [AccordionMultiHiddenUntilFoundTest](../sveltejs-kit/tests-accordionmultihiddenuntilfoundtest.md) |
+| 0.42 | 1 | [Menu.LinkItem](../leboncoin-spark-web/spark-ui-components-menu-linkitem.md) |
 | 0.42 | 1 | [DropdownMultipleField](../leboncoin-spark-web/spark-dropdownmultiplefield.md) |
 | 0.42 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.42 | 2 | [MeterDemoCustom](../huntabyte-bits-ui/docs-meterdemocustom.md), [ProgressDemoCustom](../huntabyte-bits-ui/docs-progressdemocustom.md) |
 | 0.42 | 1 | [ApiSection](../huntabyte-bits-ui/docs-apisection.md) |
 | 0.42 | 1 | [CheckboxGroup](../leboncoin-spark-web/spark-ui-components-checkboxgroup.md) |
 | 0.42 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
-| 0.42 | 1 | [AccordionDemoCustomItem](../huntabyte-bits-ui/docs-accordiondemocustomitem.md) |
 | 0.42 | 1 | [TooltipDemoDelayDuration](../huntabyte-bits-ui/docs-tooltipdemodelayduration.md) |
+| 0.42 | 1 | [AccordionDemoCustomItem](../huntabyte-bits-ui/docs-accordiondemocustomitem.md) |
 
 > [!NOTE]
 >
@@ -219,7 +213,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/table/src/addon/selection.component.ts`
-- Read on 2026-12-02
-- Fingerprint `d43a0c46a808`
+- Read on 2026-12-04
+- Fingerprint `57060cac411b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

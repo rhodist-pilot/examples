@@ -42,9 +42,9 @@ similar:
   - ant-design/ant-design#components/menu/MenuItem.tsx:Menu.Item
   - ant-design/ant-design#components/menu/SubMenu.tsx:Menu.SubMenu
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d6ad992aa32d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9214e5db9ce2
 ---
 
 # ConfirmCancelBtn
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -113,7 +113,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,12 +137,12 @@ quadrantChart
     y-axis Low quality --> High quality
     ConfirmCancelBtn: [0.93, 0.50] radius: 8, color: #1a7f37
     ConfirmOkBtn: [0.82, 0.48]
-    SwitcherIconCom: [0.19, 0.43]
+    SwitcherIconCom: [0.20, 0.43]
     ForcePortalRoot: [0.18, 0.61]
     Menu.Item: [0.13, 0.71]
     Menu.SubMenu: [0.10, 0.74]
-    DialogProvider +1 tied: [0.10, 0.75]
-    MotionContent: [0.09, 0.34]
+    DialogProvider +1 tied: [0.10, 0.77]
+    MotionContent: [0.10, 0.34]
     SparkButtonImage: [0.08, 0.90]
 ```
 
@@ -168,8 +167,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [DisabledContextProvider](antd-disabledcontextprovider.md) |
 | 0.24 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
 | 0.24 | 3 | [ClearPressResponder](../adobe-react-spectrum/react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
-| 0.24 | 1 | [SparkTenantTheme](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
 | 0.24 | 1 | [SizeContextProvider](antd-sizecontextprovider.md) |
+| 0.24 | 1 | [SparkTenantTheme](../leboncoin-spark-android/spark-catalog-sparktenanttheme.md) |
 | 0.24 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
 | 0.25 | 1 | [MotionWrapper](antd-motionwrapper.md) |
 | 0.25 | 8 | [EmphasizeDim1](../leboncoin-spark-android/spark-core-emphasizedim1.md), [EmphasizeDim2](../leboncoin-spark-android/spark-core-emphasizedim2.md), [EmphasizeDim3](../leboncoin-spark-android/spark-core-emphasizedim3.md), [EmphasizeDim4](../leboncoin-spark-android/spark-core-emphasizedim4.md), [EmphasizeDim5](../leboncoin-spark-android/spark-core-emphasizedim5.md), [EmphasizeDisable](../leboncoin-spark-android/spark-core-emphasizedisable.md) and 2 more |
@@ -179,8 +178,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [SparkIcon](../leboncoin-spark-ios/sparkcomponenticon-sparkicon.md) |
 | 0.25 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
 | 0.25 | 1 | [Dropdown](../tusen-ai-naive-ui/naive-ui-dropdown.md) |
-| 0.25 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-vue-popovergroup.md) |
 | 0.25 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
+| 0.25 | 1 | [PopoverGroup](../tailwindlabs-headlessui/headlessui-vue-popovergroup.md) |
 
 > [!NOTE]
 >
@@ -189,7 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/modal/components/ConfirmCancelBtn.tsx`
-- Read on 2026-12-02
-- Fingerprint `d6ad992aa32d`
+- Read on 2026-12-04
+- Fingerprint `9214e5db9ce2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

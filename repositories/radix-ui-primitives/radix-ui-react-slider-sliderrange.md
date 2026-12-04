@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/avatar/src/avatar.tsx:AvatarFallback
   - radix-ui/primitives#packages/react/dialog/src/dialog.tsx:DialogDescription
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f1867a8914be
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9fc736cf5711
 ---
 
 # SliderRange
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -101,12 +101,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | File size | Code Quality | 4% | The component is small enough to read in one sitting. | The component is 879 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | Complexity | Code Quality | 15% | No function in the component is too complex to follow. | The most complex function scores 27 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -141,12 +135,12 @@ quadrantChart
     y-axis Low quality --> High quality
     SliderRange +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     SwitchThumb: [0.82, 0.10]
-    PopperArrow: [0.56, 0.42]
-    AvatarFallback: [0.44, 0.68]
-    DialogDescription +1 tied: [0.22, 0.62]
-    NzSkeletonElementInput: [0.19, 0.87]
+    PopperArrow: [0.55, 0.42]
+    AvatarFallback: [0.43, 0.68]
+    DialogDescription +1 tied: [0.21, 0.62]
+    NzSkeletonElementInput: [0.18, 0.87]
     NzSkeletonElementAvatar +1 tied: [0.14, 0.87]
-    LogLine: [0.09, 0.54]
+    LogLine: [0.09, 0.64]
     NzHighlight: [0.08, 0.31]
 ```
 
@@ -175,17 +169,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [SelectValue](radix-ui-react-select-selectvalue.md) |
 | 0.21 | 2 | [Label](radix-ui-react-label-label.md), [VisuallyHidden](radix-ui-react-visually-hidden-visuallyhidden.md) |
 | 0.21 | 1 | [SliderBubbleInput](radix-ui-react-slider-sliderbubbleinput.md) |
-| 0.21 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.21 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.22 | 1 | [TabsContent](radix-ui-react-tabs-tabscontent.md) |
 | 0.22 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
 | 0.22 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
+| 0.22 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.22 | 1 | [MenuItemIndicator](radix-ui-react-menu-menuitemindicator.md) |
 | 0.22 | 1 | [TextComposable · spark](../leboncoin-spark-android/spark-textcomposable.md) |
 | 0.23 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
 | 0.23 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
-| 0.24 | 1 | [TextComposable · spark-catalog](../leboncoin-spark-android/spark-catalog-textcomposable.md) |
-| 0.24 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
+| 0.23 | 1 | [TextComposable · spark-catalog](../leboncoin-spark-android/spark-catalog-textcomposable.md) |
+| 0.23 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
 | 0.24 | 6 | [Badge](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote · docs](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P · docs](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
 | 0.24 | 1 | [ScrollAreaScrollbar](radix-ui-react-scroll-area-scrollareascrollbar.md) |
 | 0.24 | 1 | [ScrollAreaThumb](radix-ui-react-scroll-area-scrollareathumb.md) |
@@ -197,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/slider/src/slider.tsx`
-- Read on 2026-12-02
-- Fingerprint `f1867a8914be`
+- Read on 2026-12-04
+- Fingerprint `9fc736cf5711`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

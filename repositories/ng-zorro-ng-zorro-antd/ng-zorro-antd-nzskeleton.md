@@ -45,9 +45,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/statistic/statistic.component.ts:NzStatistic
   - NG-ZORRO/ng-zorro-antd#components/list/list-item.component.ts:NzListItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c7125191cb84
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fb0f919ed2f1
 ---
 
 # NzSkeleton
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -105,12 +105,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Typed inputs | API Design | 50% | Every input declares its type. | Add types to every public input. Untyped: nzActive, nzLoading, nzRound. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -145,12 +139,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzSkeleton: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCard: [0.82, 0.52]
-    NzComment: [0.63, 0.35]
-    NzTimeline: [0.36, 0.47]
+    NzComment: [0.62, 0.35]
+    NzTimeline: [0.35, 0.47]
     NzStatistic: [0.31, 0.59]
-    NzListItem: [0.31, 0.56]
+    NzListItem: [0.30, 0.56]
     NzSpace: [0.27, 0.54]
-    NzListItemMeta: [0.22, 0.54]
+    NzListItemMeta: [0.21, 0.54]
     NzCardMeta: [0.08, 0.90]
 ```
 
@@ -175,15 +169,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [NzMenuGroup](ng-zorro-antd-nzmenugroup.md) |
 | 0.37 | 2 | [Combobox](../leboncoin-spark-web/spark-ui-components-combobox.md), [Dropdown](../leboncoin-spark-web/spark-ui-components-dropdown.md) |
 | 0.37 | 1 | [Home](../tailwindlabs-headlessui/playground-vue-home.md) |
+| 0.37 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.37 | 1 | [NzSelectArrow](ng-zorro-antd-nzselectarrow.md) |
 | 0.37 | 1 | [NzList](ng-zorro-antd-nzlist.md) |
-| 0.37 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
 | 0.37 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
-| 0.38 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
+| 0.37 | 1 | [NzFloatButtonContent](ng-zorro-antd-nzfloatbuttoncontent.md) |
 | 0.38 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
 | 0.38 | 1 | [NzResult](ng-zorro-antd-nzresult.md) |
-| 0.38 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.38 | 1 | [TableRootWrapper](../leboncoin-spark-web/spark-ui-components-tablerootwrapper.md) |
+| 0.38 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.38 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.38 | 1 | [NzTimelineItem](ng-zorro-antd-nztimelineitem.md) |
 | 0.38 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
@@ -192,8 +186,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
 | 0.38 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
 | 0.38 | 1 | [NzTreeView](ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
-| 0.38 | 1 | [Card](../leboncoin-spark-web/spark-ui-components-card.md) |
 | 0.38 | 1 | [Carousel](../leboncoin-spark-web/spark-ui-components-carousel.md) |
+| 0.38 | 1 | [Card](../leboncoin-spark-web/spark-ui-components-card.md) |
 | 0.39 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
 | 0.39 | 1 | [ProgressTracker](../leboncoin-spark-web/spark-ui-components-progresstracker.md) |
 | 0.39 | 1 | [NzEmpty](ng-zorro-antd-nzempty.md) |
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/skeleton/skeleton.component.ts`
-- Read on 2026-12-02
-- Fingerprint `c7125191cb84`
+- Read on 2026-12-04
+- Fingerprint `fb0f919ed2f1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

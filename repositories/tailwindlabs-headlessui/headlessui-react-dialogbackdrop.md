@@ -40,9 +40,9 @@ similar:
   - radix-ui/primitives#packages/react/tooltip/src/tooltip.tsx:TooltipContent
   - radix-ui/primitives#packages/react/popover/src/popover.tsx:PopoverAnchor
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d960f314d225
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 045447efb9ad
 ---
 
 # DialogBackdrop
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -105,12 +105,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 103025 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 6% | Gzipped bundle is 14728 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -140,13 +134,13 @@ quadrantChart
     y-axis Low quality --> High quality
     DialogBackdrop: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogPanel: [0.82, 0.50]
-    TooltipArrow: [0.49, 0.21]
+    TooltipArrow: [0.50, 0.21]
     DisclosurePanel: [0.26, 0.53]
-    TooltipContent: [0.23, 0.10]
-    PopoverAnchor +1 tied: [0.20, 0.29]
-    DialogOverlay: [0.12, 0.28]
+    TooltipContent: [0.24, 0.10]
+    PopoverAnchor +1 tied: [0.21, 0.29]
+    DialogOverlay: [0.13, 0.28]
+    CollapsibleContent: [0.08, 0.22]
     Fieldset: [0.08, 0.54]
-    MenuItem: [0.08, 0.46]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -163,9 +157,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.07 | 1 | [TooltipContent](../radix-ui-primitives/radix-ui-react-tooltip-tooltipcontent.md) |
 | 0.07 | 2 | [PopoverAnchor](../radix-ui-primitives/radix-ui-react-popover-popoveranchor.md), [PopoverArrow](../radix-ui-primitives/radix-ui-react-popover-popoverarrow.md) |
 | 0.08 | 1 | [DialogOverlay](../radix-ui-primitives/radix-ui-react-dialog-dialogoverlay.md) |
+| 0.08 | 1 | [CollapsibleContent](../radix-ui-primitives/radix-ui-react-collapsible-collapsiblecontent.md) |
 | 0.08 | 1 | [Fieldset](headlessui-react-fieldset.md) |
 | 0.08 | 1 | [MenuItem](headlessui-react-menuitem.md) |
-| 0.08 | 1 | [CollapsibleContent](../radix-ui-primitives/radix-ui-react-collapsible-collapsiblecontent.md) |
 | 0.08 | 30 | [AlertDialogAction](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogaction.md), [AlertDialogCancel](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md), [AlertDialogDescription](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md), [AlertDialogOverlay](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogoverlay.md), [AlertDialogTitle](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md), [AlertDialogTrigger](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) and 24 more |
 
 > [!NOTE]
@@ -175,7 +169,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/dialog/dialog.tsx`
-- Read on 2026-12-02
-- Fingerprint `d960f314d225`
+- Read on 2026-12-04
+- Fingerprint `045447efb9ad`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

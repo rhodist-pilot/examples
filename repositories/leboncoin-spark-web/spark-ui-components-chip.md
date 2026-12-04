@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 75.3
+score: 76.04
 dimensions:
   accessibility: null
   api-design: 0.8571
   code-quality: 0.6711
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.7708
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7692
   token-compliance: 1
   versioning: 1
-findings: 13
+findings: 12
 failing:
   - component-description
   - composed-content
@@ -31,7 +31,6 @@ failing:
   - input-defaults
   - no-debug-output
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - small-files
   - tree-shakability
@@ -43,14 +42,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/progress/Progress.tsx:Progress
   - leboncoin/spark-web#packages/components/src/alert-dialog/AlertDialog.tsx:AlertDialog
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3662cd5270f8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fe1547aa847a
 ---
 
 # Chip
 
-[← all components](../../README.md) · 75.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 76.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -60,7 +59,7 @@ fingerprint: 3662cd5270f8
 radar-beta
   title Chip
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Chip"]{1.000, 0.857, 0.771, 0.769, 0.167, 0.671, 0.792, 1.000, 0.000, 0.750, 1.000, 1.000}
+  curve c["Chip"]{1.000, 0.857, 0.771, 0.769, 0.167, 0.671, 0.882, 1.000, 0.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -75,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 67%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -96,11 +95,18 @@ radar-beta
 | Debug leftovers | Code Quality | 0% | The component ships no debugging output. | Remove the 11 debug artifact(s). They pollute the console, risk leaking information, and signal unfinished work. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 6 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 5 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | File size | Code Quality | 53% | The component is small enough to read in one sitting. | The component is 584 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
+
+### Not counted in the score
+
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What the linter found
 
@@ -115,7 +121,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -143,12 +148,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Chip: [0.93, 0.50] radius: 8, color: #1a7f37
     Tabs: [0.82, 0.87]
-    InputGroup: [0.77, 0.30]
+    InputGroup: [0.78, 0.30]
     FormField: [0.72, 0.90]
     Progress: [0.65, 0.66]
     AlertDialog: [0.43, 0.70]
-    CircularMeter: [0.21, 0.90]
-    Meter: [0.19, 0.83]
+    CircularMeter: [0.21, 0.89]
+    Meter: [0.19, 0.82]
     Label: [0.08, 0.47]
 ```
 
@@ -174,8 +179,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 2 | [Menu.CheckboxItem](spark-ui-components-menu-checkboxitem.md), [Menu.RadioItem](spark-ui-components-menu-radioitem.md) |
 | 0.37 | 1 | [Dialog](spark-ui-components-dialog.md) |
 | 0.37 | 1 | [Card](spark-ui-components-card.md) |
-| 0.37 | 1 | [Drawer](spark-ui-components-drawer.md) |
 | 0.37 | 1 | [LinkBox](spark-ui-components-linkbox.md) |
+| 0.37 | 1 | [Drawer](spark-ui-components-drawer.md) |
 | 0.37 | 1 | [Slot](spark-ui-components-slot.md) |
 | 0.37 | 1 | [Root](spark-ui-components-root.md) |
 | 0.37 | 2 | [Badge](spark-ui-components-badge.md), [Kbd](spark-ui-components-kbd.md) |
@@ -194,7 +199,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/chip/Chip.tsx`
-- Read on 2026-12-02
-- Fingerprint `3662cd5270f8`
+- Read on 2026-12-04
+- Fingerprint `fe1547aa847a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

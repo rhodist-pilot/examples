@@ -40,9 +40,9 @@ similar:
   - rhodist-pilot/primitives#apps/ssr-testing/app/primitive-merge/providers.tsx:Providers
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/icons/IconsExamples.kt:NavigationBarItemLayout
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: "337309641704"
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: dbaaab05b997
 ---
 
 # CommandWrapper
@@ -118,14 +118,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CommandWrapper: [0.93, 0.50] radius: 8, color: #1a7f37
-    AnimatedButtons +1 tied: [0.82, 0.57]
+    AnimatedButtons +1 tied: [0.82, 0.58]
     Skeleton.Node: [0.62, 0.75]
     Providers: [0.48, 0.10]
-    NavigationBarItemLayout: [0.39, 0.44]
-    Carousel.Controls: [0.20, 0.85]
+    NavigationBarItemLayout: [0.39, 0.38]
+    Carousel.Controls: [0.19, 0.87]
+    SlotArea: [0.14, 0.33]
     AccessibleIcon: [0.13, 0.73]
-    SlotArea: [0.13, 0.29]
-    FileUpload.Context +1 tied: [0.08, 0.84]
+    FileUpload.Context +1 tied: [0.08, 0.87]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -138,35 +138,35 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.06 | 2 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md), [Carousel.Viewport](../leboncoin-spark-web/spark-ui-components-carousel-viewport.md) |
 | 0.08 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
-| 0.10 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
+| 0.09 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.10 | 1 | [NavigationBarItemLayout](../leboncoin-spark-android/spark-catalog-navigationbaritemlayout.md) |
 | 0.13 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
-| 0.13 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.13 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
+| 0.13 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.14 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
 | 0.14 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.14 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
 | 0.15 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.15 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
-| 0.16 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
+| 0.15 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
 | 0.16 | 1 | [Logo](docs-docs-src-lib-components-examples-command-logo-logo.md) |
 | 0.16 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.16 | 1 | [SwitchDemo](docs-switchdemo.md) |
 | 0.16 | 1 | [ToggleDemo](docs-toggledemo.md) |
-| 0.17 | 2 | [CheckboxDemo](docs-checkboxdemo.md), [LabelDemo](docs-labeldemo.md) |
-| 0.17 | 1 | [HoistFormFields](../tailwindlabs-headlessui/headlessui-react-hoistformfields.md) |
+| 0.16 | 2 | [CheckboxDemo](docs-checkboxdemo.md), [LabelDemo](docs-labeldemo.md) |
 | 0.17 | 1 | [Steps](docs-steps.md) |
+| 0.17 | 1 | [HoistFormFields](../tailwindlabs-headlessui/headlessui-react-hoistformfields.md) |
 | 0.17 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.17 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.17 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.17 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
 | 0.17 | 1 | [ScrollingList.Controls](../leboncoin-spark-web/spark-ui-components-scrollinglist-controls.md) |
-| 0.18 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
+| 0.17 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.18 | 1 | [PortalConsumer](bits-ui-portalconsumer.md) |
 | 0.18 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
 | 0.18 | 1 | [ButtonUIImageView](../leboncoin-spark-ios/spark-buttonuiimageview.md) |
-| 0.18 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.18 | 1 | [AlertDescription](docs-alertdescription.md) |
+| 0.18 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.18 | 1 | [FloatingLayer](bits-ui-floatinglayer.md) |
 | 0.18 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
 | 0.18 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
@@ -178,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/command-wrapper.svelte`
-- Read on 2026-12-02
-- Fingerprint `337309641704`
+- Read on 2026-12-04
+- Fingerprint `dbaaab05b997`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

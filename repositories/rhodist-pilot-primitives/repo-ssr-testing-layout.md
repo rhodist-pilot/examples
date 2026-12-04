@@ -47,9 +47,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/circular-meter/CircularMeterTrack.tsx:CircularMeter.Track
   - huntabyte/bits-ui#docs/src/lib/components/demos/avatar-demo-link-preview.svelte:AvatarDemoLinkPreview
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4df530e26631
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5bd951d81882
 ---
 
 # Layout
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 86% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 5%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -99,7 +99,7 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children. |
 | Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'children', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 39% | The component delivers 155.1 KB of code from outside its repository, most of it from next, path-to-regexp, @swc/helpers. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -235,8 +229,8 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Layout: [0.93, 0.50] radius: 8, color: #1a7f37
-    RootLayout: [0.82, 0.66]
-    ContextMenuDemo: [0.53, 0.76]
+    RootLayout: [0.82, 0.65]
+    ContextMenuDemo: [0.54, 0.76]
     DropdownMenuDemo: [0.53, 0.76]
     CircularMeter.Track: [0.30, 0.90]
     AvatarDemoLinkPreview +1 tied: [0.23, 0.76]
@@ -261,15 +255,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [CollapsibleDemo](../huntabyte-bits-ui/docs-collapsibledemo.md) |
 | 0.30 | 1 | [AccordionDemoCheckoutSteps](../huntabyte-bits-ui/docs-accordiondemocheckoutsteps.md) |
 | 0.30 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-radio-group-page-page.md) |
-| 0.30 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-menubar-page-page.md) |
 | 0.30 | 2 | [Error · next](../vercel-next-js/next-error.md), [Error · next](../vercel-next-js/next-error.md) |
+| 0.30 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-menubar-page-page.md) |
 | 0.31 | 2 | [ButtonSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-buttonslottable.md), [ButtonSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-buttonslottable.md) |
 | 0.31 | 2 | [DialogForm](../leboncoin-spark-web/spark-dialogform.md), [DrawerForm](../leboncoin-spark-web/spark-drawerform.md) |
 | 0.31 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-alert-dialog-page-page.md) |
 | 0.31 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-scroll-area-page-page.md) |
 | 0.31 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-navigation-menu-page-page.md) |
-| 0.31 | 1 | [IconButtonNestedSlottable](repo-ssr-testing-apps-ssr-testing-app-slot-server-iconbuttonnestedslottable.md) |
 | 0.31 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-dialog-page-page.md) |
+| 0.31 | 1 | [IconButtonNestedSlottable](repo-ssr-testing-apps-ssr-testing-app-slot-server-iconbuttonnestedslottable.md) |
 | 0.32 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
 | 0.32 | 1 | [TooltipDemoTether](../huntabyte-bits-ui/docs-tooltipdemotether.md) |
 | 0.32 | 1 | [Index](../tailwindlabs-headlessui/playground-react-index.md) |
@@ -288,7 +282,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `apps/ssr-testing/app/layout.tsx`
-- Read on 2026-12-02
-- Fingerprint `4df530e26631`
+- Read on 2026-12-04
+- Fingerprint `5bd951d81882`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

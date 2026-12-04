@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/TabGroupDefaults.kt:Indicator
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/tab/TabRowDefaults.kt:Indicator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7b0e752f2fe5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a08831de7017
 ---
 
 # NzSliderTrack
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -102,12 +102,6 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Typed inputs | API Design | 67% | Every input declares its type. | Add types to every public input. Untyped: vertical, included. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -128,13 +122,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzSliderTrack: [0.93, 0.50] radius: 8, color: #1a7f37
-    Timeline: [0.82, 0.30]
-    Affix: [0.72, 0.17]
-    MessageProvider: [0.68, 0.27]
+    Timeline: [0.82, 0.34]
+    Affix: [0.72, 0.18]
+    MessageProvider: [0.69, 0.31]
     Indicator · spark +1 tied: [0.46, 0.63]
-    Col · naive-ui: [0.39, 0.21]
-    Separator: [0.23, 0.79]
-    NIconWrapper: [0.11, 0.37]
+    Col · naive-ui: [0.40, 0.24]
+    Separator: [0.23, 0.84]
+    NIconWrapper: [0.13, 0.42]
     CascaderSubmenu: [0.08, 0.10]
 ```
 
@@ -166,21 +160,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
 | 0.19 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.20 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
-| 0.20 | 1 | [Steps](../tusen-ai-naive-ui/naive-ui-steps.md) |
 | 0.20 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
+| 0.20 | 1 | [Steps](../tusen-ai-naive-ui/naive-ui-steps.md) |
 | 0.20 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
 | 0.20 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
 | 0.20 | 1 | [WaMarkdown](../shoelace-style-webawesome/awesome-me-webawesome-wamarkdown.md) |
 | 0.21 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
 | 0.21 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
-| 0.21 | 1 | [Col · antd](../ant-design-ant-design/antd-col.md) |
-| 0.21 | 1 | [SparkAdaptiveUIStackView](../leboncoin-spark-ios/spark-sparkadaptiveuistackview.md) |
 | 0.21 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
+| 0.21 | 1 | [SparkAdaptiveUIStackView](../leboncoin-spark-ios/spark-sparkadaptiveuistackview.md) |
+| 0.21 | 1 | [Col · antd](../ant-design-ant-design/antd-col.md) |
 | 0.21 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
 | 0.21 | 1 | [Step](../tusen-ai-naive-ui/naive-ui-step.md) |
-| 0.21 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
+| 0.21 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
 | 0.21 | 1 | [AspectRatio](../radix-ui-primitives/radix-ui-react-aspect-ratio-aspectratio.md) |
-| 0.21 | 2 | [MenuLabel](../radix-ui-primitives/radix-ui-react-menu-menulabel.md), [ProgressIndicator](../radix-ui-primitives/radix-ui-react-progress-progressindicator.md) |
+| 0.21 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
+| 0.21 | 1 | [MenuLabel](../radix-ui-primitives/radix-ui-react-menu-menulabel.md) |
 
 > [!NOTE]
 >
@@ -189,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/slider/track.component.ts`
-- Read on 2026-12-02
-- Fingerprint `7b0e752f2fe5`
+- Read on 2026-12-04
+- Fingerprint `a08831de7017`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

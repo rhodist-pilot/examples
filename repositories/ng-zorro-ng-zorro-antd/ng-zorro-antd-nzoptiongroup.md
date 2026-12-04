@@ -41,9 +41,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/image/image-group.component.ts:NzImageGroup
   - NG-ZORRO/ng-zorro-antd#components/list/list-item-cell.ts:NzListItemAction
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8e8a8afb056b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: cd83c451faca
 ---
 
 # NzOptionGroup
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 48%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -98,12 +98,6 @@ radar-beta
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -125,7 +119,7 @@ quadrantChart
     y-axis Low quality --> High quality
     NzOptionGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     NzDescriptionsItem: [0.82, 0.42]
-    NzSplitterPanel: [0.52, 0.32]
+    NzSplitterPanel: [0.53, 0.32]
     NzCardTab: [0.38, 0.44]
     NzImageGroup: [0.27, 0.49]
     NzListItemAction: [0.11, 0.30]
@@ -170,7 +164,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/select/option-group.component.ts`
-- Read on 2026-12-02
-- Fingerprint `8e8a8afb056b`
+- Read on 2026-12-04
+- Fingerprint `cd83c451faca`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

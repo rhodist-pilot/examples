@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 58.58
+score: 60.99
 dimensions:
   accessibility: null
   api-design: 1
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 15
+  versioning: 1
+findings: 14
 failing:
   - changelog
   - component-description
@@ -30,7 +30,6 @@ failing:
   - few-runtime-dependencies
   - loading-state-handling
   - no-debug-output
-  - semver-compliance
   - simple-functions
   - small-files
   - ssr-compatibility
@@ -45,14 +44,14 @@ similar:
   - tusen-ai/naive-ui#src/dropdown/src/Dropdown.tsx:Dropdown
   - vercel/next.js#dist/esm/pages/_app.js:App
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a2da140f5020
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4e80067809ff
 ---
 
 # ThemeEditor
 
-[← all components](../../README.md) · 58.6 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 61.0 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -62,7 +61,7 @@ fingerprint: a2da140f5020
 radar-beta
   title ThemeEditor
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["ThemeEditor"]{1.000, 1.000, 0.200, 0.000, 0.500, 0.671, 1.000, 0.000, 0.250, 0.333, 1.000}
+  curve c["ThemeEditor"]{1.000, 1.000, 0.200, 0.000, 0.500, 0.671, 1.000, 0.000, 0.250, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,11 +76,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 3 of 6 | 67%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 25%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -99,7 +98,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Debug leftovers | Code Quality | 0% | The component ships no debugging output. | Remove the 1 debug artifact(s). They pollute the console, risk leaking information, and signal unfinished work. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: slot 'default' was added shipped as a patch bump; ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -131,9 +129,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -159,14 +155,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ThemeEditor: [0.93, 0.50] radius: 8, color: #1a7f37
-    RouterView · vue-router +1 tied: [0.82, 0.63]
-    CatchAllPage: [0.40, 0.10]
-    Dropdown: [0.34, 0.63]
-    App · next +1 tied: [0.33, 0.30]
-    NzListItemExtra: [0.31, 0.79]
-    RootCmp: [0.17, 0.64]
-    ComboboxItem +1 tied: [0.08, 0.74]
-    NPerformantEllipsis: [0.08, 0.68]
+    RouterView · vue-router +1 tied: [0.82, 0.56]
+    CatchAllPage: [0.39, 0.10]
+    Dropdown: [0.34, 0.62]
+    App · next +1 tied: [0.33, 0.28]
+    NzListItemExtra: [0.31, 0.70]
+    RootCmp: [0.16, 0.57]
+    ComboboxItem +1 tied: [0.08, 0.66]
+    NPerformantEllipsis: [0.08, 0.66]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -182,7 +178,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [Dropdown](naive-ui-dropdown.md) |
 | 0.13 | 2 | [App · next](../vercel-next-js/next-app.md), [App · next](../vercel-next-js/next-app.md) |
 | 0.13 | 1 | [NzListItemExtra](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemextra.md) |
-| 0.14 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
+| 0.15 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
 | 0.15 | 2 | [ComboboxItem](../mui-base-ui/base-ui-react-comboboxitem.md), [SelectContent](../react-component-select/rc-component-select-selectcontent.md) |
 | 0.15 | 1 | [NPerformantEllipsis](naive-ui-nperformantellipsis.md) |
 | 0.15 | 29 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 23 more |
@@ -194,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/theme-editor/src/ThemeEditor.tsx`
-- Read on 2026-12-02
-- Fingerprint `a2da140f5020`
+- Read on 2026-12-04
+- Fingerprint `4e80067809ff`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

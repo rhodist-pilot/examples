@@ -41,9 +41,9 @@ similar:
   - radix-ui/primitives#packages/react/menubar/src/menubar.tsx:Menubar
   - radix-ui/primitives#packages/react/collapsible/src/collapsible.tsx:Collapsible
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6c7b8b95eebb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c82b1b030474
 ---
 
 # Toolbar
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 71% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -97,12 +97,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,12 +126,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Toolbar: [0.93, 0.50] radius: 8, color: #1a7f37
     Accordion: [0.82, 0.14]
-    Menu · headlessui/react: [0.80, 0.49]
+    Menu · headlessui/react: [0.81, 0.49]
     RadioGroupItem: [0.64, 0.39]
-    Menubar: [0.26, 0.38]
+    Menubar: [0.25, 0.38]
     Collapsible: [0.25, 0.32]
-    AlertDialog: [0.25, 0.26]
-    NzTreeView: [0.24, 0.49]
+    NzTreeView: [0.25, 0.49]
+    AlertDialog: [0.24, 0.26]
     Tooltip: [0.08, 0.10]
 ```
 
@@ -154,9 +148,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [RadioGroupItem](radix-ui-react-radio-group-radiogroupitem.md) |
 | 0.18 | 1 | [Menubar](radix-ui-react-menubar-menubar.md) |
 | 0.18 | 1 | [Collapsible](radix-ui-react-collapsible-collapsible.md) |
-| 0.18 | 1 | [AlertDialog](radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.18 | 1 | [NzTreeView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
-| 0.19 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
+| 0.18 | 1 | [AlertDialog](radix-ui-react-alert-dialog-alertdialog.md) |
+| 0.18 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
 | 0.20 | 1 | [Table](../ant-design-ant-design/antd-table.md) |
 | 0.20 | 1 | [Typography](../ant-design-ant-design/antd-typography.md) |
 | 0.21 | 1 | [Popover](../tailwindlabs-headlessui/headlessui-react-popover.md) |
@@ -167,9 +161,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [Portal](../tailwindlabs-headlessui/headlessui-react-portal.md) |
 | 0.22 | 1 | [Slider](radix-ui-react-slider-slider.md) |
 | 0.22 | 1 | [DropdownMenuContent](radix-ui-react-dropdown-menu-dropdownmenucontent.md) |
+| 0.23 | 3 | [Checkbox](radix-ui-react-checkbox-checkbox.md), [Radio](radix-ui-react-radio-group-radio.md), [Switch](radix-ui-react-switch-switch.md) |
 | 0.23 | 1 | [ToolbarToggleItem](radix-ui-react-toolbar-toolbartoggleitem.md) |
 | 0.23 | 2 | [HoverCardContent](radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](radix-ui-react-menu-menuradiogroup.md) |
-| 0.23 | 3 | [Checkbox](radix-ui-react-checkbox-checkbox.md), [Radio](radix-ui-react-radio-group-radio.md), [Switch](radix-ui-react-switch-switch.md) |
 | 0.23 | 1 | [OneTimePasswordFieldInput](radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
 | 0.23 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
 | 0.23 | 3 | [ContextMenu](radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](radix-ui-react-hover-card-hovercard.md) |
@@ -185,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/toolbar/src/toolbar.tsx`
-- Read on 2026-12-02
-- Fingerprint `6c7b8b95eebb`
+- Read on 2026-12-04
+- Fingerprint `c82b1b030474`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

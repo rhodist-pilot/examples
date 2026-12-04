@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/props/props-required-badge.svelte:PropsRequiredBadge
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menubar/components/menubar-menu.svelte:MenubarMenu
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 16f9a726984b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 82989f10f0dc
 ---
 
 # PreviewSwitch
@@ -174,8 +174,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [ScrollArea](docs-scrollarea.md) |
 | 0.18 | 1 | [ContextMenu](bits-ui-contextmenu.md) |
 | 0.18 | 1 | [RenderSorter](../tusen-ai-naive-ui/naive-ui-rendersorter.md) |
-| 0.18 | 6 | [RangeCal](docs-rangecal.md), [RangeCalendarDemo](docs-rangecalendardemo.md), [RangeCalendarDemoExcludeDisabled](docs-rangecalendardemoexcludedisabled.md), [RangeCalendarDemoMax](docs-rangecalendardemomax.md), [RangeCalendarDemoMin](docs-rangecalendardemomin.md), [RangeCalendarDemoMinMax](docs-rangecalendardemominmax.md) |
 | 0.18 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
+| 0.18 | 6 | [RangeCal](docs-rangecal.md), [RangeCalendarDemo](docs-rangecalendardemo.md), [RangeCalendarDemoExcludeDisabled](docs-rangecalendardemoexcludedisabled.md), [RangeCalendarDemoMax](docs-rangecalendardemomax.md), [RangeCalendarDemoMin](docs-rangecalendardemomin.md), [RangeCalendarDemoMinMax](docs-rangecalendardemominmax.md) |
 | 0.18 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
 | 0.18 | 1 | [AccordionDemoMultiple](docs-accordiondemomultiple.md) |
 
@@ -186,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/preview-switch.svelte`
-- Read on 2026-12-02
-- Fingerprint `16f9a726984b`
+- Read on 2026-12-04
+- Fingerprint `82989f10f0dc`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -38,12 +38,12 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/statistic/statistic.component.ts:NzStatistic
   - ant-design/ant-design#components/collapse/CollapsePanel.tsx:CollapsePanel
   - ant-design/ant-design#components/carousel/index.tsx:Carousel
-  - ant-design/ant-design#components/collapse/Collapse.tsx:Collapse
   - ant-design/ant-design#components/skeleton/Skeleton.tsx:Skeleton
+  - ant-design/ant-design#components/collapse/Collapse.tsx:Collapse
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9ccab7a51046
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: eceefa5bf593
 ---
 
 # Tree
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 62% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 20%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -138,14 +137,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Tree: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzStatistic: [0.82, 0.23]
-    CollapsePanel: [0.68, 0.58]
-    Carousel · antd: [0.31, 0.65]
-    Collapse: [0.24, 0.59]
-    Skeleton: [0.24, 0.77]
-    ScrollingList: [0.14, 0.90]
-    DefaultLoadingIcon: [0.12, 0.27]
-    NzSliderHandle: [0.08, 0.24]
+    NzStatistic: [0.82, 0.25]
+    CollapsePanel: [0.66, 0.57]
+    Carousel · antd: [0.29, 0.64]
+    Skeleton: [0.24, 0.74]
+    Collapse: [0.20, 0.59]
+    DefaultLoadingIcon: [0.14, 0.29]
+    ScrollingList: [0.12, 0.90]
+    Drawer: [0.08, 0.57]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,41 +158,41 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [NzStatistic](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatistic.md) |
 | 0.31 | 1 | [CollapsePanel](antd-collapsepanel.md) |
 | 0.33 | 1 | [Carousel · antd](antd-carousel.md) |
-| 0.33 | 1 | [Collapse](antd-collapse.md) |
 | 0.33 | 1 | [Skeleton](antd-skeleton.md) |
-| 0.33 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
+| 0.33 | 1 | [Collapse](antd-collapse.md) |
 | 0.33 | 1 | [DefaultLoadingIcon](antd-defaultloadingicon.md) |
-| 0.33 | 1 | [NzSliderHandle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderhandle.md) |
+| 0.33 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
 | 0.33 | 1 | [Drawer](antd-drawer.md) |
-| 0.33 | 1 | [List](antd-list.md) |
+| 0.33 | 1 | [NzSliderHandle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderhandle.md) |
 | 0.33 | 1 | [StatusProvider](antd-statusprovider.md) |
-| 0.34 | 1 | [NoCompactStyle](antd-nocompactstyle.md) |
-| 0.34 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
-| 0.34 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
+| 0.33 | 1 | [List](antd-list.md) |
 | 0.34 | 1 | [Row](antd-components-grid-row-row.md) |
+| 0.34 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
+| 0.34 | 1 | [NoCompactStyle](antd-nocompactstyle.md) |
+| 0.34 | 2 | [OpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-openclosedprovider.md), [ResetOpenClosedProvider](../tailwindlabs-headlessui/headlessui-react-resetopenclosedprovider.md) |
 | 0.34 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.34 | 1 | [ScrollNumber](antd-scrollnumber.md) |
+| 0.34 | 1 | [TableRootWrapper](../leboncoin-spark-web/spark-ui-components-tablerootwrapper.md) |
 | 0.34 | 1 | [FormItemLabel](antd-formitemlabel.md) |
 | 0.34 | 1 | [NzGraphEdge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphedge.md) |
-| 0.34 | 1 | [TableRootWrapper](../leboncoin-spark-web/spark-ui-components-tablerootwrapper.md) |
-| 0.34 | 1 | [Form.Item](antd-form-item.md) |
 | 0.34 | 1 | [EllipsisTooltip](antd-ellipsistooltip.md) |
+| 0.34 | 1 | [Form.Item](antd-form-item.md) |
+| 0.35 | 1 | [Table.BulkBar](../leboncoin-spark-web/spark-ui-components-table-bulkbar.md) |
 | 0.35 | 1 | [Rect](../tusen-ai-naive-ui/naive-ui-rect.md) |
 | 0.35 | 1 | [Tabs](antd-tabs.md) |
-| 0.35 | 1 | [Table.BulkBar](../leboncoin-spark-web/spark-ui-components-table-bulkbar.md) |
 | 0.35 | 1 | [LocaleProvider](antd-localeprovider.md) |
 | 0.35 | 1 | [Button.Group](antd-button-group.md) |
 | 0.35 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
-| 0.35 | 1 | [Space](antd-space.md) |
 | 0.35 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
-| 0.35 | 1 | [Badge](antd-badge.md) |
 | 0.35 | 1 | [NzSubmenuInlineChild](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenuinlinechild.md) |
+| 0.35 | 1 | [Space](antd-space.md) |
+| 0.35 | 1 | [Badge](antd-badge.md) |
 | 0.35 | 1 | [NzSpaceCompact](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzspacecompact.md) |
-| 0.36 | 1 | [DisabledContextProvider](antd-disabledcontextprovider.md) |
-| 0.36 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
-| 0.36 | 1 | [Carousel · @spark-ui/components](../leboncoin-spark-web/spark-ui-components-carousel.md) |
-| 0.36 | 1 | [TooltipBox](../leboncoin-spark-android/spark-tooltipbox.md) |
+| 0.35 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
+| 0.35 | 1 | [DisabledContextProvider](antd-disabledcontextprovider.md) |
+| 0.35 | 1 | [Carousel · @spark-ui/components](../leboncoin-spark-web/spark-ui-components-carousel.md) |
 | 0.36 | 1 | [SizeContextProvider](antd-sizecontextprovider.md) |
+| 0.36 | 1 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md) |
 
 > [!NOTE]
 >
@@ -202,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tree/Tree.tsx`
-- Read on 2026-12-02
-- Fingerprint `9ccab7a51046`
+- Read on 2026-12-04
+- Fingerprint `eceefa5bf593`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

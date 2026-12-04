@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 79.27
+score: 80.04
 dimensions:
   accessibility: null
   api-design: 0.5
   code-quality: 1
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.75
   i18n: 1
   performance: 0.1667
@@ -21,14 +21,13 @@ dimensions:
   testing: 0.74
   token-compliance: 1
   versioning: 1
-findings: 9
+findings: 8
 failing:
   - component-description
   - composed-content
   - edge-case-coverage
   - element-access
   - few-runtime-dependencies
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -39,14 +38,14 @@ similar:
   - tusen-ai/naive-ui#src/menu/src/MenuDivider.tsx:MenuDivider
   - coderhaoxin/react-flatpickr#lib/index.js:DateTimePicker
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 74d252b77e8a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d2a60f97b0a1
 ---
 
 # InputOTP.Group
 
-[← all components](../../README.md) · 79.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 80.0 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +55,7 @@ fingerprint: 74d252b77e8a
 radar-beta
   title InputOTP.Group
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["InputOTP.Group"]{1.000, 0.500, 0.750, 0.740, 0.167, 1.000, 0.792, 1.000, 0.750, 1.000, 1.000}
+  curve c["InputOTP.Group"]{1.000, 0.500, 0.750, 0.740, 0.167, 1.000, 0.882, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -90,15 +89,16 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -131,12 +131,12 @@ quadrantChart
     InputOTP.Group: [0.93, 0.50] radius: 8, color: #1a7f37
     InputOTP.Separator: [0.82, 0.48]
     Steps: [0.39, 0.10]
-    KeyCaster: [0.38, 0.15]
-    MenuDivider: [0.28, 0.30]
-    DateTimePicker: [0.27, 0.26]
-    DropdownRenderOption: [0.25, 0.12]
+    KeyCaster: [0.37, 0.15]
+    MenuDivider: [0.27, 0.34]
+    DateTimePicker: [0.26, 0.25]
+    DropdownRenderOption: [0.25, 0.16]
     AlertDescription: [0.12, 0.10]
-    Separator: [0.08, 0.60]
+    Separator: [0.08, 0.59]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -163,8 +163,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.14 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.14 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
-| 0.14 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.14 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
+| 0.14 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.14 | 1 | [CircularMeter.Content](spark-ui-components-circularmeter-content.md) |
 | 0.14 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.14 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
@@ -189,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/input-otp/InputOTPGroup.tsx`
-- Read on 2026-12-02
-- Fingerprint `74d252b77e8a`
+- Read on 2026-12-04
+- Fingerprint `d2a60f97b0a1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

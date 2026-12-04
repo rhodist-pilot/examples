@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/switch/src/switch.tsx:SwitchThumb
   - radix-ui/primitives#packages/react/avatar/src/avatar.tsx:AvatarFallback
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6c07352b6b06
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ff8f957488bb
 ---
 
 # PopperArrow
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -101,12 +101,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Complexity | Code Quality | 65% | No function in the component is too complex to follow. | The most complex function scores 17 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -142,9 +136,9 @@ quadrantChart
     SelectValue: [0.70, 0.39]
     SwitchThumb: [0.50, 0.11]
     AvatarFallback: [0.25, 0.82]
-    DialogDescription +1 tied: [0.17, 0.75]
-    SelectItemIndicator: [0.12, 0.76]
-    SelectIcon: [0.09, 0.60]
+    DialogDescription +1 tied: [0.16, 0.75]
+    SelectItemIndicator: [0.10, 0.76]
+    SelectIcon: [0.08, 0.60]
     CheckboxIndicator +1 tied: [0.08, 0.10]
 ```
 
@@ -174,7 +168,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
 | 0.23 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
 | 0.23 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
-| 0.24 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
+| 0.23 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
 | 0.24 | 1 | [ScrollAreaCorner](radix-ui-react-scroll-area-scrollareacorner.md) |
 | 0.24 | 1 | [PopperContent](radix-ui-react-popper-poppercontent.md) |
 | 0.24 | 1 | [ToastAction](radix-ui-react-toast-toastaction.md) |
@@ -198,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/popper/src/popper.tsx`
-- Read on 2026-12-02
-- Fingerprint `6c07352b6b06`
+- Read on 2026-12-04
+- Fingerprint `ff8f957488bb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

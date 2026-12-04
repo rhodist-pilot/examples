@@ -43,9 +43,9 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/gauge/SegmentedGaugeExamples.kt:SizesExample
   - huntabyte/bits-ui#docs/src/lib/components/demos/collapsible-hidden-until-found-demo.svelte:CollapsibleHiddenUntilFoundDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 67f2232515b7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 265ad7b172f9
 ---
 
 # CardSound
@@ -73,7 +73,7 @@ radar-beta
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
 | Dependencies | 0.07 | 70% | 2 of 2 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
@@ -145,14 +145,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CardSound: [0.93, 0.50] radius: 8, color: #1a7f37
-    MeterDemo: [0.82, 0.59]
-    Page: [0.63, 0.47]
-    CardTimer: [0.35, 0.37]
+    MeterDemo: [0.82, 0.62]
+    Page: [0.63, 0.46]
+    CardTimer: [0.35, 0.32]
     SizesExample: [0.21, 0.10]
-    CollapsibleHiddenUntilFoundDemo: [0.20, 0.56]
-    DataAttrsValueContent +1 tied: [0.16, 0.77]
-    TooltipDemoTether: [0.10, 0.59]
-    ProgressDemo: [0.08, 0.56]
+    CollapsibleHiddenUntilFoundDemo: [0.20, 0.59]
+    DataAttrsValueContent +1 tied: [0.18, 0.89]
+    TooltipDemoTether: [0.11, 0.62]
+    ProgressDemo: [0.08, 0.59]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -206,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/homepage/card-sound.svelte`
-- Read on 2026-12-02
-- Fingerprint `67f2232515b7`
+- Read on 2026-12-04
+- Fingerprint `265ad7b172f9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

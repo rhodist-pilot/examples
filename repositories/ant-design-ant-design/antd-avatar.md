@@ -44,9 +44,9 @@ similar:
   - ant-design/ant-design#components/badge/Badge.tsx:Badge
   - ant-design/ant-design#components/space/index.tsx:Space
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 15e0a5135065
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c4fd745b04b8
 ---
 
 # Avatar
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 62% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 19%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -109,7 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,8 +131,8 @@ quadrantChart
     y-axis Low quality --> High quality
     Avatar: [0.93, 0.50] radius: 8, color: #1a7f37
     Alert: [0.82, 0.46]
-    BackTop: [0.56, 0.54]
-    Tag: [0.38, 0.55]
+    BackTop: [0.55, 0.54]
+    Tag: [0.39, 0.55]
     Badge · antd: [0.34, 0.51]
     Space: [0.21, 0.52]
     Breadcrumb.Item: [0.21, 0.58]
@@ -162,9 +161,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [OverrideProvider](antd-overrideprovider.md) |
 | 0.45 | 1 | [FileUploadButton](../leboncoin-spark-android/spark-fileuploadbutton.md) |
 | 0.45 | 1 | [CollapsePanel](antd-collapsepanel.md) |
-| 0.45 | 1 | [Watermark](antd-watermark.md) |
 | 0.45 | 1 | [Element](antd-element.md) |
-| 0.46 | 1 | [IconWrapper](antd-iconwrapper.md) |
+| 0.45 | 1 | [Watermark](antd-watermark.md) |
+| 0.45 | 1 | [IconWrapper](antd-iconwrapper.md) |
 | 0.46 | 1 | [Snackbar](../leboncoin-spark-android/spark-snackbar.md) |
 | 0.46 | 1 | [Progress](antd-components-progress-progress-progress.md) |
 | 0.46 | 1 | [Card](antd-card.md) |
@@ -172,21 +171,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 2 | [ListItem](../leboncoin-spark-android/spark-listitem.md), [SparkListItem](../leboncoin-spark-android/spark-sparklistitem.md) |
 | 0.46 | 1 | [Table.BulkBarSelectedCount](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectedcount.md) |
 | 0.47 | 1 | [Timeline](antd-timeline.md) |
-| 0.47 | 1 | [InfiniteScroll](../ankeetmaini-react-infinite-scroll-component/react-infinite-scroll-component-infinitescroll.md) |
-| 0.47 | 1 | [Dropdown.Button](antd-dropdown-button.md) |
 | 0.47 | 1 | [SparkToggleLabelledContainer](../leboncoin-spark-android/spark-sparktogglelabelledcontainer.md) |
+| 0.47 | 1 | [Dropdown.Button](antd-dropdown-button.md) |
+| 0.47 | 1 | [InfiniteScroll](../ankeetmaini-react-infinite-scroll-component/react-infinite-scroll-component-infinitescroll.md) |
 | 0.47 | 1 | [Tabs](antd-tabs.md) |
 | 0.47 | 1 | [ScrollNumber](antd-scrollnumber.md) |
-| 0.47 | 1 | [AlertDialog](../leboncoin-spark-android/spark-alertdialog.md) |
 | 0.47 | 1 | [SparkAvatar](../leboncoin-spark-android/spark-sparkavatar.md) |
+| 0.47 | 1 | [AlertDialog](../leboncoin-spark-android/spark-alertdialog.md) |
 | 0.47 | 1 | [Carousel](antd-carousel.md) |
 | 0.48 | 1 | [List.Item](antd-list-item.md) |
 | 0.48 | 1 | [ComponentItem](../leboncoin-spark-android/spark-catalog-componentitem.md) |
+| 0.48 | 2 | [Combobox.ItemIndicator](../leboncoin-spark-web/spark-ui-components-combobox-itemindicator.md), [Dropdown.ItemIndicator](../leboncoin-spark-web/spark-ui-components-dropdown-itemindicator.md) |
 | 0.48 | 1 | [TreeSelect](antd-treeselect.md) |
 | 0.48 | 1 | [InputNumber](antd-inputnumber.md) |
-| 0.48 | 2 | [Combobox.ItemIndicator](../leboncoin-spark-web/spark-ui-components-combobox-itemindicator.md), [Dropdown.ItemIndicator](../leboncoin-spark-web/spark-ui-components-dropdown-itemindicator.md) |
 | 0.48 | 1 | [Spin](antd-spin.md) |
-| 0.48 | 1 | [SparkSelectionCard](../leboncoin-spark-android/spark-sparkselectioncard.md) |
+| 0.48 | 1 | [Affix](antd-affix.md) |
 
 > [!NOTE]
 >
@@ -195,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/avatar/Avatar.tsx`
-- Read on 2026-12-02
-- Fingerprint `15e0a5135065`
+- Read on 2026-12-04
+- Fingerprint `c4fd745b04b8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

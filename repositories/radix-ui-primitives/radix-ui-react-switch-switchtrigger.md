@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/radio-group/src/radio.tsx:RadioBubbleInput
   - radix-ui/primitives#packages/react/switch/src/switch.tsx:SwitchBubbleInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e8f30186f6b7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 340193d496ad
 ---
 
 # SwitchTrigger
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 97% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -98,19 +98,13 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: __scopeSwitch. |
 | Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
 | Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
+| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -141,13 +135,13 @@ quadrantChart
     y-axis Low quality --> High quality
     SwitchTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
     CheckboxTrigger: [0.82, 0.55]
-    RadioTrigger: [0.77, 0.59]
-    CheckboxBubbleInput +2 tied: [0.74, 0.37]
-    MenuItem: [0.12, 0.28]
-    CollapsibleTrigger: [0.11, 0.90]
-    ButtonContainerView: [0.11, 0.49]
+    RadioTrigger: [0.77, 0.58]
+    CheckboxBubbleInput +2 tied: [0.74, 0.38]
+    MenuItem: [0.13, 0.30]
+    CollapsibleTrigger: [0.11, 0.87]
+    ButtonContainerView: [0.10, 0.90]
     OneTimePasswordFieldHiddenInput: [0.09, 0.53]
-    FormControl: [0.08, 0.71]
+    FormControl: [0.08, 0.70]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -172,23 +166,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 2 | [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-linkbutton.md), [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-linkbutton.md) |
 | 0.37 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
 | 0.37 | 1 | [TabsTrigger](radix-ui-react-tabs-tabstrigger.md) |
-| 0.37 | 1 | [AccordionTrigger](radix-ui-react-accordion-accordiontrigger.md) |
 | 0.37 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
+| 0.37 | 1 | [AccordionTrigger](radix-ui-react-accordion-accordiontrigger.md) |
 | 0.38 | 1 | [IconButtonNestedSlottable](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-iconbuttonnestedslottable.md) |
 | 0.38 | 1 | [SliderBubbleInput](radix-ui-react-slider-sliderbubbleinput.md) |
 | 0.38 | 1 | [TabsContent](radix-ui-react-tabs-tabscontent.md) |
-| 0.39 | 1 | [AccordionItem](radix-ui-react-accordion-accordionitem.md) |
+| 0.38 | 1 | [AccordionItem](radix-ui-react-accordion-accordionitem.md) |
 | 0.39 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
 | 0.39 | 1 | [TabsList](radix-ui-react-tabs-tabslist.md) |
 | 0.39 | 1 | [SelectBubbleInput](radix-ui-react-select-selectbubbleinput.md) |
-| 0.39 | 1 | [SwitchThumb](radix-ui-react-switch-switchthumb.md) |
 | 0.39 | 2 | [DialogTrigger](radix-ui-react-dialog-dialogtrigger.md), [PopoverTrigger](radix-ui-react-popover-popovertrigger.md) |
+| 0.39 | 1 | [SwitchThumb](radix-ui-react-switch-switchthumb.md) |
 | 0.39 | 2 | [DialogClose](radix-ui-react-dialog-dialogclose.md), [PopoverClose](radix-ui-react-popover-popoverclose.md) |
 | 0.39 | 1 | [SelectTrigger](radix-ui-react-select-selecttrigger.md) |
 | 0.39 | 1 | [DropdownMenuContent](radix-ui-react-dropdown-menu-dropdownmenucontent.md) |
 | 0.39 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
-| 0.39 | 1 | [ScrollAreaScrollbar](radix-ui-react-scroll-area-scrollareascrollbar.md) |
 | 0.39 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
+| 0.39 | 1 | [ScrollAreaScrollbar](radix-ui-react-scroll-area-scrollareascrollbar.md) |
 | 0.39 | 2 | [CheckboxIndicator](radix-ui-react-checkbox-checkboxindicator.md), [RadioIndicator](radix-ui-react-radio-group-radioindicator.md) |
 
 > [!NOTE]
@@ -198,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/switch/src/switch.tsx`
-- Read on 2026-12-02
-- Fingerprint `e8f30186f6b7`
+- Read on 2026-12-04
+- Fingerprint `340193d496ad`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

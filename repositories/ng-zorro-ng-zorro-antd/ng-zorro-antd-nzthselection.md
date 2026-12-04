@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handles.component.ts:NzResizeHandles
   - NG-ZORRO/ng-zorro-antd#components/tree/tree-indent.component.ts:NzTreeIndent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: afd5009ef2b9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 797cc82ff27e
 ---
 
 # NzThSelection
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -113,12 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 147512 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 44% | Gzipped bundle is 21663 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -145,14 +139,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzThSelection: [0.93, 0.50] radius: 8, color: #1a7f37
-    Th · naive-ui: [0.82, 0.78]
+    Th · naive-ui: [0.82, 0.87]
     TableHead +1 tied: [0.79, 0.31]
     NzResizeHandles: [0.76, 0.83]
-    NzTreeIndent: [0.46, 0.87]
-    Form.List: [0.39, 0.90]
-    LoadingBarProvider: [0.36, 0.54]
-    Rate: [0.13, 0.71]
-    NotificationProvider: [0.08, 0.68]
+    NzTreeIndent: [0.45, 0.87]
+    Form.List: [0.38, 0.90]
+    LoadingBarProvider: [0.35, 0.63]
+    Rate: [0.12, 0.71]
+    NotificationProvider: [0.08, 0.76]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -171,18 +165,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.33 | 1 | [Rate](../ant-design-ant-design/antd-rate.md) |
 | 0.33 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
+| 0.33 | 2 | [NzSliderMarks](ng-zorro-antd-nzslidermarks.md), [NzSliderStep](ng-zorro-antd-nzsliderstep.md) |
 | 0.34 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
-| 0.34 | 2 | [NzSliderMarks](ng-zorro-antd-nzslidermarks.md), [NzSliderStep](ng-zorro-antd-nzsliderstep.md) |
 | 0.34 | 1 | [Form.ErrorList](../ant-design-ant-design/antd-form-errorlist.md) |
 | 0.34 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
+| 0.34 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
 | 0.34 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.34 | 1 | [NzTextareaCount](ng-zorro-antd-nztextareacount.md) |
-| 0.34 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
 | 0.34 | 2 | [AccordionMultiTest](../sveltejs-kit/tests-accordionmultitest.md), [AccordionSingleTest](../sveltejs-kit/tests-accordionsingletest.md) |
-| 0.34 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.34 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
-| 0.35 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
+| 0.34 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
 | 0.35 | 11 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 5 more |
+| 0.35 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.35 | 1 | [NzTableContent](ng-zorro-antd-nztablecontent.md) |
 | 0.35 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
 | 0.35 | 1 | [Table.Body](../leboncoin-spark-web/spark-ui-components-table-body.md) |
@@ -198,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/table/src/cell/th-selection.component.ts`
-- Read on 2026-12-02
-- Fingerprint `afd5009ef2b9`
+- Read on 2026-12-04
+- Fingerprint `797cc82ff27e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -42,9 +42,9 @@ similar:
   - react-component/progress#es/Circle/PtgCircle.js:PtgCircle
   - mui/base-ui#select/popup/SelectPopup.mjs:SelectPopup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 50e447fb0399
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 49430e78a602
 ---
 
 # Placeholder
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -105,9 +105,7 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -133,13 +131,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Placeholder: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxInput: [0.82, 0.27]
-    GroupHeaderWithRef: [0.54, 0.14]
+    GroupHeaderWithRef: [0.53, 0.14]
     Content: [0.50, 0.37]
-    PtgCircle: [0.48, 0.22]
+    PtgCircle: [0.47, 0.22]
     SelectPopup: [0.38, 0.10]
     InternalPanel: [0.23, 0.73]
-    NotificationContainer: [0.20, 0.12]
-    CascaderSubmenu: [0.08, 0.12]
+    NotificationContainer: [0.20, 0.24]
+    CascaderSubmenu: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -162,7 +160,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
 | 0.23 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
 | 0.23 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
-| 0.24 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
+| 0.23 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.24 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 | 0.24 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.24 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
@@ -178,15 +176,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.24 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.24 | 1 | [ComputedValue](../leboncoin-spark-web/spark-computedvalue.md) |
-| 0.24 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
 | 0.24 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
+| 0.24 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
 | 0.25 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 | 0.25 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.25 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.25 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.25 | 1 | [RelativeLineHeight](../leboncoin-spark-web/spark-relativelineheight.md) |
 | 0.25 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
-| 0.25 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
+| 0.25 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 
 > [!NOTE]
 >
@@ -195,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `es/attachments/PlaceholderUploader.js`
-- Read on 2026-12-02
-- Fingerprint `50e447fb0399`
+- Read on 2026-12-04
+- Fingerprint `49430e78a602`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

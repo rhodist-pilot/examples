@@ -47,9 +47,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-trigger.svelte:MenuTrigger
   - sveltejs/kit#tests/src/tests/dropdown-menu/dropdown-menu-test.svelte:DropdownMenuTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b1c4aacf8650
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b4e96b8f6fd2
 ---
 
 # Toast
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 3 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 23%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -124,7 +124,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 
 ## What it renders
 
@@ -165,7 +164,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [Toaster](svelte-sonner-toaster.md) | 52.4 |
+| [Toaster](svelte-sonner-toaster.md) | 53.7 |
 
 ## How it compares
 
@@ -176,11 +175,11 @@ quadrantChart
     y-axis Low quality --> High quality
     Toast: [0.93, 0.50] radius: 8, color: #1a7f37
     PopoverTrigger: [0.82, 0.72]
-    ContextMenuForceMountTest +1 tied: [0.40, 0.90]
+    ContextMenuForceMountTest +1 tied: [0.41, 0.90]
     MenuTrigger: [0.34, 0.69]
-    DropdownMenuTest: [0.19, 0.88]
+    DropdownMenuTest: [0.20, 0.88]
     ContextMenuTest: [0.18, 0.88]
-    NavigationMenuTest: [0.11, 0.79]
+    NavigationMenuTest: [0.12, 0.79]
     MenubarTrigger +1 tied: [0.11, 0.67]
     NavigationMenuTrigger: [0.08, 0.69]
 ```
@@ -202,9 +201,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 2 | [MenubarTrigger](../huntabyte-bits-ui/bits-ui-menubartrigger.md), [SelectTrigger](../huntabyte-bits-ui/bits-ui-selecttrigger.md) |
 | 0.45 | 1 | [NavigationMenuTrigger](../huntabyte-bits-ui/bits-ui-navigationmenutrigger.md) |
 | 0.45 | 1 | [PaginationPage](../huntabyte-bits-ui/bits-ui-paginationpage.md) |
-| 0.45 | 3 | [TabsTrigger](../huntabyte-bits-ui/bits-ui-tabstrigger.md), [ToggleGroupItem](../huntabyte-bits-ui/bits-ui-togglegroupitem.md), [ToolbarGroupItem](../huntabyte-bits-ui/bits-ui-toolbargroupitem.md) |
 | 0.45 | 1 | [Checkbox](../huntabyte-bits-ui/bits-ui-checkbox.md) |
-| 0.45 | 1 | [Switch](../huntabyte-bits-ui/bits-ui-switch.md) |
+| 0.45 | 3 | [TabsTrigger](../huntabyte-bits-ui/bits-ui-tabstrigger.md), [ToggleGroupItem](../huntabyte-bits-ui/bits-ui-togglegroupitem.md), [ToolbarGroupItem](../huntabyte-bits-ui/bits-ui-toolbargroupitem.md) |
+| 0.46 | 1 | [Switch](../huntabyte-bits-ui/bits-ui-switch.md) |
 | 0.46 | 4 | [AccordionTrigger](../huntabyte-bits-ui/bits-ui-accordiontrigger.md), [PaginationNextButton](../huntabyte-bits-ui/bits-ui-paginationnextbutton.md), [PaginationPrevButton](../huntabyte-bits-ui/bits-ui-paginationprevbutton.md), [ToolbarButton](../huntabyte-bits-ui/bits-ui-toolbarbutton.md) |
 | 0.46 | 2 | [AlertDialogForceMountTest](../sveltejs-kit/tests-alertdialogforcemounttest.md), [DialogForceMountTest](../sveltejs-kit/tests-dialogforcemounttest.md) |
 | 0.46 | 1 | [RadioGroupItem](../huntabyte-bits-ui/bits-ui-radiogroupitem.md) |
@@ -227,7 +226,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `dist/Toast.svelte`
-- Read on 2026-12-02
-- Fingerprint `b1c4aacf8650`
+- Read on 2026-12-04
+- Fingerprint `b4e96b8f6fd2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

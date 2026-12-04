@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 61.23
+version: 5.1.0
+score: 62.72
 dimensions:
   accessibility: null
   api-design: 0.6667
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 11
 failing:
   - component-description
@@ -41,14 +41,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/command-wrapper.svelte:CommandWrapper
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/icons/IconsExamples.kt:NavigationBarItemLayout
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cf08c8f752d6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c4d7c638b297
 ---
 
 # SlotArea
 
-[← all components](../../README.md) · 61.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 62.7 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,8 +57,8 @@ fingerprint: cf08c8f752d6
 ```mermaid
 radar-beta
   title SlotArea
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["SlotArea"]{1.000, 0.667, 0.071, 0.000, 0.333, 1.000, 1.000, 0.625, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
+  curve c["SlotArea"]{1.000, 0.667, 0.071, 0.000, 0.333, 1.000, 1.000, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,14 +73,14 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-4 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -125,14 +124,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SlotArea: [0.93, 0.50] radius: 8, color: #1a7f37
-    Carousel.Slides: [0.82, 0.88]
-    AnimatedButtons +1 tied: [0.76, 0.70]
-    CommandWrapper: [0.69, 0.65]
-    NavigationBarItemLayout: [0.66, 0.61]
-    ErrorBoundaryHandler · next +1 tied: [0.26, 0.37]
-    Providers: [0.16, 0.36]
+    Carousel.Slides: [0.82, 0.87]
+    AnimatedButtons +1 tied: [0.76, 0.68]
+    CommandWrapper: [0.68, 0.62]
+    NavigationBarItemLayout: [0.64, 0.53]
+    ErrorBoundaryHandler · next +1 tied: [0.26, 0.33]
+    Providers: [0.16, 0.32]
     FileUpload.Context +1 tied: [0.14, 0.90]
-    Skeleton.Node: [0.08, 0.84]
+    Skeleton.Node: [0.08, 0.82]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -151,26 +150,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.15 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
 | 0.15 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
-| 0.16 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
+| 0.15 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
 | 0.16 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.17 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.17 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
 | 0.17 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
-| 0.18 | 1 | [LabelledDivider](spark-labelleddivider.md) |
-| 0.18 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
+| 0.17 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
+| 0.17 | 1 | [LabelledDivider](spark-labelleddivider.md) |
 | 0.18 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.18 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
-| 0.18 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.18 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
+| 0.18 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.18 | 1 | [LabeledSwitchGroupExample](spark-catalog-labeledswitchgroupexample.md) |
 | 0.19 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
 | 0.19 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
 | 0.19 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
 | 0.19 | 1 | [SparkBadgedBox](spark-sparkbadgedbox.md) |
+| 0.19 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
+| 0.19 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
+| 0.19 | 1 | [DividerSeparatorUIView](../leboncoin-spark-ios/spark-dividerseparatoruiview.md) |
 | 0.19 | 1 | [CatalogTabBar](spark-catalog-catalogtabbar.md) |
-| 0.20 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
-| 0.20 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
-| 0.20 | 1 | [DividerSeparatorUIView](../leboncoin-spark-ios/spark-dividerseparatoruiview.md) |
 | 0.20 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
 | 0.20 | 1 | [SparkTenantTheme](spark-catalog-sparktenanttheme.md) |
 | 0.20 | 3 | [EmphasizeDim1](spark-core-emphasizedim1.md), [EmphasizeDim2](spark-core-emphasizedim2.md), [EmphasizeDim3](spark-core-emphasizedim3.md) |
@@ -182,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-core/src/commonMain/kotlin/com/adevinta/spark/tools/modifiers/UsageOverlay.kt`
-- Read on 2026-12-02
-- Fingerprint `cf08c8f752d6`
+- Read on 2026-12-04
+- Fingerprint `c4d7c638b297`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

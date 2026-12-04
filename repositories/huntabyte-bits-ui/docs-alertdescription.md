@@ -43,9 +43,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/dropdown/dropdown-menu.component.ts:NzDropdownMenu
   - tusen-ai/naive-ui#src/input/src/InputGroupLabel.tsx:InputGroupLabel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d82cb86e698e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 13c056e0b2f5
 ---
 
 # AlertDescription
@@ -133,11 +133,11 @@ quadrantChart
     y-axis Low quality --> High quality
     AlertDescription: [0.93, 0.50] radius: 8, color: #1a7f37
     Steps: [0.82, 0.50]
-    CircularMeter.Content: [0.43, 0.77]
-    NzListItemMetaDescription: [0.36, 0.83]
-    NzDropdownMenu: [0.29, 0.83]
-    InputGroupLabel: [0.19, 0.59]
-    A +3 tied: [0.13, 0.72]
+    CircularMeter.Content: [0.43, 0.78]
+    NzListItemMetaDescription: [0.36, 0.82]
+    NzDropdownMenu: [0.29, 0.82]
+    InputGroupLabel: [0.20, 0.63]
+    A +3 tied: [0.13, 0.76]
     InputOTP.Group: [0.13, 0.90]
     Table · docs +1 tied: [0.08, 0.50]
 ```
@@ -159,8 +159,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.12 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
 | 0.13 | 2 | [Table · docs](docs-docs-src-lib-components-markdown-table-table.md), [Table · docs](docs-docs-src-lib-components-ui-table-table-table.md) |
 | 0.13 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
-| 0.14 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.14 | 1 | [Carousel.Controls](../leboncoin-spark-web/spark-ui-components-carousel-controls.md) |
+| 0.14 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
 | 0.15 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
 | 0.15 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.15 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
@@ -174,15 +174,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.16 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.16 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
-| 0.17 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
+| 0.16 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.17 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.17 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
 | 0.17 | 1 | [CommandGroupItems](bits-ui-commandgroupitems.md) |
 | 0.17 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
 | 0.17 | 1 | [Avatar.Placeholder](../leboncoin-spark-web/spark-ui-components-avatar-placeholder.md) |
 | 0.17 | 2 | [CheckboxDemo](docs-checkboxdemo.md), [LabelDemo](docs-labeldemo.md) |
+| 0.17 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
 | 0.17 | 1 | [AspectRatio](bits-ui-aspectratio.md) |
-| 0.17 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
+| 0.17 | 2 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md) |
 
 > [!NOTE]
 >
@@ -191,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/ui/alert/alert-description.svelte`
-- Read on 2026-12-02
-- Fingerprint `d82cb86e698e`
+- Read on 2026-12-04
+- Fingerprint `13c056e0b2f5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

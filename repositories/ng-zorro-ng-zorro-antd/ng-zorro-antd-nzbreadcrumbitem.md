@@ -42,9 +42,9 @@ similar:
   - tusen-ai/naive-ui#src/typography/src/blockquote.tsx:Blockquote
   - tusen-ai/naive-ui#src/gradient-text/src/GradientText.tsx:GradientText
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ed5c2529d4a7
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0136639b0bc6
 ---
 
 # NzBreadCrumbItem
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -109,12 +109,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 126111 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 18732 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 5 elements, nested 2 deep: 0 interactive, 3 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -144,11 +138,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzBreadCrumbItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    WordCount: [0.82, 0.44]
+    WordCount: [0.82, 0.50]
     NzSkeletonElementImage: [0.41, 0.59]
-    P · naive-ui: [0.35, 0.13]
-    Blockquote · naive-ui: [0.29, 0.47]
-    GradientText: [0.14, 0.17]
+    P · naive-ui: [0.36, 0.19]
+    Blockquote · naive-ui: [0.29, 0.53]
+    GradientText: [0.14, 0.23]
     Badge +5 tied: [0.13, 0.10]
     VisuallyHidden · bits-ui: [0.10, 0.13]
     NzSkeletonElementInput: [0.08, 0.63]
@@ -172,19 +166,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [NzSkeletonElementInput](ng-zorro-antd-nzskeletonelementinput.md) |
 | 0.20 | 2 | [NzSkeletonElementAvatar](ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](ng-zorro-antd-nzskeletonelementbutton.md) |
 | 0.21 | 1 | [NzHighlight](ng-zorro-antd-nzhighlight.md) |
-| 0.21 | 1 | [SortButton](../tusen-ai-naive-ui/naive-ui-sortbutton.md) |
 | 0.21 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
+| 0.21 | 1 | [SortButton](../tusen-ai-naive-ui/naive-ui-sortbutton.md) |
 | 0.22 | 1 | [CommandLabel](../huntabyte-bits-ui/bits-ui-commandlabel.md) |
 | 0.23 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.23 | 2 | [Label](../radix-ui-primitives/radix-ui-react-label-label.md), [VisuallyHidden · @radix-ui/react-visually-hidden](../radix-ui-primitives/radix-ui-react-visually-hidden-visuallyhidden.md) |
-| 0.23 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.23 | 1 | [Arrow](../huntabyte-bits-ui/bits-ui-arrow.md) |
 | 0.23 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
+| 0.24 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.24 | 6 | [AvatarFallback](../huntabyte-bits-ui/bits-ui-avatarfallback.md), [CheckboxGroupLabel](../huntabyte-bits-ui/bits-ui-checkboxgrouplabel.md), [DateRangeFieldLabel](../huntabyte-bits-ui/bits-ui-daterangefieldlabel.md), [SliderRange](../huntabyte-bits-ui/bits-ui-sliderrange.md), [SwitchThumb](../huntabyte-bits-ui/bits-ui-switchthumb.md), [TimeRangeFieldLabel](../huntabyte-bits-ui/bits-ui-timerangefieldlabel.md) |
 | 0.24 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
 | 0.24 | 2 | [RatingDisplay.Count](../leboncoin-spark-web/spark-ui-components-ratingdisplay-count.md), [RatingDisplay.Value](../leboncoin-spark-web/spark-ui-components-ratingdisplay-value.md) |
-| 0.24 | 1 | [UIControlStateLabel](../leboncoin-spark-ios/spark-uicontrolstatelabel.md) |
-| 0.24 | 5 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md) |
+| 0.24 | 6 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) |
 
 > [!NOTE]
 >
@@ -193,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/breadcrumb/breadcrumb-item.component.ts`
-- Read on 2026-12-02
-- Fingerprint `ed5c2529d4a7`
+- Read on 2026-12-04
+- Fingerprint `0136639b0bc6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 1.2.0
-score: 79.25
+score: 79.77
 dimensions:
   accessibility: 1
   api-design: 0.75
   code-quality: 1
   composition: 1
-  dependencies: 0.9286
+  dependencies: 1
   documentation: 0.9375
   i18n: 0.5
   performance: 1
@@ -21,13 +21,12 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: null
-findings: 6
+findings: 5
 failing:
   - changelog
   - edge-case-coverage
   - element-access
   - input-defaults
-  - peer-dependency-correctness
   - test-existence
 similar:
   - acme/design-system#feature-unshipped-demo/src/Tag/Tag.tsx:Tag
@@ -36,14 +35,14 @@ similar:
   - ant-design/ant-design#components/button/IconWrapper.tsx:IconWrapper
   - leboncoin/spark-web#packages/components/src/progress-tracker/ProgressTrackerStepLabel.tsx:ProgressTracker.StepLabel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ee88a2786065
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 43a873566b32
 ---
 
 # Chip
 
-[← all components](../../README.md) · 79.3 · react · acme/design-system
+[← all components](../../README.md) · 79.8 · react · acme/design-system
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -53,7 +52,7 @@ fingerprint: ee88a2786065
 radar-beta
   title Chip
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Chip"]{1.000, 1.000, 0.750, 0.938, 0.000, 1.000, 1.000, 0.929, 0.500, 0.500, 1.000, 1.000}
+  curve c["Chip"]{1.000, 1.000, 0.750, 0.938, 0.000, 1.000, 1.000, 1.000, 0.500, 0.500, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,7 +67,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 4 · 1 could not be checked | 93% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 50% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -86,13 +85,14 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-| Peer dependencies | Dependencies | 50% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react-dom. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 50% | Fix the peer dependency ranges that do not match the versions the org installs: react-dom. |
 
 ## What it renders
 
@@ -121,13 +121,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Chip · fixture/feature-npm-peers: [0.93, 0.50] radius: 8, color: #1a7f37
-    Tag: [0.82, 0.43]
-    Chip · fixture/feature-vue-indirection: [0.50, 0.72]
+    Tag: [0.82, 0.42]
+    Chip · fixture/feature-vue-indirection: [0.50, 0.70]
     Table.BulkBarSelectedCount: [0.47, 0.51]
-    IconWrapper: [0.31, 0.47]
-    ProgressTracker.StepLabel: [0.27, 0.52]
-    Badge · fixture/feature-react-wrapper: [0.14, 0.66]
-    Banner · fixture/feature-markdown-outliers: [0.10, 0.61]
+    IconWrapper: [0.31, 0.46]
+    ProgressTracker.StepLabel: [0.27, 0.53]
+    Badge · fixture/feature-react-wrapper: [0.14, 0.64]
+    Banner · fixture/feature-markdown-outliers: [0.10, 0.59]
     Banner · vendor/ui-kit: [0.08, 0.10]
 ```
 
@@ -149,8 +149,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [Banner · @vendor/ui-kit](../vendor-ui-kit/vendor-ui-kit-banner.md) |
 | 0.33 | 1 | [ProgressTracker.StepIndicator](../leboncoin-spark-web/spark-ui-components-progresstracker-stepindicator.md) |
 | 0.34 | 1 | [AnimatedHero](../leboncoin-spark-web/spark-animatedhero.md) |
-| 0.34 | 1 | [Banner · @fixture/feature-rhodist-ignore](fixture-feature-rhodist-ignore-banner.md) |
 | 0.34 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
+| 0.34 | 1 | [Banner · @fixture/feature-rhodist-ignore](fixture-feature-rhodist-ignore-banner.md) |
 | 0.34 | 6 | [Badge · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-badge-badge.md), [Blockquote](../huntabyte-bits-ui/docs-blockquote.md), [Code](../huntabyte-bits-ui/docs-code.md), [P](../huntabyte-bits-ui/docs-p.md), [PageHeaderDescription](../huntabyte-bits-ui/docs-pageheaderdescription.md), [Pre](../huntabyte-bits-ui/docs-pre.md) |
 | 0.35 | 1 | [TooltipScrollContainerTest](../sveltejs-kit/tests-tooltipscrollcontainertest.md) |
 | 0.35 | 1 | [DocPageHeader](../huntabyte-bits-ui/docs-docpageheader.md) |
@@ -160,8 +160,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
 | 0.35 | 1 | [Combobox.ItemText](../leboncoin-spark-web/spark-ui-components-combobox-itemtext.md) |
 | 0.36 | 1 | [FileUpload.Dropzone](../leboncoin-spark-web/spark-ui-components-fileupload-dropzone.md) |
-| 0.36 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.36 | 1 | [Alert](fixture-feature-vue-jsx-alert.md) |
+| 0.36 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
 | 0.36 | 1 | [Home](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.36 | 1 | [PriceTag](../acme-storefront/fixture-installed-storefront-pricetag.md) |
 | 0.36 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
@@ -169,9 +169,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 2 | [RatingDisplay.Count](../leboncoin-spark-web/spark-ui-components-ratingdisplay-count.md), [RatingDisplay.Value](../leboncoin-spark-web/spark-ui-components-ratingdisplay-value.md) |
 | 0.36 | 1 | [DirectionProbe](../sveltejs-kit/tests-directionprobe.md) |
 | 0.36 | 1 | [PropCopy](../huntabyte-bits-ui/docs-propcopy.md) |
-| 0.36 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
 | 0.36 | 2 | [MeterDemoCustom](../huntabyte-bits-ui/docs-meterdemocustom.md), [ProgressDemoCustom](../huntabyte-bits-ui/docs-progressdemocustom.md) |
-| 0.36 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
+| 0.36 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
+| 0.36 | 1 | [DataAttrsValueContentMobile](../huntabyte-bits-ui/docs-dataattrsvaluecontentmobile.md) |
 
 > [!NOTE]
 >
@@ -180,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `feature-npm-peers/src/Chip/Chip.tsx`
-- Read on 2026-12-02
-- Fingerprint `ee88a2786065`
+- Read on 2026-12-04
+- Fingerprint `43a873566b32`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

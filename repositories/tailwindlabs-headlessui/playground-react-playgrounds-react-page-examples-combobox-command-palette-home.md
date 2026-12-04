@@ -46,9 +46,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/react/page-examples/disclosure/disclosure.tsx:Home
   - tailwindlabs/headlessui#playgrounds/react/page-examples/transitions/component-examples/dropdown.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c28a2fc4d6c1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3d3f9f0f8cd0
 ---
 
 # Home
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -115,12 +115,6 @@ radar-beta
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `playgrounds/react/page-examples/combobox/command-palette.tsx:27` | `react/set-state-in-effect` | error | Calling setState synchronously within an effect can trigger cascading renders |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -161,12 +155,12 @@ quadrantChart
     Home · playground-react +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     Home · playground-react: [0.82, 0.50]
     Shell: [0.62, 0.54]
-    Home · playground-react: [0.55, 0.54]
-    Home · playground-react: [0.45, 0.54]
-    SingleContent: [0.19, 0.65]
-    PurePanel: [0.16, 0.90]
-    PanelPicker: [0.12, 0.69]
-    Home · playground-react: [0.08, 0.51]
+    Home · playground-react: [0.56, 0.54]
+    Home · playground-react: [0.46, 0.54]
+    SingleContent: [0.18, 0.65]
+    PurePanel: [0.17, 0.90]
+    PanelPicker: [0.11, 0.69]
+    RawPurePanel: [0.08, 0.87]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -181,13 +175,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.11 | 1 | [Home · playground-react](playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
 | 0.11 | 1 | [Shell](playground-react-shell.md) |
 | 0.11 | 1 | [Home · playground-react](playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) |
-| 0.12 | 1 | [Home · playground-react](playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
+| 0.11 | 1 | [Home · playground-react](playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 | 0.12 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
 | 0.12 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
 | 0.12 | 1 | [PanelPicker](../ant-design-ant-design/antd-panelpicker.md) |
+| 0.12 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
 | 0.12 | 1 | [Home · playground-react](playground-react-page-examples-switch-switch-with-pure-tailwind-50fa8f3c-home.md) |
 | 0.12 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
-| 0.12 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
 | 0.13 | 1 | [Example](playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
 | 0.13 | 3 | [Home · playground-react](playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.14 | 1 | [Home · playground-react](playground-react-playgrounds-react-page-examples-menu-multiple-elements-home.md) |
@@ -196,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.15 | 1 | [TooltipDemoCustomAnchor](../huntabyte-bits-ui/docs-tooltipdemocustomanchor.md) |
 | 0.15 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
 | 0.15 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
-| 0.16 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
+| 0.15 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
 | 0.16 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
 | 0.16 | 1 | [App · playground-react](playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) |
 | 0.16 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
@@ -210,7 +204,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
 | 0.19 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 | 0.19 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
-| 0.19 | 1 | [App · playground-react](playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) |
+| 0.19 | 1 | [OpenInStackblitz](../huntabyte-bits-ui/docs-openinstackblitz.md) |
 
 > [!NOTE]
 >
@@ -219,7 +213,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/react/page-examples/combobox/command-palette.tsx`
-- Read on 2026-12-02
-- Fingerprint `c28a2fc4d6c1`
+- Read on 2026-12-04
+- Fingerprint `3d3f9f0f8cd0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

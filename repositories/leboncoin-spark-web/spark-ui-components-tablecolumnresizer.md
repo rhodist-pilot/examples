@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 56.28
+score: 56.94
 dimensions:
   accessibility: 0.9318
   api-design: 0.25
   code-quality: 1
   composition: 0.3
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.1429
   i18n: null
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0
   token-compliance: 1
   versioning: 1
-findings: 17
+findings: 16
 failing:
   - component-description
   - composed-content
@@ -30,7 +30,6 @@ failing:
   - few-runtime-dependencies
   - form-integration
   - input-documentation
-  - peer-dependency-correctness
   - required-input-defaults
   - semantic-elements
   - small-dependency-tree
@@ -47,14 +46,14 @@ similar:
   - ant-design/ant-design#components/table/hooks/useFilter/FilterWrapper.tsx:FilterDropdownMenuWrapper
   - sveltejs/kit#tests/src/tests/collapsible/collapsible-replacement-test.svelte:CollapsibleReplacementTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f9a8ad24bf18
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b742b0371050
 ---
 
 # TableColumnResizer
 
-[← all components](../../README.md) · 56.3 · react · leboncoin/spark-web
+[← all components](../../README.md) · 56.9 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -64,7 +63,7 @@ fingerprint: f9a8ad24bf18
 radar-beta
   title TableColumnResizer
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["TableColumnResizer"]{0.932, 1.000, 0.250, 0.143, 0.000, 0.167, 1.000, 0.792, 0.250, 0.300, 1.000, 1.000}
+  curve c["TableColumnResizer"]{0.932, 1.000, 0.250, 0.143, 0.000, 0.167, 1.000, 0.882, 0.250, 0.300, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -104,7 +103,6 @@ radar-beta
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: column, ariaLabel, resizeState, resizeCallbacks. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Missing required inputs | Resilience & Error Handling | 25% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'column', 'resizeState', 'resizeCallbacks', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
@@ -117,13 +115,8 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 132520 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency weight | Performance | 30% | The component delivers 228.4 KB of code from outside its repository, most of it from react-aria, @internationalized/string, class-variance-authority. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,7 +137,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [TableColumnHeader](spark-ui-components-tablecolumnheader.md) | 58.1 |
+| [TableColumnHeader](spark-ui-components-tablecolumnheader.md) | 58.7 |
 
 ## How it compares
 
@@ -154,14 +147,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TableColumnResizer: [0.93, 0.50] radius: 8, color: #1a7f37
-    InternalBackdrop: [0.82, 0.75]
-    LabelTest: [0.58, 0.72]
-    ComponentItemWidthPreview: [0.45, 0.85]
-    FilterDropdownMenuWrapper: [0.20, 0.71]
-    CollapsibleReplacementTest: [0.14, 0.84]
+    InternalBackdrop: [0.82, 0.76]
+    LabelTest: [0.58, 0.74]
+    ComponentItemWidthPreview: [0.45, 0.83]
+    FilterDropdownMenuWrapper: [0.21, 0.72]
+    CollapsibleReplacementTest: [0.14, 0.86]
     FileUploadPreviewPDFViewer +2 tied: [0.12, 0.90]
-    AspectRatioDemo: [0.12, 0.74]
-    AccordionDemoMultiple +2 tied: [0.08, 0.78]
+    AspectRatioDemo: [0.12, 0.75]
+    AccordionDemoMultiple +2 tied: [0.08, 0.80]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -183,8 +176,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [DropdownMenuDemoTransition](../huntabyte-bits-ui/docs-dropdownmenudemotransition.md) |
 | 0.31 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
 | 0.31 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
-| 0.31 | 1 | [ToggleGroupDemo](../huntabyte-bits-ui/docs-togglegroupdemo.md) |
 | 0.31 | 2 | [FileUpload.ItemDeleteTrigger](spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
+| 0.31 | 1 | [ToggleGroupDemo](../huntabyte-bits-ui/docs-togglegroupdemo.md) |
 | 0.31 | 1 | [Element](../tusen-ai-naive-ui/naive-ui-element.md) |
 | 0.31 | 1 | [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-multiple-elements-home.md) |
 | 0.31 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
@@ -212,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/table/internal/TableColumnResizer.tsx`
-- Read on 2026-12-02
-- Fingerprint `f9a8ad24bf18`
+- Read on 2026-12-04
+- Fingerprint `b742b0371050`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

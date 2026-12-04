@@ -41,9 +41,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Tag.tsx:A11yTag
   - leboncoin/spark-web#e2e/a11y/pages/Badge.tsx:A11yBadge
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 79fd2d070207
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 394dce11b1a6
 ---
 
 # A11ySkeleton
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -98,12 +98,6 @@ radar-beta
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 4 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -122,9 +116,9 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Skeleton | `@spark-ui/components/skeleton` | _not audited_ |
-| [Skeleton.Circle](spark-ui-components-skeleton-circle.md) | `@spark-ui/components/skeleton` | 78.4 |
-| [Skeleton.Line](spark-ui-components-skeleton-line.md) | `@spark-ui/components/skeleton` | 78.7 |
-| [Skeleton.Rectangle](spark-ui-components-skeleton-rectangle.md) | `@spark-ui/components/skeleton` | 76.1 |
+| [Skeleton.Circle](spark-ui-components-skeleton-circle.md) | `@spark-ui/components/skeleton` | 79.2 |
+| [Skeleton.Line](spark-ui-components-skeleton-line.md) | `@spark-ui/components/skeleton` | 79.4 |
+| [Skeleton.Rectangle](spark-ui-components-skeleton-rectangle.md) | `@spark-ui/components/skeleton` | 76.8 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -179,7 +173,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [A11yIconButton](spark-a11yiconbutton.md) |
 | 0.23 | 1 | [NavBottom](../ng-zorro-ng-zorro-antd/ng-zorro-antd-navbottom.md) |
 | 0.23 | 1 | [PortalDemo](../huntabyte-bits-ui/docs-portaldemo.md) |
-| 0.24 | 1 | [A11yLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
+| 0.23 | 1 | [A11yLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.24 | 2 | [ContextMenuDemoTransition](../huntabyte-bits-ui/docs-contextmenudemotransition.md), [TooltipDemo](../huntabyte-bits-ui/docs-tooltipdemo.md) |
 | 0.24 | 1 | [A11yVisuallyHidden](spark-a11yvisuallyhidden.md) |
 | 0.24 | 1 | [LightSwitch](../huntabyte-bits-ui/docs-lightswitch.md) |
@@ -200,7 +194,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Skeleton.tsx`
-- Read on 2026-12-02
-- Fingerprint `79fd2d070207`
+- Read on 2026-12-04
+- Fingerprint `394dce11b1a6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

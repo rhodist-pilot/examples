@@ -48,9 +48,9 @@ similar:
   - ant-design/ant-design#components/notification/PureList.tsx:PureList
   - tusen-ai/naive-ui#src/dropdown/src/DropdownMenu.tsx:DropdownMenu
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 43e9b8714a90
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 27e16eb9c2f3
 ---
 
 # Pagination
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 82% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 13%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -126,7 +126,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -158,11 +157,11 @@ quadrantChart
     BorderBeam: [0.82, 0.64]
     Transfer.Operation: [0.71, 0.71]
     Carousel: [0.34, 0.90]
-    PureList · antd: [0.15, 0.71]
-    DropdownMenu: [0.13, 0.59]
-    Loader: [0.09, 0.40]
+    PureList · antd: [0.16, 0.71]
+    DropdownMenu: [0.13, 0.65]
+    Loader: [0.10, 0.40]
+    PureList · antd: [0.09, 0.58]
     Card.Grid: [0.08, 0.90]
-    PureList · antd: [0.08, 0.58]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -178,37 +177,37 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [Carousel](antd-carousel.md) |
 | 0.32 | 1 | [PureList · antd](antd-components-notification-purelist-purelist.md) |
 | 0.32 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
-| 0.33 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
-| 0.33 | 1 | [Card.Grid](antd-card-grid.md) |
+| 0.32 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
 | 0.33 | 1 | [PureList · antd](antd-components-message-purelist-purelist.md) |
+| 0.33 | 1 | [Card.Grid](antd-card-grid.md) |
 | 0.33 | 1 | [PurePanel · antd](antd-components-message-purepanel-purepanel.md) |
 | 0.33 | 1 | [Skeleton.Input](antd-skeleton-input.md) |
 | 0.33 | 1 | [Skeleton.Button](antd-skeleton-button.md) |
 | 0.33 | 1 | [Looper](antd-looper.md) |
-| 0.34 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
+| 0.33 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
 | 0.34 | 1 | [PurePanel · antd](antd-components-float-button-purepanel-purepanel.md) |
 | 0.34 | 1 | [TourPanel](antd-tourpanel.md) |
 | 0.34 | 1 | [Space.Compact](antd-space-compact.md) |
 | 0.34 | 1 | [Circle](antd-circle.md) |
 | 0.34 | 1 | [Line](antd-line.md) |
 | 0.34 | 1 | [NzBadgeSup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbadgesup.md) |
-| 0.34 | 1 | [Steps](antd-components-progress-steps-steps.md) |
 | 0.34 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
+| 0.34 | 1 | [Steps](antd-components-progress-steps-steps.md) |
 | 0.34 | 1 | [PurePanel · antd](antd-components-modal-purepanel-purepanel.md) |
+| 0.34 | 1 | [Image.PreviewGroup](antd-image-previewgroup.md) |
 | 0.34 | 1 | [Watermark](antd-watermark.md) |
-| 0.35 | 1 | [Image.PreviewGroup](antd-image-previewgroup.md) |
 | 0.35 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
 | 0.35 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.35 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
+| 0.35 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.35 | 1 | [Progress](antd-components-image-progress-progress.md) |
 | 0.35 | 1 | [Meta](antd-meta.md) |
-| 0.35 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
-| 0.35 | 1 | [StatusProvider](antd-statusprovider.md) |
 | 0.35 | 1 | [NzMessageContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) |
-| 0.35 | 1 | [Col](antd-col.md) |
+| 0.35 | 1 | [StatusProvider](antd-statusprovider.md) |
 | 0.35 | 1 | [Form.List](antd-form-list.md) |
-| 0.36 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
-| 0.36 | 1 | [Skeleton](antd-skeleton.md) |
+| 0.35 | 1 | [Col](antd-col.md) |
+| 0.35 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
+| 0.35 | 1 | [Skeleton](antd-skeleton.md) |
 | 0.36 | 1 | [Menu.Divider](antd-menu-divider.md) |
 | 0.36 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.36 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
@@ -220,7 +219,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/pagination/Pagination.tsx`
-- Read on 2026-12-02
-- Fingerprint `43e9b8714a90`
+- Read on 2026-12-04
+- Fingerprint `27e16eb9c2f3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

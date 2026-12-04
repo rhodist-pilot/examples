@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 56.33
+score: 58.41
 dimensions:
   accessibility: 0.6667
   api-design: 0.6905
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 17
+  versioning: 1
+findings: 16
 failing:
   - changelog
   - component-description
@@ -32,7 +32,6 @@ failing:
   - input-documentation
   - required-input-defaults
   - semantic-elements
-  - semver-compliance
   - simple-functions
   - ssr-compatibility
   - style-overrides
@@ -47,14 +46,14 @@ similar:
   - tusen-ai/naive-ui#src/_internal/scrollbar/src/Scrollbar.tsx:XScrollbar
   - tusen-ai/naive-ui#src/space/src/Space.tsx:Space
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 79cce59311ce
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7a338bed8d6f
 ---
 
 # DrawerBodyWrapper
 
-[← all components](../../README.md) · 56.3 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 58.4 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -64,7 +63,7 @@ fingerprint: 79cce59311ce
 radar-beta
   title DrawerBodyWrapper
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["DrawerBodyWrapper"]{0.667, 1.000, 0.691, 0.143, 0.000, 0.500, 0.790, 1.000, 0.583, 0.000, 0.333, 1.000}
+  curve c["DrawerBodyWrapper"]{0.667, 1.000, 0.691, 0.143, 0.000, 0.500, 0.790, 1.000, 0.583, 0.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -79,11 +78,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 58% |
 | Composition & Integration | 0.05 | 50% | 0 of 3 | 0%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -101,7 +100,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: blockScroll, show, displayDirective, placement, contentClass, contentStyle, nativeScrollbar, scrollbarProps, trapFocus, autoFocus, showMask, maxWidth, maxHeight, minWidth, minHeight, resizable, onClickoutside, onAfterLeave, onAfterEnter, onEsc. |
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'displayDirective', 'placement', 'showMask', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -132,9 +130,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -161,13 +157,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DrawerBodyWrapper: [0.93, 0.50] radius: 8, color: #1a7f37
-    PopoverBody: [0.82, 0.51]
-    BodyWrapper: [0.77, 0.66]
-    Scrollbar +1 tied: [0.55, 0.34]
+    PopoverBody: [0.82, 0.53]
+    BodyWrapper: [0.78, 0.65]
+    Scrollbar +1 tied: [0.56, 0.35]
     Space: [0.45, 0.78]
-    Skeleton: [0.25, 0.77]
+    Skeleton: [0.25, 0.78]
     Flex: [0.24, 0.90]
-    Image: [0.21, 0.68]
+    Image: [0.22, 0.68]
     DrawerContent: [0.08, 0.87]
 ```
 
@@ -199,11 +195,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [CollapseTransition](naive-ui-collapsetransition.md) |
 | 0.41 | 1 | [DropdownOption](naive-ui-dropdownoption.md) |
 | 0.41 | 1 | [AvatarGroup](naive-ui-src-avatar-group-src-avatargroup-avatargroup.md) |
+| 0.41 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
 | 0.41 | 1 | [NScrollbar](naive-ui-nscrollbar.md) |
 | 0.41 | 1 | [Spin](naive-ui-spin.md) |
-| 0.41 | 1 | [Watermark](naive-ui-watermark.md) |
 | 0.41 | 1 | [NzTreeNodeTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodetitle.md) |
-| 0.41 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
+| 0.41 | 1 | [Watermark](naive-ui-watermark.md) |
 | 0.41 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.41 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
 | 0.41 | 1 | [NavigationMenuPositioner](../mui-base-ui/base-ui-react-navigationmenupositioner.md) |
@@ -216,8 +212,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [Line](naive-ui-line.md) |
 | 0.42 | 1 | [QRCodeSVG](../react-component-qrcode/rc-component-qrcode-qrcodesvg.md) |
 | 0.42 | 1 | [UploadProgress](naive-ui-uploadprogress.md) |
-| 0.42 | 1 | [Badge](naive-ui-badge.md) |
-| 0.42 | 1 | [Code](naive-ui-code.md) |
+| 0.42 | 1 | [Badge · naive-ui](naive-ui-badge.md) |
+| 0.42 | 1 | [Badge · spark](../leboncoin-spark-android/spark-badge.md) |
 
 > [!NOTE]
 >
@@ -226,7 +222,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/drawer/src/DrawerBodyWrapper.tsx`
-- Read on 2026-12-02
-- Fingerprint `79cce59311ce`
+- Read on 2026-12-04
+- Fingerprint `7a338bed8d6f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

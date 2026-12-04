@@ -43,9 +43,9 @@ similar:
   - ant-design/ant-design#components/skeleton/Avatar.tsx:Skeleton.Avatar
   - radix-ui/primitives#packages/react/separator/src/separator.tsx:Separator
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 63fc3ef5c561
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b9a9a0995b56
 ---
 
 # WaSkeleton
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -102,12 +102,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -128,14 +122,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaSkeleton: [0.93, 0.50] radius: 8, color: #1a7f37
-    KeyCaster: [0.82, 0.14]
-    MenuDivider: [0.80, 0.39]
-    DropdownRenderOption: [0.80, 0.10]
-    Skeleton.Avatar: [0.79, 0.76]
-    Separator: [0.51, 0.86]
-    DropdownDivider: [0.46, 0.37]
-    Col: [0.18, 0.29]
-    InputOTP.Separator: [0.08, 0.67]
+    KeyCaster: [0.82, 0.10]
+    MenuDivider: [0.80, 0.45]
+    DropdownRenderOption: [0.80, 0.13]
+    Skeleton.Avatar: [0.80, 0.79]
+    Separator: [0.52, 0.90]
+    DropdownDivider: [0.47, 0.43]
+    Col: [0.18, 0.34]
+    InputOTP.Separator: [0.08, 0.71]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -173,8 +167,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [ScrollingList.Controls](../leboncoin-spark-web/spark-ui-components-scrollinglist-controls.md) |
 | 0.19 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
 | 0.19 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
-| 0.19 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 | 0.19 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
+| 0.19 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 | 0.19 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
 | 0.19 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.19 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
@@ -188,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/skeleton/skeleton.ts`
-- Read on 2026-12-02
-- Fingerprint `63fc3ef5c561`
+- Read on 2026-12-04
+- Fingerprint `b9a9a0995b56`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

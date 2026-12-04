@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 88.15
+version: 5.1.0
+score: 88.61
 dimensions:
   accessibility: null
   api-design: 1
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.86
   token-compliance: 1
-  versioning: null
+  versioning: 1
 findings: 6
 failing:
   - component-description
@@ -36,14 +36,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progress/Spinner.kt:Spinner
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/progressbar/Progressbar.kt:Progressbar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ef87ac5ec24b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9b010d4d80f1
 ---
 
 # LinearProgressIndicatorIndeterminate
 
-[← all components](../../README.md) · 88.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 88.6 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -52,8 +52,8 @@ fingerprint: ef87ac5ec24b
 ```mermaid
 radar-beta
   title LinearProgressIndicatorIndeterminate
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["LinearProgressIndicatorIndeterminate"]{1.000, 1.000, 0.688, 0.860, 0.333, 1.000, 1.000, 0.750, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
+  curve c["LinearProgressIndicatorIndeterminate"]{1.000, 1.000, 0.688, 0.860, 0.333, 1.000, 1.000, 0.750, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -68,14 +68,14 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 86% |
 | Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-4 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -94,7 +94,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -108,7 +107,7 @@ SparkLinearProgressIndicator
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [SparkLinearProgressIndicator](spark-sparklinearprogressindicator.md) | — | 84.8 |
+| [SparkLinearProgressIndicator](spark-sparklinearprogressindicator.md) | — | 82.6 |
 
 ## How it compares
 
@@ -119,12 +118,12 @@ quadrantChart
     y-axis Low quality --> High quality
     LinearProgressIndicatorIndeterminate: [0.93, 0.50] radius: 8, color: #1a7f37
     ProgressbarIndeterminate: [0.82, 0.49]
-    LinearProgressIndicator: [0.79, 0.50]
-    CircularProgressIndicator: [0.78, 0.49]
-    Spinner: [0.70, 0.50]
+    LinearProgressIndicator: [0.78, 0.50]
+    CircularProgressIndicator: [0.77, 0.49]
+    Spinner: [0.71, 0.50]
     Progressbar: [0.57, 0.49]
-    Spacer: [0.42, 0.28]
-    SpinnerPreview: [0.10, 0.40]
+    Spacer: [0.42, 0.30]
+    SpinnerPreview: [0.10, 0.37]
     PopoverContent: [0.08, 0.10]
 ```
 
@@ -139,7 +138,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.07 | 1 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) |
 | 0.07 | 1 | [LinearProgressIndicator](spark-linearprogressindicator.md) |
 | 0.07 | 1 | [CircularProgressIndicator](spark-circularprogressindicator.md) |
-| 0.09 | 1 | [Spinner](spark-spinner.md) |
+| 0.08 | 1 | [Spinner](spark-spinner.md) |
 | 0.10 | 1 | [Progressbar](spark-progressbar.md) |
 | 0.12 | 1 | [Spacer](spark-core-spacer.md) |
 | 0.17 | 1 | [SpinnerPreview](spark-spinnerpreview.md) |
@@ -170,7 +169,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/progress/LinearProgressIndicator.kt`
-- Read on 2026-12-02
-- Fingerprint `ef87ac5ec24b`
+- Read on 2026-12-04
+- Fingerprint `9b010d4d80f1`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

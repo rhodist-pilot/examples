@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 83.89
+score: 84.61
 dimensions:
   accessibility: null
   api-design: 0.8333
   code-quality: 1
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.6875
   i18n: 1
   performance: 0.1667
@@ -21,14 +21,13 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 9
+findings: 8
 failing:
   - component-description
   - edge-case-coverage
   - element-access
   - few-runtime-dependencies
   - input-documentation
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - visual-regression-baseline
@@ -39,14 +38,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/carousel/CarouselViewport.tsx:Carousel.Viewport
   - leboncoin/spark-web#packages/components/src/icon/Icon.tsx:Icon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 16d765cf8c36
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f54ca24728b3
 ---
 
 # ScrollingList.Controls
 
-[← all components](../../README.md) · 83.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 84.6 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,7 +55,7 @@ fingerprint: 16d765cf8c36
 radar-beta
   title ScrollingList.Controls
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["ScrollingList.Controls"]{1.000, 0.833, 0.688, 0.700, 0.167, 1.000, 0.792, 1.000, 1.000, 1.000, 1.000, 1.000}
+  curve c["ScrollingList.Controls"]{1.000, 0.833, 0.688, 0.700, 0.167, 1.000, 0.882, 1.000, 1.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -89,16 +88,17 @@ radar-beta
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Input documentation | Documentation | 50% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -122,13 +122,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ScrollingList.Controls: [0.93, 0.50] radius: 8, color: #1a7f37
     Carousel.Controls: [0.82, 0.46]
-    CircularMeter.Content: [0.29, 0.33]
-    AnimatedButtons +1 tied: [0.26, 0.32]
-    Icon: [0.14, 0.40]
-    CommandWrapper: [0.13, 0.29]
+    CircularMeter.Content: [0.28, 0.33]
+    AnimatedButtons +1 tied: [0.24, 0.32]
+    Icon: [0.13, 0.40]
+    CommandWrapper: [0.12, 0.28]
     Steps: [0.12, 0.10]
-    Skeleton.Node: [0.09, 0.41]
-    Space.Addon: [0.08, 0.38]
+    Space.Addon: [0.08, 0.37]
+    Skeleton.Node: [0.08, 0.40]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -145,25 +145,25 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [Icon](spark-ui-components-icon.md) |
 | 0.17 | 1 | [CommandWrapper](../huntabyte-bits-ui/docs-commandwrapper.md) |
 | 0.17 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
-| 0.18 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
 | 0.18 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
+| 0.18 | 1 | [Skeleton.Node](../ant-design-ant-design/antd-skeleton-node.md) |
 | 0.18 | 1 | [Avatar.Placeholder](spark-ui-components-avatar-placeholder.md) |
 | 0.18 | 1 | [Carousel.Slides](spark-ui-components-carousel-slides.md) |
-| 0.19 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
+| 0.18 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
 | 0.19 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
 | 0.19 | 1 | [WaSkeleton](../shoelace-style-webawesome/awesome-me-webawesome-waskeleton.md) |
 | 0.19 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
 | 0.19 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
 | 0.19 | 1 | [InputOTP.Group](spark-ui-components-inputotp-group.md) |
 | 0.19 | 1 | [Skeleton.Avatar](../ant-design-ant-design/antd-skeleton-avatar.md) |
-| 0.19 | 1 | [NavigationBarItemLayout](../leboncoin-spark-android/spark-catalog-navigationbaritemlayout.md) |
 | 0.19 | 1 | [WaButtonGroup](../shoelace-style-webawesome/awesome-me-webawesome-wabuttongroup.md) |
+| 0.19 | 1 | [NavigationBarItemLayout](../leboncoin-spark-android/spark-catalog-navigationbaritemlayout.md) |
 | 0.20 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
 | 0.20 | 1 | [BackLayerTransition](../leboncoin-spark-android/spark-catalog-backlayertransition.md) |
 | 0.20 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
 | 0.20 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
 | 0.20 | 1 | [InputOTP.Separator](spark-ui-components-inputotp-separator.md) |
-| 0.21 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
+| 0.20 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
 | 0.21 | 1 | [Carousel.PagePicker](spark-ui-components-carousel-pagepicker.md) |
 | 0.21 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.21 | 1 | [Carousel.Slide](spark-ui-components-carousel-slide.md) |
@@ -181,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/scrolling-list/ScrollingListControls.tsx`
-- Read on 2026-12-02
-- Fingerprint `16d765cf8c36`
+- Read on 2026-12-04
+- Fingerprint `f54ca24728b3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

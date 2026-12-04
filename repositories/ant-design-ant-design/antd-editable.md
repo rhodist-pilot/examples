@@ -45,9 +45,9 @@ similar:
   - ant-design/ant-design#components/back-top/index.tsx:BackTop
   - ant-design/ant-design#components/breadcrumb/BreadcrumbItem.tsx:InternalBreadcrumbItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e354d4a75869
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 324aff1be10f
 ---
 
 # Editable
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -118,7 +118,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -146,10 +145,10 @@ quadrantChart
     y-axis Low quality --> High quality
     Editable: [0.93, 0.50] radius: 8, color: #1a7f37
     CalendarHeader: [0.82, 0.29]
-    Watermark: [0.60, 0.42]
+    Watermark: [0.59, 0.42]
     ColorTrigger: [0.56, 0.23]
     BackTop · antd: [0.52, 0.23]
-    InternalBreadcrumbItem: [0.23, 0.53]
+    InternalBreadcrumbItem: [0.22, 0.53]
     DrawerPanel: [0.15, 0.35]
     FilterSearch: [0.10, 0.16]
     ColorInput: [0.08, 0.10]
@@ -176,30 +175,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.47 | 1 | [PurePanel · antd](antd-components-message-purepanel-purepanel.md) |
 | 0.47 | 1 | [Circle](antd-circle.md) |
 | 0.47 | 1 | [ColorSteppers](antd-colorsteppers.md) |
-| 0.47 | 1 | [SegmentWrapper](../leboncoin-spark-android/spark-segmentwrapper.md) |
 | 0.47 | 1 | [NavigationDrawerItem](../leboncoin-spark-android/spark-navigationdraweritem.md) |
+| 0.47 | 1 | [SegmentWrapper](../leboncoin-spark-android/spark-segmentwrapper.md) |
 | 0.47 | 1 | [BackTop · antd](antd-components-float-button-backtop-backtop.md) |
-| 0.47 | 1 | [Affix](antd-affix.md) |
 | 0.47 | 1 | [Surface](../leboncoin-spark-android/spark-core-surface.md) |
 | 0.47 | 1 | [Tab](../leboncoin-spark-android/spark-tab.md) |
+| 0.47 | 1 | [Affix](antd-affix.md) |
 | 0.47 | 1 | [Table.Grid](../leboncoin-spark-web/spark-ui-components-table-grid.md) |
 | 0.47 | 1 | [Overlay · antd](antd-components-popconfirm-purepanel-overlay.md) |
 | 0.47 | 2 | [ColorHsbInput](antd-colorhsbinput.md), [ColorRgbInput](antd-colorrgbinput.md) |
 | 0.47 | 1 | [Result](antd-result.md) |
-| 0.47 | 1 | [Carousel](antd-carousel.md) |
 | 0.47 | 1 | [Badge.Ribbon](antd-badge-ribbon.md) |
-| 0.47 | 1 | [PurePanel · antd](antd-components-notification-purepanel-purepanel.md) |
+| 0.47 | 1 | [Carousel](antd-carousel.md) |
 | 0.47 | 1 | [Progress](antd-components-image-progress-progress.md) |
+| 0.47 | 1 | [PurePanel · antd](antd-components-notification-purepanel-purepanel.md) |
 | 0.47 | 1 | [MasonryItem](antd-masonryitem.md) |
 | 0.47 | 1 | [Input.Search](antd-input-search.md) |
 | 0.47 | 1 | [Overlay · antd](antd-components-popover-purepanel-overlay.md) |
 | 0.48 | 1 | [SparkChip](../leboncoin-spark-android/spark-sparkchip.md) |
 | 0.48 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
 | 0.48 | 1 | [Card.Meta](antd-card-meta.md) |
-| 0.48 | 1 | [Autofill](../leboncoin-spark-android/spark-core-autofill.md) |
 | 0.48 | 1 | [IconButton](../leboncoin-spark-android/spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
-| 0.48 | 1 | [Cell](antd-cell.md) |
+| 0.48 | 1 | [Autofill](../leboncoin-spark-android/spark-core-autofill.md) |
 | 0.48 | 1 | [FileUploadButton](../leboncoin-spark-android/spark-fileuploadbutton.md) |
+| 0.48 | 1 | [Cell](antd-cell.md) |
 | 0.48 | 1 | [CopyBtn](antd-copybtn.md) |
 | 0.48 | 1 | [SparkTab](../leboncoin-spark-android/spark-sparktab.md) |
 
@@ -210,7 +209,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/typography/Editable.tsx`
-- Read on 2026-12-02
-- Fingerprint `e354d4a75869`
+- Read on 2026-12-04
+- Fingerprint `324aff1be10f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

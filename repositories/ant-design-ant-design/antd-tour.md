@@ -41,9 +41,9 @@ similar:
   - mui/base-ui#select/positioner/SelectPositioner.mjs:SelectPositioner
   - ant-design/x#es/bubble/Divider.js:ForwardDividerBubble
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 852a605405e0
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 60fbe1e3f781
 ---
 
 # Tour
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 73% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -103,7 +103,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,9 +131,9 @@ quadrantChart
     y-axis Low quality --> High quality
     Tour: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxPositioner: [0.82, 0.16]
-    ForwardSystemBubble: [0.72, 0.18]
+    ForwardSystemBubble: [0.71, 0.18]
     PopoverPositioner: [0.65, 0.21]
-    SelectPositioner: [0.65, 0.10]
+    SelectPositioner: [0.64, 0.10]
     ForwardDividerBubble: [0.44, 0.18]
     ToolbarRoot: [0.15, 0.26]
     Menubar: [0.09, 0.26]
@@ -164,8 +163,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [Welcome](../ant-design-x/ant-design-x-welcome.md) |
 | 0.16 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
 | 0.16 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
-| 0.16 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
 | 0.16 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
+| 0.16 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
 | 0.17 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
 | 0.17 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
 | 0.17 | 2 | [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md), [ToolbarGroup](../mui-base-ui/base-ui-react-toolbargroup.md) |
@@ -190,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tour/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `852a605405e0`
+- Read on 2026-12-04
+- Fingerprint `60fbe1e3f781`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

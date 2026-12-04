@@ -41,9 +41,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dialog/dialog-tooltip-test.svelte:DialogTooltipTest
   - huntabyte/bits-ui#docs/src/lib/components/toc/toc.svelte:Toc
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e848eac1eaac
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a34fe27b8e58
 ---
 
 # ScrollAreaDemo
@@ -144,8 +144,8 @@ quadrantChart
     CollapsibleDemo: [0.59, 0.47]
     DialogTooltipTest: [0.48, 0.90]
     Toc: [0.31, 0.58]
-    MeterDemoCustom +1 tied: [0.31, 0.43]
-    DataAttrsValueContentMobile: [0.26, 0.55]
+    MeterDemoCustom +1 tied: [0.30, 0.43]
+    DataAttrsValueContentMobile: [0.27, 0.55]
     CssVarsDetailsMobile: [0.08, 0.70]
 ```
 
@@ -162,7 +162,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [CollapsibleDemo](docs-collapsibledemo.md) |
 | 0.18 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.18 | 1 | [Toc](docs-toc.md) |
-| 0.19 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
+| 0.18 | 2 | [MeterDemoCustom](docs-meterdemocustom.md), [ProgressDemoCustom](docs-progressdemocustom.md) |
 | 0.19 | 1 | [DataAttrsValueContentMobile](docs-dataattrsvaluecontentmobile.md) |
 | 0.19 | 1 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) |
 | 0.19 | 1 | [RenderBlock](../react-component-table/rc-component-table-renderblock.md) |
@@ -197,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/scroll-area-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `e848eac1eaac`
+- Read on 2026-12-04
+- Fingerprint `a34fe27b8e58`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

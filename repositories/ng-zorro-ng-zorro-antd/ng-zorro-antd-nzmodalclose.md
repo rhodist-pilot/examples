@@ -40,9 +40,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/Button.vue:Button
   - leboncoin/spark-web#packages/components/src/combobox/ComboboxClearButton.tsx:Combobox.ClearButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cbded64ca422
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b0d8c13b2574
 ---
 
 # NzModalClose
@@ -72,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -95,12 +95,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,9 +126,9 @@ quadrantChart
     Button · playground-react: [0.38, 0.10]
     CopyCodeButton: [0.33, 0.23]
     Button · playground-vue: [0.22, 0.26]
-    Combobox.ClearButton: [0.18, 0.45]
+    Combobox.ClearButton: [0.18, 0.46]
     AddButton: [0.17, 0.22]
-    InputGroup.ClearButton: [0.14, 0.50]
+    InputGroup.ClearButton: [0.14, 0.51]
     ProgressTrackerAccessibilityUIControl: [0.08, 0.41]
 ```
 
@@ -152,23 +146,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
 | 0.23 | 1 | [Combobox.ClearButton](../leboncoin-spark-web/spark-ui-components-combobox-clearbutton.md) |
 | 0.23 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
-| 0.24 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
+| 0.23 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
 | 0.24 | 1 | [ProgressTrackerAccessibilityUIControl](../leboncoin-spark-ios/spark-progresstrackeraccessibilityuicontrol.md) |
-| 0.24 | 1 | [CheckboxUIView](../leboncoin-spark-ios/spark-checkboxuiview.md) |
 | 0.25 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
-| 0.25 | 1 | [SparkUIRadioButton](../leboncoin-spark-ios/spark-sparkuiradiobutton.md) |
 | 0.26 | 2 | [DialogClose](../radix-ui-primitives/radix-ui-react-dialog-dialogclose.md), [PopoverClose](../radix-ui-primitives/radix-ui-react-popover-popoverclose.md) |
-| 0.27 | 1 | [SparkUICheckbox](../leboncoin-spark-ios/spark-sparkuicheckbox.md) |
 | 0.27 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
 | 0.27 | 1 | [TabSegmentUIControl](../leboncoin-spark-ios/spark-tabsegmentuicontrol.md) |
 | 0.27 | 1 | [NzSkeletonElementImage](ng-zorro-antd-nzskeletonelementimage.md) |
 | 0.28 | 1 | [Button · antd](../ant-design-ant-design/antd-button.md) |
 | 0.28 | 1 | [Toggle](../radix-ui-primitives/radix-ui-react-toggle-toggle.md) |
 | 0.28 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
-| 0.28 | 1 | [SparkUISwitch](../leboncoin-spark-ios/spark-sparkuiswitch.md) |
 | 0.28 | 1 | [TabItemViewDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabitemviewdeprecated.md) |
-| 0.29 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.29 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
+| 0.29 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.29 | 1 | [CollapsibleTrigger](../radix-ui-primitives/radix-ui-react-collapsible-collapsibletrigger.md) |
 | 0.29 | 1 | [CollapsibleForceMountTest](../sveltejs-kit/tests-collapsibleforcemounttest.md) |
 | 0.29 | 1 | [CollapsibleTest](../sveltejs-kit/tests-collapsibletest.md) |
@@ -180,9 +170,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
 | 0.29 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
 | 0.29 | 1 | [MenuItemIndicator](../radix-ui-primitives/radix-ui-react-menu-menuitemindicator.md) |
-| 0.30 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
-| 0.30 | 2 | [DialogTrigger](../radix-ui-primitives/radix-ui-react-dialog-dialogtrigger.md), [PopoverTrigger](../radix-ui-primitives/radix-ui-react-popover-popovertrigger.md) |
+| 0.29 | 2 | [DialogTrigger](../radix-ui-primitives/radix-ui-react-dialog-dialogtrigger.md), [PopoverTrigger](../radix-ui-primitives/radix-ui-react-popover-popovertrigger.md) |
+| 0.30 | 1 | [ToolbarButton](../radix-ui-primitives/radix-ui-react-toolbar-toolbarbutton.md) |
 | 0.30 | 1 | [SortButton](../tusen-ai-naive-ui/naive-ui-sortbutton.md) |
+| 0.30 | 1 | [NzTextCopy](ng-zorro-antd-nztextcopy.md) |
+| 0.30 | 1 | [Home](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
+| 0.30 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
+| 0.30 | 1 | [TabsInDialog](../tailwindlabs-headlessui/playground-vue-tabsindialog.md) |
 
 > [!NOTE]
 >
@@ -191,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/modal/modal-close.component.ts`
-- Read on 2026-12-02
-- Fingerprint `cbded64ca422`
+- Read on 2026-12-04
+- Fingerprint `b0d8c13b2574`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

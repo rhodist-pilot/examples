@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/avatar/components/avatar-fallback.svelte:AvatarFallback
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/checkbox/components/checkbox-group-label.svelte:CheckboxGroupLabel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4349e7db72e9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a69fbf05e520
 ---
 
 # DateFieldSegment
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 20%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -111,12 +111,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 34% | Raw bundle is 35720 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -149,14 +143,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DateFieldSegment +3 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    AvatarFallback +7 tied: [0.82, 0.53]
+    AvatarFallback +5 tied: [0.82, 0.55]
+    SliderThumbLabel +1 tied: [0.82, 0.47]
     SliderThumb: [0.79, 0.63]
     SelectValue: [0.27, 0.50]
     VisuallyHidden: [0.22, 0.10]
-    CommandList +2 tied: [0.09, 0.53]
+    CommandList +2 tied: [0.08, 0.53]
     AccordionHeader +2 tied: [0.08, 0.70]
     CommandGroupHeading +14 tied: [0.08, 0.56]
-    CommandEmpty +3 tied: [0.08, 0.70]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -168,7 +162,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.00 | 3 | [Label](bits-ui-label.md), [SliderTick](bits-ui-slidertick.md), [TimeFieldSegment](bits-ui-timefieldsegment.md) |
-| 0.02 | 8 | [AvatarFallback](bits-ui-avatarfallback.md), [CheckboxGroupLabel](bits-ui-checkboxgrouplabel.md), [DateRangeFieldLabel](bits-ui-daterangefieldlabel.md), [SliderRange](bits-ui-sliderrange.md), [SliderThumbLabel](bits-ui-sliderthumblabel.md), [SliderTickLabel](bits-ui-sliderticklabel.md) and 2 more |
+| 0.02 | 6 | [AvatarFallback](bits-ui-avatarfallback.md), [CheckboxGroupLabel](bits-ui-checkboxgrouplabel.md), [DateRangeFieldLabel](bits-ui-daterangefieldlabel.md), [SliderRange](bits-ui-sliderrange.md), [SwitchThumb](bits-ui-switchthumb.md), [TimeRangeFieldLabel](bits-ui-timerangefieldlabel.md) |
+| 0.02 | 2 | [SliderThumbLabel](bits-ui-sliderthumblabel.md), [SliderTickLabel](bits-ui-sliderticklabel.md) |
 | 0.02 | 1 | [SliderThumb](bits-ui-sliderthumb.md) |
 | 0.12 | 1 | [SelectValue](bits-ui-selectvalue.md) |
 | 0.13 | 1 | [VisuallyHidden](bits-ui-visuallyhidden.md) |
@@ -185,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/date-field/components/date-field-segment.svelte`
-- Read on 2026-12-02
-- Fingerprint `4349e7db72e9`
+- Read on 2026-12-04
+- Fingerprint `a69fbf05e520`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

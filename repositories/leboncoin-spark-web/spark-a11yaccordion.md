@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/FileUpload.tsx:A11yFileUpload
   - leboncoin/spark-web#e2e/a11y/pages/Progress.tsx:A11yProgress
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 09f105fbee99
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 04f3ca1674be
 ---
 
 # A11yAccordion
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -107,12 +107,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 43% | The component delivers 130.0 KB of code from outside its repository, most of it from @base-ui/react, @base-ui/utils, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -155,10 +149,10 @@ section
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Accordion | `@spark-ui/components/accordion` | _not audited_ |
-| [Accordion.Item](spark-ui-components-accordion-item.md) | `@spark-ui/components/accordion` | 79.5 |
-| [Accordion.ItemContent](spark-ui-components-accordion-itemcontent.md) | `@spark-ui/components/accordion` | 79.5 |
-| [Accordion.ItemHeader](spark-ui-components-accordion-itemheader.md) | `@spark-ui/components/accordion` | 78.9 |
-| [Accordion.ItemTrigger](spark-ui-components-accordion-itemtrigger.md) | `@spark-ui/components/accordion` | 79.5 |
+| [Accordion.Item](spark-ui-components-accordion-item.md) | `@spark-ui/components/accordion` | 80.2 |
+| [Accordion.ItemContent](spark-ui-components-accordion-itemcontent.md) | `@spark-ui/components/accordion` | 80.2 |
+| [Accordion.ItemHeader](spark-ui-components-accordion-itemheader.md) | `@spark-ui/components/accordion` | 79.7 |
+| [Accordion.ItemTrigger](spark-ui-components-accordion-itemtrigger.md) | `@spark-ui/components/accordion` | 80.2 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -218,8 +212,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [A11ySwitch](spark-a11yswitch.md) |
 | 0.27 | 1 | [SeparatorDemo](../huntabyte-bits-ui/docs-separatordemo.md) |
 | 0.28 | 1 | [A11yInputOTP](spark-a11yinputotp.md) |
-| 0.28 | 1 | [A11yBadge](spark-a11ybadge.md) |
 | 0.28 | 1 | [DataAttrsValueContentMobile](../huntabyte-bits-ui/docs-dataattrsvaluecontentmobile.md) |
+| 0.28 | 1 | [A11yBadge](spark-a11ybadge.md) |
 | 0.28 | 1 | [A11yChip](spark-a11ychip.md) |
 | 0.28 | 1 | [DropdownMenuDemo](../huntabyte-bits-ui/docs-dropdownmenudemo.md) |
 | 0.28 | 1 | [ContextMenuDemo](../huntabyte-bits-ui/docs-contextmenudemo.md) |
@@ -235,7 +229,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Accordion.tsx`
-- Read on 2026-12-02
-- Fingerprint `09f105fbee99`
+- Read on 2026-12-04
+- Fingerprint `04f3ca1674be`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -43,9 +43,9 @@ similar:
   - ant-design/antd-token-previewer#es/ThemeEditor.js:ThemeEditor
   - huntabyte/bits-ui#docs/src/lib/components/api-ref/data-attrs/data-attrs-value-content-mobile.svelte:DataAttrsValueContentMobile
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a9689a5caf16
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0b4769607f0d
 ---
 
 # DocsPager
@@ -158,8 +158,8 @@ quadrantChart
     TooltipDemoControlledTriggerId: [0.82, 0.51]
     TooltipTriggerDetachTest: [0.47, 0.77]
     DialogDemo: [0.33, 0.43]
-    ThemeEditor: [0.23, 0.50]
-    DataAttrsValueContentMobile: [0.20, 0.46]
+    ThemeEditor: [0.22, 0.50]
+    DataAttrsValueContentMobile: [0.21, 0.46]
     TooltipDemoTether: [0.16, 0.42]
     DialogTooltipTest: [0.14, 0.70]
     AppearExample: [0.08, 0.10]
@@ -218,7 +218,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/docs-pager.svelte`
-- Read on 2026-12-02
-- Fingerprint `a9689a5caf16`
+- Read on 2026-12-04
+- Fingerprint `0b4769607f0d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

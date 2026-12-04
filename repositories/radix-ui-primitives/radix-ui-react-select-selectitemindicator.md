@@ -44,9 +44,9 @@ similar:
   - radix-ui/primitives#packages/react/slider/src/slider.tsx:SliderRange
   - radix-ui/primitives#packages/react/slider/src/slider.tsx:SliderTrack
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6634b0b7d05f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 857ae5b1b712
 ---
 
 # SelectItemIndicator
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 78% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 57%, below threshold |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -125,12 +125,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | `packages/react/select/src/select.tsx:1547` | `no-unused-vars` | error | Variable 'className' is declared but never used. Unused variables should start with a '_'. |
 | `packages/react/select/src/select.tsx:1547` | `no-unused-vars` | error | Variable 'style' is declared but never used. Unused variables should start with a '_'. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -161,7 +155,7 @@ quadrantChart
     SliderRange +1 tied: [0.17, 0.40]
     SwitchThumb: [0.11, 0.10]
     DialogDescription +1 tied: [0.10, 0.50]
-    SelectItemText: [0.08, 0.38]
+    SelectItemText: [0.09, 0.38]
     AvatarFallback: [0.08, 0.54]
 ```
 
@@ -177,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 1 | [SelectValue](radix-ui-react-select-selectvalue.md) |
 | 0.19 | 1 | [PopperArrow](radix-ui-react-popper-popperarrow.md) |
 | 0.20 | 2 | [SliderRange](radix-ui-react-slider-sliderrange.md), [SliderTrack](radix-ui-react-slider-slidertrack.md) |
-| 0.22 | 1 | [SwitchThumb](radix-ui-react-switch-switchthumb.md) |
+| 0.21 | 1 | [SwitchThumb](radix-ui-react-switch-switchthumb.md) |
 | 0.22 | 2 | [DialogDescription](radix-ui-react-dialog-dialogdescription.md), [PopoverDescription](radix-ui-react-popover-popoverdescription.md) |
 | 0.22 | 1 | [SelectItemText](radix-ui-react-select-selectitemtext.md) |
 | 0.22 | 1 | [AvatarFallback](radix-ui-react-avatar-avatarfallback.md) |
@@ -196,11 +190,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 2 | [ToastDescription](radix-ui-react-toast-toastdescription.md), [ToastTitle](radix-ui-react-toast-toasttitle.md) |
 | 0.27 | 1 | [NavigationMenuItem](radix-ui-react-navigation-menu-navigationmenuitem.md) |
 | 0.28 | 1 | [NzSkeletonElementInput](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementinput.md) |
-| 0.28 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
 | 0.28 | 2 | [CheckboxIndicator](radix-ui-react-checkbox-checkboxindicator.md), [RadioIndicator](radix-ui-react-radio-group-radioindicator.md) |
+| 0.28 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
 | 0.28 | 1 | [PopperAnchor](radix-ui-react-popper-popperanchor.md) |
+| 0.28 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
 | 0.29 | 1 | [SelectProvider](radix-ui-react-select-selectprovider.md) |
-| 0.29 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
 | 0.29 | 1 | [ScrollAreaCorner](radix-ui-react-scroll-area-scrollareacorner.md) |
 | 0.29 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.29 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
@@ -213,7 +207,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/select/src/select.tsx`
-- Read on 2026-12-02
-- Fingerprint `6634b0b7d05f`
+- Read on 2026-12-04
+- Fingerprint `857ae5b1b712`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

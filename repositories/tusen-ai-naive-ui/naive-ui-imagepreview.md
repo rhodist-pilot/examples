@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 60.45
+score: 62.92
 dimensions:
   accessibility: null
   api-design: 0.7813
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 14
+  versioning: 1
+findings: 13
 failing:
   - changelog
   - component-description
@@ -29,7 +29,6 @@ failing:
   - edge-case-coverage
   - few-runtime-dependencies
   - input-documentation
-  - semver-compliance
   - simple-functions
   - small-files
   - ssr-compatibility
@@ -44,14 +43,14 @@ similar:
   - tusen-ai/naive-ui#src/equation/src/Equation.tsx:Equation
   - tusen-ai/naive-ui#src/collapse/src/CollapseItemContent.tsx:CollapseItemContent
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 317cd150194d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: abd28eb7aba9
 ---
 
 # ImagePreview
 
-[← all components](../../README.md) · 60.5 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 62.9 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -61,7 +60,7 @@ fingerprint: 317cd150194d
 radar-beta
   title ImagePreview
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["ImagePreview"]{1.000, 0.781, 0.143, 0.000, 0.500, 0.637, 1.000, 1.000, 0.625, 0.333, 1.000}
+  curve c["ImagePreview"]{1.000, 0.781, 0.143, 0.000, 0.500, 0.637, 1.000, 1.000, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -76,11 +75,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 64%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -96,7 +95,6 @@ radar-beta
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: src, show, defaultShow, onUpdate:show, onUpdateShow, onNext, onPrev, onClose. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: slot 'default' was added shipped as a patch bump; ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 49 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -129,9 +127,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -157,13 +153,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ImagePreview: [0.93, 0.50] radius: 8, color: #1a7f37
-    ImageGroup: [0.82, 0.58]
+    ImageGroup: [0.82, 0.60]
     NzSubmenuInlineChild: [0.50, 0.90]
     ColorInputUnit: [0.31, 0.52]
-    Equation: [0.30, 0.49]
-    CollapseItemContent: [0.21, 0.70]
-    LoadingBarProvider: [0.18, 0.55]
-    NotificationProvider: [0.13, 0.68]
+    Equation: [0.30, 0.48]
+    CollapseItemContent: [0.21, 0.74]
+    LoadingBarProvider: [0.19, 0.56]
+    NotificationProvider: [0.13, 0.73]
     DropdownOption: [0.08, 0.48]
 ```
 
@@ -192,14 +188,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [FilterButton](naive-ui-filterbutton.md) |
 | 0.37 | 1 | [SelectionMenu](naive-ui-selectionmenu.md) |
 | 0.37 | 11 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md), [NzContent](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcontent.md), [NzFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfooter.md), [NzFormSplit](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformsplit.md) and 5 more |
-| 0.37 | 1 | [Suffix](naive-ui-suffix.md) |
 | 0.37 | 1 | [NzFormItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitem.md) |
+| 0.37 | 1 | [Suffix](naive-ui-suffix.md) |
 | 0.37 | 1 | [SelectItem](../mui-base-ui/base-ui-react-selectitem.md) |
 | 0.37 | 1 | [TsConfigProvider](naive-ui-tusimple-theme-tsconfigprovider.md) |
 | 0.37 | 2 | [BodyCheckbox](naive-ui-bodycheckbox.md), [BodyRadio](naive-ui-bodyradio.md) |
 | 0.37 | 1 | [NzTabBody](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabbody.md) |
 | 0.37 | 1 | [RadioGroupOption](../tailwindlabs-headlessui/headlessui-react-radiogroupoption.md) |
-| 0.37 | 5 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md) |
+| 0.37 | 1 | [UploadProgress](naive-ui-uploadprogress.md) |
+| 0.37 | 4 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md) |
 
 > [!NOTE]
 >
@@ -208,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/image/src/ImagePreview.tsx`
-- Read on 2026-12-02
-- Fingerprint `317cd150194d`
+- Read on 2026-12-04
+- Fingerprint `abd28eb7aba9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

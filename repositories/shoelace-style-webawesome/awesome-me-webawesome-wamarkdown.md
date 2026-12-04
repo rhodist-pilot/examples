@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/dropdown/dropdown-menu.component.ts:NzDropdownMenu
   - tusen-ai/naive-ui#src/typography/src/a.tsx:A
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 85cdd03a1ee2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3fefc0e61358
 ---
 
 # WaMarkdown
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -120,12 +120,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | :--- | :--- |
 | `packages/webawesome/src/components/markdown/markdown.ts:93` | `unicorn/no-useless-spread` | error | Using a spread operator here creates a new array unnecessarily. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -146,12 +140,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     WaMarkdown: [0.93, 0.50] radius: 8, color: #1a7f37
-    UploadTrigger: [0.82, 0.39]
+    UploadTrigger: [0.82, 0.46]
     NzListItemMetaDescription: [0.68, 0.63]
-    Timeline: [0.61, 0.42]
+    Timeline: [0.59, 0.48]
     NzDropdownMenu: [0.53, 0.63]
-    A +3 tied: [0.48, 0.45]
-    InputGroupLabel: [0.35, 0.24]
+    A +3 tied: [0.48, 0.52]
+    InputGroupLabel: [0.35, 0.31]
     WaResizeObserver: [0.24, 0.50]
     Steps: [0.08, 0.10]
 ```
@@ -185,8 +179,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [NIconWrapper](../tusen-ai-naive-ui/naive-ui-niconwrapper.md) |
 | 0.19 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.19 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
-| 0.19 | 1 | [CascaderOption](../tusen-ai-naive-ui/naive-ui-cascaderoption.md) |
 | 0.19 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
+| 0.19 | 1 | [CascaderOption](../tusen-ai-naive-ui/naive-ui-cascaderoption.md) |
 | 0.20 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
 | 0.20 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
 | 0.20 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
@@ -194,11 +188,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.20 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
 | 0.20 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
-| 0.21 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
+| 0.20 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
 | 0.21 | 1 | [NzImageGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimagegroup.md) |
 | 0.21 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
 | 0.21 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
-| 0.21 | 1 | [FooterCol](../ng-zorro-ng-zorro-antd/ng-zorro-antd-footercol.md) |
+| 0.21 | 1 | [Indicator](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md) |
 
 > [!NOTE]
 >
@@ -207,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/markdown/markdown.ts`
-- Read on 2026-12-02
-- Fingerprint `85cdd03a1ee2`
+- Read on 2026-12-04
+- Fingerprint `3fefc0e61358`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

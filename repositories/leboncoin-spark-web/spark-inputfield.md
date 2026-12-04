@@ -46,9 +46,9 @@ similar:
   - mui/base-ui#checkbox-group/CheckboxGroup.mjs:CheckboxGroup
   - mui/base-ui#toggle-group/ToggleGroup.mjs:ToggleGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 71029283931c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 089d6821ab25
 ---
 
 # InputField
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -108,12 +108,6 @@ radar-beta
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 4 elements, nested 2 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -136,8 +130,8 @@ FormField
 | Component | From | Score |
 | :--- | :--- | ---: |
 | FormField | `@spark-ui/components/form-field` | _not audited_ |
-| [FormField.ErrorMessage](spark-ui-components-formfield-errormessage.md) | `@spark-ui/components/form-field` | 74.7 |
-| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.1 |
+| [FormField.ErrorMessage](spark-ui-components-formfield-errormessage.md) | `@spark-ui/components/form-field` | 75.4 |
+| [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components/form-field` | 80.8 |
 | Input | `@spark-ui/components/input` | _not audited_ |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
@@ -152,11 +146,11 @@ quadrantChart
     InputField: [0.93, 0.50] radius: 8, color: #1a7f37
     DropdownField: [0.82, 0.50]
     TabsRoot: [0.35, 0.84]
-    MenuRadioGroupPlain: [0.25, 0.90]
-    CheckboxGroup: [0.14, 0.90]
-    ToggleGroup: [0.13, 0.78]
-    Equation: [0.10, 0.73]
-    MenuCheckboxItem: [0.09, 0.84]
+    MenuRadioGroupPlain: [0.26, 0.90]
+    CheckboxGroup: [0.15, 0.90]
+    ToggleGroup: [0.14, 0.78]
+    MenuCheckboxItem: [0.10, 0.84]
+    Equation: [0.10, 0.79]
     ColorAlphaInput +1 tied: [0.08, 0.76]
 ```
 
@@ -173,8 +167,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) |
 | 0.28 | 1 | [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) |
 | 0.28 | 1 | [ToggleGroup](../mui-base-ui/base-ui-react-togglegroup.md) |
-| 0.29 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 | 0.29 | 1 | [MenuCheckboxItem](../mui-base-ui/base-ui-react-menucheckboxitem.md) |
+| 0.29 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 | 0.29 | 2 | [ColorAlphaInput](../ant-design-ant-design/antd-coloralphainput.md), [ColorHexInput](../ant-design-ant-design/antd-colorhexinput.md) |
 | 0.30 | 1 | [DropdownMultipleField](spark-dropdownmultiplefield.md) |
 | 0.31 | 1 | [CollapsibleRoot](../mui-base-ui/base-ui-react-collapsibleroot.md) |
@@ -182,24 +176,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) |
 | 0.31 | 1 | [ButtonGroup](../rhodist-pilot-primitives/repo-ssr-testing-buttongroup.md) |
 | 0.31 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
-| 0.31 | 1 | [NzCountdown](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcountdown.md) |
 | 0.31 | 1 | [NzColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcolorblock.md) |
+| 0.31 | 1 | [NzCountdown](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcountdown.md) |
 | 0.31 | 1 | [ColorInputUnit](../tusen-ai-naive-ui/naive-ui-colorinputunit.md) |
-| 0.32 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
+| 0.31 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
 | 0.32 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
 | 0.32 | 1 | [Menu.Separator](spark-ui-components-menu-separator.md) |
 | 0.32 | 2 | [Carousel.NextButton](spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](spark-ui-components-carousel-prevbutton.md) |
-| 0.32 | 1 | [Table.Cell](spark-ui-components-table-cell.md) |
 | 0.32 | 1 | [CheckboxLabel](spark-ui-components-checkboxlabel.md) |
-| 0.32 | 1 | [NgAntdColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-ngantdcolorblock.md) |
+| 0.32 | 1 | [Table.Cell](spark-ui-components-table-cell.md) |
 | 0.32 | 1 | [NavigationMenuRoot](../mui-base-ui/base-ui-react-navigationmenuroot.md) |
+| 0.32 | 1 | [NgAntdColorBlock](../ng-zorro-ng-zorro-antd/ng-zorro-antd-ngantdcolorblock.md) |
 | 0.32 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
 | 0.32 | 1 | [Progress.Track](spark-ui-components-progress-track.md) |
 | 0.32 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
+| 0.32 | 1 | [SelectProvider](spark-ui-components-selectprovider.md) |
+| 0.32 | 1 | [AccordionItem](../mui-base-ui/base-ui-react-accordionitem.md) |
 | 0.32 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
 | 0.32 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.32 | 1 | [AccordionItem](../mui-base-ui/base-ui-react-accordionitem.md) |
-| 0.32 | 1 | [SelectProvider](spark-ui-components-selectprovider.md) |
 | 0.32 | 5 | [AlertDialog.Portal](spark-ui-components-alertdialog-portal.md), [Dialog.Portal](spark-ui-components-dialog-portal.md), [Drawer.Portal](spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](spark-ui-components-inputgroup-trailingicon.md) |
 | 0.32 | 1 | [SelectHiddenInput](../huntabyte-bits-ui/bits-ui-selecthiddeninput.md) |
 
@@ -210,7 +204,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/components/form/fields/InputField.tsx`
-- Read on 2026-12-02
-- Fingerprint `71029283931c`
+- Read on 2026-12-04
+- Fingerprint `089d6821ab25`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

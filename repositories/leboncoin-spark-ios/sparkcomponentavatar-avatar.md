@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 76.5
+score: 75.74
 dimensions:
   accessibility: 0.6923
   api-design: 0.7
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.4462
   token-compliance: 1
-  versioning: 1
+  versioning: null
 findings: 9
 failing:
   - accessibility-tests
@@ -39,14 +39,14 @@ similar:
   - react-component/tabs#es/TabNavList/AddButton.js:AddButton
   - tailwindlabs/headlessui#playgrounds/react/components/button.tsx:Button
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: db4824994a4e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4eeb2b6e1f0f
 ---
 
 # Avatar
 
-[← all components](../../README.md) · 76.5 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 75.7 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -55,8 +55,8 @@ fingerprint: db4824994a4e
 ```mermaid
 radar-beta
   title Avatar
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Avatar"]{0.692, 1.000, 0.700, 0.571, 0.446, 1.000, 0.967, 1.000, 0.500, 0.750, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["Avatar"]{0.692, 1.000, 0.700, 0.571, 0.446, 1.000, 0.967, 1.000, 0.500, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -64,21 +64,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 3 of 4 · 1 could not be checked | 69%, below threshold |
+| Accessibility | 0.15 | 80% | 3 of 4 | 69%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 2 of 4 | 70% |
 | Documentation | 0.10 | 70% | 4 of 6 | 57%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 45%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 97% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -93,13 +93,6 @@ radar-beta
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Input defaults | API Design | 50% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,13 +121,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Avatar: [0.93, 0.50] radius: 8, color: #1a7f37
     CopyCodeButton: [0.82, 0.26]
-    DialogClose +1 tied: [0.72, 0.41]
-    AddButton: [0.61, 0.25]
+    DialogClose +1 tied: [0.74, 0.42]
+    AddButton: [0.62, 0.25]
     Button · playground-react: [0.42, 0.10]
-    ConfigurationItemView +1 tied: [0.16, 0.68]
-    ButtonView: [0.14, 0.33]
-    RegistrationLifecycleTest: [0.13, 0.47]
-    ProgressTrackerAccessibilityUIControl: [0.08, 0.48]
+    ConfigurationItemView +1 tied: [0.16, 0.69]
+    ButtonView: [0.15, 0.33]
+    RegistrationLifecycleTest: [0.14, 0.49]
+    ProgressTrackerAccessibilityUIControl: [0.08, 0.49]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -190,7 +183,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Avatar/Sources/Core/View/Internal/Avatar.swift`
-- Read on 2026-12-02
-- Fingerprint `db4824994a4e`
+- Read on 2026-12-04
+- Fingerprint `4eeb2b6e1f0f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -39,11 +39,11 @@ similar:
   - mui/base-ui#avatar/image/AvatarImage.mjs:AvatarImage
   - storybookjs/storybook#dist/components/index.js:Link2
   - react-component/tooltip#es/Tooltip.js:Tooltip
-  - mui/base-ui#toast/description/ToastDescription.mjs:ToastDescription
+  - mui/base-ui#form/Form.mjs:Form
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 259daf334fb6
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 73fbeddcb75d
 ---
 
 # SliderThumb
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 65%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -124,9 +124,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Keyboard operability (Accessibility), Focus management (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,10 +147,10 @@ quadrantChart
     BaseInput: [0.82, 0.32]
     AvatarImage: [0.69, 0.61]
     Link2: [0.38, 0.19]
-    Tooltip: [0.29, 0.90]
-    ToastDescription +1 tied: [0.17, 0.65]
+    Tooltip: [0.28, 0.90]
     Form: [0.17, 0.77]
-    SliderValue: [0.13, 0.80]
+    ToastDescription +1 tied: [0.17, 0.65]
+    SliderValue: [0.12, 0.80]
     FilterDropdownInput: [0.08, 0.39]
 ```
 
@@ -168,8 +166,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [AvatarImage](base-ui-react-avatarimage.md) |
 | 0.35 | 1 | [Link2](../storybookjs-storybook/storybook-link2.md) |
 | 0.35 | 1 | [Tooltip](../react-component-tooltip/rc-component-tooltip-tooltip.md) |
-| 0.36 | 2 | [ToastDescription](base-ui-react-toastdescription.md), [ToastTitle](base-ui-react-toasttitle.md) |
 | 0.36 | 1 | [Form](base-ui-react-form.md) |
+| 0.36 | 2 | [ToastDescription](base-ui-react-toastdescription.md), [ToastTitle](base-ui-react-toasttitle.md) |
 | 0.36 | 1 | [SliderValue](base-ui-react-slidervalue.md) |
 | 0.36 | 1 | [FilterDropdownInput](base-ui-react-filterdropdowninput.md) |
 | 0.36 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
@@ -183,8 +181,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 1 | [Content](../react-component-dialog/rc-component-dialog-content.md) |
 | 0.37 | 4 | [FieldError](base-ui-react-fielderror.md), [ItemIndicator](base-ui-react-itemindicator.md), [OTPFieldInput](base-ui-react-otpfieldinput.md), [SelectScrollArrow](base-ui-react-selectscrollarrow.md) |
 | 0.37 | 2 | [Button](base-ui-react-button.md), [ComboboxClear](base-ui-react-comboboxclear.md) |
-| 0.38 | 2 | [Stepper.DecrementButton](../leboncoin-spark-web/spark-ui-components-stepper-decrementbutton.md), [Stepper.IncrementButton](../leboncoin-spark-web/spark-ui-components-stepper-incrementbutton.md) |
 | 0.38 | 1 | [SelectValue](base-ui-react-selectvalue.md) |
+| 0.38 | 2 | [Stepper.DecrementButton](../leboncoin-spark-web/spark-ui-components-stepper-decrementbutton.md), [Stepper.IncrementButton](../leboncoin-spark-web/spark-ui-components-stepper-incrementbutton.md) |
 | 0.38 | 3 | [DrawerSwipeArea](base-ui-react-drawerswipearea.md), [FieldLabel](base-ui-react-fieldlabel.md), [ToastAction](base-ui-react-toastaction.md) |
 
 > [!NOTE]
@@ -194,7 +192,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `slider/thumb/SliderThumb.mjs`
-- Read on 2026-12-02
-- Fingerprint `259daf334fb6`
+- Read on 2026-12-04
+- Fingerprint `73fbeddcb75d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

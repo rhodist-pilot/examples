@@ -45,9 +45,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-delay-duration.svelte:TooltipDemoDelayDuration
   - huntabyte/bits-ui#docs/src/lib/components/demos/context-menu-demo-nested.svelte:ContextMenuDemoNested
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2d2d2bed6654
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 20e655c7e437
 ---
 
 # TooltipDemoSkipDelay
@@ -209,7 +209,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/tooltip-demo-skip-delay.svelte`
-- Read on 2026-12-02
-- Fingerprint `2d2d2bed6654`
+- Read on 2026-12-04
+- Fingerprint `20e655c7e437`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

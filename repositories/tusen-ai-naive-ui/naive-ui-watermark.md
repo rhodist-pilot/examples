@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 63.72
+score: 66.13
 dimensions:
   accessibility: null
   api-design: 0.8086
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 12
+  versioning: 1
+findings: 11
 failing:
   - changelog
   - component-description
@@ -29,7 +29,6 @@ failing:
   - few-inputs
   - few-runtime-dependencies
   - input-documentation
-  - semver-compliance
   - simple-functions
   - ssr-compatibility
   - test-existence
@@ -42,14 +41,14 @@ similar:
   - tusen-ai/naive-ui#src/affix/src/Affix.tsx:Affix
   - tusen-ai/naive-ui#src/steps/src/Step.tsx:Step
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8374e1e3cb57
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e03e71d5d286
 ---
 
 # Watermark
 
-[← all components](../../README.md) · 63.7 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 66.1 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -59,7 +58,7 @@ fingerprint: 8374e1e3cb57
 radar-beta
   title Watermark
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Watermark"]{1.000, 0.809, 0.143, 0.000, 0.500, 0.750, 1.000, 1.000, 0.625, 0.333, 1.000}
+  curve c["Watermark"]{1.000, 0.809, 0.143, 0.000, 0.500, 0.750, 1.000, 1.000, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,11 +73,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -95,7 +94,6 @@ radar-beta
 | Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 27 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: debug, cross, fullscreen, width, height, zIndex, xGap, yGap, yOffset, xOffset, rotate, textAlign, image, imageOpacity, imageHeight, imageWidth, content, selectable, fontSize, fontFamily, fontStyle, fontVariant, fontWeight, fontColor, fontStretch, lineHeight, globalRotate. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: slot 'default' was added shipped as a patch bump; ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 32 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -108,9 +106,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,13 +128,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Watermark: [0.93, 0.50] radius: 8, color: #1a7f37
-    MessageProvider: [0.82, 0.59]
-    Spin: [0.69, 0.57]
-    Badge: [0.28, 0.54]
-    Affix: [0.26, 0.45]
-    Step: [0.25, 0.59]
-    NIconWrapper: [0.23, 0.72]
-    GridItem: [0.12, 0.61]
+    MessageProvider: [0.82, 0.62]
+    Spin: [0.69, 0.58]
+    Badge: [0.28, 0.56]
+    Affix: [0.26, 0.44]
+    Step: [0.25, 0.62]
+    NIconWrapper: [0.23, 0.78]
+    GridItem: [0.12, 0.64]
     NzSliderTrack: [0.08, 0.90]
 ```
 
@@ -154,7 +150,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [Spin](naive-ui-spin.md) |
 | 0.19 | 1 | [Badge](naive-ui-badge.md) |
 | 0.19 | 1 | [Affix](naive-ui-affix.md) |
-| 0.19 | 1 | [Step](naive-ui-step.md) |
+| 0.20 | 1 | [Step](naive-ui-step.md) |
 | 0.20 | 1 | [NIconWrapper](naive-ui-niconwrapper.md) |
 | 0.21 | 1 | [GridItem](naive-ui-griditem.md) |
 | 0.22 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
@@ -168,20 +164,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [NotificationProvider](naive-ui-notificationprovider.md) |
 | 0.25 | 1 | [Code](naive-ui-code.md) |
 | 0.25 | 1 | [SparkAdaptiveUIStackView](../leboncoin-spark-ios/spark-sparkadaptiveuistackview.md) |
-| 0.25 | 1 | [Empty](naive-ui-src-empty-src-empty-empty.md) |
-| 0.26 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
+| 0.25 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
+| 0.26 | 1 | [Empty](naive-ui-src-empty-src-empty-empty.md) |
 | 0.26 | 1 | [QrCode](naive-ui-qrcode.md) |
 | 0.26 | 1 | [DropdownMenu](naive-ui-dropdownmenu.md) |
 | 0.27 | 1 | [Grid](naive-ui-grid.md) |
-| 0.27 | 1 | [PanelHeader](naive-ui-panelheader.md) |
 | 0.27 | 1 | [Carousel](../ant-design-ant-design/antd-carousel.md) |
+| 0.27 | 1 | [PanelHeader](naive-ui-panelheader.md) |
 | 0.28 | 1 | [Time](naive-ui-time.md) |
 | 0.28 | 1 | [Carousel.Slide](../leboncoin-spark-web/spark-ui-components-carousel-slide.md) |
 | 0.28 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
 | 0.28 | 1 | [Col](naive-ui-col.md) |
 | 0.28 | 1 | [Highlight](naive-ui-highlight.md) |
-| 0.29 | 1 | [Result](naive-ui-result.md) |
 | 0.29 | 1 | [NzImageView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimageview.md) |
+| 0.29 | 1 | [Result](naive-ui-result.md) |
 | 0.29 | 1 | [Space.Addon](../ant-design-ant-design/antd-space-addon.md) |
 | 0.29 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
 | 0.29 | 1 | [Steps](naive-ui-steps.md) |
@@ -194,7 +190,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/watermark/src/Watermark.tsx`
-- Read on 2026-12-02
-- Fingerprint `8374e1e3cb57`
+- Read on 2026-12-04
+- Fingerprint `e03e71d5d286`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

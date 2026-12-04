@@ -46,9 +46,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/button/button.ts:WaButton
   - shoelace-style/webawesome#packages/webawesome/src/components/carousel/carousel.ts:WaCarousel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8d36449a25ea
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 243d5c2e18e6
 ---
 
 # WaZoomableFrame
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 54%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -122,12 +122,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `packages/webawesome/src/components/zoomable-frame/zoomable-frame.ts:249` | `typescript/no-this-alias` | error | Unexpected aliasing of 'this' to local variable. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -207,20 +201,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.49 | 1 | [WaBreadcrumbItem](awesome-me-webawesome-wabreadcrumbitem.md) |
 | 0.49 | 1 | [Watermark](../tusen-ai-naive-ui/naive-ui-watermark.md) |
 | 0.49 | 1 | [NavigationMenuTrigger](../huntabyte-bits-ui/bits-ui-navigationmenutrigger.md) |
-| 0.49 | 1 | [UploadFile](../tusen-ai-naive-ui/naive-ui-uploadfile.md) |
+| 0.49 | 2 | [Button · @fixture/calibration-lit](../acme-design-system/fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](../acme-design-system/fixture-calibration-webcomponents-button.md) |
 | 0.49 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
+| 0.49 | 1 | [CalendarFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-calendarfooter.md) |
+| 0.49 | 1 | [UploadFile](../tusen-ai-naive-ui/naive-ui-uploadfile.md) |
 | 0.50 | 1 | [WaToastItem](awesome-me-webawesome-watoastitem.md) |
 | 0.50 | 1 | [WaMutationObserver](awesome-me-webawesome-wamutationobserver.md) |
-| 0.50 | 1 | [CalendarFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-calendarfooter.md) |
 | 0.50 | 1 | [Spin](../tusen-ai-naive-ui/naive-ui-spin.md) |
 | 0.50 | 1 | [WaQrCode](awesome-me-webawesome-waqrcode.md) |
-| 0.50 | 2 | [Button · @fixture/calibration-lit](../acme-design-system/fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](../acme-design-system/fixture-calibration-webcomponents-button.md) |
 | 0.50 | 1 | [QrCode](../tusen-ai-naive-ui/naive-ui-qrcode.md) |
+| 0.50 | 1 | [FormFieldUIView](../leboncoin-spark-ios/spark-formfielduiview.md) |
 | 0.50 | 1 | [WaComparison](awesome-me-webawesome-wacomparison.md) |
 | 0.50 | 1 | [Link](../tusen-ai-naive-ui/naive-ui-link.md) |
 | 0.50 | 1 | [Home](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.50 | 1 | [FocusTrap](../tailwindlabs-headlessui/playground-vue-focustrap.md) |
-| 0.50 | 1 | [NzTdAddOn](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztdaddon.md) |
 
 > [!NOTE]
 >
@@ -229,7 +223,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/zoomable-frame/zoomable-frame.ts`
-- Read on 2026-12-02
-- Fingerprint `8d36449a25ea`
+- Read on 2026-12-04
+- Fingerprint `243d5c2e18e6`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

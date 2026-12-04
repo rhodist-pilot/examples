@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-custom.svelte:TooltipDemoCustom
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/navigation-menu/components/navigation-menu-viewport.svelte:NavigationMenuViewport
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3bc7276ad998
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 67bc58b933d7
 ---
 
 # SwitchDemoCustom
@@ -191,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/switch-demo-custom.svelte`
-- Read on 2026-12-02
-- Fingerprint `3bc7276ad998`
+- Read on 2026-12-04
+- Fingerprint `67bc58b933d7`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

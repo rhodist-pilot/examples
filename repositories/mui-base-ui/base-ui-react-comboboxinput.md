@@ -41,9 +41,9 @@ similar:
   - react-component/listy#es/GroupHeader.js:GroupHeaderWithRef
   - react-component/progress#es/Circle/PtgCircle.js:PtgCircle
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5fe9efdef3e2
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 3f9789169922
 ---
 
 # ComboboxInput
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 66%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -125,9 +125,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -154,11 +152,11 @@ quadrantChart
     ComboboxInput: [0.93, 0.50] radius: 8, color: #1a7f37
     Content: [0.82, 0.66]
     SelectPopup: [0.55, 0.24]
-    NotificationContainer: [0.31, 0.27]
+    NotificationContainer: [0.32, 0.45]
     GroupHeaderWithRef: [0.20, 0.31]
-    PtgCircle: [0.12, 0.42]
+    PtgCircle: [0.11, 0.42]
     ComboboxPopup: [0.11, 0.23]
-    CascaderSubmenu: [0.09, 0.27]
+    CascaderSubmenu: [0.10, 0.45]
     TabsIndicator: [0.08, 0.90]
 ```
 
@@ -184,17 +182,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
 | 0.18 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
 | 0.18 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
-| 0.18 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 | 0.18 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
+| 0.18 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
 | 0.18 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
 | 0.18 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
 | 0.18 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
 | 0.19 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
 | 0.19 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
 | 0.19 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
+| 0.19 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.19 | 1 | [TabsList](base-ui-react-tabslist.md) |
 | 0.19 | 1 | [ToolbarRoot](base-ui-react-toolbarroot.md) |
-| 0.19 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
 | 0.19 | 1 | [DatePicker](../tusen-ai-naive-ui/naive-ui-datepicker.md) |
 | 0.19 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
 | 0.19 | 1 | [Stepper.Input](../leboncoin-spark-web/spark-ui-components-stepper-input.md) |
@@ -206,8 +204,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [ScrollAreaScrollbar](base-ui-react-scrollareascrollbar.md) |
 | 0.19 | 2 | [FieldsetRoot](base-ui-react-fieldsetroot.md), [ToolbarGroup](base-ui-react-toolbargroup.md) |
 | 0.19 | 1 | [ComboboxGroup](base-ui-react-comboboxgroup.md) |
+| 0.19 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
 | 0.20 | 1 | [ToolbarLink](base-ui-react-toolbarlink.md) |
-| 0.20 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
 
 > [!NOTE]
 >
@@ -216,7 +214,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `combobox/input/ComboboxInput.mjs`
-- Read on 2026-12-02
-- Fingerprint `5fe9efdef3e2`
+- Read on 2026-12-04
+- Fingerprint `3f9789169922`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

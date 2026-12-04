@@ -41,9 +41,9 @@ similar:
   - ant-design/ant-design#components/result/noFound.tsx:NoFound
   - ant-design/ant-design#components/result/serverError.tsx:ServerError
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 6eb6d16b3d59
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9d376430547e
 ---
 
 # SvgConsistent
@@ -498,7 +498,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/homepage/svg-consistent.svelte`
-- Read on 2026-12-02
-- Fingerprint `6eb6d16b3d59`
+- Read on 2026-12-04
+- Fingerprint `9d376430547e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,11 +44,11 @@ similar:
   - radix-ui/primitives#packages/react/context-menu/src/context-menu.tsx:ContextMenu
   - radix-ui/primitives#packages/react/dropdown-menu/src/dropdown-menu.tsx:DropdownMenu
   - radix-ui/primitives#packages/react/hover-card/src/hover-card.tsx:HoverCard
-  - radix-ui/primitives#packages/react/context-menu/src/context-menu.tsx:ContextMenuSub
+  - NG-ZORRO/ng-zorro-antd#components/tree-view/tree-view.ts:NzTreeView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 231f448dce4d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e97c8d760111
 ---
 
 # PasswordToggleField
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 57%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -133,7 +133,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -158,8 +157,8 @@ quadrantChart
     PasswordToggleField: [0.93, 0.50] radius: 8, color: #1a7f37
     Collapsible: [0.82, 0.61]
     ContextMenu +2 tied: [0.65, 0.47]
+    NzTreeView: [0.64, 0.70]
     ContextMenuSub +2 tied: [0.64, 0.51]
-    NzTreeView: [0.63, 0.70]
     Menu · radix-ui/react-menu: [0.23, 0.10]
     AlertDialog: [0.20, 0.58]
     MenuSub: [0.09, 0.10]
@@ -176,8 +175,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.17 | 1 | [Collapsible](radix-ui-react-collapsible-collapsible.md) |
 | 0.17 | 3 | [ContextMenu](radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](radix-ui-react-hover-card-hovercard.md) |
-| 0.17 | 3 | [ContextMenuSub](radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](radix-ui-react-menubar-menubarsub.md) |
 | 0.17 | 1 | [NzTreeView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
+| 0.17 | 3 | [ContextMenuSub](radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](radix-ui-react-menubar-menubarsub.md) |
 | 0.18 | 1 | [Menu · @radix-ui/react-menu](radix-ui-react-menu-menu.md) |
 | 0.18 | 1 | [AlertDialog](radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.18 | 1 | [MenuSub](radix-ui-react-menu-menusub.md) |
@@ -186,8 +185,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [RadioGroupItem](radix-ui-react-radio-group-radiogroupitem.md) |
 | 0.20 | 1 | [Menu · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-menu.md) |
 | 0.20 | 1 | [FormField](radix-ui-react-form-formfield.md) |
-| 0.20 | 1 | [Tabs](radix-ui-react-tabs-tabs.md) |
 | 0.20 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
+| 0.20 | 1 | [Tabs](radix-ui-react-tabs-tabs.md) |
 | 0.20 | 1 | [Dialog · @radix-ui/react-dialog](radix-ui-react-dialog-dialog.md) |
 | 0.21 | 1 | [Transition](../tailwindlabs-headlessui/headlessui-react-transition.md) |
 | 0.21 | 1 | [Popover · @spark-ui/components](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
@@ -199,14 +198,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [Popper](radix-ui-react-popper-popper.md) |
 | 0.23 | 1 | [Table](../ant-design-ant-design/antd-table.md) |
 | 0.23 | 1 | [Typography](../ant-design-ant-design/antd-typography.md) |
-| 0.24 | 1 | [TableRootWrapper](../leboncoin-spark-web/spark-ui-components-tablerootwrapper.md) |
+| 0.23 | 1 | [TableRootWrapper](../leboncoin-spark-web/spark-ui-components-tablerootwrapper.md) |
 | 0.24 | 1 | [SliderThumb](radix-ui-react-slider-sliderthumb.md) |
 | 0.24 | 1 | [Toolbar](radix-ui-react-toolbar-toolbar.md) |
 | 0.24 | 1 | [Avatar](radix-ui-react-avatar-avatar.md) |
 | 0.24 | 1 | [Upload.Dragger](../ant-design-ant-design/antd-upload-dragger.md) |
 | 0.24 | 1 | [NzGraphNode](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphnode.md) |
-| 0.24 | 1 | [Menubar](radix-ui-react-menubar-menubar.md) |
 | 0.24 | 1 | [Card](../leboncoin-spark-web/spark-ui-components-card.md) |
+| 0.24 | 1 | [Menubar](radix-ui-react-menubar-menubar.md) |
 | 0.24 | 1 | [Dialog · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-dialog.md) |
 | 0.24 | 1 | [NzTreeVirtualScrollView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreevirtualscrollview.md) |
 | 0.25 | 1 | [ScrollArea](radix-ui-react-scroll-area-scrollarea.md) |
@@ -218,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/password-toggle-field/src/password-toggle-field.tsx`
-- Read on 2026-12-02
-- Fingerprint `231f448dce4d`
+- Read on 2026-12-04
+- Fingerprint `e97c8d760111`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -39,9 +39,9 @@ similar:
   - react-component/upload#es/AjaxUploader.js:AjaxUploader
   - radix-ui/primitives#packages/react/menu/src/menu.tsx:MenuSub
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 451f0000a005
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1897dfeb76da
 ---
 
 # Radio
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 91% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -99,7 +99,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -123,7 +122,7 @@ Wave
 | Component | From | Score |
 | :--- | :--- | ---: |
 | RcCheckbox | `@rc-component/checkbox` | _not audited_ |
-| [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) | `../_util/wave` | 67.8 |
+| [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) | `../_util/wave` | 70.0 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -145,12 +144,12 @@ quadrantChart
     Radio: [0.93, 0.50] radius: 8, color: #1a7f37
     Checkbox: [0.82, 0.40]
     ThemeEditor: [0.61, 0.24]
-    Toast: [0.25, 0.24]
+    Toast: [0.25, 0.25]
     AjaxUploader: [0.17, 0.23]
     MenuSub: [0.10, 0.10]
     Group: [0.09, 0.35]
-    DocsPager: [0.08, 0.24]
     Menu: [0.08, 0.10]
+    DocsPager: [0.08, 0.24]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,8 +166,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [AjaxUploader](../react-component-upload/rc-component-upload-ajaxuploader.md) |
 | 0.30 | 1 | [MenuSub](../radix-ui-primitives/radix-ui-react-menu-menusub.md) |
 | 0.30 | 1 | [Group](../framer-motion/framer-motion-group.md) |
-| 0.30 | 1 | [DocsPager](../huntabyte-bits-ui/docs-docspager.md) |
 | 0.30 | 1 | [Menu](../radix-ui-primitives/radix-ui-react-menu-menu.md) |
+| 0.30 | 1 | [DocsPager](../huntabyte-bits-ui/docs-docspager.md) |
 | 0.31 | 3 | [ContextMenu](../radix-ui-primitives/radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](../radix-ui-primitives/radix-ui-react-dropdown-menu-dropdownmenu.md), [HoverCard](../radix-ui-primitives/radix-ui-react-hover-card-hovercard.md) |
 | 0.31 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
 | 0.31 | 1 | [Item](../framer-motion/framer-motion-item.md) |
@@ -176,16 +175,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 3 | [ContextMenuSub](../radix-ui-primitives/radix-ui-react-context-menu-contextmenusub.md), [DropdownMenuSub](../radix-ui-primitives/radix-ui-react-dropdown-menu-dropdownmenusub.md), [MenubarSub](../radix-ui-primitives/radix-ui-react-menubar-menubarsub.md) |
 | 0.31 | 1 | [PanelPicker](antd-panelpicker.md) |
 | 0.31 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-combobox-command-palette-with-groups-17ab59d5-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-command-palette-home.md) |
-| 0.31 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
 | 0.31 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
+| 0.31 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
 | 0.31 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
-| 0.31 | 2 | [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackconsole.md), [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackconsole.md) |
 | 0.31 | 1 | [Tooltip](../radix-ui-primitives/radix-ui-react-tooltip-tooltip.md) |
+| 0.31 | 2 | [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackconsole.md), [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackconsole.md) |
 | 0.31 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
-| 0.32 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-combobox-combobox-virtual-with-empty-states-460d9d65-home.md) |
 | 0.32 | 1 | [OneTimePasswordField](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfield.md) |
-| 0.32 | 1 | [A11yButton](../leboncoin-spark-web/spark-a11ybutton.md) |
+| 0.32 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-combobox-combobox-virtual-with-empty-states-460d9d65-home.md) |
 | 0.32 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
+| 0.32 | 1 | [A11yButton](../leboncoin-spark-web/spark-a11ybutton.md) |
 | 0.32 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) |
 | 0.32 | 1 | [NzPopconfirm](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzpopconfirm.md) |
 | 0.32 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accordion-page-page.md) |
@@ -202,7 +201,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/radio/radio.tsx`
-- Read on 2026-12-02
-- Fingerprint `451f0000a005`
+- Read on 2026-12-04
+- Fingerprint `1897dfeb76da`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

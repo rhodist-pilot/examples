@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/color-picker/src/ng-antd-color-block.component.ts:NgAntdColorBlock
   - ant-design/ant-design#components/steps/index.tsx:Steps
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e3ce01cf8721
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 928675d8c8bb
 ---
 
 # ColorSteppers
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 43%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -109,7 +109,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,10 +148,10 @@ quadrantChart
     y-axis Low quality --> High quality
     ColorSteppers: [0.93, 0.50] radius: 8, color: #1a7f37
     ColorAlphaInput +1 tied: [0.82, 0.52]
-    Transfer.Search: [0.57, 0.85]
+    Transfer.Search: [0.56, 0.85]
     NgAntdColorBlock: [0.16, 0.73]
     Steps: [0.15, 0.68]
-    ColorHsbInput +1 tied: [0.15, 0.52]
+    ColorHsbInput +1 tied: [0.14, 0.52]
     InputField: [0.13, 0.10]
     BackTop: [0.11, 0.56]
     FilterSearch: [0.08, 0.45]
@@ -173,12 +172,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 2 | [ColorHsbInput](antd-colorhsbinput.md), [ColorRgbInput](antd-colorrgbinput.md) |
 | 0.34 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
 | 0.34 | 1 | [BackTop](antd-components-back-top-index-backtop.md) |
-| 0.35 | 1 | [FilterSearch](antd-filtersearch.md) |
+| 0.34 | 1 | [FilterSearch](antd-filtersearch.md) |
 | 0.35 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
 | 0.36 | 1 | [PanelPresets](antd-panelpresets.md) |
 | 0.36 | 1 | [PickerButton](antd-pickerbutton.md) |
 | 0.36 | 1 | [ColorClear](antd-colorclear.md) |
-| 0.37 | 1 | [StatisticTimer](antd-statistictimer.md) |
+| 0.36 | 1 | [StatisticTimer](antd-statistictimer.md) |
 | 0.37 | 1 | [Circular](../leboncoin-spark-android/spark-circular.md) |
 | 0.37 | 1 | [Countdown](antd-countdown.md) |
 | 0.37 | 1 | [PurePanel · antd](antd-components-modal-purepanel-purepanel.md) |
@@ -191,14 +190,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
 | 0.38 | 2 | [Table.BulkBarClearButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectallbutton.md) |
 | 0.38 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
-| 0.38 | 1 | [PurePanel · antd](antd-components-popconfirm-purepanel-purepanel.md) |
 | 0.38 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
-| 0.38 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
+| 0.38 | 1 | [PurePanel · antd](antd-components-popconfirm-purepanel-purepanel.md) |
 | 0.38 | 1 | [AccordionItem](../mui-base-ui/base-ui-react-accordionitem.md) |
 | 0.38 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
+| 0.38 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
 | 0.38 | 1 | [Menu.Divider](antd-menu-divider.md) |
+| 0.38 | 2 | [NormalCancelBtn](antd-normalcancelbtn.md), [NormalOkBtn](antd-normalokbtn.md) |
 | 0.39 | 1 | [NzCountdown](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcountdown.md) |
-| 0.39 | 2 | [NormalCancelBtn](antd-normalcancelbtn.md), [NormalOkBtn](antd-normalokbtn.md) |
 | 0.39 | 1 | [CopyBtn](antd-copybtn.md) |
 | 0.39 | 1 | [Indicator](antd-indicator.md) |
 
@@ -209,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/color-picker/components/ColorSteppers.tsx`
-- Read on 2026-12-02
-- Fingerprint `e3ce01cf8721`
+- Read on 2026-12-04
+- Fingerprint `928675d8c8bb`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

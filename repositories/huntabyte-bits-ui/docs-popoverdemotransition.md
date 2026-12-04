@@ -42,9 +42,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dropdown-menu/dropdown-menu-initially-open-test.svelte:DropdownMenuInitiallyOpenTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/tooltip-demo-transition.svelte:TooltipDemoTransition
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8450a5c73576
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0b75b0b2f262
 ---
 
 # PopoverDemoTransition
@@ -119,10 +119,10 @@ Popover.Root
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 78.3 |
-| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 71.7 |
+| [Popover.Content](../leboncoin-spark-web/spark-ui-components-popover-content.md) | `bits-ui` | 79.0 |
+| [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) | `bits-ui` | 72.5 |
 | Popover.Root | `bits-ui` | _not audited_ |
-| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 75.8 |
+| [Popover.Trigger](../leboncoin-spark-web/spark-ui-components-popover-trigger.md) | `bits-ui` | 76.6 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -149,7 +149,7 @@ quadrantChart
     ContextMenuNestedTest: [0.20, 0.90]
     ButtonDemo: [0.15, 0.53]
     TooltipPopoverTest: [0.14, 0.90]
-    AccordionDemoMultiple +2 tied: [0.08, 0.84]
+    AccordionDemoMultiple +2 tied: [0.08, 0.83]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -197,7 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/popover-demo-transition.svelte`
-- Read on 2026-12-02
-- Fingerprint `8450a5c73576`
+- Read on 2026-12-04
+- Fingerprint `0b75b0b2f262`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

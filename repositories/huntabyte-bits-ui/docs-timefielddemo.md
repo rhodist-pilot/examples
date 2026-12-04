@@ -44,9 +44,9 @@ similar:
   - sveltejs/kit#tests/src/tests/slider/slider-in-accordion-test.svelte:SliderInAccordionTest
   - huntabyte/bits-ui#docs/src/lib/components/demos/date-range-field-demo.svelte:DateRangeFieldDemo
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 455ee78e1b7d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 33543a3f18f5
 ---
 
 # TimeFieldDemo
@@ -146,7 +146,7 @@ quadrantChart
     y-axis Low quality --> High quality
     TimeFieldDemo +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     DatePickerDemo: [0.82, 0.47]
-    ComboboxDemoTransition: [0.69, 0.47]
+    ComboboxDemoTransition: [0.68, 0.47]
     SliderInAccordionTest: [0.52, 0.90]
     DateRangeFieldDemo +1 tied: [0.29, 0.68]
     DateRangePickerDemo: [0.21, 0.65]
@@ -179,8 +179,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.13 | 7 | [CalendarDemo](docs-calendardemo.md), [CalendarDemoMax](docs-calendardemomax.md), [CalendarDemoSelects](docs-calendardemoselects.md), [PaginationDemo](docs-paginationdemo.md), [PinInputDemo](docs-pininputdemo.md), [RatingGroupDemo](docs-ratinggroupdemo.md) and 1 more |
 | 0.13 | 2 | [ContextMenuDemoTransition](docs-contextmenudemotransition.md), [TooltipDemo](docs-tooltipdemo.md) |
 | 0.13 | 1 | [LightSwitch](docs-lightswitch.md) |
-| 0.13 | 1 | [AccordionDemoHorizontalCards](docs-accordiondemohorizontalcards.md) |
 | 0.13 | 4 | [SliderDemoMultiple](docs-sliderdemomultiple.md), [SliderDemoThumbLabels](docs-sliderdemothumblabels.md), [SliderDemoTickLabels](docs-sliderdemoticklabels.md), [SliderDemoTicks](docs-sliderdemoticks.md) |
+| 0.13 | 1 | [AccordionDemoHorizontalCards](docs-accordiondemohorizontalcards.md) |
 | 0.14 | 4 | [SelectDemo](docs-selectdemo.md), [SelectDemoAutoScrollDelay](docs-selectdemoautoscrolldelay.md), [SelectDemoCustomValue](docs-selectdemocustomvalue.md), [SelectDemoMultiple](docs-selectdemomultiple.md) |
 | 0.14 | 1 | [LinkPreviewDemoTransition](docs-linkpreviewdemotransition.md) |
 | 0.14 | 3 | [RadioGroupDemo](docs-radiogroupdemo.md), [RadioGroupDemoDisabled](docs-radiogroupdemodisabled.md), [RadioGroupDemoReadonly](docs-radiogroupdemoreadonly.md) |
@@ -193,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/demos/time-field-demo.svelte`
-- Read on 2026-12-02
-- Fingerprint `455ee78e1b7d`
+- Read on 2026-12-04
+- Fingerprint `33543a3f18f5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

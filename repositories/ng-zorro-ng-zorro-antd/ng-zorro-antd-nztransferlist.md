@@ -49,9 +49,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/pagination/pagination-simple.component.ts:NzPaginationSimple
   - NG-ZORRO/ng-zorro-antd#components/cron-expression/cron-expression-preview.component.ts:NzCronExpressionPreview
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 54185bccac04
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 22a573700e0b
 ---
 
 # NzTransferList
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 53% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 52% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -128,12 +128,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `components/transfer/transfer-list.component.ts:258` | `no-unused-expressions` | error | Expected expression to be used |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -188,12 +182,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzTransferList: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTableFilter: [0.82, 0.31]
-    NzTransfer: [0.51, 0.78]
+    NzTransfer: [0.52, 0.78]
     NzTimePickerPanel: [0.33, 0.89]
-    NzPaginationSimple: [0.25, 0.54]
+    NzPaginationSimple: [0.26, 0.54]
     NzCronExpressionPreview: [0.16, 0.10]
     NzTableSelection: [0.12, 0.23]
-    NzCarousel: [0.08, 0.69]
+    NzCarousel: [0.09, 0.69]
     NzColorFormat: [0.08, 0.42]
 ```
 
@@ -233,14 +227,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.57 | 1 | [NzCard](ng-zorro-antd-nzcard.md) |
 | 0.57 | 1 | [NzUpload](ng-zorro-antd-nzupload.md) |
 | 0.57 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
-| 0.57 | 1 | [NzCalendarHeader](ng-zorro-antd-nzcalendarheader.md) |
 | 0.57 | 1 | [NzTreeSelect](ng-zorro-antd-nztreeselect.md) |
+| 0.57 | 1 | [NzCalendarHeader](ng-zorro-antd-nzcalendarheader.md) |
 | 0.57 | 1 | [NzTabNavOperation](ng-zorro-antd-nztabnavoperation.md) |
 | 0.58 | 1 | [NzInputNumber](ng-zorro-antd-nzinputnumber.md) |
 | 0.58 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
-| 0.58 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.58 | 1 | [NzTableInnerScroll](ng-zorro-antd-nztableinnerscroll.md) |
 | 0.58 | 1 | [NzOptionItem](ng-zorro-antd-nzoptionitem.md) |
+| 0.58 | 1 | [NzQRCode](ng-zorro-antd-nzqrcode.md) |
 | 0.58 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.58 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
 | 0.58 | 1 | [NgAntdColorPicker](ng-zorro-antd-ngantdcolorpicker.md) |
@@ -249,7 +243,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/transfer/transfer-list.component.ts`
-- Read on 2026-12-02
-- Fingerprint `54185bccac04`
+- Read on 2026-12-04
+- Fingerprint `22a573700e0b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

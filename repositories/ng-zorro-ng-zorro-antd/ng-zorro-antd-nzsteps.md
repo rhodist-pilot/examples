@@ -38,13 +38,13 @@ failing:
 similar:
   - NG-ZORRO/ng-zorro-antd#components/layout/sider.component.ts:NzSider
   - NG-ZORRO/ng-zorro-antd#components/select/option.component.ts:NzOption
-  - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handle.component.ts:NzResizeHandle
   - NG-ZORRO/ng-zorro-antd#components/space/space-compact.component.ts:NzSpaceCompact
+  - NG-ZORRO/ng-zorro-antd#components/resizable/resize-handle.component.ts:NzResizeHandle
   - NG-ZORRO/ng-zorro-antd#components/collapse/collapse.component.ts:NzCollapse
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8345225a9345
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 37a5156eace2
 ---
 
 # NzSteps
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 77% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 44%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 39% | Raw bundle is 68166 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -140,13 +134,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzSteps: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSider: [0.82, 0.10]
-    NzOption: [0.74, 0.26]
+    NzOption: [0.75, 0.26]
+    NzSpaceCompact: [0.75, 0.49]
     NzResizeHandle: [0.74, 0.30]
-    NzSpaceCompact: [0.74, 0.49]
     NzCollapse: [0.53, 0.51]
     NzDivider: [0.43, 0.30]
-    NzGraphNode: [0.40, 0.17]
-    NzGraphEdge: [0.08, 0.17]
+    NzGraphNode: [0.41, 0.17]
+    WaRelativeTime: [0.08, 0.33]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -159,31 +153,31 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.27 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.28 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
-| 0.28 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.28 | 1 | [NzSpaceCompact](ng-zorro-antd-nzspacecompact.md) |
+| 0.28 | 1 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) |
 | 0.29 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.30 | 1 | [NzDivider](ng-zorro-antd-nzdivider.md) |
 | 0.30 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
-| 0.32 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.32 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
+| 0.32 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.32 | 1 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) |
-| 0.33 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
+| 0.32 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
 | 0.33 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.33 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
 | 0.33 | 1 | [NzSpin](ng-zorro-antd-nzspin.md) |
-| 0.34 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
+| 0.33 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
 | 0.34 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
+| 0.34 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
 | 0.34 | 1 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) |
 | 0.35 | 1 | [NzPagination](ng-zorro-antd-nzpagination.md) |
-| 0.35 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
 | 0.35 | 1 | [NzAvatar](ng-zorro-antd-nzavatar.md) |
 | 0.35 | 1 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.35 | 1 | [NzSplitterPanel](ng-zorro-antd-nzsplitterpanel.md) |
+| 0.35 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
+| 0.35 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
 | 0.35 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
-| 0.36 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
-| 0.36 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
-| 0.36 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
 | 0.36 | 1 | [WaFormatDate](../shoelace-style-webawesome/awesome-me-webawesome-waformatdate.md) |
+| 0.36 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
 | 0.36 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
 | 0.36 | 1 | [NzCardMeta](ng-zorro-antd-nzcardmeta.md) |
 | 0.36 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
@@ -191,8 +185,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
 | 0.36 | 1 | [NzSubmenuNoneInlineChild](ng-zorro-antd-nzsubmenunoneinlinechild.md) |
 | 0.37 | 1 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) |
-| 0.37 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
 | 0.37 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
+| 0.37 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
 | 0.37 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
 | 0.37 | 1 | [NzDescriptionsItem](ng-zorro-antd-nzdescriptionsitem.md) |
 | 0.37 | 1 | [DialogPanel](../tailwindlabs-headlessui/headlessui-vue-dialogpanel.md) |
@@ -204,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/steps/steps.component.ts`
-- Read on 2026-12-02
-- Fingerprint `8345225a9345`
+- Read on 2026-12-04
+- Fingerprint `37a5156eace2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

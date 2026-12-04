@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListPrevButton.tsx:ScrollingList.PrevButton
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/menu/menu.ts:MenuItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 13d3813559b3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f4ba954bc381
 ---
 
 # NzAutocompleteOption
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 60% |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 30%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -106,12 +106,6 @@ radar-beta
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 1 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -138,13 +132,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzAutocompleteOption: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuItem · fixture/feature-barrel-compound: [0.82, 0.41]
-    NMenuOption: [0.46, 0.23]
-    ScrollingList.NextButton +1 tied: [0.26, 0.34]
-    MenuItem · headlessui/vue: [0.16, 0.76]
-    NgAntdColorBlock: [0.14, 0.24]
-    WaTab: [0.13, 0.62]
-    NzSelectClear: [0.12, 0.27]
+    MenuItem · fixture/feature-barrel-compound: [0.82, 0.39]
+    NMenuOption: [0.47, 0.26]
+    ScrollingList.NextButton +1 tied: [0.26, 0.33]
+    MenuItem · headlessui/vue: [0.16, 0.82]
+    WaTab: [0.13, 0.65]
+    NgAntdColorBlock: [0.13, 0.18]
+    NzSelectClear: [0.12, 0.22]
     NzUploadBtn: [0.08, 0.10]
 ```
 
@@ -160,14 +154,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [NMenuOption](../tusen-ai-naive-ui/naive-ui-nmenuoption.md) |
 | 0.42 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
 | 0.43 | 1 | [MenuItem · @headlessui/vue](../tailwindlabs-headlessui/headlessui-vue-menuitem.md) |
-| 0.43 | 1 | [NgAntdColorBlock](ng-zorro-antd-ngantdcolorblock.md) |
 | 0.43 | 1 | [WaTab](../shoelace-style-webawesome/awesome-me-webawesome-watab.md) |
+| 0.43 | 1 | [NgAntdColorBlock](ng-zorro-antd-ngantdcolorblock.md) |
 | 0.43 | 1 | [NzSelectClear](ng-zorro-antd-nzselectclear.md) |
 | 0.44 | 1 | [NzUploadBtn](ng-zorro-antd-nzuploadbtn.md) |
 | 0.44 | 1 | [NzThead](ng-zorro-antd-nzthead.md) |
 | 0.44 | 1 | [ActionButton · @ant-design/x](../ant-design-x/ant-design-x-actionbutton.md) |
 | 0.44 | 1 | [NzFilterTrigger](ng-zorro-antd-nzfiltertrigger.md) |
-| 0.45 | 1 | [NzTextCopy](ng-zorro-antd-nztextcopy.md) |
+| 0.44 | 1 | [NzTextCopy](ng-zorro-antd-nztextcopy.md) |
 | 0.45 | 1 | [FormControl](../radix-ui-primitives/radix-ui-react-form-formcontrol.md) |
 | 0.45 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
 | 0.45 | 1 | [PasswordToggleFieldToggle](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldtoggle.md) |
@@ -184,8 +178,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [NzSider](ng-zorro-antd-nzsider.md) |
 | 0.45 | 1 | [NzListItemAction](ng-zorro-antd-nzlistitemaction.md) |
 | 0.45 | 2 | [RadioButton](../leboncoin-spark-android/spark-radiobutton.md), [Standalone · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-standalone.md) |
-| 0.46 | 2 | [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdicon-icon.md), [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdiconlight-icon.md) |
 | 0.46 | 2 | [Checkbox](../leboncoin-spark-android/spark-checkbox.md), [Standalone · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
+| 0.46 | 2 | [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdicon-icon.md), [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdiconlight-icon.md) |
 | 0.46 | 1 | [ActionButton · antd](../ant-design-ant-design/antd-actionbutton.md) |
 | 0.46 | 1 | [AjaxUploader](../react-component-upload/rc-component-upload-ajaxuploader.md) |
 | 0.46 | 1 | [NzRateItem](ng-zorro-antd-nzrateitem.md) |
@@ -199,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/auto-complete/autocomplete-option.component.ts`
-- Read on 2026-12-02
-- Fingerprint `13d3813559b3`
+- Read on 2026-12-04
+- Fingerprint `f4ba954bc381`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

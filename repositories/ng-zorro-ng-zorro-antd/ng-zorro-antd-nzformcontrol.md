@@ -46,9 +46,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/card/card-meta.component.ts:NzCardMeta
   - shoelace-style/webawesome#packages/webawesome/src/components/tab-panel/tab-panel.ts:WaTabPanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: c90c9e862186
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b7e3c54282ae
 ---
 
 # NzFormControl
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 6%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 123791 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 19839 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 7 elements, nested 4 deep: 0 interactive, 2 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -156,7 +150,7 @@ quadrantChart
     NzFormLabel: [0.82, 0.37]
     Row: [0.65, 0.90]
     NzMenuGroup: [0.54, 0.48]
-    NzCardMeta: [0.45, 0.77]
+    NzCardMeta: [0.44, 0.77]
     WaTabPanel: [0.40, 0.79]
     Typography.Text: [0.26, 0.75]
     NzFloatButtonContent: [0.14, 0.77]
@@ -185,8 +179,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
 | 0.28 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
 | 0.28 | 1 | [FloatingProvider](../tailwindlabs-headlessui/headlessui-react-floatingprovider.md) |
-| 0.28 | 1 | [FormField](../radix-ui-primitives/radix-ui-react-form-formfield.md) |
 | 0.28 | 2 | [NzTabAddButton](ng-zorro-antd-nztabaddbutton.md), [NzTabCloseButton](ng-zorro-antd-nztabclosebutton.md) |
+| 0.28 | 1 | [FormField](../radix-ui-primitives/radix-ui-react-form-formfield.md) |
 | 0.29 | 1 | [Typography.Paragraph](../ant-design-ant-design/antd-typography-paragraph.md) |
 | 0.29 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.29 | 1 | [NzFormItem](ng-zorro-antd-nzformitem.md) |
@@ -195,11 +189,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Marquee](../tusen-ai-naive-ui/naive-ui-marquee.md) |
 | 0.29 | 1 | [NzTableTitleFooter](ng-zorro-antd-nztabletitlefooter.md) |
 | 0.29 | 1 | [NzSplitterPanel](ng-zorro-antd-nzsplitterpanel.md) |
-| 0.30 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
+| 0.29 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
+| 0.30 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
 | 0.30 | 1 | [NzTimelineItem](ng-zorro-antd-nztimelineitem.md) |
 | 0.30 | 1 | [PopoverOverlay](../tailwindlabs-headlessui/headlessui-vue-popoveroverlay.md) |
-| 0.30 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
-| 0.30 | 1 | [Drawer](../ant-design-ant-design/antd-drawer.md) |
+| 0.30 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
 | 0.30 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
 | 0.30 | 7 | [NzAvatarGroup](ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](ng-zorro-antd-nzchecklistbutton.md), [NzContent](ng-zorro-antd-nzcontent.md), [NzFooter](ng-zorro-antd-nzfooter.md), [NzFormSplit](ng-zorro-antd-nzformsplit.md) and 1 more |
 
@@ -210,7 +204,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/form/form-control.component.ts`
-- Read on 2026-12-02
-- Fingerprint `c90c9e862186`
+- Read on 2026-12-04
+- Fingerprint `b7e3c54282ae`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

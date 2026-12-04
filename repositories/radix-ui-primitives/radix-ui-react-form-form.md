@@ -45,9 +45,9 @@ similar:
   - radix-ui/primitives#packages/react/password-toggle-field/src/password-toggle-field.tsx:PasswordToggleField
   - radix-ui/primitives#packages/react/password-toggle-field/src/password-toggle-field.tsx:PasswordToggleFieldInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dc6e4dec4c4a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c24861c4af0a
 ---
 
 # Form
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 4 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -115,12 +115,6 @@ radar-beta
 | `packages/react/form/src/form.tsx:74` | `unicorn/no-useless-fallback-in-spread` | error | Empty fallbacks in spreads are unnecessary |
 | `packages/react/form/src/form.tsx:119` | `unicorn/no-useless-fallback-in-spread` | error | Empty fallbacks in spreads are unnecessary |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -148,12 +142,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Form: [0.93, 0.50] radius: 8, color: #1a7f37
     Accordion: [0.82, 0.35]
-    Menu: [0.79, 0.89]
+    Menu: [0.81, 0.89]
     RadioGroupItem: [0.71, 0.74]
     PasswordToggleField: [0.64, 0.31]
-    PasswordToggleFieldInput: [0.51, 0.38]
-    Transition: [0.27, 0.76]
-    NzTreeView: [0.11, 0.90]
+    PasswordToggleFieldInput: [0.50, 0.38]
+    Transition: [0.29, 0.76]
+    NzTreeView: [0.12, 0.90]
     Collapsible: [0.08, 0.63]
 ```
 
@@ -177,7 +171,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [Tooltip](../tailwindlabs-headlessui/headlessui-react-tooltip.md) |
 | 0.24 | 1 | [Menubar](radix-ui-react-menubar-menubar.md) |
 | 0.24 | 1 | [FormLabel](radix-ui-react-form-formlabel.md) |
-| 0.25 | 1 | [Table](../ant-design-ant-design/antd-table.md) |
+| 0.24 | 1 | [Table](../ant-design-ant-design/antd-table.md) |
 | 0.25 | 1 | [Typography](../ant-design-ant-design/antd-typography.md) |
 | 0.25 | 1 | [FormMessage](radix-ui-react-form-formmessage.md) |
 | 0.25 | 1 | [RadioGroupItemTrigger](radix-ui-react-radio-group-radiogroupitemtrigger.md) |
@@ -196,8 +190,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [Mentions](../ant-design-ant-design/antd-mentions.md) |
 | 0.27 | 2 | [HoverCardContent](radix-ui-react-hover-card-hovercardcontent.md), [MenuRadioGroup](radix-ui-react-menu-menuradiogroup.md) |
 | 0.27 | 1 | [ToolbarToggleItem](radix-ui-react-toolbar-toolbartoggleitem.md) |
-| 0.27 | 1 | [ToolbarLink](radix-ui-react-toolbar-toolbarlink.md) |
 | 0.27 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
+| 0.27 | 1 | [ToolbarLink](radix-ui-react-toolbar-toolbarlink.md) |
 | 0.27 | 1 | [HoverCardTrigger](radix-ui-react-hover-card-hovercardtrigger.md) |
 | 0.27 | 1 | [OneTimePasswordFieldInput](radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) |
 | 0.27 | 2 | [ContextMenu](radix-ui-react-context-menu-contextmenu.md), [DropdownMenu](radix-ui-react-dropdown-menu-dropdownmenu.md) |
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/form/src/form.tsx`
-- Read on 2026-12-02
-- Fingerprint `dc6e4dec4c4a`
+- Read on 2026-12-04
+- Fingerprint `c24861c4af0a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

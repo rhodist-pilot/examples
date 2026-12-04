@@ -39,9 +39,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/layout/content.component.ts:NzContent
   - NG-ZORRO/ng-zorro-antd#components/layout/footer.component.ts:NzFooter
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 295e865e3894
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c4309364a93d
 ---
 
 # NzFormSplit
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -93,12 +93,6 @@ radar-beta
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,12 +134,12 @@ quadrantChart
     NzFormSplit +10 identical: [0.93, 0.50] radius: 8, color: #1a7f37
     NzFormItem: [0.82, 0.36]
     TableCaption: [0.17, 0.10]
-    CollapseItemContent: [0.13, 0.31]
+    CollapseItemContent: [0.13, 0.36]
     NzGraphDefs: [0.12, 0.47]
     RadioButton: [0.11, 0.42]
     ComboboxPortal +5 tied: [0.11, 0.35]
-    LoadingBarProvider: [0.10, 0.23]
-    FormItemCol +3 tied: [0.08, 0.34]
+    LoadingBarProvider: [0.11, 0.27]
+    FormItemCol +3 tied: [0.08, 0.39]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -187,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/form/form-split.component.ts`
-- Read on 2026-12-02
-- Fingerprint `295e865e3894`
+- Read on 2026-12-04
+- Fingerprint `c4309364a93d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

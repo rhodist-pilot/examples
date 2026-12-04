@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 59.05
+version: 5.1.0
+score: 56.91
 dimensions:
   accessibility: null
   api-design: 0.9286
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 0
   security: 1
   testing: 0
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-android#spark/src/samples/kotlin/com/adevinta/spark/samples/components/combobox/ComboBoxSamples.kt:SingleChoiceComboBoxFilteringSample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/text/DropdownExamples.kt:CustomItemsDropdown
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d8b545501dad
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4fb70f1243f0
 ---
 
 # HomeTabBar
 
-[← all components](../../README.md) · 59.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 56.9 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -59,7 +59,7 @@ fingerprint: d8b545501dad
 radar-beta
   title HomeTabBar
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["HomeTabBar"]{1.000, 0.929, 0.071, 0.000, 0.333, 0.955, 1.000, 0.000, 0.750, 1.000}
+  curve c["HomeTabBar"]{1.000, 0.929, 0.071, 0.000, 0.000, 0.955, 1.000, 0.000, 0.750, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 6 | 93% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -121,8 +120,8 @@ CatalogTabBar   1 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [CatalogTabBar](spark-catalog-catalogtabbar.md) | — | 52.7 |
-| [CatalogTabs](spark-catalog-catalogtabs.md) | — | 58.3 |
+| [CatalogTabBar](spark-catalog-catalogtabbar.md) | — | 50.6 |
+| [CatalogTabs](spark-catalog-catalogtabs.md) | — | 60.1 |
 
 ## How it compares
 
@@ -132,14 +131,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     HomeTabBar: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboBoxFilterScenario: [0.82, 0.36]
-    MultiChoiceComboBoxSample +1 tied: [0.65, 0.84]
-    SingleChoiceComboBoxFilteringSample: [0.36, 0.78]
+    ComboBoxFilterScenario: [0.82, 0.38]
+    MultiChoiceComboBoxSample +1 tied: [0.65, 0.90]
+    SingleChoiceComboBoxFilteringSample: [0.36, 0.85]
     CustomItemsDropdown · spark-catalog +4 tied: [0.23, 0.48]
-    StepperAnimateScenario +1 tied: [0.23, 0.36]
-    RepeatOnLongPress: [0.23, 0.90]
-    DropdownEnum: [0.22, 0.65]
-    ComponentItem: [0.08, 0.72]
+    StepperAnimateScenario +1 tied: [0.23, 0.38]
+    RepeatOnLongPress: [0.22, 0.86]
+    DropdownEnum: [0.22, 0.63]
+    ComponentItem: [0.08, 0.70]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -153,8 +152,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [ComboBoxFilterScenario](spark-catalog-comboboxfilterscenario.md) |
 | 0.28 | 2 | [MultiChoiceComboBoxSample](spark-multichoicecomboboxsample.md), [SingleChoiceComboBoxSample](spark-singlechoicecomboboxsample.md) |
 | 0.30 | 1 | [SingleChoiceComboBoxFilteringSample](spark-singlechoicecomboboxfilteringsample.md) |
-| 0.31 | 5 | [CustomItemsDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-customitemsdropdown.md), [CustomItemsDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-customitemsdropdown.md), [MultiSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-multiselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-singleselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-singleselectdropdown.md) |
-| 0.31 | 2 | [StepperAnimateScenario](spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](spark-catalog-stepperinputanimatescenario.md) |
+| 0.30 | 5 | [CustomItemsDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-customitemsdropdown.md), [CustomItemsDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-customitemsdropdown.md), [MultiSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-multiselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-singleselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-singleselectdropdown.md) |
+| 0.30 | 2 | [StepperAnimateScenario](spark-catalog-stepperanimatescenario.md), [StepperInputAnimateScenario](spark-catalog-stepperinputanimatescenario.md) |
 | 0.31 | 1 | [RepeatOnLongPress](spark-repeatonlongpress.md) |
 | 0.31 | 1 | [DropdownEnum](spark-catalog-dropdownenum.md) |
 | 0.31 | 1 | [ComponentItem](spark-catalog-componentitem.md) |
@@ -163,20 +162,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
 | 0.32 | 1 | [FileUploadPreviewImageViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewimageviewer.md) |
 | 0.33 | 1 | [Example](spark-catalog-example.md) |
-| 0.33 | 1 | [ConfiguratorComponentScreen](spark-catalog-configuratorcomponentscreen.md) |
 | 0.33 | 2 | [MainButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-catalog-examples-samples-dialog-modal-modalsample-9ccf9745-supportbutton.md) |
+| 0.33 | 1 | [ConfiguratorComponentScreen](spark-catalog-configuratorcomponentscreen.md) |
 | 0.33 | 1 | [AppIcon](spark-catalog-appicon.md) |
 | 0.33 | 1 | [CatalogConfigurationOverride](spark-catalog-catalogconfigurationoverride.md) |
 | 0.33 | 1 | [ButtonGroup](spark-catalog-buttongroup.md) |
 | 0.33 | 2 | [IllustrationContent · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-illustrationcontent.md), [IllustrationContent · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-illustrationcontent.md) |
 | 0.33 | 5 | [IconsTabsSample](spark-catalog-iconstabssample.md), [MultiSelectDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-multiselectdropdown.md), [ScrollableTabsSample](spark-catalog-scrollabletabssample.md), [TabSimpleSample](spark-catalog-tabsimplesample.md), [TabWithBadgeSample](spark-catalog-tabwithbadgesample.md) |
 | 0.33 | 2 | [MainButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-mainbutton.md), [SupportButton · spark-catalog](spark-catalog-configurator-samples-modal-modalconfigurator-1eca462f-supportbutton.md) |
-| 0.33 | 1 | [RatingSimpleLarge](spark-ratingsimplelarge.md) |
 | 0.33 | 1 | [ChangeSelectedNavControllerOnPageChange](spark-catalog-changeselectednavcontrolleronpagechange.md) |
+| 0.33 | 1 | [RatingSimpleLarge](spark-ratingsimplelarge.md) |
 | 0.33 | 1 | [LinearProgressIndicator](spark-linearprogressindicator.md) |
 | 0.33 | 1 | [UploadProgressErrorExample](spark-catalog-uploadprogresserrorexample.md) |
-| 0.33 | 1 | [CircularProgressIndicator](spark-circularprogressindicator.md) |
 | 0.33 | 1 | [NzListItemAction](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemaction.md) |
+| 0.33 | 1 | [CircularProgressIndicator](spark-circularprogressindicator.md) |
 
 > [!NOTE]
 >
@@ -185,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/CatalogApp.kt`
-- Read on 2026-12-02
-- Fingerprint `d8b545501dad`
+- Read on 2026-12-04
+- Fingerprint `4fb70f1243f0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

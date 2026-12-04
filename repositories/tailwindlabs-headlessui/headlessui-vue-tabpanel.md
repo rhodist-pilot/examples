@@ -38,9 +38,9 @@ similar:
   - tailwindlabs/headlessui#packages/@headlessui-vue/src/components/dialog/dialog.ts:DialogPanel
   - tusen-ai/naive-ui#src/notification/src/NotificationProvider.tsx:NotificationProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ee5fecf68b97
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 9c5528af26b2
 ---
 
 # TabPanel
@@ -70,7 +70,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 71% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -113,7 +113,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -147,14 +146,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     TabPanel: [0.93, 0.50] radius: 8, color: #1a7f37
-    PopoverOverlay: [0.82, 0.45]
+    PopoverOverlay: [0.82, 0.44]
     DialogOverlay: [0.51, 0.50]
-    Hidden: [0.50, 0.20]
-    DialogPanel: [0.35, 0.46]
+    Hidden: [0.50, 0.15]
+    DialogPanel: [0.35, 0.45]
     NotificationProvider: [0.17, 0.10]
-    ComboboxLabel +1 tied: [0.13, 0.42]
+    ComboboxLabel +1 tied: [0.13, 0.41]
     DialogBackdrop: [0.10, 0.47]
-    PopoverPanel: [0.08, 0.37]
+    PopoverPanel: [0.08, 0.34]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,7 +166,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.11 | 1 | [PopoverOverlay](headlessui-vue-popoveroverlay.md) |
 | 0.14 | 1 | [DialogOverlay](headlessui-vue-dialogoverlay.md) |
-| 0.15 | 1 | [Hidden](headlessui-vue-hidden.md) |
+| 0.14 | 1 | [Hidden](headlessui-vue-hidden.md) |
 | 0.16 | 1 | [DialogPanel](headlessui-vue-dialogpanel.md) |
 | 0.19 | 1 | [NotificationProvider](../tusen-ai-naive-ui/naive-ui-notificationprovider.md) |
 | 0.19 | 2 | [ComboboxLabel](headlessui-vue-comboboxlabel.md), [ListboxLabel](headlessui-vue-listboxlabel.md) |
@@ -176,10 +175,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.20 | 1 | [PopoverButton](headlessui-vue-popoverbutton.md) |
 | 0.20 | 1 | [PopoverGroup](headlessui-vue-popovergroup.md) |
 | 0.21 | 1 | [CollapseItemContent](../tusen-ai-naive-ui/naive-ui-collapseitemcontent.md) |
-| 0.22 | 2 | [RadioLabel](../leboncoin-spark-web/spark-ui-components-radiolabel.md), [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) |
+| 0.21 | 2 | [RadioLabel](../leboncoin-spark-web/spark-ui-components-radiolabel.md), [SwitchLabel](../leboncoin-spark-web/spark-ui-components-switchlabel.md) |
 | 0.22 | 1 | [Avatar.Image](../leboncoin-spark-web/spark-ui-components-avatar-image.md) |
-| 0.22 | 1 | [DisclosurePanel](headlessui-vue-disclosurepanel.md) |
 | 0.22 | 1 | [NzTabBody](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabbody.md) |
+| 0.22 | 1 | [DisclosurePanel](headlessui-vue-disclosurepanel.md) |
 | 0.22 | 1 | [NzTableTitleFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztabletitlefooter.md) |
 | 0.22 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
 | 0.22 | 1 | [MenuButton](headlessui-vue-menubutton.md) |
@@ -192,15 +191,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.23 | 1 | [LinkBox.Link](../leboncoin-spark-web/spark-ui-components-linkbox-link.md) |
 | 0.23 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
 | 0.24 | 1 | [ForcePortalRoot](headlessui-vue-forceportalroot.md) |
-| 0.24 | 1 | [NzTreeDropIndicator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreedropindicator.md) |
 | 0.24 | 1 | [NzSplitterPanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsplitterpanel.md) |
 | 0.24 | 1 | [Skeleton.Rectangle](../leboncoin-spark-web/spark-ui-components-skeleton-rectangle.md) |
+| 0.24 | 1 | [NzTreeDropIndicator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreedropindicator.md) |
 | 0.24 | 1 | [Description](headlessui-vue-description.md) |
 | 0.24 | 1 | [Avatar.Action](../leboncoin-spark-web/spark-ui-components-avatar-action.md) |
 | 0.24 | 1 | [Tag](../leboncoin-spark-web/spark-ui-components-tag.md) |
 | 0.24 | 1 | [TransferList](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
-| 0.24 | 1 | [DisclosureButton](headlessui-vue-disclosurebutton.md) |
 | 0.24 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
+| 0.24 | 1 | [DisclosureButton](headlessui-vue-disclosurebutton.md) |
 
 > [!NOTE]
 >
@@ -209,7 +208,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-vue/src/components/tabs/tabs.ts`
-- Read on 2026-12-02
-- Fingerprint `ee5fecf68b97`
+- Read on 2026-12-04
+- Fingerprint `9c5528af26b2`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

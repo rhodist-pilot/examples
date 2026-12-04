@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo-custom.svelte:MeterDemoCustom
   - huntabyte/bits-ui#docs/src/lib/components/demos/progress-demo-custom.svelte:ProgressDemoCustom
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0483f2bf66a8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f311139d4eb9
 ---
 
 # DropdownMenuFieldsetDisabledTest
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -101,12 +101,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -189,22 +183,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [PopoverSiblingsTest](tests-popoversiblingstest.md) |
 | 0.30 | 1 | [DropdownMenuInitiallyOpenTest](tests-dropdownmenuinitiallyopentest.md) |
 | 0.30 | 1 | [ContextMenuTooltipTest](tests-contextmenutooltiptest.md) |
-| 0.30 | 1 | [MenubarNestedTest](tests-menubarnestedtest.md) |
+| 0.31 | 1 | [MenubarNestedTest](tests-menubarnestedtest.md) |
 | 0.31 | 1 | [ContextMenuNestedSubmenuTest](tests-contextmenunestedsubmenutest.md) |
 | 0.31 | 1 | [ContextMenuNestedTest](tests-contextmenunestedtest.md) |
 | 0.31 | 1 | [TooltipPopoverTest](tests-tooltippopovertest.md) |
 | 0.31 | 1 | [AccordionDemo](../huntabyte-bits-ui/docs-accordiondemo.md) |
 | 0.31 | 1 | [DropdownMenuShadowTest](tests-dropdownmenushadowtest.md) |
-| 0.31 | 1 | [DialogBodyPointerTest](tests-dialogbodypointertest.md) |
 | 0.31 | 1 | [SubCommand](../huntabyte-bits-ui/docs-subcommand.md) |
+| 0.31 | 1 | [DialogBodyPointerTest](tests-dialogbodypointertest.md) |
 | 0.31 | 1 | [MenubarMenuTest](tests-menubarmenutest.md) |
 | 0.31 | 1 | [TooltipDemoDelayDuration](../huntabyte-bits-ui/docs-tooltipdemodelayduration.md) |
-| 0.31 | 4 | [PopoverMultipleTriggersTest](tests-popovermultipletriggerstest.md), [RadioGroupNestedTest](tests-radiogroupnestedtest.md), [ToggleGroupNestedTest](tests-togglegroupnestedtest.md), [ToolbarNestedTest](tests-toolbarnestedtest.md) |
 | 0.31 | 1 | [TextSelectionLayerTest](tests-textselectionlayertest.md) |
+| 0.31 | 4 | [PopoverMultipleTriggersTest](tests-popovermultipletriggerstest.md), [RadioGroupNestedTest](tests-radiogroupnestedtest.md), [ToggleGroupNestedTest](tests-togglegroupnestedtest.md), [ToolbarNestedTest](tests-toolbarnestedtest.md) |
 | 0.31 | 1 | [TabsNestedTest](tests-tabsnestedtest.md) |
 | 0.31 | 1 | [LinkPreviewDemoTransition](../huntabyte-bits-ui/docs-linkpreviewdemotransition.md) |
-| 0.31 | 1 | [HomeToolbar](../huntabyte-bits-ui/docs-hometoolbar.md) |
 | 0.31 | 2 | [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) |
+| 0.31 | 1 | [HomeToolbar](../huntabyte-bits-ui/docs-hometoolbar.md) |
 | 0.31 | 1 | [TooltipDemoTransition](../huntabyte-bits-ui/docs-tooltipdemotransition.md) |
 | 0.31 | 1 | [AlertDialogDemo](../huntabyte-bits-ui/docs-alertdialogdemo.md) |
 | 0.31 | 1 | [TooltipDemoTether](../huntabyte-bits-ui/docs-tooltipdemotether.md) |
@@ -216,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/dropdown-menu/dropdown-menu-fieldset-disabled-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `0483f2bf66a8`
+- Read on 2026-12-04
+- Fingerprint `f311139d4eb9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

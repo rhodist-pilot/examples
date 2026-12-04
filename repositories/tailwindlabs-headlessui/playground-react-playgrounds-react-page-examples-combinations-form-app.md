@@ -49,9 +49,9 @@ similar:
   - tailwindlabs/headlessui#playgrounds/vue/src/components/combinations/form.vue:Form
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/combobox-open-on-focus.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5489508b928d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bd240f4499ed
 ---
 
 # App
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 3 · 1 could not be checked | 37%, below threshold |
+| Dependencies | 0.07 | 70% | 1 of 3 | 37%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 2 | 8%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -121,12 +121,6 @@ radar-beta
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `playgrounds/react/page-examples/combinations/form.tsx:258` | `no-unused-vars` | error | Parameter 'location' is declared but never used. Unused parameters should start with a '_'. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -275,7 +269,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [App · playground-react](playground-react-transitions-full-page-examples-layout-with-sidebar-07624f9d-app.md) |
 | 0.34 | 1 | [DropdownWithinDialog](../leboncoin-spark-web/spark-dropdownwithindialog.md) |
 | 0.34 | 1 | [DropdownMenuMultipleTest](../sveltejs-kit/tests-dropdownmenumultipletest.md) |
-| 0.35 | 1 | [TextColorPreview](../leboncoin-spark-web/spark-textcolorpreview.md) |
+| 0.34 | 1 | [TextColorPreview](../leboncoin-spark-web/spark-textcolorpreview.md) |
 | 0.35 | 1 | [ThemeSwitcher](../huntabyte-bits-ui/docs-themeswitcher.md) |
 | 0.35 | 3 | [ComboboxCountries](playground-vue-comboboxcountries.md), [ComboboxOpenOnFocus](playground-vue-comboboxopenonfocus.md), [ComboboxWithPureTailwind](playground-vue-comboboxwithpuretailwind.md) |
 | 0.35 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-select-page-page.md) |
@@ -292,7 +286,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `playgrounds/react/page-examples/combinations/form.tsx`
-- Read on 2026-12-02
-- Fingerprint `5489508b928d`
+- Read on 2026-12-04
+- Fingerprint `bd240f4499ed`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -48,9 +48,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/slider/slider.ts:WaSlider
   - NG-ZORRO/ng-zorro-antd#components/collapse/collapse-panel.component.ts:NzCollapsePanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 980be14e64fc
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c4cfcd58db41
 ---
 
 # WaRating
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 5 | 57%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 82% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -119,12 +119,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 156226 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 30949 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 3 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -152,12 +146,12 @@ quadrantChart
     y-axis Low quality --> High quality
     WaRating: [0.93, 0.50] radius: 8, color: #1a7f37
     WaStep: [0.82, 0.90]
-    WaTooltip: [0.67, 0.43]
+    WaTooltip: [0.66, 0.43]
     WaRadioGroup: [0.58, 0.64]
     WaSlider: [0.43, 0.46]
     NzCollapsePanel: [0.41, 0.42]
-    WaPopup: [0.24, 0.35]
-    NzCascaderOption: [0.18, 0.57]
+    WaPopup: [0.23, 0.35]
+    NzCascaderOption: [0.20, 0.57]
     WaQrCode: [0.08, 0.62]
 ```
 
@@ -173,22 +167,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.46 | 1 | [WaTooltip](awesome-me-webawesome-watooltip.md) |
 | 0.47 | 1 | [WaRadioGroup](awesome-me-webawesome-waradiogroup.md) |
 | 0.47 | 1 | [WaSlider](awesome-me-webawesome-waslider.md) |
-| 0.48 | 1 | [NzCollapsePanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapsepanel.md) |
+| 0.47 | 1 | [NzCollapsePanel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapsepanel.md) |
 | 0.48 | 1 | [WaPopup](awesome-me-webawesome-wapopup.md) |
 | 0.49 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
 | 0.49 | 1 | [WaQrCode](awesome-me-webawesome-waqrcode.md) |
 | 0.50 | 1 | [WaNumberTicker](awesome-me-webawesome-wanumberticker.md) |
 | 0.50 | 1 | [WaPopover](awesome-me-webawesome-wapopover.md) |
 | 0.50 | 1 | [WaRandomContent](awesome-me-webawesome-warandomcontent.md) |
+| 0.50 | 1 | [NzMenuItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmenuitem.md) |
 | 0.50 | 1 | [NzTimePicker](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztimepicker.md) |
 | 0.50 | 1 | [WaSwitch](awesome-me-webawesome-waswitch.md) |
-| 0.50 | 1 | [NzMenuItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmenuitem.md) |
 | 0.50 | 1 | [WaCarousel](awesome-me-webawesome-wacarousel.md) |
+| 0.50 | 1 | [NzSider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsider.md) |
 | 0.50 | 1 | [WaTab](awesome-me-webawesome-watab.md) |
 | 0.50 | 1 | [WaRadio](awesome-me-webawesome-waradio.md) |
-| 0.50 | 1 | [NzSider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsider.md) |
+| 0.50 | 1 | [NzSubMenuTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenutitle.md) |
 | 0.51 | 1 | [WaLightboxItem](awesome-me-webawesome-walightboxitem.md) |
-| 0.51 | 1 | [NzSubMenuTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenutitle.md) |
 | 0.51 | 1 | [NzTreeNodeCheckbox](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodecheckbox.md) |
 | 0.51 | 1 | [SparkButton](../leboncoin-spark-android/spark-sparkbutton.md) |
 | 0.51 | 1 | [NzTreeNodeTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodetitle.md) |
@@ -205,9 +199,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.52 | 1 | [WaAccordion](awesome-me-webawesome-waaccordion.md) |
 | 0.52 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
 | 0.52 | 1 | [NzQRCode](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzqrcode.md) |
-| 0.52 | 1 | [WaZoomableFrame](awesome-me-webawesome-wazoomableframe.md) |
-| 0.52 | 1 | [NzCalendarHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcalendarheader.md) |
 | 0.52 | 1 | [NzSubmenuNoneInlineChild](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsubmenunoneinlinechild.md) |
+| 0.52 | 1 | [NzCalendarHeader](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcalendarheader.md) |
+| 0.52 | 1 | [WaZoomableFrame](awesome-me-webawesome-wazoomableframe.md) |
 
 > [!NOTE]
 >
@@ -216,7 +210,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/rating/rating.ts`
-- Read on 2026-12-02
-- Fingerprint `980be14e64fc`
+- Read on 2026-12-04
+- Fingerprint `c4cfcd58db41`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

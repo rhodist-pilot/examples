@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 50.18
+version: 5.1.0
+score: 50.14
 dimensions:
   accessibility: 0.5625
   api-design: 0.5
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.1
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
-  token-compliance: 0.8636
+  token-compliance: 1
   versioning: null
-findings: 17
+findings: 16
 failing:
   - component-description
   - composed-content
@@ -33,7 +33,6 @@ failing:
   - form-integration
   - labels-from-page
   - small-files
-  - spacing-tokens
   - state-coverage
   - style-overrides
   - test-existence
@@ -47,14 +46,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:ShakeRetriggerExample
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt:PulseColorsExample
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: add78331010f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ec7a4ec9c988
 ---
 
 # ShakeErrorExample
 
-[← all components](../../README.md) · 50.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 50.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -64,7 +63,7 @@ fingerprint: add78331010f
 radar-beta
   title ShakeErrorExample
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["ShakeErrorExample"]{0.563, 0.864, 0.500, 0.100, 0.000, 0.333, 0.899, 1.000, 0.000, 0.300, 1.000}
+  curve c["ShakeErrorExample"]{0.563, 1.000, 0.500, 0.100, 0.000, 0.000, 0.899, 1.000, 0.000, 0.300, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,13 +72,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 3 of 5 | 56%, below threshold |
-| Design Token Compliance | 0.12 | 60% | 4 of 5 | 86% |
+| Design Token Compliance | 0.12 | 60% | 5 of 5 | 100% |
 | API Design | 0.10 | 70% | 1 of 3 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
@@ -99,7 +98,7 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 19 runtime dependencies against a threshold of 3. |
 | Form field names | Accessibility | 0% | Every form field has a name assistive technology can announce. | Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -108,7 +107,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | File size | Code Quality | 40% | The component is small enough to read in one sitting. | The component is 663 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
-| Spacing tokens | Design Token Compliance | 50% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 
 ## Could not be checked
 
@@ -116,7 +114,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -145,13 +142,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ShakeErrorExample: [0.93, 0.50] radius: 8, color: #1a7f37
-    CounterComponentsExample: [0.82, 0.51]
-    CounterFormattedExample: [0.74, 0.53]
-    CounterBasicExample: [0.72, 0.53]
-    ShakeRetriggerExample: [0.62, 0.53]
-    PulseColorsExample +2 tied: [0.45, 0.51]
-    ShakePresetsExample: [0.44, 0.51]
-    BasicPulseExample: [0.44, 0.53]
+    CounterComponentsExample: [0.82, 0.54]
+    CounterFormattedExample: [0.74, 0.54]
+    CounterBasicExample: [0.72, 0.54]
+    ShakeRetriggerExample: [0.61, 0.54]
+    PulseColorsExample +2 tied: [0.45, 0.54]
+    ShakePresetsExample: [0.44, 0.54]
+    BasicPulseExample: [0.44, 0.54]
     ColorItemView: [0.08, 0.90]
 ```
 
@@ -166,47 +163,45 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [CounterComponentsExample](spark-catalog-countercomponentsexample.md) |
 | 0.18 | 1 | [CounterFormattedExample](spark-catalog-counterformattedexample.md) |
 | 0.18 | 1 | [CounterBasicExample](spark-catalog-counterbasicexample.md) |
-| 0.19 | 1 | [ShakeRetriggerExample](spark-catalog-shakeretriggerexample.md) |
+| 0.20 | 1 | [ShakeRetriggerExample](spark-catalog-shakeretriggerexample.md) |
 | 0.21 | 3 | [PulseColorsExample](spark-catalog-pulsecolorsexample.md), [PulseShapesExample](spark-catalog-pulseshapesexample.md), [PulseTimingExample](spark-catalog-pulsetimingexample.md) |
 | 0.21 | 1 | [ShakePresetsExample](spark-catalog-shakepresetsexample.md) |
 | 0.21 | 1 | [BasicPulseExample](spark-catalog-basicpulseexample.md) |
 | 0.25 | 1 | [ColorItemView](../leboncoin-spark-ios/sparkdemo-coloritemview.md) |
 | 0.26 | 1 | [LabeledCheckboxGroupVerticalExample](spark-catalog-labeledcheckboxgroupverticalexample.md) |
-| 0.27 | 1 | [BenchmarkExampleItem](catalog-benchmarkexampleitem.md) |
+| 0.26 | 1 | [BenchmarkExampleItem](catalog-benchmarkexampleitem.md) |
 | 0.27 | 1 | [ColorItem](spark-core-coloritem.md) |
 | 0.27 | 2 | [CardContent · spark-catalog](spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
 | 0.28 | 1 | [EnergyRatingExample](spark-catalog-energyratingexample.md) |
 | 0.28 | 2 | [LabeledCheckboxGroupHorizontalExample](spark-catalog-labeledcheckboxgrouphorizontalexample.md), [LabeledRadioButtonGroupHorizontalExample](spark-catalog-labeledradiobuttongrouphorizontalexample.md) |
 | 0.28 | 1 | [MultiRowExample](spark-catalog-multirowexample.md) |
-| 0.28 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
 | 0.28 | 1 | [LabeledRadioButtonVerticalGroupExample](spark-catalog-labeledradiobuttonverticalgroupexample.md) |
+| 0.28 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
 | 0.28 | 1 | [FilterExample](spark-catalog-filterexample.md) |
-| 0.28 | 1 | [TextFieldWithDropdown](spark-catalog-textfieldwithdropdown.md) |
 | 0.28 | 1 | [SingleRowExample](spark-catalog-singlerowexample.md) |
+| 0.28 | 1 | [TextFieldWithDropdown](spark-catalog-textfieldwithdropdown.md) |
 | 0.29 | 1 | [WipIllustration](spark-catalog-wipillustration.md) |
-| 0.29 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
+| 0.29 | 1 | [Home](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
 | 0.29 | 1 | [RatingSimpleSample](spark-catalog-ratingsimplesample.md) |
-| 0.29 | 1 | [RadioButtonCardWithoutToggleExample](spark-catalog-radiobuttoncardwithouttoggleexample.md) |
+| 0.29 | 4 | [HorizontalRadioButtonCardGroupExample](spark-catalog-horizontalradiobuttoncardgroupexample.md), [RadioButtonCardWithoutToggleExample](spark-catalog-radiobuttoncardwithouttoggleexample.md), [SwitchCardListExample](spark-catalog-switchcardlistexample.md), [VerticalCheckboxCardGroupExample](spark-catalog-verticalcheckboxcardgroupexample.md) |
 | 0.29 | 1 | [PriceLevelExample](spark-catalog-pricelevelexample.md) |
 | 0.29 | 1 | [AllComponentsShowcase](catalog-allcomponentsshowcase.md) |
 | 0.30 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
 | 0.30 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
 | 0.30 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
+| 0.30 | 1 | [Label](spark-label.md) |
 | 0.30 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
 | 0.30 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
-| 0.30 | 2 | [CustomColorsExample](spark-catalog-customcolorsexample.md), [ThreeSegmentTypesExample](spark-catalog-threesegmenttypesexample.md) |
 | 0.30 | 1 | [PreviewFileTexts](spark-previewfiletexts.md) |
-| 0.31 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-multiple-elements-home.md) |
-| 0.31 | 1 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/animation/AnimationExamples.kt`
-- Read on 2026-12-02
-- Fingerprint `add78331010f`
+- Read on 2026-12-04
+- Fingerprint `ec7a4ec9c988`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

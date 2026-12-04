@@ -5,25 +5,24 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 76.97
+version: 5.1.0
+score: 80.7
 dimensions:
   accessibility: 1
   api-design: 0.8
-  code-quality: 0.8333
+  code-quality: 0.8083
   composition: 0.375
   dependencies: 1
   documentation: 0.5
   i18n: null
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0.8923
-  token-compliance: 0.5556
+  token-compliance: 1
   versioning: null
-findings: 10
+findings: 9
 failing:
-  - color-tokens
   - component-description
   - composed-content
   - element-access
@@ -40,14 +39,14 @@ similar:
   - leboncoin/spark-ios#Modules/Components/TextInput/Sources/Core/TextField/View/SwiftUI/Internal/TextFieldClearButton.swift:TextFieldClearButton
   - ant-design/x#es/sender/components/TextArea.js:TextArea
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d0259b9ed77e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 8c37aff738f3
 ---
 
 # CloseIconButton
 
-[← all components](../../README.md) · 77.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 80.7 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -57,7 +56,7 @@ fingerprint: d0259b9ed77e
 radar-beta
   title CloseIconButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["CloseIconButton"]{1.000, 0.556, 0.800, 0.500, 0.892, 0.333, 0.833, 1.000, 1.000, 0.375, 1.000}
+  curve c["CloseIconButton"]{1.000, 1.000, 0.800, 0.500, 0.892, 0.000, 0.808, 1.000, 1.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -66,13 +65,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | 5 of 5 | 100% |
-| Design Token Compliance | 0.12 | 60% | 3 of 4 | 56%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 4 of 4 | 100% |
 | API Design | 0.10 | 70% | 3 of 4 | 80% |
 | Documentation | 0.10 | 70% | 4 of 7 | 50%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 89% |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
+| Code Quality | 0.08 | 70% | 5 of 6 | 81% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -85,7 +84,6 @@ radar-beta
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
@@ -102,7 +100,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -129,14 +126,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     CloseIconButton · spark: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComponentItemWidthPreview: [0.82, 0.31]
-    CloseIconButton · spark: [0.51, 0.44]
+    ComponentItemWidthPreview: [0.82, 0.25]
+    CloseIconButton · spark: [0.51, 0.34]
     IconButtonBellShakeScenario: [0.31, 0.10]
-    TextFieldClearButton: [0.31, 0.12]
-    TextArea: [0.22, 0.27]
-    ButtonImageView: [0.22, 0.12]
-    AspectRatioDemo: [0.08, 0.18]
-    TextFieldIcon: [0.08, 0.53]
+    TextFieldClearButton: [0.31, 0.14]
+    TextArea: [0.22, 0.26]
+    ButtonImageView: [0.22, 0.41]
+    TextFieldIcon: [0.08, 0.69]
+    AspectRatioDemo: [0.08, 0.20]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -153,8 +150,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.34 | 1 | [TextFieldClearButton](../leboncoin-spark-ios/sparkcomponenttextinput-textfieldclearbutton.md) |
 | 0.35 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
 | 0.35 | 1 | [ButtonImageView](../leboncoin-spark-ios/sparkcomponentbutton-buttonimageview.md) |
-| 0.36 | 1 | [AspectRatioDemo](../huntabyte-bits-ui/docs-aspectratiodemo.md) |
 | 0.36 | 1 | [TextFieldIcon](spark-textfieldicon.md) |
+| 0.36 | 1 | [AspectRatioDemo](../huntabyte-bits-ui/docs-aspectratiodemo.md) |
 | 0.36 | 1 | [FileUploadPreviewWebViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewwebviewer.md) |
 | 0.37 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slider-page-page.md) |
 | 0.37 | 1 | [PreviewFileClearButton](spark-previewfileclearbutton.md) |
@@ -165,11 +162,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.37 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](spark-catalog-navigationtrackingsideeffect.md) |
 | 0.37 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
 | 0.37 | 1 | [DropdownMenuDemoTransition](../huntabyte-bits-ui/docs-dropdownmenudemotransition.md) |
+| 0.37 | 2 | [Checkbox](spark-checkbox.md), [Standalone](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
 | 0.37 | 1 | [SparkCircularProgressIndicator](spark-sparkcircularprogressindicator.md) |
 | 0.37 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
 | 0.37 | 2 | [DialogOpenOnMountTest](../sveltejs-kit/tests-dialogopenonmounttest.md), [PopoverDemoTransition](../huntabyte-bits-ui/docs-popoverdemotransition.md) |
 | 0.37 | 1 | [ToggleGroupDemo](../huntabyte-bits-ui/docs-togglegroupdemo.md) |
-| 0.38 | 2 | [Checkbox](spark-checkbox.md), [Standalone](spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) |
 | 0.38 | 1 | [CollapsibleReplacementTest](../sveltejs-kit/tests-collapsiblereplacementtest.md) |
 | 0.38 | 1 | [TooltipDemoTransition](../huntabyte-bits-ui/docs-tooltipdemotransition.md) |
 | 0.38 | 1 | [BadgeIntentPreview](spark-badgeintentpreview.md) |
@@ -183,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark/src/main/kotlin/com/adevinta/spark/components/chips/Chip.kt`
-- Read on 2026-12-02
-- Fingerprint `d0259b9ed77e`
+- Read on 2026-12-04
+- Fingerprint `8c37aff738f3`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/textarea/TextareaLeadingIcon.tsx:TextareaGroup.LeadingIcon
   - leboncoin/spark-web#packages/components/src/textarea/TextareaTrailingIcon.tsx:TextareaGroup.TrailingIcon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fc3a49d5d05e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 19b398a242c8
 ---
 
 # ScrollingListImplementation
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Compressed bundle size | Performance | 5% | Gzipped bundle is 14817 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 20% | The component delivers 388.2 KB of code from outside its repository, most of it from react-router, react-snap-carousel, @radix-ui/react-slot. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -146,12 +140,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ScrollingListImplementation +3 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextareaGroup.LeadingIcon +2 tied: [0.82, 0.66]
+    TextareaGroup.LeadingIcon +2 tied: [0.82, 0.67]
     PageLoader +1 tied: [0.69, 0.10]
     Page · repo/ssr-testing +1 tied: [0.58, 0.21]
     DumiDemo: [0.52, 0.22]
-    GradientColorBar: [0.29, 0.47]
-    ModeWatcherLite: [0.22, 0.49]
+    GradientColorBar: [0.32, 0.47]
+    ModeWatcherLite: [0.25, 0.49]
     Page · repo/ssr-testing +1 tied: [0.15, 0.21]
     Page · repo/ssr-testing: [0.08, 0.21]
 ```
@@ -170,7 +164,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.03 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
 | 0.03 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
 | 0.04 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
-| 0.05 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
+| 0.04 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
 | 0.05 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-progress-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-switch-page-page.md) |
 | 0.05 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) |
 | 0.06 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
@@ -187,7 +181,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/components/scrolling-list/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `fc3a49d5d05e`
+- Read on 2026-12-04
+- Fingerprint `19b398a242c8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

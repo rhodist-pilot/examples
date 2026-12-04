@@ -46,9 +46,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/step/step.ts:WaStep
   - NG-ZORRO/ng-zorro-antd#components/layout/sider.component.ts:NzSider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5a16b08b536c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5c38212e14ae
 ---
 
 # WaPopup
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -117,12 +117,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 29% | Raw bundle is 37217 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Dependency weight | Performance | 56% | The component delivers 77.6 KB of code from outside its repository, most of it from @floating-ui/core, @floating-ui/dom, @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 6 elements, nested 3 deep: 0 interactive, 1 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -153,10 +147,10 @@ quadrantChart
     y-axis Low quality --> High quality
     WaPopup: [0.93, 0.50] radius: 8, color: #1a7f37
     NzRibbon: [0.82, 0.78]
-    NzFormLabel: [0.76, 0.42]
+    NzFormLabel: [0.78, 0.42]
     NzFormControl: [0.60, 0.53]
     WaStep: [0.49, 0.90]
-    NzSider: [0.31, 0.46]
+    NzSider: [0.34, 0.46]
     WaAccordionItem: [0.25, 0.55]
     WaTimelineItem: [0.21, 0.78]
     NzStep: [0.08, 0.25]
@@ -179,9 +173,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [WaTimelineItem](awesome-me-webawesome-watimelineitem.md) |
 | 0.41 | 1 | [NzStep](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstep.md) |
 | 0.41 | 1 | [WaCheckboxGroup](awesome-me-webawesome-wacheckboxgroup.md) |
+| 0.41 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
 | 0.41 | 1 | [NzDivider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdivider.md) |
 | 0.41 | 1 | [WaFormatDate](awesome-me-webawesome-waformatdate.md) |
-| 0.41 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
 | 0.42 | 1 | [NzTreeNodeTitle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodetitle.md) |
 | 0.42 | 1 | [WaNumberTicker](awesome-me-webawesome-wanumberticker.md) |
 | 0.42 | 1 | [MenuOptionContent](../tusen-ai-naive-ui/naive-ui-menuoptioncontent.md) |
@@ -189,8 +183,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [WaBadge](awesome-me-webawesome-wabadge.md) |
 | 0.42 | 1 | [WaTag](awesome-me-webawesome-watag.md) |
 | 0.42 | 1 | [WaCard](awesome-me-webawesome-wacard.md) |
+| 0.42 | 1 | [NzSliderHandle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderhandle.md) |
 | 0.42 | 1 | [WaSplitPanel](awesome-me-webawesome-wasplitpanel.md) |
-| 0.43 | 1 | [NzSliderHandle](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsliderhandle.md) |
 | 0.43 | 1 | [WaRelativeTime](awesome-me-webawesome-warelativetime.md) |
 | 0.43 | 1 | [NzSpin](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzspin.md) |
 | 0.43 | 1 | [WaQrCode](awesome-me-webawesome-waqrcode.md) |
@@ -204,17 +198,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [WaTab](awesome-me-webawesome-watab.md) |
 | 0.44 | 1 | [WaDropdown](awesome-me-webawesome-wadropdown.md) |
 | 0.45 | 1 | [WaTimeline](awesome-me-webawesome-watimeline.md) |
+| 0.45 | 1 | [NzFloatButtonGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfloatbuttongroup.md) |
 | 0.45 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
 | 0.45 | 1 | [WaDivider](awesome-me-webawesome-wadivider.md) |
-| 0.45 | 1 | [WaFormatNumber](awesome-me-webawesome-waformatnumber.md) |
 | 0.45 | 1 | [NzQRCode](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzqrcode.md) |
+| 0.45 | 1 | [WaFormatNumber](awesome-me-webawesome-waformatnumber.md) |
 | 0.45 | 1 | [WaRandomContent](awesome-me-webawesome-warandomcontent.md) |
-| 0.45 | 1 | [WaPagination](awesome-me-webawesome-wapagination.md) |
 
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/popup/popup.ts`
-- Read on 2026-12-02
-- Fingerprint `5a16b08b536c`
+- Read on 2026-12-04
+- Fingerprint `5c38212e14ae`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

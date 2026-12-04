@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 70.6
+score: 69.69
 dimensions:
   accessibility: 1
   api-design: 0.5
@@ -20,7 +20,7 @@ dimensions:
   security: 1
   testing: 0.7077
   token-compliance: 0.6267
-  versioning: 1
+  versioning: null
 findings: 10
 failing:
   - color-tokens
@@ -40,14 +40,14 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/OtherView.swift:OtherView
   - sveltejs/kit#tests/src/tests/tooltip/tooltip-scroll-container-test.svelte:TooltipScrollContainerTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: d9e534847dbf
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: bc5d490a5808
 ---
 
 # ComponentConfigurationView
 
-[← all components](../../README.md) · 70.6 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 69.7 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -56,8 +56,8 @@ fingerprint: d9e534847dbf
 ```mermaid
 radar-beta
   title ComponentConfigurationView
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["ComponentConfigurationView"]{1.000, 0.627, 0.500, 0.400, 0.708, 1.000, 1.000, 1.000, 0.429, 0.000, 0.375, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
+  curve c["ComponentConfigurationView"]{1.000, 0.627, 0.500, 0.400, 0.708, 1.000, 1.000, 1.000, 0.429, 0.000, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -65,25 +65,27 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 4 of 4 · 1 could not be checked | 100% |
+| Accessibility | 0.15 | 80% | 4 of 4 | 100% |
 | Design Token Compliance | 0.12 | 60% | 4 of 5 | 63% |
 | API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 5 | 40%, below threshold |
 | Testing | 0.12 | 60% | 4 of 5 | 71% |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
+| Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 43%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 2 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
+| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
+
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
+| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
@@ -93,13 +95,6 @@ radar-beta
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 2 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -143,9 +138,9 @@ NavigationView
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [OptionalEnumConfigurationItemView](sparkdemo-optionalenumconfigurationitemview.md) | — | 74.4 |
-| [ThemeConfigurationItemView](sparkdemo-themeconfigurationitemview.md) | — | 75.9 |
-| [ToggleConfigurationItemView](sparkdemo-toggleconfigurationitemview.md) | — | 78.8 |
+| [OptionalEnumConfigurationItemView](sparkdemo-optionalenumconfigurationitemview.md) | — | 73.4 |
+| [ThemeConfigurationItemView](sparkdemo-themeconfigurationitemview.md) | — | 75.0 |
+| [ToggleConfigurationItemView](sparkdemo-toggleconfigurationitemview.md) | — | 78.1 |
 
 ## How it compares
 
@@ -156,13 +151,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ComponentConfigurationView: [0.93, 0.50] radius: 8, color: #1a7f37
     CodeSyntaxView: [0.82, 0.51]
-    IconographyView: [0.74, 0.54]
-    A11yVisuallyHidden: [0.73, 0.36]
-    OtherView: [0.60, 0.40]
-    TooltipScrollContainerTest: [0.14, 0.54]
+    IconographyView: [0.72, 0.54]
+    A11yVisuallyHidden: [0.71, 0.36]
+    OtherView: [0.58, 0.45]
+    TooltipScrollContainerTest: [0.14, 0.55]
     FeatureTogglesView: [0.12, 0.54]
     Page · repo/ssr-testing: [0.10, 0.10]
-    SparkSegmentedControlItemRenderer: [0.08, 0.50]
+    SparkSegmentedControlItemRenderer: [0.08, 0.64]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -185,8 +180,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [TooltipDemoSkipDelay](../huntabyte-bits-ui/docs-tooltipdemoskipdelay.md) |
 | 0.39 | 1 | [PopoverViewDeprecated](sparkcomponentpopover-popoverviewdeprecated.md) |
 | 0.39 | 1 | [A11yBadge](../leboncoin-spark-web/spark-a11ybadge.md) |
-| 0.39 | 1 | [BottomSheetScaffoldSample](../leboncoin-spark-android/spark-bottomsheetscaffoldsample.md) |
 | 0.39 | 2 | [SparkSegmentedControlItemAccessibilityRenderer](sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemaccessibilityrenderer.md), [SparkTabItemAccessibilityRenderer](sparkcomponenttab-sparktabitemaccessibilityrenderer.md) |
+| 0.39 | 1 | [BottomSheetScaffoldSample](../leboncoin-spark-android/spark-bottomsheetscaffoldsample.md) |
 | 0.39 | 1 | [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
 | 0.39 | 1 | [AccordionDemoHorizontalCards](../huntabyte-bits-ui/docs-accordiondemohorizontalcards.md) |
 | 0.39 | 1 | [AdaptativeStackIllustrationView](sparkdemo-adaptativestackillustrationview.md) |
@@ -199,8 +194,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [TypographyView](sparkdemo-typographyview.md) |
 | 0.40 | 2 | [HoverCardPortal](../radix-ui-primitives/radix-ui-react-hover-card-hovercardportal.md), [MenuPortal](../radix-ui-primitives/radix-ui-react-menu-menuportal.md) |
 | 0.40 | 1 | [A11yTag](../leboncoin-spark-web/spark-a11ytag.md) |
-| 0.40 | 1 | [EdgeToEdgeExample](../leboncoin-spark-android/spark-catalog-edgetoedgeexample.md) |
 | 0.40 | 1 | [A11yKbd](../leboncoin-spark-web/spark-a11ykbd.md) |
+| 0.40 | 1 | [EdgeToEdgeExample](../leboncoin-spark-android/spark-catalog-edgetoedgeexample.md) |
 | 0.40 | 2 | [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) |
 | 0.40 | 1 | [A11ySwitch](../leboncoin-spark-web/spark-a11yswitch.md) |
 | 0.40 | 1 | [A11yCheckbox](../leboncoin-spark-web/spark-a11ycheckbox.md) |
@@ -208,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [MobileNav](../huntabyte-bits-ui/docs-mobilenav.md) |
 | 0.40 | 1 | [AccordionDemo](../huntabyte-bits-ui/docs-accordiondemo.md) |
 | 0.40 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
-| 0.41 | 1 | [NavigationMenuForceMountTest](../sveltejs-kit/tests-navigationmenuforcemounttest.md) |
+| 0.40 | 1 | [NavigationMenuForceMountTest](../sveltejs-kit/tests-navigationmenuforcemounttest.md) |
 
 > [!NOTE]
 >
@@ -217,7 +212,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Demo/Sources/Core/Scene/Components/Common/Configuration/View/ComponentConfigurationView.swift`
-- Read on 2026-12-02
-- Fingerprint `d9e534847dbf`
+- Read on 2026-12-04
+- Fingerprint `bc5d490a5808`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

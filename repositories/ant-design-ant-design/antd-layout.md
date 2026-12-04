@@ -39,9 +39,9 @@ similar:
   - ant-design/ant-design#components/layout/layout.tsx:Layout.Content
   - ant-design/ant-design#components/layout/layout.tsx:Layout.Footer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4cbbac9c7890
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 02c7d383c252
 ---
 
 # Layout
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 4 | 80% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -99,7 +99,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,14 +126,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Layout: [0.93, 0.50] radius: 8, color: #1a7f37
-    Pagination: [0.82, 0.17]
-    Popover: [0.53, 0.49]
-    NzSpaceCompact: [0.47, 0.27]
-    Layout.Content +2 tied: [0.37, 0.46]
+    Pagination: [0.82, 0.21]
+    Popover: [0.53, 0.52]
+    NzSpaceCompact: [0.48, 0.27]
+    Layout.Content +2 tied: [0.36, 0.46]
     NzTreeView: [0.15, 0.25]
     Collapsible: [0.10, 0.10]
-    Card: [0.08, 0.58]
-    NzLayout: [0.08, 0.21]
+    Card: [0.08, 0.61]
+    NzCollapse: [0.08, 0.30]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -151,15 +150,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 3 | [Layout.Content](antd-layout-content.md), [Layout.Footer](antd-layout-footer.md), [Layout.Header](antd-layout-header.md) |
 | 0.24 | 1 | [NzTreeView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
 | 0.24 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
-| 0.25 | 1 | [Card](../leboncoin-spark-web/spark-ui-components-card.md) |
-| 0.25 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
+| 0.24 | 1 | [Card](../leboncoin-spark-web/spark-ui-components-card.md) |
 | 0.25 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
+| 0.25 | 1 | [NzLayout](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlayout.md) |
 | 0.25 | 2 | [Combobox](../leboncoin-spark-web/spark-ui-components-combobox.md), [Dropdown](../leboncoin-spark-web/spark-ui-components-dropdown.md) |
 | 0.25 | 1 | [Carousel](../leboncoin-spark-web/spark-ui-components-carousel.md) |
 | 0.25 | 1 | [Meter](../leboncoin-spark-web/spark-ui-components-meter.md) |
 | 0.25 | 1 | [TableRootWrapper](../leboncoin-spark-web/spark-ui-components-tablerootwrapper.md) |
-| 0.26 | 1 | [Menu · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-menu.md) |
 | 0.26 | 1 | [NzGraphEdge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphedge.md) |
+| 0.26 | 1 | [Menu · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-menu.md) |
 | 0.26 | 1 | [Typography.Paragraph](antd-typography-paragraph.md) |
 | 0.26 | 1 | [CircularMeter](../leboncoin-spark-web/spark-ui-components-circularmeter.md) |
 | 0.26 | 1 | [Typography.Link](antd-typography-link.md) |
@@ -183,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/layout/layout.tsx`
-- Read on 2026-12-02
-- Fingerprint `4cbbac9c7890`
+- Read on 2026-12-04
+- Fingerprint `02c7d383c252`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

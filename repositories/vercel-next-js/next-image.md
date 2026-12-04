@@ -45,13 +45,13 @@ failing:
 similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/ui/Backdrop.kt:Scrim
   - tusen-ai/naive-ui#src/tree/src/TreeNode.tsx:TreeNode
-  - theKashey/react-remove-scroll#dist/es2015/UI.js:RemoveScroll
   - tailwindlabs/headlessui#packages/@headlessui-react/src/components/transition/transition.tsx:TransitionChild
+  - theKashey/react-remove-scroll#dist/es2015/UI.js:RemoveScroll
   - tailwindlabs/headlessui#playgrounds/react/page-examples/combobox/multi-select.tsx:Home
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f5d37cd8fe7b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 750d1a253b83
 ---
 
 # Image
@@ -81,7 +81,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 45%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 74% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 0 of 3 | 0%, below threshold |
@@ -127,9 +127,7 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -158,10 +156,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Image: [0.93, 0.50] radius: 8, color: #1a7f37
-    Scrim: [0.82, 0.58]
-    TreeNode: [0.36, 0.63]
-    RemoveScroll: [0.18, 0.90]
+    Scrim: [0.82, 0.55]
+    TreeNode: [0.36, 0.66]
     TransitionChild: [0.18, 0.85]
+    RemoveScroll: [0.18, 0.90]
     Home · playground-react +2 tied: [0.16, 0.49]
     RefOptionList: [0.14, 0.75]
     PurePanel: [0.13, 0.84]
@@ -178,8 +176,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | ---: | ---: | :--- |
 | 0.27 | 1 | [Scrim](../leboncoin-spark-android/spark-catalog-scrim.md) |
 | 0.28 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
-| 0.29 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
 | 0.29 | 1 | [TransitionChild](../tailwindlabs-headlessui/headlessui-react-transitionchild.md) |
+| 0.29 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
 | 0.29 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
 | 0.29 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
 | 0.29 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
@@ -226,7 +224,7 @@ This page describes version 16.2.11 (installed). The organization also uses thes
 ## Where these numbers came from
 
 - Source: `dist/esm/client/image-component.js`
-- Read on 2026-12-02
-- Fingerprint `f5d37cd8fe7b`
+- Read on 2026-12-04
+- Fingerprint `750d1a253b83`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

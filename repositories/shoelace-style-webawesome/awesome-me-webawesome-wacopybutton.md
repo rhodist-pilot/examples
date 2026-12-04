@@ -48,9 +48,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/accordion/accordion.ts:WaAccordion
   - shoelace-style/webawesome#packages/webawesome/src/components/timeline-item/timeline-item.ts:WaTimelineItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fd98c4203549
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d0527ef700a5
 ---
 
 # WaCopyButton
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 37%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 84% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -128,12 +128,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | :--- | :--- |
 | `packages/webawesome/src/components/copy-button/copy-button.ts:308` | `no-unused-vars` | error | Catch parameter 'error' is caught but never used. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 11 elements, nested 4 deep: 1 interactive, 1 shown only under a condition, and 5 places where it accepts other content. Read from the source code; the component was never run.
@@ -174,10 +168,10 @@ quadrantChart
     WaToastItem: [0.82, 0.62]
     WaTabGroup: [0.48, 0.59]
     WaAccordionItem: [0.42, 0.47]
-    WaAccordion: [0.27, 0.66]
+    WaAccordion: [0.28, 0.66]
     WaTimelineItem: [0.26, 0.75]
     WaTag: [0.17, 0.63]
-    WaCard: [0.10, 0.54]
+    WaCard: [0.09, 0.54]
     WaStep: [0.08, 0.90]
 ```
 
@@ -192,20 +186,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 1 | [WaToastItem](awesome-me-webawesome-watoastitem.md) |
 | 0.39 | 1 | [WaTabGroup](awesome-me-webawesome-watabgroup.md) |
 | 0.39 | 1 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) |
-| 0.41 | 1 | [WaAccordion](awesome-me-webawesome-waaccordion.md) |
+| 0.40 | 1 | [WaAccordion](awesome-me-webawesome-waaccordion.md) |
 | 0.41 | 1 | [WaTimelineItem](awesome-me-webawesome-watimelineitem.md) |
 | 0.41 | 1 | [WaTag](awesome-me-webawesome-watag.md) |
 | 0.42 | 1 | [WaCard](awesome-me-webawesome-wacard.md) |
 | 0.42 | 1 | [WaStep](awesome-me-webawesome-wastep.md) |
-| 0.43 | 1 | [WaCarousel](awesome-me-webawesome-wacarousel.md) |
 | 0.43 | 1 | [WaCallout](awesome-me-webawesome-wacallout.md) |
+| 0.43 | 1 | [WaCarousel](awesome-me-webawesome-wacarousel.md) |
 | 0.43 | 1 | [WaButtonGroup](awesome-me-webawesome-wabuttongroup.md) |
 | 0.43 | 1 | [WaInclude](awesome-me-webawesome-wainclude.md) |
 | 0.44 | 1 | [WaDropdown](awesome-me-webawesome-wadropdown.md) |
 | 0.44 | 1 | [WaZoomableFrame](awesome-me-webawesome-wazoomableframe.md) |
 | 0.44 | 1 | [WaRandomContent](awesome-me-webawesome-warandomcontent.md) |
 | 0.44 | 1 | [WaSplitPanel](awesome-me-webawesome-wasplitpanel.md) |
-| 0.45 | 1 | [NzSider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsider.md) |
+| 0.44 | 1 | [NzSider](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsider.md) |
 | 0.45 | 1 | [WaTree](awesome-me-webawesome-watree.md) |
 | 0.45 | 1 | [WaToast](awesome-me-webawesome-watoast.md) |
 | 0.45 | 1 | [WaPopup](awesome-me-webawesome-wapopup.md) |
@@ -233,7 +227,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/copy-button/copy-button.ts`
-- Read on 2026-12-02
-- Fingerprint `fd98c4203549`
+- Read on 2026-12-04
+- Fingerprint `d0527ef700a5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

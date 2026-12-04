@@ -43,9 +43,9 @@ similar:
   - tusen-ai/naive-ui#src/data-table/src/HeaderButton/FilterButton.tsx:FilterButton
   - react-component/listy#es/List.js:ListyWithForwardRef
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: cb5bd81da335
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2388da9c5962
 ---
 
 # NzTreeDropIndicator
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -102,12 +102,6 @@ radar-beta
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | Input defaults | API Design | 67% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -132,14 +126,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzTreeDropIndicator: [0.93, 0.50] radius: 8, color: #1a7f37
-    UploadProgress: [0.82, 0.31]
-    NzFormItemFeedbackIcon: [0.16, 0.56]
-    TsConfigProvider: [0.14, 0.26]
-    FilterButton: [0.13, 0.23]
+    UploadProgress: [0.82, 0.37]
+    NzFormItemFeedbackIcon: [0.15, 0.56]
+    TsConfigProvider: [0.13, 0.32]
+    FilterButton: [0.13, 0.29]
     ListyWithForwardRef: [0.12, 0.32]
     ImageIcon: [0.09, 0.10]
     ComboboxPortal +5 tied: [0.09, 0.39]
-    FormItemCol +3 tied: [0.08, 0.37]
+    FormItemCol +3 tied: [0.08, 0.43]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -163,7 +157,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
 | 0.14 | 1 | [NzGraphDefs](ng-zorro-antd-nzgraphdefs.md) |
 | 0.14 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
-| 0.15 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
+| 0.14 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
 | 0.15 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
 | 0.16 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
 | 0.16 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
@@ -175,8 +169,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.16 | 1 | [MotionWrapper](../tusen-ai-naive-ui/naive-ui-motionwrapper.md) |
 | 0.16 | 1 | [NzTabBody](ng-zorro-antd-nztabbody.md) |
 | 0.16 | 1 | [NzEmptySimple](ng-zorro-antd-nzemptysimple.md) |
-| 0.17 | 1 | [TransferList](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
 | 0.17 | 5 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingicon.md) |
+| 0.17 | 1 | [TransferList](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlist-transferlist.md) |
 | 0.17 | 1 | [LoadingButton](../ant-design-x/ant-design-x-loadingbutton.md) |
 
 > [!NOTE]
@@ -186,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/tree/tree-drop-indicator.component.ts`
-- Read on 2026-12-02
-- Fingerprint `cb5bd81da335`
+- Read on 2026-12-04
+- Fingerprint `2388da9c5962`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

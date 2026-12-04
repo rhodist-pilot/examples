@@ -45,9 +45,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/tab-panel/tab-panel.ts:WaTabPanel
   - NG-ZORRO/ng-zorro-antd#components/form/form-control.component.ts:NzFormControl
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: b30a0d086580
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 7d6872375a0f
 ---
 
 # WaDialog
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 188944 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 37097 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -156,13 +150,13 @@ quadrantChart
     y-axis Low quality --> High quality
     WaDialog: [0.93, 0.50] radius: 8, color: #1a7f37
     WaDrawer: [0.82, 0.51]
-    WaPopover: [0.22, 0.20]
-    WaToastItem: [0.18, 0.48]
-    WaTabPanel: [0.11, 0.67]
-    NzFormControl: [0.09, 0.22]
-    WaDropdown: [0.09, 0.38]
-    WaResizeObserver: [0.08, 0.33]
-    NDialog: [0.08, 0.10]
+    WaPopover: [0.22, 0.10]
+    WaToastItem: [0.18, 0.47]
+    WaTabPanel: [0.11, 0.72]
+    NzFormControl: [0.09, 0.13]
+    WaDropdown: [0.09, 0.34]
+    WaResizeObserver: [0.08, 0.27]
+    NDialog: [0.08, 0.17]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -174,7 +168,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.19 | 1 | [WaDrawer](awesome-me-webawesome-wadrawer.md) |
-| 0.41 | 1 | [WaPopover](awesome-me-webawesome-wapopover.md) |
+| 0.40 | 1 | [WaPopover](awesome-me-webawesome-wapopover.md) |
 | 0.42 | 1 | [WaToastItem](awesome-me-webawesome-watoastitem.md) |
 | 0.44 | 1 | [WaTabPanel](awesome-me-webawesome-watabpanel.md) |
 | 0.45 | 1 | [NzFormControl](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformcontrol.md) |
@@ -182,8 +176,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.45 | 1 | [WaResizeObserver](awesome-me-webawesome-waresizeobserver.md) |
 | 0.45 | 1 | [NDialog](../tusen-ai-naive-ui/naive-ui-ndialog.md) |
 | 0.46 | 1 | [WaMutationObserver](awesome-me-webawesome-wamutationobserver.md) |
-| 0.46 | 1 | [WaIntersectionObserver](awesome-me-webawesome-waintersectionobserver.md) |
 | 0.46 | 1 | [WaLightbox](awesome-me-webawesome-walightbox.md) |
+| 0.46 | 1 | [WaIntersectionObserver](awesome-me-webawesome-waintersectionobserver.md) |
 | 0.46 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
 | 0.47 | 1 | [WaInclude](awesome-me-webawesome-wainclude.md) |
 | 0.47 | 1 | [WaTabGroup](awesome-me-webawesome-watabgroup.md) |
@@ -191,19 +185,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.47 | 1 | [NzMenuGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmenugroup.md) |
 | 0.47 | 1 | [WaTimelineItem](awesome-me-webawesome-watimelineitem.md) |
 | 0.48 | 1 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) |
+| 0.48 | 1 | [WaTree](awesome-me-webawesome-watree.md) |
 | 0.48 | 1 | [WaTab](awesome-me-webawesome-watab.md) |
 | 0.48 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
-| 0.48 | 1 | [WaTree](awesome-me-webawesome-watree.md) |
 | 0.48 | 1 | [NzFormLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformlabel.md) |
 | 0.48 | 1 | [ScrollAreaDemoCustom](../huntabyte-bits-ui/docs-scrollareademocustom.md) |
 | 0.48 | 1 | [WaBreadcrumb](awesome-me-webawesome-wabreadcrumb.md) |
 | 0.48 | 1 | [FooterCol](../ng-zorro-ng-zorro-antd/ng-zorro-antd-footercol.md) |
-| 0.48 | 1 | [NzTreeNodeOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodeoption.md) |
 | 0.48 | 1 | [NzSpin](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzspin.md) |
+| 0.48 | 1 | [NzTreeNodeOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztreenodeoption.md) |
 | 0.48 | 1 | [MenuSubTrigger](../huntabyte-bits-ui/bits-ui-menusubtrigger.md) |
 | 0.48 | 1 | [DialogDemoCustom](../huntabyte-bits-ui/docs-dialogdemocustom.md) |
-| 0.48 | 1 | [ContextMenuTrigger](../huntabyte-bits-ui/bits-ui-contextmenutrigger.md) |
 | 0.48 | 1 | [AvatarGroup](../tusen-ai-naive-ui/naive-ui-generic-avatargroup-avatargroup.md) |
+| 0.48 | 1 | [ContextMenuTrigger](../huntabyte-bits-ui/bits-ui-contextmenutrigger.md) |
 | 0.49 | 1 | [WaProgressBar](awesome-me-webawesome-waprogressbar.md) |
 | 0.49 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
 | 0.49 | 1 | [NzListItemExtra](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemextra.md) |
@@ -211,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.49 | 1 | [WaTooltip](awesome-me-webawesome-watooltip.md) |
 | 0.49 | 1 | [WaComparison](awesome-me-webawesome-wacomparison.md) |
 | 0.49 | 1 | [DndContext](../clauderic-dnd-kit/dnd-kit-core-dndcontext.md) |
-| 0.49 | 1 | [ScrollAreaScrollbarShared](../huntabyte-bits-ui/bits-ui-scrollareascrollbarshared.md) |
+| 0.49 | 1 | [RootLayout](../tailwindlabs-headlessui/playground-react-rootlayout.md) |
 
 > [!NOTE]
 >
@@ -220,7 +214,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/dialog/dialog.ts`
-- Read on 2026-12-02
-- Fingerprint `b30a0d086580`
+- Read on 2026-12-04
+- Fingerprint `7d6872375a0f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

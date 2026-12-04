@@ -46,9 +46,9 @@ similar:
   - ant-design/ant-design#components/drawer/DrawerPanel.tsx:DrawerPanel
   - ant-design/ant-design#components/list/Item.tsx:Meta
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1d4b2e9fe9c8
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d05a9e769215
 ---
 
 # Transfer.List
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 91% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 64%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 40%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 33%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -133,7 +133,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -163,9 +162,9 @@ quadrantChart
     Transfer: [0.50, 0.50]
     FilterDropdown: [0.21, 0.10]
     DrawerPanel: [0.19, 0.45]
-    Meta: [0.15, 0.51]
-    ItemHolder: [0.15, 0.13]
-    ListItem · antd: [0.14, 0.22]
+    Meta: [0.16, 0.51]
+    ItemHolder: [0.15, 0.30]
+    ListItem · antd: [0.15, 0.22]
     Watermark: [0.08, 0.50]
 ```
 
@@ -199,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.50 | 1 | [Transfer.Operation](antd-transfer-operation.md) |
 | 0.50 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
 | 0.50 | 1 | [Carousel](antd-carousel.md) |
-| 0.50 | 1 | [Autofill](../leboncoin-spark-android/spark-core-autofill.md) |
+| 0.51 | 1 | [Autofill](../leboncoin-spark-android/spark-core-autofill.md) |
 | 0.51 | 1 | [Cascader](antd-cascader.md) |
 | 0.51 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
 | 0.51 | 1 | [FixedHolder](../react-component-table/rc-component-table-fixedholder.md) |
@@ -221,7 +220,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/transfer/Section.tsx`
-- Read on 2026-12-02
-- Fingerprint `1d4b2e9fe9c8`
+- Read on 2026-12-04
+- Fingerprint `d05a9e769215`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

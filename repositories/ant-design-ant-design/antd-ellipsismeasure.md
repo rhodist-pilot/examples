@@ -48,9 +48,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/homepage/card-timer.svelte:CardTimer
   - huntabyte/bits-ui#docs/src/lib/components/examples/command/raycast/sub-item.svelte:SubItem
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2b05fffdd6f1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6fb5b84cb75f
 ---
 
 # EllipsisMeasure
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 25%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
@@ -94,7 +94,7 @@ radar-beta
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
 | Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
+| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
 | Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
 | Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
@@ -146,7 +146,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -178,14 +177,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     EllipsisMeasure: [0.93, 0.50] radius: 8, color: #1a7f37
-    CardHeading: [0.82, 0.70]
-    Field: [0.81, 0.84]
-    Toaster: [0.61, 0.69]
+    CardHeading: [0.82, 0.81]
+    Field: [0.81, 0.78]
+    Toaster: [0.60, 0.65]
     CardTimer: [0.49, 0.52]
-    SubItem: [0.24, 0.65]
-    AccessibleIcon: [0.18, 0.90]
-    ProgressTrackerIndicatorView: [0.18, 0.64]
-    TabBackgroundLineDeprecated: [0.08, 0.83]
+    SubItem: [0.24, 0.62]
+    ProgressTrackerIndicatorView: [0.20, 0.77]
+    AccessibleIcon: [0.18, 0.83]
+    TabBackgroundLineDeprecated: [0.08, 0.90]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -196,22 +195,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.39 | 1 | [CardHeading](../leboncoin-spark-android/spark-cardheading.md) |
+| 0.38 | 1 | [CardHeading](../leboncoin-spark-android/spark-cardheading.md) |
 | 0.39 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
 | 0.39 | 1 | [Toaster](../timolins-react-hot-toast/react-hot-toast-toaster.md) |
 | 0.40 | 1 | [CardTimer](../huntabyte-bits-ui/docs-cardtimer.md) |
 | 0.40 | 1 | [SubItem](../huntabyte-bits-ui/docs-subitem.md) |
+| 0.40 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
 | 0.41 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
-| 0.41 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
 | 0.41 | 1 | [TabBackgroundLineDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabbackgroundlinedeprecated.md) |
 | 0.41 | 1 | [CardAir](../huntabyte-bits-ui/docs-cardair.md) |
-| 0.41 | 1 | [Item · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-raycast-item-item.md) |
 | 0.41 | 1 | [StatusProvider](antd-statusprovider.md) |
+| 0.41 | 1 | [Item · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-raycast-item-item.md) |
 | 0.41 | 1 | [Item · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-item-item.md) |
 | 0.41 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
 | 0.41 | 1 | [CalendarDemoPresets](../huntabyte-bits-ui/docs-calendardemopresets.md) |
 | 0.41 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
-| 0.42 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
+| 0.41 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
 | 0.42 | 1 | [NavigationBarItemLayout](../leboncoin-spark-android/spark-catalog-navigationbaritemlayout.md) |
 | 0.42 | 1 | [Autofill](../leboncoin-spark-android/spark-core-autofill.md) |
 | 0.42 | 1 | [Item · antd](antd-item.md) |
@@ -219,21 +218,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [Row](antd-components-descriptions-row-row.md) |
 | 0.42 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
 | 0.42 | 1 | [SidebarNavItems](../huntabyte-bits-ui/docs-sidebarnavitems.md) |
+| 0.42 | 1 | [BadgedBoxIntentPreview](../leboncoin-spark-android/spark-badgedboxintentpreview.md) |
 | 0.42 | 1 | [SparkBadgedBox](../leboncoin-spark-android/spark-sparkbadgedbox.md) |
 | 0.42 | 1 | [Transfer.Operation](antd-transfer-operation.md) |
-| 0.42 | 1 | [BadgedBoxIntentPreview](../leboncoin-spark-android/spark-badgedboxintentpreview.md) |
 | 0.42 | 2 | [AnimatedButtons](../leboncoin-spark-web/spark-animatedbuttons.md), [Carousel.Viewport](../leboncoin-spark-web/spark-ui-components-carousel-viewport.md) |
 | 0.42 | 1 | [Icon](../leboncoin-spark-web/spark-ui-components-icon.md) |
 | 0.42 | 1 | [SidebarNavMainItems](../huntabyte-bits-ui/docs-sidebarnavmainitems.md) |
-| 0.42 | 1 | [PaginationProvider](../leboncoin-spark-web/spark-ui-components-paginationprovider.md) |
 | 0.42 | 1 | [AvatarLetterState](../leboncoin-spark-android/spark-avatarletterstate.md) |
+| 0.42 | 1 | [PaginationProvider](../leboncoin-spark-web/spark-ui-components-paginationprovider.md) |
 | 0.42 | 1 | [Skeleton.Node](antd-skeleton-node.md) |
 | 0.42 | 1 | [ComponentDecisionTree](../leboncoin-spark-web/spark-componentdecisiontree.md) |
-| 0.42 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
 | 0.42 | 1 | [CardSound](../huntabyte-bits-ui/docs-cardsound.md) |
-| 0.42 | 1 | [TabLayout](../leboncoin-spark-android/spark-tablayout.md) |
+| 0.42 | 2 | [FileUpload.Context](../leboncoin-spark-web/spark-ui-components-fileupload-context.md), [FormField.Control](../leboncoin-spark-web/spark-ui-components-formfield-control.md) |
+| 0.42 | 1 | [EaseCurvePreview](../leboncoin-spark-web/spark-easecurvepreview.md) |
 | 0.42 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
-| 0.42 | 1 | [StarUIView](../leboncoin-spark-ios/spark-staruiview.md) |
+| 0.42 | 1 | [TabLayout](../leboncoin-spark-android/spark-tablayout.md) |
 
 > [!NOTE]
 >
@@ -242,7 +241,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/typography/Base/Ellipsis.tsx`
-- Read on 2026-12-02
-- Fingerprint `2b05fffdd6f1`
+- Read on 2026-12-04
+- Fingerprint `6fb5b84cb75f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

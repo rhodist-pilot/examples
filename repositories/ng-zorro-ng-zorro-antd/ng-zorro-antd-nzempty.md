@@ -47,9 +47,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/spin/spin.component.ts:NzSpin
   - NG-ZORRO/ng-zorro-antd#components/graph/graph-edge.component.ts:NzGraphEdge
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ed8fe5151152
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 5bc0eb1f6e3e
 ---
 
 # NzEmpty
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 44%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 17%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -119,12 +119,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Bundle size | Performance | 0% | Raw bundle is 75987 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 24% | Gzipped bundle is 12919 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 7 elements, nested 3 deep: 0 interactive, 5 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -158,12 +152,12 @@ quadrantChart
     y-axis Low quality --> High quality
     NzEmpty: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSpace: [0.82, 0.36]
-    NzStatistic: [0.64, 0.40]
+    NzStatistic: [0.65, 0.40]
     NzGraphNode: [0.62, 0.37]
     NzSpin: [0.60, 0.50]
     NzGraphEdge: [0.19, 0.37]
     Avatar: [0.10, 0.49]
-    NzStep: [0.09, 0.10]
+    NzStep: [0.10, 0.10]
     NzCardMeta: [0.08, 0.62]
 ```
 
@@ -188,8 +182,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [PasswordToggleField](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefield.md) |
 | 0.32 | 1 | [NzDivider](ng-zorro-antd-nzdivider.md) |
 | 0.32 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
-| 0.32 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
 | 0.32 | 1 | [NzTreeView](ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) |
+| 0.32 | 1 | [Collapsible](../radix-ui-primitives/radix-ui-react-collapsible-collapsible.md) |
 | 0.33 | 1 | [NzRibbon](ng-zorro-antd-nzribbon.md) |
 | 0.33 | 1 | [NzListItemMeta](ng-zorro-antd-nzlistitemmeta.md) |
 | 0.33 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
@@ -197,7 +191,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [NzListEmpty](ng-zorro-antd-nzlistempty.md) |
 | 0.33 | 1 | [Typography.Text](../ant-design-ant-design/antd-typography-text.md) |
 | 0.33 | 1 | [NzSelectPlaceholder](ng-zorro-antd-nzselectplaceholder.md) |
-| 0.34 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
+| 0.33 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.34 | 1 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) |
 | 0.34 | 1 | [Card](../leboncoin-spark-web/spark-ui-components-card.md) |
 | 0.34 | 2 | [Combobox](../leboncoin-spark-web/spark-ui-components-combobox.md), [Dropdown](../leboncoin-spark-web/spark-ui-components-dropdown.md) |
@@ -222,7 +216,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/empty/empty.component.ts`
-- Read on 2026-12-02
-- Fingerprint `ed8fe5151152`
+- Read on 2026-12-04
+- Fingerprint `5bc0eb1f6e3e`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

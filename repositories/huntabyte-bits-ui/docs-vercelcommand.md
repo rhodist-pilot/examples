@@ -43,9 +43,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-thumb-labels.svelte:SliderDemoThumbLabels
   - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo-tick-labels.svelte:SliderDemoTickLabels
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 29a3ca5055e9
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e3fee85ecbda
 ---
 
 # VercelCommand
@@ -152,7 +152,7 @@ quadrantChart
     TooltipDemoCustomAnchor: [0.15, 0.49]
     CommandGridDemo: [0.13, 0.47]
     BitsConfigDirInheritTest: [0.09, 0.90]
-    CalendarDemoPresets: [0.08, 0.36]
+    SliderInAccordionTest: [0.08, 0.77]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -170,8 +170,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.18 | 1 | [TooltipDemoCustomAnchor](docs-tooltipdemocustomanchor.md) |
 | 0.18 | 1 | [CommandGridDemo](docs-commandgriddemo.md) |
 | 0.18 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
-| 0.18 | 1 | [CalendarDemoPresets](docs-calendardemopresets.md) |
 | 0.18 | 1 | [SliderInAccordionTest](../sveltejs-kit/tests-sliderinaccordiontest.md) |
+| 0.18 | 1 | [CalendarDemoPresets](docs-calendardemopresets.md) |
 | 0.18 | 1 | [DropdownMenuScrollPaddingTest](../sveltejs-kit/tests-dropdownmenuscrollpaddingtest.md) |
 | 0.19 | 1 | [DatePickerDemo](docs-datepickerdemo.md) |
 | 0.19 | 1 | [ToggleDemo](docs-toggledemo.md) |
@@ -187,8 +187,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) |
 | 0.21 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.21 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
+| 0.21 | 1 | [OpenInStackblitz](docs-openinstackblitz.md) |
 | 0.22 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
-| 0.22 | 1 | [OpenInStackblitz](docs-openinstackblitz.md) |
 | 0.22 | 1 | [CommandFlatScrollTest](../sveltejs-kit/tests-commandflatscrolltest.md) |
 | 0.22 | 4 | [SelectDemo](docs-selectdemo.md), [SelectDemoAutoScrollDelay](docs-selectdemoautoscrolldelay.md), [SelectDemoCustomValue](docs-selectdemocustomvalue.md), [SelectDemoMultiple](docs-selectdemomultiple.md) |
 | 0.22 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
@@ -202,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/examples/command/vercel/vercel-command.svelte`
-- Read on 2026-12-02
-- Fingerprint `29a3ca5055e9`
+- Read on 2026-12-04
+- Fingerprint `e3fee85ecbda`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

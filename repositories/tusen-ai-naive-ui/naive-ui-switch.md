@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 60.3
+score: 61.69
 dimensions:
   accessibility: 0.72
   api-design: 0.657
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.2222
-findings: 18
+  versioning: 0.6667
+findings: 17
 failing:
   - changelog
   - component-description
@@ -35,7 +35,6 @@ failing:
   - form-integration
   - input-documentation
   - semantic-elements
-  - semver-compliance
   - simple-functions
   - test-existence
   - typed-inputs
@@ -48,14 +47,14 @@ similar:
   - tusen-ai/naive-ui#src/dynamic-tags/src/DynamicTags.tsx:DynamicTags
   - tusen-ai/naive-ui#src/slider/src/Slider.tsx:Slider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 53d49d6fd211
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: "97e136969341"
 ---
 
 # Switch
 
-[← all components](../../README.md) · 60.3 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 61.7 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -65,7 +64,7 @@ fingerprint: 53d49d6fd211
 radar-beta
   title Switch
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Switch"]{0.720, 1.000, 0.657, 0.143, 0.000, 0.500, 0.750, 1.000, 0.786, 0.600, 0.222, 1.000}
+  curve c["Switch"]{0.720, 1.000, 0.657, 0.143, 0.000, 0.500, 0.750, 1.000, 0.786, 0.600, 0.667, 1.000}
   max 1
   min 0
   showLegend false
@@ -80,11 +79,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 79% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
-| Versioning & Stability | 0.03 | 50% | 1 of 3 | 22%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 3 | 67% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -103,7 +102,6 @@ radar-beta
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: size, value, loading, defaultValue, disabled, round, onUpdate:value, onUpdateValue, checkedValue, uncheckedValue, railStyle, rubberBand, spinProps, onChange. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
@@ -118,9 +116,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -156,14 +152,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Switch · naive-ui: [0.93, 0.50] radius: 8, color: #1a7f37
-    Checkbox: [0.82, 0.59]
-    Transfer · naive-ui: [0.71, 0.58]
-    Transfer · naive-ui: [0.68, 0.48]
-    DynamicTags: [0.39, 0.39]
-    Slider: [0.29, 0.18]
-    RadioGroup: [0.15, 0.55]
+    Checkbox: [0.82, 0.64]
+    Transfer · naive-ui: [0.71, 0.65]
+    Transfer · naive-ui: [0.67, 0.54]
+    DynamicTags: [0.40, 0.43]
+    Slider: [0.28, 0.19]
+    RadioGroup: [0.16, 0.61]
     InputNumber: [0.15, 0.10]
-    PopselectPanel: [0.08, 0.55]
+    PopselectPanel: [0.08, 0.61]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -200,8 +196,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.49 | 1 | [ColorInputUnit](naive-ui-colorinputunit.md) |
 | 0.50 | 1 | [TreeSelect](naive-ui-treeselect.md) |
 | 0.50 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
-| 0.50 | 1 | [Tabs](naive-ui-tabs.md) |
 | 0.50 | 1 | [TransferHeader](naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
+| 0.50 | 1 | [Tabs](naive-ui-tabs.md) |
 | 0.50 | 1 | [Progress](naive-ui-progress.md) |
 | 0.50 | 1 | [AutoComplete](naive-ui-autocomplete.md) |
 | 0.50 | 1 | [ColorPickerTrigger](naive-ui-colorpickertrigger.md) |
@@ -211,8 +207,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.50 | 1 | [WaLightboxItem](../shoelace-style-webawesome/awesome-me-webawesome-walightboxitem.md) |
 | 0.50 | 1 | [Month](naive-ui-month.md) |
 | 0.50 | 1 | [Badge](naive-ui-badge.md) |
-| 0.50 | 1 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) |
 | 0.50 | 1 | [Empty](naive-ui-src-empty-src-empty-empty.md) |
+| 0.50 | 1 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) |
 
 > [!NOTE]
 >
@@ -221,7 +217,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/switch/src/Switch.tsx`
-- Read on 2026-12-02
-- Fingerprint `53d49d6fd211`
+- Read on 2026-12-04
+- Fingerprint `97e136969341`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

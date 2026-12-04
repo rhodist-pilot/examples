@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 46.41
+version: 5.1.0
+score: 53.16
 dimensions:
   accessibility: null
   api-design: 0.75
@@ -15,13 +15,13 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 0.5
   security: 1
   testing: 0
-  token-compliance: 0.4
+  token-compliance: 1
   versioning: null
-findings: 15
+findings: 14
 failing:
   - component-description
   - composed-content
@@ -32,7 +32,6 @@ failing:
   - few-runtime-dependencies
   - input-documentation
   - pluralization
-  - spacing-tokens
   - state-coverage
   - style-overrides
   - test-existence
@@ -42,17 +41,17 @@ similar:
   - leboncoin/spark-android#catalog/src/main/kotlin/com/adevinta/spark/catalog/BenchmarkIconsActivity.kt:BenchmarkIconsGrid
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/tabbar/CatalogTabBar.kt:AppIcon
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/scenarios/components/ComboBoxScenarios.kt:ComboBoxFilterScenario
-  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/ComponentsScreen.kt:ComponentsScreen
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/icons/IconPickerDialog.kt:IconPickerDialog
+  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/ComponentsScreen.kt:ComponentsScreen
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 8b74a764dfa5
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f8e0309a9b78
 ---
 
 # ComponentsListScreen
 
-[← all components](../../README.md) · 46.4 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 53.2 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -62,7 +61,7 @@ fingerprint: 8b74a764dfa5
 radar-beta
   title ComponentsListScreen
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ComponentsListScreen"]{0.400, 0.750, 0.071, 0.000, 0.333, 1.000, 1.000, 0.000, 0.500, 0.375, 1.000}
+  curve c["ComponentsListScreen"]{1.000, 0.750, 0.071, 0.000, 0.000, 1.000, 1.000, 0.000, 0.500, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,13 +70,13 @@ radar-beta
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
 | Accessibility | 0.15 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.12 | 60% | 1 of 2 | 40%, below threshold |
+| Design Token Compliance | 0.12 | 60% | 2 of 2 | 100% |
 | API Design | 0.10 | 70% | 3 of 5 | 75% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -98,7 +97,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 19 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: components, onExampleSectionClick, contentPadding. |
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from one. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
@@ -112,7 +110,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,7 +124,7 @@ LazyVerticalGrid  4 styles
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [TrackScrollJank](spark-catalog-trackscrolljank.md) | — | 57.5 |
+| [TrackScrollJank](spark-catalog-trackscrolljank.md) | — | 55.4 |
 
 ## How it compares
 
@@ -137,14 +134,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ComponentsListScreen: [0.93, 0.50] radius: 8, color: #1a7f37
-    BenchmarkIconsGrid: [0.82, 0.33]
-    AppIcon: [0.23, 0.59]
-    ComboBoxFilterScenario: [0.15, 0.68]
-    ComponentsScreen: [0.14, 0.83]
-    IconPickerDialog: [0.14, 0.68]
-    PlaceholderScenario: [0.08, 0.42]
+    BenchmarkIconsGrid: [0.82, 0.32]
+    AppIcon: [0.24, 0.32]
+    ComboBoxFilterScenario: [0.15, 0.48]
+    IconPickerDialog: [0.14, 0.84]
+    ComponentsScreen: [0.13, 0.78]
+    PlaceholderScenario: [0.09, 0.48]
+    TagList: [0.08, 0.73]
     Example: [0.08, 0.90]
-    TagList: [0.08, 0.76]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -158,11 +155,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.26 | 1 | [BenchmarkIconsGrid](catalog-benchmarkiconsgrid.md) |
 | 0.33 | 1 | [AppIcon](spark-catalog-appicon.md) |
 | 0.34 | 1 | [ComboBoxFilterScenario](spark-catalog-comboboxfilterscenario.md) |
-| 0.34 | 1 | [ComponentsScreen](spark-catalog-componentsscreen.md) |
 | 0.34 | 1 | [IconPickerDialog](spark-catalog-iconpickerdialog.md) |
+| 0.34 | 1 | [ComponentsScreen](spark-catalog-componentsscreen.md) |
 | 0.35 | 1 | [PlaceholderScenario](spark-catalog-placeholderscenario.md) |
-| 0.35 | 1 | [Example](spark-catalog-example.md) |
 | 0.35 | 1 | [TagList](../acme-design-system/acmetag-taglist.md) |
+| 0.35 | 1 | [Example](spark-catalog-example.md) |
 | 0.35 | 1 | [ConfiguratorComponentScreen](spark-catalog-configuratorcomponentscreen.md) |
 | 0.35 | 3 | [DimsView](../leboncoin-spark-ios/sparkdemo-dimsview.md), [ElevationView](../leboncoin-spark-ios/sparkdemo-elevationview.md), [LayoutView](../leboncoin-spark-ios/sparkdemo-layoutview.md) |
 | 0.35 | 5 | [CustomItemsDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-customitemsdropdown.md), [CustomItemsDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-customitemsdropdown.md), [MultiSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-multiselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-catalog-examples-samples-text-dropdownexamples-5b36760d-singleselectdropdown.md), [SingleSelectDropdown · spark-catalog](spark-catalog-examples-samples-textfields-dropdownexamples-26e1661a-singleselectdropdown.md) |
@@ -172,11 +169,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [Projects](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-vercel-projects-projects.md) |
 | 0.35 | 3 | [DateField](../huntabyte-bits-ui/docs-datefield.md), [TooltipDemoSingleton](../huntabyte-bits-ui/docs-tooltipdemosingleton.md), [TooltipDemoSingletonForceMount](../huntabyte-bits-ui/docs-tooltipdemosingletonforcemount.md) |
 | 0.36 | 1 | [TooltipTetherRegistryTest](../sveltejs-kit/tests-tooltiptetherregistrytest.md) |
+| 0.36 | 1 | [CalendarSelectsTest](../sveltejs-kit/tests-calendarselectstest.md) |
 | 0.36 | 1 | [SingleChoiceComboBoxFilteringSample](spark-singlechoicecomboboxfilteringsample.md) |
 | 0.36 | 1 | [SelectDemoTransition](../huntabyte-bits-ui/docs-selectdemotransition.md) |
-| 0.36 | 1 | [CalendarSelectsTest](../sveltejs-kit/tests-calendarselectstest.md) |
 | 0.36 | 1 | [ColorPickerDialog](spark-catalog-colorpickerdialog.md) |
-| 0.36 | 1 | [ConfiguratorComponentsScreen](spark-catalog-configuratorcomponentsscreen.md) |
+| 0.36 | 1 | [SingleExampleShowcase](catalog-singleexampleshowcase.md) |
 
 > [!NOTE]
 >
@@ -185,7 +182,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/ComponentsScreen.kt`
-- Read on 2026-12-02
-- Fingerprint `8b74a764dfa5`
+- Read on 2026-12-04
+- Fingerprint `f8e0309a9b78`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

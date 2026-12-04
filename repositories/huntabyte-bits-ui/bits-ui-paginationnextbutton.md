@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/radio-group/components/radio-group-item.svelte:RadioGroupItem
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/tabs/components/tabs-trigger.svelte:TabsTrigger
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: da744cd29e90
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 84afe1121bf0
 ---
 
 # PaginationNextButton
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 50% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -107,12 +107,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 56% | The component delivers 79.1 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -179,9 +173,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 1 | [Switch](bits-ui-switch.md) |
 | 0.17 | 1 | [ToolbarLink](bits-ui-toolbarlink.md) |
 | 0.19 | 5 | [AccordionContent](bits-ui-accordioncontent.md), [CollapsibleContent](bits-ui-collapsiblecontent.md), [CommandGroup](bits-ui-commandgroup.md), [Separator](bits-ui-separator.md), [Toolbar](bits-ui-toolbar.md) |
-| 0.19 | 1 | [Checkbox](bits-ui-checkbox.md) |
 | 0.19 | 3 | [AccordionItem](bits-ui-accordionitem.md), [RatingGroupItem](bits-ui-ratinggroupitem.md), [TabsContent](bits-ui-tabscontent.md) |
-| 0.20 | 1 | [ScrollArea](bits-ui-scrollarea.md) |
+| 0.19 | 1 | [ScrollArea](bits-ui-scrollarea.md) |
+| 0.19 | 1 | [Checkbox](bits-ui-checkbox.md) |
 | 0.20 | 4 | [AccordionHeader](bits-ui-accordionheader.md), [CommandLoading](bits-ui-commandloading.md), [DialogTitle](bits-ui-dialogtitle.md), [MenuItem](bits-ui-menuitem.md) |
 
 > [!NOTE]
@@ -191,7 +185,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/pagination/components/pagination-next-button.svelte`
-- Read on 2026-12-02
-- Fingerprint `da744cd29e90`
+- Read on 2026-12-04
+- Fingerprint `84afe1121bf0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

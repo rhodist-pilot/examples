@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 62.95
+version: 5.1.0
+score: 60.97
 dimensions:
   accessibility: null
   api-design: 1
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.0714
   i18n: 0
-  performance: 0.3334
+  performance: 0
   resilience: 0.5
   security: 1
   testing: 0
@@ -41,14 +41,14 @@ similar:
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/modal/ModalConfigurator.kt:SupportButton
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/component/Component.kt:Component
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 2a5a602dffc4
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0be616354a00
 ---
 
 # IconsScreen
 
-[← all components](../../README.md) · 63.0 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 61.0 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -58,7 +58,7 @@ fingerprint: 2a5a602dffc4
 radar-beta
   title IconsScreen
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["IconsScreen"]{1.000, 1.000, 0.071, 0.000, 0.333, 1.000, 1.000, 0.000, 0.500, 1.000, 1.000}
+  curve c["IconsScreen"]{1.000, 1.000, 0.071, 0.000, 0.000, 1.000, 1.000, 0.000, 0.500, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -71,9 +71,9 @@ radar-beta
 | API Design | 0.10 | 70% | 4 of 4 | 100% |
 | Documentation | 0.10 | 70% | 1 of 6 | 7%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 50% |
 | Composition & Integration | 0.03 | 50% | 2 of 2 · 1 could not be checked | 100% |
@@ -107,7 +107,6 @@ The audit could not do everything these checks need, so they are left out of the
 - **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,14 +126,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     IconsScreen: [0.93, 0.50] radius: 8, color: #1a7f37
-    MainButton · spark-catalog +1 tied: [0.82, 0.56]
-    MainButton · spark-catalog +1 tied: [0.71, 0.57]
-    Component: [0.70, 0.57]
-    IconDemoScreen: [0.45, 0.48]
-    ComponentsScreen: [0.31, 0.49]
-    ContextMenuTrigger: [0.11, 0.48]
-    ComponentsListScreen: [0.08, 0.41]
-    ChipDashed: [0.08, 0.90]
+    MainButton · spark-catalog +1 tied: [0.82, 0.77]
+    MainButton · spark-catalog +1 tied: [0.74, 0.80]
+    Component: [0.73, 0.82]
+    IconDemoScreen: [0.55, 0.41]
+    ComponentsScreen: [0.45, 0.44]
+    ContextMenuTrigger: [0.30, 0.53]
+    ComponentsListScreen: [0.27, 0.10]
+    ConfiguratorComponentsScreen: [0.08, 0.23]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -152,26 +151,24 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [ComponentsScreen](spark-catalog-componentsscreen.md) |
 | 0.26 | 1 | [ContextMenuTrigger](../mui-base-ui/base-ui-react-contextmenutrigger.md) |
 | 0.26 | 1 | [ComponentsListScreen](spark-catalog-spark-catalog-configurator-componentsscreen-b250e923-componentslistscreen.md) |
-| 0.26 | 1 | [ChipDashed](spark-chipdashed.md) |
 | 0.28 | 1 | [ConfiguratorComponentsScreen](spark-catalog-configuratorcomponentsscreen.md) |
 | 0.28 | 1 | [NavHostSpark](spark-catalog-navhostspark.md) |
 | 0.28 | 2 | [ProgressTrackerColumn](spark-progresstrackercolumn.md), [ProgressTrackerRow](spark-progresstrackerrow.md) |
 | 0.28 | 1 | [IconExampleScreen](spark-catalog-iconexamplescreen.md) |
 | 0.28 | 1 | [Icon](spark-core-icon.md) |
 | 0.29 | 1 | [ExampleItem](spark-catalog-exampleitem.md) |
-| 0.29 | 1 | [ThemePicker](spark-catalog-themepicker.md) |
-| 0.29 | 1 | [PureList](../ant-design-ant-design/antd-components-notification-purelist-purelist.md) |
 | 0.29 | 1 | [CalendarSelectsTest](../sveltejs-kit/tests-calendarselectstest.md) |
-| 0.29 | 20 | [AccordionHeader](../mui-base-ui/base-ui-react-accordionheader.md), [ComboboxArrow](../mui-base-ui/base-ui-react-comboboxarrow.md), [ComboboxBackdrop](../mui-base-ui/base-ui-react-comboboxbackdrop.md), [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md), [ComboboxInputGroup](../mui-base-ui/base-ui-react-comboboxinputgroup.md), [ComboboxLabel](../mui-base-ui/base-ui-react-comboboxlabel.md) and 14 more |
+| 0.29 | 1 | [ThemePicker](spark-catalog-themepicker.md) |
+| 0.29 | 22 | [AccordionHeader](../mui-base-ui/base-ui-react-accordionheader.md), [ComboboxArrow](../mui-base-ui/base-ui-react-comboboxarrow.md), [ComboboxBackdrop](../mui-base-ui/base-ui-react-comboboxbackdrop.md), [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md), [ComboboxInputGroup](../mui-base-ui/base-ui-react-comboboxinputgroup.md), [ComboboxLabel](../mui-base-ui/base-ui-react-comboboxlabel.md) and 16 more |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 20. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 22. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/icons/IconsScreen.kt`
-- Read on 2026-12-02
-- Fingerprint `2a5a602dffc4`
+- Read on 2026-12-04
+- Fingerprint `0be616354a00`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

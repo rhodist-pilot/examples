@@ -44,9 +44,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/badge/ribbon.component.ts:NzRibbon
   - NG-ZORRO/ng-zorro-antd#components/alert/alert-marquee.component.ts:NzAlertMarquee
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 47a3fb665f5a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4d3b4b540323
 ---
 
 # WaLightboxItem
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -91,7 +91,7 @@ radar-beta
 | :--- | :--- | ---: | :--- | :--- |
 | Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 14 runtime dependencies against a threshold of 3. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put what the page passes — its attributes on the web, the modifier in Jetpack Compose — on the element that carries the component's role, or accept a label and a description as inputs and set them there. |
+| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
 | Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). |
 | Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -112,12 +112,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 126384 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 28% | Gzipped bundle is 25046 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -153,7 +147,7 @@ quadrantChart
     NzRibbon: [0.23, 0.46]
     NzAlertMarquee: [0.18, 0.68]
     NzAnchorLink: [0.14, 0.45]
-    MobileLink: [0.10, 0.10]
+    MobileLink: [0.09, 0.10]
     WaTabPanel: [0.08, 0.46]
 ```
 
@@ -172,21 +166,21 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
 | 0.40 | 1 | [NzAnchorLink](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzanchorlink.md) |
 | 0.40 | 1 | [MobileLink](../huntabyte-bits-ui/docs-mobilelink.md) |
-| 0.41 | 1 | [WaTabPanel](awesome-me-webawesome-watabpanel.md) |
+| 0.40 | 1 | [WaTabPanel](awesome-me-webawesome-watabpanel.md) |
 | 0.41 | 1 | [WaTimelineItem](awesome-me-webawesome-watimelineitem.md) |
 | 0.41 | 1 | [A](../huntabyte-bits-ui/docs-a.md) |
 | 0.41 | 1 | [WaBreadcrumb](awesome-me-webawesome-wabreadcrumb.md) |
 | 0.41 | 1 | [WaQrCode](awesome-me-webawesome-waqrcode.md) |
 | 0.41 | 1 | [WaTab](awesome-me-webawesome-watab.md) |
-| 0.41 | 1 | [FooterItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-footeritem.md) |
 | 0.41 | 1 | [WaOption](awesome-me-webawesome-waoption.md) |
+| 0.41 | 1 | [FooterItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-footeritem.md) |
 | 0.42 | 1 | [WaCheckboxGroup](awesome-me-webawesome-wacheckboxgroup.md) |
 | 0.42 | 1 | [Card](../leboncoin-spark-web/spark-documentation-helpers-card-index-card.md) |
 | 0.42 | 1 | [WaProgressBar](awesome-me-webawesome-waprogressbar.md) |
 | 0.42 | 1 | [UploadFile](../tusen-ai-naive-ui/naive-ui-uploadfile.md) |
 | 0.42 | 1 | [Arrow](../huntabyte-bits-ui/bits-ui-arrow.md) |
-| 0.43 | 1 | [WaProgressRing](awesome-me-webawesome-waprogressring.md) |
-| 0.43 | 1 | [WaButtonGroup](awesome-me-webawesome-wabuttongroup.md) |
+| 0.42 | 1 | [WaButtonGroup](awesome-me-webawesome-wabuttongroup.md) |
+| 0.42 | 1 | [WaProgressRing](awesome-me-webawesome-waprogressring.md) |
 | 0.43 | 1 | [CommandLinkItem](../huntabyte-bits-ui/bits-ui-commandlinkitem.md) |
 | 0.43 | 1 | [MultipleCircle](../tusen-ai-naive-ui/naive-ui-multiplecircle.md) |
 | 0.43 | 1 | [Link](../tusen-ai-naive-ui/naive-ui-link.md) |
@@ -194,8 +188,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [WaDivider](awesome-me-webawesome-wadivider.md) |
 | 0.43 | 1 | [Menu.LinkItem](../leboncoin-spark-web/spark-ui-components-menu-linkitem.md) |
 | 0.43 | 1 | [Circle](../tusen-ai-naive-ui/naive-ui-circle.md) |
-| 0.44 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
-| 0.44 | 1 | [TextLinkUIView](../leboncoin-spark-ios/spark-textlinkuiview.md) |
+| 0.43 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
 | 0.44 | 1 | [WaBadge](awesome-me-webawesome-wabadge.md) |
 | 0.44 | 1 | [GithubButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-githubbutton.md) |
 | 0.44 | 1 | [FloatingPortal](../mui-base-ui/base-ui-react-floatingportal.md) |
@@ -204,6 +197,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [Affix](../tusen-ai-naive-ui/naive-ui-affix.md) |
 | 0.44 | 1 | [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) |
 | 0.44 | 1 | [WaScroller](awesome-me-webawesome-wascroller.md) |
+| 0.44 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
 
 > [!NOTE]
 >
@@ -212,7 +206,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/lightbox-item/lightbox-item.ts`
-- Read on 2026-12-02
-- Fingerprint `47a3fb665f5a`
+- Read on 2026-12-04
+- Fingerprint `4d3b4b540323`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

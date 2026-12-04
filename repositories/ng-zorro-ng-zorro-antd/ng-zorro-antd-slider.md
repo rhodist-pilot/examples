@@ -45,9 +45,9 @@ similar:
   - ant-design/ant-design#components/color-picker/components/ColorPresets.tsx:ColorPresets
   - NG-ZORRO/ng-zorro-antd#components/table/src/addon/selection.component.ts:NzTableSelection
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ee3962eea0dd
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 2ed2feedfb22
 ---
 
 # Slider
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -105,12 +105,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -161,7 +155,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.19 | 1 | [NgAntdColorPicker](ng-zorro-antd-ngantdcolorpicker.md) |
-| 0.31 | 1 | [Picker](ng-zorro-antd-picker.md) |
+| 0.30 | 1 | [Picker](ng-zorro-antd-picker.md) |
 | 0.33 | 1 | [NgAntdColorPreset](ng-zorro-antd-ngantdcolorpreset.md) |
 | 0.37 | 1 | [ColorPresets](../ant-design-ant-design/antd-colorpresets.md) |
 | 0.39 | 1 | [NzTableSelection](ng-zorro-antd-nztableselection.md) |
@@ -175,27 +169,27 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [NzTableSorters](ng-zorro-antd-nztablesorters.md) |
 | 0.41 | 1 | [NzSubmenuNoneInlineChild](ng-zorro-antd-nzsubmenunoneinlinechild.md) |
 | 0.41 | 1 | [StatisticTimer](../ant-design-ant-design/antd-statistictimer.md) |
-| 0.42 | 1 | [NzThSelection](ng-zorro-antd-nzthselection.md) |
-| 0.42 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
-| 0.42 | 1 | [NzResizeHandles](ng-zorro-antd-nzresizehandles.md) |
+| 0.41 | 1 | [NzThSelection](ng-zorro-antd-nzthselection.md) |
+| 0.41 | 1 | [HookModal](../ant-design-ant-design/antd-hookmodal.md) |
+| 0.41 | 1 | [NzResizeHandles](ng-zorro-antd-nzresizehandles.md) |
 | 0.42 | 1 | [Rate](../ant-design-ant-design/antd-rate.md) |
 | 0.42 | 1 | [NzSelectSearch](ng-zorro-antd-nzselectsearch.md) |
-| 0.42 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 | 0.42 | 1 | [NzCheckList](ng-zorro-antd-nzchecklist.md) |
+| 0.42 | 1 | [Equation](../tusen-ai-naive-ui/naive-ui-equation.md) |
 | 0.42 | 1 | [NzSubmenuInlineChild](ng-zorro-antd-nzsubmenuinlinechild.md) |
 | 0.42 | 1 | [DropdownMultipleField](../leboncoin-spark-web/spark-dropdownmultiplefield.md) |
-| 0.42 | 1 | [ColorInputUnit](../tusen-ai-naive-ui/naive-ui-colorinputunit.md) |
 | 0.42 | 1 | [AccordionItem](../mui-base-ui/base-ui-react-accordionitem.md) |
+| 0.42 | 1 | [ColorInputUnit](../tusen-ai-naive-ui/naive-ui-colorinputunit.md) |
+| 0.42 | 1 | [NzTreeIndent](ng-zorro-antd-nztreeindent.md) |
 | 0.42 | 1 | [GradientColorSlider](../ant-design-ant-design/antd-gradientcolorslider.md) |
 | 0.42 | 1 | [InputPreset](../tusen-ai-naive-ui/naive-ui-inputpreset.md) |
 | 0.42 | 1 | [PairPreset](../tusen-ai-naive-ui/naive-ui-pairpreset.md) |
-| 0.42 | 1 | [NzTreeIndent](ng-zorro-antd-nztreeindent.md) |
 | 0.42 | 1 | [Time](../tusen-ai-naive-ui/naive-ui-time.md) |
-| 0.43 | 1 | [Transfer.Operation](../ant-design-ant-design/antd-transfer-operation.md) |
+| 0.42 | 1 | [Transfer.Operation](../ant-design-ant-design/antd-transfer-operation.md) |
 | 0.43 | 5 | [IconToggleButtonContrast](../leboncoin-spark-android/spark-icontogglebuttoncontrast.md), [IconToggleButtonFilled](../leboncoin-spark-android/spark-icontogglebuttonfilled.md), [IconToggleButtonGhost](../leboncoin-spark-android/spark-icontogglebuttonghost.md), [IconToggleButtonOutlined](../leboncoin-spark-android/spark-icontogglebuttonoutlined.md), [IconToggleButtonTinted](../leboncoin-spark-android/spark-icontogglebuttontinted.md) |
 | 0.43 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
-| 0.43 | 1 | [NzOptionContainer](ng-zorro-antd-nzoptioncontainer.md) |
 | 0.43 | 1 | [ColorPickerTrigger](../tusen-ai-naive-ui/naive-ui-colorpickertrigger.md) |
+| 0.43 | 1 | [NzOptionContainer](ng-zorro-antd-nzoptioncontainer.md) |
 
 > [!NOTE]
 >
@@ -204,7 +198,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/color-picker/src/components/slider.component.ts`
-- Read on 2026-12-02
-- Fingerprint `ee3962eea0dd`
+- Read on 2026-12-04
+- Fingerprint `2ed2feedfb22`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

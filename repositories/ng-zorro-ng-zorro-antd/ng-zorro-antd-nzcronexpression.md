@@ -45,9 +45,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/spin/spin.component.ts:NzSpin
   - tusen-ai/naive-ui#src/empty/src/Empty.tsx:Empty
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1c35998b5cb1
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 259e13683c03
 ---
 
 # NzCronExpression
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 60% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -116,12 +116,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 60781 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
 | Dependency weight | Performance | 22% | The component delivers 364.9 KB of code from outside its repository, most of it from luxon, cron-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 8 elements, nested 4 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -155,14 +149,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     NzCronExpression: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzCodeEditor: [0.82, 0.34]
-    NzAutocomplete: [0.43, 0.64]
+    NzCodeEditor: [0.82, 0.30]
+    NzAutocomplete: [0.44, 0.68]
     NzSpace: [0.22, 0.50]
-    NzSpin: [0.18, 0.63]
-    Empty: [0.16, 0.34]
+    NzSpin: [0.18, 0.67]
+    Empty: [0.17, 0.40]
     TreeNode: [0.14, 0.10]
-    CollapseItem: [0.09, 0.28]
-    NzRadioGroup: [0.08, 0.65]
+    CollapseItem: [0.10, 0.33]
+    NzRadioGroup: [0.08, 0.69]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -186,10 +180,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.33 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
 | 0.33 | 1 | [NzSlider](ng-zorro-antd-nzslider.md) |
 | 0.33 | 1 | [Col · naive-ui](../tusen-ai-naive-ui/naive-ui-col.md) |
-| 0.33 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
+| 0.34 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.34 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
-| 0.34 | 1 | [Col · antd](../ant-design-ant-design/antd-col.md) |
 | 0.34 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
+| 0.34 | 1 | [Col · antd](../ant-design-ant-design/antd-col.md) |
 | 0.34 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
 | 0.34 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
 | 0.34 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
@@ -203,12 +197,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.35 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.35 | 2 | [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md), [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) |
-| 0.35 | 1 | [NzCronExpressionLabel](ng-zorro-antd-nzcronexpressionlabel.md) |
 | 0.35 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
+| 0.35 | 1 | [NzCronExpressionLabel](ng-zorro-antd-nzcronexpressionlabel.md) |
 | 0.35 | 1 | [Space.Compact](../ant-design-ant-design/antd-space-compact.md) |
 | 0.35 | 1 | [Month](../tusen-ai-naive-ui/naive-ui-month.md) |
-| 0.35 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.35 | 1 | [TransferHeader](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferheader-transferheader.md) |
+| 0.35 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
 | 0.35 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.35 | 1 | [TimelineItem](../tusen-ai-naive-ui/naive-ui-timelineitem.md) |
 
@@ -219,7 +213,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/cron-expression/cron-expression.component.ts`
-- Read on 2026-12-02
-- Fingerprint `1c35998b5cb1`
+- Read on 2026-12-04
+- Fingerprint `259e13683c03`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

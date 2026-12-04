@@ -35,9 +35,9 @@ similar:
   - radix-ui/primitives#packages/react/radio-group/src/radio.tsx:RadioTrigger
   - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/toggles/SwitchConfigurator.kt:ConfiguredSwitch
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 521083aa758c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: afb04a18c2d8
 ---
 
 # Toggle
@@ -65,7 +65,7 @@ radar-beta
 | API Design | 0.10 | 70% | 5 of 5 | 100% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
-| Performance | 0.05 | 60% | 3 of 3 | 100% |
+| Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
 | Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
@@ -119,13 +119,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Toggle · fixture/feature-webcomponents-host: [0.93, 0.50] radius: 8, color: #1a7f37
     Toggle · fixture/feature-angular-host: [0.82, 0.51]
-    SwitchTrigger: [0.56, 0.24]
+    SwitchTrigger: [0.55, 0.24]
     CheckboxTrigger: [0.13, 0.25]
     RadioTrigger: [0.12, 0.26]
-    ConfiguredSwitch: [0.09, 0.28]
+    ConfiguredSwitch: [0.10, 0.26]
     Switch: [0.09, 0.10]
-    CloseIconButton: [0.08, 0.35]
-    Field: [0.08, 0.45]
+    Field: [0.09, 0.45]
+    CloseIconButton: [0.08, 0.38]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -142,36 +142,36 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [RadioTrigger](../radix-ui-primitives/radix-ui-react-radio-group-radiotrigger.md) |
 | 0.42 | 1 | [ConfiguredSwitch](../leboncoin-spark-android/spark-catalog-configuredswitch.md) |
 | 0.42 | 1 | [Switch](acme-react-switch.md) |
-| 0.42 | 1 | [CloseIconButton](../leboncoin-spark-android/spark-kotlin-com-adevinta-spark-components-chips-chip-46e1f63c-closeiconbutton.md) |
 | 0.42 | 1 | [Field](fixture-feature-lit-base-class-field.md) |
-| 0.43 | 1 | [ConfigedCheckbox](../leboncoin-spark-android/spark-catalog-configedcheckbox.md) |
+| 0.42 | 1 | [CloseIconButton](../leboncoin-spark-android/spark-kotlin-com-adevinta-spark-components-chips-chip-46e1f63c-closeiconbutton.md) |
 | 0.43 | 1 | [PromoBanner](../acme-storefront/acme-storefront-promobanner.md) |
-| 0.44 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
+| 0.43 | 1 | [ConfigedCheckbox](../leboncoin-spark-android/spark-catalog-configedcheckbox.md) |
 | 0.44 | 1 | [Callout](fixture-feature-vue-scss-callout.md) |
+| 0.44 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
 | 0.44 | 1 | [Button · @fixture/calibration-angular](fixture-calibration-angular-button.md) |
 | 0.44 | 1 | [ButtonContainerView](../leboncoin-spark-ios/sparkcomponentbutton-buttoncontainerview.md) |
 | 0.44 | 1 | [ToastView](../leboncoin-spark-ios/sparkdemo-toastview.md) |
 | 0.44 | 1 | [Button · @fixture/feature-react-composition](fixture-feature-react-composition-button.md) |
 | 0.44 | 1 | [SliderThumbTrigger](../radix-ui-primitives/radix-ui-react-slider-sliderthumbtrigger.md) |
 | 0.44 | 1 | [CheckboxSample](../leboncoin-spark-android/spark-catalog-checkboxsample.md) |
-| 0.44 | 1 | [ButtonMainUIView](../leboncoin-spark-ios/spark-buttonmainuiview.md) |
-| 0.44 | 1 | [RadioButton](../tusen-ai-naive-ui/naive-ui-radiobutton.md) |
+| 0.44 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
 | 0.44 | 2 | [Button · @fixture/calibration-lit](fixture-calibration-lit-button.md), [Button · @fixture/calibration-webcomponents](fixture-calibration-webcomponents-button.md) |
+| 0.44 | 1 | [RadioButton](../tusen-ai-naive-ui/naive-ui-radiobutton.md) |
 | 0.44 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
 | 0.44 | 1 | [AppButton](../acme-storefront/acme-storefront-appbutton.md) |
 | 0.44 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
 | 0.44 | 1 | [CartBadge](../acme-storefront/acme-storefront-cartbadge.md) |
-| 0.45 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
 | 0.45 | 1 | [MenuItem](../radix-ui-primitives/radix-ui-react-menu-menuitem.md) |
-| 0.45 | 1 | [Radio](../tusen-ai-naive-ui/naive-ui-radio.md) |
 | 0.45 | 1 | [VerticalAlignmentExample](../leboncoin-spark-android/spark-catalog-verticalalignmentexample.md) |
+| 0.45 | 1 | [Radio](../tusen-ai-naive-ui/naive-ui-radio.md) |
 | 0.45 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
-| 0.45 | 1 | [SparkSwitch](../leboncoin-spark-android/spark-sparkswitch.md) |
 | 0.45 | 1 | [IconButton](../leboncoin-spark-android/spark-spark-components-stepper-internal-iconbutton-80c85e91-iconbutton.md) |
-| 0.45 | 1 | [Badge](../acmekit/sources-badge.md) |
-| 0.45 | 2 | [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-linkbutton.md), [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-linkbutton.md) |
-| 0.45 | 1 | [TableSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableselectioncheckbox.md) |
+| 0.45 | 1 | [SparkSwitch](../leboncoin-spark-android/spark-sparkswitch.md) |
 | 0.45 | 1 | [Button · @fixture/calibration-svelte4](fixture-calibration-svelte4-button.md) |
+| 0.45 | 1 | [Badge](../acmekit/sources-badge.md) |
+| 0.45 | 1 | [TableSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableselectioncheckbox.md) |
+| 0.45 | 1 | [Button · @fixture/calibration-vue](fixture-calibration-vue-button.md) |
+| 0.45 | 2 | [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-linkbutton.md), [LinkButton · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-linkbutton.md) |
 
 > [!NOTE]
 >
@@ -180,7 +180,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `feature-webcomponents-host/src/Toggle/Toggle.ts`
-- Read on 2026-12-02
-- Fingerprint `521083aa758c`
+- Read on 2026-12-04
+- Fingerprint `afb04a18c2d8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

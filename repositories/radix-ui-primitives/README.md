@@ -106,7 +106,6 @@
 | [TabsContent](radix-ui-react-tabs-tabscontent.md) | `@radix-ui/react-tabs` | 68.3 | 12 |
 | [ContextMenu](radix-ui-react-context-menu-contextmenu.md) | `@radix-ui/react-context-menu` | 68.3 | 15 |
 | [ContextMenuSub](radix-ui-react-context-menu-contextmenusub.md) | `@radix-ui/react-context-menu` | 68.3 | 15 |
-| [AspectRatio](radix-ui-react-aspect-ratio-aspectratio.md) | `@radix-ui/react-aspect-ratio` | 68.5 | 10 |
 | [Accordion](radix-ui-react-accordion-accordion.md) | `@radix-ui/react-accordion` | 68.5 | 12 |
 | [CollapsibleContent](radix-ui-react-collapsible-collapsiblecontent.md) | `@radix-ui/react-collapsible` | 68.5 | 12 |
 | [PasswordToggleFieldInput](radix-ui-react-password-toggle-field-passwordtogglefieldinput.md) | `@radix-ui/react-password-toggle-field` | 68.9 | 15 |
@@ -232,5 +231,6 @@
 | [DismissableLayer](radix-ui-react-dismissable-layer-dismissablelayer.md) | `@radix-ui/react-dismissable-layer` | 77.7 | 10 |
 | [Arrow](radix-ui-react-arrow-arrow.md) | `@radix-ui/react-arrow` | 78.0 | 8 |
 | [Portal](radix-ui-react-portal-portal.md) | `@radix-ui/react-portal` | 79.5 | 9 |
+| [AspectRatio](radix-ui-react-aspect-ratio-aspectratio.md) | `@radix-ui/react-aspect-ratio` | 80.5 | 9 |
 | [Toggle](radix-ui-react-toggle-toggle.md) | `@radix-ui/react-toggle` | 82.9 | 9 |
 | [Separator](radix-ui-react-separator-separator.md) | `@radix-ui/react-separator` | 85.3 | 8 |

@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 65.9
+version: 5.1.0
+score: 64.09
 dimensions:
   accessibility: 0.8667
   api-design: 0.6667
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: 0.6667
-  performance: 0.3334
+  performance: 0
   resilience: null
   security: 1
   testing: 0
@@ -43,14 +43,14 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/demos/dialog-demo.svelte:DialogDemo
   - sveltejs/kit#tests/src/tests/dialog/dialog-shadow-root-test.svelte:DialogShadowRootTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 5546071ecbb3
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a895e437e799
 ---
 
 # ConfiguratorComponentMenu
 
-[← all components](../../README.md) · 65.9 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 64.1 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -60,7 +60,7 @@ fingerprint: 5546071ecbb3
 radar-beta
   title ConfiguratorComponentMenu
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["ConfiguratorComponentMenu"]{0.867, 1.000, 0.667, 0.375, 0.000, 0.333, 1.000, 1.000, 0.667, 0.375, 1.000}
+  curve c["ConfiguratorComponentMenu"]{0.867, 1.000, 0.667, 0.375, 0.000, 0.000, 1.000, 1.000, 0.667, 0.375, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,9 +73,9 @@ radar-beta
 | API Design | 0.10 | 70% | 3 of 5 | 67%, below threshold |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -108,7 +108,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -151,13 +150,13 @@ quadrantChart
     y-axis Low quality --> High quality
     ConfiguratorComponentMenu: [0.93, 0.50] radius: 8, color: #1a7f37
     ComponentQuickActionsMenu: [0.82, 0.49]
-    TooltipDemoControlledTriggerId: [0.14, 0.36]
-    DocsPager: [0.13, 0.34]
-    DialogDemo: [0.11, 0.23]
+    TooltipDemoControlledTriggerId: [0.14, 0.44]
+    DocsPager: [0.13, 0.42]
+    DialogDemo: [0.11, 0.33]
     DialogShadowRootTest: [0.10, 0.90]
-    DataAttrsValueContentMobile: [0.08, 0.27]
-    ThemeEditor: [0.08, 0.34]
-    PopoverDemoHover: [0.08, 0.36]
+    DataAttrsValueContentMobile: [0.08, 0.36]
+    ThemeEditor: [0.08, 0.42]
+    PopoverDemoHover: [0.08, 0.44]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -178,18 +177,18 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [PopoverDemoHover](../huntabyte-bits-ui/docs-popoverdemohover.md) |
 | 0.42 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) |
 | 0.42 | 1 | [AppearExample](../tailwindlabs-headlessui/playground-react-appearexample.md) |
-| 0.43 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
+| 0.42 | 1 | [DialogTooltipTest](../sveltejs-kit/tests-dialogtooltiptest.md) |
 | 0.43 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-combobox-combobox-virtual-with-empty-states-460d9d65-home.md) |
 | 0.43 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
 | 0.43 | 1 | [A11yDrawer](../leboncoin-spark-web/spark-a11ydrawer.md) |
 | 0.43 | 1 | [CssVarsDetailsMobile](../huntabyte-bits-ui/docs-cssvarsdetailsmobile.md) |
 | 0.43 | 1 | [DocPageHeader](../huntabyte-bits-ui/docs-docpageheader.md) |
-| 0.43 | 1 | [ComponentItemWidthPreview](spark-catalog-componentitemwidthpreview.md) |
 | 0.43 | 1 | [ToolbarDemo](../huntabyte-bits-ui/docs-toolbardemo.md) |
+| 0.43 | 1 | [ComponentItemWidthPreview](spark-catalog-componentitemwidthpreview.md) |
 | 0.43 | 1 | [ScrollAreaDemo](../huntabyte-bits-ui/docs-scrollareademo.md) |
 | 0.43 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
-| 0.43 | 1 | [Toc](../huntabyte-bits-ui/docs-toc.md) |
 | 0.43 | 1 | [DialogDemoNested](../huntabyte-bits-ui/docs-dialogdemonested.md) |
+| 0.43 | 1 | [Toc](../huntabyte-bits-ui/docs-toc.md) |
 | 0.43 | 2 | [MeterDemoCustom](../huntabyte-bits-ui/docs-meterdemocustom.md), [ProgressDemoCustom](../huntabyte-bits-ui/docs-progressdemocustom.md) |
 | 0.43 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
 | 0.43 | 1 | [RadioGroupFormResetTest](../sveltejs-kit/tests-radiogroupformresettest.md) |
@@ -200,11 +199,12 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [ToolbarTest](../sveltejs-kit/tests-toolbartest.md) |
 | 0.44 | 1 | [CheckboxTest](../sveltejs-kit/tests-checkboxtest.md) |
 | 0.44 | 1 | [A11yButton](../leboncoin-spark-web/spark-a11ybutton.md) |
-| 0.44 | 1 | [CollapsibleTest](../sveltejs-kit/tests-collapsibletest.md) |
 | 0.44 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
+| 0.44 | 1 | [CollapsibleTest](../sveltejs-kit/tests-collapsibletest.md) |
 | 0.44 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-accessible-icon-page-page.md) |
+| 0.44 | 1 | [PropsTypeContentMobile](../huntabyte-bits-ui/docs-propstypecontentmobile.md) |
 | 0.44 | 1 | [CollapsibleForceMountTest](../sveltejs-kit/tests-collapsibleforcemounttest.md) |
-| 0.44 | 2 | [OneSlidePerMove](../leboncoin-spark-web/spark-oneslidepermove.md), [TwoSlidesPerPage](../leboncoin-spark-web/spark-twoslidesperpage.md) |
+| 0.44 | 1 | [OneSlidePerMove](../leboncoin-spark-web/spark-oneslidepermove.md) |
 
 > [!NOTE]
 >
@@ -213,7 +213,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/component/Component.kt`
-- Read on 2026-12-02
-- Fingerprint `5546071ecbb3`
+- Read on 2026-12-04
+- Fingerprint `a895e437e799`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

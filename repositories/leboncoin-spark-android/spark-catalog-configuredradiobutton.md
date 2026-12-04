@@ -5,8 +5,8 @@ repository: leboncoin/spark-android
 origin: written
 owner: "@soulcramer, @leboncoin/android"
 ownerSource: codeowners
-version: null
-score: 69.16
+version: 5.1.0
+score: 67.44
 dimensions:
   accessibility: 0.75
   api-design: 0.875
@@ -15,7 +15,7 @@ dimensions:
   dependencies: 1
   documentation: 0.375
   i18n: 0.6667
-  performance: 0.3334
+  performance: 0
   resilience: 1
   security: 1
   testing: 0
@@ -42,14 +42,14 @@ similar:
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/RadioButton.kt:RadioButtonLabelled
   - leboncoin/spark-android#spark/src/main/kotlin/com/adevinta/spark/components/toggles/RadioButton.kt:RadioButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4c2750a7c260
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: da41290d8ef5
 ---
 
 # ConfiguredRadioButton
 
-[← all components](../../README.md) · 69.2 · compose · leboncoin/spark-android
+[← all components](../../README.md) · 67.4 · compose · leboncoin/spark-android
 
 **Owners:** [@soulcramer](https://github.com/soulcramer), [@leboncoin/android](https://github.com/orgs/leboncoin/teams/android) · from CODEOWNERS
 
@@ -59,7 +59,7 @@ fingerprint: 4c2750a7c260
 radar-beta
   title ConfiguredRadioButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ConfiguredRadioButton"]{0.750, 1.000, 0.875, 0.375, 0.000, 0.333, 1.000, 1.000, 0.667, 1.000, 0.600, 1.000}
+  curve c["ConfiguredRadioButton"]{0.750, 1.000, 0.875, 0.375, 0.000, 0.000, 1.000, 1.000, 0.667, 1.000, 0.600, 1.000}
   max 1
   min 0
   showLegend false
@@ -72,9 +72,9 @@ radar-beta
 | API Design | 0.10 | 70% | 6 of 7 | 88% |
 | Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 33%, below threshold |
+| Performance | 0.05 | 60% | 0 of 1 | 0%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 3 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 67% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
@@ -106,7 +106,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -127,7 +126,7 @@ RadioButton          when label.isNullOrBlank().not() is false  ·  clickable  �
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [RadioButtonLabelled](spark-radiobuttonlabelled.md) | — | 84.9 |
+| [RadioButtonLabelled](spark-radiobuttonlabelled.md) | — | 85.4 |
 
 ## How it compares
 
@@ -137,13 +136,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ConfiguredRadioButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    ConfigedCheckbox: [0.82, 0.53]
-    NavigationRailItem: [0.51, 0.89]
-    SparkRadioButton: [0.49, 0.76]
-    RadioButtonLabelled: [0.46, 0.82]
-    RadioButton +1 tied: [0.43, 0.90]
-    ConfiguredChip: [0.33, 0.44]
-    SparkNavigationRailItem: [0.25, 0.83]
+    ConfigedCheckbox: [0.82, 0.52]
+    NavigationRailItem: [0.50, 0.89]
+    SparkRadioButton: [0.49, 0.73]
+    RadioButtonLabelled: [0.47, 0.83]
+    RadioButton +1 tied: [0.44, 0.90]
+    ConfiguredChip: [0.32, 0.59]
+    SparkNavigationRailItem: [0.24, 0.80]
     Tab: [0.08, 0.89]
 ```
 
@@ -170,9 +169,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 3 | [IconButtonFilled](spark-iconbuttonfilled.md), [IconButtonOutlined](spark-iconbuttonoutlined.md), [IconButtonTinted](spark-iconbuttontinted.md) |
 | 0.35 | 2 | [IconButtonContrast](spark-iconbuttoncontrast.md), [IconButtonGhost](spark-iconbuttonghost.md) |
 | 0.36 | 1 | [ButtonFilled](spark-buttonfilled.md) |
-| 0.37 | 1 | [IconButton](spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
-| 0.37 | 1 | [TextLinkButton](spark-textlinkbutton.md) |
+| 0.36 | 1 | [IconButton](spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
 | 0.37 | 1 | [SnackbarAction](spark-snackbaraction.md) |
+| 0.37 | 1 | [TextLinkButton](spark-textlinkbutton.md) |
 | 0.37 | 1 | [CheckboxLabelled](spark-checkboxlabelled.md) |
 | 0.37 | 2 | [ButtonContrast](spark-buttoncontrast.md), [ButtonGhost](spark-buttonghost.md) |
 | 0.37 | 1 | [SparkButton](spark-sparkbutton.md) |
@@ -184,9 +183,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
 | 0.38 | 2 | [FilledIconButton](spark-fillediconbutton.md), [FilledTonalIconButton](spark-filledtonaliconbutton.md) |
 | 0.39 | 1 | [SparkChipSelectable](spark-sparkchipselectable.md) |
+| 0.39 | 2 | [ChipOutlined](spark-chipoutlined.md), [ChipTinted](spark-chiptinted.md) |
 | 0.39 | 1 | [ButtonOutlined](spark-buttonoutlined.md) |
-| 0.39 | 1 | [OutlinedIconButton](spark-outlinediconbutton.md) |
-| 0.39 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
 
 > [!NOTE]
 >
@@ -195,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/configurator/samples/toggles/RadioButtonConfigurator.kt`
-- Read on 2026-12-02
-- Fingerprint `4c2750a7c260`
+- Read on 2026-12-04
+- Fingerprint `da41290d8ef5`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

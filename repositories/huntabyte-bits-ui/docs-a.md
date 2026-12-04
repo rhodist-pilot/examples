@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/toolbar/components/toolbar-link.svelte:ToolbarLink
   - huntabyte/bits-ui#docs/src/lib/components/ui/scroll-area.svelte:ScrollArea
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: a6a50804142e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fafbf087be7c
 ---
 
 # A
@@ -134,11 +134,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     A: [0.93, 0.50] radius: 8, color: #1a7f37
-    MobileLink: [0.82, 0.47]
+    MobileLink: [0.82, 0.48]
     Button · docs: [0.17, 0.57]
-    Steps: [0.14, 0.56]
+    Steps: [0.14, 0.55]
     ToolbarLink: [0.11, 0.54]
-    ScrollArea: [0.09, 0.24]
+    ScrollArea: [0.09, 0.26]
     CopyCodeButton: [0.08, 0.47]
     ScrollingList.SkipButton: [0.08, 0.90]
     RouterLink · vue-router: [0.08, 0.57]
@@ -170,20 +170,20 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.28 | 1 | [NzCardTab](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcardtab.md) |
 | 0.28 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
 | 0.28 | 1 | [PopoverContent](docs-popovercontent.md) |
-| 0.28 | 1 | [TableCaption](docs-tablecaption.md) |
 | 0.28 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
+| 0.28 | 1 | [TableCaption](docs-tablecaption.md) |
 | 0.28 | 2 | [PropsBindableBadge](docs-propsbindablebadge.md), [PropsRequiredBadge](docs-propsrequiredbadge.md) |
 | 0.29 | 1 | [MenubarMenu](bits-ui-menubarmenu.md) |
+| 0.29 | 1 | [RouterLink · vue-router](../vuejs-router/vue-router-routerlink.md) |
 | 0.29 | 1 | [SteppedSlider](../leboncoin-spark-ios/spark-steppedslider.md) |
 | 0.29 | 3 | [ScrollAreaScrollbarAuto](bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](bits-ui-scrollareascrollbarscroll.md) |
-| 0.29 | 1 | [RouterLink · vue-router](../vuejs-router/vue-router-routerlink.md) |
-| 0.29 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.29 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
+| 0.29 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
 | 0.29 | 1 | [IconContext](../haruaki07-phosphor-svelte/i/phosphor-svelte-iconcontext.md) |
 | 0.29 | 1 | [Portal](bits-ui-portal.md) |
 | 0.29 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
-| 0.29 | 2 | [ScrollAreaScrollbarX](bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](bits-ui-scrollareascrollbary.md) |
 | 0.29 | 1 | [NzImageGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimagegroup.md) |
+| 0.29 | 2 | [ScrollAreaScrollbarX](bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](bits-ui-scrollareascrollbary.md) |
 | 0.29 | 2 | [CheckboxInput](bits-ui-checkboxinput.md), [DateFieldHiddenInput](bits-ui-datefieldhiddeninput.md) |
 
 > [!NOTE]
@@ -193,7 +193,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `docs/src/lib/components/markdown/a.svelte`
-- Read on 2026-12-02
-- Fingerprint `a6a50804142e`
+- Read on 2026-12-04
+- Fingerprint `fafbf087be7c`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

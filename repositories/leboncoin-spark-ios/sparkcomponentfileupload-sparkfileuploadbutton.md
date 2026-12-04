@@ -38,9 +38,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/EnumConfigurationItemView.swift:OptionalEnumConfigurationItemView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Custom/EnumConfigurationItemView.swift:EnumConfigurationItemView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 4d6ccf4d7961
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: e2f072452c7d
 ---
 
 # SparkFileUploadButton
@@ -63,21 +63,21 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
 | Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 4 of 5 | 81% |
 | Documentation | 0.10 | 70% | 7 of 7 | 100% |
 | Testing | 0.12 | 60% | 2 of 4 | 54%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 30%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
@@ -91,13 +91,6 @@ radar-beta
 | Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -122,7 +115,7 @@ Fixing this component improves these too. They do not affect this component's ow
 
 | Component | Score |
 | :--- | ---: |
-| [FileUploadComponentView](sparkdemo-fileuploadcomponentview.md) | 79.9 |
+| [FileUploadComponentView](sparkdemo-fileuploadcomponentview.md) | 82.9 |
 
 ## How it compares
 
@@ -132,13 +125,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkFileUploadButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkTab: [0.82, 0.47]
-    RadioButtonGroupView: [0.56, 0.21]
-    TextFieldView: [0.29, 0.33]
+    SparkTab: [0.82, 0.64]
+    RadioButtonGroupView: [0.56, 0.24]
+    TextFieldView: [0.30, 0.34]
     OptionalEnumConfigurationItemView: [0.18, 0.38]
-    EnumConfigurationItemView: [0.17, 0.41]
-    TabView: [0.13, 0.42]
-    ProgressTrackerView: [0.11, 0.37]
+    EnumConfigurationItemView: [0.17, 0.40]
+    TabView: [0.13, 0.43]
+    ProgressTrackerView: [0.11, 0.38]
     BackLayerTransition: [0.08, 0.10]
 ```
 
@@ -161,8 +154,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 2 | [AlertDialog.Body](../leboncoin-spark-web/spark-ui-components-alertdialog-body.md), [Dialog.Body](../leboncoin-spark-web/spark-ui-components-dialog-body.md) |
 | 0.41 | 1 | [ProgressBarView](sparkcomponentprogressbar-progressbarview.md) |
 | 0.41 | 1 | [ThemeConfigurationItemView](sparkdemo-themeconfigurationitemview.md) |
-| 0.41 | 1 | [SparkSegmentedControl](sparkcomponentsegmentedcontrol-sparksegmentedcontrol.md) |
 | 0.41 | 1 | [SparkFileUploadDropzone](sparkcomponentfileupload-sparkfileuploaddropzone.md) |
+| 0.41 | 1 | [SparkSegmentedControl](sparkcomponentsegmentedcontrol-sparksegmentedcontrol.md) |
 | 0.41 | 1 | [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) |
 | 0.41 | 1 | [Combobox.Empty](../leboncoin-spark-web/spark-ui-components-combobox-empty.md) |
 | 0.41 | 1 | [FileUpload.PreviewImage](../leboncoin-spark-web/spark-ui-components-fileupload-previewimage.md) |
@@ -180,14 +173,14 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [DemoContainer](../huntabyte-bits-ui/docs-democontainer.md) |
 | 0.43 | 1 | [AccessibleIcon](../radix-ui-primitives/radix-ui-react-accessible-icon-accessibleicon.md) |
 | 0.43 | 1 | [SparkStepper](sparkcomponentstepper-sparkstepper.md) |
-| 0.43 | 1 | [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) |
 | 0.43 | 1 | [DynamicTypeConfigurationItemView](sparkdemo-dynamictypeconfigurationitemview.md) |
-| 0.43 | 1 | [TextFieldAddon](sparkcomponenttextinput-textfieldaddon.md) |
+| 0.43 | 1 | [Select.Trigger](../leboncoin-spark-web/spark-ui-components-select-trigger.md) |
 | 0.43 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-tabs-tabspopoverabstraction-popover.md) |
+| 0.43 | 1 | [TextFieldAddon](sparkcomponenttextinput-textfieldaddon.md) |
 | 0.43 | 1 | [FileUpload.Trigger](../leboncoin-spark-web/spark-ui-components-fileupload-trigger.md) |
 | 0.43 | 1 | [BackdropStack](../leboncoin-spark-android/spark-catalog-backdropstack.md) |
-| 0.43 | 1 | [SubItem](../huntabyte-bits-ui/docs-subitem.md) |
 | 0.43 | 1 | [TabSingleItemDeprecated](sparkcomponenttab-tabsingleitemdeprecated.md) |
+| 0.43 | 1 | [SubItem](../huntabyte-bits-ui/docs-subitem.md) |
 
 > [!NOTE]
 >
@@ -196,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/FileUpload/Sources/Core/Components/Button/View/Public/SparkFileUploadButton.swift`
-- Read on 2026-12-02
-- Fingerprint `4d6ccf4d7961`
+- Read on 2026-12-04
+- Fingerprint `e2f072452c7d`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

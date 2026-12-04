@@ -40,9 +40,9 @@ similar:
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Main/ConfigurationItemView.swift:ConfigurationItemView
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Components/Common/Configuration/View/Item/Main/ItemConfigurationView.swift:ItemConfigurationView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ca9080fd8118
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 79349cc84c28
 ---
 
 # TextLinkView
@@ -65,14 +65,14 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 1 of 2 · 1 could not be checked | 50%, below threshold |
+| Accessibility | 0.15 | 80% | 1 of 2 | 50%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 3 of 6 | 64%, below threshold |
 | Documentation | 0.10 | 70% | 4 of 6 | 57%, below threshold |
 | Testing | 0.12 | 60% | 2 of 5 | 38%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -95,13 +95,6 @@ radar-beta
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -132,8 +125,8 @@ quadrantChart
     ChipView: [0.82, 0.48]
     DividerView: [0.42, 0.62]
     RatingDisplayView: [0.16, 0.90]
-    ConfigurationItemView +1 tied: [0.14, 0.78]
-    ButtonView: [0.13, 0.30]
+    ConfigurationItemView +1 tied: [0.14, 0.77]
+    ButtonView: [0.12, 0.30]
     SparkDivider: [0.12, 0.66]
     WaFormatDate: [0.09, 0.42]
     Layout.Content +2 tied: [0.08, 0.63]
@@ -152,35 +145,35 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [RatingDisplayView](sparkcomponentrating-ratingdisplayview.md) |
 | 0.31 | 2 | [ConfigurationItemView](sparkdemo-configurationitemview.md), [ItemConfigurationView](sparkdemo-itemconfigurationview.md) |
 | 0.31 | 1 | [ButtonView](sparkcomponentbutton-buttonview.md) |
-| 0.32 | 1 | [SparkDivider](sparkcomponentdivider-sparkdivider.md) |
+| 0.31 | 1 | [SparkDivider](sparkcomponentdivider-sparkdivider.md) |
 | 0.32 | 1 | [WaFormatDate](../shoelace-style-webawesome/awesome-me-webawesome-waformatdate.md) |
 | 0.32 | 3 | [Layout.Content](../ant-design-ant-design/antd-layout-content.md), [Layout.Footer](../ant-design-ant-design/antd-layout-footer.md), [Layout.Header](../ant-design-ant-design/antd-layout-header.md) |
 | 0.32 | 1 | [SparkTextLink](sparkcomponenttextlink-sparktextlink.md) |
 | 0.33 | 1 | [IconButtonView](sparkcomponentbutton-iconbuttonview.md) |
 | 0.34 | 1 | [SnackbarView](sparkcomponentsnackbar-snackbarview.md) |
 | 0.34 | 1 | [WaRelativeTime](../shoelace-style-webawesome/awesome-me-webawesome-warelativetime.md) |
-| 0.35 | 1 | [ProgressBarView](sparkcomponentprogressbar-progressbarview.md) |
+| 0.34 | 1 | [ProgressBarView](sparkcomponentprogressbar-progressbarview.md) |
 | 0.35 | 1 | [RadioButtonView](sparkcomponentradiobutton-radiobuttonview.md) |
-| 0.35 | 1 | [Avatar.Group](../ant-design-ant-design/antd-avatar-group.md) |
 | 0.35 | 1 | [IconView](sparkcomponenticon-iconview.md) |
+| 0.35 | 1 | [Avatar.Group](../ant-design-ant-design/antd-avatar-group.md) |
 | 0.35 | 1 | [SparkChip](sparkcomponentchip-sparkchip.md) |
 | 0.36 | 1 | [SparkButtonImage](sparkcomponentbutton-sparkbuttonimage.md) |
 | 0.36 | 1 | [DemoContainer](../huntabyte-bits-ui/docs-democontainer.md) |
 | 0.36 | 1 | [App](../tailwindlabs-headlessui/playground-vue-app.md) |
 | 0.36 | 1 | [SwitcherIconCom](../ant-design-ant-design/antd-switchericoncom.md) |
-| 0.37 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
+| 0.36 | 1 | [CalendarSpreadPropsTest](../sveltejs-kit/tests-calendarspreadpropstest.md) |
 | 0.37 | 1 | [SparkIcon](sparkcomponenticon-sparkicon.md) |
 | 0.37 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
 | 0.37 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
 | 0.37 | 2 | [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md), [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md) |
 | 0.37 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
-| 0.37 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
 | 0.37 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
-| 0.37 | 1 | [Illustration](../leboncoin-spark-android/spark-illustration.md) |
+| 0.37 | 1 | [ToastBar](../timolins-react-hot-toast/react-hot-toast-toastbar.md) |
 | 0.37 | 1 | [DropdownOption](../tusen-ai-naive-ui/naive-ui-dropdownoption.md) |
 | 0.37 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
+| 0.37 | 1 | [Illustration](../leboncoin-spark-android/spark-illustration.md) |
 | 0.37 | 1 | [Table.Cell](../leboncoin-spark-web/spark-ui-components-table-cell.md) |
-| 0.37 | 1 | [TabView](sparkcomponenttab-tabview.md) |
+| 0.37 | 1 | [TransferList](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlist-transferlist.md) |
 | 0.37 | 1 | [RatingStarView](sparkcomponentrating-ratingstarview.md) |
 | 0.37 | 1 | [PurePanel](../ant-design-ant-design/antd-components-popover-purepanel-purepanel.md) |
 
@@ -191,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/TextLink/Sources/Core/View/Deprecated/TextLinkView.swift`
-- Read on 2026-12-02
-- Fingerprint `ca9080fd8118`
+- Read on 2026-12-04
+- Fingerprint `79349cc84c28`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

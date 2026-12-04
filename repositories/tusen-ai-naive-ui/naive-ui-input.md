@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 61.85
+score: 63.93
 dimensions:
   accessibility: 1
   api-design: 0.5864
@@ -20,8 +20,8 @@ dimensions:
   security: 0.8696
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 18
+  versioning: 1
+findings: 17
 failing:
   - changelog
   - component-description
@@ -33,7 +33,6 @@ failing:
   - input-defaults
   - input-documentation
   - no-direct-markup
-  - semver-compliance
   - simple-functions
   - small-files
   - ssr-compatibility
@@ -48,14 +47,14 @@ similar:
   - tusen-ai/naive-ui#src/transfer/src/Transfer.tsx:Transfer
   - tusen-ai/naive-ui#src/dynamic-input/src/DynamicInput.tsx:DynamicInput
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 004ba1541c38
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 25a4c1485344
 ---
 
 # Input
 
-[← all components](../../README.md) · 61.9 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 63.9 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -65,7 +64,7 @@ fingerprint: 004ba1541c38
 radar-beta
   title Input
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Input"]{1.000, 1.000, 0.586, 0.154, 0.000, 0.500, 0.583, 1.000, 0.765, 0.500, 0.333, 0.870}
+  curve c["Input"]{1.000, 1.000, 0.586, 0.154, 0.000, 0.500, 0.583, 1.000, 0.765, 0.500, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -80,11 +79,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 58%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 76% |
 | Composition & Integration | 0.05 | 50% | 2 of 4 | 50% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 6 of 7 | 87%, below threshold |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -100,7 +99,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
 | Markup written around the framework | Security | 0% | The component writes content through its framework, never straight into the render tree. | Write content through the framework rather than around it. Markup assigned straight into the render tree — an innerHTML write, a web view handed an HTML string — bypasses the framework's own injection safeguards. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: slot 'clear-icon' was added shipped as a patch bump; ref forwarding was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 146 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
 | File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 1445 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
 | SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
@@ -136,9 +134,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -180,7 +176,7 @@ div                     onFocus onBlur onKeyup onKeydown
 | Component | From | Score |
 | :--- | :--- | ---: |
 | [NScrollbar](naive-ui-nscrollbar.md) | `../../_internal` | 61.8 |
-| [WordCount](naive-ui-wordcount.md) | `./WordCount` | 68.6 |
+| [WordCount](naive-ui-wordcount.md) | `./WordCount` | 71.2 |
 
 ## How it compares
 
@@ -191,13 +187,13 @@ quadrantChart
     y-axis Low quality --> High quality
     Input: [0.93, 0.50] radius: 8, color: #1a7f37
     InputNumber: [0.82, 0.10]
-    AutoComplete: [0.38, 0.29]
-    Transfer · naive-ui: [0.37, 0.51]
-    Transfer · naive-ui: [0.26, 0.42]
-    DynamicInput: [0.20, 0.38]
-    TreeSelect: [0.12, 0.32]
+    AutoComplete: [0.38, 0.30]
+    Transfer · naive-ui: [0.37, 0.52]
+    Transfer · naive-ui: [0.26, 0.43]
+    DynamicInput: [0.20, 0.39]
+    TreeSelect: [0.12, 0.30]
     Mention: [0.11, 0.20]
-    InputOtp: [0.08, 0.36]
+    InputOtp: [0.08, 0.37]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -236,13 +232,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.66 | 1 | [Notification](naive-ui-notification.md) |
 | 0.67 | 1 | [DynamicTags](naive-ui-dynamictags.md) |
 | 0.67 | 1 | [Statistic](naive-ui-statistic.md) |
-| 0.67 | 1 | [FilterMenu](naive-ui-filtermenu.md) |
 | 0.67 | 2 | [NButton](naive-ui-nbutton.md), [XButton](naive-ui-xbutton.md) |
+| 0.67 | 1 | [FilterMenu](naive-ui-filtermenu.md) |
 | 0.67 | 1 | [SenderSwitch](../ant-design-x/ant-design-x-senderswitch.md) |
 | 0.67 | 1 | [PanelHeader](naive-ui-panelheader.md) |
 | 0.67 | 1 | [Checkbox](naive-ui-checkbox.md) |
-| 0.67 | 1 | [TransferFilter · naive-ui](naive-ui-src-transfer-src-transferfilter-transferfilter.md) |
 | 0.67 | 1 | [NzCascaderOption](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) |
+| 0.67 | 1 | [TransferFilter · naive-ui](naive-ui-src-transfer-src-transferfilter-transferfilter.md) |
 | 0.67 | 1 | [TransferListItem](naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
 | 0.67 | 1 | [ButtonToggle](../leboncoin-spark-android/spark-catalog-buttontoggle.md) |
 | 0.67 | 1 | [PairPreset](naive-ui-pairpreset.md) |
@@ -255,7 +251,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/input/src/Input.tsx`
-- Read on 2026-12-02
-- Fingerprint `004ba1541c38`
+- Read on 2026-12-04
+- Fingerprint `25a4c1485344`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

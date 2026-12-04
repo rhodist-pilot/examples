@@ -6,7 +6,7 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 79.65
+score: 90.66
 dimensions:
   accessibility: null
   api-design: 0.8333
@@ -19,11 +19,10 @@ dimensions:
   resilience: 0.5
   security: 1
   testing: 0.88
-  token-compliance: 0.4286
+  token-compliance: 1
   versioning: 1
-findings: 6
+findings: 5
 failing:
-  - color-tokens
   - edge-case-coverage
   - error-containment
   - input-naming
@@ -36,14 +35,14 @@ similar:
   - leboncoin/spark-ios#Modules/Components/TextInput/Sources/Core/TextField/Addons/View/SwiftUI/Deprecated/TextFieldAddons.swift:TextFieldAddons
   - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/SwiftUI/ProgressTrackerHorizontalView.swift:ProgressTrackerHorizontalView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 07715ff6614a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 286ff1ca7aaf
 ---
 
 # SparkTab
 
-[← all components](../../README.md) · 79.7 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 90.7 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -53,7 +52,7 @@ fingerprint: 07715ff6614a
 radar-beta
   title SparkTab
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["SparkTab"]{0.429, 0.833, 0.786, 0.880, 1.000, 1.000, 1.000, 0.500, 1.000, 1.000, 1.000}
+  curve c["SparkTab"]{1.000, 0.833, 0.786, 0.880, 1.000, 1.000, 1.000, 0.500, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -61,41 +60,31 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 2 of 3 | 43%, below threshold |
+| Accessibility | 0.10 | 80% | — | _did not apply_ |
+| Design Token Compliance | 0.16 | 60% | 3 of 3 | 100% |
 | API Design | 0.10 | 70% | 4 of 5 | 83% |
 | Documentation | 0.10 | 70% | 5 of 6 | 79% |
 | Testing | 0.12 | 60% | 3 of 4 | 88% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 50% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
 | Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
-
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
 
 ## What to do
 
 | Finding | Dimension | Score | Expected | How to fix it |
 | :--- | :--- | ---: | :--- | :--- |
-| Color tokens | Design Token Compliance | 0% | Every color value that a design token could carry comes from one. | Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. |
 | Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
 | Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: content (slot), selection (ref). |
 | Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -124,14 +113,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     SparkTab: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkFileUploadButton: [0.82, 0.55]
-    RadioButtonView: [0.51, 0.66]
-    RadioButtonGroupView: [0.30, 0.10]
-    TextFieldAddons: [0.26, 0.22]
-    ProgressTrackerHorizontalView +1 tied: [0.22, 0.47]
-    SparkTabItemRenderer: [0.13, 0.38]
-    ProgressBarView: [0.11, 0.68]
-    SparkSpinner: [0.08, 0.29]
+    SparkFileUploadButton: [0.82, 0.36]
+    RadioButtonView: [0.52, 0.43]
+    RadioButtonGroupView: [0.31, 0.10]
+    TextFieldAddons: [0.26, 0.28]
+    ProgressTrackerHorizontalView +1 tied: [0.22, 0.31]
+    SparkTabItemRenderer: [0.14, 0.47]
+    ProgressBarView: [0.11, 0.44]
+    SpinnerView: [0.08, 0.36]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -149,10 +138,10 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.36 | 2 | [ProgressTrackerHorizontalView](sparkcomponentprogresstracker-progresstrackerhorizontalview.md), [ProgressTrackerVerticalView](sparkcomponentprogresstracker-progresstrackerverticalview.md) |
 | 0.37 | 1 | [SparkTabItemRenderer](sparkcomponenttab-sparktabitemrenderer.md) |
 | 0.37 | 1 | [ProgressBarView](sparkcomponentprogressbar-progressbarview.md) |
-| 0.37 | 1 | [SparkSpinner](sparkcomponentspinner-sparkspinner.md) |
 | 0.37 | 1 | [SpinnerView](sparkcomponentspinner-spinnerview.md) |
+| 0.37 | 1 | [SparkSpinner](sparkcomponentspinner-sparkspinner.md) |
+| 0.37 | 1 | [SparkStepper](sparkcomponentstepper-sparkstepper.md) |
 | 0.38 | 1 | [WaToast](../shoelace-style-webawesome/awesome-me-webawesome-watoast.md) |
-| 0.38 | 1 | [SparkStepper](sparkcomponentstepper-sparkstepper.md) |
 | 0.39 | 1 | [SwitchView](sparkcomponentswitch-switchview.md) |
 | 0.39 | 1 | [SparkSegmentedControl](sparkcomponentsegmentedcontrol-sparksegmentedcontrol.md) |
 | 0.39 | 1 | [TextFieldView](sparkcomponenttextinput-textfieldview.md) |
@@ -161,8 +150,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [BackLayerTransition](../leboncoin-spark-android/spark-catalog-backlayertransition.md) |
 | 0.40 | 1 | [CardHeading](../leboncoin-spark-android/spark-cardheading.md) |
 | 0.40 | 1 | [TransitionChild](../tailwindlabs-headlessui/headlessui-react-transitionchild.md) |
-| 0.40 | 1 | [TextFieldViewInternal](sparkcomponenttextinput-textfieldviewinternal.md) |
 | 0.40 | 1 | [TagView](sparkcomponenttag-tagview.md) |
+| 0.40 | 1 | [TextFieldViewInternal](sparkcomponenttextinput-textfieldviewinternal.md) |
 | 0.40 | 1 | [Snackbar](sparkcomponentsnackbar-snackbar.md) |
 | 0.40 | 1 | [Tag](../acme-design-system/acmetag-tag.md) |
 | 0.40 | 2 | [InputGroup.LeadingAddon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingaddon.md), [InputGroup.TrailingAddon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingaddon.md) |
@@ -186,7 +175,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/Tab/Sources/Core/View/SwiftUI/Public/SparkTab.swift`
-- Read on 2026-12-02
-- Fingerprint `07715ff6614a`
+- Read on 2026-12-04
+- Fingerprint `286ff1ca7aaf`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -39,9 +39,9 @@ similar:
   - radix-ui/primitives#packages/react/accordion/src/accordion.tsx:Accordion
   - radix-ui/primitives#packages/react/alert-dialog/src/alert-dialog.tsx:AlertDialog
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: e4eb6d0e2aed
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 4e0375ceb8e4
 ---
 
 # Portal
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 50%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 99% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 100% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -101,12 +101,6 @@ radar-beta
 | Where | Rule | Level | Message |
 | :--- | :--- | :--- | :--- |
 | `packages/@headlessui-react/src/components/portal/portal.tsx:60` | `react/set-state-in-effect` | error | Calling setState synchronously within an effect can trigger cascading renders |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -146,12 +140,12 @@ quadrantChart
     y-axis Low quality --> High quality
     Portal: [0.93, 0.50] radius: 8, color: #1a7f37
     PortalGroup: [0.82, 0.50]
-    RadioGroupItem: [0.52, 0.48]
+    RadioGroupItem: [0.53, 0.48]
     Menu: [0.37, 0.54]
     Accordion: [0.36, 0.33]
     AlertDialog: [0.23, 0.40]
-    Toast: [0.20, 0.10]
-    Collapsible: [0.13, 0.44]
+    Toast: [0.21, 0.10]
+    Collapsible: [0.14, 0.44]
     Tooltip: [0.08, 0.30]
 ```
 
@@ -182,7 +176,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/components/portal/portal.tsx`
-- Read on 2026-12-02
-- Fingerprint `e4eb6d0e2aed`
+- Read on 2026-12-04
+- Fingerprint `4e0375ceb8e4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

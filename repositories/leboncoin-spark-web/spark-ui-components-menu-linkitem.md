@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 82.87
+score: 83.5
 dimensions:
   accessibility: 1
   api-design: 0.8333
   code-quality: 0.9167
   composition: 0.75
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 1
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.8
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - composed-content
   - edge-case-coverage
@@ -29,7 +29,6 @@ failing:
   - import-hygiene
   - input-defaults
   - null-tolerance
-  - peer-dependency-correctness
   - small-dependency-tree
   - tree-shakability
   - validated-urls
@@ -41,14 +40,14 @@ similar:
   - tusen-ai/naive-ui#src/upload/src/UploadFile.tsx:UploadFile
   - NG-ZORRO/ng-zorro-antd#components/badge/ribbon.component.ts:NzRibbon
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 819551ef2f1a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: d2a0f2ba3923
 ---
 
 # Menu.LinkItem
 
-[← all components](../../README.md) · 82.9 · react · leboncoin/spark-web
+[← all components](../../README.md) · 83.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 819551ef2f1a
 radar-beta
   title Menu.LinkItem
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Menu.LinkItem"]{1.000, 1.000, 0.833, 1.000, 0.800, 0.167, 0.917, 0.792, 1.000, 0.000, 0.750, 1.000, 0.870}
+  curve c["Menu.LinkItem"]{1.000, 1.000, 0.833, 1.000, 0.800, 0.167, 0.917, 0.882, 1.000, 0.000, 0.750, 1.000, 0.870}
   max 1
   min 0
   showLegend false
@@ -73,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 3 of 5 | 80% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -91,16 +90,17 @@ radar-beta
 | Unsafe URLs | Security | 0% | Every dynamic value placed in a URL is validated first. | Validate or sanitize dynamic values interpolated into URL-position attributes (href, src, action). Unsanitized URLs enable open redirects and injection. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -119,7 +119,7 @@ MenuItem
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 77.6 |
 | Link | `@spark-ui/icons/Link` | _not audited_ |
 | MenuItem | `./MenuItem` | _not audited_ |
 
@@ -143,9 +143,9 @@ quadrantChart
     Menu.LinkItem: [0.93, 0.50] radius: 8, color: #1a7f37
     FooterItem: [0.82, 0.29]
     NzAnchorLink: [0.51, 0.39]
-    LogLoader: [0.14, 0.15]
-    UploadFile: [0.11, 0.14]
-    NzRibbon: [0.11, 0.40]
+    LogLoader: [0.14, 0.18]
+    UploadFile: [0.11, 0.17]
+    NzRibbon: [0.10, 0.39]
     Switch: [0.10, 0.10]
     Popover.Anchor +1 tied: [0.10, 0.40]
     Typography.Paragraph: [0.08, 0.49]
@@ -171,8 +171,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Popover.Content](spark-ui-components-popover-content.md) |
 | 0.29 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
 | 0.29 | 1 | [SegmentedGauge.Label](spark-ui-components-segmentedgauge-label.md) |
-| 0.29 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.29 | 1 | [Link](../tusen-ai-naive-ui/naive-ui-link.md) |
+| 0.29 | 1 | [Row](../ant-design-ant-design/antd-components-grid-row-row.md) |
 | 0.29 | 1 | [Slider.Thumb](spark-ui-components-slider-thumb.md) |
 | 0.29 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
 | 0.29 | 1 | [Combobox.Popover](spark-ui-components-combobox-popover.md) |
@@ -196,7 +196,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/menu/MenuLinkItem.tsx`
-- Read on 2026-12-02
-- Fingerprint `819551ef2f1a`
+- Read on 2026-12-04
+- Fingerprint `d2a0f2ba3923`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

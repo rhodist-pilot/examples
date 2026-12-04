@@ -39,9 +39,9 @@ similar:
   - leboncoin/spark-web#packages/components/src/dialog/DialogContext.tsx:DialogProvider
   - leboncoin/spark-web#packages/components/src/drawer/DrawerContext.tsx:DrawerProvider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 9f84352acd02
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 59bcbf60b93a
 ---
 
 # ForcePortalRoot
@@ -71,7 +71,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 2 of 2 | 86% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -101,7 +101,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -128,11 +127,11 @@ quadrantChart
     y-axis Low quality --> High quality
     ForcePortalRoot: [0.93, 0.50] radius: 8, color: #1a7f37
     Menu.Item: [0.82, 0.63]
-    MotionContent: [0.55, 0.15]
+    MotionContent: [0.57, 0.15]
     Menu.SubMenu: [0.54, 0.67]
-    DialogProvider +1 tied: [0.52, 0.69]
+    DialogProvider +1 tied: [0.53, 0.71]
     SparkButtonImage: [0.42, 0.88]
-    RedirectErrorBoundary · next +1 tied: [0.27, 0.10]
+    RedirectErrorBoundary · next +1 tied: [0.28, 0.10]
     MenuItemGroup +1 tied: [0.10, 0.33]
     PurePanel: [0.08, 0.76]
 ```
@@ -161,15 +160,15 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.14 | 8 | [EmphasizeDim1](../leboncoin-spark-android/spark-core-emphasizedim1.md), [EmphasizeDim2](../leboncoin-spark-android/spark-core-emphasizedim2.md), [EmphasizeDim3](../leboncoin-spark-android/spark-core-emphasizedim3.md), [EmphasizeDim4](../leboncoin-spark-android/spark-core-emphasizedim4.md), [EmphasizeDim5](../leboncoin-spark-android/spark-core-emphasizedim5.md), [EmphasizeDisable](../leboncoin-spark-android/spark-core-emphasizedisable.md) and 2 more |
 | 0.15 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
 | 0.15 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
-| 0.15 | 1 | [SparkIcon](../leboncoin-spark-ios/sparkcomponenticon-sparkicon.md) |
 | 0.15 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
+| 0.15 | 1 | [SparkIcon](../leboncoin-spark-ios/sparkcomponenticon-sparkicon.md) |
 | 0.15 | 1 | [FloatingLayer](../huntabyte-bits-ui/bits-ui-floatinglayer.md) |
 | 0.15 | 1 | [PortalConsumer](../huntabyte-bits-ui/bits-ui-portalconsumer.md) |
-| 0.16 | 1 | [Dropdown](../tusen-ai-naive-ui/naive-ui-dropdown.md) |
+| 0.15 | 1 | [Dropdown](../tusen-ai-naive-ui/naive-ui-dropdown.md) |
 | 0.16 | 1 | [SwitcherIconCom](../ant-design-ant-design/antd-switchericoncom.md) |
 | 0.16 | 2 | [PageLoader](playground-react-pageloader.md), [TableHeaderSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableheaderselectioncheckbox.md) |
 | 0.16 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
-| 0.16 | 1 | [IdProvider](headlessui-react-idprovider.md) |
+| 0.16 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
 
 > [!NOTE]
 >
@@ -178,7 +177,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/@headlessui-react/src/internal/portal-force-root.tsx`
-- Read on 2026-12-02
-- Fingerprint `9f84352acd02`
+- Read on 2026-12-04
+- Fingerprint `59bcbf60b93a`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

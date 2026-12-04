@@ -43,9 +43,9 @@ similar:
   - radix-ui/primitives#packages/react/slider/src/slider.tsx:SliderRange
   - radix-ui/primitives#packages/react/slider/src/slider.tsx:SliderTrack
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: dc4e2d77ad4a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 238c43751c0b
 ---
 
 # DialogDescription
@@ -75,7 +75,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 84% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -101,12 +101,6 @@ radar-beta
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 | File size | Code Quality | 62% | The component is small enough to read in one sitting. | The component is 531 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -140,13 +134,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     DialogDescription +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    AvatarFallback: [0.82, 0.54]
-    NzSkeletonElementInput: [0.21, 0.67]
-    SliderRange +1 tied: [0.20, 0.42]
-    NzSkeletonElementAvatar +1 tied: [0.18, 0.67]
-    PopperArrow: [0.16, 0.36]
-    LogLine: [0.15, 0.45]
-    NzHighlight: [0.14, 0.29]
+    AvatarFallback: [0.82, 0.55]
+    NzSkeletonElementInput: [0.21, 0.71]
+    SliderRange +1 tied: [0.20, 0.40]
+    NzSkeletonElementAvatar +1 tied: [0.18, 0.71]
+    PopperArrow: [0.16, 0.33]
+    LogLine: [0.15, 0.52]
+    NzHighlight: [0.14, 0.24]
     P: [0.08, 0.10]
 ```
 
@@ -164,26 +158,26 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.17 | 2 | [SliderRange](radix-ui-react-slider-sliderrange.md), [SliderTrack](radix-ui-react-slider-slidertrack.md) |
 | 0.18 | 2 | [NzSkeletonElementAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementavatar.md), [NzSkeletonElementButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementbutton.md) |
 | 0.18 | 1 | [PopperArrow](radix-ui-react-popper-popperarrow.md) |
-| 0.19 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
+| 0.18 | 1 | [LogLine](../tusen-ai-naive-ui/naive-ui-logline.md) |
 | 0.19 | 1 | [NzHighlight](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) |
 | 0.20 | 1 | [P](../tusen-ai-naive-ui/naive-ui-p.md) |
 | 0.20 | 1 | [SwitchThumb](radix-ui-react-switch-switchthumb.md) |
 | 0.20 | 1 | [Blockquote](../tusen-ai-naive-ui/naive-ui-blockquote.md) |
 | 0.21 | 2 | [Label](radix-ui-react-label-label.md), [VisuallyHidden](radix-ui-react-visually-hidden-visuallyhidden.md) |
-| 0.21 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.21 | 1 | [NzSkeletonElementImage](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzskeletonelementimage.md) |
-| 0.21 | 1 | [AvatarImage](radix-ui-react-avatar-avatarimage.md) |
 | 0.21 | 1 | [GradientText](../tusen-ai-naive-ui/naive-ui-gradienttext.md) |
+| 0.21 | 1 | [AvatarImage](radix-ui-react-avatar-avatarimage.md) |
 | 0.21 | 1 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) |
 | 0.21 | 2 | [PopoverAnchor](radix-ui-react-popover-popoveranchor.md), [PopoverArrow](radix-ui-react-popover-popoverarrow.md) |
 | 0.22 | 1 | [DialogOverlay](radix-ui-react-dialog-dialogoverlay.md) |
+| 0.22 | 1 | [A11YLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.22 | 1 | [MenuItemIndicator](radix-ui-react-menu-menuitemindicator.md) |
 | 0.22 | 1 | [SelectItemIndicator](radix-ui-react-select-selectitemindicator.md) |
 | 0.22 | 1 | [TooltipPanel](../tailwindlabs-headlessui/headlessui-react-tooltippanel.md) |
 | 0.22 | 1 | [SelectIcon](radix-ui-react-select-selecticon.md) |
 | 0.22 | 1 | [TooltipArrow](radix-ui-react-tooltip-tooltiparrow.md) |
-| 0.22 | 2 | [DialogContent](radix-ui-react-dialog-dialogcontent.md), [PopoverContent](radix-ui-react-popover-popovercontent.md) |
 | 0.22 | 1 | [FormFieldMessage](../leboncoin-spark-web/spark-ui-components-formfieldmessage.md) |
+| 0.22 | 2 | [DialogContent](radix-ui-react-dialog-dialogcontent.md), [PopoverContent](radix-ui-react-popover-popovercontent.md) |
 | 0.22 | 1 | [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) |
 | 0.22 | 1 | [DisclosurePanel](../tailwindlabs-headlessui/headlessui-react-disclosurepanel.md) |
 | 0.22 | 1 | [WordCount](../tusen-ai-naive-ui/naive-ui-wordcount.md) |
@@ -201,7 +195,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/react/dialog/src/dialog.tsx`
-- Read on 2026-12-02
-- Fingerprint `dc4e2d77ad4a`
+- Read on 2026-12-04
+- Fingerprint `238c43751c0b`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

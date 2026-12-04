@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 70.78
+score: 71.51
 dimensions:
   accessibility: null
   api-design: 0.4
   code-quality: 0.8978
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -21,7 +21,7 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 12
+findings: 11
 failing:
   - component-description
   - edge-case-coverage
@@ -29,7 +29,6 @@ failing:
   - few-runtime-dependencies
   - import-hygiene
   - input-documentation
-  - peer-dependency-correctness
   - required-input-defaults
   - small-dependency-tree
   - tree-shakability
@@ -42,14 +41,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/carousel/Carousel.tsx:Carousel
   - NG-ZORRO/ng-zorro-antd#components/layout/layout.component.ts:NzLayout
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3e8ff9098e1b
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f216485ea324
 ---
 
 # Select
 
-[← all components](../../README.md) · 70.8 · react · leboncoin/spark-web
+[← all components](../../README.md) · 71.5 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -59,7 +58,7 @@ fingerprint: 3e8ff9098e1b
 radar-beta
   title Select
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Select"]{1.000, 0.400, 0.563, 0.700, 0.167, 0.898, 0.792, 1.000, 0.000, 1.000, 1.000, 1.000}
+  curve c["Select"]{1.000, 0.400, 0.563, 0.700, 0.167, 0.898, 0.882, 1.000, 0.000, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -74,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -95,16 +94,17 @@ radar-beta
 | Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'children', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: children. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
+### Not counted in the score
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
 
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
+| Finding | Dimension | Score | How to fix it |
+| :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 
 ## What it renders
 
@@ -118,7 +118,7 @@ SelectProvider  text from prop
 
 | Component | From | Score |
 | :--- | :--- | ---: |
-| [SelectProvider](spark-ui-components-selectprovider.md) | `./SelectContext` | 74.9 |
+| [SelectProvider](spark-ui-components-selectprovider.md) | `./SelectContext` | 75.6 |
 
 ## How it compares
 
@@ -131,10 +131,10 @@ quadrantChart
     Combobox +1 tied: [0.82, 0.48]
     Menu · spark-ui/components: [0.60, 0.90]
     Carousel: [0.35, 0.55]
-    NzLayout: [0.30, 0.63]
+    NzLayout: [0.30, 0.61]
     Popover: [0.29, 0.88]
     TextareaGroup: [0.28, 0.69]
-    TableRootWrapper: [0.14, 0.31]
+    TableRootWrapper: [0.14, 0.32]
     LinkBox: [0.08, 0.70]
 ```
 
@@ -159,8 +159,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.22 | 1 | [AlertDialog](../radix-ui-primitives/radix-ui-react-alert-dialog-alertdialog.md) |
 | 0.22 | 1 | [Root](spark-ui-components-root.md) |
 | 0.23 | 1 | [PurePanel · antd](../ant-design-ant-design/antd-components-popover-purepanel-purepanel.md) |
-| 0.23 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.23 | 1 | [NzGraphEdge](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphedge.md) |
+| 0.23 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
 | 0.24 | 1 | [RadioGroupItem](../radix-ui-primitives/radix-ui-react-radio-group-radiogroupitem.md) |
 | 0.24 | 1 | [Form](../ant-design-compatible/ant-design-compatible-form.md) |
 | 0.24 | 1 | [Menu · @headlessui/react](../tailwindlabs-headlessui/headlessui-react-menu.md) |
@@ -171,23 +171,22 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.25 | 1 | [LinkBox.Raised](spark-ui-components-linkbox-raised.md) |
 | 0.25 | 1 | [Tabs](../ant-design-ant-design/antd-tabs.md) |
 | 0.25 | 1 | [TableCaption](../huntabyte-bits-ui/docs-tablecaption.md) |
-| 0.25 | 3 | [Combobox.Portal](spark-ui-components-combobox-portal.md), [Dropdown.Portal](spark-ui-components-dropdown-portal.md), [Popover.Portal](spark-ui-components-popover-portal.md) |
 | 0.25 | 1 | [Menu.Separator](spark-ui-components-menu-separator.md) |
+| 0.25 | 3 | [Combobox.Portal](spark-ui-components-combobox-portal.md), [Dropdown.Portal](spark-ui-components-dropdown-portal.md), [Popover.Portal](spark-ui-components-popover-portal.md) |
 | 0.25 | 1 | [ToastProvider](spark-ui-components-toastprovider.md) |
 | 0.25 | 1 | [PurePanel · antd](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
 | 0.25 | 1 | [CheckboxLabel](spark-ui-components-checkboxlabel.md) |
 | 0.25 | 1 | [NzCommentAction](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcommentaction.md) |
-| 0.25 | 2 | [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md), [RedirectErrorBoundary · next](../vercel-next-js/next-redirecterrorboundary.md) |
-| 0.25 | 3 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md) |
+| 0.25 | 5 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md), [NzContent](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcontent.md), [NzFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfooter.md) |
 
 > [!NOTE]
 >
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
+> Components at the same distance are grouped, because there is no order between them. The largest group here has 5. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
 
 ## Where these numbers came from
 
 - Source: `packages/components/src/select/Select.tsx`
-- Read on 2026-12-02
-- Fingerprint `3e8ff9098e1b`
+- Read on 2026-12-04
+- Fingerprint `f216485ea324`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

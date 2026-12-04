@@ -42,9 +42,9 @@ similar:
   - ant-design/ant-design#components/input-number/index.tsx:InputNumber
   - ant-design/ant-design#components/dropdown/dropdown.tsx:Dropdown
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: f1607a8d9681
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 667911e950c4
 ---
 
 # TreeSelect
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 88% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 22%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -105,7 +105,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -136,8 +135,8 @@ quadrantChart
     Collapse: [0.46, 0.87]
     InputNumber: [0.20, 0.66]
     Dropdown: [0.14, 0.12]
-    Tag: [0.10, 0.53]
     Form: [0.10, 0.90]
+    Tag: [0.10, 0.53]
     RefAutoComplete: [0.08, 0.11]
 ```
 
@@ -154,8 +153,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.29 | 1 | [Collapse](antd-collapse.md) |
 | 0.35 | 1 | [InputNumber](antd-inputnumber.md) |
 | 0.37 | 1 | [Dropdown](antd-dropdown.md) |
-| 0.37 | 1 | [Tag](antd-tag.md) |
 | 0.37 | 1 | [Form](antd-form.md) |
+| 0.37 | 1 | [Tag](antd-tag.md) |
 | 0.38 | 1 | [RefAutoComplete](antd-refautocomplete.md) |
 | 0.39 | 1 | [Anchor](antd-anchor.md) |
 | 0.39 | 1 | [Base](antd-base.md) |
@@ -173,13 +172,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.41 | 1 | [Segmented](antd-segmented.md) |
 | 0.42 | 1 | [ScrollNumber](antd-scrollnumber.md) |
 | 0.42 | 1 | [Dropdown.Button](antd-dropdown-button.md) |
-| 0.42 | 1 | [Listy](antd-listy.md) |
 | 0.42 | 1 | [Popover](antd-popover.md) |
+| 0.42 | 1 | [Listy](antd-listy.md) |
 | 0.42 | 1 | [FloatButton](antd-floatbutton.md) |
-| 0.42 | 1 | [ListItem](antd-components-transfer-listitem-listitem.md) |
 | 0.42 | 1 | [FileUploadSingleButton](../leboncoin-spark-android/spark-fileuploadsinglebutton.md) |
-| 0.43 | 1 | [Input](antd-input.md) |
+| 0.43 | 1 | [ListItem](antd-components-transfer-listitem-listitem.md) |
 | 0.43 | 1 | [Space](antd-space.md) |
+| 0.43 | 1 | [Input](antd-input.md) |
 | 0.43 | 1 | [Tree](antd-tree.md) |
 | 0.43 | 1 | [FileUploadButton](../leboncoin-spark-android/spark-fileuploadbutton.md) |
 | 0.43 | 1 | [Masonry](antd-masonry.md) |
@@ -187,13 +186,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.44 | 1 | [Carousel](antd-carousel.md) |
 | 0.44 | 1 | [NoFormStyle](antd-noformstyle.md) |
 | 0.44 | 1 | [Badge](antd-badge.md) |
-| 0.44 | 1 | [Timeline](antd-timeline.md) |
 | 0.44 | 1 | [Tooltip](antd-tooltip.md) |
+| 0.44 | 1 | [Timeline](antd-timeline.md) |
 
 ## Where these numbers came from
 
 - Source: `components/tree-select/index.tsx`
-- Read on 2026-12-02
-- Fingerprint `f1607a8d9681`
+- Read on 2026-12-04
+- Fingerprint `667911e950c4`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

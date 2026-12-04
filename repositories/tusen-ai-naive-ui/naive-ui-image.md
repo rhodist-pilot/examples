@@ -6,7 +6,7 @@ origin: written
 owner: 07akioni
 ownerSource: manifest
 version: 2.45.3
-score: 60.63
+score: 62.71
 dimensions:
   accessibility: 0.6667
   api-design: 0.7213
@@ -20,8 +20,8 @@ dimensions:
   security: 1
   testing: 0
   token-compliance: 1
-  versioning: 0.3333
-findings: 15
+  versioning: 1
+findings: 14
 failing:
   - changelog
   - component-description
@@ -31,7 +31,6 @@ failing:
   - input-defaults
   - input-documentation
   - semantic-elements
-  - semver-compliance
   - simple-functions
   - style-overrides
   - test-existence
@@ -45,14 +44,14 @@ similar:
   - tusen-ai/naive-ui#src/flex/src/Flex.tsx:Flex
   - tusen-ai/naive-ui#src/_internal/scrollbar/src/Scrollbar.tsx:Scrollbar
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1696ed3c949e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0d8f5d83f498
 ---
 
 # Image
 
-[← all components](../../README.md) · 60.6 · vue · tusen-ai/naive-ui
+[← all components](../../README.md) · 62.7 · vue · tusen-ai/naive-ui
 
 **Author:** `07akioni` · from the package manifest. No owner is declared, so this is who wrote it.
 
@@ -62,7 +61,7 @@ fingerprint: 1696ed3c949e
 radar-beta
   title Image
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Image"]{0.667, 1.000, 0.721, 0.143, 0.000, 0.500, 0.825, 1.000, 0.667, 0.625, 0.333, 1.000}
+  curve c["Image"]{0.667, 1.000, 0.721, 0.143, 0.000, 0.500, 0.825, 1.000, 0.667, 0.625, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -77,11 +76,11 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 4 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | 1 of 2 | 33%, below threshold |
+| Versioning & Stability | 0.03 | 50% | 2 of 2 | 100% |
 | Security | 0.04 | 90% | 7 of 7 | 100% |
 
 1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
@@ -96,7 +95,6 @@ radar-beta
 | Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 18 runtime dependencies against a threshold of 3. |
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: alt, height, imgProps, previewedImgProps, lazy, intersectionObserverOptions, objectFit, previewSrc, fallbackSrc, width, src, previewDisabled, loadDescription, onError, onLoad. |
 | Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Semantic versioning | Versioning & Stability | 0% | Each release's version number says what kind of change it made to the component's interface. | Follow semantic versioning: slot 'error' was added shipped as a patch bump; ref forwarding was added shipped as a patch bump; slot 'placeholder' was added shipped as a patch bump. Breaking changes require a major bump so consumers can update safely. |
 | Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
 | Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
 | Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
@@ -121,9 +119,7 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Check peer dependency versions.** A package does not install its own peer dependencies, so they can only be checked in a project that uses the package and installs them. Left out: Peer dependencies (Dependencies).
 - **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -150,13 +146,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Image: [0.93, 0.50] radius: 8, color: #1a7f37
-    Avatar: [0.82, 0.47]
+    Avatar: [0.82, 0.45]
     Space: [0.71, 0.62]
     DrawerContent: [0.52, 0.73]
-    Flex: [0.38, 0.76]
+    Flex: [0.38, 0.77]
     Scrollbar +1 tied: [0.28, 0.10]
-    Time: [0.20, 0.81]
-    PopoverBody: [0.16, 0.30]
+    Time: [0.20, 0.82]
+    PopoverBody: [0.16, 0.32]
     DrawerBodyWrapper: [0.08, 0.29]
 ```
 
@@ -171,7 +167,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.30 | 1 | [Avatar](naive-ui-avatar.md) |
 | 0.31 | 1 | [Space](naive-ui-space.md) |
 | 0.32 | 1 | [DrawerContent](naive-ui-drawercontent.md) |
-| 0.34 | 1 | [Flex](naive-ui-flex.md) |
+| 0.33 | 1 | [Flex](naive-ui-flex.md) |
 | 0.34 | 2 | [Scrollbar](naive-ui-scrollbar.md), [XScrollbar](naive-ui-xscrollbar.md) |
 | 0.35 | 1 | [Time](naive-ui-time.md) |
 | 0.35 | 1 | [PopoverBody](naive-ui-popoverbody.md) |
@@ -186,16 +182,16 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [TooltipProvider](../huntabyte-bits-ui/bits-ui-tooltipprovider.md) |
 | 0.38 | 1 | [Rect](naive-ui-rect.md) |
 | 0.38 | 1 | [FormItem](naive-ui-formitem.md) |
-| 0.39 | 1 | [LoadingBarProvider](naive-ui-loadingbarprovider.md) |
-| 0.39 | 1 | [Highlight](naive-ui-highlight.md) |
-| 0.39 | 1 | [Spin](naive-ui-spin.md) |
+| 0.38 | 1 | [LoadingBarProvider](naive-ui-loadingbarprovider.md) |
 | 0.39 | 1 | [Popselect](naive-ui-popselect.md) |
+| 0.39 | 1 | [Spin](naive-ui-spin.md) |
+| 0.39 | 1 | [Highlight](naive-ui-highlight.md) |
 | 0.39 | 1 | [NzImageView](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzimageview.md) |
 | 0.39 | 1 | [Progress](naive-ui-progress.md) |
 | 0.39 | 1 | [InternalBackdrop](../mui-base-ui/base-ui-react-internalbackdrop.md) |
+| 0.39 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
 | 0.39 | 1 | [ConfigProvider](naive-ui-configprovider.md) |
 | 0.39 | 1 | [NIcon](naive-ui-nicon.md) |
-| 0.39 | 1 | [NzSiderTrigger](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzsidertrigger.md) |
 | 0.39 | 1 | [PopperLayerForceMount](../huntabyte-bits-ui/bits-ui-popperlayerforcemount.md) |
 | 0.39 | 1 | [Element](naive-ui-element.md) |
 | 0.39 | 1 | [CollapseItemContent](naive-ui-collapseitemcontent.md) |
@@ -206,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.39 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
 | 0.39 | 1 | [FilterDropdownMenuWrapper](../ant-design-ant-design/antd-filterdropdownmenuwrapper.md) |
 | 0.39 | 1 | [Code](naive-ui-code.md) |
-| 0.40 | 1 | [LinkPreview](../huntabyte-bits-ui/bits-ui-linkpreview.md) |
+| 0.39 | 1 | [LinkPreview](../huntabyte-bits-ui/bits-ui-linkpreview.md) |
 
 > [!NOTE]
 >
@@ -215,7 +211,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `src/image/src/Image.tsx`
-- Read on 2026-12-02
-- Fingerprint `1696ed3c949e`
+- Read on 2026-12-04
+- Fingerprint `0d8f5d83f498`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

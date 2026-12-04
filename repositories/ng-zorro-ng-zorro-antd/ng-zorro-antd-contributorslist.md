@@ -44,9 +44,9 @@ similar:
   - huntabyte/bits-ui#docs/src/lib/components/toc/toc-tree.svelte:TocTree
   - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Typography/TypographyView.swift:TypographyView
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 67fca417a11c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 50231d8a8cde
 ---
 
 # ContributorsList
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -103,12 +103,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Unsafe URLs | Security | 0% | Every dynamic value placed in a URL is validated first. | Validate or sanitize dynamic values interpolated into URL-position attributes (href, src, action). Unsanitized URLs enable open redirects and injection. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 6 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -137,14 +131,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     ContributorsList: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorView: [0.82, 0.64]
-    ThemeView: [0.74, 0.68]
-    FileUploadComponentsView: [0.55, 0.70]
-    TocTree: [0.27, 0.50]
-    TypographyView: [0.24, 0.78]
+    ColorView: [0.82, 0.62]
+    ThemeView: [0.74, 0.67]
+    FileUploadComponentsView: [0.55, 0.68]
+    TocTree: [0.28, 0.50]
+    TypographyView: [0.24, 0.77]
     DimsView +2 tied: [0.23, 0.90]
-    NzListItemActions: [0.18, 0.64]
-    Ol · naive-ui +1 tied: [0.08, 0.67]
+    NzListItemActions: [0.18, 0.65]
+    Ol · naive-ui +1 tied: [0.08, 0.76]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -170,9 +164,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [FeatureTogglesView](../leboncoin-spark-ios/sparkdemo-featuretogglesview.md) |
 | 0.32 | 2 | [Ol · docs](../huntabyte-bits-ui/docs-ol.md), [Ul · docs](../huntabyte-bits-ui/docs-ul.md) |
 | 0.32 | 1 | [NzTreeNodeIndents](ng-zorro-antd-nztreenodeindents.md) |
+| 0.32 | 1 | [NzMessageContainer](ng-zorro-antd-nzmessagecontainer.md) |
 | 0.32 | 1 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) |
 | 0.32 | 1 | [GithubButton](ng-zorro-antd-githubbutton.md) |
-| 0.32 | 1 | [NzMessageContainer](ng-zorro-antd-nzmessagecontainer.md) |
 | 0.32 | 1 | [BorderView](../leboncoin-spark-ios/sparkdemo-borderview.md) |
 | 0.32 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
 | 0.33 | 2 | [DatePickerSpreadPropsTest](../sveltejs-kit/tests-datepickerspreadpropstest.md), [TimeFieldSpreadPropsTest](../sveltejs-kit/tests-timefieldspreadpropstest.md) |
@@ -190,7 +184,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `scripts/site/doc/app/contributors-list/contributors-list.component.ts`
-- Read on 2026-12-02
-- Fingerprint `67fca417a11c`
+- Read on 2026-12-04
+- Fingerprint `50231d8a8cde`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

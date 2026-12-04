@@ -42,9 +42,9 @@ similar:
   - leboncoin/spark-web#e2e/a11y/pages/Stepper.tsx:A11yStepper
   - leboncoin/spark-web#e2e/a11y/pages/Pagination.tsx:A11yPagination
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: ea5bb91c770a
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: c7ba19c7d9d0
 ---
 
 # A11yTextarea
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 0 of 1 | 43%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 65%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 65%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
@@ -100,12 +100,6 @@ radar-beta
 | Runtime dependencies | Performance | 43% | The component depends on few packages at run time. | The component declares 7 runtime dependencies against a threshold of 3. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 10 elements, nested 5 deep: 2 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
@@ -129,10 +123,10 @@ section
 | :--- | :--- | ---: |
 | Check | `@spark-ui/icons/Check` | _not audited_ |
 | [PenOutline](spark-ui-icons-penoutline.md) | `@spark-ui/icons/PenOutline` | 61.9 |
-| [Textarea](spark-ui-components-textarea.md) | `@spark-ui/components/textarea` | 80.1 |
-| [TextareaGroup](spark-ui-components-textareagroup.md) | `@spark-ui/components/textarea` | 75.9 |
-| [TextareaGroup.LeadingIcon](spark-ui-components-textareagroup-leadingicon.md) | `@spark-ui/components/textarea` | 76.8 |
-| [TextareaGroup.TrailingIcon](spark-ui-components-textareagroup-trailingicon.md) | `@spark-ui/components/textarea` | 76.8 |
+| [Textarea](spark-ui-components-textarea.md) | `@spark-ui/components/textarea` | 80.7 |
+| [TextareaGroup](spark-ui-components-textareagroup.md) | `@spark-ui/components/textarea` | 76.7 |
+| [TextareaGroup.LeadingIcon](spark-ui-components-textareagroup-leadingicon.md) | `@spark-ui/components/textarea` | 77.6 |
+| [TextareaGroup.TrailingIcon](spark-ui-components-textareagroup-trailingicon.md) | `@spark-ui/components/textarea` | 77.6 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -171,8 +165,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 1 | [SiteHeader](../huntabyte-bits-ui/docs-siteheader.md) |
 | 0.20 | 1 | [A11yKbd](spark-a11ykbd.md) |
 | 0.21 | 1 | [A11yAlertDialog](spark-a11yalertdialog.md) |
-| 0.21 | 1 | [A11yTag](spark-a11ytag.md) |
 | 0.21 | 1 | [A11yRatingDisplay](spark-a11yratingdisplay.md) |
+| 0.21 | 1 | [A11yTag](spark-a11ytag.md) |
 | 0.21 | 1 | [A11yLabel](../leboncoin-spark-ios/spark-a11ylabel.md) |
 | 0.21 | 1 | [A11yPopover](spark-a11ypopover.md) |
 | 0.22 | 1 | [A11yDialog](spark-a11ydialog.md) |
@@ -209,7 +203,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `e2e/a11y/pages/Textarea.tsx`
-- Read on 2026-12-02
-- Fingerprint `ea5bb91c770a`
+- Read on 2026-12-04
+- Fingerprint `c7ba19c7d9d0`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

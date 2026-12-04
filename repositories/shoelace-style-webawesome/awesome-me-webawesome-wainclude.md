@@ -46,9 +46,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/accordion/accordion.ts:WaAccordion
   - shoelace-style/webawesome#packages/webawesome/src/components/markdown/markdown.ts:WaMarkdown
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 530d50b6cf0e
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 049d0b71281f
 ---
 
 # WaInclude
@@ -78,7 +78,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
@@ -108,12 +108,6 @@ radar-beta
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
@@ -140,7 +134,7 @@ quadrantChart
     WaAccordion: [0.44, 0.90]
     WaMarkdown: [0.13, 0.67]
     WaToast: [0.11, 0.79]
-    UploadTrigger: [0.09, 0.36]
+    UploadTrigger: [0.09, 0.55]
     WaSkeleton: [0.08, 0.78]
 ```
 
@@ -155,7 +149,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.21 | 1 | [WaResizeObserver](awesome-me-webawesome-waresizeobserver.md) |
 | 0.23 | 1 | [WaMutationObserver](awesome-me-webawesome-wamutationobserver.md) |
 | 0.23 | 1 | [WaIntersectionObserver](awesome-me-webawesome-waintersectionobserver.md) |
-| 0.26 | 1 | [WaAccordion](awesome-me-webawesome-waaccordion.md) |
+| 0.25 | 1 | [WaAccordion](awesome-me-webawesome-waaccordion.md) |
 | 0.29 | 1 | [WaMarkdown](awesome-me-webawesome-wamarkdown.md) |
 | 0.30 | 1 | [WaToast](awesome-me-webawesome-watoast.md) |
 | 0.30 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
@@ -165,17 +159,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.31 | 1 | [Row](../tusen-ai-naive-ui/naive-ui-row.md) |
 | 0.31 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
 | 0.31 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
+| 0.31 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.31 | 2 | [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md), [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) |
 | 0.31 | 1 | [WaTag](awesome-me-webawesome-watag.md) |
-| 0.31 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
 | 0.31 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
 | 0.31 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
 | 0.31 | 1 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) |
 | 0.32 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
 | 0.32 | 1 | [WaStepper](awesome-me-webawesome-wastepper.md) |
 | 0.32 | 1 | [ScrollingList.Controls](../leboncoin-spark-web/spark-ui-components-scrollinglist-controls.md) |
-| 0.32 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
 | 0.32 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
+| 0.32 | 1 | [NzListItemMetaAvatar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) |
 | 0.32 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
 | 0.32 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
 | 0.32 | 1 | [WaCallout](awesome-me-webawesome-wacallout.md) |
@@ -195,7 +189,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/include/include.ts`
-- Read on 2026-12-02
-- Fingerprint `530d50b6cf0e`
+- Read on 2026-12-04
+- Fingerprint `049d0b71281f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

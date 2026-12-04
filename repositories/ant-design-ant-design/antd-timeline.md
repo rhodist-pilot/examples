@@ -48,9 +48,9 @@ similar:
   - ant-design/ant-design#components/breadcrumb/Breadcrumb.tsx:Breadcrumb
   - ant-design/ant-design#components/collapse/CollapsePanel.tsx:CollapsePanel
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 7d4911f8678f
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: ac01230d8a67
 ---
 
 # Timeline
@@ -80,7 +80,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 4 | 40%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 96% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 10%, below threshold |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -117,7 +117,6 @@ radar-beta
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -149,9 +148,9 @@ quadrantChart
     Timeline: [0.93, 0.50] radius: 8, color: #1a7f37
     List.Item: [0.82, 0.80]
     Space: [0.41, 0.80]
-    InputNumber: [0.37, 0.86]
+    InputNumber: [0.38, 0.86]
     Breadcrumb: [0.31, 0.70]
-    CollapsePanel: [0.28, 0.90]
+    CollapsePanel: [0.29, 0.90]
     Tag: [0.16, 0.83]
     Card: [0.10, 0.85]
     Descriptions: [0.08, 0.85]
@@ -165,8 +164,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 
 | Distance | Components | Which |
 | ---: | ---: | :--- |
-| 0.27 | 1 | [List.Item](antd-list-item.md) |
-| 0.32 | 1 | [Space](antd-space.md) |
+| 0.28 | 1 | [List.Item](antd-list-item.md) |
+| 0.31 | 1 | [Space](antd-space.md) |
 | 0.32 | 1 | [InputNumber](antd-inputnumber.md) |
 | 0.33 | 1 | [Breadcrumb](antd-breadcrumb.md) |
 | 0.33 | 1 | [CollapsePanel](antd-collapsepanel.md) |
@@ -175,19 +174,19 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [Descriptions](antd-descriptions.md) |
 | 0.35 | 1 | [PurePanel](antd-components-notification-purepanel-purepanel.md) |
 | 0.35 | 1 | [FloatButton](antd-floatbutton.md) |
-| 0.36 | 1 | [List](antd-list.md) |
 | 0.36 | 1 | [Tabs](antd-tabs.md) |
-| 0.36 | 1 | [DrawerPanel](antd-drawerpanel.md) |
+| 0.36 | 1 | [List](antd-list.md) |
 | 0.36 | 1 | [ScrollNumber](antd-scrollnumber.md) |
+| 0.36 | 1 | [DrawerPanel](antd-drawerpanel.md) |
 | 0.36 | 1 | [StatusProvider](antd-statusprovider.md) |
 | 0.36 | 1 | [Form.List](antd-form-list.md) |
 | 0.36 | 1 | [ComponentPreview](../huntabyte-bits-ui/docs-componentpreview.md) |
 | 0.36 | 1 | [Meta](antd-meta.md) |
 | 0.36 | 1 | [Form.ErrorList](antd-form-errorlist.md) |
-| 0.37 | 1 | [Tree](antd-tree.md) |
 | 0.37 | 1 | [DemoCodeContainer](../huntabyte-bits-ui/docs-democodecontainer.md) |
-| 0.37 | 1 | [Collapse](antd-collapse.md) |
+| 0.37 | 1 | [Tree](antd-tree.md) |
 | 0.37 | 1 | [Button.Group](antd-button-group.md) |
+| 0.37 | 1 | [Collapse](antd-collapse.md) |
 | 0.37 | 1 | [BorderBeam](antd-borderbeam.md) |
 | 0.38 | 1 | [Badge](antd-badge.md) |
 | 0.38 | 1 | [Indicator](antd-indicator.md) |
@@ -199,17 +198,17 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [Breadcrumb.Item](antd-breadcrumb-item.md) |
 | 0.38 | 1 | [SwitcherIconCom](antd-switchericoncom.md) |
 | 0.38 | 1 | [Card.Meta](antd-card-meta.md) |
-| 0.39 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
-| 0.39 | 1 | [Dropdown](antd-dropdown.md) |
-| 0.39 | 1 | [Result](antd-result.md) |
+| 0.38 | 1 | [LinkBox.Raised](../leboncoin-spark-web/spark-ui-components-linkbox-raised.md) |
 | 0.39 | 1 | [Item](../huntabyte-bits-ui/docs-docs-src-lib-components-examples-command-raycast-item-item.md) |
+| 0.39 | 1 | [Result](antd-result.md) |
+| 0.39 | 1 | [Dropdown](antd-dropdown.md) |
 | 0.39 | 1 | [PureList](antd-components-notification-purelist-purelist.md) |
 | 0.39 | 1 | [DefaultLoadingIcon](antd-defaultloadingicon.md) |
 
 ## Where these numbers came from
 
 - Source: `components/timeline/Timeline.tsx`
-- Read on 2026-12-02
-- Fingerprint `7d4911f8678f`
+- Read on 2026-12-04
+- Fingerprint `ac01230d8a67`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

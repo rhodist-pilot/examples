@@ -6,13 +6,13 @@ origin: written
 owner: null
 ownerSource: null
 version: 18.3.0
-score: 80.57
+score: 81.22
 dimensions:
   accessibility: 1
   api-design: 0.6667
   code-quality: 0.9167
   composition: 1
-  dependencies: 0.7917
+  dependencies: 0.8819
   documentation: 0.5625
   i18n: 1
   performance: 0.1667
@@ -21,14 +21,13 @@ dimensions:
   testing: 0.7
   token-compliance: 1
   versioning: 1
-findings: 11
+findings: 10
 failing:
   - component-description
   - edge-case-coverage
   - few-runtime-dependencies
   - import-hygiene
   - input-documentation
-  - peer-dependency-correctness
   - required-input-defaults
   - small-dependency-tree
   - tree-shakability
@@ -41,14 +40,14 @@ similar:
   - leboncoin/spark-web#packages/components/src/dropdown/DropdownPopover.tsx:Dropdown.Popover
   - leboncoin/spark-web#packages/components/src/meter/MeterLabel.tsx:Meter.Label
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1afa4d0cc303
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 0102557186f9
 ---
 
 # Dialog.CloseButton
 
-[← all components](../../README.md) · 80.6 · react · leboncoin/spark-web
+[← all components](../../README.md) · 81.2 · react · leboncoin/spark-web
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -58,7 +57,7 @@ fingerprint: 1afa4d0cc303
 radar-beta
   title Dialog.CloseButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Dialog.CloseButton"]{1.000, 1.000, 0.667, 0.563, 0.700, 0.167, 0.917, 0.792, 1.000, 0.750, 1.000, 1.000, 1.000}
+  curve c["Dialog.CloseButton"]{1.000, 1.000, 0.667, 0.563, 0.700, 0.167, 0.917, 0.882, 1.000, 0.750, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -73,7 +72,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 4 · 1 could not be checked | 79% |
+| Dependencies | 0.07 | 70% | 2 of 3 | 88% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 75% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -90,7 +89,6 @@ radar-beta
 | Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: aria-label, className, size, intent, design, children, ref. |
 | Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: aria-label, className, size, intent, design, children, ref. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
-| Peer dependencies | Dependencies | 25% | Every peer dependency's declared range accepts the version the organization installs. | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Missing required inputs | Resilience & Error Handling | 25% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'aria-label', 'className', 'ref', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
 | Dependency tree size | Dependencies | 29% | The packages a consumer inherits by depending on the component are few. | The resolved dependency tree contains 115 packages against a threshold of 30. Choose dependencies with smaller trees, or inline the specific functionality needed. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
@@ -102,13 +100,8 @@ Your contract weighs these checks at zero, so they do not change this component'
 
 | Finding | Dimension | Score | How to fix it |
 | :--- | :--- | ---: | :--- |
+| Peer dependencies | Dependencies | 25% | Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. |
 | Bundle size | Performance | 50% | Raw bundle is 30618 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,8 +119,8 @@ Close
 | Component | From | Score |
 | :--- | :--- | ---: |
 | Close | `./DialogClose` | _not audited_ |
-| [Icon](spark-ui-components-icon.md) | `../icon` | 76.9 |
-| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 70.3 |
+| [Icon](spark-ui-components-icon.md) | `../icon` | 77.6 |
+| [IconButton](spark-ui-components-iconbutton.md) | `../icon-button` | 71.0 |
 
 A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
 
@@ -189,13 +182,13 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.19 | 2 | [CircularMeter.Value](spark-ui-components-circularmeter-value.md), [Progress.Value](spark-ui-components-progress-value.md) |
 | 0.20 | 1 | [Tooltip](../storybookjs-storybook/storybook-tooltip.md) |
 | 0.20 | 3 | [Combobox.Group](spark-ui-components-combobox-group.md), [Dropdown.Group](spark-ui-components-dropdown-group.md), [Select.Group](spark-ui-components-select-group.md) |
-| 0.21 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
-| 0.21 | 2 | [FormField.Label](spark-ui-components-formfield-label.md), [Slider.Label](spark-ui-components-slider-label.md) |
+| 0.20 | 2 | [FormField.Label](spark-ui-components-formfield-label.md), [Slider.Label](spark-ui-components-slider-label.md) |
+| 0.20 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
 | 0.21 | 1 | [FileUpload.Trigger](spark-ui-components-fileupload-trigger.md) |
 | 0.21 | 3 | [Combobox.Portal](spark-ui-components-combobox-portal.md), [Dropdown.Portal](spark-ui-components-dropdown-portal.md), [Popover.Portal](spark-ui-components-popover-portal.md) |
 | 0.21 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
-| 0.22 | 1 | [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) |
 | 0.22 | 1 | [FocusableProvider](../adobe-react-spectrum/react-aria-interactions-focusableprovider.md) |
+| 0.22 | 1 | [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) |
 | 0.22 | 1 | [NavigationMenuViewport](../mui-base-ui/base-ui-react-navigationmenuviewport.md) |
 | 0.22 | 1 | [Menu.Submenu](spark-ui-components-menu-submenu.md) |
 | 0.22 | 1 | [ComboboxList](../mui-base-ui/base-ui-react-comboboxlist.md) |
@@ -212,7 +205,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/components/src/dialog/DialogCloseButton.tsx`
-- Read on 2026-12-02
-- Fingerprint `1afa4d0cc303`
+- Read on 2026-12-04
+- Fingerprint `0102557186f9`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

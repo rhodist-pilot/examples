@@ -6,9 +6,9 @@ origin: written
 owner: null
 ownerSource: null
 version: 2.5.0
-score: 80.91
+score: 81.81
 dimensions:
-  accessibility: 0.6923
+  accessibility: 0.75
   api-design: 0.6786
   code-quality: 1
   composition: 1
@@ -38,14 +38,14 @@ similar:
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Dropzone/View/SparkFileUploadDropzone.swift:SparkFileUploadDropzone
   - leboncoin/spark-ios#Modules/Components/FileUpload/Sources/Core/Components/Preview/View/Internal/FileUploadPreviewFileViewer.swift:FileUploadPreviewFileViewer
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 3daab4ceb948
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: b0c5a530e842
 ---
 
 # SparkRadioButton
 
-[← all components](../../README.md) · 80.9 · swiftui · leboncoin/spark-ios
+[← all components](../../README.md) · 81.8 · swiftui · leboncoin/spark-ios
 
 **Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
 
@@ -55,7 +55,7 @@ fingerprint: 3daab4ceb948
 radar-beta
   title SparkRadioButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["SparkRadioButton"]{0.692, 1.000, 0.679, 0.738, 0.677, 1.000, 1.000, 1.000, 0.200, 1.000, 1.000, 1.000}
+  curve c["SparkRadioButton"]{0.750, 1.000, 0.679, 0.738, 0.677, 1.000, 1.000, 1.000, 0.200, 1.000, 1.000, 1.000}
   max 1
   min 0
   showLegend false
@@ -63,14 +63,14 @@ radar-beta
 
 | Dimension | Weight | Threshold | Checks passed | Score |
 | :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 3 of 4 · 1 could not be checked | 69%, below threshold |
+| Accessibility | 0.15 | 80% | 4 of 5 | 75%, below threshold |
 | Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
 | API Design | 0.10 | 70% | 3 of 6 | 68%, below threshold |
 | Documentation | 0.10 | 70% | 5 of 6 | 74% |
 | Testing | 0.12 | 60% | 3 of 5 | 68% |
 | Performance | 0.05 | 60% | 2 of 2 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 20%, below threshold |
 | Composition & Integration | 0.05 | 50% | 4 of 4 | 100% |
@@ -91,13 +91,6 @@ radar-beta
 | Input defaults | API Design | 25% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
 | Edge-case tests | Testing | 40% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. |
 | Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -126,12 +119,12 @@ quadrantChart
     SparkRadioButton: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkCheckbox: [0.82, 0.49]
     SparkToggle: [0.73, 0.48]
-    ToggleConfigurationItemView: [0.22, 0.45]
-    SparkFileUploadDropzone: [0.11, 0.10]
-    FileUploadPreviewFileViewer: [0.09, 0.18]
-    ColorSchemeConfigurationItemView: [0.08, 0.59]
-    TextFieldConfigurationItemView: [0.08, 0.46]
-    SliderConfigurationItemView: [0.08, 0.33]
+    ToggleConfigurationItemView: [0.22, 0.41]
+    SparkFileUploadDropzone: [0.11, 0.22]
+    FileUploadPreviewFileViewer: [0.09, 0.10]
+    ColorSchemeConfigurationItemView: [0.08, 0.56]
+    TextFieldConfigurationItemView: [0.08, 0.42]
+    SliderConfigurationItemView: [0.08, 0.27]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -150,34 +143,34 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.38 | 1 | [ColorSchemeConfigurationItemView](sparkdemo-colorschemeconfigurationitemview.md) |
 | 0.38 | 1 | [TextFieldConfigurationItemView](sparkdemo-textfieldconfigurationitemview.md) |
 | 0.38 | 1 | [SliderConfigurationItemView](sparkdemo-sliderconfigurationitemview.md) |
-| 0.39 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
-| 0.39 | 1 | [OptionalEnumConfigurationItemView](sparkdemo-optionalenumconfigurationitemview.md) |
+| 0.38 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
+| 0.38 | 1 | [OptionalEnumConfigurationItemView](sparkdemo-optionalenumconfigurationitemview.md) |
 | 0.39 | 1 | [EnumConfigurationItemView](sparkdemo-enumconfigurationitemview.md) |
 | 0.39 | 1 | [IconButton](../leboncoin-spark-web/spark-ui-components-iconbutton.md) |
 | 0.39 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
-| 0.39 | 1 | [TextFieldCommonConfigurationView](sparkdemo-textfieldcommonconfigurationview.md) |
 | 0.39 | 1 | [Combobox.ClearButton](../leboncoin-spark-web/spark-ui-components-combobox-clearbutton.md) |
+| 0.39 | 1 | [TextFieldCommonConfigurationView](sparkdemo-textfieldcommonconfigurationview.md) |
 | 0.39 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
-| 0.40 | 1 | [FormControl](../radix-ui-primitives/radix-ui-react-form-formcontrol.md) |
+| 0.39 | 1 | [FormControl](../radix-ui-primitives/radix-ui-react-form-formcontrol.md) |
 | 0.40 | 1 | [TextField](sparkdemo-textfield.md) |
-| 0.40 | 1 | [SparkSwitch](../leboncoin-spark-android/spark-sparkswitch.md) |
-| 0.40 | 1 | [SparkCompanyAvatar](sparkcomponentavatar-sparkcompanyavatar.md) |
 | 0.40 | 1 | [ColorTokensConfigurationItemView](sparkdemo-colortokensconfigurationitemview.md) |
+| 0.40 | 1 | [SparkCompanyAvatar](sparkcomponentavatar-sparkcompanyavatar.md) |
+| 0.40 | 1 | [SparkSwitch](../leboncoin-spark-android/spark-sparkswitch.md) |
 | 0.40 | 2 | [Combobox.ItemIndicator](../leboncoin-spark-web/spark-ui-components-combobox-itemindicator.md), [Dropdown.ItemIndicator](../leboncoin-spark-web/spark-ui-components-dropdown-itemindicator.md) |
 | 0.40 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
-| 0.41 | 1 | [TextareaGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-textareagroup-clearbutton.md) |
-| 0.41 | 1 | [ThemeConfigurationItemView](sparkdemo-themeconfigurationitemview.md) |
-| 0.41 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
+| 0.40 | 1 | [TextareaGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-textareagroup-clearbutton.md) |
+| 0.40 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
+| 0.40 | 1 | [ThemeConfigurationItemView](sparkdemo-themeconfigurationitemview.md) |
 | 0.41 | 2 | [Table.BulkBarClearButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarclearbutton.md), [Table.BulkBarSelectAllButton](../leboncoin-spark-web/spark-ui-components-table-bulkbarselectallbutton.md) |
-| 0.41 | 1 | [CheckboxView](sparkcomponentcheckbox-checkboxview.md) |
 | 0.41 | 1 | [Combobox.Empty](../leboncoin-spark-web/spark-ui-components-combobox-empty.md) |
 | 0.41 | 1 | [Popover.CloseButton](../leboncoin-spark-web/spark-ui-components-popover-closebutton.md) |
+| 0.41 | 1 | [CheckboxView](sparkcomponentcheckbox-checkboxview.md) |
 | 0.41 | 1 | [SwitchTrigger](../radix-ui-primitives/radix-ui-react-switch-switchtrigger.md) |
-| 0.41 | 1 | [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) |
 | 0.41 | 1 | [CommandInput](../huntabyte-bits-ui/bits-ui-commandinput.md) |
+| 0.41 | 1 | [Combobox.Trigger](../leboncoin-spark-web/spark-ui-components-combobox-trigger.md) |
 | 0.41 | 1 | [Illustration](../leboncoin-spark-android/spark-illustration.md) |
 | 0.41 | 2 | [Combobox.Label](../leboncoin-spark-web/spark-ui-components-combobox-label.md), [Dropdown.Label](../leboncoin-spark-web/spark-ui-components-dropdown-label.md) |
-| 0.41 | 1 | [PermanentDrawerSheet](../leboncoin-spark-android/spark-permanentdrawersheet.md) |
+| 0.41 | 1 | [Dropdown.Divider](../leboncoin-spark-web/spark-ui-components-dropdown-divider.md) |
 
 > [!NOTE]
 >
@@ -186,7 +179,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `Modules/Components/SelectionControls/Sources/Core/Components/RadioButton/View/SwiftUI/SparkRadioButton.swift`
-- Read on 2026-12-02
-- Fingerprint `3daab4ceb948`
+- Read on 2026-12-04
+- Fingerprint `b0c5a530e842`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

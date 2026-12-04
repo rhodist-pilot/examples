@@ -41,9 +41,9 @@ similar:
   - sveltejs/kit#tests/src/tests/dialog/dialog-body-pointer-test.svelte:DialogBodyPointerTest
   - sveltejs/kit#tests/src/tests/menubar/menubar-nested-test.svelte:MenubarNestedTest
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: fc2de3bc31bb
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: a2efce2efcef
 ---
 
 # ContextMenuTooltipTest
@@ -73,7 +73,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 74% |
 | Performance | 0.05 | 60% | 1 of 1 | 100% |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
 | Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
 | Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
@@ -97,12 +97,6 @@ radar-beta
 | Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
 | Visual regression baseline | Testing | 0% | The component's tests keep a visual baseline that a change can be compared against. | Create a visual regression baseline so future changes can be compared against a known-good state. |
 | Edge-case tests | Testing | 20% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -154,7 +148,7 @@ quadrantChart
     ContextMenuTooltipTest: [0.93, 0.50] radius: 8, color: #1a7f37
     ContextMenuNestedSubmenuTest: [0.82, 0.50]
     TabsNestedTest: [0.40, 0.46]
-    DropdownMenuShadowTest: [0.38, 0.71]
+    DropdownMenuShadowTest: [0.39, 0.71]
     DialogBodyPointerTest: [0.34, 0.90]
     MenubarNestedTest: [0.29, 0.46]
     AccordionNestedTest: [0.26, 0.50]
@@ -208,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `tests/src/tests/context-menu/context-menu-tooltip-test.svelte`
-- Read on 2026-12-02
-- Fingerprint `fc2de3bc31bb`
+- Read on 2026-12-04
+- Fingerprint `a2efce2efcef`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

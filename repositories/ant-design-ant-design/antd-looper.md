@@ -45,9 +45,9 @@ similar:
   - leboncoin/spark-web#documentation/helpers/TokenPreview/index.tsx:TextColorPreview
   - huntabyte/bits-ui#docs/src/lib/components/demos/calendar-demo-presets.svelte:CalendarDemoPresets
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 65eb5fdc635c
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: f1f6b030e0fd
 ---
 
 # Looper
@@ -77,7 +77,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 2 | 80% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 17%, below threshold |
 | Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
@@ -112,7 +112,6 @@ The audit could not do everything these checks need, so they are left out of the
 
 - **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -155,11 +154,11 @@ quadrantChart
     y-axis Low quality --> High quality
     Looper: [0.93, 0.50] radius: 8, color: #1a7f37
     Loader: [0.82, 0.38]
-    OutlineColorPreview: [0.75, 0.13]
-    Combobox.SelectedItems: [0.57, 0.65]
-    TextColorPreview: [0.54, 0.10]
-    CalendarDemoPresets: [0.48, 0.23]
-    LogLoader: [0.23, 0.35]
+    OutlineColorPreview: [0.77, 0.13]
+    Combobox.SelectedItems: [0.59, 0.67]
+    TextColorPreview: [0.55, 0.10]
+    CalendarDemoPresets: [0.50, 0.23]
+    LogLoader: [0.22, 0.42]
     CustomPortalContainer: [0.09, 0.20]
     ConfirmContent: [0.08, 0.89]
 ```
@@ -173,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | Distance | Components | Which |
 | ---: | ---: | :--- |
 | 0.25 | 1 | [Loader](../wobsoriano-svelte-sonner/svelte-sonner-loader.md) |
-| 0.26 | 1 | [OutlineColorPreview](../leboncoin-spark-web/spark-outlinecolorpreview.md) |
+| 0.25 | 1 | [OutlineColorPreview](../leboncoin-spark-web/spark-outlinecolorpreview.md) |
 | 0.26 | 1 | [Combobox.SelectedItems](../leboncoin-spark-web/spark-ui-components-combobox-selecteditems.md) |
 | 0.26 | 1 | [TextColorPreview](../leboncoin-spark-web/spark-textcolorpreview.md) |
 | 0.26 | 1 | [CalendarDemoPresets](../huntabyte-bits-ui/docs-calendardemopresets.md) |
@@ -182,30 +181,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.27 | 1 | [ConfirmContent](antd-confirmcontent.md) |
 | 0.28 | 1 | [AdaptativeStackIllustrationView](../leboncoin-spark-ios/sparkdemo-adaptativestackillustrationview.md) |
 | 0.28 | 1 | [SparkUIBadge](../leboncoin-spark-ios/spark-sparkuibadge.md) |
-| 0.29 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
-| 0.29 | 1 | [TooltipDemoSkipDelay](../huntabyte-bits-ui/docs-tooltipdemoskipdelay.md) |
+| 0.28 | 1 | [TooltipDemoSkipDelay](../huntabyte-bits-ui/docs-tooltipdemoskipdelay.md) |
+| 0.28 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
 | 0.29 | 1 | [RawPurePanel](antd-rawpurepanel.md) |
 | 0.29 | 1 | [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) |
 | 0.29 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
 | 0.29 | 1 | [TooltipDemoDelayDuration](../huntabyte-bits-ui/docs-tooltipdemodelayduration.md) |
 | 0.29 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
-| 0.29 | 1 | [PriceTag](../acme-storefront/fixture-installed-storefront-pricetag.md) |
 | 0.29 | 2 | [RatingGroupDemoNoHover](../huntabyte-bits-ui/docs-ratinggroupdemonohover.md), [RatingGroupDemoRtl](../huntabyte-bits-ui/docs-ratinggroupdemortl.md) |
 | 0.29 | 1 | [SimpleTabs](../tailwindlabs-headlessui/playground-vue-simpletabs.md) |
 | 0.29 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
+| 0.29 | 1 | [PriceTag](../acme-storefront/fixture-installed-storefront-pricetag.md) |
 | 0.29 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-primitive-merge-page-page.md) |
-| 0.30 | 1 | [NzMessageContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) |
+| 0.29 | 1 | [NzMessageContainer](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) |
 | 0.30 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
-| 0.30 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
 | 0.30 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
 | 0.30 | 1 | [AccordionDemo](../huntabyte-bits-ui/docs-accordiondemo.md) |
-| 0.30 | 1 | [Card.Grid](antd-card-grid.md) |
+| 0.30 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
 | 0.30 | 2 | [ComboboxDemo](../huntabyte-bits-ui/docs-comboboxdemo.md), [ComboboxDemoAutoScrollDelay](../huntabyte-bits-ui/docs-comboboxdemoautoscrolldelay.md) |
+| 0.30 | 1 | [Card.Grid](antd-card-grid.md) |
 | 0.30 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
 | 0.30 | 1 | [ProgressDemo](../huntabyte-bits-ui/docs-progressdemo.md) |
 | 0.30 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
-| 0.30 | 1 | [OpenInStackblitz](../huntabyte-bits-ui/docs-openinstackblitz.md) |
 | 0.30 | 1 | [ContextMenuRapidTest](../sveltejs-kit/tests-contextmenurapidtest.md) |
+| 0.30 | 1 | [OpenInStackblitz](../huntabyte-bits-ui/docs-openinstackblitz.md) |
 | 0.30 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
 | 0.30 | 1 | [Home](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
 
@@ -216,7 +215,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/spin/Indicator/Looper.tsx`
-- Read on 2026-12-02
-- Fingerprint `65eb5fdc635c`
+- Read on 2026-12-04
+- Fingerprint `f1f6b030e0fd`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

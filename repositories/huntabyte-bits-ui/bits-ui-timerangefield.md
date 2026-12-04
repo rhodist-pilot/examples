@@ -42,9 +42,9 @@ similar:
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/date-range-picker/components/date-range-picker.svelte:DateRangePicker
   - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/rating-group/components/rating-group.svelte:RatingGroup
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 0b771a3f247d
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 070bd3ea1961
 ---
 
 # TimeRangeField
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 79% |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | — | _did not apply_ |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 52% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -108,12 +108,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Dependency weight | Performance | 55% | The component delivers 83.4 KB of code from outside its repository, most of it from runed, svelte-toolbelt, inline-style-parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
-
 ## What it renders
 
 3 elements, nested 2 deep: 0 interactive, 2 shown only under a condition, and 2 places where it accepts other content. Read from the source code; the component was never run.
@@ -138,7 +132,7 @@ quadrantChart
     TimeRangeField: [0.93, 0.50] radius: 8, color: #1a7f37
     Calendar +2 tied: [0.82, 0.40]
     DateRangePicker: [0.35, 0.64]
-    RatingGroup: [0.22, 0.44]
+    RatingGroup: [0.23, 0.44]
     RadioGroup: [0.18, 0.60]
     MenuCheckboxItem: [0.16, 0.61]
     Command: [0.11, 0.90]
@@ -178,7 +172,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.24 | 1 | [MenuRadioItem](bits-ui-menuradioitem.md) |
 | 0.25 | 3 | [MenuItem](bits-ui-menuitem.md), [Meter](bits-ui-meter.md), [Progress](bits-ui-progress.md) |
 | 0.25 | 1 | [Checkbox](bits-ui-checkbox.md) |
-| 0.25 | 1 | [ScrollArea](bits-ui-scrollarea.md) |
+| 0.26 | 1 | [ScrollArea](bits-ui-scrollarea.md) |
 | 0.26 | 1 | [AccordionItem](bits-ui-accordionitem.md) |
 | 0.26 | 1 | [Switch](bits-ui-switch.md) |
 | 0.26 | 5 | [AccordionContent](bits-ui-accordioncontent.md), [CollapsibleContent](bits-ui-collapsiblecontent.md), [CommandGroup](bits-ui-commandgroup.md), [Separator](bits-ui-separator.md), [Toolbar](bits-ui-toolbar.md) |
@@ -192,7 +186,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `packages/bits-ui/src/lib/bits/time-range-field/components/time-range-field.svelte`
-- Read on 2026-12-02
-- Fingerprint `0b771a3f247d`
+- Read on 2026-12-04
+- Fingerprint `070bd3ea1961`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

@@ -44,9 +44,9 @@ similar:
   - shoelace-style/webawesome#packages/webawesome/src/components/card/card.ts:WaCard
   - shoelace-style/webawesome#packages/webawesome/src/components/divider/divider.ts:WaDivider
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 1e6c01eb5bef
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 6b41aa7ce954
 ---
 
 # WaCheckboxGroup
@@ -76,7 +76,7 @@ radar-beta
 | Testing | 0.12 | 60% | 2 of 4 | 70% |
 | Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 · 1 could not be checked | 50%, below threshold |
+| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
 | Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
@@ -110,12 +110,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 | :--- | :--- | ---: | :--- |
 | Bundle size | Performance | 0% | Raw bundle is 151014 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
 | Compressed bundle size | Performance | 0% | Gzipped bundle is 28890 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -174,8 +168,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.40 | 1 | [WaStep](awesome-me-webawesome-wastep.md) |
 | 0.40 | 1 | [WaTimeline](awesome-me-webawesome-watimeline.md) |
 | 0.40 | 1 | [BadgeGroup](../acme-design-system/fixture-feature-react-wrapper-badgegroup.md) |
-| 0.40 | 1 | [WaTag](awesome-me-webawesome-watag.md) |
 | 0.40 | 1 | [ButtonGroup](../tusen-ai-naive-ui/naive-ui-buttongroup.md) |
+| 0.40 | 1 | [WaTag](awesome-me-webawesome-watag.md) |
 | 0.40 | 1 | [ChipGroup](../acme-design-system/fixture-feature-vue-indirection-chipgroup.md) |
 | 0.41 | 1 | [FloatButtonGroup](../tusen-ai-naive-ui/naive-ui-floatbuttongroup.md) |
 | 0.41 | 1 | [DialogDemoCustom](../huntabyte-bits-ui/docs-dialogdemocustom.md) |
@@ -187,8 +181,9 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.42 | 1 | [WaLightboxItem](awesome-me-webawesome-walightboxitem.md) |
 | 0.42 | 1 | [NMenuOptionGroup](../tusen-ai-naive-ui/naive-ui-nmenuoptiongroup.md) |
 | 0.42 | 1 | [VisuallyHidden](../huntabyte-bits-ui/bits-ui-visuallyhidden.md) |
-| 0.42 | 1 | [MenuSubTrigger](../huntabyte-bits-ui/bits-ui-menusubtrigger.md) |
+| 0.42 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
 | 0.42 | 1 | [Tag](../acme-design-system/acmetag-tag.md) |
+| 0.42 | 1 | [MenuSubTrigger](../huntabyte-bits-ui/bits-ui-menusubtrigger.md) |
 | 0.42 | 1 | [ScrollAreaDemoCustom](../huntabyte-bits-ui/docs-scrollareademocustom.md) |
 | 0.42 | 1 | [WaQrCode](awesome-me-webawesome-waqrcode.md) |
 | 0.42 | 1 | [ContextMenuTrigger](../huntabyte-bits-ui/bits-ui-contextmenutrigger.md) |
@@ -199,12 +194,11 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.43 | 1 | [Callout](../huntabyte-bits-ui/docs-callout.md) |
 | 0.43 | 1 | [SliderThumb](../huntabyte-bits-ui/bits-ui-sliderthumb.md) |
 | 0.43 | 1 | [NzCollapse](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcollapse.md) |
-| 0.43 | 1 | [DateFieldSegment](../huntabyte-bits-ui/bits-ui-datefieldsegment.md) |
 
 ## Where these numbers came from
 
 - Source: `packages/webawesome/src/components/checkbox-group/checkbox-group.ts`
-- Read on 2026-12-02
-- Fingerprint `1e6c01eb5bef`
+- Read on 2026-12-04
+- Fingerprint `6b41aa7ce954`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

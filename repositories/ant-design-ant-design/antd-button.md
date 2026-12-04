@@ -42,9 +42,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/modal/modal-close.component.ts:NzModalClose
   - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 59123193b511
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: fff303393bd8
 ---
 
 # Button
@@ -74,7 +74,7 @@ radar-beta
 | Testing | 0.12 | 60% | 4 of 5 | 91% |
 | Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
 | Code Quality | 0.08 | 70% | 4 of 6 | 68%, below threshold |
-| Dependencies | 0.07 | 70% | 3 of 3 · 2 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 2 of 2 · 1 could not be checked | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 67% |
 | Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
@@ -122,7 +122,6 @@ Your contract weighs these checks at zero, so they do not change this component'
 The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
 
 - **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -165,13 +164,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Low quality --> High quality
     Button · antd: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputGroup.ClearButton: [0.82, 0.49]
-    Combobox.ClearButton: [0.77, 0.44]
+    InputGroup.ClearButton: [0.82, 0.50]
+    Combobox.ClearButton: [0.77, 0.45]
     Button · playground-react: [0.38, 0.10]
     NzModalClose: [0.22, 0.49]
     CopyCodeButton: [0.21, 0.22]
     AddButton: [0.14, 0.21]
-    IconButton: [0.12, 0.33]
+    IconButton: [0.12, 0.34]
     Button · playground-vue: [0.08, 0.25]
 ```
 
@@ -202,23 +201,23 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [MenuItem](../radix-ui-primitives/radix-ui-react-menu-menuitem.md) |
 | 0.33 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
 | 0.33 | 1 | [Chip.ClearButton](../leboncoin-spark-web/spark-ui-components-chip-clearbutton.md) |
-| 0.33 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
 | 0.33 | 1 | [Textarea](../leboncoin-spark-web/spark-ui-components-textarea.md) |
+| 0.33 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
 | 0.33 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
 | 0.33 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
 | 0.33 | 1 | [NzTextCopy](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztextcopy.md) |
-| 0.34 | 1 | [UpNavigationIcon](../leboncoin-spark-android/spark-upnavigationicon.md) |
+| 0.33 | 1 | [UpNavigationIcon](../leboncoin-spark-android/spark-upnavigationicon.md) |
 | 0.34 | 1 | [PickerButton](antd-pickerbutton.md) |
-| 0.34 | 1 | [ProgressTrackerUIControl](../leboncoin-spark-ios/spark-progresstrackeruicontrol.md) |
 | 0.34 | 1 | [PanelPresets](antd-panelpresets.md) |
 | 0.34 | 1 | [Label](../leboncoin-spark-web/spark-ui-components-label.md) |
 | 0.34 | 1 | [TabItemViewDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabitemviewdeprecated.md) |
 | 0.34 | 1 | [Mentions](antd-mentions.md) |
-| 0.34 | 1 | [SparkUICard](../leboncoin-spark-ios/spark-sparkuicard.md) |
 | 0.34 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
 | 0.34 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
+| 0.34 | 1 | [ButtonContainerView](../leboncoin-spark-ios/sparkcomponentbutton-buttoncontainerview.md) |
 | 0.35 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
 | 0.35 | 2 | [MenubarTrigger](../huntabyte-bits-ui/bits-ui-menubartrigger.md), [SelectTrigger](../huntabyte-bits-ui/bits-ui-selecttrigger.md) |
+| 0.35 | 1 | [SparkUICard](../leboncoin-spark-ios/spark-sparkuicard.md) |
 
 > [!NOTE]
 >
@@ -227,7 +226,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/button/Button.tsx`
-- Read on 2026-12-02
-- Fingerprint `59123193b511`
+- Read on 2026-12-04
+- Fingerprint `fff303393bd8`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.

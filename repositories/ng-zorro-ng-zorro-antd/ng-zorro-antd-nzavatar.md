@@ -47,9 +47,9 @@ similar:
   - NG-ZORRO/ng-zorro-antd#components/badge/badge.component.ts:NzBadge
   - NG-ZORRO/ng-zorro-antd#components/space/space.component.ts:NzSpace
 contract: 0.1.0
-ir: 0.27.0
-rhodist: source-10e23495b988
-fingerprint: 97fb6233df30
+ir: 0.30.0
+rhodist: source-144cbd3ed743
+fingerprint: 1d9feeb6b86f
 ---
 
 # NzAvatar
@@ -79,7 +79,7 @@ radar-beta
 | Testing | 0.12 | 60% | 1 of 5 | 34%, below threshold |
 | Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
 | Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 4 of 4 · 1 could not be checked | 100% |
+| Dependencies | 0.07 | 70% | 3 of 3 | 100% |
 | Internationalization | 0.04 | 50% | 1 of 1 | 100% |
 | Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 14%, below threshold |
 | Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
@@ -107,12 +107,6 @@ radar-beta
 | Missing optional inputs | Resilience & Error Handling | 27% | Every optional input can be left out without breaking the component. | Add defensive access for the 8 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
 | Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
 | Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 7 deep import(s) with imports from package entry points, which survive internal restructuring. |
-
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Look up the newest published versions.** The audit does not contact package registries, so a score never depends on what a registry said that day. `rhodist compile --allow-network` looks them up on your own machine for npm packages. Rhodist does not look up newer versions of Swift or Gradle dependencies yet. Left out: Dependency freshness (Dependencies).
 
 ## What it renders
 
@@ -144,13 +138,13 @@ quadrantChart
     y-axis Low quality --> High quality
     NzAvatar: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSpin: [0.82, 0.47]
-    NzFormLabel: [0.41, 0.18]
-    NzResizeHandle: [0.41, 0.44]
-    NzBadge: [0.33, 0.44]
-    NzSpace: [0.29, 0.29]
+    NzFormLabel: [0.41, 0.20]
+    NzResizeHandle: [0.41, 0.45]
+    NzBadge: [0.33, 0.45]
+    NzSpace: [0.29, 0.31]
     NzEmpty: [0.09, 0.46]
-    ConfigProvider: [0.08, 0.47]
     ScrollingList: [0.08, 0.90]
+    ConfigProvider: [0.08, 0.47]
 ```
 
 **Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
@@ -167,8 +161,8 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.32 | 1 | [NzBadge](ng-zorro-antd-nzbadge.md) |
 | 0.32 | 1 | [NzSpace](ng-zorro-antd-nzspace.md) |
 | 0.34 | 1 | [NzEmpty](ng-zorro-antd-nzempty.md) |
-| 0.35 | 1 | [ConfigProvider](../ant-design-ant-design/antd-configprovider.md) |
 | 0.35 | 1 | [ScrollingList](../leboncoin-spark-web/spark-ui-components-scrollinglist.md) |
+| 0.35 | 1 | [ConfigProvider](../ant-design-ant-design/antd-configprovider.md) |
 | 0.35 | 1 | [NzStatistic](ng-zorro-antd-nzstatistic.md) |
 | 0.35 | 1 | [NzSteps](ng-zorro-antd-nzsteps.md) |
 | 0.35 | 1 | [NzStatisticContentValue](ng-zorro-antd-nzstatisticcontentvalue.md) |
@@ -176,30 +170,30 @@ The chart shows only the closest components, so the labels stay readable. The ta
 | 0.35 | 1 | [NzCheckbox](ng-zorro-antd-nzcheckbox.md) |
 | 0.35 | 1 | [NzGraphNode](ng-zorro-antd-nzgraphnode.md) |
 | 0.35 | 1 | [NzRadioGroup](ng-zorro-antd-nzradiogroup.md) |
-| 0.35 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
 | 0.35 | 1 | [FooterItem](ng-zorro-antd-footeritem.md) |
+| 0.35 | 1 | [NzSubMenu](ng-zorro-antd-nzsubmenu.md) |
 | 0.35 | 1 | [NzGraphEdge](ng-zorro-antd-nzgraphedge.md) |
 | 0.35 | 1 | [Avatar](../radix-ui-primitives/radix-ui-react-avatar-avatar.md) |
 | 0.36 | 1 | [NzLayout](ng-zorro-antd-nzlayout.md) |
 | 0.36 | 1 | [CdkStep](../angular-components/angular-cdk-cdkstep.md) |
 | 0.36 | 1 | [NzBreadCrumb](ng-zorro-antd-nzbreadcrumb.md) |
-| 0.36 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.36 | 1 | [NzTreeNode](ng-zorro-antd-nztreenode.md) |
+| 0.36 | 1 | [NzCollapse](ng-zorro-antd-nzcollapse.md) |
 | 0.36 | 1 | [FormItemLabel](../ant-design-ant-design/antd-formitemlabel.md) |
-| 0.36 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
 | 0.36 | 1 | [Layout](../ant-design-ant-design/antd-layout.md) |
+| 0.36 | 2 | [RouterView · vue-router](../vuejs-router/vue-router-routerview.md), [RouterView · vue-router](../vuejs-router/vue-router-routerview.md) |
 | 0.36 | 1 | [PasswordToggleField](../radix-ui-primitives/radix-ui-react-password-toggle-field-passwordtogglefield.md) |
-| 0.37 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
+| 0.36 | 1 | [SparkUISnackbar](../leboncoin-spark-ios/spark-sparkuisnackbar.md) |
 | 0.37 | 1 | [Pagination](../leboncoin-spark-web/spark-ui-components-pagination.md) |
+| 0.37 | 1 | [NzOption](ng-zorro-antd-nzoption.md) |
 | 0.37 | 1 | [Popover](../leboncoin-spark-web/spark-ui-components-packages-components-src-popover-popover-popover.md) |
 | 0.37 | 1 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) |
 | 0.37 | 1 | [NzTreeNodeOption](ng-zorro-antd-nztreenodeoption.md) |
-| 0.37 | 1 | [NzRadio](ng-zorro-antd-nzradio.md) |
 | 0.37 | 1 | [Accordion](../radix-ui-primitives/radix-ui-react-accordion-accordion.md) |
+| 0.37 | 1 | [NzRadio](ng-zorro-antd-nzradio.md) |
 | 0.37 | 1 | [LoadingBarProvider](../tusen-ai-naive-ui/naive-ui-loadingbarprovider.md) |
-| 0.37 | 1 | [NzFilterTrigger](ng-zorro-antd-nzfiltertrigger.md) |
 | 0.37 | 1 | [NzTreeNodeCheckbox](ng-zorro-antd-nztreenodecheckbox.md) |
-| 0.37 | 1 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) |
+| 0.37 | 1 | [NzFilterTrigger](ng-zorro-antd-nzfiltertrigger.md) |
 
 > [!NOTE]
 >
@@ -208,7 +202,7 @@ The chart shows only the closest components, so the labels stay readable. The ta
 ## Where these numbers came from
 
 - Source: `components/avatar/avatar.component.ts`
-- Read on 2026-12-02
-- Fingerprint `97fb6233df30`
+- Read on 2026-12-04
+- Fingerprint `1d9feeb6b86f`
 - Scored against contract `0.1.0`
 - **Rhodist never ran this component.** Every number comes from reading its source code.
